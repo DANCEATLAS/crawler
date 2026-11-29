@@ -1,0 +1,143 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "A central masked figure surrounded by elders holding ropes, with the community observing and eventually joining the fast celebration.",
+          "source": "https://en.wikipedia.org/wiki/Kakilambe"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Elders use hands to hold and manage ropes connected to the mask.",
+      "difficulty": "advanced",
+      "footwork": "Slow steps initially, moving into rapid, energetic footwork as the tempo triples.",
+      "formation_and_space": "Centred around the growing mask; elders are connected to the mask via ropes.",
+      "hips_and_torso": "Twirling movements are central to the masked figure's performance.",
+      "levels_and_jumps": "The mask moves from standard height to an elevated, towering level.",
+      "partnering": "Communal interaction between elders and the masked figure.",
+      "posture": "Elders maintain a grounded, respectful stance while holding ropes.",
+      "signature_moves": [
+        {
+          "description": "The masked figure physically extends to twice its height while twirling.",
+          "name": "The Growth"
+        }
+      ],
+      "tempo_feel": "Accelerates from a measured, ritualistic pace to an ecstatic sprint.",
+      "what_to_avoid": "Casual or irreverent performance; the dance is a sacred consultation, not a social entertainment."
+    },
+    "music_profile": {
+      "instruments": [
+        "Djembe",
+        "Dundun",
+        "Percussion"
+      ],
+      "meter": "4/4, 6/8, or 12/8",
+      "mood_keywords": [
+        "sacred",
+        "prophetic",
+        "celebratory",
+        "intense",
+        "growing"
+      ],
+      "musical_form": "Three-part structure: slow questioning, chaotic transition, fast celebration.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Specific Kakilambe percussion patterns that vary by individual and region.",
+      "sound_description": "The sound begins with a steady, solemn drum beat accompanying the elders' voices. It shifts into a chaotic, polyrhythmic transition as the mask grows, finally resolving into a driving, high-speed djembe rhythm that is three times the initial tempo.",
+      "tempo_bpm": "Starts slow, ends at 3x original speed",
+      "vocal_style": "Question and answer dialogue between elders and the prophet."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Elders hold ropes connected to the central mask",
+        "Slow, rhythmic movements during the questioning phase",
+        "Twirling as the mask begins to extend in height",
+        "High-speed rhythmic footwork during the celebratory finale"
+      ],
+      "formation": "Elders circle or flank the central masked figure, holding ropes.",
+      "level_notes": "The ritual nature and the physical manipulation of the mask make this an advanced communal performance.",
+      "rhythm": "Transitions from slow to a chaotic bridge, ending in a tempo three times faster than the start."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "fa19e69d9efcfdddc0f1e98a42544076d10f12f18b2f6e76cb6989abf55f7ac9",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What are the specific djembe patterns for the 'chaotic' transition phase? Evidence needed: https://en.wikipedia.org/wiki/Kakilambe"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How does the mask physically achieve the 'growth' to twice its size? Evidence needed: https://en.wikipedia.org/wiki/Kakilambe"
+    ]
+  },
+  "id": "atlas:kakilambe",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Kakilambe",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "df5664dd101bf5f2",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kakilambe",
+      "question": "How does the mask physically achieve the 'growth' to twice its size?",
+      "source": "https://en.wikipedia.org/wiki/Kakilambe",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately model the visual transformation in a digital or instructional environment."
+    },
+    {
+      "domain": "research",
+      "id": "20c2758e6d3b7660",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kakilambe",
+      "question": "What are the specific djembe patterns for the 'chaotic' transition phase?",
+      "source": "https://en.wikipedia.org/wiki/Kakilambe",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions a chaotic rhythm transition that is essential for the musical profile but doesn't define the notation."
+    }
+  ],
+  "research_file": "research_results/kakilambe.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "kakilambe",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kakilambe",
+    "https://www.wikidata.org/wiki/Q6349444"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

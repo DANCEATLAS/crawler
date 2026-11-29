@@ -1,8 +1,8 @@
 # Active-ready — the starting line
 
-_Measured 2026-11-28 by `pipeline/readiness.py` (standard AR-1); no model calls. The goal: many thousands._
+_Measured 2026-11-29 by `pipeline/readiness.py` (standard AR-1); no model calls. The goal: many thousands._
 
-## 46 profiles are active-ready
+## 48 profiles are active-ready
 
 Active-ready means the machine has gathered and source-checked everything an AI teaching service needs to write the lesson for that dance. It is not human-reviewed, rights-cleared or platform-tested: that comes after this line (ACTIVE_PROFILE_STANDARD.md).
 
@@ -10,38 +10,38 @@ Since 24 November 2026 a reference clip counts as the licensed picture only when
 
 | Step | Profiles |
 |---|---:|
-| In the atlas | 1,439 |
-| Researched from sources (in the atlas) | 877 |
-| Published (passed every gate) | 734 |
-| **Active-ready** | **46** |
-| One item short | 78 |
-| Two items short | 74 |
-| Three to five short | 166 |
-| Story-ready, teaching withheld (sacred or restricted) | 83 |
+| In the atlas | 1,451 |
+| Researched from sources (in the atlas) | 902 |
+| Published (passed every gate) | 754 |
+| **Active-ready** | **48** |
+| One item short | 80 |
+| Two items short | 76 |
+| Three to five short | 176 |
+| Story-ready, teaching withheld (sacred or restricted) | 86 |
 
-Video studied so far: 433 lessons, 492 performances.
+Video studied so far: 467 lessons, 540 performances.
 
-Pace over the last two weeks: +24 active-ready a week.
-Pace over the last two weeks: +219 published a week.
+Pace over the last two weeks: +23 active-ready a week.
+Pace over the last two weeks: +213 published a week.
 
 ## What holds profiles back most
 
 | Missing item | Profiles |
 |---|---:|
-| the steps with their counts | 413 |
-| a lesson or performance the machine studied, with timestamps | 262 |
-| what to avoid: common mistakes or safety | 247 |
-| a hero video that passed the vision check | 204 |
-| a licensed picture or licensed footage | 182 |
-| two or more signature moves | 179 |
-| tempo, meter or the teacher's count | 159 |
+| the steps with their counts | 423 |
+| a lesson or performance the machine studied, with timestamps | 266 |
+| what to avoid: common mistakes or safety | 251 |
+| a hero video that passed the vision check | 208 |
+| a licensed picture or licensed footage | 186 |
+| two or more signature moves | 180 |
+| tempo, meter or the teacher's count | 161 |
 | posture | 155 |
-| arms and hands | 121 |
-| ordered basic steps or a lesson ladder | 119 |
-| the instruments and what the music sounds like | 104 |
+| ordered basic steps or a lesson ladder | 122 |
+| arms and hands | 120 |
+| the instruments and what the music sounds like | 103 |
 | origins, meaning and occasions, dress and setting — written from sources | 93 |
 | formation and use of space | 58 |
-| known to be living, revived or historical | 30 |
+| known to be living, revived or historical | 28 |
 
 ## Closest to the line
 
@@ -51,6 +51,7 @@ Pace over the last two weeks: +219 published a week.
 - **Alegrías** — needs: the steps with their counts
 - **Ballos** — needs: what to avoid: common mistakes or safety
 - **Barn dance** — needs: what to avoid: common mistakes or safety
+- **Biyelgee** — needs: the steps with their counts
 - **Black Bottom** — needs: what to avoid: common mistakes or safety
 - **Bugg** — needs: ordered basic steps or a lesson ladder
 - **Bump** — needs: a licensed picture or licensed footage
@@ -61,6 +62,7 @@ Pace over the last two weeks: +219 published a week.
 - **Chinese square dancing** — needs: the steps with their counts
 - **Choobazi** — needs: the steps with their counts
 - **Chunaengjeon** — needs: the steps with their counts
+- **Cinta Sayang** — needs: a licensed picture or licensed footage
 - **Condong** — needs: the steps with their counts
 - **Courante** — needs: known to be living, revived or historical
 - **Dance of Osman Taka** — needs: the steps with their counts
@@ -83,8 +85,6 @@ Pace over the last two weeks: +219 published a week.
 - **Improv Tribal Style Belly Dance** — needs: the steps with their counts
 - **J-Setting** — needs: the steps with their counts
 - **Jacking** — needs: a licensed picture or licensed footage
-- **Jig** — needs: the steps with their counts
-- **Jota Aragonesa** — needs: known to be living, revived or historical
 
 ## The fifteen items
 

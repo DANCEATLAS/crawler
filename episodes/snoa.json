@@ -2,7 +2,7 @@
  "slug": "snoa",
  "name": "Snoa",
  "pack_version": "e2",
- "built_at": "2026-11-28T19:18:06Z",
+ "built_at": "2026-11-29T20:12:42Z",
  "researched_at": "2026-11-28T17:40:30Z",
  "qc_score": 9.6,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Snoa."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (vAB07uKUKkg)",
      "Title card: Snoa · Sweden · not described in sources"
     ],
     "music": "theme (30 s)"
@@ -104,7 +104,7 @@
      "Watch for Pivot-spin step."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (vAB07uKUKkg)",
      "Captions name each signature move as it appears",
      "Formation: Couple dance travelling or rotating within a social dance space."
     ],
@@ -715,7 +715,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "vAB07uKUKkg",
+   "checked_by_vision_model": true,
+   "title": "Snoa - Schottisch - Polka"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -750,8 +754,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "132 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 132,
+  "source": "138 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 138,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -763,12 +767,12 @@
    "1-2-3-4",
    "5-6-7-8",
    "1 2 3 4",
+   "1-2-3",
    "step together step",
    "up knee",
    "hop back",
    "1 2 3 4 5 6",
    "opa",
-   "1-2-3",
    "putar",
    "mundur",
    "step to the right"
@@ -790,7 +794,6 @@
   "tempo (bpm)",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -808,6 +811,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "1a89ad6fa2a31eb22a410adf56042a4fe2008a745dc6d67c8998426dfdda7abd",
- "hero_checked": null
+ "input_fingerprint": "8d7b98b54e67d15358facf25b9039222c177ec044431efa506e0efe9345ed9a8",
+ "hero_checked": "pass"
 }

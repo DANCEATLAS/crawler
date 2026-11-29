@@ -2,7 +2,7 @@
  "slug": "sokkie",
  "name": "Sokkie",
  "pack_version": "e2",
- "built_at": "2026-11-28T19:18:06Z",
+ "built_at": "2026-11-29T20:12:42Z",
  "researched_at": "2026-11-27T19:48:34Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -322,8 +322,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid footwear that slips on slick floors if dancing in socks.",
-      "Teachers of this dance warn against: walking instead of shuffling",
-      "Teachers of this dance warn against: shifting shoulders back and forth or up and down"
+      "Teachers of this dance warn against: using your left arm to do the leading work",
+      "Teachers of this dance warn against: extending too much and losing grip",
+      "Teachers of this dance warn against: walking instead of shuffling"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -472,8 +473,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid footwear that slips on slick floors if dancing in socks.",
-      "Teachers of this dance warn against: walking instead of shuffling",
-      "Teachers of this dance warn against: shifting shoulders back and forth or up and down"
+      "Teachers of this dance warn against: using your left arm to do the leading work",
+      "Teachers of this dance warn against: extending too much and losing grip",
+      "Teachers of this dance warn against: walking instead of shuffling"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -621,8 +623,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid footwear that slips on slick floors if dancing in socks.",
-      "Teachers of this dance warn against: walking instead of shuffling",
-      "Teachers of this dance warn against: shifting shoulders back and forth or up and down"
+      "Teachers of this dance warn against: using your left arm to do the leading work",
+      "Teachers of this dance warn against: extending too much and losing grip",
+      "Teachers of this dance warn against: walking instead of shuffling"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -764,20 +767,25 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
-   "views used by most teachers: front",
+   "views used by most teachers: front, back",
    "tempo progression: slow"
   ],
   "cues": [
+   "push with the palm",
+   "use your right arm",
+   "slightly activate the arm",
    "weight on my toes",
    "keep your feet on the ground",
    "natural sway"
   ],
   "common_mistakes": [
+   "using your left arm to do the leading work",
+   "extending too much and losing grip",
    "walking instead of shuffling",
    "shifting shoulders back and forth or up and down"
   ],
@@ -787,6 +795,31 @@
    "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Forward Travel",
+    "counts": "",
+    "description": "Pushing the lady forward with palm pressure on her back"
+   },
+   {
+    "name": "Student Basic Opening Up",
+    "counts": "",
+    "description": "Using right arm and fingers to open up for back rock"
+   },
+   {
+    "name": "The Throw-Out",
+    "counts": "",
+    "description": "Pushing lady to the back and extending left arm"
+   },
+   {
+    "name": "Basic Link",
+    "counts": "",
+    "description": "Pulling lady toward you and taking hold on the scapula"
+   },
+   {
+    "name": "Tilt / Sway at the Corner",
+    "counts": "",
+    "description": "Tilting frame to indicate turning direction at corners"
+   },
    {
     "name": "Basic Shuffle",
     "counts": "",
@@ -806,6 +839,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "76a1893e335cce9552668e167fc38e3ee03dcf02205c4ea82e9ccd28c0a28be9",
+ "input_fingerprint": "093c08b455c1ad551bdb782029eb1db12ec30942f5f691fc4f28ad2215c111c6",
  "hero_checked": "pass"
 }

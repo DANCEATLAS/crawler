@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "reggada",
  "name": "Reggada",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MA"
@@ -11,17 +11,23 @@
   "slug": "reggada",
   "name": "Reggada",
   "country": "Morocco",
+  "country_code": "MA",
+  "flag_emoji": "🇲🇦",
   "region": "North Africa",
+  "family": "folk-circle",
   "era": "Berber Rif tradition",
-  "tagline": "Morocco's Rif Berber dance — shoulders rolling, rifles raised in air, the celebration dance of the Riffi mountain communities.",
-  "profile": "Reggada is a traditional dance and musical genre of Morocco specific to the Amazigh tribes of the north-east (provinces of Oujda, Berkane and Taourirt).",
-  "insight": "Reggada has crossed from rural Rif weddings into mainstream Moroccan and Algerian pop music — modern artists like Cheb Mimoun el-Oujdi and Stati have made reggada one of the most-played styles at urban celebrations from Casablanca to Marseille's Moroccan diaspora. The dance's signature shoulder roll has been borrowed into raï and modern fusion across the Maghreb.",
+  "tagline": "Morocco's northeastern Berber war dance featuring shoulder rolls and rifle strikes.",
+  "profile": "Reggada is a traditional dance and musical genre of Morocco specific to the Amazigh tribes of the north-east, particularly the Beni Znassen and Aït Iznasen communities. Rooted in historical war dances celebrating victory over enemies, the performance incorporates weapons, rhythmic foot strikes, and shoulder movements. Today, it connects rural northeastern provinces like Berkane and Oujda with broader regional traditions across the Maghreb.",
+  "insight": "Rooted in Amazigh victory celebrations, Reggada combines heavy foot strikes and rolling shoulders with traditional double-horned flutes and modern synthesizers.",
   "aliases": [
    "Berber Reggada",
    "Rif Dance",
    "Moroccan Riffi Dance",
    "الركادة (موسيقى)",
-   "רגאדה"
+   "רגאדה",
+   "Allaoui",
+   "Laâlaoui",
+   "Yaâlaoui"
   ],
   "related": [
    "taskiwin",
@@ -32,7 +38,10 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Reggada",
-   "Source: Reggada on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Reggada"
+   "Source: Reggada on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Reggada",
+   "https://www.wikidata.org/wiki/Q23019151",
+   "https://es.wikipedia.org/wiki/Reggada",
+   "https://fr.wikipedia.org/wiki/Reggada"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Reggada",
   "wikidata_qid": "Q23019151",
@@ -81,8 +90,29 @@
    "curated_at": null,
    "created_at": "2026-05-31T10:12:02.607Z"
   },
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-11-29T19:29:32Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Reggada is a traditional dance and musical genre originating among the Amazigh tribes of northeastern Morocco, specifically associated with the Beni Znassen and Aït Iznasen communities across provinces such as Berkane, Oujda, Taourirt, Nador, Alhucemas, Taza, and Ben Taieb. Historically, the tradition is a derivation of war dance practices developed by these tribes to celebrate victory over their enemies. This martial heritage informs the physical choreography, which integrates the use of weapons, specifically the moukahla or rifles and wooden sticks, alongside distinct rhythmic foot strikes. The physical execution of Reggada centers on specific, rigorous body movements. Dancers engage their shoulders in rolling motions while simultaneously handling a rifle, stick, or staff. A prominent movement involves striking the groin against the floor in precise synchronization with the drum rhythm. According to descriptions from the CNRPAH cited in regional traditions, performances structured like the related Allaoui genre begin with an initial movement called the dakhla or raggada, meaning 'entrance' or 'dormant,' which is characterized by a slow and regular pace. This opening is followed by the rayshiya, marked by a distinct break in the rhythm, and finally the sbaysiya. Musical accompaniment is traditionally led by masters, locally known as jeques, who play and dance simultaneously. The instrumental ensemble relies on acoustic mainstays such as the bendir frame drum, the ghaita reed instrument, and the zammar, a unique type of flute with two horns typically found in the African continent. The music itself serves a narrative function, often relating stories concerning human emotions, including love, sadness, and happiness. While these acoustic foundations remain central, a significant shift occurred beginning in the late 1980s, when music synthesizers were increasingly integrated into performances, expanding the sonic landscape of Reggada across Morocco and into neighboring regions like Algeria and Libya. Geographically and culturally, Reggada shares close ties with other regional forms, most notably the Allaoui genre of eastern Morocco, which emerged around the same period. While born from the martial expressions of the Riffi and Beni Znassen mountain populations, the tradition has maintained a vibrant presence in both local celebrations and broader regional contexts. The performance style demands physical endurance, precision in matching the drumbeats with foot and groin strikes, and cooperative spatial interaction among dancers who wield props in unison. Through these elements, Reggada preserves a centuries-old Amazigh cultural expression while adapting continuously to contemporary musical tools.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Reggada_maroc_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/72/Reggada_maroc_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1080,
+    "height": 608,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Abdellah elayach / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AReggada_maroc_01.jpg",
+    "description": "This media has been taken in the country: Morocco"
+   }
+  ],
+  "publish_gate": "publish",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -98,6 +128,272 @@
    "belly-dance"
   ]
  },
- "fingerprint": "7c1350d987f6cf5c",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "Reggada is a derivation of war dance tradition found among Amazigh tribes celebrating victory over their enemies, specifically originating within the Beni Znassen and Aït Iznasen tribes of northeastern Morocco.",
+   "how_it_is_danced": "Dancers move their shoulders, handle a rifle or stick, and strike the groin against the floor to the rhythm of drums. CNRPAH descriptions note the performance begins with a slow, regular opening called the dakhla or raggada, followed by rhythm breaks in the rayshiya and sbaysiya phases.",
+   "music_and_instruments": "The genre utilizes traditional instruments such as the bendir frame drum, the ghaita, and the zammar, a double-horned flute typically found in Africa. Performances are led by local masters (jeques) who play and sing stories of love, sadness, and happiness. Music synthesizers have been widely integrated since the late 1980s.",
+   "costume_and_setting": "Performances incorporate weapons, specifically the moukahla (rifles), or wooden sticks. The tradition is centered in northeastern Moroccan provinces including Berkane, Oujda, Taourirt, Nador, Alhucemas, Taza, and Ben Taieb.",
+   "occasions_and_meaning": "Derived from historical Amazigh war dances celebrating victory over enemies, the music and dance convey emotional storytelling regarding love, sadness, and happiness during community gatherings.",
+   "notable_figures": "Local masters, known as jeques, who simultaneously play instruments and lead the dance.",
+   "regional_variants": "Highly similar to the Allaoui musical and dance genre originating from eastern Morocco. Alternative forms and names are also found in Algeria and Libya, including Allaoui, Laâlaoui, and Yaâlaoui.",
+   "lineage": "Descended from Amazigh war dance traditions of the Beni Znassen and Aït Iznasen tribes of northeastern Morocco, with close historical and stylistic ties to the Allaoui genre."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Shoulder rolling to the drum rhythm",
+    "Rifle or wooden stick handling",
+    "Rhythmic foot strikes against the floor",
+    "Groin strike against the floor"
+   ],
+   "rhythm": "Starts slow and regular (dakhla), transitioning into rhythm breaks (rayshiya and sbaysiya)",
+   "formation": "not described in sources",
+   "level_notes": "Led by local masters (jeques); requires endurance for continuous shoulder movement and floor strikes."
+  },
+  "claims": [
+   {
+    "text": "Reggada is a traditional dance and musical genre specific to the Amazigh tribes of northeastern Morocco.",
+    "source": "https://en.wikipedia.org/wiki/Reggada"
+   },
+   {
+    "text": "The dance derives from historical Amazigh war dances celebrating victory over enemies.",
+    "source": "https://en.wikipedia.org/wiki/Reggada"
+   },
+   {
+    "text": "Dancers perform shoulder movements, weapon or stick handling, and floor strikes.",
+    "source": "https://en.wikipedia.org/wiki/Reggada"
+   },
+   {
+    "text": "Reggada shares close similarities with the Allaoui musical genre of eastern Morocco.",
+    "source": "https://es.wikipedia.org/wiki/Reggada"
+   },
+   {
+    "text": "Performances are led by local masters known as jeques who play music and dance.",
+    "source": "https://es.wikipedia.org/wiki/Reggada"
+   },
+   {
+    "text": "The first movement of the related alaoui tradition is called dakhla or raggada, meaning entrance or dormant.",
+    "source": "https://fr.wikipedia.org/wiki/Reggada"
+   },
+   {
+    "text": "The zammar instrument is a double-horned flute characteristic of Africa.",
+    "source": "https://en.wikipedia.org/wiki/Reggada"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Reggada maroc 01.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Reggada_maroc_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/72/Reggada_maroc_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1080,
+    "height": 608,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Abdellah elayach",
+    "description": "This media has been taken in the country: Morocco",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AReggada_maroc_01.jpg",
+    "attribution": "Abdellah elayach / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Exact musical tempo and time signature",
+   "Specific spatial formations and partner configurations",
+   "Detailed posture guidelines beyond shoulder movement and floor strikes"
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Slow and regular opening (dakhla) followed by distinct rhythm breaks (rayshiya)",
+   "instruments": [
+    "Bendir",
+    "Ghaita",
+    "Zammar",
+    "synthesizers"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "Songs telling stories about love, sadness, and happiness",
+   "mood_keywords": [
+    "celebratory",
+    "martial",
+    "emotional"
+   ],
+   "reference_recordings": [],
+   "sound_description": "Acoustic percussion driven by bendir frame drums, paired with the piercing melodies of double-horned zammar flutes and ghaita reeds, supplemented since the late 1980s by electronic synthesizers."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "Foot strikes in the rhythm of music, striking the groin against the floor",
+   "arms_and_hands": "Moving shoulders and handling a rifle or stick",
+   "hips_and_torso": "Striking the groin against the floor",
+   "formation_and_space": "not described in sources",
+   "partnering": "not described in sources",
+   "tempo_feel": "Begins slow and regular, shifting into abrupt rhythm breaks",
+   "signature_moves": [
+    {
+     "name": "Shoulder roll",
+     "description": "Rolling the shoulders continuously to the rhythm of the drum"
+    },
+    {
+     "name": "Groin floor strike",
+     "description": "Striking the groin against the floor in time with the percussion"
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Mountain War Dance That Conquered Maghrebi Pop",
+   "logline": "Explore Reggada, the northeastern Moroccan Amazigh war dance featuring shoulder rolls, heavy foot strikes, and double-horned flutes.",
+   "beats": [
+    "Introduction to the northeastern Moroccan provinces of Berkane and Oujda",
+    "Historical roots in Amazigh victory celebrations and war dances",
+    "Demonstration of the bendir, ghaita, and double-horned zammar flute",
+    "Choreography breakdown: shoulder rolls and striking the groin to drum rhythms",
+    "Evolution from acoustic tradition to late-1980s synthesizer pop across the Maghreb"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Learn the basic shoulder roll and drum rhythm synchronization",
+     "drills": [
+      "Isolate shoulder movements to a steady beat",
+      "Practice basic foot strikes on the floor"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Incorporate prop handling and floor-level strikes",
+     "drills": [
+      "Practice safe stick or prop handling",
+      "Execute controlled groin-to-floor strikes in rhythm"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Traditional moukahla rifles and wooden sticks",
+    "Bendir frame drums and twin-horned zammar flutes",
+    "Mountain landscapes of the Rif and Beni Znassen"
+   ],
+   "instructor_persona": "A knowledgeable traditional musician or master (jeq) rooted in the northeastern Moroccan tradition.",
+   "music_cue": "Traditional bendir drum beat accompanied by a twin-horned zammar flute melody."
+  },
+  "connections": [
+   {
+    "name": "Allaoui",
+    "relation": "variant",
+    "note": "Similar musical and dance genre originating from eastern Morocco."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated shoulder rolling and gentle foot tapping to drum rhythms, omitting floor strikes.",
+    "standing_version": "Supported standing shoulder rolls with reduced range of motion, avoiding deep knee bends or floor contact.",
+    "tempo_and_range": "Reduced tempo and eliminated floor-level drops.",
+    "counts": "Aligned with steady drum beats.",
+    "avoid": [
+     "balance",
+     "knees",
+     "spine",
+     "jumps",
+     "floor strikes"
+    ]
+   },
+   "children": {
+    "game_version": "A rhythm-matching game using foam sticks to follow a steady drum beat with upper body shoulder rolls.",
+    "duration_minutes": "3",
+    "counts": "Simple steady drum counts.",
+    "avoid": [
+     "spine",
+     "floor strikes",
+     "heavy impact"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-11-29T19:29:32Z",
+  "qc_score": 9.85
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "formation": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
+ },
+ "performances": [
+  {
+   "youtube_id": "HCWrpPl8NoQ",
+   "url": "https://www.youtube.com/watch?v=HCWrpPl8NoQ",
+   "analysed_on": "2026-11-29",
+   "observation": {
+    "setting": "indoor hall, possibly a banquet or celebration venue, with guests gathered around",
+    "dancers": "a group of women, some dancing in the center while others stand around clapping",
+    "formation_and_space": "dancers move around a central open space surrounded by a circle of standing spectators",
+    "posture": "upright torso with slight forward lean, knees slightly bent and bouncing",
+    "footwork": "fast stepping and shoulder-shaking movement patterns, rapid foot movements",
+    "arms_and_hands": "holding long decorated staffs or rifles across their hands while dancing",
+    "hips_and_torso": "rapid torso shakes and shoulder movements",
+    "partnering": "none, solo dancing alongside each other",
+    "levels_jumps_turns": "standing level, occasional turns",
+    "costume_and_props": "traditional ornate garments (caftans/dresses) with belts; holding long decorated rifles or staffs",
+    "cannot_infer": "exact foot placement and weight distribution are obscured by camera angle and low frame rate",
+    "music_heard": {
+     "instruments": [
+      "synthesizer",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 17,
+      "what": "women holding long rifles or staffs horizontally in front of them while rapidly shaking their shoulders and stepping in place"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/reggada.json"
+ },
+ "fingerprint": "d9f87bd779f5dafa",
+ "updated": "2026-11-29"
 }

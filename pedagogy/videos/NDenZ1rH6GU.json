@@ -1,0 +1,151 @@
+{
+ "youtube_id": "NDenZ1rH6GU",
+ "slug": "viennese-waltz",
+ "dance": "Viennese waltz",
+ "title": "Viennese Waltz for Beginners",
+ "channel": "Egils Smagris",
+ "viewer_ratio": 1.25,
+ "analysed_at": "2026-11-29T19:54:54Z",
+ "url": "https://www.youtube.com/watch?v=NDenZ1rH6GU",
+ "evidence_version": 2,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher breaks down basic Viennese waltz steps clearly with a partner, explaining footwork and common orientation adjustments. He combines solo practice of the foot patterns with partner demonstrations and music practice.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "full_demo",
+    "note": "Demonstration of Viennese waltz steps with partner to music"
+   },
+   {
+    "t": "0:42",
+    "segment": "intro",
+    "note": "Introduction to the lesson on Viennese waltz for beginners"
+   },
+   {
+    "t": "1:07",
+    "segment": "breakdown",
+    "note": "Breakdown and solo practice of Natural Box step"
+   },
+   {
+    "t": "1:55",
+    "segment": "breakdown",
+    "note": "Breakdown and solo practice of Side Whisks step"
+   },
+   {
+    "t": "2:51",
+    "segment": "music_practice",
+    "note": "Practicing Routine 1 with turns and side steps"
+   },
+   {
+    "t": "4:30",
+    "segment": "breakdown",
+    "note": "Breakdown and solo practice of Reverse Box step"
+   },
+   {
+    "t": "5:42",
+    "segment": "music_practice",
+    "note": "Practicing Routine 2 combining natural and reverse turns"
+   },
+   {
+    "t": "7:25",
+    "segment": "recap",
+    "note": "Concluding remarks and encouragement"
+   }
+  ],
+  "counting_scheme": "1-2-3-2-2-3 / 1-2-3-3-2-3 / 1-2-3-4-2-3",
+  "cues": [
+   "1 2 3",
+   "side",
+   "cross"
+  ],
+  "metaphors": [
+   "head becomes dizzy"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "head becomes dizzy from continuous turns"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Natural Box",
+    "counts": "1-2-3 2-2-3 3-2-3 4-2-3",
+    "description": "Natural box step starting with right foot for man, left foot for lady"
+   },
+   {
+    "name": "Side Whisks",
+    "counts": "1-2-3 2-2-3 3-2-3 4-2-3",
+    "description": "Side steps without turn"
+   },
+   {
+    "name": "Reverse Box",
+    "counts": "1-2-3 2-2-3 3-2-3 4-2-3",
+    "description": "Reverse box step starting with left foot for man, right foot for lady"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Demonstrating solo footwork before partnering",
+    "Breaking routines into numbered steps"
+   ],
+   "what_hinders": [
+    "Rapid transition between solo and partnered practice without verbal warning"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:43",
+    "text": "Winnie's Waltz is very popular dance, but it's not always easy to learn for beginners."
+   },
+   {
+    "t": "1:41",
+    "text": "If you dance just natural box or natural turn, after some time your head becomes dizzy."
+   },
+   {
+    "t": "7:25",
+    "text": "After mastering these steps, natural and reverse turns, of course you can add more natural and more reverse turns."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 107,
+    "end_s": 125,
+    "topic": "movement",
+    "observation": "Man demonstrates footwork solo facing forward with arms extended, counting aloud while stepping.",
+    "viewpoint": "front, mirror view unknown",
+    "cannot_infer": "exact weight distribution on subtle foot placements",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 129,
+    "end_s": 139,
+    "topic": "movement",
+    "observation": "Couple dances the natural box step together in closed position.",
+    "viewpoint": "front, mirror view unknown",
+    "cannot_infer": "frame tension and connection details",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Practicing footwork solo with arms extended in frame position before executing with a partner."
+ },
+ "attempts": 2
+}

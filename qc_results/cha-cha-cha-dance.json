@@ -1,0 +1,126 @@
+{
+ "slug": "cha-cha-cha-dance",
+ "qc_at": "2026-11-29T19:35:14Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "review",
+ "qc_score": 10.0,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Cha-cha-cha (dance)"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "74"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "186"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "Born when dancers at Havana's Silver Star Club shuffled three quick steps to cop"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "566"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "2964"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "8/8 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Cuba"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Caribbean"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": false,
+   "detail": "foundational,codified"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "4 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": false,
+   "detail": "{\"slug\": \"cha-cha-cha\", \"score\": 1.0, \"via_alias\": \"cha-cha\"}"
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": false,
+   "detail": "sacred=True cues=['sacred', 'religious']"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 10,
+  "teaching_value": 10,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 10,
+  "verdict": "publish",
+  "notes": "Exceptional, comprehensive, and fully verified profile of the cha-cha-cha dance style."
+ },
+ "judge_reused": false,
+ "duplicate_of": {
+  "slug": "cha-cha-cha",
+  "score": 1.0,
+  "via_alias": "cha-cha"
+ },
+ "is_sacred": true,
+ "reasons": [
+  "not_duplicate",
+  "banned_phrasing",
+  "sacred_handled",
+  "judge_score=10.0",
+  "sacred"
+ ],
+ "citation": {
+  "claims": 8,
+  "supported": 8,
+  "rate": 1.0
+ },
+ "researched_at": "2026-11-29T18:33:02Z"
+}

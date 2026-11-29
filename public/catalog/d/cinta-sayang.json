@@ -33,6 +33,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cinta_Sayang_(dance)",
   "wikidata_qid": "Q7447117",
   "unesco": false,
+  "hero_video_youtube_id": "xg0Pe_O-pW8",
+  "video_stack": [
+   {
+    "youtube_id": "xg0Pe_O-pW8",
+    "role": "hero",
+    "title": "TARIAN CINTA SAYANG (Cinta Sayang Dance)",
+    "channel": "Pemetaan Budaya",
+    "hd": true
+   },
+   {
+    "youtube_id": "Q4QXuTPZAoo",
+    "role": "rendition",
+    "title": "SPM 2018: PERSEMBAHAN – TARIAN CINTA SAYANG [20 OKT 2018]",
+    "channel": "Berita RTM",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -46,6 +63,12 @@
   "profile_long": "Cinta Sayang, whose name translates to 'Dear Love' in Malay, is a cultural cornerstone of the state of Kedah in northern Peninsular Malaysia. Its history is deeply intertwined with the dual landscapes of the region: the unpredictable sea and the fertile paddy fields. Originally known as Zikir Rahmat, or the 'Remembrance of Blessings,' the dance began as a poignant representation of the domestic life of fishing communities. It specifically dramatized the scene of families gathered on the shore to bid farewell to fishermen as they set out on perilous journeys to earn a living. This origin gave the dance a rhythmic quality that reflects both the emotional weight of parting and the rhythmic ebb and flow of the ocean.\n\nAs the dance moved inland, it was adopted by the local farming communities. For the paddy farmers of Kedah, Cinta Sayang became a vital form of communal entertainment. After a grueling day of manual labor in the muddy fields, the dance provided a rhythmic outlet for relaxation and social bonding. This transition from a coastal ritual of departure to an agricultural celebration of rest helped solidify its status as a representative folk dance for the entire state. Today, it has moved from the village square to the formal stage, frequently serving as the official opening performance for important state functions and cultural festivals, symbolizing the hospitality and heritage of the Kedah people.\n\nIn performance, Cinta Sayang is characterized by its pairing of male and female dancers, a structure that reinforces the themes of family and companionship central to its origin story. The dancers are typically arranged in a formation that allows for synchronized movement while maintaining the distinct roles of the partners. The men's movements are often steady and supportive, while the women's movements are noted for their grace and the use of the 'selendang' or scarf. The tempo is generally moderate, allowing the dancers to emphasize the fluidity of their gestures, which are meant to be evocative rather than purely athletic.\n\nThe musical accompaniment for Cinta Sayang is rooted in the traditional Malay ensemble style typical of the northern peninsula. While specific instrumental breakdowns are not detailed in primary historical texts, the music generally features a blend of percussion and melodic instruments that provide a steady, walking-pace rhythm. This rhythm is essential for the dancers to maintain the 'lenggang' or swaying motion that is a hallmark of Malay folk traditions. The atmosphere created by the music is one of warmth and nostalgia, fitting its name 'Dear Love.'\n\nCostume plays a significant role in the visual storytelling of Cinta Sayang. The male dancers wear the Baju Melayu, a traditional outfit consisting of a long-sleeved shirt and trousers, often accompanied by a 'sampin' (a short sarong worn over the trousers). The female dancers wear the Kebaya, an elegant, form-fitting long shirt. A defining accessory for the women is the long scarf slung over the shoulder. This scarf is not merely decorative; it is often manipulated during the dance to accentuate the hand gestures and to symbolize the 'sayang' or affection inherent in the performance's title. The setting for the dance has evolved from the natural environments of the beach and the field to decorated stages, yet the essence remains a tribute to the resilience and love of the Kedah community.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-11-29T19:38:09Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "zapin"
   ]
@@ -226,48 +249,207 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "sound": "performance",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "HcnQVHLuld4",
+   "url": "https://www.youtube.com/watch?v=HcnQVHLuld4",
+   "title": "Jom Belajar Tarian Cinta Sayang",
+   "channel": "JKKN PerlisTV",
+   "analysed_on": "2026-11-29",
+   "level": "beginner",
+   "language": "Malay",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:03",
+     "seconds": 3,
+     "segment": "intro",
+     "note": "Teacher introduces himself and partner from JKKN Perlis"
+    },
+    {
+     "t": "0:35",
+     "seconds": 35,
+     "segment": "breakdown",
+     "note": "Demonstrates ragam 1 with counts"
+    },
+    {
+     "t": "0:45",
+     "seconds": 45,
+     "segment": "breakdown",
+     "note": "Demonstrates ragam 2 with counts"
+    },
+    {
+     "t": "0:59",
+     "seconds": 59,
+     "segment": "breakdown",
+     "note": "Demonstrates ragam 3 with counts"
+    },
+    {
+     "t": "1:10",
+     "seconds": 70,
+     "segment": "breakdown",
+     "note": "Demonstrates ragam 4 with counts"
+    },
+    {
+     "t": "1:29",
+     "seconds": 89,
+     "segment": "breakdown",
+     "note": "Demonstrates ragam 5 with counts"
+    },
+    {
+     "t": "1:40",
+     "seconds": 100,
+     "segment": "full_demo",
+     "note": "Full demonstration of Tarian Cinta Sayang with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Ragam 1",
+     "counts": "1-8",
+     "description": "Clapping sequence in place"
+    },
+    {
+     "name": "Ragam 2",
+     "counts": "1-8",
+     "description": "Side steps with arm movements"
+    },
+    {
+     "name": "Ragam 3",
+     "counts": "1-8",
+     "description": "Arm and hand gestures in place"
+    },
+    {
+     "name": "Ragam 4",
+     "counts": "1-8",
+     "description": "Kneeling and turning movements"
+    },
+    {
+     "name": "Ragam 5",
+     "counts": "1-8",
+     "description": "Torso and hand steps"
+    }
+   ],
+   "cues": [
+    "Ragam satu",
+    "Ragam dua",
+    "Ragam tiga",
+    "Ragam empat",
+    "Ragam lima"
+   ],
+   "teacher_style": "The teacher introduces the dance steps clearly in a seated position before demonstrating them while standing. He demonstrates each ragam (step variant) sequentially with spoken counts.",
+   "distinctive_method": "Presents each numbered ragam individually with clear spoken counts before moving to a musical accompaniment demonstration.",
+   "what_works": [
+    "Numbered breakdown of each ragam",
+    "Split screen showing front and mirrored views"
+   ],
+   "what_hinders": [
+    "No slow practice before full speed demonstration"
+   ],
+   "evidence": [
+    {
+     "start_s": 35,
+     "end_s": 44,
+     "topic": "teaching",
+     "observation": "Teacher stands facing front and demonstrates step counting aloud while performing hand claps.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact foot weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 46,
+     "end_s": 57,
+     "topic": "movement",
+     "observation": "Teacher steps side to side with coordinated arm positioning.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact muscular tension in arms",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "xg0Pe_O-pW8",
+   "url": "https://www.youtube.com/watch?v=xg0Pe_O-pW8",
+   "analysed_on": "2026-11-29",
+   "observation": {
+    "setting": "indoor stage with traditional Malay wooden lattice panels as backdrop",
+    "dancers": "six dancers total: three men and three women in mixed couples",
+    "formation_and_space": "couples moving in lines, circles, and facing each other across the stage",
+    "posture": "upright torso, slight knee bend, weight shifting evenly",
+    "footwork": "stepping side to side and forward on the beat with small steps; cannot see exact heel-toe rolls due to long costumes and camera distance",
+    "arms_and_hands": "arms held at chest height with palms pressed together or waving in graceful gestures",
+    "hips_and_torso": "torso upright, minimal hip movement, occasional gentle bending",
+    "partnering": "non-contact partnering with partners facing and mirroring each other's movements",
+    "levels_jumps_turns": "standing and kneeling on the floor, no jumps, gradual circular turns",
+    "costume_and_props": "men wear purple baju melayu with songket sarong and black songkok hats; women wear lime green kebaya with patterned sarong and flowers in their hair",
+    "cannot_infer": "exact footwork details and weight transfer are obscured by long garments and stage lighting",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "percussion",
+      "strings"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 18,
+      "end_s": 25,
+      "what": "dancers step in a circle holding hands up near the face with palms open"
+     },
+     {
+      "start_s": 108,
+      "end_s": 115,
+      "what": "dancers drop down onto one knee while extending arms gracefully to the sides"
+     },
+     {
+      "start_s": 218,
+      "end_s": 225,
+      "what": "all dancers kneel on both knees and perform synchronized hand gestures"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/cinta-sayang.json"
  },
- "fingerprint": "bc37673de99e13fe",
- "updated": "2026-11-28"
+ "fingerprint": "b0d279c22846e683",
+ "updated": "2026-11-29"
 }

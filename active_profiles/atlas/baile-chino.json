@@ -1,0 +1,143 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Leg-flexing and single-foot hopping from a squat posture in isometric time.",
+          "source": "https://es.wikipedia.org/wiki/Baile_chino"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "High lower-body endurance for sustained squatting and hopping movements.",
+          "source": "https://es.wikipedia.org/wiki/Baile_chino"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Two symmetrical parallel columns led by a drummer and an alférez singer.",
+          "source": "https://ich.unesco.org/en/RL/00988"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands hold and play pifilca flutes at mouth height during movement.",
+      "difficulty": "advanced",
+      "footwork": "Continuous hopping alternating from one foot to the other starting from a deep squat.",
+      "formation_and_space": "Two symmetrical parallel lines advancing in procession.",
+      "hips_and_torso": "Torso remains stable while legs flex deeply during hops.",
+      "levels_and_jumps": "Low level squatting combined with repeated low single-leg hops.",
+      "partnering": "No partner contact; synchronized line formation.",
+      "posture": "Deep leg flexion and squatted stance while maintaining vertical torso alignment.",
+      "signature_moves": [
+        {
+          "description": "Continuous single-foot hopping executed from a squatted leg-flexed stance.",
+          "name": "Mudanza en cuclillas"
+        }
+      ],
+      "tempo_feel": "Steady, relentless isometric drive led by the central drummer.",
+      "what_to_avoid": "Do not break column formation or interrupt the procession path of the sacred image."
+    },
+    "music_profile": {
+      "instruments": [
+        "Pifilca flute",
+        "Drum"
+      ],
+      "meter": "isometric",
+      "mood_keywords": [
+        "devotional",
+        "hypnotic",
+        "solemn",
+        "isometric"
+      ],
+      "musical_form": "Call-and-response isometric instrumental pulse accompanying continuous solo vocal couplets.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Continuous isometric pulse driven by small drums alongside alternating flute calls.",
+      "sound_description": "A piercing, repetitive soundscape of pre-Columbian pifilca flutes blowing raw isometric tones over a steady small drum pulse, framed by the vocal chants of an alférez singer.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Lead soloist (alférez) singing memorized or improvised rhyming couplets in stanzas."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Begin in a deep squatting posture.",
+        "Flex legs deeply while holding and playing the pifilca flute.",
+        "Hop continuously, alternating weight from one foot to the other.",
+        "Advance forward in two parallel columns following the drum beat."
+      ],
+      "formation": "Two symmetrical parallel columns led by a drummer and an alférez singer",
+      "level_notes": "Requires significant physical endurance due to repeated hopping from a squatted stance.",
+      "rhythm": "Isometric rhythmic pulse controlled by a lead drum"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "5319d98d0c6119c84a0f1562979bd76cb27b58ba6ea27a18886841fa580130a6",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: feedback_rules"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What exact footwork counts and mudanza variations are used by different river valley cofradías? Evidence needed: Field video analysis of regional cofradías in Valparaíso and Coquimbo."
+    ]
+  },
+  "id": "atlas:baile-chino",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Baile chino",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "46316de8a68ce926",
+      "next_evidence": "Field video analysis of regional cofradías in Valparaíso and Coquimbo.",
+      "question": "What exact footwork counts and mudanza variations are used by different river valley cofradías?",
+      "source": "https://es.wikipedia.org/wiki/Baile_chino",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources list five distinct regional styles and mudanzas without detailing step-by-step count breakdown."
+    }
+  ],
+  "research_file": "research_results/baile-chino.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "baile-chino",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Baile_chino",
+    "https://www.wikidata.org/wiki/Q18582315",
+    "https://es.wikipedia.org/wiki/Baile_chino",
+    "https://ich.unesco.org/en/RL/00988"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

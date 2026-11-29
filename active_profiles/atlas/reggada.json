@@ -1,13 +1,93 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "spine",
+          "floor strikes",
+          "heavy impact"
+        ],
+        "counts": "Simple steady drum counts.",
+        "duration_minutes": "3",
+        "game_version": "A rhythm-matching game using foam sticks to follow a steady drum beat with upper body shoulder rolls."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "balance",
+          "knees",
+          "spine",
+          "jumps",
+          "floor strikes"
+        ],
+        "counts": "Aligned with steady drum beats.",
+        "seated_version": "Seated shoulder rolling and gentle foot tapping to drum rhythms, omitting floor strikes.",
+        "standing_version": "Supported standing shoulder rolls with reduced range of motion, avoiding deep knee bends or floor contact.",
+        "tempo_and_range": "Reduced tempo and eliminated floor-level drops."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Moving shoulders and handling a rifle or stick",
+      "difficulty": "intermediate",
+      "footwork": "Foot strikes in the rhythm of music, striking the groin against the floor",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "Striking the groin against the floor",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Rolling the shoulders continuously to the rhythm of the drum",
+          "name": "Shoulder roll"
+        },
+        {
+          "description": "Striking the groin against the floor in time with the percussion",
+          "name": "Groin floor strike"
+        }
+      ],
+      "tempo_feel": "Begins slow and regular, shifting into abrupt rhythm breaks",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Bendir",
+        "Ghaita",
+        "Zammar",
+        "synthesizers"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "celebratory",
+        "martial",
+        "emotional"
+      ],
+      "musical_form": "Songs telling stories about love, sadness, and happiness",
+      "reference_recordings": [],
+      "rhythm_pattern": "Slow and regular opening (dakhla) followed by distinct rhythm breaks (rayshiya)",
+      "sound_description": "Acoustic percussion driven by bendir frame drums, paired with the piercing melodies of double-horned zammar flutes and ghaita reeds, supplemented since the late 1980s by electronic synthesizers.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Shoulder rolling to the drum rhythm",
+        "Rifle or wooden stick handling",
+        "Rhythmic foot strikes against the floor",
+        "Groin strike against the floor"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "Led by local masters (jeques); requires endurance for continuous shoulder movement and floor strikes.",
+      "rhythm": "Starts slow and regular (dakhla), transitioning into rhythm breaks (rayshiya and sbaysiya)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "8c6d55946e9632522c5e4feb176735c422fe2c06a588c84305e001e1661fb582",
+  "fingerprint": "9270c9ce0ecdb6d8f5ece6e9cff8add12668bf96f867b06dd49521906a3c43c8",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +95,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture, formation_and_space, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the precise regional variations in footwork between the Rif and Beni Znassen communities? Evidence needed: Ethnographic field notes from northeastern Morocco."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +114,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How are the shoulder roll and prop handling coordinated visually across a group formation? Evidence needed: Multi-angle performance recordings of regional master troupes."
     ]
   },
   "id": "atlas:reggada",
@@ -45,8 +126,27 @@
   ],
   "music_options": [],
   "name": "Reggada",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "75b2bb48a88eea5f",
+      "next_evidence": "Ethnographic field notes from northeastern Morocco.",
+      "question": "What are the precise regional variations in footwork between the Rif and Beni Znassen communities?",
+      "source": "https://en.wikipedia.org/wiki/Reggada",
+      "status": "candidate_unreviewed",
+      "why_needed": "To capture community-specific technical nuances accurately."
+    },
+    {
+      "domain": "video",
+      "id": "a1c3062346e58080",
+      "next_evidence": "Multi-angle performance recordings of regional master troupes.",
+      "question": "How are the shoulder roll and prop handling coordinated visually across a group formation?",
+      "source": "https://fr.wikipedia.org/wiki/Reggada",
+      "status": "candidate_unreviewed",
+      "why_needed": "To build reliable interactive spatial learning units."
+    }
+  ],
+  "research_file": "research_results/reggada.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +158,9 @@
   "slug": "reggada",
   "sources": [
     "https://en.wikipedia.org/wiki/Reggada",
-    "Source: Reggada on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Reggada"
+    "https://www.wikidata.org/wiki/Q23019151",
+    "https://es.wikipedia.org/wiki/Reggada",
+    "https://fr.wikipedia.org/wiki/Reggada"
   ],
   "state": "researching",
   "video_evidence": []

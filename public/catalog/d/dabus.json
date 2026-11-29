@@ -37,6 +37,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Dabus_(dance)",
   "wikidata_qid": "Q7447128",
   "unesco": false,
+  "hero_video_youtube_id": "ZBqQg0p6Fis",
+  "video_stack": [
+   {
+    "youtube_id": "ZBqQg0p6Fis",
+    "role": "hero",
+    "title": "Artis Tari KSP - Dabus (Dance Music Video)",
+    "channel": "KSP Production",
+    "hd": true
+   },
+   {
+    "youtube_id": "vYNz4k1RQu0",
+    "role": "rendition",
+    "title": "Lagu Tradisional - Tarian Dabus (Tarian Warisan Negeri Perak)",
+    "channel": "salampixel",
+    "hd": true
+   },
+   {
+    "youtube_id": "x36FVWf55qM",
+    "role": "rendition",
+    "title": "The Malaysia Book Of Records \"DABUS DANCE\"",
+    "channel": "Ahmad Hafiz",
+    "hd": true
+   },
+   {
+    "youtube_id": "XnN_AQ3TMxM",
+    "role": "rendition",
+    "title": "JUARA - Pertandingan Tarian Dabus Kreasi Baharu 2024 - Nyala Dance Theatre",
+    "channel": "Nyala Dance Theatre",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -51,7 +82,13 @@
   "needs_eyes_on": true,
   "sacred_note": "Performances involve religious songs of praise, invocations of spiritual power, and are traditionally governed by a Khalifah.",
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-11-29T19:38:13Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -156,16 +193,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 3,
+  "have": 4,
   "of": 6,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "picture",
@@ -178,11 +211,11 @@
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/dabus.json"
  },
- "fingerprint": "45d017a47c08c199",
- "updated": "2026-11-28"
+ "fingerprint": "79fe3e2a41a98cfa",
+ "updated": "2026-11-29"
 }

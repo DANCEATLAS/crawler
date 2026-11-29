@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "itik-itik",
  "name": "Itik-Itik",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PH"
@@ -11,7 +11,10 @@
   "slug": "itik-itik",
   "name": "Itik-Itik",
   "country": "Philippines",
+  "country_code": "PH",
+  "flag_emoji": "🇵🇭",
   "region": "Southeast Asia",
+  "family": "folk-circle",
   "era": "Traditional (Surigao)",
   "tagline": "The Philippine duck-mimicking folk dance.",
   "profile": "Itik-itik is a mimetic Philippine folk dance based on the movements of the itik (duck), originating in Cantilan, Surigao del Sur and documented by National Artist Francisca Reyes-Aquino. Folklore traces it to a dancer named Kanang who, performing the Sibay at a baptism, improvised short choppy steps imitating ducks splashing water; spectators imitated her and it spread. Derived from the Sibay bird dance; performed to rondalla music, men in barong tagalog, women in baro’t saya.",
@@ -29,7 +32,8 @@
    "pangalay"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Itik-itik"
+   "https://en.wikipedia.org/wiki/Itik-itik",
+   "https://www.wikidata.org/wiki/Q6094710"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Itik-itik",
   "wikidata_qid": "Q6094710",
@@ -40,6 +44,13 @@
   },
   "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 8.7,
+  "last_researched_at": "2026-11-29T19:30:23Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Itik-itik stands as a prominent mimetic folk dance in the Philippines, rooted deeply in the observational traditions of rural communities. The dance is explicitly based on the movements of ducks, capturing their waddling and splashing behaviors through physical performance. According to historical accounts, the tradition originated in the coastal municipality of Cantilan in Surigao del Sur. Its formal preservation is credited to National Artist for Dance Francisca Reyes-Aquino, who documented the work for posterity.\n\nThe genesis of Itik-itik is preserved in local folklore surrounding a barrio baptismal party in Cantilan. During the celebration, an expert young danseuse named Kanang became deeply carried away by the music of the tune Dejado. In a moment of spontaneous physical expression, she began to improvise short, choppy steps that mirrored ducks and the way they splash water upon their backs. Spectators and fellow guests immediately latched onto the playful imitation, and the impromptu movement vocabulary quickly transitioned into a popular regional phenomenon utilized in both stage performances and social gatherings.\n\nMusically and lyrically, the dance is anchored by traditional compositions and native language. Fellow Cantilan native Antonino Arreza, noted as a grandfather of political figure Prospero Pichay, Jr., is believed to have composed the accompanying lyrics. These verses are preserved in the original Cantilangnon dialect, featuring lines such as 'Itik-itik di-in kaw gikan' and 'Itik-itik naglangoy-langoy', capturing questions about the duck's origin, travels, and weariness ('Luja na an ak' kalawasan'). \n\nItik-itik shares its cultural ecosystem with several other traditional performance forms native to Cantilan and the wider Surigao provinces. Among these related local expressions are Sumyajaw, known as the 'Monkey dance', Manujo-Panujo, identified as a Manobo courtship dance, and Sirong, a traditional war dance. Furthermore, Itik-itik directly descends from an older parent dance known as Sibay, illustrating a clear lineage of avian-inspired folk traditions in the region.\n\nWhile detailed technical breakdowns of footwork counts and costume specifications are not elaborated in the primary sources, the cultural footprint of Itik-itik remains distinct. It bridges spontaneous rural folklore with structured national documentation, reflecting the fauna of the Philippine landscape through human movement. The transition from a single baptismal improvisation into a codified national folk dance underscores the vitality of regional performance art in Southeast Asia.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -67,6 +78,317 @@
    "pangalay"
   ]
  },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Itik-itik originated in Cantilan, Surigao del Sur, evolving from an earlier dance called Sibay. Folklore attributes its creation to a young danseuse named Kanang, who improvised duck-mimicking steps during a baptismal party. The dance was later documented by National Artist for Dance Francisca Reyes-Aquino and gained widespread popularity for stage and social settings.",
+   "how_it_is_danced": "not described in sources",
+   "music_and_instruments": "The dance is performed to the tune Dejado. Lyrics in the Cantilangnon dialect were composed by Antonino Arreza, a native of Cantilan.",
+   "costume_and_setting": "not described in sources",
+   "occasions_and_meaning": "Originally sparked during a baptismal party, the dance became popular across the province for stage performances and social dancing, interpreting the movements and habits of ducks.",
+   "notable_figures": "Francisca Reyes-Aquino (National Artist for Dance who documented the dance), Kanang (young danseuse and creator of the original improvisation), Antonino Arreza (lyricist in the Cantilangnon dialect), and Prospero Pichay, Jr. (descendant of Antonino Arreza).",
+   "regional_variants": "Originates from Cantilan, Surigao del Sur. Other notable dances from the same area include Sumyajaw (Monkey dance), Manujo-Panujo (Manobo courtship dance), and Sirong (war dance).",
+   "lineage": "Derived from an earlier dance called Sibay."
+  },
+  "teaching": {
+   "basic_steps": [],
+   "rhythm": "not described in sources",
+   "formation": "not described in sources",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "Itik-itik is a mimetic folk dance in the Philippines based on the movement of ducks.",
+    "source": "https://en.wikipedia.org/wiki/Itik-itik"
+   },
+   {
+    "text": "It originated in Cantilan, Surigao del Sur and was later documented by National Artist for Dance Francisca Reyes-Aquino.",
+    "source": "https://en.wikipedia.org/wiki/Itik-itik"
+   },
+   {
+    "text": "Originating from a dance called Sibay and performed to the tune Dejado, folklore says in a barrio of Cantilan during a baptismal party, an expert young danseuse named Kanang was so carried away by the music.",
+    "source": "https://en.wikipedia.org/wiki/Itik-itik"
+   },
+   {
+    "text": "She then began to improvise short, choppy steps similar to ducks and how they splash water on their backs.",
+    "source": "https://en.wikipedia.org/wiki/Itik-itik"
+   },
+   {
+    "text": "The dance immediately became popular in the province for stage performances and social dancing.",
+    "source": "https://en.wikipedia.org/wiki/Itik-itik"
+   },
+   {
+    "text": "Fellow Cantilan native Antonino Arreza is believed to have later composed the lyrics to accompany the Itik-Itik.",
+    "source": "https://en.wikipedia.org/wiki/Itik-itik"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Detailed technical choreography and footwork counts",
+   "Costume specifications",
+   "Musical instrumentation specifics beyond tune name"
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "playful",
+    "mimetic",
+    "lively"
+   ],
+   "reference_recordings": [],
+   "sound_description": "Performed to the tune Dejado, accompanied by lyrics sung in the Cantilangnon dialect."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "not described in sources",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "Duck splashing steps",
+     "description": "Short, choppy steps imitating ducks splashing water on their backs."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Duck Dance of Cantilan",
+   "logline": "Discover how a baptismal party improvisation became a beloved Philippine folk dance.",
+   "beats": [
+    "A festive baptismal celebration in Cantilan, Surigao del Sur.",
+    "A young danseuse named Kanang hears the tune Dejado and improvises choppy steps.",
+    "Spectators mimic the waddling and splashing motions of ducks.",
+    "National Artist Francisca Reyes-Aquino documents the physical tradition.",
+    "Antonino Arreza composes the traditional Cantilangnon lyrics."
+   ],
+   "lesson_ladder": [],
+   "visual_motifs": [
+    "water splashing gestures",
+    "choppy rhythmic footwork"
+   ],
+   "instructor_persona": "A Philippine folk dance researcher",
+   "music_cue": "The tune Dejado"
+  },
+  "connections": [
+   {
+    "name": "Sibay",
+    "relation": "parent",
+    "note": "Itik-itik originated from an earlier dance called Sibay."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-11-29T19:30:23Z",
+  "qc_score": 8.7
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "sound": "performance",
+   "lesson_plan": "lesson",
+   "study_video": "lesson"
+  }
+ },
+ "lessons": [
+  {
+   "youtube_id": "_ktwObAzhdc",
+   "url": "https://www.youtube.com/watch?v=_ktwObAzhdc",
+   "title": "Itik-itik dance tutorial (stylized)",
+   "channel": "Yaneza Jane Gustilo",
+   "analysed_on": "2026-11-29",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:03",
+     "seconds": 3,
+     "segment": "intro",
+     "note": "Teacher introduces herself and the stylized Itik-Itik dance tutorial"
+    },
+    {
+     "t": "0:20",
+     "seconds": 20,
+     "segment": "breakdown",
+     "note": "Teaching Figure 1 steps and arm movements"
+    },
+    {
+     "t": "1:35",
+     "seconds": 95,
+     "segment": "breakdown",
+     "note": "Teaching Figure 2 arm movements and directions"
+    },
+    {
+     "t": "2:31",
+     "seconds": 151,
+     "segment": "breakdown",
+     "note": "Teaching Figure 3 hand placement and footwork"
+    },
+    {
+     "t": "3:56",
+     "seconds": 236,
+     "segment": "breakdown",
+     "note": "Teaching Figure 4 lateral arm movements and walking turns"
+    },
+    {
+     "t": "5:26",
+     "seconds": 326,
+     "segment": "breakdown",
+     "note": "Teaching Figure 5 cross-over steps with finger circles"
+    },
+    {
+     "t": "6:58",
+     "seconds": 418,
+     "segment": "breakdown",
+     "note": "Teaching Figure 6 clockwise and counterclockwise turns"
+    },
+    {
+     "t": "7:37",
+     "seconds": 457,
+     "segment": "breakdown",
+     "note": "Teaching Figure 7 right and left foot scooping steps"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Figure 1",
+     "counts": "1-2-3",
+     "description": "Step starting with left foot while coordinating alternating arm positions"
+    },
+    {
+     "name": "Figure 2",
+     "counts": "1-2-3",
+     "description": "Repeating Figure 1 footwork with arms in front of chest at shoulder level flapping"
+    },
+    {
+     "name": "Figure 3",
+     "counts": "1-2-3",
+     "description": "Step 1 with hands on waist combined with Figure 1 arm movements"
+    },
+    {
+     "name": "Figure 4",
+     "counts": "1-2-3",
+     "description": "Arms in lateral movements while performing walks"
+    },
+    {
+     "name": "Figure 5",
+     "counts": "1-2-3",
+     "description": "Cross-over step with circular finger movements"
+    },
+    {
+     "name": "Figure 6",
+     "counts": "1-2-3",
+     "description": "Figure 2 movements while turning clockwise and counterclockwise"
+    },
+    {
+     "name": "Figure 7",
+     "counts": "1-2-3",
+     "description": "Scooping arm movement while stepping and hopping"
+    }
+   ],
+   "cues": [
+    "1-2-3",
+    "left foot",
+    "right hand at the bottom",
+    "left arm at the top"
+   ],
+   "images": [
+    "like you were flapping your wings"
+   ],
+   "teacher_style": "The instructor provides a structured, figure-by-figure tutorial in an outdoor setting, breaking down each section with verbal counts and demonstrations. She explains foot placement and arm positioning clearly before executing the full sequence.",
+   "distinctive_method": "Breaking down the folk dance strictly by numbered figures with explicit counts of 8 measures per direction before combining arms and feet.",
+   "what_works": [
+    "Step-by-step breakdown by figure numbers",
+    "Clear verbal explanation of arm and foot coordination"
+   ],
+   "what_hinders": [
+    "Static front angle view throughout makes footwork detail harder to see"
+   ],
+   "evidence": [
+    {
+     "start_s": 3,
+     "end_s": 25,
+     "topic": "teaching",
+     "observation": "Teacher stands stationary facing the camera, speaking to introduce the lesson and transition into Figure 1.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact foot placement details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 25,
+     "end_s": 43,
+     "topic": "movement",
+     "observation": "Teacher demonstrates foot stepping while raising one arm overhead and placing the other low.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "weight distribution between feet",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 105,
+     "end_s": 130,
+     "topic": "movement",
+     "observation": "Teacher continuously executes the full 8-measure sequence for Figure 1.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "foot pressure and friction on the ground",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "FJIvlTR2HDI",
@@ -118,6 +440,15 @@
    }
   }
  ],
- "fingerprint": "bea66dde445e16ed",
- "updated": "2026-11-28"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 12,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/itik-itik.json"
+ },
+ "fingerprint": "9fb32b7da05ade06",
+ "updated": "2026-11-29"
 }

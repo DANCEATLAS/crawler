@@ -1,0 +1,135 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "ring dance",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "langspil",
+        "fiðla"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "narrative",
+        "descriptive",
+        "dialogic",
+        "secular",
+        "religious"
+      ],
+      "musical_form": "poems with a refrain that rhymes with the following line",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Vocal poetry performances in the kveða style accompanied by bowed zithers such as the langspil and fiðla.",
+      "tempo_bpm": "",
+      "vocal_style": "kveðskapur / kvæðaskapur (poetry performance practice)"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "ring dance",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "c5f4c4437e69aa0e2974eddf139f0ac94f772187f293d87e6c749de55a4e963e",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific step patterns and physical formations were recorded by 20th-century folklorists during the revival of Vikivaki? Evidence needed: Archival field notes and dance manuals from Icelandic cultural collections."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:vikivaki",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Vikivaki",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "db5bf8da22633a7e",
+      "next_evidence": "Archival field notes and dance manuals from Icelandic cultural collections.",
+      "question": "What specific step patterns and physical formations were recorded by 20th-century folklorists during the revival of Vikivaki?",
+      "source": "https://en.wikipedia.org/wiki/Icelandic_folk_music",
+      "status": "candidate_unreviewed",
+      "why_needed": "To enable accurate movement instruction and physical reconstruction."
+    }
+  ],
+  "research_file": "research_results/vikivaki.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "vikivaki",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Icelandic_folk_music",
+    "https://www.wikidata.org/wiki/Q14917713"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

@@ -1,0 +1,839 @@
+{
+ "slug": "merengue-dance",
+ "name": "Merengue (dance)",
+ "pack_version": "e2",
+ "built_at": "2026-11-29T20:12:41Z",
+ "researched_at": "2026-11-29T18:46:59Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An inviting, precise dance teacher emphasizing rhythmic accessibility, clear upper-body control, and joyful connection.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Merengue (dance)"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Merengue (dance)",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Danced Walk of the Dominican Republic",
+     "This is Merengue (dance). 19th to 20th century."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Merengue (dance) · Dominican Republic · 19th to 20th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Merengue originated as a rural dance in the Dominican Republic before evolving into a ballroom style and becoming central to national identity.",
+     "According to popular legend, the movement grew out of enslaved workers in sugar beet fields who were chained at the ankles and dragged one leg as they walked.",
+     "Ramiro Burr explains that merengue actually stems from acoustic groups."
+    ],
+    "on_screen": [
+     "Map: Dominican Republic · Caribbean",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Merengue serves as the national dance of the Dominican Republic and plays a core role in national identity.",
+     "Originally providing a platform for rural social commentary, the genre was elevated to an official national cultural symbol under state patronage in the mid-20th century.",
+     "Merengue típico maintains cultural memory by continuing to highlight traditional 19th-century repertoire and direct audience connection.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Image Dance, Salsa Merengue (https://archive.org/details/411Show-ImageDanceSalsaMerengue473)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Merengue is structured as an accessible danced walk where partners maintain a closed position.",
+     "The leader holds the follower's waist with their right hand while holding the follower's right hand with their left hand at the follower's eye level.",
+     "Dancers keep their knees slightly bent left and right, causing the hips of both leader and follower to move in the same direction throughout the song.",
+     "Watch for Danced walk, Pretzel turns."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Closed partner hold moving sideways or in small circles, expanding to open position for turns"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Merengue music draws influences from European and Afro-Cuban styles.",
+     "Musically, a complete merengue piece consists of three distinct sections: the opening paseo, the central merengue proper, and the closing jaleo, which includes improvisation.",
+     "Listen for the guitar, accordion, drums, charrasca.",
+     "Merengue music blends European and Afro-Cuban influences. Built around acoustic guitars or accordions alongside metal charrasca scrapers and drums, the music progresses from an opening paseo through a central merengue section to a fast, improvised jaleo."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Three-part structure: paseo, merengue proper, and improvised jaleo"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Historically performed by acoustic groups in rural settings, merengue expanded into formal ballrooms and contemporary night clubs.",
+     "Danced both in intimate community contexts in the Northern Cibao region and on polished dance floors worldwide, the setting dictates the style, ranging from personal acoustic performance spaces to modern nightlife venues."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Former Dominican dictator Rafael Trujillo and his brother Jose Arismendy Trujillo were central to elevating merengue to a national symbol, investing heavily in music bands and radio production.",
+     "In modern popular music and dance spaces, artists like Elvis Crespo and Olga Tañón personify contemporary merengue.",
+     "Merengue típico (also called merengue cibaeño) originated in the rural Northern Cibao region around Santiago, focusing on accordion-driven traditional compositions.",
+     "Merengue evolved from rural Dominican acoustic traditions and 19th-century antillean musical roots into a structured national dance form, incorporating European and Afro-Cuban musical influences alongside rural step patterns."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Merengue (dance) is variant of Méringue: Haitian counterpart sharing regional Caribbean roots.",
+     "Merengue (dance) is variant of Cuarteto: Argentine musical and dance style related in catalog classification."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Closed hold position with leader's right hand on follower's waist and joined lead hands at eye level",
+     "Slight knee bend to the left and right driving parallel hip movements",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a rural weight-shifting step grew from countryside accordions into the official national dance of the Dominican Republic.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic danced walk and partner hold posture",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic danced walk and partner hold posture.",
+      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Your instructor: An inviting, precise dance teacher emphasizing rhythmic accessibility, clear upper-body control, and joyful connection."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upper body kept steady and majestic while knees bend slightly left and right",
+      "Leader holds follower's waist with right hand; left hand holds follower's right hand at follower's eye level, occasionally twisting into intricate pretzels during open turns",
+      "Hips move left and right in unison in the same direction, driven by knee bends while upper torso remains still"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Three-part structure: paseo, merengue proper, and improvised jaleo.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Closed hold position with leader's right hand on follower's waist and joined lead hands at eye level",
+      "Step 2: Slight knee bend to the left and right driving parallel hip movements",
+      "Footwork from the sources: Danced walk placing weight mostly on one foot at a time in small steps walking sideways or circling",
+      "Drill: Practice continuous weight shifts on the spot with slight knee bends"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Danced walk stepping weight continuously onto one foot per beat",
+      "Step 4: Sideways walking or small circular paths around partner",
+      "Drill: Establish closed partner hold with left hands held at eye level"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Walk sideways in small synchronized steps"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Exaggerating upper body motion; movement should be isolated to knees and hips while torso stays majestic"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the alternating weight shift by lifting alternating heels while seated, keeping upper torso still. · For children: Mirror walk game: follow a partner while maintaining steady eye-level handholds and matching side-steps."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the alternating weight shift by lifting alternating heels while seated, keeping upper torso still.",
+      "For children: Mirror walk game: follow a partner while maintaining steady eye-level handholds and matching side-steps."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic danced walk and partner hold posture.",
+      "Merengue serves as the national dance of the Dominican Republic and plays a core role in national identity.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Integrate circular movement and turn transitions",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Integrate circular movement and turn transitions.",
+      "Level: Intermediate. Difficulty of the dance overall: beginner.",
+      "Your instructor: An inviting, precise dance teacher emphasizing rhythmic accessibility, clear upper-body control, and joyful connection."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upper body kept steady and majestic while knees bend slightly left and right",
+      "Leader holds follower's waist with right hand; left hand holds follower's right hand at follower's eye level, occasionally twisting into intricate pretzels during open turns",
+      "Hips move left and right in unison in the same direction, driven by knee bends while upper torso remains still"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Three-part structure: paseo, merengue proper, and improvised jaleo.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Four-beat slow open position turns while twisting handholds",
+      "Drill: Circle partner in small steps while maintaining unified hip direction"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Danced walk: Continuous weight shifting from foot to foot with slight knee bends causing parallel hip movement",
+      "Pretzel turns: Slow four-beat turns in open position that twist handholds into intricate shapes without releasing hands",
+      "Drill: Transition smoothly from closed position to open handhold"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Perform a four-count turn while keeping the upper body steady"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Exaggerating upper body motion; movement should be isolated to knees and hips while torso stays majestic"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the alternating weight shift by lifting alternating heels while seated, keeping upper torso still. · For children: Mirror walk game: follow a partner while maintaining steady eye-level handholds and matching side-steps."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the alternating weight shift by lifting alternating heels while seated, keeping upper torso still.",
+      "For children: Mirror walk game: follow a partner while maintaining steady eye-level handholds and matching side-steps."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Closed partner hold moving sideways or in small circles, expanding to open position for turns"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Integrate circular movement and turn transitions.",
+      "Former Dominican dictator Rafael Trujillo and his brother Jose Arismendy Trujillo were central to elevating merengue to a national symbol, investing heavily in music bands and radio production.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute complex pretzel handhold turns during the jaleo section",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute complex pretzel handhold turns during the jaleo section.",
+      "Level: Advanced. Difficulty of the dance overall: beginner.",
+      "Your instructor: An inviting, precise dance teacher emphasizing rhythmic accessibility, clear upper-body control, and joyful connection."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upper body kept steady and majestic while knees bend slightly left and right",
+      "Leader holds follower's waist with right hand; left hand holds follower's right hand at follower's eye level, occasionally twisting into intricate pretzels during open turns",
+      "Hips move left and right in unison in the same direction, driven by knee bends while upper torso remains still"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Three-part structure: paseo, merengue proper, and improvised jaleo.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Sideways walking or small circular paths around partner",
+      "Step 2: Four-beat slow open position turns while twisting handholds",
+      "Drill: Practice intricate hand twisting turns without releasing hands"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Danced walk: Continuous weight shifting from foot to foot with slight knee bends causing parallel hip movement",
+      "Pretzel turns: Slow four-beat turns in open position that twist handholds into intricate shapes without releasing hands",
+      "Drill: Improvise footwork over the fast jaleo rhythm"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Refine steady torso posture against rapid knee and hip movement"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Exaggerating upper body motion; movement should be isolated to knees and hips while torso stays majestic"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the alternating weight shift by lifting alternating heels while seated, keeping upper torso still. · For children: Mirror walk game: follow a partner while maintaining steady eye-level handholds and matching side-steps."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the alternating weight shift by lifting alternating heels while seated, keeping upper torso still.",
+      "For children: Mirror walk game: follow a partner while maintaining steady eye-level handholds and matching side-steps."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Closed partner hold moving sideways or in small circles, expanding to open position for turns"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute complex pretzel handhold turns during the jaleo section.",
+      "Merengue evolved from rural Dominican acoustic traditions and 19th-century antillean musical roots into a structured national dance form, incorporating European and Afro-Cuban musical influences alongside rural step patterns.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Three-part structure: paseo, merengue proper, and improvised jaleo",
+  "instruments": [
+   "guitar",
+   "accordion",
+   "drums",
+   "charrasca"
+  ],
+  "vocal_style": null,
+  "musical_form": "Three distinct sections: paseo, merengue proper, and closing jaleo with improvisation",
+  "mood": [
+   "frenetic",
+   "lively",
+   "traditional",
+   "national"
+  ],
+  "sound_description": "Merengue music blends European and Afro-Cuban influences. Built around acoustic guitars or accordions alongside metal charrasca scrapers and drums, the music progresses from an opening paseo through a central merengue section to a fast, improvised jaleo.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Merengue (dance) (Dominican Republic). Rhythm pattern: Three-part structure: paseo, merengue proper, and improvised jaleo. Instruments: guitar, accordion, drums, charrasca. Form: Three distinct sections: paseo, merengue proper, and closing jaleo with improvisation. Mood: frenetic, lively, traditional, national. It should sound like this: Merengue music blends European and Afro-Cuban influences. Built around acoustic guitars or accordions alongside metal charrasca scrapers and drums, the music progresses from an opening paseo through a central merengue section to a fast, improvised jaleo. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Historically performed by acoustic groups in rural settings, merengue expanded into formal ballrooms and contemporary night clubs. Danced both in intimate community contexts in the Northern Cibao region and on polished dance floors worldwide, the setting dictates the style, ranging from personal acoustic performance spaces to modern nightlife venues.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AMerengue_dancing.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Merengue_dancing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Merengue_dancing.jpg/1280px-Merengue_dancing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Garry Knight / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMerengue_dancing.jpg",
+    "description": "A couple dance to the band Merengada at London's South Bank."
+   }
+  ],
+  "footage": [
+   {
+    "title": "Image Dance, Salsa Merengue",
+    "url": "https://archive.org/details/411Show-ImageDanceSalsaMerengue473",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Close-up of knees bending to drive parallel hip movement",
+   "Eye-level handhold position in closed hold",
+   "Intricate twisting handholds during open turns",
+   "Traditional accordion and charrasca instruments being played"
+  ],
+  "costume_notes": "Historically performed by acoustic groups in rural settings, merengue expanded into formal ballrooms and contemporary night clubs. Danced both in intimate community contexts in the Northern Cibao region and on polished dance floors worldwide, the setting dictates the style, ranging from personal acoustic performance spaces to modern nightlife venues.",
+  "setting_notes": "Merengue serves as the national dance of the Dominican Republic and plays a core role in national identity. Originally providing a platform for rural social commentary, the genre was elevated to an official national cultural symbol under state patronage in the mid-20th century. Merengue típico maintains cultural memory by continuing to highlight traditional 19th-century repertoire and direct audience connection.",
+  "map": {
+   "country": "Dominican Republic",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "138 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 138,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "5-6-7-8",
+   "1 2 3 4",
+   "1-2-3",
+   "step together step",
+   "up knee",
+   "hop back",
+   "1 2 3 4 5 6",
+   "opa",
+   "putar",
+   "mundur",
+   "step to the right"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "warmup",
+   "breakdown",
+   "full_demo",
+   "slow_practice",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Merengue_(dance)",
+  "https://www.wikidata.org/wiki/Q4413211",
+  "https://es.wikipedia.org/wiki/Merengue_(baile)"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "0a223a68b7e1f4d23637701dae64d0c12ba5706883ede1bd6e151b7b77653c72",
+ "hero_checked": null
+}

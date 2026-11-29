@@ -1,47 +1,67 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
     "movement_profile": {
-      "arms_and_hands": "Not described in sources.",
+      "arms_and_hands": "not described in sources",
       "difficulty": "beginner",
-      "footwork": "Not described in sources.",
-      "formation_and_space": "Large groups of tribal warriors.",
-      "hips_and_torso": "Not described in sources.",
-      "levels_and_jumps": "Not described in sources.",
-      "partnering": "Not described in sources.",
-      "posture": "Not described in sources.",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
       "signature_moves": [],
-      "tempo_feel": "Not described in sources.",
-      "what_to_avoid": "Not described in sources."
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
     },
     "music_profile": {
       "instruments": [
         "drums"
       ],
-      "meter": "Not described in sources.",
+      "meter": "not described in sources",
       "mood_keywords": [
-        "celebratory",
-        "rhythmic"
+        "rhythmic",
+        "communal"
       ],
-      "musical_form": "Not described in sources.",
+      "musical_form": "not described in sources",
       "reference_recordings": [],
-      "rhythm_pattern": "Not described in sources.",
-      "sound_description": "The music is characterized by the rhythmic sound of drums accompanying the dancers.",
-      "tempo_bpm": "Not described in sources.",
-      "vocal_style": "Not described in sources."
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "The music is driven by the sound of drums accompanying the movement of thousands of participants.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
     },
     "teaching": {
       "basic_steps": [
-        "Technique not described in sources."
+        "not described in sources"
       ],
-      "formation": "Large groups of warriors.",
-      "level_notes": "Not described in sources.",
-      "rhythm": "Not described in sources."
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "ef45f404031f0a4176ba1124458caa3e7fed58d72de902cf56895b750608b3e0",
+  "fingerprint": "5cad709c5a12e979dc11512b39dae9c9d1d41796db987e3d03e9cc973a78a4b8",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -49,9 +69,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture, what_to_avoid",
+      "movement: footwork, posture, formation_and_space, what_to_avoid",
       "music_structure: meter, rhythm_pattern",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic patterns used in Melpa drumming? Evidence needed: Ethnomusicological field recordings from the Western Highlands."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -78,7 +99,17 @@
   ],
   "music_options": [],
   "name": "Melpa sing-sing",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "d7bee1a07b231da2",
+      "next_evidence": "Ethnomusicological field recordings from the Western Highlands.",
+      "question": "What are the specific rhythmic patterns used in Melpa drumming?",
+      "source": "https://fr.wikipedia.org/wiki/Mount_Hagen",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate musical instruction."
+    }
+  ],
   "research_file": "research_results/melpa-sing-sing.json",
   "runtime_active": false,
   "scope": {
@@ -90,7 +121,6 @@
   },
   "slug": "melpa-sing-sing",
   "sources": [
-    "https://en.wikipedia.org/wiki/Mount_Hagen",
     "https://www.wikidata.org/wiki/Q1017362",
     "https://fr.wikipedia.org/wiki/Mount_Hagen",
     "https://de.wikipedia.org/wiki/Mount_Hagen",

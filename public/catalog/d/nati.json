@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "nati",
  "name": "Nati",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -33,6 +33,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Nati_(dance)",
   "wikidata_qid": "Q6414041",
   "unesco": false,
+  "hero_video_youtube_id": "1g7WDhXstv4",
+  "video_stack": [
+   {
+    "youtube_id": "1g7WDhXstv4",
+    "role": "hero",
+    "title": "Most Viewed Shimla Nati",
+    "channel": "Swati Studio Ramsila Neetin Patial",
+    "hd": true
+   },
+   {
+    "youtube_id": "JXzEp8RB3_o",
+    "role": "rendition",
+    "title": "Pahadi Natti❤️ | | himachal pradesh | | Dance| | Siddhi Goel",
+    "channel": "Siddhi Goel",
+    "hd": true
+   },
+   {
+    "youtube_id": "deb2u_9fp4w",
+    "role": "rendition",
+    "title": "Dunge Naluye Himachali Dance | New Himachali Song 2021 | Pahari Nati Song | Music Dance Records",
+    "channel": "Music Dance Records",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -82,7 +106,13 @@
   "needs_eyes_on": true,
   "sacred_note": "When performed on sacred occasions, Nati is associated with Hindu deities and traditionally concludes with a formal yagna ritual to pay homage to the gods.",
   "movie_ready": true,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-11-29T19:38:47Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -237,30 +267,56 @@
   "movie_ready": true,
   "schema": 5,
   "tradition_status": "living",
+  "footage": [
+   {
+    "title": "File:Shivratri Celebrations, Mandi.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Shivratri_Celebrations%2C_Mandi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Chetudon / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "Pahari Nati (folk dance) at the Shivratri celebrations, Mandi, Himachal Pradesh",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AShivratri_Celebrations%2C_Mandi.webm",
+    "source": "commons"
+   },
+   {
+    "title": "Nati Dance Himachal Pradesh",
+    "url": "https://archive.org/details/dni.ncaa.CCRT-266-BC",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Administrative Source Centre for Cultural Resources & Training, Delhi ( CCRT ) Identifier 266 Title Nati Dance Himachal Pradesh Alternative CCRT-266-BC Medium Betacam ExtentOriginal 00:19:45 Spatial Village Gumma Sandhasu, Himachal Pradesh Temporal Documentary Rights CCRT Descriptive Subject Folk Da",
+    "source": "archive"
+   },
+   {
+    "title": "Shail Tarang - Folk Dances of Kinnaur",
+    "url": "https://archive.org/details/pli.ccrt.Shail",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "From the National Geographic description of the dance: Kinnauri Nati is a folk dance which originated in Himachal Pradesh. This dance is closely related to nature. It is performed on the occasion of New Year. This dance adds a majestic look to the celebration. The men and women hold an ornate fan in",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-11-28T17:51:52Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "When performed on sacred occasions, Nati is associated with Hindu deities and traditionally concludes with a formal yagna ritual to pay homage to the gods.",
  "episodes": {
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/nati.json"
  },
- "fingerprint": "d06fed7fa2e17654",
- "updated": "2026-11-28"
+ "fingerprint": "ce28f2de6fed0632",
+ "updated": "2026-11-29"
 }

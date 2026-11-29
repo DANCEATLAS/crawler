@@ -1,8 +1,8 @@
 # Kaşık Havası — episode pack
 
-*Status: draft · built 2026-11-28 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-11-29 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); the how-it-is-danced section; the costume & setting section; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); the how-it-is-danced section; the costume & setting section; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced folk musician and dance instructor with deep knowledge of Mediterranean wooden spoon techniques and rhythmic phrasing.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Rhythms of Carved Wood
 NARRATION: This is Kaşık Havası.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (l0cVYFU4lxM)
 ON SCREEN: Title card: Kaşık Havası · Turkey · not described in sources
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Wooden spoon clicking.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (l0cVYFU4lxM)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Varying spatial structures and arrangements across the Mediterranean region
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -303,7 +303,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'l0cVYFU4lxM', 'checked_by_vision_model': True, 'title': 'kaşık havası 🥄#dance #emirdağ #ankaraoyunhavaları #düğün #oyun #keşfet #keşfet #oyunhavası #tiktok'}
 Images: 0 licensed
 Footage: File:Konya Köklüce Köyü Kaşık Oyunları.webm — https://upload.wikimedia.org/wikipedia/commons/7/7a/Konya_K%C3%B6kl%C3%BCce_K%C3%B6y%C3%BC_Ka%C5%9F%C4%B1k_Oyunlar%C4%B1.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Hand close-ups balancing polished wooden spoons, Curving bells of clarinets and pegged necks of the bağlama, Communal dance circle against Mediterranean architectural backdrops
@@ -313,9 +313,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 132 tutorial(s) of the folk-circle family studied · videos studied: 132
+Source: 138 tutorial(s) of the folk-circle family studied · videos studied: 138
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; step together step; up knee; hop back; 1 2 3 4 5 6; opa; 1-2-3; putar; mundur; step to the right
+Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right
 
 Sources (2): https://en.wikipedia.org/wiki/Ka%C5%9F%C4%B1k_Havas%C4%B1; https://www.wikidata.org/wiki/Q6381954

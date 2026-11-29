@@ -1,13 +1,92 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex arm holds"
+        ],
+        "counts": "Simplified 1-2-3-4 counts.",
+        "duration_minutes": "5",
+        "game_version": "Play as a follow-the-leader chain game."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "jumps",
+          "rapid turns"
+        ],
+        "counts": "Use simplified counts.",
+        "seated_version": "Perform the footwork while seated, focusing on the rhythmic leg movements.",
+        "standing_version": "Hold onto a stable support while practicing the footwork.",
+        "tempo_and_range": "Reduce tempo to accommodate balance."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Gavotte hold: right arm over neighbor's left arm, held firmly and still.",
+      "difficulty": "beginner",
+      "footwork": "Branle double to the left (Left-side, Right-close, Left-side, Right-pause) and Branle simple to the right (Right-side, Left-pause).",
+      "formation_and_space": "Chain moving to the left.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Hanter dro Klamm includes a jump into a squat.",
+      "partnering": "Not applicable (chain dance).",
+      "posture": "Side-by-side in a chain.",
+      "signature_moves": [
+        {
+          "description": "Three steps to the left followed by a weightless pause.",
+          "name": "Branle double"
+        },
+        {
+          "description": "One step to the right followed by a weightless pause.",
+          "name": "Branle simple"
+        }
+      ],
+      "tempo_feel": "Steady and grounded.",
+      "what_to_avoid": "Avoid arm swinging; keep arms static."
+    },
+    "music_profile": {
+      "instruments": [
+        "violin",
+        "accordion",
+        "melodeon",
+        "bagpipes",
+        "hurdy-gurdy"
+      ],
+      "meter": "4/4, 2/4, 3/4, or 3/8",
+      "mood_keywords": [
+        "energetic",
+        "steady",
+        "social"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "not described in sources",
+          "title": "Hanter dro - An dro"
+        }
+      ],
+      "rhythm_pattern": "Branle double followed by Branle simple",
+      "sound_description": "Traditional Breton folk music, often featuring acoustic instruments like the accordion or violin, played in a steady, rhythmic pulse suitable for chain dancing.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Branle double left: Left-side, Right-close, Left-side, Right-pause (weightless).",
+        "Branle simple right: Right-side, Left-pause (weightless)."
+      ],
+      "formation": "Chain, side-by-side.",
+      "level_notes": "Beginner-friendly due to the steady, repetitive footwork.",
+      "rhythm": "4/4, 2/4, 3/4, or 3/8 time."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "82546a4f6ff6643e23bb491e94adeba3087850c281c047818cd5ec0b4b1aa7cd",
+  "fingerprint": "893135bb0e787ee75a1c14d070f98a2a722070a36bf24a0a83de404ce4d4bada",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +94,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific BPM ranges used in modern fest-noz for Hanter Dro? Evidence needed: Musicological field recordings from Brittany."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +122,18 @@
   ],
   "music_options": [],
   "name": "Hanter Dro",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "dca4d7860caf368c",
+      "next_evidence": "Musicological field recordings from Brittany.",
+      "question": "What are the specific BPM ranges used in modern fest-noz for Hanter Dro?",
+      "source": "https://en.wikipedia.org/wiki/Balfolk",
+      "status": "candidate_unreviewed",
+      "why_needed": "To assist in musical recreation and teaching tempo."
+    }
+  ],
+  "research_file": "research_results/hanter-dro.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +144,10 @@
   },
   "slug": "hanter-dro",
   "sources": [
+    "https://en.wikipedia.org/wiki/Balfolk",
+    "https://www.wikidata.org/wiki/Q847080",
     "https://fr.wikipedia.org/wiki/Hanter-dro",
-    "https://en.wikipedia.org/wiki/Breton_dance"
+    "https://de.wikipedia.org/wiki/Hanter-dro"
   ],
   "state": "researching",
   "video_evidence": []

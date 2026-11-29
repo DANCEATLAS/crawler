@@ -1,13 +1,71 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "not described in sources",
+      "footwork": "not described in sources",
+      "formation_and_space": "Circle formation that can transition into a human pyramid.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Men and women dance together in a circle.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Movements performed to resemble the flight of an eagle.",
+          "name": "Eagle mimicry"
+        },
+        {
+          "description": "The final formation where dancers stand on each other to create a vertical structure.",
+          "name": "Human pyramid"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "",
+      "vocal_style": "folksinging"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Circle formation",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "430b76d851ace84817b0a827fc33d5bab06ccbb8dfe3751c11780eb22580c453",
+  "fingerprint": "72b7a3c9022503b0331511615aeeadc8190ea839e333d7fd448a420b48878001",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +73,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "movement: footwork, posture, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific footwork patterns used in the oro? Evidence needed: Ethnographic field notes or instructional manuals from Montenegrin dance ensembles."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +103,18 @@
   ],
   "music_options": [],
   "name": "Montenegrin Oro",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "7f852184f6dfaf2b",
+      "next_evidence": "Ethnographic field notes or instructional manuals from Montenegrin dance ensembles.",
+      "question": "What are the specific footwork patterns used in the oro?",
+      "source": "https://en.wikipedia.org/wiki/Montenegrin_Oro",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources provide no technical movement data for instruction."
+    }
+  ],
+  "research_file": "research_results/montenegrin-oro.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +125,8 @@
   },
   "slug": "montenegrin-oro",
   "sources": [
-    "https://en.wikipedia.org/wiki/Montenegrin_Oro"
+    "https://en.wikipedia.org/wiki/Montenegrin_Oro",
+    "https://www.wikidata.org/wiki/Q55627894"
   ],
   "state": "researching",
   "video_evidence": []

@@ -6,7 +6,7 @@
  "teacher": "Country Dance X",
  "teacher_key": "country-dance-x",
  "teacher_score": 65.8,
- "analysed_at": "2026-11-17T21:42:00Z",
+ "analysed_at": "2026-11-29T19:46:26Z",
  "url": "https://www.youtube.com/watch?v=hEzyT0LJ8F4",
  "comments_read": 60,
  "schema": 3,
@@ -17,8 +17,8 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher demonstrates the full dance sequence first, explains that complex moves are just variations of five basic elements, and then breaks down each core move step by step.",
-  "signature": "Demonstrating the entire set of basic patterns upfront to show how simple the dance actually is before breaking them down.",
+  "teacher_system": "The teacher demonstrates full dance moves, breaks down the foundational steps and patterns into simple components, and explains common mistakes and variations to help beginners understand the underlying structure.",
+  "signature": "Simplifying complex WCS patterns into just five fundamental elements that can be mixed and matched",
   "screen": {
    "views": [
     "front"
@@ -30,35 +30,45 @@
    {
     "tag": "demo_first",
     "t": "0:34",
-    "what": "Demonstrates the complete sequence of basic West Coast Swing moves to music."
+    "what": "Demonstrate the West Coast Swing dance routine to music with a partner."
+   },
+   {
+    "tag": "chunking",
+    "t": "1:21",
+    "what": "Introduce and list the basic core dance patterns, beginning with side passes and sugar pushes."
    },
    {
     "tag": "chunking",
     "t": "2:21",
-    "what": "Breaks down the first basic move, the side pass, explaining footwork and path."
+    "what": "Break down the side pass pattern, detailing footwork and positioning for both lead and follower."
+   },
+   {
+    "tag": "error_correction",
+    "t": "4:28",
+    "what": "Address the common mistake of teaching the sugar push first and explain why starting with other patterns is better."
    },
    {
     "tag": "chunking",
-    "t": "5:17",
-    "what": "Introduces the sugar push, explaining timing and common pitfalls."
+    "t": "6:27",
+    "what": "Explain variations of the sugar push and how to lead them smoothly."
    },
    {
     "tag": "chunking",
     "t": "7:10",
-    "what": "Explains the rolling pass and its similarities to previous patterns."
+    "what": "Break down the rolling pass, highlighting the differences in turns compared to the basic side pass."
    },
    {
     "tag": "chunking",
-    "t": "9:08",
-    "what": "Demonstrates the basic whip pattern and discusses its eight-count structure."
+    "t": "8:59",
+    "what": "Introduce the whip pattern as an eight-count movement and show its core variations."
    }
   ],
   "adaptations": [
    {
-    "t": "3:18",
-    "difficulty": "Doing a side pass under the arm instead of outside the shoulder",
-    "adjustment": "Step out of the way and let the follower travel under the arm to the other side",
-    "kind": "easier"
+    "t": "7:10",
+    "difficulty": "Confusing the rolling pass with the standard side pass",
+    "adjustment": "Emphasize the added turning element during the second half of the pass",
+    "kind": "different_body"
    }
   ],
   "entry_points": [
@@ -74,7 +84,9 @@
    "voice": [
     "warm",
     "energetic",
-    "precise"
+    "precise",
+    "humorous",
+    "patient"
    ],
    "beliefs": [
     {
@@ -115,53 +127,63 @@
   "learner_voice": {
    "struggles": [
     {
-     "theme": "Overwhelmed by the variety and complexity of WCS moves",
+     "theme": "Intimidated by the overwhelming variety of WCS moves",
      "tag": "other",
-     "count": 5
+     "count": 2
     },
     {
-     "theme": "Figuring out what the lead wants without knowing all options",
+     "theme": "Difficulty understanding lead cues when learning options",
+     "tag": "other",
+     "count": 1
+    },
+    {
+     "theme": "Figuring out dance patterns without music is harder",
      "tag": "other",
      "count": 1
     }
    ],
    "clicked": [
     {
-     "theme": "Simplifying the steps into 5 clear parts brought lightbulb moments",
+     "theme": "Simplifying basic steps into 5 parts and variations",
      "tag": "other",
-     "count": 8
+     "count": 16
     },
     {
-     "theme": "Clear and concise teaching pace without being too slow",
+     "theme": "Clear, concise, and simple explanations",
      "tag": "other",
-     "count": 3
+     "count": 14
+    },
+    {
+     "theme": "Understanding how advanced patterns build on beginner steps",
+     "tag": "other",
+     "count": 2
     }
    ],
    "requests": [
     {
-     "theme": "Would love to see solo practice videos for drills at home",
-     "tag": "other",
-     "count": 1
-    },
-    {
-     "theme": "Wanted to see the instructor incorporate all 5 moves to music at the end",
+     "theme": "Videos of him and her practicing alone for home drills",
      "tag": "other",
      "count": 1
     }
    ],
    "meant": [
     {
-     "theme": "Gave the confidence to go out and try dancing at a club",
+     "theme": "Gained confidence to go out and try social dancing",
+     "tag": "other",
+     "count": 4
+    },
+    {
+     "theme": "Inspired senior citizens and people recovering from injuries",
      "tag": "other",
      "count": 3
     }
    ]
   },
-  "limits": "Audio and visual content only cover the first ten minutes of instruction and explanation."
+  "limits": "The video focuses primarily on pattern concepts and breakdown rather than full-length guided practice with music."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-17T21:44:09Z",
   "attempts": 1,

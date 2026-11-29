@@ -1,23 +1,29 @@
 {
  "contract": "da_dance_v1",
  "slug": "cacak",
- "name": "Čačak",
- "state": "listed",
+ "name": "Cacak",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "RS"
  ],
  "card": {
   "slug": "cacak",
-  "name": "Čačak",
+  "name": "Cacak",
   "country": "Serbia",
+  "country_code": "RS",
+  "flag_emoji": "🇷🇸",
   "region": "SE Serbia",
+  "family": "ritual-sacred",
   "era": "traditional",
   "tagline": "Fast 10-measure belt-hold kolo",
   "profile": "Fast 10-measure belt-hold kolo — Čačak (Serbia, SE Serbia). Full sourced 9-field profile in research artifact; concise schema stub pending text expansion.",
   "aliases": [
    "Čačak",
-   "Cacak"
+   "Cacak",
+   "Cacak kolo",
+   "Cacanka",
+   "Zaplanjski Cacak"
   ],
   "related": [
    "flamenco",
@@ -25,11 +31,93 @@
    "sevillanas",
    "ballet"
   ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Serbian_dances",
+   "https://www.wikidata.org/wiki/Q108438031",
+   "https://it.wikipedia.org/wiki/Danza_serba"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Serbian_dances",
+  "wikidata_qid": "Q108438031",
   "unesco": true,
   "hero_video_youtube_id": "s0AlDY5NqFI",
   "image_significance": "Fast 10-measure belt-hold kolo. A representative image shows folk dress and patterned partner or group figures — SE Serbia, Serbia.",
   "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 9.3,
+  "last_researched_at": "2026-11-29T19:34:13Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Cacak, historically referenced as Čačak Kolo, stands as a prominent traditional dance within the Serbian folk repertoire. Documented as early as the second half of the 19th century, it initially emerged as a dance specific to southeastern Serbia. Despite the common assumption that it derives its name from the town of Čačak, historians and researchers note that its geographic roots point toward a potential link with an older Serbian term. Over time, the dance gained widespread popularity, particularly across the western and central regions of the country. As a dynamic performance, Cacak is defined by fast and energetic steps, typically executed within a traditional circle formation. The structural framework of the dance consists of a 10-measure sequence performed in a 2/4 musical meter. Because of its adaptability and widespread appeal, numerous regional variants have developed over the years. These distinct versions are typically named after the specific localities in which they are practiced and preserved. Among these recognized regional adaptations are the Crnotravski, Banjski, Niški, Medevački, and Šilovački variants, each reflecting local nuances while adhering to the overarching energetic style of the dance. Within the broader context of Serbian folk traditions, Cacak represents a vital link between 19th-century documentation and contemporary participatory or staged folk events, maintaining its vibrant character across generations.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/GKUD_Serbian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/GKUD_Serbian.jpg/1280px-GKUD_Serbian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2272,
+    "height": 1704,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Björn Láczay / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGKUD_Serbian.jpg",
+    "description": "Serbian Dance group from Sombor dancing Kolo in East Serbian folk attire"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Praha%2C_Star%C3%A9_M%C4%9Bsto%2C_Ovocn%C3%BD_trh%2C_Pra%C5%BEsk%C3%BD_jarmark%2C_srbsk%C3%A9_lidov%C3%A9_tance_VI.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Praha%2C_Star%C3%A9_M%C4%9Bsto%2C_Ovocn%C3%BD_trh%2C_Pra%C5%BEsk%C3%BD_jarmark%2C_srbsk%C3%A9_lidov%C3%A9_tance_VI.JPG/1280px-Praha%2C_Star%C3%A9_M%C4%9Bsto%2C_Ovocn%C3%BD_trh%2C_Pra%C5%BEsk%C3%BD_jarmark%2C_srbsk%C3%A9_lidov%C3%A9_tance_VI.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3888,
+    "height": 2592,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "I would appreciate being notified if you use my work outside Wikimedia.\nMore of my work can be found in my personal gallery. / Wikimedia Commons / CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APraha%2C_Star%C3%A9_M%C4%9Bsto%2C_Ovocn%C3%BD_trh%2C_Pra%C5%BEsk%C3%BD_jarmark%2C_srbsk%C3%A9_lidov%C3%A9_tance_VI.JPG",
+    "description": "This photograph was taken with a DSLR from WMCZ's Camera grant."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Igre_iz_okoline_Leskovca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/00/Igre_iz_okoline_Leskovca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 604,
+    "height": 453,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Sasa.mazinjanin / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIgre_iz_okoline_Leskovca.jpg",
+    "description": "Международен фолклорен фестивал „Малешево пее и танцува“ (2008) в с. Микрево, община Струмяни, област Благоевград. Състав от гр. Нова Пазова, Сремски окръг играе танц от района на гр. Лесковац, Ябланишки окръг, Сърбия."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Narodnja_nosnja_Vranje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Narodnja_nosnja_Vranje.jpg/1280px-Narodnja_nosnja_Vranje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2592,
+    "height": 3888,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Dmitry Boyarin from Russia / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ANarodnja_nosnja_Vranje.jpg",
+    "description": "Traditional dance from Vranje, Serbia"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/6The_Serbian_National_Folk_Dance_Ensemble_Kolo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/6The_Serbian_National_Folk_Dance_Ensemble_Kolo.jpg/1280px-6The_Serbian_National_Folk_Dance_Ensemble_Kolo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4000,
+    "height": 3000,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Laslovarga / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A6The_Serbian_National_Folk_Dance_Ensemble_Kolo.jpg",
+    "description": "The Serbian National Folk Dance Ensemble Kolo presents presents Dances from Gnjilane. Hamilton, Canada - 2011. Choreographer Dejan Milosavljevic"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Ensemble_%22Kolo%22_dancing_folk_dance_of_Gnjilane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Ensemble_%22Kolo%22_dancing_folk_dance_of_Gnjilane.jpg/1280px-Ensemble_%22Kolo%22_dancing_folk_dance_of_Gnjilane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4000,
+    "height": 3000,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Laslovarga / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEnsemble_%22Kolo%22_dancing_folk_dance_of_Gnjilane.jpg",
+    "description": "The Serbian National Folk Dance Ensemble Kolo presents Dances from Gnjilane. Hamilton, Canada - 2011. Choreographer Dejan Milosavljevic"
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -42,6 +130,242 @@
    "sevillanas",
    "ballet"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Čačak Kolo was mentioned as early as the second half of the 19th century as a dance from South Eastern Serbia. Even though it is thought to be named after the town of Čačak, given the geographic origin, the name may relate to an older Serbian term.",
+   "how_it_is_danced": "This dynamic dance is characterized by fast, energetic steps and is often performed in a circle.",
+   "music_and_instruments": "It is danced in 2/4 meter, accompanying the dynamic and fast-paced nature of the choreography.",
+   "costume_and_setting": "It is widely popular especially in the western and central regions, often performed in a circle formation.",
+   "occasions_and_meaning": "The dance holds a prominent place in regional traditions, with variants reflecting specific local identities.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "There are many variants named after the region they are danced in, including Crnotravski, Banjski, Niški, Medevački and Šilovački.",
+   "lineage": "Originates from southeastern Serbia with historical documentation dating back to the second half of the 19th century."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Fast, energetic steps in a circle formation"
+   ],
+   "rhythm": "2/4 meter across 10 measures",
+   "formation": "Circle",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "Čačak Kolo is structured as a 10-measure dance in 2/4 meter.",
+    "source": "https://en.wikipedia.org/wiki/Serbian_dances"
+   },
+   {
+    "text": "The dance was mentioned as early as the second half of the 19th century.",
+    "source": "https://en.wikipedia.org/wiki/Serbian_dances"
+   },
+   {
+    "text": "Its geographic origin suggests the name may relate to an older Serbian term rather than the town of Čačak.",
+    "source": "https://en.wikipedia.org/wiki/Serbian_dances"
+   },
+   {
+    "text": "The dynamic dance is characterized by fast, energetic steps.",
+    "source": "https://en.wikipedia.org/wiki/Serbian_dances"
+   },
+   {
+    "text": "It is widely popular especially in the western and central regions.",
+    "source": "https://en.wikipedia.org/wiki/Serbian_dances"
+   },
+   {
+    "text": "There are many variants named after the region they are danced in, including Crnotravski and Niški.",
+    "source": "https://en.wikipedia.org/wiki/Serbian_dances"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:GKUD Serbian.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/GKUD_Serbian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/GKUD_Serbian.jpg/1280px-GKUD_Serbian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2272,
+    "height": 1704,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Björn Láczay",
+    "description": "Serbian Dance group from Sombor dancing Kolo in East Serbian folk attire",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGKUD_Serbian.jpg",
+    "attribution": "Björn Láczay / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Praha, Staré Město, Ovocný trh, Pražský jarmark, srbské lidové tance VI.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Praha%2C_Star%C3%A9_M%C4%9Bsto%2C_Ovocn%C3%BD_trh%2C_Pra%C5%BEsk%C3%BD_jarmark%2C_srbsk%C3%A9_lidov%C3%A9_tance_VI.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Praha%2C_Star%C3%A9_M%C4%9Bsto%2C_Ovocn%C3%BD_trh%2C_Pra%C5%BEsk%C3%BD_jarmark%2C_srbsk%C3%A9_lidov%C3%A9_tance_VI.JPG/1280px-Praha%2C_Star%C3%A9_M%C4%9Bsto%2C_Ovocn%C3%BD_trh%2C_Pra%C5%BEsk%C3%BD_jarmark%2C_srbsk%C3%A9_lidov%C3%A9_tance_VI.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3888,
+    "height": 2592,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "I would appreciate being notified if you use my work outside Wikimedia.\nMore of my work can be found in my personal gallery.",
+    "description": "This photograph was taken with a DSLR from WMCZ's Camera grant.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APraha%2C_Star%C3%A9_M%C4%9Bsto%2C_Ovocn%C3%BD_trh%2C_Pra%C5%BEsk%C3%BD_jarmark%2C_srbsk%C3%A9_lidov%C3%A9_tance_VI.JPG",
+    "attribution": "I would appreciate being notified if you use my work outside Wikimedia.\nMore of my work can be found in my personal gallery. / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:Igre iz okoline Leskovca.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Igre_iz_okoline_Leskovca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/00/Igre_iz_okoline_Leskovca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 604,
+    "height": 453,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Sasa.mazinjanin",
+    "description": "Международен фолклорен фестивал „Малешево пее и танцува“ (2008) в с. Микрево, община Струмяни, област Благоевград. Състав от гр. Нова Пазова, Сремски окръг играе танц от района на гр. Лесковац, Ябланишки окръг, Сърбия.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIgre_iz_okoline_Leskovca.jpg",
+    "attribution": "Sasa.mazinjanin / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Narodnja nosnja Vranje.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Narodnja_nosnja_Vranje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Narodnja_nosnja_Vranje.jpg/1280px-Narodnja_nosnja_Vranje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2592,
+    "height": 3888,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Dmitry Boyarin from Russia",
+    "description": "Traditional dance from Vranje, Serbia",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ANarodnja_nosnja_Vranje.jpg",
+    "attribution": "Dmitry Boyarin from Russia / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:6The Serbian National Folk Dance Ensemble Kolo.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/6The_Serbian_National_Folk_Dance_Ensemble_Kolo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/6The_Serbian_National_Folk_Dance_Ensemble_Kolo.jpg/1280px-6The_Serbian_National_Folk_Dance_Ensemble_Kolo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4000,
+    "height": 3000,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Laslovarga",
+    "description": "The Serbian National Folk Dance Ensemble Kolo presents presents Dances from Gnjilane. Hamilton, Canada - 2011. Choreographer Dejan Milosavljevic",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A6The_Serbian_National_Folk_Dance_Ensemble_Kolo.jpg",
+    "attribution": "Laslovarga / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Ensemble \"Kolo\" dancing folk dance of Gnjilane.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Ensemble_%22Kolo%22_dancing_folk_dance_of_Gnjilane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Ensemble_%22Kolo%22_dancing_folk_dance_of_Gnjilane.jpg/1280px-Ensemble_%22Kolo%22_dancing_folk_dance_of_Gnjilane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4000,
+    "height": 3000,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Laslovarga",
+    "description": "The Serbian National Folk Dance Ensemble Kolo presents Dances from Gnjilane. Hamilton, Canada - 2011. Choreographer Dejan Milosavljevic",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEnsemble_%22Kolo%22_dancing_folk_dance_of_Gnjilane.jpg",
+    "attribution": "Laslovarga / Wikimedia Commons / CC BY-SA 3.0"
+   }
+  ],
+  "gaps": [
+   "Detailed footwork counts and posture descriptions are not provided in the sources.",
+   "Specific musical instruments and tempo markings for Cacak are not detailed in the text."
+  ],
+  "confidence": 0.9,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "2/4",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [],
+   "vocal_style": "not described in sources",
+   "musical_form": "10-measure structure",
+   "mood_keywords": [
+    "fast",
+    "energetic",
+    "dynamic"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A fast and dynamic 2/4 melody accompanying energetic circle choreography."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "fast, energetic steps",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "often performed in a circle",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Fast Pulse of Čačak",
+   "logline": "Discover the 10-measure energetic circle dance rooted in the history of southeastern Serbia.",
+   "beats": [
+    "Introduce historical documentation from the second half of the 19th century.",
+    "Examine the 10-measure structure in 2/4 meter.",
+    "Explore the circle formation and dynamic footwork.",
+    "Highlight regional variants like Crnotravski and Niški.",
+    "Observe its popularity across western and central Serbia."
+   ],
+   "lesson_ladder": [],
+   "visual_motifs": [
+    "circle formation",
+    "energetic footwork"
+   ],
+   "instructor_persona": "A Serbian folk dance specialist focused on regional kolo traditions.",
+   "music_cue": "A fast 2/4 Serbian folk tune."
+  },
+  "connections": [
+   {
+    "name": "Moravac",
+    "relation": "sibling",
+    "note": "Another prominent traditional Serbian kolo dance."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-11-29T19:34:13Z",
+  "qc_score": 9.3
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -96,6 +420,15 @@
    }
   }
  ],
- "fingerprint": "e4755dfdd442641e",
- "updated": "2026-11-25"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 10,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/cacak.json"
+ },
+ "fingerprint": "2279a136e2c2f83a",
+ "updated": "2026-11-29"
 }

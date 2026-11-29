@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "hanter-dro",
  "name": "Hanter Dro",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "FR"
@@ -12,7 +12,9 @@
   "name": "Hanter Dro",
   "country": "France",
   "country_code": "FR",
+  "flag_emoji": "🇫🇷",
   "region": "Brittany",
+  "family": "folk-circle",
   "era": "Traditional (declined mid-19th c.; revived in modern fest-noz)",
   "tagline": "Breton Vannetais chain dance, the 'half-turn,' paired with an dro.",
   "profile": "Hanter-dro (Breton, literally 'half-turn') is a Breton chain dance from the pays Vannetais (Wikipedia FR; folk sources). Unlike the 'arm dances' an dro and the ridees, it is held firmly and is a 'feet dance,' like the gavotte; dancers stand in a chain (traditionally alternating men and women) holding hands with arms held still, body turned slightly left. It derives from Renaissance branles and had become moribund by the mid-19th century, progressively supplanted by the larides that derived from it. Combined with an dro it produces the dans tricot (dans trikot); the laride de Kervignac is a particular Hanter-dro form of the Lorient/Hennebont area. It is danced in fest-noz to sung kan-ha-diskan or instrumental accompaniment.",
@@ -20,7 +22,8 @@
   "aliases": [
    "hanterdans (half-dance)",
    "enter-dro",
-   "laride de Kervignac"
+   "laride de Kervignac",
+   "hanterdans"
   ],
   "related": [
    "an dro",
@@ -29,8 +32,12 @@
   ],
   "sources": [
    "https://fr.wikipedia.org/wiki/Hanter-dro",
-   "https://en.wikipedia.org/wiki/Breton_dance"
+   "https://en.wikipedia.org/wiki/Breton_dance",
+   "https://en.wikipedia.org/wiki/Balfolk",
+   "https://www.wikidata.org/wiki/Q847080",
+   "https://de.wikipedia.org/wiki/Hanter-dro"
   ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Balfolk",
   "wikidata_qid": "Q847080",
   "unesco": true,
   "image_significance": "Half-turn of the Vannetais chain. A representative image shows folk dress and patterned partner or group figures — Brittany (Vannetais), France.",
@@ -40,11 +47,308 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-11-29T19:28:03Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Hanter Dro, whose name translates from Breton as 'half-turn' or 'half-dance' (hanterdañs), is a traditional chain dance rooted in the Pays Vannetais of Brittany. Its lineage traces back to the branles of the Renaissance, a period from which many European folk dances draw their structural foundations. By the mid-19th century, the dance had begun to decline in popularity, as younger generations favored the more energetic and fluid movements of the ridées and laridés, which were themselves developments derived from the Hanter Dro. Despite this mid-19th-century decline, the dance was preserved and eventually revitalized through the efforts of researchers and the broader folk revival movement of the 20th century. Today, it is a living tradition, frequently performed at fest-noz events—gatherings that were recognized by UNESCO as intangible cultural heritage in 2012.\n\nTechnically, the Hanter Dro is distinguished from other Vannetais dances by its focus on footwork rather than arm movement. While dances like the An Dro or the ridées are often categorized as 'arm dances' due to their rhythmic, swinging arm gestures, the Hanter Dro requires dancers to hold their arms firmly and still. The standard formation is a chain, with dancers standing side-by-side. The traditional hand hold, which has become the standard in modern fest-noz, is the 'gavotte hold,' where a dancer places their right arm over the left arm of their neighbor. This creates a secure, linked chain that moves collectively to the left.\n\nThe footwork is methodical and grounded. The basic sequence consists of a 'Branle double' to the left, followed by a 'Branle simple' to the right. The Branle double involves stepping to the left, closing the right foot, stepping to the left again, and then a light, weightless pause with the right foot. The Branle simple involves a step to the right, followed by a similar weightless pause. This rhythmic pattern is performed to music that may be in 4/4, 2/4, 3/4, or 3/8 time. The dance is often combined with the An Dro to form a sequence known as the 'dans tricot,' showcasing the versatility of these linked chain dances.\n\nRegional variations exist, reflecting the dance's adaptability. The 'Hanter dro Klamm' introduces a dramatic pause at the end of a musical cycle, where the music stops, and dancers jump into a crouch while shouting 'hey.' Another variant, 'Hanter dro mod Alre,' bridges the gap between the Hanter Dro and the An Dro by incorporating arm movements similar to the An Dro, where arms swing in a loop during the leftward movement and descend during the rightward step. These variations highlight the dance's role as a living, evolving practice rather than a static historical artifact. Whether performed in its standard form or as a variant, the Hanter Dro remains a cornerstone of Breton social dance, emphasizing community participation and the preservation of regional identity through movement.",
+  "album_candidates": [
+   {
+    "title": "Mabig Jeannine",
+    "artist": "not described in sources",
+    "source": "https://fr.wikipedia.org/wiki/Hanter-dro",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Fest_noz_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Fest_noz_3.jpg/1280px-Fest_noz_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1427,
+    "height": 1043,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Man vyi / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFest_noz_3.jpg",
+    "description": "Fest noz at the Mill Góll Festival in Pays Gallo 2007"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Bal_deus_DEM_de_Tolosa_-_Trad%27envie_2015_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Bal_deus_DEM_de_Tolosa_-_Trad%27envie_2015_%2802%29.jpg/1280px-Bal_deus_DEM_de_Tolosa_-_Trad%27envie_2015_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2400,
+    "height": 1600,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Unuaiga / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABal_deus_DEM_de_Tolosa_-_Trad%27envie_2015_%2802%29.jpg",
+    "description": "Toulouse DEM ball during Trad'envie 2015."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Votz_en_bal_-_Trad%27envie_2015_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Votz_en_bal_-_Trad%27envie_2015_%2802%29.jpg/1280px-Votz_en_bal_-_Trad%27envie_2015_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2400,
+    "height": 1600,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Unuaiga / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AVotz_en_bal_-_Trad%27envie_2015_%2802%29.jpg",
+    "description": "Votz en bal ball during Trad'envie 2015."
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "related_slugs": [
    "an-dro",
    "laride"
   ]
  },
- "fingerprint": "59f809538612e29f",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "The Hanter Dro originated in the Pays Vannetais, evolving from Renaissance branles. It faced a decline in the mid-19th century as newer, more energetic dances like the ridées supplanted it, but it was later revived through the work of 20th-century folklorists.",
+   "how_it_is_danced": "Dancers form a chain, standing side-by-side with a 'gavotte' arm hold (right arm over neighbor's left). The movement is a 'feet dance' with no arm swinging. The basic step is a Branle double to the left followed by a Branle simple to the right.",
+   "music_and_instruments": "Music is played in 4/4, 2/4, 3/4, or 3/8 time. Traditional instruments include the violin, accordion, melodeon, bagpipes, and hurdy-gurdy. It is often performed at fest-noz events with live music.",
+   "costume_and_setting": "Performed in modern fest-noz settings. Historically, it was a social dance of the Pays Vannetais. No specific costume is required for modern participation.",
+   "occasions_and_meaning": "It is a social dance performed at fest-noz, which are popular Breton dance events. It is often linked to the Breton language revival movement.",
+   "notable_figures": "Jean-Michel and Hélène Guilcher (archivists/researchers who documented the tradition).",
+   "regional_variants": "Hanter dro Klamm (includes a jump and squat) and Hanter dro mod Alre (incorporates An Dro-style arm movements).",
+   "lineage": "Derived from Renaissance branles; parent to the laridés and ridées."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Branle double left: Left-side, Right-close, Left-side, Right-pause (weightless).",
+    "Branle simple right: Right-side, Left-pause (weightless)."
+   ],
+   "rhythm": "4/4, 2/4, 3/4, or 3/8 time.",
+   "formation": "Chain, side-by-side.",
+   "level_notes": "Beginner-friendly due to the steady, repetitive footwork."
+  },
+  "claims": [
+   {
+    "text": "The Hanter Dro is a Breton dance from the Pays Vannetais.",
+    "source": "https://fr.wikipedia.org/wiki/Hanter-dro"
+   },
+   {
+    "text": "It is considered a 'feet dance' rather than an 'arm dance'.",
+    "source": "https://fr.wikipedia.org/wiki/Hanter-dro"
+   },
+   {
+    "text": "The dance originated from Renaissance branles.",
+    "source": "https://de.wikipedia.org/wiki/Hanter-dro"
+   },
+   {
+    "text": "The fest-noz tradition was included in the UNESCO list of intangible cultural heritage in 2012.",
+    "source": "https://en.wikipedia.org/wiki/Balfolk"
+   },
+   {
+    "text": "The standard arm hold is the gavotte hold, where the right arm is placed over the neighbor's left.",
+    "source": "https://de.wikipedia.org/wiki/Hanter-dro"
+   },
+   {
+    "text": "The dance was moribund by the mid-19th century and supplanted by laridés.",
+    "source": "https://fr.wikipedia.org/wiki/Hanter-dro"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Fest noz 3.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Fest_noz_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Fest_noz_3.jpg/1280px-Fest_noz_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1427,
+    "height": 1043,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Man vyi",
+    "description": "Fest noz at the Mill Góll Festival in Pays Gallo 2007",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFest_noz_3.jpg",
+    "attribution": "Man vyi / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Bal deus DEM de Tolosa - Trad'envie 2015 (02).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Bal_deus_DEM_de_Tolosa_-_Trad%27envie_2015_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Bal_deus_DEM_de_Tolosa_-_Trad%27envie_2015_%2802%29.jpg/1280px-Bal_deus_DEM_de_Tolosa_-_Trad%27envie_2015_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2400,
+    "height": 1600,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Unuaiga",
+    "description": "Toulouse DEM ball during Trad'envie 2015.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABal_deus_DEM_de_Tolosa_-_Trad%27envie_2015_%2802%29.jpg",
+    "attribution": "Unuaiga / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Votz en bal - Trad'envie 2015 (02).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Votz_en_bal_-_Trad%27envie_2015_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Votz_en_bal_-_Trad%27envie_2015_%2802%29.jpg/1280px-Votz_en_bal_-_Trad%27envie_2015_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2400,
+    "height": 1600,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Unuaiga",
+    "description": "Votz en bal ball during Trad'envie 2015.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AVotz_en_bal_-_Trad%27envie_2015_%2802%29.jpg",
+    "attribution": "Unuaiga / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "4/4, 2/4, 3/4, or 3/8",
+   "rhythm_pattern": "Branle double followed by Branle simple",
+   "instruments": [
+    "violin",
+    "accordion",
+    "melodeon",
+    "bagpipes",
+    "hurdy-gurdy"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "energetic",
+    "steady",
+    "social"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Hanter dro - An dro",
+     "artist": "not described in sources"
+    }
+   ],
+   "sound_description": "Traditional Breton folk music, often featuring acoustic instruments like the accordion or violin, played in a steady, rhythmic pulse suitable for chain dancing."
+  },
+  "movement_profile": {
+   "posture": "Side-by-side in a chain.",
+   "footwork": "Branle double to the left (Left-side, Right-close, Left-side, Right-pause) and Branle simple to the right (Right-side, Left-pause).",
+   "arms_and_hands": "Gavotte hold: right arm over neighbor's left arm, held firmly and still.",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Chain moving to the left.",
+   "partnering": "Not applicable (chain dance).",
+   "tempo_feel": "Steady and grounded.",
+   "signature_moves": [
+    {
+     "name": "Branle double",
+     "description": "Three steps to the left followed by a weightless pause."
+    },
+    {
+     "name": "Branle simple",
+     "description": "One step to the right followed by a weightless pause."
+    }
+   ],
+   "levels_and_jumps": "Hanter dro Klamm includes a jump into a squat.",
+   "difficulty": "beginner",
+   "what_to_avoid": "Avoid arm swinging; keep arms static."
+  },
+  "episode_brief": {
+   "title_hook": "The Half-Turn: Unlocking the Hanter Dro",
+   "logline": "Discover the steady, grounded rhythm of Brittany's most iconic chain dance.",
+   "beats": [
+    "Introduction to the Pays Vannetais origins.",
+    "The distinction between 'arm dances' and 'feet dances'.",
+    "Demonstrating the gavotte arm hold.",
+    "Breaking down the Branle double and simple steps.",
+    "Connecting the steps into a continuous chain.",
+    "Exploring the Klamm variant.",
+    "Closing with a group fest-noz style performance."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic footwork pattern.",
+     "drills": [
+      "Practice the Branle double rhythm.",
+      "Practice the Branle simple rhythm.",
+      "Combine both steps without music."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Close-ups of feet on wooden floors.",
+    "Wide shots of a chain of dancers.",
+    "The gavotte arm hold."
+   ],
+   "instructor_persona": "A knowledgeable fest-noz practitioner.",
+   "music_cue": "Traditional Breton accordion melody."
+  },
+  "connections": [
+   {
+    "name": "an dro",
+    "relation": "shares_music",
+    "note": "Often paired in the dans tricot sequence."
+   },
+   {
+    "name": "laride",
+    "relation": "variant",
+    "note": "Derived from the Hanter Dro."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the footwork while seated, focusing on the rhythmic leg movements.",
+    "standing_version": "Hold onto a stable support while practicing the footwork.",
+    "tempo_and_range": "Reduce tempo to accommodate balance.",
+    "counts": "Use simplified counts.",
+    "avoid": [
+     "jumps",
+     "rapid turns"
+    ]
+   },
+   "children": {
+    "game_version": "Play as a follow-the-leader chain game.",
+    "duration_minutes": "5",
+    "counts": "Simplified 1-2-3-4 counts.",
+    "avoid": [
+     "complex arm holds"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-11-29T19:28:03Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 10,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ]
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/hanter-dro.json"
+ },
+ "fingerprint": "010af91849bc36e4",
+ "updated": "2026-11-29"
 }

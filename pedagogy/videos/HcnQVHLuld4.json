@@ -1,0 +1,154 @@
+{
+ "youtube_id": "HcnQVHLuld4",
+ "slug": "cinta-sayang",
+ "dance": "Cinta Sayang",
+ "title": "Jom Belajar Tarian Cinta Sayang",
+ "channel": "JKKN PerlisTV",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-11-29T19:49:22Z",
+ "url": "https://www.youtube.com/watch?v=HcnQVHLuld4",
+ "evidence_version": 2,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher introduces the dance steps clearly in a seated position before demonstrating them while standing. He demonstrates each ragam (step variant) sequentially with spoken counts.",
+  "language": "Malay",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:03",
+    "segment": "intro",
+    "note": "Teacher introduces himself and partner from JKKN Perlis"
+   },
+   {
+    "t": "0:35",
+    "segment": "breakdown",
+    "note": "Demonstrates ragam 1 with counts"
+   },
+   {
+    "t": "0:45",
+    "segment": "breakdown",
+    "note": "Demonstrates ragam 2 with counts"
+   },
+   {
+    "t": "0:59",
+    "segment": "breakdown",
+    "note": "Demonstrates ragam 3 with counts"
+   },
+   {
+    "t": "1:10",
+    "segment": "breakdown",
+    "note": "Demonstrates ragam 4 with counts"
+   },
+   {
+    "t": "1:29",
+    "segment": "breakdown",
+    "note": "Demonstrates ragam 5 with counts"
+   },
+   {
+    "t": "1:40",
+    "segment": "full_demo",
+    "note": "Full demonstration of Tarian Cinta Sayang with music"
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [
+   "Ragam satu",
+   "Ragam dua",
+   "Ragam tiga",
+   "Ragam empat",
+   "Ragam lima"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": 8
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Ragam 1",
+    "counts": "1-8",
+    "description": "Clapping sequence in place"
+   },
+   {
+    "name": "Ragam 2",
+    "counts": "1-8",
+    "description": "Side steps with arm movements"
+   },
+   {
+    "name": "Ragam 3",
+    "counts": "1-8",
+    "description": "Arm and hand gestures in place"
+   },
+   {
+    "name": "Ragam 4",
+    "counts": "1-8",
+    "description": "Kneeling and turning movements"
+   },
+   {
+    "name": "Ragam 5",
+    "counts": "1-8",
+    "description": "Torso and hand steps"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Numbered breakdown of each ragam",
+    "Split screen showing front and mirrored views"
+   ],
+   "what_hinders": [
+    "No slow practice before full speed demonstration"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:05",
+    "text": "Saya Adam Muhammad bin Kassim dan juga rakan sekerja saya"
+   },
+   {
+    "t": "0:16",
+    "text": "Dalam video ini kami akan kongsikan tarian Cinta Sayang"
+   },
+   {
+    "t": "0:35",
+    "text": "Ragam satu"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 35,
+    "end_s": 44,
+    "topic": "teaching",
+    "observation": "Teacher stands facing front and demonstrates step counting aloud while performing hand claps.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact foot weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 46,
+    "end_s": 57,
+    "topic": "movement",
+    "observation": "Teacher steps side to side with coordinated arm positioning.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact muscular tension in arms",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Presents each numbered ragam individually with clear spoken counts before moving to a musical accompaniment demonstration."
+ },
+ "attempts": 1
+}

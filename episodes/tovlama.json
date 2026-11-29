@@ -2,7 +2,7 @@
  "slug": "tovlama",
  "name": "Tovlama",
  "pack_version": "e2",
- "built_at": "2026-11-28T19:18:06Z",
+ "built_at": "2026-11-29T20:12:42Z",
  "researched_at": "2026-11-28T18:12:06Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Tovlama. Traditional."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (y5fZPXIpBAE)",
      "Title card: Tovlama · Iran · Traditional"
     ],
     "music": "theme (30 s)"
@@ -109,7 +109,7 @@
      "Watch for Regular Toulama sequence, Two Legged Toulama sequence."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (y5fZPXIpBAE)",
      "Captions name each signature move as it appears"
     ],
     "music": "diegetic (the video's own sound), underscore under narration"
@@ -678,7 +678,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "y5fZPXIpBAE",
+   "checked_by_vision_model": false,
+   "title": "Tovlama yallısı-Urmu(Qarapapaq)"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -712,8 +716,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "132 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 132,
+  "source": "138 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 138,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -725,12 +729,12 @@
    "1-2-3-4",
    "5-6-7-8",
    "1 2 3 4",
+   "1-2-3",
    "step together step",
    "up knee",
    "hop back",
    "1 2 3 4 5 6",
    "opa",
-   "1-2-3",
    "putar",
    "mundur",
    "step to the right"
@@ -751,7 +755,7 @@
  "gaps": [
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage",
   "the occasions & meaning section",
@@ -768,6 +772,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "8bc29677771844146156df0d3f0afaf2cef6efee741b912eced7a51f6e3329e1",
- "hero_checked": null
+ "input_fingerprint": "3a4b6659588891fafe393c00e416d7e878861feb888850bb227bcec1cb400036",
+ "hero_checked": "fail"
 }

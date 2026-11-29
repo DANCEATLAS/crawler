@@ -2,7 +2,7 @@
  "slug": "slovenian-style-polka",
  "name": "Slovenian-style polka",
  "pack_version": "e2",
- "built_at": "2026-11-28T19:18:06Z",
+ "built_at": "2026-11-29T20:12:42Z",
  "researched_at": "2026-11-28T17:45:30Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Slovenian-style polka. 20th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (NLLERIclZLQ)",
      "Title card: Slovenian-style polka · United States · 20th century"
     ],
     "music": "theme (30 s)"
@@ -104,7 +104,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (NLLERIclZLQ)",
      "Signature moves — MISSING",
      "Formation: ethnic clubs and union halls"
     ],
@@ -704,7 +704,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "NLLERIclZLQ",
+   "checked_by_vision_model": false,
+   "title": "SLOVENIAN SAUSAGE FESTIVAL- National Cleveland Style Polka Hall of Fame!"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -740,12 +744,12 @@
   ]
  },
  "teaching_formula": {
-  "source": "19 tutorial(s) of the ballroom-partner family studied",
-  "videos_studied": 19,
+  "source": "22 tutorial(s) of the ballroom-partner family studied",
+  "videos_studied": 22,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
-   "views used by most teachers: front, mirror, back",
+   "views used by most teachers: front, back, side",
    "tempo progression: slow → full",
    "repetitions per step: about 4"
   ],
@@ -757,22 +761,19 @@
    "step point",
    "side by side",
    "quick quick slow",
+   "push with the palm",
+   "use your right arm",
+   "slightly activate the arm",
    "side with the left",
-   "bring it in",
-   "switch weight",
-   "change weight onto the left",
-   "side close side"
+   "bring it in"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
-   "context",
    "full_demo",
+   "context",
    "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
+   "music_practice"
   ],
   "steps_as_taught": []
  },
@@ -780,7 +781,7 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -798,6 +799,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "d33d04c5ec74d8e04d1a2470a313a5e153d4d51e70dc11f04db0ba29ad14f0dd",
- "hero_checked": null
+ "input_fingerprint": "13a78ee599d607473f416075c92dcd9ec199620418b5f96d4b999542e937dac3",
+ "hero_checked": "fail"
 }

@@ -1,13 +1,63 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "not described in sources",
+      "footwork": "back-and-forth motion, mamakwanika, emulating bears scratching a tree",
+      "formation_and_space": "Partners dance across from each other inside a corral with an entrance facing east.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Partners dance across from each other without touching for the first two days, and touch during the final two days.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Back-and-forth motion meant to emulate bears scratching a tree.",
+          "name": "mamakwanika"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "some traditions say women who are menstruating or pregnant should not attend"
+    },
+    "music_profile": {
+      "instruments": [
+        "wooden notched sticks",
+        "musical rasps",
+        "drums"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "respectful",
+        "primal",
+        "solemn"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Songs are meant to sound like bears scratching and growling, performed with musical rasps and drums.",
+      "tempo_bpm": "",
+      "vocal_style": "incantation"
+    },
+    "teaching": {
+      "basic_steps": [
+        "mamakwanika back-and-forth motion emulating bear scratching"
+      ],
+      "formation": "Partners dance across from each other inside a corral facing east.",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "cf0bbd4bb7c6d31df071e1defeb4a991fa96f6f293f02d5c5eb7a319e1105e06",
+  "fingerprint": "2d1b05996cf1719ba763505c82581c25422abc199d6ec4576f684b2f2213898b",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +65,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the exact rhythmic patterns and tempos of the musical rasps used in the Ute Bear Dance? Evidence needed: Ethnomusicological field recordings of Ute Bear Dance ceremonies."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +95,18 @@
   ],
   "music_options": [],
   "name": "Bear Dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "f23b46a4764daafb",
+      "next_evidence": "Ethnomusicological field recordings of Ute Bear Dance ceremonies.",
+      "question": "What are the exact rhythmic patterns and tempos of the musical rasps used in the Ute Bear Dance?",
+      "source": "https://en.wikipedia.org/wiki/Bear_Dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To document the precise acoustic structure of the ceremony."
+    }
+  ],
+  "research_file": "research_results/bear-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +118,9 @@
   "slug": "bear-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Bear_Dance",
-    "Source: Bear Dance on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Bear_Dance"
+    "https://www.wikidata.org/wiki/Q55605087",
+    "https://archive.org/details/pawneemusic00dens_0"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

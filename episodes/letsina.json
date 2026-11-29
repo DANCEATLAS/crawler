@@ -2,7 +2,7 @@
  "slug": "letsina",
  "name": "Letsina",
  "pack_version": "e2",
- "built_at": "2026-11-28T19:18:05Z",
+ "built_at": "2026-11-29T20:12:41Z",
  "researched_at": "2026-11-28T18:14:17Z",
  "qc_score": 9.45,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Letsina. 20th century (refugee migration)."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (AostmynXteo)",
      "Title card: Letsina · Greece; Turkey (Kars) · 20th century (refugee migration)"
     ],
     "music": "theme (30 s)"
@@ -108,7 +108,7 @@
      "Dancers hold each other hand-by-hand, maintaining a unified group structure throughout the performance."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (AostmynXteo)",
      "Signature moves — MISSING",
      "Formation: Circle or line formation"
     ],
@@ -715,7 +715,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "AostmynXteo",
+   "checked_by_vision_model": true,
+   "title": "Letsina (Λετσίνα) Pontic (Pontian) Greek Folk Dances"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -750,8 +754,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "132 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 132,
+  "source": "138 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 138,
   "counting": "count the 7/8 bar out loud, then in pairs of bars",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -763,12 +767,12 @@
    "1-2-3-4",
    "5-6-7-8",
    "1 2 3 4",
+   "1-2-3",
    "step together step",
    "up knee",
    "hop back",
    "1 2 3 4 5 6",
    "opa",
-   "1-2-3",
    "putar",
    "mundur",
    "step to the right"
@@ -790,7 +794,6 @@
   "tempo (bpm)",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -805,6 +808,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "a4ab95e6848304652823614a8935fe6d44c0d6e89c8602a2ec3284de9e23ae0b",
- "hero_checked": null
+ "input_fingerprint": "0c6144eecb402d8901344a2cd9cd1e34d5bdc9643e65a03c2e5cb635a1eee046",
+ "hero_checked": "pass"
 }

@@ -1,13 +1,66 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "fast, energetic steps",
+      "formation_and_space": "often performed in a circle",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "2/4",
+      "mood_keywords": [
+        "fast",
+        "energetic",
+        "dynamic"
+      ],
+      "musical_form": "10-measure structure",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A fast and dynamic 2/4 melody accompanying energetic circle choreography.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Fast, energetic steps in a circle formation"
+      ],
+      "formation": "Circle",
+      "level_notes": "not described in sources",
+      "rhythm": "2/4 meter across 10 measures"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "d254ec1caac3010f50ff25bf335222769c8a038e005a471b21d2ba29457d9b92",
+  "fingerprint": "f9bfd23a132a1f46ac23636fe425d34f2599e9dd6e055f06151f7044e7b0dc33",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +68,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture, what_to_avoid",
+      "music_structure: rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How do the specific regional variants such as Crnotravski and Niški differ in their physical execution while maintaining the 10-measure structure? Evidence needed: Ethnochoreological monographs detailing regional Serbian kolo variants."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,9 +97,19 @@
     "Video model observations are candidates, not motion capture or expert verification."
   ],
   "music_options": [],
-  "name": "Čačak",
-  "open_questions": [],
-  "research_file": null,
+  "name": "Cacak",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "61ce459f034dab49",
+      "next_evidence": "Ethnochoreological monographs detailing regional Serbian kolo variants.",
+      "question": "How do the specific regional variants such as Crnotravski and Niški differ in their physical execution while maintaining the 10-measure structure?",
+      "source": "https://en.wikipedia.org/wiki/Serbian_dances",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources identify the variants by name but do not provide descriptive step breakdowns for each."
+    }
+  ],
+  "research_file": "research_results/cacak.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +119,11 @@
     "session_modes": []
   },
   "slug": "cacak",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Serbian_dances",
+    "https://www.wikidata.org/wiki/Q108438031",
+    "https://it.wikipedia.org/wiki/Danza_serba"
+  ],
   "state": "researching",
   "video_evidence": []
 }

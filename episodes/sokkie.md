@@ -1,6 +1,6 @@
 # Sokkie — episode pack
 
-*Status: draft · built 2026-11-28 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-11-29 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage
 
@@ -141,8 +141,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid footwear that slips on slick floors if dancing in socks.
+NARRATION: Teachers of this dance warn against: using your left arm to do the leading work
+NARRATION: Teachers of this dance warn against: extending too much and losing grip
 NARRATION: Teachers of this dance warn against: walking instead of shuffling
-NARRATION: Teachers of this dance warn against: shifting shoulders back and forth or up and down
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rhythm clapping and upper body lead-follow arm movements matching duple or triple music timing. · For children: Sock hop freeze dance where partners perform two-step until music stops.
 MUSIC: silence
@@ -214,8 +215,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid footwear that slips on slick floors if dancing in socks.
+NARRATION: Teachers of this dance warn against: using your left arm to do the leading work
+NARRATION: Teachers of this dance warn against: extending too much and losing grip
 NARRATION: Teachers of this dance warn against: walking instead of shuffling
-NARRATION: Teachers of this dance warn against: shifting shoulders back and forth or up and down
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rhythm clapping and upper body lead-follow arm movements matching duple or triple music timing. · For children: Sock hop freeze dance where partners perform two-step until music stops.
 MUSIC: silence
@@ -286,8 +288,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid footwear that slips on slick floors if dancing in socks.
+NARRATION: Teachers of this dance warn against: using your left arm to do the leading work
+NARRATION: Teachers of this dance warn against: extending too much and losing grip
 NARRATION: Teachers of this dance warn against: walking instead of shuffling
-NARRATION: Teachers of this dance warn against: shifting shoulders back and forth or up and down
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rhythm clapping and upper body lead-follow arm movements matching duple or triple music timing. · For children: Sock hop freeze dance where partners perform two-step until music stops.
 MUSIC: silence
@@ -333,10 +336,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front; tempo progression: slow
-Cues: weight on my toes; keep your feet on the ground; natural sway
-Common mistakes the studied teachers name: walking instead of shuffling; shifting shoulders back and forth or up and down
+Demonstration: views used by most teachers: front, back; tempo progression: slow
+Cues: push with the palm; use your right arm; slightly activate the arm; weight on my toes; keep your feet on the ground; natural sway
+Common mistakes the studied teachers name: using your left arm to do the leading work; extending too much and losing grip; walking instead of shuffling; shifting shoulders back and forth or up and down
 
 Sources (2): https://en.wikipedia.org/wiki/Sokkie; https://www.wikidata.org/wiki/Q7555120

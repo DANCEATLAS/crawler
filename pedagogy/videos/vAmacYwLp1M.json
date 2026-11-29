@@ -1,0 +1,117 @@
+{
+ "youtube_id": "vAmacYwLp1M",
+ "slug": "biguine",
+ "dance": "Biguine",
+ "title": "Fred and Eleanor Tutorial--Begin the Beguine",
+ "channel": "Garage Tapper",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-11-29T19:57:27Z",
+ "url": "https://www.youtube.com/watch?v=vAmacYwLp1M",
+ "evidence_version": 2,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher breaks down tap dance combinations step-by-step with clear counting and verbal explanations. She frequently turns around to demonstrate from different angles to help students follow along.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:01",
+    "segment": "intro",
+    "note": "The teacher introduces the tutorial for the Eleanore Powell and Fred Astaire begin the beguine dance."
+   },
+   {
+    "t": "0:12",
+    "segment": "breakdown",
+    "note": "The teacher breaks down the first part of the routine facing the front mirror."
+   },
+   {
+    "t": "5:12",
+    "segment": "breakdown",
+    "note": "The teacher turns around to demonstrate the routine facing away from the camera for easier following."
+   }
+  ],
+  "counting_scheme": "5-6-7-8 / and-5-and-6",
+  "cues": [
+   "Flat heel flat heel",
+   "Rhythm roll on the right",
+   "Step brush leap stomp",
+   "Brush hop brush step"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": 3
+  },
+  "common_mistakes": [
+   "Doing a brush instead of a scuff the first time"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Flat Heel Flat Heel",
+    "counts": "1-2-3-4",
+    "description": "Alternating flat foot and heel drops."
+   },
+   {
+    "name": "Rhythm Roll",
+    "counts": "5-6-7-8",
+    "description": "Toe-toe, drop back heel, stomp."
+   },
+   {
+    "name": "Ball Change",
+    "counts": "and-5-and-6",
+    "description": "Quick weight transfer from ball of foot to other foot."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Turning around to face the back allows viewers to mirror the teacher easily.",
+    "Counting and naming the steps clearly before demonstrating."
+   ],
+   "what_hinders": [
+    "Fast transitions between combinations without slow practice segments."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:02",
+    "text": "Okay here is a quick tutorial for the whole first eight counts."
+   },
+   {
+    "t": "0:15",
+    "text": "We start off on our right with flat heel two times."
+   },
+   {
+    "t": "5:06",
+    "text": "I'm actually now going to turn the whole thing around and do it to the back."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 12,
+    "end_s": 35,
+    "topic": "movement",
+    "observation": "Teacher demonstrates flat heels and rhythm roll steps facing the front mirror.",
+    "viewpoint": "front",
+    "cannot_infer": "exact weight distribution between feet",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Turning completely around to face the back of the room so students can practice facing the same direction as the teacher."
+ },
+ "attempts": 2
+}

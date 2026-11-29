@@ -1,13 +1,61 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "fast, back-and-forth shoulder movements",
+          "name": "Fast shoulder movement"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Rada drum"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "calm",
+        "fluid",
+        "orderly"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Driven by Rada drums within Rada rites, featuring a rhythmic foundation associated with Dahomey heritage.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "fast, back-and-forth shoulder movements"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "de218b45deb3c9814ac83a705f411dbab753105eafb5bbab3f96bdb385f4ef64",
+  "fingerprint": "2665539681efdc6fb97541d7834fba7378bb6f65372fe5512d8eb71c843acd61",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +63,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific rhythm patterns are played on the Rada drums during the performance of Zepol? Evidence needed: Ethnomusicological field recordings or instructional texts detailing Haitian Rada drumming."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +93,18 @@
   ],
   "music_options": [],
   "name": "Zepol",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "8c9d19151bd4ba39",
+      "next_evidence": "Ethnomusicological field recordings or instructional texts detailing Haitian Rada drumming.",
+      "question": "What specific rhythm patterns are played on the Rada drums during the performance of Zepol?",
+      "source": "https://en.wikipedia.org/wiki/Dance_in_Haiti",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources note the use of the Rada drum but lack exact rhythmic notation or time signatures for the dance."
+    }
+  ],
+  "research_file": "research_results/zepol.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +114,10 @@
     "session_modes": []
   },
   "slug": "zepol",
-  "sources": [],
-  "state": "researching",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dance_in_Haiti",
+    "https://www.wikidata.org/wiki/Q125268369"
+  ],
+  "state": "teaching_withheld",
   "video_evidence": []
 }

@@ -1,0 +1,118 @@
+{
+ "youtube_id": "iXtZbRy8Rzs",
+ "slug": "uprock",
+ "dance": "Uprock",
+ "title": "10 Uprocks - Everyone Should Know | Bboy Uprock Tutorial",
+ "channel": "Magnus.Magneto",
+ "viewer_ratio": 2.0,
+ "analysed_at": "2026-11-29T19:53:39Z",
+ "url": "https://www.youtube.com/watch?v=iXtZbRy8Rzs",
+ "evidence_version": 2,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "Demonstrates uprock variations with on-screen text overlays detailing leg and arm movements. The video progresses step by step through numbered uprock routines outdoors.",
+  "language": "English",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "full_demo",
+    "note": "Performs step 1 uprock."
+   },
+   {
+    "t": "0:25",
+    "segment": "full_demo",
+    "note": "Performs step 2 uprock."
+   },
+   {
+    "t": "3:06",
+    "segment": "breakdown",
+    "note": "Detailed on-screen breakdown of leg and arm movements for step 11."
+   }
+  ],
+  "counting_scheme": "1-2-3-4",
+  "cues": [
+   "Jump Land Feet Together",
+   "Cross Punch Down",
+   "Drop"
+  ],
+  "metaphors": [
+   "Grab Sword",
+   "Stab Front"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Uprock Step 1",
+    "counts": "1-2-3-4",
+    "description": "Jump landing with feet together followed by a twist and hop switch."
+   },
+   {
+    "name": "Uprock Step 2",
+    "counts": "1-2-3-4",
+    "description": "Jump land feet together, cross jump to front and swivel heel toe."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear on-screen text breakdown separating leg and arm movements"
+   ],
+   "what_hinders": [
+    "No spoken instruction or audio commentary"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "3:06",
+    "text": "LEGS 1. Jump Land Feet Together"
+   },
+   {
+    "t": "3:06",
+    "text": "Arms 1. Cross Punch Down"
+   },
+   {
+    "t": "3:41",
+    "text": "LEGS 2. Cross Jump to the Front"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 15,
+    "topic": "movement",
+    "observation": "Dancer demonstrates an uprock sequence outdoors facing front.",
+    "viewpoint": "front, unknown if mirrored",
+    "cannot_infer": "exact foot weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 306,
+    "end_s": 350,
+    "topic": "teaching",
+    "observation": "On-screen text labels provide synchronized leg and arm steps next to the dancing figure.",
+    "viewpoint": "front, unknown if mirrored",
+    "cannot_infer": "pedagogical rationale for sequence order",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Using split-screen demonstration showing front and back views simultaneously while text overlays list leg and arm counts."
+ },
+ "attempts": 1
+}

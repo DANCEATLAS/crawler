@@ -2,7 +2,7 @@
  "slug": "jig",
  "name": "Jig",
  "pack_version": "e2",
- "built_at": "2026-11-28T19:18:05Z",
+ "built_at": "2026-11-29T20:12:41Z",
  "researched_at": "2026-11-28T18:44:16Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -778,8 +778,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "6-2-3 and 7-2-3 and 8-2-3",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -793,7 +793,11 @@
    "jump",
    "two feet",
    "inside ankles forward",
-   "straight jump"
+   "straight jump",
+   "shoulders back",
+   "arms in",
+   "toes out",
+   "right foot in front"
   ],
   "common_mistakes": [
    "knee out to the side instead of aligned with belly button",
@@ -802,9 +806,11 @@
   ],
   "segment_order": [
    "intro",
+   "warmup",
    "context",
    "count_in",
-   "breakdown"
+   "breakdown",
+   "music_practice"
   ],
   "steps_as_taught": [
    {
@@ -816,6 +822,21 @@
     "name": "beginner jig",
     "counts": "2-3-4",
     "description": "Opening step involving a straight jump, up knee, hop, and back placement"
+   },
+   {
+    "name": "Sidestep",
+    "counts": "1-7",
+    "description": "Hop over back left knee and count 1 to 7 side steps"
+   },
+   {
+    "name": "Sink and Grind",
+    "counts": "3 hops",
+    "description": "Hop point, hop knee, and hop back with four light steps"
+   },
+   {
+    "name": "Rise and Grind",
+    "counts": "3 hops",
+    "description": "Hop knee, hop back, and hop back-2-3-4"
    }
   ]
  },
@@ -835,6 +856,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "8ed0981e14eb39f77ea7084e8d2bdc37bf5b00fdac183f3656836064a68312e0",
+ "input_fingerprint": "e0d0ad0aac5359614bb38ee9d13ebf17265cb8f8f177bb493a2ecf667ad9925b",
  "hero_checked": "pass"
 }

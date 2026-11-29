@@ -1,5 +1,5 @@
 # QC review queue
-_Generated 2026-11-28T19:20:06Z_
+_Generated 2026-11-29T20:14:59Z_
 
 | slug | gate | score | reasons | duplicate of |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ _Generated 2026-11-28T19:20:06Z_
 | bistritsa-babi-bulgaria | reject | 10.0 | judge_score=10.0, not_a_dance, sacred |  |
 | tarantas | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | dancing-mania | reject | 10.0 | judge_score=10.0, not_a_dance, sacred |  |
+| hadra-sufism | reject | 10.0 | judge_score=10.0, not_a_dance, sacred |  |
 | eurythmy | reject | 9.85 | insight_concrete, judge_score=9.85, not_a_dance, sacred |  |
 | feather-step | reject | 9.85 | citations, country, region, judge_score=9.85, not_a_dance |  |
 | fleckerl | reject | 9.85 | judge_score=9.85, not_a_dance |  |
@@ -50,6 +51,8 @@ _Generated 2026-11-28T19:20:06Z_
 | dondang-sayang | reject | 9.55 | judge_score=9.55, not_a_dance |  |
 | philippine-dance | reject | 9.55 | insight_concrete, judge_score=9.55, not_a_dance, sacred |  |
 | bangsawan | reject | 9.55 | judge_score=9.55, not_a_dance |  |
+| european-tournament-for-dancing-students | reject | 9.55 | sections_filled, judge_score=9.55, not_a_dance |  |
+| karana-dance | reject | 9.55 | judge_score=9.55, not_a_dance, sacred |  |
 | cheerleading | reject | 9.5 | judge_score=9.5, not_a_dance |  |
 | cheerleading-in-australia | reject | 9.5 | judge_score=9.5, not_a_dance |  |
 | anchor-step | reject | 9.45 | country, insight_concrete, sections_filled, judge_score=9.45, not_a_dance |  |
@@ -101,6 +104,7 @@ _Generated 2026-11-28T19:20:06Z_
 | victory-dance | reject | 8.8 | country, judge_score=8.8, not_a_dance |  |
 | longa | reject | 8.8 | judge_score=8.8, not_a_dance |  |
 | vernacular-dance | reject | 8.75 | country, not_duplicate, judge_score=8.75, not_a_dance | hip-hop-dance |
+| melpa-sing-sing | reject | 8.7 | judge_score=8.7, not_a_dance |  |
 | tecno-brega | reject | 8.7 | insight_concrete, judge_score=8.7, not_a_dance |  |
 | sun-dance | reject | 8.7 | insight_concrete, judge_score=8.7, not_a_dance, sacred |  |
 | mbira-dance | reject | 8.7 | insight_concrete, judge_score=8.7, not_a_dance, sacred |  |
@@ -135,6 +139,7 @@ _Generated 2026-11-28T19:20:06Z_
 | tanja-liedtke-foundation | reject | 8.65 | sections_filled, judge_score=8.65, not_a_dance |  |
 | robin-gee | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 | vallenato | reject | 8.6 | citations, judge_score=8.6, not_a_dance |  |
+| japan-dance-delight | reject | 8.6 | judge_score=8.6, doubts=1, not_a_dance |  |
 | corroboree | reject | 8.55 | judge_score=8.55, not_a_dance, sacred |  |
 | kadangot-makkam | reject | 8.55 | judge_score=8.55, not_a_dance, sacred |  |
 | lanigan-s-ball | reject | 8.5 | judge_score=8.5, doubts=1, not_a_dance |  |
@@ -174,10 +179,12 @@ _Generated 2026-11-28T19:20:06Z_
 | titi-torea | reject | 8.1 | insight_concrete, judge_score=8.1, doubts=1, harm |  |
 | dutch-folk-dance | reject | 8.1 | judge_score=8.1, not_a_dance |  |
 | participation-dance | reject | 8.1 | country, not_duplicate, judge_score=8.1, doubts=1, not_a_dance | social-dance |
+| deer-dance-folk-dance | reject | 8.1 | country, not_duplicate, banned_phrasing, judge_score=8.1, doubts=1, not_a_dance, sacred | danza-del-venado |
 | ball-change | reject | 8.05 | citations, country, insight_concrete, sections_filled, judge_score=8.05, not_a_dance |  |
 | nha-nhac-vietnam | reject | 8.05 | sections_filled, judge_score=8.05, doubts=1, not_a_dance, sacred |  |
 | character-dance | reject | 8.0 | country, ai_tells, judge_score=8.0, doubts=2 |  |
 | hooping | reject | 8.0 | country, judge_score=8.0, doubts=2, harm, not_a_dance |  |
+| u-s-national-dancesport-champions-professional-latin | reject | 8.0 | judge_score=8.0, doubts=1, not_a_dance |  |
 | cumbia-villera | reject | 7.95 | judge_score=7.95, not_a_dance |  |
 | zella | reject | 7.95 | citations, sections_filled, judge_score=7.95, doubts=2, not_a_dance |  |
 | singapore-dance | reject | 7.95 | judge_score=7.95, not_a_dance |  |
@@ -243,6 +250,8 @@ _Generated 2026-11-28T19:20:06Z_
 | proskinitos | reject | 6.4 | citations, sources, sections_filled, judge_score=6.4, sacred |  |
 | rugovo | reject | 6.4 | citations, sources, country, profile_long_len, sections_filled, judge_score=6.4 |  |
 | katsabadianos | reject | 6.4 | citations, sources, sections_filled, sacred_handled, judge_score=6.4, sacred |  |
+| latvian-folk-dance | reject | 6.4 | citations, profile_long_len, sections_filled, judge_score=6.4 |  |
+| sonderhoning | reject | 6.4 | citations, sources, insight_concrete, profile_long_len, sections_filled, region, judge_score=6.4 |  |
 | rainmaking-rites | reject | 6.15 | country, judge_score=6.15, doubts=3, harm, not_a_dance, sacred |  |
 | headroll-dance | reject | 6.1 | citations, sources, country, insight_concrete, profile_long_len, sections_filled, judge_score=6.1, doubts=1 |  |
 | war-dance | reject | 6.1 | country, insight_concrete, judge_score=6.1, doubts=1, not_a_dance, sacred |  |
@@ -253,6 +262,7 @@ _Generated 2026-11-28T19:20:06Z_
 | guedra | reject | 5.25 | sections_filled, banned_phrasing, judge_score=5.25, doubts=1, harm |  |
 | dionysiakos | reject | 5.25 | sections_filled, judge_score=5.25, doubts=2, harm, sacred |  |
 | deverattam | reject | 5.2 | citations, judge_score=5.2, doubts=2, harm, sacred |  |
+| lithuanian-folk-dance | reject | 5.2 | profile_long_len, sections_filled, judge_score=5.2, doubts=1 |  |
 | rudl | reject | 4.65 | citations, sources, country, sections_filled, judge_score=4.65, doubts=1 |  |
 | harlem-shuffle | reject | 4.6 | sections_filled, judge_score=4.6, doubts=2, harm, not_a_dance |  |
 | sinsin | reject | 4.55 | sacred_handled, judge_score=4.55, doubts=1, sacred |  |
@@ -293,16 +303,6 @@ _Generated 2026-11-28T19:20:06Z_
 | hinde | reject | 1.0 | profile_long_len, sections_filled, judge_score=1.0, doubts=1, not_a_dance |  |
 | kyrgyzstani-dance | reject | 1.0 | insight_len, insight_concrete, profile_len, profile_long_len, sections_filled, judge_score=1.0, doubts=1, harm |  |
 | xianzi | reject | 1.0 | sections_filled, judge_score=1.0, doubts=1, not_a_dance |  |
-| bowl-dance | reject | 1.0 | citations, profile_long_len, sections_filled, region, judge_score=1.0, doubts=1, not_a_dance |  |
-| box-step | review | 10.0 | country, judge_score=10.0 |  |
-| nightclub-two-step | review | 10.0 | not_duplicate, judge_score=10.0 | two-step |
-| modern-jive | review | 10.0 | not_duplicate, judge_score=10.0 | ceroc |
-| yingge-dance | review | 10.0 | not_duplicate, judge_score=10.0, sacred | yangge-china |
-| brega-pop | review | 10.0 | not_duplicate, judge_score=10.0 | calypso-tt |
-| hop-tu-naa | review | 10.0 | country, judge_score=10.0 |  |
-| yablochko | review | 10.0 | banned_phrasing, sacred_handled, judge_score=10.0, sacred |  |
-| giknas | review | 10.0 | citations, sources, banned_phrasing, sacred_handled, judge_score=10.0, sacred |  |
-| grossvater-tanz | review | 10.0 | citations, sacred_handled, judge_score=10.0, sacred |  |
 
 ## Audit: possible duplicates kept live, need a human (1)
 
@@ -452,10 +452,12 @@ _Generated 2026-11-28T19:20:06Z_
 | zimbabwe | retire |  | judge: country — This is a sovereign nation, not a dance. |
 | zuvedra | retire |  | judge: group_or_company — Lithuanian dancesport formation dance team. |
 
-## Screened out before research: dance moves, steps, figures (39) — not Atlas entries; to rescue one, set its status back to "queued" in pipeline_state/candidates.json
+## Screened out before research: dance moves, steps, figures (41) — not Atlas entries; to rescue one, set its status back to "queued" in pipeline_state/candidates.json
 
 | candidate | why |
 |---|---|
+| cabbage-patch-dance | dance move/step/figure: The Cabbage Patch is a hip-hop dance move that involves moving one's clenched fists to |
+| dab-dance | dance move/step/figure: Dab, or dabbing, is a gesture in which a person leans forward into the bent crook of a |
 | dancer-s-delight | dance move/step/figure: type of dance |
 | graham-technique | dance move/step/figure: type of dance |
 | the-thistle | dance move/step/figure: Scottish ladies' solo step dance |

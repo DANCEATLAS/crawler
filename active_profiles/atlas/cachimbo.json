@@ -1,0 +1,156 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Jumping",
+          "Running",
+          "Complex rotation patterns"
+        ],
+        "counts": "Simplified 4-count rhythm.",
+        "duration_minutes": "2-3 minutes",
+        "game_version": "A 'follow the leader' game where children practice the gliding step to catch a partner."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid turns",
+          "Deep knee bends",
+          "Unbalanced weight shifts"
+        ],
+        "counts": "Simplified 4-count rhythm.",
+        "seated_version": "Perform the arm and handkerchief movements while seated, focusing on the 'vaivén' (swaying) of the torso.",
+        "standing_version": "Perform the gliding steps with a support (chair or partner) to maintain balance.",
+        "tempo_and_range": "Reduced tempo; focus on small, controlled steps."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Uses a handkerchief.",
+      "difficulty": "beginner",
+      "footwork": "Small, dragged, and even steps kept close to the ground.",
+      "formation_and_space": "Pairs or individual; involves circles, rotations, and changes of direction.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "No jumps; feet must remain close to the ground.",
+      "partnering": "Courtship-style pursuit.",
+      "posture": "Upright and elegant with a 'vaivén' (swaying) motion.",
+      "signature_moves": [
+        {
+          "description": "A simulated bullfight featuring circles, rotations, and changes of front.",
+          "name": "Toreo"
+        }
+      ],
+      "tempo_feel": "Slow, cadenced, and gliding.",
+      "what_to_avoid": "Jumping, heavy stomping, or lifting the feet too high."
+    },
+    "music_profile": {
+      "instruments": [
+        "zampoña",
+        "guitar",
+        "violin",
+        "mandolina",
+        "banjo",
+        "trumpets",
+        "flutes",
+        "tubas",
+        "saxophones",
+        "bass drum",
+        "snare drum",
+        "cymbals"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "festive",
+        "spirited",
+        "elegant"
+      ],
+      "musical_form": "three sections",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A blend of traditional Andean aerophones and string instruments, or modern brass band arrangements with heavy percussion.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Small, dragged steps (paso arrastradito)",
+        "Even, small steps (paso menudito)",
+        "Gliding movement (deslizado)"
+      ],
+      "formation": "Pairs or individual",
+      "level_notes": "Focus on maintaining a grounded, gliding posture without jumping.",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "add46f01a8c9af5c822c93f61d510a44ab7de706416d4f589c3b2ad6ca146920",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific musical time signatures used in modern brass band Cachimbo performances? Evidence needed: Musicological analysis of regional recordings."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:cachimbo",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Cachimbo",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "a0e1d3b14340dc43",
+      "next_evidence": "Musicological analysis of regional recordings.",
+      "question": "What are the specific musical time signatures used in modern brass band Cachimbo performances?",
+      "source": "https://es.wikipedia.org/wiki/Cachimbo_(danza)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate rhythmic guidance for learners."
+    }
+  ],
+  "research_file": "research_results/cachimbo.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "cachimbo",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Yuka_(music)",
+    "https://www.wikidata.org/wiki/Q5738644",
+    "https://es.wikipedia.org/wiki/Cachimbo_(danza)"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

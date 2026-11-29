@@ -2,7 +2,7 @@
  "slug": "dabus",
  "name": "Dabus",
  "pack_version": "e2",
- "built_at": "2026-11-28T19:18:05Z",
+ "built_at": "2026-11-29T20:12:41Z",
  "researched_at": "2026-11-28T17:46:31Z",
  "qc_score": 9.3,
  "status": "withheld-chapters",
@@ -68,7 +68,7 @@
      "This is Dabus. 18th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (ZBqQg0p6Fis)",
      "Title card: Dabus · Malaysia · 18th century"
     ],
     "music": "theme (30 s)"
@@ -106,7 +106,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (ZBqQg0p6Fis)",
      "Signature moves — MISSING"
     ],
     "music": "diegetic (the video's own sound), underscore under narration",
@@ -263,7 +263,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "ZBqQg0p6Fis",
+   "checked_by_vision_model": true,
+   "title": "Artis Tari KSP - Dabus (Dance Music Video)"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -338,7 +342,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "the how-it-is-danced section",
@@ -353,6 +356,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "aa394528dae3a07ab73ff501a7675cbeae86795fc4df56f145d1c04b5096a4f1",
- "hero_checked": null
+ "input_fingerprint": "58a78a7f3707dd71acccb9c61083e3a5732ca3f715550694115e487d8b79ace8",
+ "hero_checked": "pass"
 }

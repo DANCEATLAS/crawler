@@ -33,6 +33,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ka%C5%9F%C4%B1k_Havas%C4%B1",
   "wikidata_qid": "Q6381954",
   "unesco": false,
+  "hero_video_youtube_id": "l0cVYFU4lxM",
+  "video_stack": [
+   {
+    "youtube_id": "l0cVYFU4lxM",
+    "role": "hero",
+    "title": "kaşık havası 🥄#dance #emirdağ #ankaraoyunhavaları #düğün #oyun #keşfet #keşfet #oyunhavası #tiktok",
+    "channel": "Ramazan Akkaş",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -45,7 +55,15 @@
   "pipeline_version": "v3.3",
   "profile_long": "Kaşık Havası, translating literally as 'spoon tune' and frequently designated as Kaşık Oyunları or 'spoon dances' in Turkish and Khoros koutalion (Χορός κουταλιών) in Greek, represents a vibrant vernacular dance form primarily rooted across the Mediterranean region. While cataloged historically within both Turkish and Greek folk repertories, the tradition is distinguished by its direct integration of idiophonic percussion into the dancer's movement. Rather than functioning purely as visual accompaniment to external melody, the performers themselves actively generate the rhythmic scaffolding of the dance by playing pairs of carved wooden spoons throughout each piece.\n\nThe dance does not adhere to a single uniform choreography across its geographic expanse. Instead, Kaşık Havası encompasses a varying structure of performance, spatial arrangement, melodic material, and rhythmic interpretation depending on regional execution. Central to every variation, however, is the perpetual presence of wooden spoons, which are held and clicked in specific rhythmic meters—predominantly 2/4 or 4/4 measures. Dancers coordinate their stepping patterns and torso alignment with the rapid percussive snapping of the spoons, creating complex counterpoints against the underlying melodic accompaniment.\n\nMusically, Kaşık Havası is traditionally accompanied by local folk songs performed on a dedicated suite of acoustic instruments. Foundational historical arrangements utilized the beast bow—an archaic bowed instrument—which in later eras was predominantly replaced by the folk violin. Harmonic and rhythmic melodic propulsion is provided by the bağlama (a long-necked plucked lute) alongside the fluid, ornamental lines of the clarinet. Together with the singing of folk melodies, this ensemble produces a driving, festive environment where the wooden clatter of the dancers' spoons cuts through the instrumental texture as an essential lead percussive voice.\n\nWhile detailed historical accounts of specific regional costumes and codified technical steps are diverse and vary across community settings, the core identity of the dance remains tied to its celebratory social context across Mediterranean communities. Whether performed in informal communal gatherings or staged presentations, the genre showcases an enduring cross-cultural heritage where song, footwork, and percussion merge through simple carved wooden utensils.",
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-11-29T19:38:34Z",
+   "soft_fail": [
+    "not_vertical"
+   ]
+  }
  },
  "profile": {
   "sections": {
@@ -216,49 +234,97 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "File:Konya Köklüce Köyü Kaşık Oyunları.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Konya_K%C3%B6kl%C3%BCce_K%C3%B6y%C3%BC_Ka%C5%9F%C4%B1k_Oyunlar%C4%B1.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "Yöresel Oyunlar / Wikimedia Commons / CC BY 3.0",
+    "description": "",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKonya_K%C3%B6kl%C3%BCce_K%C3%B6y%C3%BC_Ka%C5%9F%C4%B1k_Oyunlar%C4%B1.webm",
+    "source": "commons"
+   }
+  ],
   "researched_at": "2026-11-28T17:50:34Z",
   "qc_score": 9.45
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "signature_moves": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "l0cVYFU4lxM",
+   "url": "https://www.youtube.com/watch?v=l0cVYFU4lxM",
+   "analysed_on": "2026-11-29",
+   "observation": {
+    "setting": "outdoor paved road in a rural setting with hills and a village in the background",
+    "dancers": "solo male dancer",
+    "formation_and_space": "solo performance moving back and forth along the road",
+    "posture": "upright torso with relaxed, slightly bent knees and upright weight shifts",
+    "footwork": "bouncing step-touch and side-to-side steps coordinated with the beat; exact foot contact and rapid weight changes are occluded by video quality",
+    "arms_and_hands": "arms held open and bent at elbows with fingers clicking or gesturing as if holding spoons",
+    "hips_and_torso": "subtle side-to-side torso sway and shoulder movement",
+    "partnering": "none",
+    "levels_jumps_turns": "upright level with occasional small pivots and turns",
+    "costume_and_props": "grey hoodie, black jacket, blue jeans, and dark sneakers; no physical spoons visible in hands",
+    "cannot_infer": "low resolution prevents seeing exact foot placements, finger positioning, and whether spoons are actually held",
+    "music_heard": {
+     "instruments": [
+      "string instrument",
+      "percussion"
+     ],
+     "vocals": "solo male",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "bouncing step with arms wide and elbows bent, mimicking spoon playing"
+     },
+     {
+      "start_s": 16,
+      "end_s": 22,
+      "what": "turning while keeping arms raised and clicking fingers"
+     },
+     {
+      "start_s": 33,
+      "end_s": 38,
+      "what": "side step with head turns and arm framing"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/kas-k-havas.json"
  },
- "fingerprint": "58f2a34260eff86a",
- "updated": "2026-11-28"
+ "fingerprint": "4c167148ee42d5f7",
+ "updated": "2026-11-29"
 }

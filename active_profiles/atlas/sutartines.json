@@ -1,0 +1,150 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex polyphonic vocal parts"
+        ],
+        "counts": "Simplified 1-2, 1-2 rhythm.",
+        "duration_minutes": "3",
+        "game_version": "A circle game where children walk and link arms, changing direction when the refrain changes."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "stamping",
+          "balance-heavy movements"
+        ],
+        "counts": "Simplified 2/4 counts.",
+        "seated_version": "Perform the vocal canon while seated, focusing on rhythmic hand-clapping instead of foot-stamping.",
+        "standing_version": "Hold onto a stable support while performing the walking step in place.",
+        "tempo_and_range": "Reduced tempo to ensure comfort."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Linking arms with partners.",
+      "difficulty": "beginner",
+      "footwork": "Stamping feet.",
+      "formation_and_space": "Circle or star formation.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Group-based, linking arms.",
+      "posture": "Reserved and upright.",
+      "signature_moves": [
+        {
+          "description": "Walking in a circle while linked arm-in-arm.",
+          "name": "Circle walk"
+        }
+      ],
+      "tempo_feel": "Moderate and reserved.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "skudučiai (panpipes)",
+        "kanklės (zither)",
+        "horns",
+        "wooden trumpets (daudytės)"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "austere",
+        "spirited",
+        "humorous",
+        "syncopated"
+      ],
+      "musical_form": "Multipart songs with two equal-length parts.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Syncopated, creating rhythmic counterpoint.",
+      "sound_description": "A dense, pulsing texture created by two or more voices singing in dissonant seconds, often featuring rhythmic syncopation and repetitive refrains with non-lexical syllables.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Polyphonic, dissonant seconds, canon, heterophony."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Form a circle or star shape with partners.",
+        "Link arms with adjacent dancers.",
+        "Walk in a moderate, steady tempo.",
+        "Stamp feet in rhythm with the syncopated vocal pulse."
+      ],
+      "formation": "Circle or star formation.",
+      "level_notes": "Beginner: Focus on maintaining the steady walking pace while listening to the staggered vocal entries.",
+      "rhythm": "Typically 2/4 time with syncopated rhythms."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "9cbff18bf40a9624263bec8f99416fd5b898c4691ea25759c05a9208193174f2",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific, documented spatial patterns for the 'star' formation mentioned in the UNESCO source? Evidence needed: Ethnographic field notes from the Lithuanian Folk Culture Centre."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:sutartines",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Sutartinės",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "a979387f1fbed66e",
+      "next_evidence": "Ethnographic field notes from the Lithuanian Folk Culture Centre.",
+      "question": "Are there specific, documented spatial patterns for the 'star' formation mentioned in the UNESCO source?",
+      "source": "https://ich.unesco.org/en/RL/00433",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide precise choreography for the movement_profile."
+    }
+  ],
+  "research_file": "research_results/sutartines.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "sutartines",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Folk_songs_of_Lithuania",
+    "https://www.wikidata.org/wiki/Q988502",
+    "https://fr.wikipedia.org/wiki/Sutartinė",
+    "https://pt.wikipedia.org/wiki/Sutartinė",
+    "https://de.wikipedia.org/wiki/Sutartinė",
+    "https://ich.unesco.org/en/RL/00433"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

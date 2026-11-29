@@ -1,0 +1,141 @@
+{
+ "youtube_id": "ryWGbu7Ubr8",
+ "slug": "kalamatianos",
+ "dance": "Kalamatianos",
+ "title": "How to Dance Kalamatiano - Greek Wedding",
+ "channel": "George Stellas",
+ "viewer_ratio": 2.0,
+ "analysed_at": "2026-11-29T19:52:10Z",
+ "url": "https://www.youtube.com/watch?v=ryWGbu7Ubr8",
+ "evidence_version": 2,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher breaks down the twelve steps of the traditional Greek dance step-by-step with counts and demonstrates hand placements for circle dancing. He combines verbal explanations with visual demonstrations alongside a partner.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:03",
+    "segment": "intro",
+    "note": "Teacher introduces the dance tutorial for a Greek wedding."
+   },
+   {
+    "t": "0:49",
+    "segment": "breakdown",
+    "note": "Teacher explains the 12-step count and rhythm."
+   },
+   {
+    "t": "1:17",
+    "segment": "breakdown",
+    "note": "Teacher breaks down steps 1 through 3."
+   },
+   {
+    "t": "1:59",
+    "segment": "breakdown",
+    "note": "Teacher breaks down steps 4 through 7."
+   },
+   {
+    "t": "2:56",
+    "segment": "breakdown",
+    "note": "Teacher breaks down steps 8 through 12 and introduces the rocker step."
+   },
+   {
+    "t": "4:34",
+    "segment": "context",
+    "note": "Teacher explains circle dance handholds and positioning."
+   },
+   {
+    "t": "5:30",
+    "segment": "music_practice",
+    "note": "Teacher and partner demonstrate the dance to music."
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8-9-10-11-12",
+  "cues": [
+   "1 behind 2",
+   "7 8 rocker step"
+  ],
+  "metaphors": [
+   "walking in place",
+   "rocker step"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Going to the front or back of the dance circle incorrectly"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Kalamatianos Basic Steps",
+    "counts": "1 to 12",
+    "description": "A 12-step traditional Greek dance featuring a step behind and a rocker step."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear counting and step-by-step breakdown",
+    "Demonstration with a partner to music"
+   ],
+   "what_hinders": [
+    "Quick transitions between spoken instruction and movement demonstration"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:49",
+    "text": "The Kalamatianos is a 12-step dance and there is a beat that you need to keep in your head."
+   },
+   {
+    "t": "1:27",
+    "text": "The second step is the only step in the dance that goes behind."
+   },
+   {
+    "t": "2:59",
+    "text": "This is called a rocker step because you're really rocking and not picking up your back foot."
+   },
+   {
+    "t": "4:46",
+    "text": "Don't ever come into a Greek dance circle never having done it before and go to the front of the line."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 1,
+    "end_s": 5,
+    "topic": "teaching",
+    "observation": "Teacher stands facing the camera with hands behind his back to introduce the lesson.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "footwork placement",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 118,
+    "end_s": 126,
+    "topic": "movement",
+    "observation": "Teacher demonstrates stepping to the right from a neutral standing position.",
+    "viewpoint": "back, unmirrored",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Using a physical line on the floor to reference foot positions during the breakdown of steps."
+ },
+ "attempts": 1
+}

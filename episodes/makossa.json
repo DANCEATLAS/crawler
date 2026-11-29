@@ -2,9 +2,9 @@
  "slug": "makossa",
  "name": "makossa",
  "pack_version": "e2",
- "built_at": "2026-11-24T03:20:28Z",
- "researched_at": "2026-11-21T18:44:59Z",
- "qc_score": 9.0,
+ "built_at": "2026-11-29T20:12:41Z",
+ "researched_at": "2026-11-29T19:24:29Z",
+ "qc_score": 8.7,
  "status": "draft",
  "release_status": "not_validated",
  "sacred": false,
@@ -45,7 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A Cameroonian music historian or dance practitioner with expertise in Sawa culture.",
+   "persona": "A music historian or local Cameroonian dance expert",
    "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
   },
   "pronunciation": [
@@ -61,7 +61,7 @@
     "title": "Cold open",
     "duration_s": 35,
     "narration": [
-     "The Beat That Conquered the World: The Story of Makossa",
+     "The Beat That Conquered the World",
      "This is makossa. 20th century."
     ],
     "on_screen": [
@@ -75,8 +75,9 @@
     "title": "Where and when",
     "duration_s": 70,
     "narration": [
-     "Makossa originated in the 1950s in Douala, Cameroon, coined by Nelle Eyoum.",
-     "It developed from the confluence of traditional Sawa rhythms like assiko and ambasse bey with international influences including highlife, Congolese rumba, and funk."
+     "Makossa originated in the 1950s in Douala, Cameroon, from the Duala dance 'kossa'.",
+     "It was shaped by the confluence of local rhythms like assiko and ambasse bey with international influences including Congolese rumba, highlife, and later, funk and disco.",
+     "The term was coined by Nelle Eyoum to stimulate dancers during the 'secousse' section of a performance."
     ],
     "on_screen": [
      "Map: Cameroon · Africa",
@@ -89,8 +90,8 @@
     "title": "When it is danced",
     "duration_s": 60,
     "narration": [
-     "Makossa serves as a form of social expression and celebration.",
-     "The term 'kossa' functions as a stimulus to increase the fervency of the dance, reflecting a desire for cultural sovereignty and modern urban identity.",
+     "Makossa serves as a pillar of Cameroonian urban culture.",
+     "It is a celebratory dance used for social gatherings and entertainment, historically linked to the period of decolonization and the search for cultural sovereignty.",
      "Today it is a living tradition."
     ],
     "on_screen": [
@@ -103,31 +104,32 @@
     "title": "Watch it",
     "duration_s": 75,
     "narration": [
-     "The dance is characterized by energetic, suggestive hip movements and contortions.",
-     "It is performed to stimulate high energy on the dance floor, particularly during the frenzied 'secousse' parts of a song.",
      "Watch for secousse."
     ],
     "on_screen": [
      "Hero video full screen, 30–45 s (-NyJDecUdSE)",
      "Captions name each signature move as it appears"
     ],
-    "music": "diegetic (the video's own sound), underscore under narration"
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced"
+    ]
    },
    {
     "code": "music",
     "title": "Listen",
     "duration_s": 70,
     "narration": [
-     "The music features a strong electric bass rhythm, prominent brass sections, and syncopated guitar work.",
-     "Percussion often includes the bottle as an idiophone.",
-     "Listen for the electric bass, brass section, guitar, bottle (idiophone).",
+     "Makossa is defined by a strong electric bass, a prominent brass section, and guitar accompaniment.",
+     "It uses a 'call and response' vocal structure.",
+     "Listen for the electric bass, brass section, guitar, drum set.",
      "The pulse is 4/4 at about 150 beats a minute.",
-     "A driving, bass-heavy sound characterized by syncopated guitar picking, prominent brass stabs, and a rhythmic, percussive use of the bottle."
+     "A high-energy urban sound characterized by a driving, syncopated electric bass line, bright brass fanfares, and intricate guitar picking, often featuring a call-and-response vocal structure."
     ],
     "on_screen": [
      "Instrument names on screen as each is mentioned",
-     "Listen later: Soul Makossa — Manu Dibango; Zamina mina (Zangalewa) — Golden Sounds; Soul Makossa — Manu Dibango (1993)",
-     "Waveform or rhythm-pattern graphic: syncopated bass-driven groove"
+     "Listen later: Soul Makossa — Manu Dibango; Zamina mina (Zangalewa) — Golden Sounds; Soul Makossa — Manu Dibango (1994)",
+     "Waveform or rhythm-pattern graphic: syncopated electric bass, prominent brass, guitar-picking"
     ],
     "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
    },
@@ -136,8 +138,8 @@
     "title": "The costume and the setting",
     "duration_s": 60,
     "narration": [
-     "Historically associated with urban 'palm wine bars' and popular balls known as 'bol' in Douala.",
-     "It evolved in settings where electricity and modern musical equipment became available to local musicians."
+     "Historically performed in 'palm wine bars' and urban social spaces in Douala.",
+     "No specific traditional costume is described in the sources."
     ],
     "on_screen": [
      "Image gallery: 1 licensed images with attribution",
@@ -153,9 +155,9 @@
     "title": "The people",
     "duration_s": 60,
     "narration": [
-     "Key figures include Nelle Eyoum, Manu Dibango, Eboa Lotin, François Missé Ngoh, Sam Fan Thomas, and Toto Guillaume.",
-     "Makassi is a lighter, more commercial variant of makossa popularized by Sam Fan Thomas in the 1980s.",
-     "Makossa is an evolutionary offshoot of traditional Sawa rhythms (assiko, ambasse bey, essewe) influenced by Congolese rumba, Ghanaian highlife, and American funk/disco."
+     "Key figures include Nelle Eyoum (coiner of the term), Manu Dibango (global popularizer), Eboa Lotin, François Missé Ngoh, Sam Fan Thomas (popularizer of makassi), and Toto Guillaume.",
+     "Makassi is a lighter, more commercial variation of makossa popularized by Sam Fan Thomas in the 1980s.",
+     "Makossa is a descendant of Duala traditional dances and is influenced by assiko, ambasse bey, Congolese rumba, highlife, and Western funk/disco."
     ],
     "on_screen": [
      "Names on screen as they are spoken",
@@ -168,9 +170,8 @@
     "title": "Family tree",
     "duration_s": 40,
     "narration": [
-     "makossa is parent of assiko: Makossa is considered a slowed-down, modernized version of assiko.",
-     "makossa is parent of ambasse bey: A traditional Sawa rhythm that influenced the development of makossa.",
-     "makossa is sibling of soukous: Similar musical structure, though makossa is distinguished by its specific bass and brass focus."
+     "makossa is influence of assiko: Makossa is considered a slowed-down version of assiko.",
+     "makossa is sibling of soukous: Both genres share rhythmic similarities, though makossa is distinguished by stronger bass and brass."
     ],
     "on_screen": [
      "Graph: the connections with their relation labels"
@@ -196,7 +197,7 @@
     "title": "Until next time",
     "duration_s": 25,
     "narration": [
-     "Discover how a simple shout in a Douala street grew into a global musical phenomenon.",
+     "Discover the story of Makossa, the Cameroonian rhythm that traveled from the streets of Douala to the global stage.",
      "Sources: 6 references are listed with the profile."
     ],
     "on_screen": [
@@ -211,7 +212,7 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "the first steps of makossa",
+   "goal": "Understand the rhythm",
    "level": "beginner",
    "scenes": [
     {
@@ -219,9 +220,9 @@
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: the first steps of makossa.",
+      "Chapter 1 — First steps. Today: Understand the rhythm.",
       "Level: beginner. ",
-      "Your instructor: A Cameroonian music historian or dance practitioner with expertise in Sawa culture."
+      "Your instructor: A music historian or local Cameroonian dance expert"
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -233,7 +234,7 @@
      "title": "Body and posture",
      "duration_s": 60,
      "narration": [
-      "suggestive hip movements and contortions"
+      "suggestive hip movements"
      ],
      "on_screen": [
       "Instructor front then side view; freeze-frame on validated posture"
@@ -246,7 +247,7 @@
      "duration_s": 60,
      "narration": [
       "Count: 5-6-7-8 / 1-2-3-4. The meter is 4/4.",
-      "Rhythm pattern: syncopated bass-driven groove.",
+      "Rhythm pattern: syncopated electric bass, prominent brass, guitar-picking.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -335,8 +336,8 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: the first steps of makossa.",
-      "Makossa serves as a form of social expression and celebration.",
+      "You can now: Understand the rhythm.",
+      "Makossa serves as a pillar of Cameroonian urban culture.",
       "Next: Chapter 2."
      ],
      "on_screen": [
@@ -360,7 +361,7 @@
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of makossa.",
       "Level: intermediate. ",
-      "Your instructor: A Cameroonian music historian or dance practitioner with expertise in Sawa culture."
+      "Your instructor: A music historian or local Cameroonian dance expert"
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -372,7 +373,7 @@
      "title": "Body and posture",
      "duration_s": 60,
      "narration": [
-      "suggestive hip movements and contortions"
+      "suggestive hip movements"
      ],
      "on_screen": [
       "Instructor front then side view; freeze-frame on validated posture"
@@ -385,7 +386,7 @@
      "duration_s": 60,
      "narration": [
       "Count: 5-6-7-8 / 1-2-3-4. The meter is 4/4.",
-      "Rhythm pattern: syncopated bass-driven groove.",
+      "Rhythm pattern: syncopated electric bass, prominent brass, guitar-picking.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -415,7 +416,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "secousse: A frenzied, high-energy section of the dance intended to increase the fervency of the movement."
+      "secousse: A frenzied, high-energy section of the dance designed to stimulate partners."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -475,7 +476,7 @@
      "duration_s": 40,
      "narration": [
       "You can now: the building the dance of makossa.",
-      "Key figures include Nelle Eyoum, Manu Dibango, Eboa Lotin, François Missé Ngoh, Sam Fan Thomas, and Toto Guillaume.",
+      "Key figures include Nelle Eyoum (coiner of the term), Manu Dibango (global popularizer), Eboa Lotin, François Missé Ngoh, Sam Fan Thomas (popularizer of makassi), and Toto Guillaume.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -499,7 +500,7 @@
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of makossa.",
       "Level: advanced. ",
-      "Your instructor: A Cameroonian music historian or dance practitioner with expertise in Sawa culture."
+      "Your instructor: A music historian or local Cameroonian dance expert"
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -511,7 +512,7 @@
      "title": "Body and posture",
      "duration_s": 60,
      "narration": [
-      "suggestive hip movements and contortions"
+      "suggestive hip movements"
      ],
      "on_screen": [
       "Instructor front then side view; freeze-frame on validated posture"
@@ -524,7 +525,7 @@
      "duration_s": 60,
      "narration": [
       "Count: 5-6-7-8 / 1-2-3-4. The meter is 4/4.",
-      "Rhythm pattern: syncopated bass-driven groove.",
+      "Rhythm pattern: syncopated electric bass, prominent brass, guitar-picking.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -554,7 +555,7 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "secousse: A frenzied, high-energy section of the dance intended to increase the fervency of the movement."
+      "secousse: A frenzied, high-energy section of the dance designed to stimulate partners."
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
@@ -614,7 +615,7 @@
      "duration_s": 40,
      "narration": [
       "You can now: the dancing it fully of makossa.",
-      "Makossa is an evolutionary offshoot of traditional Sawa rhythms (assiko, ambasse bey, essewe) influenced by Congolese rumba, Ghanaian highlife, and American funk/disco.",
+      "Makossa is a descendant of Duala traditional dances and is influenced by assiko, ambasse bey, Congolese rumba, highlife, and Western funk/disco.",
       "You know the dance. Go and dance it with people."
      ],
      "on_screen": [
@@ -632,28 +633,29 @@
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
   "tempo_bpm": 150,
   "meter": "4/4",
-  "rhythm_pattern": "syncopated bass-driven groove",
+  "rhythm_pattern": "syncopated electric bass, prominent brass, guitar-picking",
   "instruments": [
    "electric bass",
    "brass section",
    "guitar",
-   "bottle (idiophone)",
-   "drum set"
+   "drum set",
+   "synthesizers",
+   "bottle (idiophone)"
   ],
-  "vocal_style": "lead vocalist with backup choir",
-  "musical_form": null,
+  "vocal_style": null,
+  "musical_form": "verse-chorus with sebene sections",
   "mood": [
    "energetic",
    "frenzied",
-   "rhythmic"
+   "syncopated"
   ],
-  "sound_description": "A driving, bass-heavy sound characterized by syncopated guitar picking, prominent brass stabs, and a rhythmic, percussive use of the bottle.",
+  "sound_description": "A high-energy urban sound characterized by a driving, syncopated electric bass line, bright brass fanfares, and intricate guitar picking, often featuring a call-and-response vocal structure.",
   "listen_before_composing": [
    "Soul Makossa — Manu Dibango",
    "Zamina mina (Zangalewa) — Golden Sounds",
-   "Soul Makossa — Manu Dibango (1993)"
+   "Soul Makossa — Manu Dibango (1994)"
   ],
-  "prompt": "Original instrumental composition in the musical world of makossa (Cameroon). Meter 4/4. Tempo about 150 bpm. Rhythm pattern: syncopated bass-driven groove. Instruments: electric bass, brass section, guitar, bottle (idiophone), drum set. Vocal style: lead vocalist with backup choir. Mood: energetic, frenzied, rhythmic. It should sound like this: A driving, bass-heavy sound characterized by syncopated guitar picking, prominent brass stabs, and a rhythmic, percussive use of the bottle. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "prompt": "Original instrumental composition in the musical world of makossa (Cameroon). Meter 4/4. Tempo about 150 bpm. Rhythm pattern: syncopated electric bass, prominent brass, guitar-picking. Instruments: electric bass, brass section, guitar, drum set, synthesizers, bottle (idiophone). Form: verse-chorus with sebene sections. Mood: energetic, frenzied, syncopated. It should sound like this: A high-energy urban sound characterized by a driving, syncopated electric bass line, bright brass fanfares, and intricate guitar picking, often featuring a call-and-response vocal structure. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -695,7 +697,7 @@
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
    "restricted_attire": false,
-   "from_sources": "Historically associated with urban 'palm wine bars' and popular balls known as 'bol' in Douala. It evolved in settings where electricity and modern musical equipment became available to local musicians.",
+   "from_sources": "Historically performed in 'palm wine bars' and urban social spaces in Douala. No specific traditional costume is described in the sources.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3AFemale_Makossa_Dancer_-_Enugu_State_-_Nigeria_-_01.jpg"
    ],
@@ -733,13 +735,12 @@
    }
   ],
   "motifs": [
-   "Douala street scenes",
-   "Vintage vinyl records",
-   "Electric bass guitars",
-   "Archival footage of 1970s dance halls"
+   "Archival footage of Douala in the 1950s",
+   "Vinyl records of early makossa",
+   "Close-ups of electric bass playing"
   ],
-  "costume_notes": "Historically associated with urban 'palm wine bars' and popular balls known as 'bol' in Douala. It evolved in settings where electricity and modern musical equipment became available to local musicians.",
-  "setting_notes": "Makossa serves as a form of social expression and celebration. The term 'kossa' functions as a stimulus to increase the fervency of the dance, reflecting a desire for cultural sovereignty and modern urban identity.",
+  "costume_notes": "Historically performed in 'palm wine bars' and urban social spaces in Douala. No specific traditional costume is described in the sources.",
+  "setting_notes": "Makossa serves as a pillar of Cameroonian urban culture. It is a celebratory dance used for social gatherings and entertainment, historically linked to the period of decolonization and the search for cultural sovereignty.",
   "map": {
    "country": "Cameroon",
    "region": "Africa",
@@ -792,6 +793,7 @@
  },
  "gaps": [
   "licensed images (3 needed)",
+  "the how-it-is-danced section",
   "teaching steps written out",
   "what to avoid / common mistakes"
  ],
@@ -806,6 +808,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "f02f21a09987c926a6f2be62da87f6f754fc6d344cbea76d43036d72e35a68a1",
+ "input_fingerprint": "d18d633db32e2cdb51822cadc7175a7d3ddb6c2e00d958509a580a51ec902784",
  "hero_checked": "pass"
 }

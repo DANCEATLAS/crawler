@@ -1,0 +1,136 @@
+{
+ "youtube_id": "swId_MFHywI",
+ "slug": "breaking",
+ "dance": "Breaking",
+ "title": "Learn How To Breakdance | Beginner Windmills Pt. 1 | Power Move Basics",
+ "channel": "VincaniTV",
+ "viewer_ratio": 1.33,
+ "analysed_at": "2026-11-29T19:54:36Z",
+ "url": "https://www.youtube.com/watch?v=swId_MFHywI",
+ "evidence_version": 2,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher breaks down complex power moves into digestible beginner steps with clear verbal instructions. He uses repetition and explicit positioning details to guide learners through each phase of the movement.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:15",
+    "segment": "intro",
+    "note": "Introduction to the windmill tutorial"
+   },
+   {
+    "t": "0:19",
+    "segment": "context",
+    "note": "Explaining prerequisites like the backspin"
+   },
+   {
+    "t": "0:35",
+    "segment": "breakdown",
+    "note": "Step-by-step breakdown of windmill entry and motion"
+   },
+   {
+    "t": "1:36",
+    "segment": "mistakes",
+    "note": "Addressing common mistakes like shoulder burn and how to avoid landing flat"
+   },
+   {
+    "t": "2:38",
+    "segment": "slow_practice",
+    "note": "Practicing repetitions of 5 consecutive windmills"
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5",
+  "cues": [
+   "tuck your shoulder in",
+   "kick your leg out",
+   "turn to your left hand"
+  ],
+  "metaphors": [
+   "cricket position"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": 5
+  },
+  "common_mistakes": [
+   "Landing on shoulder causing windmill burns",
+   "Not tucking the shoulder in"
+  ],
+  "safety": [
+   "Make sure you tuck your shoulder in so you don't land on it and get windmill burns"
+  ],
+  "steps_taught": [
+   {
+    "name": "Backspin",
+    "counts": "",
+    "description": "Spinning on the back with legs open"
+   },
+   {
+    "name": "Windmill Beginner Entry",
+    "counts": "1-5",
+    "description": "Transitioning from backspin through cricket position back into windmill"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear demonstration from multiple angles",
+    "Breaking down the move into smaller components"
+   ],
+   "what_hinders": [
+    "Fast initial demonstration without prior slow explanation"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:19",
+    "text": "Windmills is a move that actually takes a little bit of time to get."
+   },
+   {
+    "t": "1:41",
+    "text": "First when you're dropping to your back, you want to make sure you tuck this shoulder in."
+   },
+   {
+    "t": "2:39",
+    "text": "The last thing you need to know is how to actually train your windmills to keep going."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 19,
+    "end_s": 35,
+    "topic": "teaching",
+    "observation": "Teacher sitting on the floor explaining the prerequisite backspin",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 35,
+    "end_s": 134,
+    "topic": "movement",
+    "observation": "Demonstrating slow motion windmill transition on the floor",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "friction of floor surface",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Structuring the learning progression into three separate tutorials (beginner with hands, intermediate from standing, advanced no hands)."
+ },
+ "attempts": 1
+}

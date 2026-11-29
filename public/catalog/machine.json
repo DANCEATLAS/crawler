@@ -1,29 +1,22 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-11-28T19:18:55Z",
+ "generated_at": "2026-11-29T20:13:47Z",
  "last_night": {
-  "date": "2026-11-28",
-  "started": "2026-11-28T17:38:02Z",
-  "finished": "2026-11-28T19:18:54Z",
-  "minutes": 101,
-  "questions": 326,
+  "date": "2026-11-29",
+  "started": "2026-11-29T17:57:22Z",
+  "finished": "2026-11-29T20:13:45Z",
+  "minutes": 136,
+  "questions": 310,
   "unanswered": 0,
   "stages": 13,
   "errors": [],
   "trouble": [
-   "research: model trouble: waited_seconds 90, overloaded 31, unusable_answer 8, day_quota_used_up 5, timeout_or_network 3, model_gone 2",
-   "teaching: model trouble: waited_seconds 98",
-   "pedagogy: model trouble: unusable_answer 3"
+   "research: model trouble: overloaded 32, timeout_or_network 5, day_quota_used_up 5, unusable_answer 5, model_gone 1",
+   "teaching: model trouble: waited_seconds 139, overloaded 2, model_gone 2",
+   "pedagogy: model trouble: waited_seconds 135, unusable_answer 5, overloaded 3, model_gone 2"
   ]
  },
  "nights": [
-  {
-   "date": "2026-10-31",
-   "minutes": 83,
-   "questions": 0,
-   "unanswered": 0,
-   "errors": 0
-  },
   {
    "date": "2026-11-01",
    "minutes": 117,
@@ -222,23 +215,30 @@
   },
   {
    "date": "2026-11-28",
-   "minutes": 101,
+   "minutes": 102,
    "questions": 326,
+   "unanswered": 0,
+   "errors": 0
+  },
+  {
+   "date": "2026-11-29",
+   "minutes": 136,
+   "questions": 310,
    "unanswered": 0,
    "errors": 0
   }
  ],
  "counts": {
-  "listed": 1439,
-  "researched": 877,
-  "published": 734,
-  "active_ready": 46,
-  "one_short": 78,
-  "two_short": 74,
-  "three_to_five_short": 166,
-  "story_ready_teaching_withheld": 83,
-  "lessons_studied": 433,
-  "performances_observed": 492
+  "listed": 1451,
+  "researched": 902,
+  "published": 754,
+  "active_ready": 48,
+  "one_short": 80,
+  "two_short": 76,
+  "three_to_five_short": 176,
+  "story_ready_teaching_withheld": 86,
+  "lessons_studied": 467,
+  "performances_observed": 540
  },
  "line": [
   {
@@ -348,51 +348,60 @@
    "active_ready": 46,
    "lessons_studied": 433,
    "performances_observed": 492
+  },
+  {
+   "date": "2026-11-29",
+   "listed": 1451,
+   "researched": 902,
+   "published": 754,
+   "active_ready": 48,
+   "lessons_studied": 467,
+   "performances_observed": 540
   }
  ],
  "pace": {
-  "days": 12,
+  "days": 13,
   "per_night": {
-   "listed": 23.7,
-   "published": 31.2,
-   "active_ready": 3.4
+   "listed": 22.8,
+   "published": 30.4,
+   "active_ready": 3.3
   }
  },
  "blockers": [
   {
    "key": "footwork_counts",
    "label": "the steps with their counts",
-   "profiles": 413
+   "profiles": 423
   },
   {
    "key": "study_video",
    "label": "a lesson or performance the machine studied, with timestamps",
-   "profiles": 262
+   "profiles": 266
   },
   {
    "key": "mistakes",
    "label": "what to avoid: common mistakes or safety",
-   "profiles": 247
+   "profiles": 251
   },
   {
    "key": "hero_video",
    "label": "a hero video that passed the vision check",
-   "profiles": 204
+   "profiles": 208
   },
   {
    "key": "picture",
    "label": "a licensed picture or licensed footage",
-   "profiles": 182
+   "profiles": 186
   },
   {
    "key": "signature_moves",
    "label": "two or more signature moves",
-   "profiles": 179
+   "profiles": 180
   },
   {
    "key": "rhythm",
    "label": "tempo, meter or the teacher's count",
-   "profiles": 159
+   "profiles": 161
   },
   {
    "key": "posture",
@@ -400,19 +409,19 @@
    "profiles": 155
   },
   {
-   "key": "arms",
-   "label": "arms and hands",
-   "profiles": 121
-  },
-  {
    "key": "lesson_plan",
    "label": "ordered basic steps or a lesson ladder",
-   "profiles": 119
+   "profiles": 122
+  },
+  {
+   "key": "arms",
+   "label": "arms and hands",
+   "profiles": 120
   },
   {
    "key": "sound",
    "label": "the instruments and what the music sounds like",
-   "profiles": 104
+   "profiles": 103
   },
   {
    "key": "story",
@@ -427,7 +436,7 @@
   {
    "key": "status",
    "label": "known to be living, revived or historical",
-   "profiles": 30
+   "profiles": 28
   }
  ],
  "closest": [
@@ -489,6 +498,16 @@
    ],
    "need_keys": [
     "mistakes"
+   ]
+  },
+  {
+   "slug": "biyelgee",
+   "name": "Biyelgee",
+   "needs": [
+    "the steps with their counts"
+   ],
+   "need_keys": [
+    "footwork_counts"
    ]
   },
   {
@@ -589,6 +608,16 @@
    ],
    "need_keys": [
     "footwork_counts"
+   ]
+  },
+  {
+   "slug": "cinta-sayang",
+   "name": "Cinta Sayang",
+   "needs": [
+    "a licensed picture or licensed footage"
+   ],
+   "need_keys": [
+    "picture"
    ]
   },
   {
@@ -810,26 +839,6 @@
    "need_keys": [
     "picture"
    ]
-  },
-  {
-   "slug": "jig",
-   "name": "Jig",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
-   ]
-  },
-  {
-   "slug": "jota-aragonesa",
-   "name": "Jota Aragonesa",
-   "needs": [
-    "known to be living, revived or historical"
-   ],
-   "need_keys": [
-    "status"
-   ]
   }
  ],
  "owner": {
@@ -839,34 +848,30 @@
  },
  "study": {
   "topics": 80,
-  "topics_read": 69,
+  "topics_read": 71,
   "first": {
    "topics": 14,
    "read": 12
   },
-  "next": [
-   "spacing",
-   "varied_practice"
-  ],
-  "papers_read": 28,
-  "lessons_studied": 146,
-  "teachers_studied": 132,
-  "findings_checked": 296,
+  "papers_read": 29,
+  "lessons_studied": 156,
+  "teachers_studied": 142,
+  "findings_checked": 305,
   "practices": 37,
   "practices_in_dna": 32
  },
  "last_crawl": {
-  "at": "2026-11-28T16:52:31Z",
+  "at": "2026-11-29T16:56:44Z",
   "hero": {
-   "to_try": 26,
-   "tried": 26,
-   "found": 17
+   "to_try": 24,
+   "tried": 24,
+   "found": 11
   },
   "lessons": {
-   "due": 11,
-   "looked_at": 10,
-   "found": 6,
-   "second_looks": 1
+   "due": 14,
+   "looked_at": 13,
+   "found": 2,
+   "second_looks": 0
   },
   "viral": {
    "found": 0

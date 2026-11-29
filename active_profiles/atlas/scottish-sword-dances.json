@@ -1,13 +1,87 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms raised, hands posed in a specific manner",
+      "difficulty": "advanced",
+      "footwork": "Steps include Pas de Basque, toe and heel taps, and points within the four quadrants.",
+      "formation_and_space": "Solo dancer moving counter-clockwise around crossed swords",
+      "hips_and_torso": "Controlled, upright",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Solo (duo variants exist for Dirk Dance)",
+      "posture": "Upright, back straight, arms raised",
+      "signature_moves": [
+        {
+          "description": "Navigating the four quadrants of crossed swords without contact.",
+          "name": "Gille Chaluim Step"
+        }
+      ],
+      "tempo_feel": "Fast and precise",
+      "what_to_avoid": "Touching the blades with the feet"
+    },
+    "music_profile": {
+      "instruments": [
+        "Highland bagpipes"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "martial",
+        "energetic",
+        "precise"
+      ],
+      "musical_form": "Reel",
+      "reference_recordings": [
+        {
+          "artist": "Traditional",
+          "title": "Gille Chaluim"
+        }
+      ],
+      "rhythm_pattern": "Reel/Strathspey",
+      "sound_description": "High-pitched, drone-heavy bagpipe music with a driving, rhythmic pulse suitable for precise footwork.",
+      "tempo_bpm": "104-144",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Addressing the Swords",
+        "Open Pas de Basque",
+        "Toe and Heel",
+        "Pointing",
+        "Diagonal Points",
+        "Reverse Points"
+      ],
+      "formation": "Solo dancer over two crossed swords",
+      "level_notes": "Requires high agility and precision to avoid touching the blades.",
+      "rhythm": "Reel (slow section as strathspey, fast section as reel)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "bb73a7361bfbe063ca7a7d39a42409cf4c73b0ddb39bc3bbe059ed90a9ee5a6e",
+  "fingerprint": "dd7791bcb1e1e15493a297ebe90fc5cd5b3d88c3496e914dd143869fb7a25dae",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +89,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific biomechanical cues for the 'upright' posture in Highland dancing? Evidence needed: SOBHD official technical manual."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +117,18 @@
   ],
   "music_options": [],
   "name": "Scottish sword dances",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "18d11e68f4f3d95f",
+      "next_evidence": "SOBHD official technical manual.",
+      "question": "What are the specific biomechanical cues for the 'upright' posture in Highland dancing?",
+      "source": "https://de.wikipedia.org/wiki/Gillie_Callum",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure safe and accurate teaching for beginners."
+    }
+  ],
+  "research_file": "research_results/scottish-sword-dances.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +140,8 @@
   "slug": "scottish-sword-dances",
   "sources": [
     "https://en.wikipedia.org/wiki/Scottish_sword_dances",
-    "Source: Scottish sword dances on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Scottish_sword_dances"
+    "https://www.wikidata.org/wiki/Q117663",
+    "https://de.wikipedia.org/wiki/Gillie_Callum"
   ],
   "state": "researching",
   "video_evidence": []

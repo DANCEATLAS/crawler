@@ -117,6 +117,19 @@
    "checked_at": "2026-11-28T18:52:18Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "vmu6zM0N45Y",
+    "title": "Regency Dance Lesson",
+    "channel": "Riversdale Historic Site & Museum",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "quadrille",
    "waltz",
@@ -377,6 +390,114 @@
  },
  "lessons": [
   {
+   "youtube_id": "0Y8CqRlh3-k",
+   "url": "https://www.youtube.com/watch?v=0Y8CqRlh3-k",
+   "title": "Regency dance lesson",
+   "channel": "Atlanta Historic Dance",
+   "analysed_on": "2026-11-29",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-ready-go / 5-6-7-8",
+   "parts": [
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "intro",
+     "note": "Introduction and overview of deportment and honors"
+    },
+    {
+     "t": "3:43",
+     "seconds": 223,
+     "segment": "breakdown",
+     "note": "Explanation of five basic ballet positions"
+    },
+    {
+     "t": "4:40",
+     "seconds": 280,
+     "segment": "breakdown",
+     "note": "Detailed breakdown of the chassé step"
+    },
+    {
+     "t": "5:35",
+     "seconds": 335,
+     "segment": "music_practice",
+     "note": "Practicing chasséing to music"
+    },
+    {
+     "t": "6:20",
+     "seconds": 380,
+     "segment": "breakdown",
+     "note": "Explanation and demonstration of jeté assemblé"
+    },
+    {
+     "t": "7:21",
+     "seconds": 441,
+     "segment": "music_practice",
+     "note": "Combining chassés and jeté assemblé with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Ballet positions",
+     "description": "First through fifth ballet positions for posture and footwork."
+    },
+    {
+     "name": "Chassé",
+     "description": "Side stepping, closing, and hopping or stepping in rhythm."
+    },
+    {
+     "name": "Jeté Assemblé",
+     "description": "Leaping and brushing steps combined with assembly position."
+    }
+   ],
+   "cues": [
+    "Shoulders back stomach is tucked in",
+    "Chassé chassé chassé",
+    "Jeté assemblé"
+   ],
+   "images": [
+    "Imagine that you have a little string at the top of your head that is elongating your spine"
+   ],
+   "common_mistakes": [
+    "Slouching which does not show off your beautiful dress",
+    "Ladies sticking their hand out to turn instead of the gentleman offering"
+   ],
+   "teacher_style": "The teacher combines historical context, posture explanation, and precise footwork demonstrations in period attire. She breaks down complex steps into manageable components, blending verbal instruction with periodic music practice.",
+   "distinctive_method": "Integrating historical etiquette, posture advice, and period-specific deportment directly alongside dance steps.",
+   "what_works": [
+    "Clear visual demonstrations from different angles",
+    "Step-by-step progression from posture to basic steps to combinations with music"
+   ],
+   "what_hinders": [
+    "Lack of count-ins during some slow explanations"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher stands stationary facing the camera in full historical costume, delivering verbal introductions.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 440,
+     "end_s": 470,
+     "topic": "movement",
+     "observation": "Teacher turns to the side and demonstrates foot placement for chassé step.",
+     "viewpoint": "side, not mirrored",
+     "cannot_infer": "exact foot pressure",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "vmu6zM0N45Y",
    "url": "https://www.youtube.com/watch?v=vmu6zM0N45Y",
    "title": "Regency Dance Lesson",
@@ -529,6 +650,6 @@
   "polished": false,
   "file": "episodes/regency-dance.json"
  },
- "fingerprint": "92788e78fa08b694",
- "updated": "2026-11-28"
+ "fingerprint": "40312e1182869ef4",
+ "updated": "2026-11-29"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "biyelgee",
  "name": "Biyelgee",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MN"
@@ -11,7 +11,10 @@
   "slug": "biyelgee",
   "name": "Biyelgee",
   "country": "Mongolia",
+  "country_code": "MN",
+  "flag_emoji": "🇲🇳",
   "region": "Central Asia",
+  "family": "folk-circle",
   "era": "Mongolian nomadic tradition · UNESCO 2009",
   "tagline": "Mongolia's body dance — UNESCO-listed Urgent Safeguarding tradition where the dancer's body becomes the steppe itself.",
   "profile": "Biyelgee (Mongolian Cyrillic: Биелгээ) or Bii (Mongolian Cyrillic: Бий), is a traditional dance from Mongolia. Most of the country's regions have their own forms. The Western Mongols (Oirats) are particularly famous for their Biyelgee dance.",
@@ -21,7 +24,8 @@
    "Биелгээ",
    "Mongolian body dance",
    "Mongolian folk dance",
-   "Bijelgee"
+   "Bijelgee",
+   "Bii"
   ],
   "related": [
    "mongolian-tsam",
@@ -31,7 +35,11 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Biyelgee",
-   "Source: Biyelgee on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Biyelgee"
+   "Source: Biyelgee on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Biyelgee",
+   "https://www.wikidata.org/wiki/Q2904995",
+   "https://fr.wikipedia.org/wiki/Biyelgee",
+   "https://de.wikipedia.org/wiki/Bijelgee",
+   "https://ich.unesco.org/en/USL/00311"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Biyelgee",
   "wikidata_qid": "Q2904995",
@@ -57,6 +65,29 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 9.5,
+  "last_researched_at": "2026-11-29T19:33:05Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Biyelgee, also known as Bii, is a traditional folk dance originating from Mongolia, with particular prominence among Western Mongol Oirats and ethnic groups residing in the Khovd and Uvs provinces. The roots of Mongolian dance extend deep into history, with early references found in historical texts such as The Secret History of the Mongols, which records celebrations featuring dancing and feasting around the Many-Leaved Tree of Qorqonaq. Traditionally, Biyelgee is inextricably linked to the nomadic way of life, serving as both a form of artistic expression and a transmitter of cultural memory across generations.\n\nThe physical execution of Biyelgee is defined by severe spatial constraints. Because the dance is traditionally performed on the limited space before the hearth inside a nomadic ger (or yourte), dancers make practically no use of their feet. Instead, performances rely almost entirely on the upper body. Performers sit half-seated or cross-legged, utilizing intricate hand, shoulder, and torso movements to enact the daily labors and environment of pastoral herders. Gestures vividly portray milking cows, cooking, hunting, and household chores, alongside spiritual characteristics specific to different ethnic communities.\n\nMusical accompaniment is essential to Biyelgee, traditionally provided by instruments such as the tovshuur, the morin khuur (horse-headed fiddle), and the ikhel, sometimes played in combination. Certain variants, however, rely entirely on the human voice, such as the Buryat dance Yohor, where a solo singer improvises verses followed by a chorus. Each ethnic group within Mongolia maintains its own distinct expression and stylistic variation. For instance, Dörvöd and Torguud dancers accompany their movements with songs, while Bayid dancers perform with their knees bent outwards while balancing mugs filled with sour mare-milk, known as airag. Dörvöd dancers similarly balance airag mugs on their heads and hands, and Zakhchin dancers execute movements while squatting with the body inclined forward. Buryat dancers form circles, moving perpetually in the direction of the sun.\n\nCostumes and personal ornamentation further distinguish the regional traditions of Biyelgee. Dancers wear elaborate clothing and accessories featuring intricate color combinations, artistic patterns, embroidery, knitting, quilting, and leatherworking techniques, complemented by gold and silver jewelry specific to their community and clan. These performances play a central role in family and communal gatherings, including feasts, celebrations, weddings, and labor-related practices, thereby reinforcing ethnic identity, family unity, and mutual understanding.\n\nToday, Biyelgee faces significant preservation challenges. Traditionally transmitted through home-tutoring and apprenticeships within families and neighborhoods, the majority of active transmitters are now elderly, leading to a constant decline in practitioner numbers. This vulnerability prompted UNESCO to inscribe the Mongol Biyelgee on the List of Intangible Cultural Heritage in Need of Urgent Safeguarding in 2009, highlighting the urgent need to protect its diverse regional expressions from fading away.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 690,
+    "height": 1038,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Jamie Price / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg",
+    "description": "And more love."
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "not described in sources as a sacred dance; it is a traditional folk dance linked to daily life and ethnic identity.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -70,6 +101,308 @@
    "attan"
   ]
  },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Biyelgee is a traditional folk dance from Mongolia deeply rooted in nomadic heritage, with early historical references documented in The Secret History of the Mongols where participants danced around the Many-Leaved Tree of Qorqonaq.",
+   "how_it_is_danced": "The dance is performed while half-sitting or cross-legged on the limited space before the hearth inside a nomadic ger, utilizing hand, shoulder, and upper-body movements while making practically no use of the feet.",
+   "music_and_instruments": "Music is central to Biyelgee, featuring traditional instruments such as the tovshuur, morin khuur, and ikhel, as well as vocal-only accompaniment like the Buryat Yohor.",
+   "costume_and_setting": "Dancers wear ethnic-specific clothing and accessories featuring embroidery, knitting, quilting, leather techniques, and gold and silver jewelry, set inside the confined interior of a nomadic ger.",
+   "occasions_and_meaning": "Biyelgee is performed during family and community events such as feasts, celebrations, weddings, and labor practices, expressing ethnic identity and promoting community unity.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "Different ethnic groups exhibit distinct styles: Dörvöd and Torguud accompany dances with songs; Bayid dance with knees bent outwards balancing airag mugs; Dörvöd balance airag mugs on heads and hands; Zakhchin squat with bodies inclined forward; Buryats dance in sun-wise circles.",
+   "lineage": "Regarded as the original forebear of Mongolian national dances, originating directly from nomadic pastoral life."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Half-sitting or cross-legged posture near the hearth space",
+    "Hand and shoulder movements expressing household labor",
+    "Knee movements outwards in the Bayid style",
+    "Squatting with the body inclined forward in the Zakhchin style"
+   ],
+   "rhythm": "not described in sources",
+   "formation": "confined to the small space inside the ger or before the hearth",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "Biyelgee is performed while half-sitting or cross-legged.",
+    "source": "https://en.wikipedia.org/wiki/Biyelgee"
+   },
+   {
+    "text": "Hand, shoulder and leg movements express aspects of Mongol herders' everyday lifestyle.",
+    "source": "https://en.wikipedia.org/wiki/Biyelgee"
+   },
+   {
+    "text": "The most common instruments used for accompaniment are the tovshuur and morin khuur.",
+    "source": "https://en.wikipedia.org/wiki/Biyelgee"
+   },
+   {
+    "text": "Biyelgee is traditionally performed on the rather limited space before the hearth, so the dancers make practically no use of their feet.",
+    "source": "https://en.wikipedia.org/wiki/Biyelgee"
+   },
+   {
+    "text": "Biyelgee dancers wear clothing and accessories featuring embroidery and artistic patterns.",
+    "source": "https://ich.unesco.org/en/USL/00311"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 5,
+   "rate": 0.833
+  },
+  "images": [
+   {
+    "title": "File:Balafon Jamie.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 690,
+    "height": 1038,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Jamie Price",
+    "description": "And more love.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg",
+    "attribution": "Jamie Price / Wikimedia Commons / CC BY 2.0"
+   }
+  ],
+  "gaps": [
+   "Exact rhythm patterns and tempo BPM are not detailed in the sources.",
+   "Specific instructional step counts and teaching methodology are not provided."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "tovshuur",
+    "morin khuur",
+    "ikhel"
+   ],
+   "vocal_style": "human voice / solo singer with chorus",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "pastoral",
+    "expressive",
+    "nomadic"
+   ],
+   "reference_recordings": [],
+   "sound_description": "Accompanied by traditional strings such as the tovshuur, morin khuur, and ikhel, or exclusively by human voice."
+  },
+  "movement_profile": {
+   "posture": "half-sitting or cross-legged, upper body inclined forward in certain variants",
+   "footwork": "practically no use of feet due to the limited space before the hearth inside a ger",
+   "arms_and_hands": "hand and shoulder movements expressing everyday lifestyle, milking cows, cooking, hunting",
+   "hips_and_torso": "upper part of the body used for rhythmic movements expressing identity",
+   "formation_and_space": "performed on the rather limited space before the hearth inside a nomadic ger",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "Bayid knee balancing",
+     "description": "dancing with knees bent outwards, balancing mugs filled with sour mare-milk"
+    },
+    {
+     "name": "Dörvöd mug balancing",
+     "description": "balancing mugs filled with airag on heads and hands"
+    },
+    {
+     "name": "Zakhchin squat",
+     "description": "squatting while dancing with the body inclined forward"
+    }
+   ],
+   "levels_and_jumps": "low levels (half-sitting, cross-legged, squatting)",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "Dancing on the Steppe Without Moving Your Feet",
+   "logline": "Explore Biyelgee, the Mongolian nomadic dance performed entirely from the upper body inside a ger.",
+   "beats": [
+    "Introduction to the nomadic ger and hearth space",
+    "Examining historical roots in The Secret History of the Mongols",
+    "Demonstrating upper-body gestures for milking and hunting",
+    "Exploring regional variants like the Dörvöd and Bayid styles",
+    "Musical accompaniment by the tovshuur and morin khuur"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Learn basic upper-body posture and hand gestures",
+     "drills": [
+      "Half-sitting posture hold",
+      "Shoulder and hand milking gestures",
+      "Torso rhythm isolation"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Interior of a nomadic ger",
+    "Tovshuur and morin khuur instruments",
+    "Intricate ethnic embroidery on clothing",
+    "Airag mugs balanced on hands"
+   ],
+   "instructor_persona": "A traditional Mongolian dance transmitter grounded in regional heritage.",
+   "music_cue": "Traditional tovshuur and morin khuur melody."
+  },
+  "connections": [
+   {
+    "name": "Yohor",
+    "relation": "variant",
+    "note": "Buryat circle dance performed exclusively to human voice"
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the upper-body hand and shoulder gestures from a stable chair seat, mimicking herding and milking actions.",
+    "standing_version": "Perform upper-body movements while standing with a stable support, avoiding floor sitting or squatting.",
+    "tempo_and_range": "Reduced range of motion for shoulders and hands, slower tempo.",
+    "counts": "not described in sources",
+    "avoid": [
+     "deep squatting",
+     "cross-legged floor sitting",
+     "balancing heavy mugs"
+    ]
+   },
+   "children": {
+    "game_version": "A playful mirroring game where children use hand and arm gestures to imitate animal tracking and household chores.",
+    "duration_minutes": "5",
+    "counts": "not described in sources",
+    "avoid": [
+     "balancing liquid-filled mugs",
+     "prolonged cross-legged sitting"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-11-29T19:33:05Z",
+  "qc_score": 9.5
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
+  "via": {
+   "rhythm": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  },
+  "ritual_context": true
+ },
+ "lessons": [
+  {
+   "youtube_id": "JgK_DFYyEBo",
+   "url": "https://www.youtube.com/watch?v=JgK_DFYyEBo",
+   "title": "Mongolian Traditional Dance - Bayad Biyelgee (Beginner Lesson)",
+   "channel": "Hachapuri",
+   "analysed_on": "2026-11-29",
+   "level": "beginner",
+   "language": "Mongolian",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "Demonstration with a partner wearing traditional dress."
+    },
+    {
+     "t": "0:09",
+     "seconds": 9,
+     "segment": "intro",
+     "note": "Introduction to Bayad Biyelgee dance."
+    },
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "breakdown",
+     "note": "Detailed breakdown of the posture and arm movements."
+    },
+    {
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "other",
+     "note": "Explanation of the bowls used in the dance."
+    },
+    {
+     "t": "1:35",
+     "seconds": 95,
+     "segment": "breakdown",
+     "note": "Practicing with bowls on knees and arms moving."
+    },
+    {
+     "t": "3:15",
+     "seconds": 195,
+     "segment": "other",
+     "note": "Partner demonstration of errors and correct form."
+    },
+    {
+     "t": "6:07",
+     "seconds": 367,
+     "segment": "recap",
+     "note": "Final review of the posture and movements."
+    },
+    {
+     "t": "7:03",
+     "seconds": 423,
+     "segment": "music_practice",
+     "note": "Practicing the dance to traditional music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Bayad Biyelgee upper body and arm movement",
+     "counts": "1-8",
+     "description": "Squatting posture while moving arms and head side to side"
+    }
+   ],
+   "cues": [
+    "Мөр толгой гар",
+    "Нэг хоёр гурав дөрвөөр"
+   ],
+   "common_mistakes": [
+    "Moving body too much instead of isolating upper body and arms",
+    "Not keeping a stable squat posture"
+   ],
+   "safety": [
+    "Do not move your body too much; keep the lower body stable"
+   ],
+   "teacher_style": "The teacher breaks down traditional Biyelgee movements with clear verbal explanations and physical demonstrations. He uses a mix of solo instruction and guidance with a partner to illustrate common errors.",
+   "distinctive_method": "Using bowls placed on knees or held to emphasize posture and stability during the dance.",
+   "what_works": [
+    "Clear step-by-step breakdown of posture and arm movement",
+    "Demonstrations with a partner showing correct vs incorrect form"
+   ],
+   "what_hinders": [
+    "Fast speaking pace without visual captions for non-native speakers"
+   ],
+   "evidence": [
+    {
+     "start_s": 13,
+     "end_s": 25,
+     "topic": "movement",
+     "observation": "Teacher demonstrates squatting posture with subtle arm waves and head tilting from side to side.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight distribution on feet",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "xM5l11Mct9s",
@@ -116,6 +449,15 @@
    }
   }
  ],
- "fingerprint": "993c34405bf4fff0",
- "updated": "2026-11-25"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/biyelgee.json"
+ },
+ "fingerprint": "dcbfa7b719f18f85",
+ "updated": "2026-11-29"
 }

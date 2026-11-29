@@ -1,0 +1,168 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Over-twisting arms during turns",
+          "Tipping upper body backward"
+        ],
+        "counts": "Count 1-2-3-4 for complete turns",
+        "duration_minutes": "15",
+        "game_version": "Mirror walk game: follow a partner while maintaining steady eye-level handholds and matching side-steps."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid turns",
+          "Twisting handholds that strain shoulders",
+          "Deep knee bends"
+        ],
+        "counts": "1 step per beat, turning over 4 steady beats",
+        "seated_version": "Perform the alternating weight shift by lifting alternating heels while seated, keeping upper torso still.",
+        "standing_version": "Execute small step walks in place at a lower range of motion while holding a stable support.",
+        "tempo_and_range": "Reduce tempo to comfortable marching pace and minimize hip excursions."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Basic danced walk with steady torso and knee-driven hip motion.",
+          "source": "https://en.wikipedia.org/wiki/Merengue_(dance)"
+        },
+        {
+          "description": "Four-step turn in open position while keeping steady upper body.",
+          "source": "https://en.wikipedia.org/wiki/Merengue_(dance)"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Closed partner hold with leader holding follower's waist and joined hands held at eye level.",
+          "source": "https://en.wikipedia.org/wiki/Merengue_(dance)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Leader holds follower's waist with right hand; left hand holds follower's right hand at follower's eye level, occasionally twisting into intricate pretzels during open turns",
+      "difficulty": "beginner",
+      "footwork": "Danced walk placing weight mostly on one foot at a time in small steps walking sideways or circling",
+      "formation_and_space": "Closed partner hold moving sideways or in small circles, expanding to open position for turns",
+      "hips_and_torso": "Hips move left and right in unison in the same direction, driven by knee bends while upper torso remains still",
+      "levels_and_jumps": "Ground-level stepped movement with no jumps described",
+      "partnering": "Closed hold with option to switch to open position while maintaining single or double hand contacts",
+      "posture": "Upper body kept steady and majestic while knees bend slightly left and right",
+      "signature_moves": [
+        {
+          "description": "Continuous weight shifting from foot to foot with slight knee bends causing parallel hip movement",
+          "name": "Danced walk"
+        },
+        {
+          "description": "Slow four-beat turns in open position that twist handholds into intricate shapes without releasing hands",
+          "name": "Pretzel turns"
+        }
+      ],
+      "tempo_feel": "Frenetic music with slow, deliberate four-beat upper body turns and steady foot steps",
+      "what_to_avoid": "Exaggerating upper body motion; movement should be isolated to knees and hips while torso stays majestic"
+    },
+    "music_profile": {
+      "instruments": [
+        "guitar",
+        "accordion",
+        "drums",
+        "charrasca"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "frenetic",
+        "lively",
+        "traditional",
+        "national"
+      ],
+      "musical_form": "Three distinct sections: paseo, merengue proper, and closing jaleo with improvisation",
+      "reference_recordings": [],
+      "rhythm_pattern": "Three-part structure: paseo, merengue proper, and improvised jaleo",
+      "sound_description": "Merengue music blends European and Afro-Cuban influences. Built around acoustic guitars or accordions alongside metal charrasca scrapers and drums, the music progresses from an opening paseo through a central merengue section to a fast, improvised jaleo.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Closed hold position with leader's right hand on follower's waist and joined lead hands at eye level",
+        "Slight knee bend to the left and right driving parallel hip movements",
+        "Danced walk stepping weight continuously onto one foot per beat",
+        "Sideways walking or small circular paths around partner",
+        "Four-beat slow open position turns while twisting handholds"
+      ],
+      "formation": "Closed partner hold, open handhold, or small circle paths",
+      "level_notes": "Accessible to dancers with or without prior experience due to basic danced walk structure.",
+      "rhythm": "March-like binary beat accentuating alternating steps during the paseo, merengue proper, and jaleo"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "53928f13669f80a4b723793b94a0f484376db9d10f1c69e6c59f34ca71592a87",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "music_structure: meter",
+      "interaction: feedback_rules, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What precise footwork variations distinguish rural Merengue típico from modern club merengue steps? Evidence needed: Video analysis of authentic Merengue típico dancers in Santiago vs contemporary club performers."
+    ]
+  },
+  "id": "atlas:merengue-dance",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Merengue (dance)",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "33fbb87646a76a8d",
+      "next_evidence": "Video analysis of authentic Merengue típico dancers in Santiago vs contemporary club performers.",
+      "question": "What precise footwork variations distinguish rural Merengue típico from modern club merengue steps?",
+      "source": "https://es.wikipedia.org/wiki/Merengue_(baile)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources explicitly note that merengue típico performance contexts differ from modern club styles, but do not outline technical step differences."
+    }
+  ],
+  "research_file": "research_results/merengue-dance.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "merengue-dance",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Merengue_(dance)",
+    "https://www.wikidata.org/wiki/Q4413211",
+    "https://es.wikipedia.org/wiki/Merengue_(baile)"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

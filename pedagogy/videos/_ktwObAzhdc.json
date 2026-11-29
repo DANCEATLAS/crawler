@@ -1,0 +1,178 @@
+{
+ "youtube_id": "_ktwObAzhdc",
+ "slug": "itik-itik",
+ "dance": "Itik-Itik",
+ "title": "Itik-itik dance tutorial (stylized)",
+ "channel": "Yaneza Jane Gustilo",
+ "viewer_ratio": 2.0,
+ "analysed_at": "2026-11-29T19:50:06Z",
+ "url": "https://www.youtube.com/watch?v=_ktwObAzhdc",
+ "evidence_version": 2,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor provides a structured, figure-by-figure tutorial in an outdoor setting, breaking down each section with verbal counts and demonstrations. She explains foot placement and arm positioning clearly before executing the full sequence.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:03",
+    "segment": "intro",
+    "note": "Teacher introduces herself and the stylized Itik-Itik dance tutorial"
+   },
+   {
+    "t": "0:20",
+    "segment": "breakdown",
+    "note": "Teaching Figure 1 steps and arm movements"
+   },
+   {
+    "t": "1:35",
+    "segment": "breakdown",
+    "note": "Teaching Figure 2 arm movements and directions"
+   },
+   {
+    "t": "2:31",
+    "segment": "breakdown",
+    "note": "Teaching Figure 3 hand placement and footwork"
+   },
+   {
+    "t": "3:56",
+    "segment": "breakdown",
+    "note": "Teaching Figure 4 lateral arm movements and walking turns"
+   },
+   {
+    "t": "5:26",
+    "segment": "breakdown",
+    "note": "Teaching Figure 5 cross-over steps with finger circles"
+   },
+   {
+    "t": "6:58",
+    "segment": "breakdown",
+    "note": "Teaching Figure 6 clockwise and counterclockwise turns"
+   },
+   {
+    "t": "7:37",
+    "segment": "breakdown",
+    "note": "Teaching Figure 7 right and left foot scooping steps"
+   }
+  ],
+  "counting_scheme": "1-2-3",
+  "cues": [
+   "1-2-3",
+   "left foot",
+   "right hand at the bottom",
+   "left arm at the top"
+  ],
+  "metaphors": [
+   "like you were flapping your wings"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": 4
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Figure 1",
+    "counts": "1-2-3",
+    "description": "Step starting with left foot while coordinating alternating arm positions"
+   },
+   {
+    "name": "Figure 2",
+    "counts": "1-2-3",
+    "description": "Repeating Figure 1 footwork with arms in front of chest at shoulder level flapping"
+   },
+   {
+    "name": "Figure 3",
+    "counts": "1-2-3",
+    "description": "Step 1 with hands on waist combined with Figure 1 arm movements"
+   },
+   {
+    "name": "Figure 4",
+    "counts": "1-2-3",
+    "description": "Arms in lateral movements while performing walks"
+   },
+   {
+    "name": "Figure 5",
+    "counts": "1-2-3",
+    "description": "Cross-over step with circular finger movements"
+   },
+   {
+    "name": "Figure 6",
+    "counts": "1-2-3",
+    "description": "Figure 2 movements while turning clockwise and counterclockwise"
+   },
+   {
+    "name": "Figure 7",
+    "counts": "1-2-3",
+    "description": "Scooping arm movement while stepping and hopping"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Step-by-step breakdown by figure numbers",
+    "Clear verbal explanation of arm and foot coordination"
+   ],
+   "what_hinders": [
+    "Static front angle view throughout makes footwork detail harder to see"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:06",
+    "text": "Today I'm going to teach you how to dance the Itik-Itik dance."
+   },
+   {
+    "t": "0:20",
+    "text": "We'll begin with the figure one."
+   },
+   {
+    "t": "1:36",
+    "text": "For the figure two, you will repeat the movements in figure one."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 3,
+    "end_s": 25,
+    "topic": "teaching",
+    "observation": "Teacher stands stationary facing the camera, speaking to introduce the lesson and transition into Figure 1.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact foot placement details",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 25,
+    "end_s": 43,
+    "topic": "movement",
+    "observation": "Teacher demonstrates foot stepping while raising one arm overhead and placing the other low.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "weight distribution between feet",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 105,
+    "end_s": 130,
+    "topic": "movement",
+    "observation": "Teacher continuously executes the full 8-measure sequence for Figure 1.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "foot pressure and friction on the ground",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Breaking down the folk dance strictly by numbered figures with explicit counts of 8 measures per direction before combining arms and feet."
+ },
+ "attempts": 1
+}

@@ -2,20 +2,24 @@
  "contract": "da_dance_v1",
  "slug": "bear-dance",
  "name": "Bear Dance",
- "state": "listed",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
+  "US",
   "ES"
  ],
  "card": {
   "slug": "bear-dance",
   "name": "Bear Dance",
   "country": "Spain",
+  "country_code": "US",
+  "flag_emoji": "🇺🇸",
   "region": "Europe",
+  "family": "ritual-sacred",
   "era": "15th century",
-  "tagline": "Spain, 15th century — Ute ceremonial dance that occurs in the spring",
-  "profile": "Bear Dance is a Ute ceremonial dance that occurs in the spring. It is a ten-day event to strengthen social ties within the community, encourage courtship, and mark the end of puberty for girls. The event includes dancing, feasting, games, horse racing, and gambling. It is one of the oldest Ute ceremonies. The Bear Dance was first recorded by Spanish conquistadors in the 15th century, but oral tradition dates it to be a thousand years old or older. and continues to be performed by modern Ute. The bear symbolizes leadership, strength, and wisdom.",
-  "insight": "Bear Dance is a Ute ceremonial dance that occurs in the spring.",
+  "tagline": "Ute ceremonial spring dance celebrating renewal, social ties, and bear ancestry",
+  "profile": "The Bear Dance is an ancient Ute ceremonial event held in the spring to strengthen community ties, encourage courtship, and honor bear spirits. Traditionally lasting up to ten days, the ceremony features partners dancing back and forth across from one another to the sound of wooden musical rasps and drums. Women traditionally choose their dance partners, and the event serves as a vital cultural touchstone for the Ute people in Colorado and Utah.",
+  "insight": "First recorded by Spanish conquistadors in the 15th century, the Ute Bear Dance is rooted in oral tradition dating back a thousand years or more.",
   "related": [
    "flamenco",
    "sevillanas",
@@ -25,14 +29,40 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Bear_Dance",
-   "Source: Bear Dance on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Bear_Dance"
+   "Source: Bear Dance on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Bear_Dance",
+   "https://www.wikidata.org/wiki/Q55605087",
+   "https://archive.org/details/pawneemusic00dens_0"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bear_Dance",
   "wikidata_qid": "Q55605087",
   "unesco": false,
   "hero_video_youtube_id": "LkRQvd93fdE",
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 9.55,
+  "last_researched_at": "2026-11-29T19:26:49Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "According to Ute tradition, the Bear Dance was first taught to a young hunter by a she-bear, reflecting the belief that bears are the primal ancestors of the Ute Indians. Historically, the dance celebrates both the waking of hibernating bears in winter and the time when Ute people broke winter camps to look for food and game. The ceremony typically begins after the first thunder of spring, usually occurring in March, and historically lasted a week to ten days. In modern times, the event is often held in a shorter four-day format or pushed into summer months around Memorial Day weekend. Ute people of all ages participate, though some traditions note that menstruating or pregnant women should not attend.\n\nThe physical setting of the dance centers around a newly constructed corral built each year by men, with its entrance facing east. Women traditionally prepare the clothing worn during the ceremony. The Bear Dance is directed by a medicine man or chief, alongside a dance leader known as the 'Cat Man' who uses a willow stick to indicate when couples are permitted to touch. The basic dance step, known in Ute as mamakwanika, is a back-and-forth motion designed to emulate bears scratching a tree. For the first two days of the dance, partners face each other without touching; during the final two days, physical touch is permitted. Following the core ceremony, participants engage in recreational dancing, feasting, and socializing. At the conclusion of the event, dancers may leave feathers or clothing fringe at the corral entrance to symbolize leaving behind worries, pain, or bad luck.\n\nThe sonic landscape of the Bear Dance is designed to show respect to bear spirits. Traditional instruments include wooden notched sticks, musical rasps, and drums, played by a group of men. The songs are deliberately crafted to sound like bears scratching and growling. When drums are played, performers sing an incantation believed to carry the noises directly to the caves of the bears, transforming them into thunder. In contemporary settings, modern technologies such as loudspeakers are sometimes utilized, and a master of ceremonies typically banters with the audience between songs. Despite historical shifts and modern adaptations, the Bear Dance remains a cornerstone of Ute cultural identity, practiced primarily in Colorado and Utah into the 21st century.\n\nThroughout its long history, the Bear Dance has maintained deep spiritual and social significance. The bear itself symbolizes leadership, strength, and wisdom to the Ute community. While the core choreography and musical traditions persist, the event has adapted to modern schedules and school calendars, and children frequently learn about its etiquette in school settings. The continuity of the Bear Dance demonstrates its enduring role in preserving Ute heritage, fostering community cohesion, and honoring the natural world through movement, music, and shared oral history.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/George_Catlin_-_The_Bear_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/George_Catlin_-_The_Bear_Dance.jpg/1280px-George_Catlin_-_The_Bear_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4674,
+    "height": 3242,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "George Catlin / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGeorge_Catlin_-_The_Bear_Dance.jpg",
+    "description": ""
+   }
+  ],
+  "publish_gate": "publish",
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "The Bear Dance is a sacred Ute ceremony involving spiritual respect for bear spirits; some traditions dictate that menstruating or pregnant women should not attend, and outsiders must respect community rules and ceremonial boundaries.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -47,57 +77,139 @@
    "cachucha"
   ]
  },
- "performances": [
-  {
-   "youtube_id": "LkRQvd93fdE",
-   "url": "https://www.youtube.com/watch?v=LkRQvd93fdE",
-   "analysed_on": "2026-11-25",
-   "observation": {
-    "setting": "an outdoor courtyard or dirt area with brick walls, trees, and buildings visible in the background, surrounded by a group of local spectators including children and men watching the performance",
-    "dancers": "one large black bear and its handler (an adult man), with another adult man observing nearby and child spectators",
-    "formation_and_space": "the bear stands and moves on its hind legs while tethered and handled by a man holding a rope and a stick in an open outdoor space",
-    "posture": "the bear stands upright on its hind legs with torso vertical and knees slightly bent when upright, or moves on all fours",
-    "footwork": "stepping side to side or bouncing up and down on hind legs in coordination with the music and handler's cues; precise foot placement cannot be determined",
-    "arms_and_hands": "the bear raises its front paws into the air while standing; the handler holds a rope and a stick",
-    "hips_and_torso": "the bear's torso shifts and sways side to side and up and down while standing upright",
-    "partnering": "the bear is tethered and guided by the human handler holding a rope",
-    "levels_jumps_turns": "the bear stands upright on hind legs, lowers to all fours, and occasionally sits down on the ground",
-    "costume_and_props": "the bear wears a red collar with decorative trim; the handler wears a brown tunic over a patterned sarong, a patterned cap, and sandals; the observer wears a light-colored shalwar kameez and an orange turban; a small handheld drum is played",
-    "cannot_infer": "exact footwork details, weight transfers, and subtle body articulations are obscured by low resolution and camera distance",
-    "music_heard": {
-     "instruments": [
-      "percussion / drum",
-      "drone or electronic backing track"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 8,
-      "end_s": 14,
-      "what": "the bear rises onto its hind legs from all fours and begins bouncing to the rhythm"
-     },
-     {
-      "start_s": 27,
-      "end_s": 35,
-      "what": "the bear stands fully upright and raises its front paws high in the air while swaying"
-     },
-     {
-      "start_s": 147,
-      "end_s": 156,
-      "what": "the bear squats down on its hind legs while keeping its front paws raised and upper body swaying"
-     }
-    ]
+ "profile": {
+  "sections": {
+   "origins_and_history": "According to Ute tradition, the Bear Dance was first taught to a young hunter by a she-bear, reflecting the belief that bears are the primal ancestors of the Ute people. The dance celebrates the waking of hibernating bears and the historical time when Ute people broke winter camps to seek food and game. First recorded by Spanish conquistadors in the 15th century, oral tradition dates the ceremony to a thousand years or older.",
+   "how_it_is_danced": "The basic dance step, called mamakwanika in Ute, involves a back-and-forth motion meant to emulate bears scratching a tree. Partners dance across from each other, without touching, for the first two days, and are allowed to touch while dancing for the last two days. A dance leader known as the Cat Man touches couples with a willow stick to indicate when physical touch is permitted.",
+   "music_and_instruments": "Songs are played to show respect to bear spirits, featuring instruments such as wooden notched sticks, musical rasps, and drums. The music is intended to sound like bears scratching and growling, accompanied by incantations believed to reach the caves of the bears and transform into thunder.",
+   "costume_and_setting": "A new corral is constructed annually for the event with its entrance facing east. Women traditionally prepare the clothes worn during the dance, while men build the corral and related structures. Dancers may leave feathers or fringe at the entrance at the end of the event to symbolize leaving behind worries or bad luck.",
+   "occasions_and_meaning": "The event serves to strengthen social ties within the community, encourage courtship, and mark seasonal transitions. The bear symbolizes leadership, strength, and wisdom. Following the ceremony, participants engage in feasting, games, horse racing, gambling, and socializing.",
+   "notable_figures": "The Bear Dance is traditionally directed by a medicine man or chief, alongside a dance leader known as the Cat Man who regulates touch among dancers using a willow stick. In modern settings, a master of ceremonies leads songs and banters with the audience.",
+   "regional_variants": "The Bear Dance continues to be performed primarily in Colorado and Utah. While traditionally lasting a week to ten days after the first spring thunder, modern adaptations include shorter four-day formats, weekend scheduling around Memorial Day, or extended seasons stretching from April into September.",
+   "lineage": "Recognized as one of the oldest Ute ceremonies, classified as an indigenous American dance."
+  },
+  "claims": [
+   {
+    "text": "Bear Dance is a Ute ceremonial dance that occurs in the spring.",
+    "source": "https://en.wikipedia.org/wiki/Bear_Dance"
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "text": "The basic dance step emulates bears scratching a tree.",
+    "source": "https://en.wikipedia.org/wiki/Bear_Dance"
+   },
+   {
+    "text": "Partners dance without touching for the first two days and touch during the final two days.",
+    "source": "https://en.wikipedia.org/wiki/Bear_Dance"
+   },
+   {
+    "text": "Instruments include wooden notched sticks, musical rasps, and drums.",
+    "source": "https://en.wikipedia.org/wiki/Bear_Dance"
+   },
+   {
+    "text": "The dance continues to be performed by the Ute People in the 21st century.",
+    "source": "https://en.wikipedia.org/wiki/Bear_Dance"
+   },
+   {
+    "text": "The Bear Dance was first taught to a young hunter by a she-bear according to tradition.",
+    "source": "https://en.wikipedia.org/wiki/Bear_Dance"
    }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:George Catlin - The Bear Dance.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/George_Catlin_-_The_Bear_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/George_Catlin_-_The_Bear_Dance.jpg/1280px-George_Catlin_-_The_Bear_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4674,
+    "height": 3242,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "George Catlin",
+    "description": "",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGeorge_Catlin_-_The_Bear_Dance.jpg",
+    "attribution": "George Catlin / Wikimedia Commons / Public domain"
+   }
+  ],
+  "gaps": [
+   "Precise musical tempos, time signatures, and detailed footwork counts are not described in sources."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "wooden notched sticks",
+    "musical rasps",
+    "drums"
+   ],
+   "vocal_style": "incantation",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "respectful",
+    "primal",
+    "solemn"
+   ],
+   "reference_recordings": [],
+   "sound_description": "Songs are meant to sound like bears scratching and growling, performed with musical rasps and drums."
+  },
+  "episode_brief": {
+   "title_hook": "The Spring Awakening of the Ute Bear Dance",
+   "logline": "Explore the sacred Ute Bear Dance, an ancient spring ceremony of renewal, community bonding, and bear reverence.",
+   "beats": [
+    "Construction of the annual corral facing east",
+    "The arrival of spring thunder signaling the start of the dance",
+    "Performance of the mamakwanika back-and-forth step by partners",
+    "Men playing musical rasps and drums mimicking bear growls",
+    "Conclusion of the ceremony with feasting and leaving worries at the corral entrance"
+   ],
+   "visual_motifs": [
+    "Corral entrance facing east",
+    "Wooden musical rasps",
+    "Willow stick used by the Cat Man"
+   ],
+   "music_cue": "Rhythmic rasping and drumming mimicking bear sounds"
+  },
+  "connections": [
+   {
+    "name": "Ghost Dance",
+    "relation": "shares_music",
+    "name_note": "Indigenous American ceremonial dance traditions.",
+    "note": "Indigenous American ceremonial dance traditions."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-11-29T19:26:49Z",
+  "qc_score": 9.55
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 6,
+  "of": 6,
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
   }
- ],
- "fingerprint": "79d9a6f5b2b9d666",
- "updated": "2026-11-25"
+ },
+ "teaching_withheld": "The Bear Dance is a sacred Ute ceremony involving spiritual respect for bear spirits; some traditions dictate that menstruating or pregnant women should not attend, and outsiders must respect community rules and ceremonial boundaries.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 5,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/bear-dance.json"
+ },
+ "fingerprint": "8f911187b14cccfe",
+ "updated": "2026-11-29"
 }

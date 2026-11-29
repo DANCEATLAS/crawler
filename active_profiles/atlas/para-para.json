@@ -3,22 +3,24 @@
     "adaptations": {
       "children": {
         "avoid": [
-          "Complex arm crossings"
+          "complex multi-part routines",
+          "rapid fatigue"
         ],
-        "counts": "Simplified 4-count patterns.",
-        "duration_minutes": "3-5 minutes",
-        "game_version": "Simplified routine focusing on following the leader."
+        "counts": "Simplified 4-count or 8-count patterns.",
+        "duration_minutes": "5",
+        "game_version": "A fun matching game where children mimic simple hand and arm gestures in a row."
       },
       "derived": true,
       "seniors": {
         "avoid": [
-          "Jumps",
-          "Rapid balance shifts"
+          "jumps",
+          "rapid turns",
+          "high-impact footwork"
         ],
-        "counts": "Simplified counts.",
-        "seated_version": "Perform arm movements while seated, focusing on rhythm and range of motion.",
-        "standing_version": "Perform with reduced tempo and minimal footwork.",
-        "tempo_and_range": "Reduced tempo to accommodate comfort."
+        "counts": "Adapted to slow counts matching half-tempo.",
+        "seated_version": "Perform arm and hand choreography while seated, focusing on upper-body rhythm.",
+        "standing_version": "Stand in place with minimal side-to-side weight shifts, omitting jumps.",
+        "tempo_and_range": "Reduced tempo and smaller arm range of motion."
       }
     },
     "interaction_profile": {
@@ -28,36 +30,32 @@
       "social_formats": []
     },
     "movement_profile": {
-      "arms_and_hands": "Primary focus; complex, rhythmic gestures synchronized with the music.",
-      "difficulty": "beginner",
-      "footwork": "Minimal; side-to-side stepping, stepping in place, and occasional hops.",
-      "formation_and_space": "Synchronized group formation, usually facing forward.",
-      "hips_and_torso": "Subtle hip movements and torso engagement to complement arm gestures.",
-      "levels_and_jumps": "Occasional hops or jumps, but generally low-impact.",
-      "partnering": "not described in sources",
-      "posture": "Upright, energetic, and ready for rapid arm movement.",
+      "arms_and_hands": "intricate, pre-choreographed arm and hand gestures synchronized precisely to the song's beat and melody",
+      "difficulty": "intermediate",
+      "footwork": "stepping to the right and left, stepping in place, jumping or hopping, and occasional hip movements",
+      "formation_and_space": "synchronized group formation facing forward, similar to line dancing",
+      "hips_and_torso": "minimal lower body movement with occasional hip movements",
+      "levels_and_jumps": "stepping and occasional jumping or hopping",
+      "partnering": "solo dancing in a synchronized group format",
+      "posture": "upright, with upper body engaged for rapid arm and hand gestures while feet step lightly",
       "signature_moves": [
         {
-          "description": "The iconic, pre-choreographed routine performed during the chorus of a song.",
-          "name": "Sabi choreography"
+          "description": "Song-specific synchronized hand and arm patterns matching the onomatopoeic beat.",
+          "name": "Arm and hand choreography sequences"
         }
       ],
-      "tempo_feel": "Fast and precise.",
+      "tempo_feel": "very fast, high-tempo",
       "what_to_avoid": "not described in sources"
     },
     "music_profile": {
-      "instruments": [
-        "Synthesizer",
-        "Drum machine",
-        "Electronic keyboard"
-      ],
-      "meter": "4/4",
+      "instruments": [],
+      "meter": "four-on-the-floor",
       "mood_keywords": [
-        "Energetic",
-        "Upbeat",
-        "Fast"
+        "fast",
+        "energetic",
+        "upbeat"
       ],
-      "musical_form": "Intro, verses (melos), and chorus (sabi)",
+      "musical_form": "intro, melos (verses), and sabi (chorus/refrain)",
       "reference_recordings": [
         {
           "artist": "Niko",
@@ -68,25 +66,26 @@
           "title": "Mickey Mouse March (Eurobeat Version)"
         }
       ],
-      "rhythm_pattern": "Four-on-the-floor",
-      "sound_description": "Fast-paced, high-energy electronic music characterized by driving synth melodies and a steady, rhythmic kick drum.",
-      "tempo_bpm": "High tempo (often 140-160+ BPM)",
-      "vocal_style": "Upbeat, pop-oriented vocals"
+      "rhythm_pattern": "four-on-the-floor rhythm",
+      "sound_description": "Fast-paced electronic dance music characterized by a relentless four-on-the-floor beat, driving synthesizer arrangements, and high-energy club pacing.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
     },
     "teaching": {
       "basic_steps": [
-        "Side-to-side stepping",
-        "Rhythmic arm extensions",
-        "Hand gestures synchronized to the beat",
-        "Hip swaying"
+        "Stepping to the right",
+        "Stepping to the left",
+        "Stepping in place",
+        "Jumping or hopping",
+        "Moving hips"
       ],
-      "formation": "Synchronized group formation, often in lines or facing the DJ booth",
-      "level_notes": "Beginners start by learning the 'sabi' (chorus) of a song, as it is the most repetitive and iconic part of the routine.",
-      "rhythm": "Four-on-the-floor, high-tempo"
+      "formation": "synchronized group rows or lines facing forward",
+      "level_notes": "beginner-friendly lower body weight shifts combined with song-specific, high-speed upper-body arm choreography",
+      "rhythm": "four-on-the-floor"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "af64f5fab0ecb3fbd686916098cbbdd9172cdbd3ef185bc00f393e2a512adbd5",
+  "fingerprint": "9e7c56150bf8890671c540a17ead050038a47cb3a112b081be322b8f239e6e26",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -95,8 +94,7 @@
     ],
     "research": [
       "movement: what_to_avoid",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
-      "Investigate: Are there specific, standardized counts for the most popular 'official' routines? Evidence needed: Instructional video analysis of 'official' routines."
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -112,7 +110,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there specific, standardized counts for the most popular 'official' routines across different club eras? Evidence needed: Instructional video analysis of 'official' routines from archival club videos."
     ]
   },
   "id": "atlas:para-para",
@@ -125,13 +124,13 @@
   "name": "Para Para",
   "open_questions": [
     {
-      "domain": "research",
-      "id": "c8085680c483f542",
-      "next_evidence": "Instructional video analysis of 'official' routines.",
-      "question": "Are there specific, standardized counts for the most popular 'official' routines?",
+      "domain": "video",
+      "id": "9221356d829a7265",
+      "next_evidence": "Instructional video analysis of 'official' routines from archival club videos.",
+      "question": "Are there specific, standardized counts for the most popular 'official' routines across different club eras?",
       "source": "https://en.wikipedia.org/wiki/Para_Para",
       "status": "candidate_unreviewed",
-      "why_needed": "To enable accurate interactive teaching and feedback."
+      "why_needed": "Essential for precise interactive instructional design and step-by-step learning validation."
     }
   ],
   "research_file": "research_results/para-para.json",

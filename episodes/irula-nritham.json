@@ -1,0 +1,363 @@
+{
+ "slug": "irula-nritham",
+ "name": "Irula Nritham",
+ "pack_version": "e2",
+ "built_at": "2026-11-29T20:12:41Z",
+ "researched_at": "2026-11-29T19:21:04Z",
+ "qc_score": 9.3,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A community elder or a member of the Attappadi Community Theatre who emphasizes the connection between the movements and the land.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Irula Nritham",
+   "Irular Nritham"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Irula Nritham",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Rhythm of the Attappadi Hills",
+     "This is Irula Nritham. Ancient to present."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Irula Nritham · India · Ancient to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance originates from the Irula community, a scheduled tribe in the Attappadi region of Palakkad, Kerala.",
+     "It has historically functioned as a communal ritual for life events and religious worship of Malleeswara (Shiva).",
+     "In 2024, it gained formal recognition through inclusion in the Kerala State School Arts Festival."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Irula Nritham is performed for marriages, harvest celebrations, and funeral rites.",
+     "It is also a ritual dance for the deity Malleeswara (Shiva), serving both social and sacred functions.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Signature moves — MISSING",
+     "Formation: Communal gatherings and ritual spaces."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced",
+     "signature_moves"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music features a blend of regional languages including Kannada, Malayalam, Tamil, and Tulu.",
+     "Key instruments include the kogal (a wind instrument), the perai or porey (an earthen pot drum), and the davil or jaala for rhythm.",
+     "Listen for the kogal (wind instrument), perai (earthen pot), davil, jaala.",
+     "The sound is defined by the melodic piercing of the kogal wind instrument over the deep, resonant thumping of the perai earthen pot and the sharp rhythmic strikes of the davil."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Rhythmic accompaniment provided by perai and davil/jaala."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dancers wear traditional tribal attire specific to the Irula community.",
+     "It is performed in the Attappadi region, often during festivals, harvest celebrations, or funeral rites."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Pazhani Swami is identified as a notable performer of Irula Nritham.",
+     "The Attappadi Community Theatre is also mentioned as a mentoring organization for the dance.",
+     "The dance is specifically associated with the Attappadi region of the Palakkad district in Kerala.",
+     "The dance is a traditional tribal form of the Irula community; no specific parent or child dances are listed in the sources."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Irula Nritham is related of Gadhika: Another tribal art form of Kerala mentioned in relation to Irula Nritham."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "The dance is performed during rituals of Malleeswara (Shiva) and during funeral rites; it should be treated with the respect accorded to religious and mourning ceremonies."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the sacred and social dance of the Irula tribe, where every beat of an earthen pot tells the story of life, death, and the deity Malleeswara.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Rhythmic accompaniment provided by perai and davil/jaala.",
+  "instruments": [
+   "kogal (wind instrument)",
+   "perai (earthen pot)",
+   "davil",
+   "jaala"
+  ],
+  "vocal_style": "Songs incorporating a mixture of Kannada, Malayalam, Tamil, and Tulu dialects.",
+  "musical_form": null,
+  "mood": [
+   "ritualistic",
+   "communal",
+   "rhythmic",
+   "traditional"
+  ],
+  "sound_description": "The sound is defined by the melodic piercing of the kogal wind instrument over the deep, resonant thumping of the perai earthen pot and the sharp rhythmic strikes of the davil.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Irula Nritham (India). Rhythm pattern: Rhythmic accompaniment provided by perai and davil/jaala.. Instruments: kogal (wind instrument), perai (earthen pot), davil, jaala. Vocal style: Songs incorporating a mixture of Kannada, Malayalam, Tamil, and Tulu dialects.. Mood: ritualistic, communal, rhythmic, traditional. It should sound like this: The sound is defined by the melodic piercing of the kogal wind instrument over the deep, resonant thumping of the perai earthen pot and the sharp rhythmic strikes of the davil. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Dancers wear traditional tribal attire specific to the Irula community. It is performed in the Attappadi region, often during festivals, harvest celebrations, or funeral rites.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "The earthen pot (perai)",
+   "The kogal wind instrument",
+   "Traditional Irula tribal jewelry and clothing",
+   "The landscape of the Attappadi region"
+  ],
+  "costume_notes": "Dancers wear traditional tribal attire specific to the Irula community. It is performed in the Attappadi region, often during festivals, harvest celebrations, or funeral rites.",
+  "setting_notes": "Irula Nritham is performed for marriages, harvest celebrations, and funeral rites. It is also a ritual dance for the deity Malleeswara (Shiva), serving both social and sacred functions.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "20 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 20,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "uno dos",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "move your hips side to side",
+   "scrape it along the floor",
+   "remember to breathe",
+   "1-2-3",
+   "1 and 2",
+   "criss-cross now",
+   "forward and back",
+   "plant the left foot"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "follow_along",
+   "breakdown",
+   "full_demo",
+   "slow_practice",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "the how-it-is-danced section",
+  "signature moves",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Irula_Nritham",
+  "https://www.wikidata.org/wiki/Q138993016"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "5f735be547a7ce87810ffd804455d14cac097f795d608fbe02966464f274ba52",
+ "hero_checked": null
+}

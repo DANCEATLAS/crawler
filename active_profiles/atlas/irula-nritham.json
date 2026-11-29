@@ -1,0 +1,132 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Communal gatherings and ritual spaces.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Avoid performing funeral-specific movements during celebratory occasions; respect the sacred nature of Malleeswara rituals."
+    },
+    "music_profile": {
+      "instruments": [
+        "kogal (wind instrument)",
+        "perai (earthen pot)",
+        "davil",
+        "jaala"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "ritualistic",
+        "communal",
+        "rhythmic",
+        "traditional"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic accompaniment provided by perai and davil/jaala.",
+      "sound_description": "The sound is defined by the melodic piercing of the kogal wind instrument over the deep, resonant thumping of the perai earthen pot and the sharp rhythmic strikes of the davil.",
+      "tempo_bpm": "",
+      "vocal_style": "Songs incorporating a mixture of Kannada, Malayalam, Tamil, and Tulu dialects."
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Communal gathering; specific formation not described in sources.",
+      "level_notes": "Traditionally learned through community participation from a young age.",
+      "rhythm": "Rhythmic accompaniment provided by perai (earthen pot) and davil."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "36da731a5e1dbdeac2e50d7176ea8df73058c865e4253cfd25c9d8a955322d71",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How do the movements differ between a harvest celebration and a funeral rite? Evidence needed: https://en.wikipedia.org/wiki/Irula_Nritham"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns and hand gestures used in Irula Nritham? Evidence needed: https://en.wikipedia.org/wiki/Irula_Nritham"
+    ]
+  },
+  "id": "atlas:irula-nritham",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Irula Nritham",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "870be47d02f84ad6",
+      "next_evidence": "https://en.wikipedia.org/wiki/Irula_Nritham",
+      "question": "What are the specific footwork patterns and hand gestures used in Irula Nritham?",
+      "source": "https://en.wikipedia.org/wiki/Irula_Nritham",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement details are currently 'not described in sources', making it impossible to teach or choreograph."
+    },
+    {
+      "domain": "research",
+      "id": "09fe616de6446472",
+      "next_evidence": "https://en.wikipedia.org/wiki/Irula_Nritham",
+      "question": "How do the movements differ between a harvest celebration and a funeral rite?",
+      "source": "https://en.wikipedia.org/wiki/Irula_Nritham",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions both occasions but does not specify if the dance itself changes to reflect the mood."
+    }
+  ],
+  "research_file": "research_results/irula-nritham.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "irula-nritham",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Irula_Nritham",
+    "https://www.wikidata.org/wiki/Q138993016"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

@@ -33,6 +33,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Douga",
   "wikidata_qid": "Q97366876",
   "unesco": false,
+  "hero_video_youtube_id": "Nyc-qh6Le3s",
+  "video_stack": [
+   {
+    "youtube_id": "Nyc-qh6Le3s",
+    "role": "hero",
+    "title": "【代々木】Bad Apple!! Dance 【ハレオフ】",
+    "channel": "xTenshiAi",
+    "hd": false
+   },
+   {
+    "youtube_id": "v0w7cowOi0w",
+    "role": "rendition",
+    "title": "Nico Nico Douga - Dancing Girl",
+    "channel": "WIRED",
+    "hd": false
+   },
+   {
+    "youtube_id": "6KZdXFXLOzI",
+    "role": "rendition",
+    "title": "Nico Nico Douga Kumikyoku Dance by the Zombies!",
+    "channel": "iNSoMNiACk9",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -56,6 +80,14 @@
   "sacred_note": "The douga is a ceremonial dance performed only occasionally at great events, marking religious revival, spiritual dominion over bestial instinct, and the resurrection of the dead.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_qc": {
+   "verdict": "fail",
+   "checked_at": "2026-11-29T19:38:17Z",
+   "soft_fail": [
+    "hd"
+   ]
+  },
   "related_slugs": [
    "buzzard-lope"
   ]
@@ -191,6 +223,6 @@
   "polished": false,
   "file": "episodes/douga.json"
  },
- "fingerprint": "d78705bd7fd51f01",
- "updated": "2026-11-28"
+ "fingerprint": "10b28e7726c9099d",
+ "updated": "2026-11-29"
 }

@@ -1,13 +1,78 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "over-exertion",
+          "complex spatial collisions"
+        ],
+        "counts": "Simple unstructured counts matching drum hits",
+        "duration_minutes": "5",
+        "game_version": "A call-and-response rhythm game following whistle and drum cues in two lines."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "fast twisting",
+          "deep knee bends",
+          "unsupported balance"
+        ],
+        "counts": "not described in sources",
+        "seated_version": "Perform torso twists and upper body alignment while seated in a stable chair.",
+        "standing_version": "Stand in a stationary row holding a support, reducing the range of elaborate foot movements.",
+        "tempo_and_range": "Reduced tempo with minimized twisting range to protect spine and joints."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "elaborate foot movements",
+      "formation_and_space": "Two rows with men on one side and women on the other",
+      "hips_and_torso": "twisting body",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "three drums",
+        "whistle"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "joy",
+        "happiness",
+        "festive"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "An instrumental texture driven entirely by three drums and a whistle, directed by spoken commands without any vocal melody or singing.",
+      "tempo_bpm": "",
+      "vocal_style": "no singing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Line up in two parallel rows with men on one side and women on the other",
+        "Execute twisting body movements",
+        "Perform elaborate foot movements synchronized with the three drums and whistle"
+      ],
+      "formation": "Two rows, men on one side and women on the other",
+      "level_notes": "Learned informally through observation and participation by young people, or through primary, secondary, and tertiary school curricula",
+      "rhythm": "Driven by three drums and a whistle"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "de59156138d82ba9ebea6357bbd2276b8a8e9e19260887be4f51de30cca0522f",
+  "fingerprint": "f67e7bda3eee4e3841b9ad920c6d73f4ccc56b87de8c7342cb162a96f32eb245",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +80,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How do the three individual drums differ in pitch or role during a Mwinoghe performance? Evidence needed: Ethnomusicological studies of northern Malawian instrumental ensembles."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +99,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific physical mechanics of the elaborate foot movements and torso twists relative to the three drum patterns? Evidence needed: Field video recordings of Sukwa or Ndali community dance groups performing Mwinoghe."
     ]
   },
   "id": "atlas:mwinoghe",
@@ -45,8 +111,27 @@
   ],
   "music_options": [],
   "name": "Mwinoghe",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "c62aac53dd272396",
+      "next_evidence": "Field video recordings of Sukwa or Ndali community dance groups performing Mwinoghe.",
+      "question": "What are the specific physical mechanics of the elaborate foot movements and torso twists relative to the three drum patterns?",
+      "source": "https://ich.unesco.org/en/RL/01293",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources describe the general movements as twisting and elaborate, but lack granular choreographic counts."
+    },
+    {
+      "domain": "research",
+      "id": "89a35b14d15875da",
+      "next_evidence": "Ethnomusicological studies of northern Malawian instrumental ensembles.",
+      "question": "How do the three individual drums differ in pitch or role during a Mwinoghe performance?",
+      "source": "https://en.wikipedia.org/wiki/Sukwa_people",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention three drums collectively without detailing individual drum names or musical interplay."
+    }
+  ],
+  "research_file": "research_results/mwinoghe.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +142,11 @@
   },
   "slug": "mwinoghe",
   "sources": [
-    "https://ich.unesco.org/en/RL/mwinoghe-joyous-dance-01293",
-    "https://www.sdnp.org.mw/dance-troupe/dance.html"
+    "https://en.wikipedia.org/wiki/Sukwa_people",
+    "https://www.wikidata.org/wiki/Q112632059",
+    "https://fr.wikipedia.org/wiki/Mwinoghe",
+    "https://ich.unesco.org/en/RL/01293"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

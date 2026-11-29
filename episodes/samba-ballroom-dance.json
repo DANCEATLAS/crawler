@@ -1,0 +1,817 @@
+{
+ "slug": "samba-ballroom-dance",
+ "name": "Samba (ballroom dance)",
+ "pack_version": "e2",
+ "built_at": "2026-11-29T20:12:42Z",
+ "researched_at": "2026-11-29T18:57:51Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "Precision-focused dancesport instructor emphasizing timing, posture, and clean joint mechanics",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Samba (ballroom dance)",
+   "International Samba",
+   "Ballroom Samba",
+   "Samba internacional"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Samba (ballroom dance)",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Science of the Samba Bounce",
+     "This is Samba (ballroom dance). 20th century."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Samba (ballroom dance) · Brazil · 20th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Ballroom samba traces its roots to early 20th-century Brazil, evolving from the maxixe, a close partner dance related to tango.",
+     "The dance reached Paris in 1905 under the name matchiche and spread across European dance halls during the 1910s and 1920s.",
+     "Recognized at an international dance teachers' conference in 1923, its instructional standards were published in France by 1928."
+    ],
+    "on_screen": [
+     "Map: Brazil · Global",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Serves as one of the five Latin American dances in international dancesport competitions, medal test examinations, and social ballroom programs.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Ballroom samba is a partner dance that moves counter-clockwise around the dance floor along the line of dance.",
+     "Dancers execute figures utilizing a specialized knee action known as the Samba bounce, where bending and straightening the knees causes pelvic forward-action with minimal change in overall body elevation.",
+     "Rhythm patterns incorporate fractional beat splits such as quarter beats ('a').",
+     "Watch for Samba Bounce, Botafogos, Voltas."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Progresses counter-clockwise around the floor along the line of dance"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Danced in 2/4 or 4/4 time signature at a tempo of 48 to 52 bars per minute.",
+     "While designed for samba music, international ballroom samba is also danced to flamenco, salsa, cha-cha-chá, and zouk tracks in social and training contexts.",
+     "Listen for the Percussion, Brass, Guitar.",
+     "The pulse is 2/4 or 4/4 at about 50 beats a minute.",
+     "Lively 2/4 or 4/4 Latin ballroom music characterized by sharp syncopated percussion pulses supporting structured partner dance figures."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Love is in the Air — John Paul Young",
+     "Waveform or rhythm-pattern graphic: Quarter-beat syncopation ('1 a 2') with quick weight changes"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performed in competitive dancesport arenas, ballroom studios, and formal dance halls.",
+     "Competitors wear international Latin costumes designed for free hip and leg movement."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Walter Laird and Guy Howard (via published syllabi like WDC/Burns Latin Tek) codified standard technique for international Latin competitions.",
+     "Includes Disco-Samba, a simplified two-step variant added to the Welttanzprogramm in 2012 that uses a foot tap without bounce or hip action.",
+     "Descended from 19th-century Afro-Brazilian roots and early 20th-century maxixe; standardized in Europe into international Latin dancesport syllabus."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Samba (ballroom dance) is parent of Maxixe: Early 20th-century Brazilian partner dance from which ballroom samba derived its initial footwork.",
+     "Samba (ballroom dance) is variant of Samba de Gafieira: Brazilian social partner samba style from which international ballroom samba differs considerably."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Samba Basic",
+     "Samba Whisks",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how European dance halls transformed Brazilian street rhythms into a precision Latin dancesport dynamic.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the Samba bounce and basic stationary whisks",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the Samba bounce and basic stationary whisks.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: Precision-focused dancesport instructor emphasizing timing, posture, and clean joint mechanics"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright ballroom frame with flexible knee joints compensating for pelvic motion",
+      "Standard Latin partner hold, opening into single-hand or open positions during specialized turns and walks",
+      "Pelvis tilts forward when knees flex; pelvic forward-and-back action produces characteristic body rhythm"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.",
+      "Rhythm pattern: Quarter-beat syncopation ('1 a 2') with quick weight changes.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 35 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Samba Basic",
+      "Step 2: Samba Whisks",
+      "Footwork from the sources: Uses full weight placement alongside quick partial-weight taps, quarter-beat 'a' counts, and ball-change transfers",
+      "Drill: Knee bending and pelvic forward placement drill"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Samba Walks",
+      "Step 4: Botafogos",
+      "Drill: Stationary basic step counting '1 a 2'"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Samba Whisks in open partner hold"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid vertical polka-style hopping; do not eliminate knee flex or hold hips completely rigid"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated ankle taps and knee flexion exercising 2/4 syncopated counting without weight transfer · For children: Line-of-dance follow-the-leader train performing Samba Walks around the room"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated ankle taps and knee flexion exercising 2/4 syncopated counting without weight transfer",
+      "For children: Line-of-dance follow-the-leader train performing Samba Walks around the room"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 50 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the Samba bounce and basic stationary whisks.",
+      "Serves as one of the five Latin American dances in international dancesport competitions, medal test examinations, and social ballroom programs.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute traveling figures along the line of dance",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute traveling figures along the line of dance.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: Precision-focused dancesport instructor emphasizing timing, posture, and clean joint mechanics"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright ballroom frame with flexible knee joints compensating for pelvic motion",
+      "Standard Latin partner hold, opening into single-hand or open positions during specialized turns and walks",
+      "Pelvis tilts forward when knees flex; pelvic forward-and-back action produces characteristic body rhythm"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.",
+      "Rhythm pattern: Quarter-beat syncopation ('1 a 2') with quick weight changes.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 35 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Samba Basic",
+      "Step 2: Samba Whisks",
+      "Drill: Samba Walks moving counter-clockwise"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Samba Walks",
+      "Step 4: Botafogos",
+      "Samba Bounce: Knee bending and straightening action creating forward pelvic tilt without head elevation",
+      "Botafogos: Traveling syncopated cross-step figure switching between promenade and counter-promenade",
+      "Drill: Botafogo footwork transfers"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Volta spot turns"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid vertical polka-style hopping; do not eliminate knee flex or hold hips completely rigid"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated ankle taps and knee flexion exercising 2/4 syncopated counting without weight transfer · For children: Line-of-dance follow-the-leader train performing Samba Walks around the room"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated ankle taps and knee flexion exercising 2/4 syncopated counting without weight transfer",
+      "For children: Line-of-dance follow-the-leader train performing Samba Walks around the room"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Progresses counter-clockwise around the floor along the line of dance"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 50 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute traveling figures along the line of dance.",
+      "Walter Laird and Guy Howard (via published syllabi like WDC/Burns Latin Tek) codified standard technique for international Latin competitions.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Perform complex syllabus locks and fast syncopation",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Perform complex syllabus locks and fast syncopation.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: Precision-focused dancesport instructor emphasizing timing, posture, and clean joint mechanics"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright ballroom frame with flexible knee joints compensating for pelvic motion",
+      "Standard Latin partner hold, opening into single-hand or open positions during specialized turns and walks",
+      "Pelvis tilts forward when knees flex; pelvic forward-and-back action produces characteristic body rhythm"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.",
+      "Rhythm pattern: Quarter-beat syncopation ('1 a 2') with quick weight changes.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 35 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Samba Walks",
+      "Step 2: Botafogos",
+      "Drill: Batucada hip action drill"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Voltas: Continuous circular syncopated steps crossing one foot over the other",
+      "Drill: Cruzado Locks with rapid foot placement"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Continuous Drop Voltas in turn"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid vertical polka-style hopping; do not eliminate knee flex or hold hips completely rigid"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated ankle taps and knee flexion exercising 2/4 syncopated counting without weight transfer · For children: Line-of-dance follow-the-leader train performing Samba Walks around the room"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated ankle taps and knee flexion exercising 2/4 syncopated counting without weight transfer",
+      "For children: Line-of-dance follow-the-leader train performing Samba Walks around the room"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Progresses counter-clockwise around the floor along the line of dance"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 50 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Perform complex syllabus locks and fast syncopation.",
+      "Descended from 19th-century Afro-Brazilian roots and early 20th-century maxixe; standardized in Europe into international Latin dancesport syllabus.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 50,
+  "meter": "2/4 or 4/4",
+  "rhythm_pattern": "Quarter-beat syncopation ('1 a 2') with quick weight changes",
+  "instruments": [
+   "Percussion",
+   "Brass",
+   "Guitar"
+  ],
+  "vocal_style": "Vibrant, rhythmic accompaniment or instrumental Latin orchestra",
+  "musical_form": "Strophic or verse-chorus structure with steady 2/4 pulse",
+  "mood": [
+   "lively",
+   "rhythmical",
+   "energetic",
+   "dynamic"
+  ],
+  "sound_description": "Lively 2/4 or 4/4 Latin ballroom music characterized by sharp syncopated percussion pulses supporting structured partner dance figures.",
+  "listen_before_composing": [
+   "Love is in the Air — John Paul Young"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Samba (ballroom dance) (Brazil). Meter 2/4 or 4/4. Tempo about 50 bpm. Rhythm pattern: Quarter-beat syncopation ('1 a 2') with quick weight changes. Instruments: Percussion, Brass, Guitar. Vocal style: Vibrant, rhythmic accompaniment or instrumental Latin orchestra. Form: Strophic or verse-chorus structure with steady 2/4 pulse. Mood: lively, rhythmical, energetic, dynamic. It should sound like this: Lively 2/4 or 4/4 Latin ballroom music characterized by sharp syncopated percussion pulses supporting structured partner dance figures. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 35
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 50
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Performed in competitive dancesport arenas, ballroom studios, and formal dance halls. Competitors wear international Latin costumes designed for free hip and leg movement.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ASamba_Pizzo_d%27Albundo_0572.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Samba_Pizzo_d%27Albundo_0572.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Samba_Pizzo_d%27Albundo_0572.JPG/1280px-Samba_Pizzo_d%27Albundo_0572.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Ailura / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASamba_Pizzo_d%27Albundo_0572.JPG",
+    "description": "Austrian Open Championships Vienna, 2012 WDSF World Dancesport Championships Latin 16.-18. November 2012\n\n\n\n\n\n\nThe making of this work was supported by Wikimedia Austria.\nFor other files made with the support of Wikimedia Austria, please see the category Supported by Wikimedia Österreich.\n\n\n\n\n\n\nPersonality rights\n\nPersonality rightsPersonality rights warningAlthough this work is freely licensed or"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Floor camera angle tracking the counter-clockwise progression",
+   "Close-up of knee flexion and ankle compensating motion",
+   "Side profile detailing pelvic tilt alignment"
+  ],
+  "costume_notes": "Performed in competitive dancesport arenas, ballroom studios, and formal dance halls. Competitors wear international Latin costumes designed for free hip and leg movement.",
+  "setting_notes": "Serves as one of the five Latin American dances in international dancesport competitions, medal test examinations, and social ballroom programs.",
+  "map": {
+   "country": "Brazil",
+   "region": "Global",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "22 tutorial(s) of the ballroom-partner family studied",
+  "videos_studied": 22,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "walk walk",
+   "aprovechar la inercia",
+   "todo tiene que ir fluido",
+   "no se debera cortar el movimiento",
+   "step point",
+   "side by side",
+   "quick quick slow",
+   "push with the palm",
+   "use your right arm",
+   "slightly activate the arm",
+   "side with the left",
+   "bring it in"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "full_demo",
+   "context",
+   "breakdown",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Samba_(ballroom_dance)",
+  "https://www.wikidata.org/wiki/Q1340043",
+  "https://pt.wikipedia.org/wiki/Samba_internacional",
+  "https://es.wikipedia.org/wiki/Samba_(baile_de_salón)",
+  "https://fr.wikipedia.org/wiki/Samba_internationale",
+  "https://de.wikipedia.org/wiki/Samba_(Tanz)"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "7a15a6f6aa627c18461a690cc3a17c1969a98f31a9b8b78b48bbaa42f0d9b05f",
+ "hero_checked": null
+}

@@ -1,8 +1,8 @@
 # Cinta Sayang — episode pack
 
-*Status: draft · built 2026-11-28 · judge 8.7 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-11-29 · judge 8.7 · 6/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A cultural elder from Kedah who emphasizes the emotional history of the fishing families.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Scarf of the Shoreline
 NARRATION: This is Cinta Sayang. Traditional.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (xg0Pe_O-pW8)
 ON SCREEN: Title card: Cinta Sayang · Malaysia · Traditional
 MUSIC: theme (30 s)
 
@@ -33,7 +33,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Scarf Draping.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (xg0Pe_O-pW8)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Performed in pairs (male and female)
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -75,7 +75,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Stand in male-female pairs
 NARRATION: Men maintain a steady posture in Baju Melayu
-NARRATION: Count it: .
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -104,7 +104,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -115,9 +115,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stand in male-female pairs
 NARRATION: Step 2: Men maintain a steady posture in Baju Melayu
 NARRATION: Drill: Side-to-side weight transfer
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Women drape the long scarf over the shoulder
@@ -125,6 +126,7 @@ NARRATION: Step 4: Execute swaying motions (lenggang) typical of Malay folk danc
 NARRATION: Drill: Gentle arm swaying without the scarf
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -142,7 +144,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Focus on the upper body swaying and the manipulation of the scarf while seated in a chair. · For children: A 'follow the leader' game where children mimic the 'goodbye' gestures of the fishing families. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -173,7 +175,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -183,9 +185,10 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Coordinate movements to reflect the narrative of farewell or relaxation
 NARRATION: Drill: Draping the scarf over the shoulder
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Scarf Draping: The manipulation of the long scarf over the shoulder by female dancers
@@ -193,6 +196,7 @@ NARRATION: Drill: Using the scarf to extend hand gestures
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -210,7 +214,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Focus on the upper body swaying and the manipulation of the scarf while seated in a chair. · For children: A 'follow the leader' game where children mimic the 'goodbye' gestures of the fishing families. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Performed in pairs (male and female)
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -240,7 +244,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -251,9 +255,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Execute swaying motions (lenggang) typical of Malay folk dance
 NARRATION: Step 2: Coordinate movements to reflect the narrative of farewell or relaxation
 NARRATION: Drill: Mirroring the partner's movements
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Scarf Draping: The manipulation of the long scarf over the shoulder by female dancers
@@ -261,6 +266,7 @@ NARRATION: Drill: Maintaining spatial distance in pairs
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -278,7 +284,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Focus on the upper body swaying and the manipulation of the scarf while seated in a chair. · For children: A 'follow the leader' game where children mimic the 'goodbye' gestures of the fishing families. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Performed in pairs (male and female)
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -305,7 +311,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Men wear the Baju Melayu. Women wear an elaborate long Kebaya shirt with a long scarf (selendang) slung over the shoulder. The dance is traditionally set in Kedah and performed at important events.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'xg0Pe_O-pW8', 'checked_by_vision_model': True, 'title': 'TARIAN CINTA SAYANG (Cinta Sayang Dance)'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Ocean waves, Paddy stalks swaying in the wind, The texture of the Kebaya fabric, The long scarf in motion
@@ -315,9 +321,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 132 tutorial(s) of the folk-circle family studied · videos studied: 132
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; step together step; up knee; hop back; 1 2 3 4 5 6; opa; 1-2-3; putar; mundur; step to the right
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, mirror; tempo progression: full; repetitions per step: about 8
+Cues: ragam satu; ragam dua; ragam tiga; ragam empat; ragam lima
 
 Sources (2): https://en.wikipedia.org/wiki/Cinta_Sayang_(dance); https://www.wikidata.org/wiki/Q7447117

@@ -1,0 +1,130 @@
+{
+ "slug": "deer-dance-folk-dance",
+ "qc_at": "2026-11-29T19:36:13Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "reject",
+ "qc_score": 8.1,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Deer dance (folk dance)"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "90"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "178"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "In the Tibetan Shawa char cham, the deer is not prey but a wrathful masculine pr"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "635"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "2361"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "5/6 rate=0.833"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "4"
+  },
+  {
+   "gate": "country",
+   "ok": false,
+   "detail": "Global"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Global"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": false,
+   "detail": "testament to,deeply rooted"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "3 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": false,
+   "detail": "{\"slug\": \"danza-del-venado\", \"score\": 1.0, \"via_alias\": \"Danza del Venado\"}"
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=True cues=['ritual', 'sacred', 'deity', 'deities', 'god', 'exorcis', 'spirit', 'offering']"
+  }
+ ],
+ "judge": {
+  "accuracy": 8,
+  "respect": 9,
+  "specificity": 8,
+  "teaching_value": 7,
+  "is_a_dance": false,
+  "factual_doubt": [
+   "The profile groups distinctly different regional ritual traditions and folk dances into a single entry under the umbrella of 'Deer dance (folk dance)', which is a constructed global category rather than a single unified dance tradition."
+  ],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 7,
+  "verdict": "reject",
+  "notes": "The subject is not a single dance tradition, but an artificial global grouping of diverse zoomorphic rituals and folk dances across different continents (e.g., Tibetan Cham, Japanese Shishi-odori, English Horn Dance, Yaqui Deer Dance). The Dancing Atlas requires individual, distinct dance traditions rather than generalized cross-cultural categories."
+ },
+ "judge_reused": false,
+ "duplicate_of": {
+  "slug": "danza-del-venado",
+  "score": 1.0,
+  "via_alias": "Danza del Venado"
+ },
+ "is_sacred": true,
+ "reasons": [
+  "country",
+  "not_duplicate",
+  "banned_phrasing",
+  "judge_score=8.1",
+  "doubts=1",
+  "not_a_dance",
+  "sacred"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 5,
+  "rate": 0.833
+ },
+ "researched_at": "2026-11-29T19:18:54Z"
+}

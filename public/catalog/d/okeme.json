@@ -30,6 +30,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Okeme",
   "wikidata_qid": "Q125388701",
   "unesco": false,
+  "hero_video_youtube_id": "5Dm_eBasO0s",
+  "video_stack": [
+   {
+    "youtube_id": "5Dm_eBasO0s",
+    "role": "hero",
+    "title": "Abia Boys Traditional Performance Okeme",
+    "channel": "Kennedy Bobie Entertainment",
+    "hd": true
+   },
+   {
+    "youtube_id": "cCGgB7g2bpY",
+    "role": "rendition",
+    "title": "Okeme Traditional Performance U Boys Company",
+    "channel": "Kennedy Bobie Entertainment TV",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -77,7 +94,13 @@
    }
   ],
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_qc": {
+   "verdict": "fail",
+   "checked_at": "2026-11-29T19:38:55Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -317,6 +340,6 @@
   "polished": false,
   "file": "episodes/okeme.json"
  },
- "fingerprint": "f7d01465aabe2dc1",
- "updated": "2026-11-28"
+ "fingerprint": "45f2aef422277c7d",
+ "updated": "2026-11-29"
 }

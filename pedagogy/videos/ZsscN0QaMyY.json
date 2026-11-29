@@ -1,0 +1,144 @@
+{
+ "youtube_id": "ZsscN0QaMyY",
+ "slug": "conga-line",
+ "dance": "Conga line",
+ "title": "Conga Line/ Tutorial/ 설명영상",
+ "channel": "김기주라인댄스Linedancekijukim",
+ "viewer_ratio": 2.0,
+ "analysed_at": "2026-11-29T19:54:21Z",
+ "url": "https://www.youtube.com/watch?v=ZsscN0QaMyY",
+ "evidence_version": 2,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor demonstrates line dance choreography step-by-step with synchronized text overlays for section names and counts. She performs silently while on-screen text and audio cues guide the viewer through each movement breakdown.",
+  "language": "Korean",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Title slide with dance details: Conga Line, 32 counts, 4 walls, Low Improver."
+   },
+   {
+    "t": "0:07",
+    "segment": "breakdown",
+    "note": "Section 1 walk through with step descriptions."
+   },
+   {
+    "t": "0:24",
+    "segment": "count_in",
+    "note": "Section 1 counts."
+   },
+   {
+    "t": "0:36",
+    "segment": "breakdown",
+    "note": "Section 2 walk through."
+   },
+   {
+    "t": "0:56",
+    "segment": "count_in",
+    "note": "Section 2 counts."
+   },
+   {
+    "t": "1:07",
+    "segment": "breakdown",
+    "note": "Section 3 walk through."
+   },
+   {
+    "t": "1:28",
+    "segment": "count_in",
+    "note": "Section 3 counts."
+   },
+   {
+    "t": "1:38",
+    "segment": "breakdown",
+    "note": "Section 4 walk through."
+   },
+   {
+    "t": "1:52",
+    "segment": "count_in",
+    "note": "Section 4 counts."
+   },
+   {
+    "t": "2:02",
+    "segment": "full_demo",
+    "note": "Full count demonstration of all sections."
+   }
+  ],
+  "counting_scheme": "1-2-3-4 5&6 7-8",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "back"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Walk, Walk, Point fwd, Point R, Shuffle, Step Pivot 1/2R",
+    "counts": "1-2-3-4 5&6 7-8",
+    "description": "Walk forward right, left, point right forward, point right to side, shuffle forward right, step left forward, pivot 1/2 right."
+   },
+   {
+    "name": "Walk, Walk, Point fwd, Point L, Shuffle, Mambo 1/4R",
+    "counts": "1-2-3-4 5&6 7&8",
+    "description": "Walk forward left, right, point left forward, point left to side, shuffle forward left, mambo right forward with 1/4 turn right."
+   },
+   {
+    "name": "Cross, Point, Step, Kick, Coaster Step, Step Pivot 1/2 L",
+    "counts": "1-2-3-4 5&6 7-8",
+    "description": "Cross left over right, point right to side, step right forward, kick left forward, left coaster step, step right forward, pivot 1/2 left."
+   },
+   {
+    "name": "Hip Bump, Hip Bump, Jazz Box",
+    "counts": "1&2 3&4 5-6-7-8",
+    "description": "Right diagonal forward hip bumps, left diagonal forward hip bumps, right jazz box cross over and step back."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear on-screen text showing step names and counts for each section"
+   ],
+   "what_hinders": [
+    "No spoken instruction or audio explanation from the teacher"
+   ]
+  },
+  "quotes": [],
+  "evidence_segments": [
+   {
+    "start_s": 7,
+    "end_s": 23,
+    "topic": "movement",
+    "observation": "Teacher demonstrates Section 1 step by step facing away from the camera in front of a mirror.",
+    "viewpoint": "back",
+    "cannot_infer": "exact weight transfer details",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 24,
+    "end_s": 35,
+    "topic": "teaching",
+    "observation": "Section 1 counts are displayed on screen while the teacher performs the movement.",
+    "viewpoint": "back",
+    "cannot_infer": "audio voiceover instructions",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Silent demonstration accompanied by detailed on-screen text overlays for both step names and counts."
+ },
+ "attempts": 1
+}

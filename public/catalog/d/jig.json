@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "jig",
  "name": "Jig",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IE"
@@ -358,16 +358,11 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
-   "signature_moves": "performance",
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
    "study_video": "lesson"
   }
  },
@@ -438,6 +433,117 @@
      "observation": "Instructor demonstrates foot positioning close to the ground, showing inside ankles forward.",
      "viewpoint": "side, unknown mirror",
      "cannot_infer": "weight distribution between feet",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "595AKDailds",
+   "url": "https://www.youtube.com/watch?v=595AKDailds",
+   "title": "LEARN an EASY Irish Jig Step for St. Patrick's Day #WatchMEjig",
+   "channel": "Irish Dancing Magazine",
+   "analysed_on": "2026-11-29",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7",
+   "parts": [
+    {
+     "t": "0:03",
+     "seconds": 3,
+     "segment": "intro",
+     "note": "Teacher introduces himself and outlines the video's goal"
+    },
+    {
+     "t": "0:18",
+     "seconds": 18,
+     "segment": "warmup",
+     "note": "Explains posture, arm placement, and foot positions"
+    },
+    {
+     "t": "0:44",
+     "seconds": 44,
+     "segment": "breakdown",
+     "note": "Breaks down the first movement, Sidestep"
+    },
+    {
+     "t": "1:16",
+     "seconds": 76,
+     "segment": "breakdown",
+     "note": "Breaks down the second movement, Sink and Grind"
+    },
+    {
+     "t": "2:06",
+     "seconds": 126,
+     "segment": "breakdown",
+     "note": "Breaks down the third movement, Rise and Grind"
+    },
+    {
+     "t": "2:56",
+     "seconds": 176,
+     "segment": "other",
+     "note": "Combines all three movements into one step"
+    },
+    {
+     "t": "3:34",
+     "seconds": 214,
+     "segment": "music_practice",
+     "note": "Practices the full sequence with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Sidestep",
+     "counts": "1-7",
+     "description": "Hop over back left knee and count 1 to 7 side steps"
+    },
+    {
+     "name": "Sink and Grind",
+     "counts": "3 hops",
+     "description": "Hop point, hop knee, and hop back with four light steps"
+    },
+    {
+     "name": "Rise and Grind",
+     "counts": "3 hops",
+     "description": "Hop knee, hop back, and hop back-2-3-4"
+    }
+   ],
+   "cues": [
+    "Shoulders Back",
+    "Arms In",
+    "Toes Out",
+    "Right Foot In Front"
+   ],
+   "teacher_style": "The instructor provides clear, structured step-by-step instructions accompanied by two assistants in a studio setting. He breaks down movements into numbered counts and combines them progressively into a full choreography.",
+   "distinctive_method": "Structuring the lesson around three progressive movements (Sidestep, Sink and Grind, Rise and Grind) and combining them sequentially at the end.",
+   "what_works": [
+    "Demonstrating with two assistants provides clear visual references",
+    "Breaking down complex movements into numbered hops"
+   ],
+   "what_hinders": [
+    "Rapid transitions between breakdown and practice"
+   ],
+   "evidence": [
+    {
+     "start_s": 3,
+     "end_s": 17,
+     "topic": "teaching",
+     "observation": "Teacher speaks to camera while flanked by two dancers in matching outfits.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "audio context",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 46,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "Instructor demonstrates sidestep with hop and counts aloud.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight distribution",
      "verification": "model_candidate"
     }
    ],
@@ -602,6 +708,6 @@
   "polished": false,
   "file": "episodes/jig.json"
  },
- "fingerprint": "09551690f3322ba1",
- "updated": "2026-11-28"
+ "fingerprint": "6124f16b94fbd339",
+ "updated": "2026-11-29"
 }

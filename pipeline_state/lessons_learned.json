@@ -1,42 +1,42 @@
 {
- "updated_at": "2026-11-28T17:38:02Z",
- "qc_records_considered": 1245,
+ "updated_at": "2026-11-29T17:57:22Z",
+ "qc_records_considered": 1300,
  "gate_failures": [
   [
    "sections_filled",
-   258
+   266
   ],
   [
    "citations",
-   148
+   152
   ],
   [
    "sacred_handled",
-   126
+   131
+  ],
+  [
+   "banned_phrasing",
+   120
   ],
   [
    "profile_long_len",
-   116
+   117
   ],
   [
    "insight_concrete",
    112
   ],
   [
-   "banned_phrasing",
-   112
-  ],
-  [
    "country",
-   103
+   105
   ],
   [
    "sources",
-   63
+   66
   ],
   [
    "not_duplicate",
-   50
+   53
   ],
   [
    "profile_len",
@@ -46,39 +46,39 @@
  "reasons": [
   [
    "sacred",
-   505
+   530
   ],
   [
    "sections_filled",
-   258
+   266
   ],
   [
    "not_a_dance",
-   220
+   226
   ],
   [
    "citations",
-   148
+   152
   ],
   [
    "sacred_handled",
-   126
+   131
+  ],
+  [
+   "banned_phrasing",
+   120
   ],
   [
    "profile_long_len",
-   116
+   117
   ],
   [
    "insight_concrete",
    112
   ],
   [
-   "banned_phrasing",
-   112
-  ],
-  [
    "country",
-   103
+   105
   ],
   [
    "doubts=1",
@@ -130,89 +130,89 @@
  "episode_gaps_top": [
   [
    "a verified recording to listen to",
-   634
+   669
   ],
   [
    "tempo (bpm)",
-   620
+   651
   ],
   [
    "licensed reference footage",
-   519
+   550
   ],
   [
    "licensed images (3 needed)",
-   495
+   520
   ],
   [
    "meter",
-   466
+   488
   ],
   [
    "two or more connections",
-   374
+   399
   ],
   [
    "what to avoid / common mistakes",
-   240
+   255
   ],
   [
    "instruments",
-   201
-  ],
-  [
-   "notable figures",
-   198
-  ],
-  [
-   "a hero video",
-   196
+   213
   ],
   [
    "signature moves",
-   196
+   208
+  ],
+  [
+   "notable figures",
+   207
+  ],
+  [
+   "a hero video",
+   199
   ],
   [
    "the costume & setting section",
-   166
+   178
   ]
  ],
  "avoid": [
-  "fewer than four sections had real content — fill every section the sources allow; say 'not described in sources' only when they truly do not (258 pages in 30 days)",
-  "too few claims had an exact quote from a source — give 6 or more claims, each with its verbatim quote (148 pages in 30 days)",
-  "a sacred dance had no sacred_note — add one (126 pages in 30 days)",
-  "profile_long was too short — 600 to 1200 words of continuous prose from the sections (116 pages in 30 days)",
-  "the insight line was vague — put a person, a place, a year or a number in it (112 pages in 30 days)"
+  "fewer than four sections had real content — fill every section the sources allow; say 'not described in sources' only when they truly do not (266 pages in 30 days)",
+  "too few claims had an exact quote from a source — give 6 or more claims, each with its verbatim quote (152 pages in 30 days)",
+  "a sacred dance had no sacred_note — add one (131 pages in 30 days)",
+  "banned phrasing slipped in — no hype, no 'the sources say', no AI talk (120 pages in 30 days)",
+  "profile_long was too short — 600 to 1200 words of continuous prose from the sections (117 pages in 30 days)"
  ],
  "help_most": [
   {
    "gap": "a verified recording to listen to",
-   "pages": 634,
+   "pages": 669,
    "what_helps": "a recording title the composer can verify in MusicBrainz (an album or single named in a source)"
   },
   {
    "gap": "tempo (bpm)",
-   "pages": 620,
+   "pages": 651,
    "what_helps": "a source that states the tempo — a teacher's page or a music reference, added via pipeline_state/sources_extra.json"
   },
   {
    "gap": "licensed reference footage",
-   "pages": 519,
+   "pages": 550,
    "what_helps": "a Commons video or an Internet Archive film naming the dance in its title"
   },
   {
    "gap": "licensed images (3 needed)",
-   "pages": 495,
+   "pages": 520,
    "what_helps": "a Wikimedia Commons category or file link in an editor note"
   },
   {
    "gap": "meter",
-   "pages": 466,
+   "pages": 488,
    "what_helps": "a source that states the time signature"
   },
   {
    "gap": "two or more connections",
-   "pages": 374,
+   "pages": 399,
    "what_helps": "sources that relate the dance to its relatives"
   }
  ]

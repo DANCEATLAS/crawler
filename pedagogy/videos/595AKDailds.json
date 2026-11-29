@@ -1,0 +1,143 @@
+{
+ "youtube_id": "595AKDailds",
+ "slug": "jig",
+ "dance": "Jig",
+ "title": "LEARN an EASY Irish Jig Step for St. Patrick's Day #WatchMEjig",
+ "channel": "Irish Dancing Magazine",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-11-29T19:48:54Z",
+ "url": "https://www.youtube.com/watch?v=595AKDailds",
+ "evidence_version": 2,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor provides clear, structured step-by-step instructions accompanied by two assistants in a studio setting. He breaks down movements into numbered counts and combines them progressively into a full choreography.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:03",
+    "segment": "intro",
+    "note": "Teacher introduces himself and outlines the video's goal"
+   },
+   {
+    "t": "0:18",
+    "segment": "warmup",
+    "note": "Explains posture, arm placement, and foot positions"
+   },
+   {
+    "t": "0:44",
+    "segment": "breakdown",
+    "note": "Breaks down the first movement, Sidestep"
+   },
+   {
+    "t": "1:16",
+    "segment": "breakdown",
+    "note": "Breaks down the second movement, Sink and Grind"
+   },
+   {
+    "t": "2:06",
+    "segment": "breakdown",
+    "note": "Breaks down the third movement, Rise and Grind"
+   },
+   {
+    "t": "2:56",
+    "segment": "other",
+    "note": "Combines all three movements into one step"
+   },
+   {
+    "t": "3:34",
+    "segment": "music_practice",
+    "note": "Practices the full sequence with music"
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7",
+  "cues": [
+   "Shoulders Back",
+   "Arms In",
+   "Toes Out",
+   "Right Foot In Front"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": 3
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Sidestep",
+    "counts": "1-7",
+    "description": "Hop over back left knee and count 1 to 7 side steps"
+   },
+   {
+    "name": "Sink and Grind",
+    "counts": "3 hops",
+    "description": "Hop point, hop knee, and hop back with four light steps"
+   },
+   {
+    "name": "Rise and Grind",
+    "counts": "3 hops",
+    "description": "Hop knee, hop back, and hop back-2-3-4"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Demonstrating with two assistants provides clear visual references",
+    "Breaking down complex movements into numbered hops"
+   ],
+   "what_hinders": [
+    "Rapid transitions between breakdown and practice"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:21",
+    "text": "To begin, you're going to roll your shoulders back"
+   },
+   {
+    "t": "1:18",
+    "text": "Once you're comfortable with the sidestep, you can move on"
+   },
+   {
+    "t": "2:59",
+    "text": "Now that you know three basic movements, we can mix them together"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 3,
+    "end_s": 17,
+    "topic": "teaching",
+    "observation": "Teacher speaks to camera while flanked by two dancers in matching outfits.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "audio context",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 46,
+    "end_s": 55,
+    "topic": "movement",
+    "observation": "Instructor demonstrates sidestep with hop and counts aloud.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Structuring the lesson around three progressive movements (Sidestep, Sink and Grind, Rise and Grind) and combining them sequentially at the end."
+ },
+ "attempts": 1
+}

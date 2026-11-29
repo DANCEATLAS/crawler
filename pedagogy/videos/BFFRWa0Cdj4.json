@@ -1,0 +1,146 @@
+{
+ "youtube_id": "BFFRWa0Cdj4",
+ "slug": "branle",
+ "dance": "Branle",
+ "title": "Renaissance Dance Lessons! - Double Bransle and Washerwoman's Bransle",
+ "channel": "The Creative Contessa",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-11-29T19:58:20Z",
+ "url": "https://www.youtube.com/watch?v=BFFRWa0Cdj4",
+ "evidence_version": 2,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher presents historical dance lessons wearing period attire outdoors, combining spoken explanation with historical texts and diagrams. She breaks down the footwork step-by-step with counts and demonstrates both solo and partnered executions.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:02",
+    "segment": "intro",
+    "note": "Introduction to the 16th-century dance lesson on bransles"
+   },
+   {
+    "t": "0:21",
+    "segment": "context",
+    "note": "Etymology and history of the word bransle"
+   },
+   {
+    "t": "0:36",
+    "segment": "breakdown",
+    "note": "Explanation of basic bransle footwork (pas simple)"
+   },
+   {
+    "t": "1:35",
+    "segment": "breakdown",
+    "note": "Explanation of the double step (pas double)"
+   },
+   {
+    "t": "3:06",
+    "segment": "context",
+    "note": "Reference to historical dance manual Orchessographie by Thoinot Arbeau"
+   },
+   {
+    "t": "4:00",
+    "segment": "breakdown",
+    "note": "Arbeau's description of the double bransle"
+   },
+   {
+    "t": "5:26",
+    "segment": "context",
+    "note": "Etiquette for forming a line and leading the bransle"
+   },
+   {
+    "t": "6:37",
+    "segment": "full_demo",
+    "note": "Demonstration of the double bransle with partner"
+   }
+  ],
+  "counting_scheme": "4-3-2-1 / step-tap",
+  "cues": [
+   "step",
+   "tap",
+   "left",
+   "right"
+  ],
+  "metaphors": [
+   "<image or comparison the teacher uses>"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back",
+    "side"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "dancers never move from one place in as much as they make four steps to the left which they cancel by another four steps to the right"
+  ],
+  "safety": [
+   "defend myself if necessary. Dangerous times, folks! But not in Korea, it's really safe here."
+  ],
+  "steps_taught": [
+   {
+    "name": "pas simple (single bransle)",
+    "counts": "1-2",
+    "description": "Step on left foot, tap right foot without closing weight"
+   },
+   {
+    "name": "pas double (double bransle)",
+    "counts": "1-2-3-4",
+    "description": "Three steps sideways and a tap"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear breakdown of footwork counting",
+    "Demonstration from the back for easy mirroring"
+   ],
+   "what_hinders": [
+    "Heavy reliance on reading text from historical manuals"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:22",
+    "text": "Brâle means sway actually. It's the French verb for to sway."
+   },
+   {
+    "t": "3:03",
+    "text": "It's not a complex dance."
+   },
+   {
+    "t": "4:09",
+    "text": "You are well aware that a double consists of three steps and feet together."
+   },
+   {
+    "t": "5:01",
+    "text": "This double brâle is very easy to dance."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 38,
+    "end_s": 58,
+    "topic": "movement",
+    "observation": "Teacher demonstrates foot placement stepping on left foot and tapping right foot while facing away from camera",
+    "viewpoint": "back, unknown if mirrored",
+    "cannot_infer": "exact weight distribution subtleties",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Teaching historical dances by directly reading, translating, and analyzing dialogues from a 16th-century dance manual (Orchessographie)."
+ },
+ "attempts": 1
+}

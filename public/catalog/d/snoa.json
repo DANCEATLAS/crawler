@@ -30,6 +30,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Snoa_(dance)",
   "wikidata_qid": "Q7547873",
   "unesco": false,
+  "hero_video_youtube_id": "vAB07uKUKkg",
+  "video_stack": [
+   {
+    "youtube_id": "vAB07uKUKkg",
+    "role": "hero",
+    "title": "Snoa - Schottisch - Polka",
+    "channel": "TimeToPolka",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -50,7 +60,13 @@
    }
   ],
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-11-29T19:39:07Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -239,60 +255,104 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 12,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "vAB07uKUKkg",
+   "url": "https://www.youtube.com/watch?v=vAB07uKUKkg",
+   "analysed_on": "2026-11-29",
+   "observation": {
+    "setting": "A dance studio with light-colored walls and wooden floors.",
+    "dancers": "One couple, a man and a woman.",
+    "formation_and_space": "The couple moves in a circular path around the room.",
+    "posture": "Upright torso, knees slightly bent, weight shifts between feet.",
+    "footwork": "A rhythmic stepping pattern, with steps taken on the beat. The exact footwork is difficult to see due to the camera angle and distance.",
+    "arms_and_hands": "The couple is in a close hold, with the man's right hand on the woman's back and her left hand on his shoulder. Their other hands are held together.",
+    "hips_and_torso": "The torso remains relatively still, with some slight rotation as they turn.",
+    "partnering": "Close hold, with the man leading the woman in turns and movements.",
+    "levels_jumps_turns": "The couple performs turns and moves in a continuous, flowing manner.",
+    "costume_and_props": "The woman wears a red dress, and the man wears a light-colored vest over a shirt and dark trousers.",
+    "cannot_infer": "The exact footwork and weight transfer are difficult to see due to the camera angle and distance.",
+    "music_heard": {
+     "instruments": [
+      "Accordion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "The couple begins with a rhythmic step, then transitions into a close hold and starts to turn."
+     },
+     {
+      "start_s": 11,
+      "end_s": 20,
+      "what": "The couple continues to turn and move in a circular path."
+     },
+     {
+      "start_s": 21,
+      "end_s": 30,
+      "what": "The man leads the woman in a turn."
+     },
+     {
+      "start_s": 31,
+      "end_s": 40,
+      "what": "The couple continues to move in a circular path, with the man leading the woman."
+     },
+     {
+      "start_s": 41,
+      "end_s": 50,
+      "what": "The couple performs a series of turns."
+     },
+     {
+      "start_s": 51,
+      "end_s": 60,
+      "what": "The couple finishes the dance with a final turn and a bow."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 13,
+  "gaps": 12,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/snoa.json"
  },
- "fingerprint": "b97d993b325dab49",
- "updated": "2026-11-28"
+ "fingerprint": "04be8e93182163d0",
+ "updated": "2026-11-29"
 }

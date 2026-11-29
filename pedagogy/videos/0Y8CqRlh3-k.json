@@ -1,0 +1,144 @@
+{
+ "youtube_id": "0Y8CqRlh3-k",
+ "slug": "regency-dance",
+ "dance": "Regency dance",
+ "title": "Regency dance lesson",
+ "channel": "Atlanta Historic Dance",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-11-29T19:50:59Z",
+ "url": "https://www.youtube.com/watch?v=0Y8CqRlh3-k",
+ "evidence_version": 2,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher combines historical context, posture explanation, and precise footwork demonstrations in period attire. She breaks down complex steps into manageable components, blending verbal instruction with periodic music practice.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:01",
+    "segment": "intro",
+    "note": "Introduction and overview of deportment and honors"
+   },
+   {
+    "t": "3:43",
+    "segment": "breakdown",
+    "note": "Explanation of five basic ballet positions"
+   },
+   {
+    "t": "4:40",
+    "segment": "breakdown",
+    "note": "Detailed breakdown of the chassé step"
+   },
+   {
+    "t": "5:35",
+    "segment": "music_practice",
+    "note": "Practicing chasséing to music"
+   },
+   {
+    "t": "6:20",
+    "segment": "breakdown",
+    "note": "Explanation and demonstration of jeté assemblé"
+   },
+   {
+    "t": "7:21",
+    "segment": "music_practice",
+    "note": "Combining chassés and jeté assemblé with music"
+   }
+  ],
+  "counting_scheme": "5-6-ready-go / 5-6-7-8",
+  "cues": [
+   "Shoulders back stomach is tucked in",
+   "Chassé chassé chassé",
+   "Jeté assemblé"
+  ],
+  "metaphors": [
+   "Imagine that you have a little string at the top of your head that is elongating your spine"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side",
+    "back"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Slouching which does not show off your beautiful dress",
+   "Ladies sticking their hand out to turn instead of the gentleman offering"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Ballet positions",
+    "counts": "",
+    "description": "First through fifth ballet positions for posture and footwork."
+   },
+   {
+    "name": "Chassé",
+    "counts": "",
+    "description": "Side stepping, closing, and hopping or stepping in rhythm."
+   },
+   {
+    "name": "Jeté Assemblé",
+    "counts": "",
+    "description": "Leaping and brushing steps combined with assembly position."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear visual demonstrations from different angles",
+    "Step-by-step progression from posture to basic steps to combinations with music"
+   ],
+   "what_hinders": [
+    "Lack of count-ins during some slow explanations"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:24",
+    "text": "Posture is so incredibly important for both men and women."
+   },
+   {
+    "t": "3:17",
+    "text": "Most English country dances today are done with walking."
+   },
+   {
+    "t": "5:10",
+    "text": "Doesn't that look more fancy than your walking step?"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 15,
+    "topic": "teaching",
+    "observation": "Teacher stands stationary facing the camera in full historical costume, delivering verbal introductions.",
+    "viewpoint": "front, not mirrored",
+    "cannot_infer": "weight transfer",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 440,
+    "end_s": 470,
+    "topic": "movement",
+    "observation": "Teacher turns to the side and demonstrates foot placement for chassé step.",
+    "viewpoint": "side, not mirrored",
+    "cannot_infer": "exact foot pressure",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Integrating historical etiquette, posture advice, and period-specific deportment directly alongside dance steps."
+ },
+ "attempts": 1
+}

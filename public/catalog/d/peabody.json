@@ -101,6 +101,19 @@
     "hd"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "WZYjaxILj9Q",
+    "title": "For The Love of Dance with Sarita Lou - Learning The Peabody with Roddy Caravella",
+    "channel": "LoveofDanceTV",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "foxtrot",
    "one-step",
@@ -340,6 +353,73 @@
  },
  "lessons": [
   {
+   "youtube_id": "JbWNb3bDQdw",
+   "url": "https://www.youtube.com/watch?v=JbWNb3bDQdw",
+   "title": "How to Dance the Peabody: Basic movement, frame, and the fundamental figure; Lock & Run.",
+   "channel": "Forrest Outman Phoenix (DanceHistorian.com)",
+   "analysed_on": "2026-11-29",
+   "level": "intermediate",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8 / 1-2",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Instructor introduces himself and his partner Daria Carpenko."
+    },
+    {
+     "t": "0:42",
+     "seconds": 42,
+     "segment": "context",
+     "note": "Explaining historical Peabody frame and posture differences from contemporary ballroom."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Peabody basic movement",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Vintage running dance movement with rotation and weaving pattern."
+    }
+   ],
+   "cues": [
+    "1-2-3-4-5-6-7-8",
+    "one-two one-two"
+   ],
+   "images": [
+    "fish tail type action"
+   ],
+   "common_mistakes": [
+    "Using contemporary ballroom technique for a vintage form",
+    "Getting confused by 2/4 versus 4/4 time signature timing"
+   ],
+   "teacher_style": "The instructor explains dance history and technique through continuous lecture while demonstrating concepts with a partner. He emphasizes vintage form versus modern ballroom misconceptions.",
+   "distinctive_method": "Combining dance history lecture with continuous partner demonstration to contrast vintage styles with modern ballroom habits.",
+   "what_works": [
+    "Clear historical context and comparison with modern styles",
+    "Demonstration with a partner throughout the explanation"
+   ],
+   "what_hinders": [
+    "Heavy reliance on verbal lecture without a slow-motion breakdown of footwork"
+   ],
+   "evidence": [
+    {
+     "start_s": 42,
+     "end_s": 50,
+     "topic": "teaching",
+     "observation": "Instructor and partner walk into frame into closed dance position to begin the lesson.",
+     "viewpoint": "front mirror",
+     "cannot_infer": "exact footwork or weight placement",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "WZYjaxILj9Q",
    "url": "https://www.youtube.com/watch?v=WZYjaxILj9Q",
    "title": "For The Love of Dance with Sarita Lou - Learning The Peabody with Roddy Caravella",
@@ -498,6 +578,6 @@
   "polished": false,
   "file": "episodes/peabody.json"
  },
- "fingerprint": "9e5bc968836da26a",
- "updated": "2026-11-28"
+ "fingerprint": "af18cf876259fd99",
+ "updated": "2026-11-29"
 }

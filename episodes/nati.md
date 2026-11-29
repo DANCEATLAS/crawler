@@ -1,8 +1,8 @@
 # Nati — episode pack
 
-*Status: withheld-chapters · built 2026-11-28 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-11-29 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced Himachali folk practitioner who explains valley traditions with warmth, guiding learners through collective coordination and mountain etiquette.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Valley of Ten Thousand Dancers
 NARRATION: This is Nati. Traditional / Living.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (1g7WDhXstv4)
 ON SCREEN: Title card: Nati · India · Traditional / Living
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Dancers arrange themselves in open circles or semi-circles without pa
 NARRATION: Performers either hold hands with alternate partners to form a criss-cross pattern or sway their hands freely through the air, turning their palms into a horizontal figure-eight motion.
 NARRATION: Group lines are led by male dancers brandishing a fly whisk (chowrie) or an axe (dangru).
 NARRATION: Watch for Criss-cross Handhold, Horizontal Figure Eight Palm Sway, Basic 8-Step Footwork.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (1g7WDhXstv4)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Large circles or semi-circles moving forward and backward, with dancers standing either alternating by gender or grouped in single-sex lines
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -102,7 +102,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '1g7WDhXstv4', 'checked_by_vision_model': True, 'title': 'Most Viewed Shimla Nati'}
 Images: 3 licensed — Augustus Binu/ facebook / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Ramesh Lalwani / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Ramesh Lalwani / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: File:Shivratri Celebrations, Mandi.webm — https://upload.wikimedia.org/wikipedia/commons/9/92/Shivratri_Celebrations%2C_Mandi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; Nati Dance Himachal Pradesh — https://archive.org/details/dni.ncaa.CCRT-266-BC; Shail Tarang - Folk Dances of Kinnaur — https://archive.org/details/pli.ccrt.Shail
 Motifs: Interlocked hands creating a criss-cross pattern along the circle, Embroidered Himachali topis adorned with wild trumpet tree seeds and marigolds, Handkerchief fluttering from the right index finger during circular turns, Long brass karnal horns pointed upward against Himalayan slopes
@@ -112,9 +112,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 132 tutorial(s) of the folk-circle family studied · videos studied: 132
+Source: 138 tutorial(s) of the folk-circle family studied · videos studied: 138
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; step together step; up knee; hop back; 1 2 3 4 5 6; opa; 1-2-3; putar; mundur; step to the right
+Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right
 
 Sources (2): https://en.wikipedia.org/wiki/Nati_(dance); https://www.wikidata.org/wiki/Q6414041

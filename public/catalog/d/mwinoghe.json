@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "mwinoghe",
  "name": "Mwinoghe",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MW"
@@ -12,7 +12,9 @@
   "name": "Mwinoghe",
   "country": "Malawi",
   "country_code": "MW",
+  "flag_emoji": "🇲🇼",
   "region": "NW Malawi (Chitipa)",
+  "family": "folk-circle",
   "era": "Modern; modified from Indingala 1953-1955",
   "tagline": "Chitipa's joyous 'let us enjoy ourselves' processional dance",
   "profile": "Mwinoghe is a joyous instrumental processional dance of Chitipa District in north-western Malawi, performed among the Sukwa, Ndali and Bandya communities; in the Chisukwa dialect the name means 'let us enjoy ourselves' (UNESCO ICH). Dancers line up in two rows - men on one side, women on the other - performing twisting body and elaborate foot movements with no singing, accompanied only by three drums (one large ing'ina and two smaller twana), a whistle and the leader's commands (UNESCO ICH; SDNP Malawi). It was modified from the Karonga ceremonial dance Indingala between 1953 and 1955.",
@@ -30,8 +32,13 @@
   ],
   "sources": [
    "https://ich.unesco.org/en/RL/mwinoghe-joyous-dance-01293",
-   "https://www.sdnp.org.mw/dance-troupe/dance.html"
+   "https://www.sdnp.org.mw/dance-troupe/dance.html",
+   "https://en.wikipedia.org/wiki/Sukwa_people",
+   "https://www.wikidata.org/wiki/Q112632059",
+   "https://fr.wikipedia.org/wiki/Mwinoghe",
+   "https://ich.unesco.org/en/RL/01293"
   ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sukwa_people",
   "wikidata_qid": "Q112632059",
   "unesco": true,
   "image_significance": {
@@ -44,11 +51,238 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.6,
+  "last_researched_at": "2026-11-29T19:29:12Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Mwinoghe is a vibrant and relatively recent traditional instrumental dance originating from the northern region of Malawi, specifically practiced among three primary ethnic communities: the Sukwa, the Ndali, and the Bandya. In the local Chisukwa dialect, the very name of the dance translates directly to \"Let us enjoy ourselves,\" capturing the overarching spirit of festivity, joy, and collective happiness that defines every performance. Historically, the dance emerged as a modified offshoot inspired by Indingala, a traditional ceremonial dance native to the neighboring Karonga district. Despite its relatively recent origins, Mwinoghe has secured a prominent place in the cultural landscape of Malawi, frequently taking center stage during major national events, such as annual independence celebrations, as well as local social gatherings and intercommunity festivals.\n\nThe performance structure of Mwinoghe is striking in its spatial organization and acoustic profile. Participants arrange themselves into two parallel rows, with the men standing on one side and the women directly opposite them on the other. Within this formation, the performers execute dynamic physical routines characterized by twisting body movements and elaborate footwork. Crucially, the tradition incorporates no vocal singing whatsoever. Instead, the auditory landscape is shaped entirely by the rhythmic interplay of three drums, a piercing whistle, and the direct commands issued by the group leader, who guides the pacing and shifts of the dance. This distinct instrumental combination creates an energetic atmosphere that draws spectators from all walks of life, transcending social divisions and fostering community cohesion.\n\nThe transmission of Mwinoghe spans both informal community spaces and formal educational institutions. Younger generations primarily acquire the necessary skills and cultural knowledge through direct observation and active participation during live community performances. In addition to this intergenerational transfer, the dance has been successfully integrated into formal academic curricula across primary, secondary, and tertiary educational levels in Malawi. Individual communities have also established dedicated local dance groups that rehearse and perform regularly, ensuring that the tradition remains a living, evolving expression of northern Malawian heritage. Through these institutional and grassroots efforts, Mwinoghe continues to unite diverse populations, celebrating regional cultural identities on both local and national stages.",
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "not described as sacred in sources; performed publicly for entertainment and national celebrations",
+  "movie_ready": false,
+  "tradition_status": "living",
   "related_slugs": [
    "indingala",
    "malipenga"
   ]
  },
- "fingerprint": "393c1f4bd6ef0663",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "Mwinoghe is a relatively recent dance derived from a ceremonial dance of the neighbouring Karonga district called Indingala. It is performed among three ethnic communities in northern Malawi: the Sukwa, Ndali, and Bandya.",
+   "how_it_is_danced": "Dancers line up in two rows, with men on one side and women on the other, performing twisting body movements and elaborate foot movements guided by the group leader's commands.",
+   "music_and_instruments": "The musical accompaniment is strictly instrumental, featuring three drums and a whistle, with no singing involved.",
+   "costume_and_setting": "Performed at social gatherings, days of national significance, and annual independence celebrations where people from all walks of life gather to watch.",
+   "occasions_and_meaning": "The dance expresses joy and happiness, serving a unifying function among different communities and celebrating diverse regional cultures.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "Practised across northern Malawi specifically within the Sukwa, Ndali, and Bandya communities.",
+   "lineage": "Derived from the Indingala ceremonial dance of the Karonga district."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Line up in two parallel rows with men on one side and women on the other",
+    "Execute twisting body movements",
+    "Perform elaborate foot movements synchronized with the three drums and whistle"
+   ],
+   "rhythm": "Driven by three drums and a whistle",
+   "formation": "Two rows, men on one side and women on the other",
+   "level_notes": "Learned informally through observation and participation by young people, or through primary, secondary, and tertiary school curricula"
+  },
+  "claims": [
+   {
+    "text": "This is an instrumental dance performed in three ethnic communities in northern Malawi.",
+    "source": "https://en.wikipedia.org/wiki/Sukwa_people"
+   },
+   {
+    "text": "Dancers line up in two rows (men on one side, women on the other), and perform twisting body and elaborate foot movements to the sound of three drums, a whistle and the group leader's commands.",
+    "source": "https://en.wikipedia.org/wiki/Sukwa_people"
+   },
+   {
+    "text": "Le mwinoghe est récent, selon la description officielle de l'UNESCO. Il s'inspire de l'indigala, danse cérémonielle de Karonga.",
+    "source": "https://fr.wikipedia.org/wiki/Mwinoghe"
+   },
+   {
+    "text": "In the Chisukwa dialect, the word ‘Mwinoghe’ literally means ‘Let us enjoy ourselves’: the dance is therefore performed to express joy and happiness.",
+    "source": "https://ich.unesco.org/en/RL/01293"
+   },
+   {
+    "text": "There is no singing; the only sound comes from the three drums, the whistle, and the group leader’s commands.",
+    "source": "https://ich.unesco.org/en/RL/01293"
+   },
+   {
+    "text": "Related skills and knowledge are mainly transmitted through observation and participation by young people during performances, but the practice is also integrated into primary, secondary and tertiary-level curricula.",
+    "source": "https://ich.unesco.org/en/RL/01293"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Exact rhythmic meters and tempos are not documented in the sources.",
+   "Detailed descriptions of arm and hand gestures are absent from the texts."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "three drums",
+    "whistle"
+   ],
+   "vocal_style": "no singing",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "joy",
+    "happiness",
+    "festive"
+   ],
+   "reference_recordings": [],
+   "sound_description": "An instrumental texture driven entirely by three drums and a whistle, directed by spoken commands without any vocal melody or singing."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "elaborate foot movements",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "twisting body",
+   "formation_and_space": "Two rows with men on one side and women on the other",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "Let Us Enjoy Ourselves: The Joyous Processional Dance of Northern Malawi",
+   "logline": "Discover Mwinoghe, a vibrant northern Malawian processional dance uniting communities through drumming, whistling, and synchronized row formations.",
+   "beats": [
+    "Introduction to the Sukwa, Ndali, and Bandya communities of northern Malawi",
+    "Historical roots tracing back to the Karonga district's Indingala dance",
+    "The visual formation of two facing rows separating men and women",
+    "The instrumental audio profile featuring three drums, a whistle, and leader commands",
+    "Intergenerational transmission through community practice and school curricula"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Establish two-row formation and basic stance",
+     "drills": [
+      "Line up in alternating gender rows",
+      "Practice posture facing across the row"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Integrate torso twists with footwork",
+     "drills": [
+      "Execute upper body twists",
+      "Combine twisting with elaborate foot movements"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Sync movement with drum and whistle cues",
+     "drills": [
+      "React to group leader commands",
+      "Maintain rhythm solely to drums and whistle without vocal counts"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Two parallel rows of dancers facing each other",
+    "Drummers playing the three traditional drums",
+    "Performers executing torso twists and elaborate steps"
+   ],
+   "instructor_persona": "A community dance group leader or cultural educator from northern Malawi",
+   "music_cue": "Three drums entering sharply with a whistle cue and leader command"
+  },
+  "connections": [
+   {
+    "name": "Indingala",
+    "relation": "parent",
+    "note": "Mwinoghe was derived from this ceremonial dance of the neighbouring Karonga district."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform torso twists and upper body alignment while seated in a stable chair.",
+    "standing_version": "Stand in a stationary row holding a support, reducing the range of elaborate foot movements.",
+    "tempo_and_range": "Reduced tempo with minimized twisting range to protect spine and joints.",
+    "counts": "not described in sources",
+    "avoid": [
+     "fast twisting",
+     "deep knee bends",
+     "unsupported balance"
+    ]
+   },
+   "children": {
+    "game_version": "A call-and-response rhythm game following whistle and drum cues in two lines.",
+    "duration_minutes": "5",
+    "counts": "Simple unstructured counts matching drum hits",
+    "avoid": [
+     "over-exertion",
+     "complex spatial collisions"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-11-29T19:29:12Z",
+  "qc_score": 9.6
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 7,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ],
+  "ritual_context": true
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 11,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/mwinoghe.json"
+ },
+ "fingerprint": "0357ed64cd27fa8c",
+ "updated": "2026-11-29"
 }

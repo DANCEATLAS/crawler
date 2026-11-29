@@ -1,0 +1,388 @@
+{
+ "slug": "baile-chino",
+ "name": "Baile chino",
+ "pack_version": "e2",
+ "built_at": "2026-11-29T20:12:41Z",
+ "researched_at": "2026-11-29T19:14:44Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A respectful, culturally knowledgeable community elder who emphasizes endurance, focus, and reverence.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Baile chino",
+   "Bailes chinos"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Baile chino",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Sacred Hoppers of the Andes",
+     "This is Baile chino. Pre-Columbian origin (900–1400 AD), codified 16th century."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Baile chino · Chile · Pre-Columbian origin (900–1400 AD), codified 16th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Baile chino traces its roots to the pre-Columbian Aconcagua culture of central Chile between 900 and 1400 AD, who crafted stone flutes closely resembling the modern pifilca.",
+     "With Spanish colonization, indigenous ritual practices blended with Catholicism.",
+     "The word chino stems from the Quechua term for servant, adopted into regional Chilean Spanish to mean a humble devotee or worker."
+    ],
+    "on_screen": [
+     "Map: Chile · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Baile chino is performed as a pledge of religious faith to the Virgin Mary, Jesus, and local patron saints during sanctuary festivals.",
+     "The physical strain of squatting and hopping signifies humble service and devotional sacrifice, fostering community cohesion across rural settlements in Norte Chico and Zona Central.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "A brotherhood typically comprises 12 to 30 male dancers organized hierarchically into two symmetrical parallel columns, led by an elder member.",
+     "Dancers start in a deep squat and perform continuous leg-flexing movements and hops, alternating from one foot to the other while simultaneously playing their pifilca flutes.",
+     "Choreography and tempo are governed by a central drummer, while a lead alférez sings couplets at the front.",
+     "Watch for Mudanza en cuclillas."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Two symmetrical parallel lines advancing in procession."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical foundation features pifilca flutes—vertical sound-tube instruments of pre-Columbian design—and small hand-held drums.",
+     "Music is isometric, featuring repeating rhythmic patterns played in unison and alternating responses across the two columns.",
+     "Listen for the Pifilca flute, Drum.",
+     "The pulse is isometric.",
+     "A piercing, repetitive soundscape of pre-Columbian pifilca flutes blowing raw isometric tones over a steady small drum pulse, framed by the vocal chants of an alférez singer."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Continuous isometric pulse driven by small drums alongside alternating flute calls."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Participants wear matching brotherhood attire designed for strenuous outdoor movement during extended processions.",
+     "The group is preceded by a female flag bearer (abanderado) and guards who protect the sacred image and banner as the cofradía moves through town streets and church plazas."
+    ],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Chilean cultural inventories catalog five distinct regional styles named after their respective river valleys and basins, concentrated primarily across 67 registered cofradías in the Coquimbo and Valparaíso regions.",
+     "Derived from pre-Columbian Aconcagua culture musical traditions (900–1400 AD) merged with 16th-century Spanish Catholic devotional processions."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Baile chino is same region of Diablada: Shares South American Catholic festival syncretism traditions in Chile."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Baile chino is a sacred devotional ritual performed to express religious faith to Jesus, the Virgin Mary, and Catholic saints. Outsiders should observe processions respectfully without interfering with the dancing cofradía or religious icons."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "In the valleys of Chile, rural brotherhoods perform grueling squatted hops and play ancient flutes in an enduring ritual of faith.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "isometric",
+  "rhythm_pattern": "Continuous isometric pulse driven by small drums alongside alternating flute calls.",
+  "instruments": [
+   "Pifilca flute",
+   "Drum"
+  ],
+  "vocal_style": "Lead soloist (alférez) singing memorized or improvised rhyming couplets in stanzas.",
+  "musical_form": "Call-and-response isometric instrumental pulse accompanying continuous solo vocal couplets.",
+  "mood": [
+   "devotional",
+   "hypnotic",
+   "solemn",
+   "isometric"
+  ],
+  "sound_description": "A piercing, repetitive soundscape of pre-Columbian pifilca flutes blowing raw isometric tones over a steady small drum pulse, framed by the vocal chants of an alférez singer.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Baile chino (Chile). Meter isometric. Rhythm pattern: Continuous isometric pulse driven by small drums alongside alternating flute calls.. Instruments: Pifilca flute, Drum. Vocal style: Lead soloist (alférez) singing memorized or improvised rhyming couplets in stanzas.. Form: Call-and-response isometric instrumental pulse accompanying continuous solo vocal couplets.. Mood: devotional, hypnotic, solemn, isometric. It should sound like this: A piercing, repetitive soundscape of pre-Columbian pifilca flutes blowing raw isometric tones over a steady small drum pulse, framed by the vocal chants of an alférez singer. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Participants wear matching brotherhood attire designed for strenuous outdoor movement during extended processions. The group is preceded by a female flag bearer (abanderado) and guards who protect the sacred image and banner as the cofradía moves through town streets and church plazas.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABailarina_de_bailes_chinos%2C_antofagasta_chile.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABailarinas_de_bailes_chinos.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABaile_Chino_Cruz_de_Mayo_de_Boco.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Bailarina_de_bailes_chinos%2C_antofagasta_chile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Bailarina_de_bailes_chinos%2C_antofagasta_chile.jpg/1280px-Bailarina_de_bailes_chinos%2C_antofagasta_chile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Degu del atakama / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABailarina_de_bailes_chinos%2C_antofagasta_chile.jpg",
+    "description": "This media has been taken in the country: Chile"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Bailarinas_de_bailes_chinos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Bailarinas_de_bailes_chinos.jpg/1280px-Bailarinas_de_bailes_chinos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Degu del atakama / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABailarinas_de_bailes_chinos.jpg",
+    "description": "This media has been taken in the country: Chile"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Baile_Chino_Cruz_de_Mayo_de_Boco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Baile_Chino_Cruz_de_Mayo_de_Boco.jpg/1280px-Baile_Chino_Cruz_de_Mayo_de_Boco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Milodon3 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABaile_Chino_Cruz_de_Mayo_de_Boco.jpg",
+    "description": "Bailes Chinos de la celebración de la Cruz de Mayo de Boco."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Wooden and stone pifilca flutes held to lips",
+   "Dust kicking up from repeated single-leg hops",
+   "Symmetrical dual-column procession lines",
+   "Religious banners fluttering in mountain winds"
+  ],
+  "costume_notes": "Participants wear matching brotherhood attire designed for strenuous outdoor movement during extended processions. The group is preceded by a female flag bearer (abanderado) and guards who protect the sacred image and banner as the cofradía moves through town streets and church plazas.",
+  "setting_notes": "Baile chino is performed as a pledge of religious faith to the Virgin Mary, Jesus, and local patron saints during sanctuary festivals. The physical strain of squatting and hopping signifies humble service and devotional sacrifice, fostering community cohesion across rural settlements in Norte Chico and Zona Central.",
+  "map": {
+   "country": "Chile",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "20 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 20,
+  "counting": "count the isometric bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "uno dos",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "move your hips side to side",
+   "scrape it along the floor",
+   "remember to breathe",
+   "1-2-3",
+   "1 and 2",
+   "criss-cross now",
+   "forward and back",
+   "plant the left foot"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "follow_along",
+   "breakdown",
+   "full_demo",
+   "slow_practice",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed reference footage",
+  "notable figures",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Baile_chino",
+  "https://www.wikidata.org/wiki/Q18582315",
+  "https://es.wikipedia.org/wiki/Baile_chino",
+  "https://ich.unesco.org/en/RL/00988"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "311303cf098b2f5e41d9fbc4951220aaf2b879f6c39276af241236122322985c",
+ "hero_checked": null
+}

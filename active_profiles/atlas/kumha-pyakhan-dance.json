@@ -1,0 +1,125 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "carrying a bow and arrow",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Performed in temple and market squares, Kathmandu Durbar Square, and the stone platform at Asan.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Holding a bow and arrow to symbolically protect the image of the goddess Taleju.",
+          "name": "Protective Stance"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "withheld (sacred or restricted dance)"
+    },
+    "music_profile": {
+      "instruments": [
+        "drum",
+        "ponga trumpet"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "sacred",
+        "ceremonial",
+        "festival"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Accompanied by a musical band consisting of drum and ponga trumpet players providing ceremonial accompaniment during festival processions.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "impersonating the god Kumha",
+        "carrying a bow and arrow to symbolically protect the goddess Taleju"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "26354bd212d1350db295561eb5d222e242365721c8d9c08dc030ff4e5fdec28e",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific rhythmic patterns and musical compositions are played by the drum and ponga trumpet ensemble during Kumha Pyakhan? Evidence needed: Ethnomusicological field recordings or archives documenting Newar ritual music in Kathmandu."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:kumha-pyakhan-dance",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Kumha Pyakhan dance",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "8cc44fb5e73d97db",
+      "next_evidence": "Ethnomusicological field recordings or archives documenting Newar ritual music in Kathmandu.",
+      "question": "What specific rhythmic patterns and musical compositions are played by the drum and ponga trumpet ensemble during Kumha Pyakhan?",
+      "source": "https://en.wikipedia.org/wiki/Kumha_Pyakhan_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Musical recreation and sound profiling require detailed percussion and trumpet structures not present in current textual sources."
+    }
+  ],
+  "research_file": "research_results/kumha-pyakhan-dance.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "kumha-pyakhan-dance",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kumha_Pyakhan_dance",
+    "https://www.wikidata.org/wiki/Q6443817"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

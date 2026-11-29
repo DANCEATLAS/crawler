@@ -1,7 +1,7 @@
 {
  "contract": "dw_app_v1",
- "count": 1439,
- "generated_at": "2026-11-28T18:53:29Z",
+ "count": 1451,
+ "generated_at": "2026-11-29T19:39:54Z",
  "pipeline": "v3.3",
  "styles": {
   "son-cubano": {
@@ -16302,7 +16302,9 @@
     "checked_at": "2026-10-28T06:40:20Z",
     "soft_fail": []
    },
-   "related_slugs": []
+   "related_slugs": [
+    "merengue-dance"
+   ]
   },
   "chhayam": {
    "slug": "chhayam",
@@ -16359,10 +16361,10 @@
    "slug": "biyelgee",
    "name": "Biyelgee",
    "country": "Mongolia",
-   "country_code": null,
-   "flag_emoji": null,
+   "country_code": "MN",
+   "flag_emoji": "🇲🇳",
    "region": "Central Asia",
-   "family": null,
+   "family": "folk-circle",
    "era": "Mongolian nomadic tradition · UNESCO 2009",
    "tagline": "Mongolia's body dance — UNESCO-listed Urgent Safeguarding tradition where the dancer's body becomes the steppe itself.",
    "profile": "Biyelgee (Mongolian Cyrillic: Биелгээ) or Bii (Mongolian Cyrillic: Бий), is a traditional dance from Mongolia. Most of the country's regions have their own forms. The Western Mongols (Oirats) are particularly famous for their Biyelgee dance.",
@@ -16372,7 +16374,8 @@
     "Биелгээ",
     "Mongolian body dance",
     "Mongolian folk dance",
-    "Bijelgee"
+    "Bijelgee",
+    "Bii"
    ],
    "related": [
     "mongolian-tsam",
@@ -16382,7 +16385,11 @@
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Biyelgee",
-    "Source: Biyelgee on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Biyelgee"
+    "Source: Biyelgee on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Biyelgee",
+    "https://www.wikidata.org/wiki/Q2904995",
+    "https://fr.wikipedia.org/wiki/Biyelgee",
+    "https://de.wikipedia.org/wiki/Bijelgee",
+    "https://ich.unesco.org/en/USL/00311"
    ],
    "wikipedia_url": "https://en.wikipedia.org/wiki/Biyelgee",
    "wikidata_qid": "Q2904995",
@@ -16415,6 +16422,31 @@
    ],
    "_gallery": [],
    "_is_sacred": false,
+   "research_gate": "publish",
+   "qc_score": 9.5,
+   "last_researched_at": "2026-11-29T19:33:05Z",
+   "pipeline_version": "v3.3",
+   "profile_long": "Biyelgee, also known as Bii, is a traditional folk dance originating from Mongolia, with particular prominence among Western Mongol Oirats and ethnic groups residing in the Khovd and Uvs provinces. The roots of Mongolian dance extend deep into history, with early references found in historical texts such as The Secret History of the Mongols, which records celebrations featuring dancing and feasting around the Many-Leaved Tree of Qorqonaq. Traditionally, Biyelgee is inextricably linked to the nomadic way of life, serving as both a form of artistic expression and a transmitter of cultural memory across generations.\n\nThe physical execution of Biyelgee is defined by severe spatial constraints. Because the dance is traditionally performed on the limited space before the hearth inside a nomadic ger (or yourte), dancers make practically no use of their feet. Instead, performances rely almost entirely on the upper body. Performers sit half-seated or cross-legged, utilizing intricate hand, shoulder, and torso movements to enact the daily labors and environment of pastoral herders. Gestures vividly portray milking cows, cooking, hunting, and household chores, alongside spiritual characteristics specific to different ethnic communities.\n\nMusical accompaniment is essential to Biyelgee, traditionally provided by instruments such as the tovshuur, the morin khuur (horse-headed fiddle), and the ikhel, sometimes played in combination. Certain variants, however, rely entirely on the human voice, such as the Buryat dance Yohor, where a solo singer improvises verses followed by a chorus. Each ethnic group within Mongolia maintains its own distinct expression and stylistic variation. For instance, Dörvöd and Torguud dancers accompany their movements with songs, while Bayid dancers perform with their knees bent outwards while balancing mugs filled with sour mare-milk, known as airag. Dörvöd dancers similarly balance airag mugs on their heads and hands, and Zakhchin dancers execute movements while squatting with the body inclined forward. Buryat dancers form circles, moving perpetually in the direction of the sun.\n\nCostumes and personal ornamentation further distinguish the regional traditions of Biyelgee. Dancers wear elaborate clothing and accessories featuring intricate color combinations, artistic patterns, embroidery, knitting, quilting, and leatherworking techniques, complemented by gold and silver jewelry specific to their community and clan. These performances play a central role in family and communal gatherings, including feasts, celebrations, weddings, and labor-related practices, thereby reinforcing ethnic identity, family unity, and mutual understanding.\n\nToday, Biyelgee faces significant preservation challenges. Traditionally transmitted through home-tutoring and apprenticeships within families and neighborhoods, the majority of active transmitters are now elderly, leading to a constant decline in practitioner numbers. This vulnerability prompted UNESCO to inscribe the Mongol Biyelgee on the List of Intangible Cultural Heritage in Need of Urgent Safeguarding in 2009, highlighting the urgent need to protect its diverse regional expressions from fading away.",
+   "albums": [],
+   "album_candidates": [],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "width": 690,
+     "height": 1038,
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "attribution": "Jamie Price / Wikimedia Commons / CC BY 2.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg",
+     "description": "And more love."
+    }
+   ],
+   "is_sacred": true,
+   "needs_eyes_on": true,
+   "sacred_note": "not described in sources as a sacred dance; it is a traditional folk dance linked to daily life and ethnic identity.",
+   "movie_ready": false,
+   "tradition_status": "living",
    "hero_source": "crawler:qc_replaced",
    "hero_qc": {
     "verdict": "pass",
@@ -21643,20 +21675,6 @@
       "I am a girl and i am trying to learn this. I like how you are teaching. So clear. I have tried from today."
      ],
      "lesson_status": "in_review"
-    },
-    {
-     "youtube_id": "iHtxvmgn5Vs",
-     "title": "3 Simple Dance Moves For Beginners (Footwork Tutorial) | Part - 1",
-     "channel": "Erick Bassan",
-     "level": "beginner",
-     "pos": 2,
-     "neg": 0,
-     "ratio": 2.0,
-     "evidence": [
-      "I've been looking for ages for these moves hahaha thank you so much!",
-      "Semma slow and steady\nEasy to follow"
-     ],
-     "lesson_status": "in_review"
     }
    ],
    "related_slugs": [
@@ -22334,7 +22352,8 @@
    "_is_sacred": false,
    "related_slugs": [
     "dancehall",
-    "tecktonik"
+    "tecktonik",
+    "flexing-dance"
    ]
   },
   "punchdance": {
@@ -22451,6 +22470,19 @@
     "checked_at": "2026-10-29T17:27:07Z",
     "soft_fail": []
    },
+   "tutorials": [
+    {
+     "youtube_id": "r_Iw6hLlPBs",
+     "title": "How To Lock In | Litefeet Tutorial #4 | @LiteFeetNation | #SXSTV",
+     "channel": "Step x Step Dance",
+     "level": "general",
+     "pos": 0,
+     "neg": 0,
+     "ratio": 0.5,
+     "evidence": [],
+     "lesson_status": "candidate"
+    }
+   ],
    "related_slugs": [
     "salsa",
     "charleston",
@@ -27957,20 +27989,23 @@
    "slug": "reggada",
    "name": "Reggada",
    "country": "Morocco",
-   "country_code": null,
-   "flag_emoji": null,
+   "country_code": "MA",
+   "flag_emoji": "🇲🇦",
    "region": "North Africa",
-   "family": null,
+   "family": "folk-circle",
    "era": "Berber Rif tradition",
-   "tagline": "Morocco's Rif Berber dance — shoulders rolling, rifles raised in air, the celebration dance of the Riffi mountain communities.",
-   "profile": "Reggada is a traditional dance and musical genre of Morocco specific to the Amazigh tribes of the north-east (provinces of Oujda, Berkane and Taourirt).",
-   "insight": "Reggada has crossed from rural Rif weddings into mainstream Moroccan and Algerian pop music — modern artists like Cheb Mimoun el-Oujdi and Stati have made reggada one of the most-played styles at urban celebrations from Casablanca to Marseille's Moroccan diaspora. The dance's signature shoulder roll has been borrowed into raï and modern fusion across the Maghreb.",
+   "tagline": "Morocco's northeastern Berber war dance featuring shoulder rolls and rifle strikes.",
+   "profile": "Reggada is a traditional dance and musical genre of Morocco specific to the Amazigh tribes of the north-east, particularly the Beni Znassen and Aït Iznasen communities. Rooted in historical war dances celebrating victory over enemies, the performance incorporates weapons, rhythmic foot strikes, and shoulder movements. Today, it connects rural northeastern provinces like Berkane and Oujda with broader regional traditions across the Maghreb.",
+   "insight": "Rooted in Amazigh victory celebrations, Reggada combines heavy foot strikes and rolling shoulders with traditional double-horned flutes and modern synthesizers.",
    "aliases": [
     "Berber Reggada",
     "Rif Dance",
     "Moroccan Riffi Dance",
     "الركادة (موسيقى)",
-    "רגאדה"
+    "רגאדה",
+    "Allaoui",
+    "Laâlaoui",
+    "Yaâlaoui"
    ],
    "related": [
     "taskiwin",
@@ -27981,7 +28016,10 @@
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Reggada",
-    "Source: Reggada on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Reggada"
+    "Source: Reggada on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Reggada",
+    "https://www.wikidata.org/wiki/Q23019151",
+    "https://es.wikipedia.org/wiki/Reggada",
+    "https://fr.wikipedia.org/wiki/Reggada"
    ],
    "wikipedia_url": "https://en.wikipedia.org/wiki/Reggada",
    "wikidata_qid": "Q23019151",
@@ -28034,11 +28072,34 @@
    },
    "lat": null,
    "lng": null,
-   "tier": "needs_curation",
+   "tier": "content_ready",
    "updated_at": null,
    "_albums": [],
    "_gallery": [],
    "_is_sacred": false,
+   "research_gate": "publish",
+   "qc_score": 9.85,
+   "last_researched_at": "2026-11-29T19:29:32Z",
+   "pipeline_version": "v3.3",
+   "profile_long": "Reggada is a traditional dance and musical genre originating among the Amazigh tribes of northeastern Morocco, specifically associated with the Beni Znassen and Aït Iznasen communities across provinces such as Berkane, Oujda, Taourirt, Nador, Alhucemas, Taza, and Ben Taieb. Historically, the tradition is a derivation of war dance practices developed by these tribes to celebrate victory over their enemies. This martial heritage informs the physical choreography, which integrates the use of weapons, specifically the moukahla or rifles and wooden sticks, alongside distinct rhythmic foot strikes. The physical execution of Reggada centers on specific, rigorous body movements. Dancers engage their shoulders in rolling motions while simultaneously handling a rifle, stick, or staff. A prominent movement involves striking the groin against the floor in precise synchronization with the drum rhythm. According to descriptions from the CNRPAH cited in regional traditions, performances structured like the related Allaoui genre begin with an initial movement called the dakhla or raggada, meaning 'entrance' or 'dormant,' which is characterized by a slow and regular pace. This opening is followed by the rayshiya, marked by a distinct break in the rhythm, and finally the sbaysiya. Musical accompaniment is traditionally led by masters, locally known as jeques, who play and dance simultaneously. The instrumental ensemble relies on acoustic mainstays such as the bendir frame drum, the ghaita reed instrument, and the zammar, a unique type of flute with two horns typically found in the African continent. The music itself serves a narrative function, often relating stories concerning human emotions, including love, sadness, and happiness. While these acoustic foundations remain central, a significant shift occurred beginning in the late 1980s, when music synthesizers were increasingly integrated into performances, expanding the sonic landscape of Reggada across Morocco and into neighboring regions like Algeria and Libya. Geographically and culturally, Reggada shares close ties with other regional forms, most notably the Allaoui genre of eastern Morocco, which emerged around the same period. While born from the martial expressions of the Riffi and Beni Znassen mountain populations, the tradition has maintained a vibrant presence in both local celebrations and broader regional contexts. The performance style demands physical endurance, precision in matching the drumbeats with foot and groin strikes, and cooperative spatial interaction among dancers who wield props in unison. Through these elements, Reggada preserves a centuries-old Amazigh cultural expression while adapting continuously to contemporary musical tools.",
+   "albums": [],
+   "album_candidates": [],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Reggada_maroc_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/72/Reggada_maroc_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "width": 1080,
+     "height": 608,
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "attribution": "Abdellah elayach / Wikimedia Commons / CC BY-SA 4.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3AReggada_maroc_01.jpg",
+     "description": "This media has been taken in the country: Morocco"
+    }
+   ],
+   "publish_gate": "publish",
+   "movie_ready": true,
+   "tradition_status": "living",
    "hero_source": "crawler:crowd_wisdom_confident",
    "hero_qc": {
     "verdict": "pass",
@@ -28975,15 +29036,19 @@
    "slug": "scottish-sword-dances",
    "name": "Scottish sword dances",
    "country": "Spain",
-   "country_code": null,
-   "flag_emoji": null,
+   "country_code": "GB",
+   "flag_emoji": "🇬🇧",
    "region": "Europe",
-   "family": null,
+   "family": "folk-circle",
    "era": "15th century",
-   "tagline": "Spain, 15th century — The Sword dance is one of the best known of all Highland dances, an ancient dance of war",
-   "profile": "The Sword dance is one of the best known of all Highland dances, an ancient dance of war. Performance of sword dances in the folklore of Scotland is recorded from as early as the 15th century. Related customs are found in the Welsh and English Morris dance, in Austria, Germany, Flanders, France, Italy, Spain, Portugal and Romania. In Ghillie Callum or \"Scottish sword dance\" the dancer crosses two swords on the ground in an \"X\" or a \"+\" shape, and dances around and within the 4 quarters of it. The dirk dance involves either one or two dancers, each holding a single dirk.",
-   "insight": "According to these beliefs, Noah, upon first drinking fermented wine, crossed two vines and danced above them while Gillidh Callum played the bagpipes, thus inventing the ancestor of the Highland sword dance (gillie callum).",
-   "aliases": [],
+   "tagline": "A precision solo dance performed over crossed blades, rooted in Highland military tradition.",
+   "profile": "Scottish sword dances, particularly the Gille Chaluim, are iconic Highland dances performed by a soloist navigating the spaces between two crossed blades. While ancient war dances involving weapons are recorded in 15th-century Scottish folklore, the specific solo sword dance emerged as a distinct tradition by the early 19th century. Today, it is a highly technical, competitive discipline governed by the Scottish Official Board of Highland Dancing, requiring immense agility and precision to avoid touching the blades. The tradition persists globally through Highland Games and formal dance competitions.",
+   "insight": "Legend claims the dance originated when Noah, intoxicated on fermented wine, crossed two vines and danced above them while his piper, Gillidh Callum, played, creating the ancestor of the modern Gille Chaluim.",
+   "aliases": [
+    "Gille Chaluim",
+    "Ghillie Callum",
+    "The Swords"
+   ],
    "related": [
     "flamenco",
     "sevillanas",
@@ -28993,7 +29058,9 @@
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Scottish_sword_dances",
-    "Source: Scottish sword dances on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Scottish_sword_dances"
+    "Source: Scottish sword dances on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Scottish_sword_dances",
+    "https://www.wikidata.org/wiki/Q117663",
+    "https://de.wikipedia.org/wiki/Gillie_Callum"
    ],
    "wikipedia_url": "https://en.wikipedia.org/wiki/Scottish_sword_dances",
    "wikidata_qid": "Q117663",
@@ -29004,11 +29071,85 @@
    "image_significance": null,
    "lat": null,
    "lng": null,
-   "tier": "needs_curation",
+   "tier": "content_ready",
    "updated_at": null,
    "_albums": [],
    "_gallery": [],
    "_is_sacred": false,
+   "research_gate": "publish",
+   "qc_score": 9.85,
+   "last_researched_at": "2026-11-29T19:27:26Z",
+   "pipeline_version": "v3.3",
+   "profile_long": "The Scottish sword dance, or Gille Chaluim, is a solo performance characterized by a dancer moving with precise, intricate footwork around two swords laid on the ground in an 'X' or '+' formation. Unlike group war dances of the medieval period, which involved weaving in and out of formations, the modern Gille Chaluim is a test of individual athleticism and control. The dancer must navigate the four quarters created by the blades without making contact, as tradition holds that touching a sword is an omen of defeat in battle. This requirement for extreme discipline reflects the dance's historical association with military training and the Highland Games, where clan chiefs once assessed the stamina and agility of their men. \n\nHistorical records of sword-related performances in Scotland date back to the 15th century, with the Scotichronicon (1440) describing a war dance performed at the 1285 wedding of Alexander III. However, these early group dances differed significantly from the solo Gille Chaluim, which only appears in written records in the early 19th century. Throughout the 16th and 17th centuries, various sword dances were performed for royalty, including Mary, Queen of Scots, and James VI, often featuring elaborate costumes with bells and ribbons. By the 1830s, the dance had reached the Lowlands and began to be standardized for competitive display. \n\nTechnique is central to the modern practice, which is overseen by the Scottish Official Board of Highland Dancing (SOBHD). A standard performance consists of four to six 'steps'—danced sequences of 16 bars each—performed to the tune of 'Gille Chaluim'. The tempo is strictly regulated, with the slow section typically played at 104–116 beats per minute and the final quick-time steps at 120–144 beats per minute. The dancer maintains an upright posture, arms raised, and hands posed in a specific manner, executing steps like the 'Open Pas de Basque' and 'Toe and Heel' while moving counter-clockwise around the blades. \n\nBeyond the solo Gille Chaluim, other variants exist, such as the Argyle Broadsword Dance, which involves four dancers moving around four crossed swords. The tradition also shares structural similarities with other European customs, such as the English 'Bacca Pipes' or 'pater-o-pee', where dancers perform over crossed pipes or tools. Despite these parallels, the Scottish sword dance remains a distinct pillar of intangible cultural heritage, preserved today through rigorous training, competitive circuits, and the enduring sound of the Highland bagpipes.",
+   "albums": [],
+   "album_candidates": [
+    {
+     "title": "Gille Chaluim",
+     "artist": "Traditional",
+     "source": "https://de.wikipedia.org/wiki/Gillie_Callum",
+     "verified": false
+    }
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/John_III_of_Sweden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/19/John_III_of_Sweden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "width": 1033,
+     "height": 1207,
+     "license": "Public domain",
+     "license_url": null,
+     "attribution": "After Johan Baptista van Uther / Wikimedia Commons / Public domain",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3AJohn_III_of_Sweden.jpg",
+     "description": ""
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Sword_dance_c1900_Stone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Sword_dance_c1900_Stone.jpg/1280px-Sword_dance_c1900_Stone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 1756,
+     "height": 2368,
+     "license": "Public domain",
+     "license_url": null,
+     "attribution": "John Benjamin Stone / Wikimedia Commons / Public domain",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3ASword_dance_c1900_Stone.jpg",
+     "description": "A performer of the Scottish sword dance, the \"Gillie Callum\", at the Inverness Gathering, circa 1900."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Scottish_Sword_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/08/Scottish_Sword_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "width": 1207,
+     "height": 750,
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "attribution": "Iphigenia Wang / Wikimedia Commons / CC BY-SA 4.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3AScottish_Sword_Dance.jpg",
+     "description": "The Malagasy Envoys at Cape Town—Entertainment at the Officers’ Mess of the 1st Argyll and Sutherland Highlanders)"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Scottish_Regimental_Sword_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Scottish_Regimental_Sword_dance.jpg/1280px-Scottish_Regimental_Sword_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 1378,
+     "height": 801,
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "attribution": "Iphigenia Wang / Wikimedia Commons / CC BY-SA 4.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3AScottish_Regimental_Sword_dance.jpg",
+     "description": "Pipers of the 1st  Battalion perform the Sword Dance"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/The_Sword_Dance_by_David_Cunliffe%2C_1853.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/The_Sword_Dance_by_David_Cunliffe%2C_1853.jpg/1280px-The_Sword_Dance_by_David_Cunliffe%2C_1853.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 1638,
+     "height": 1226,
+     "license": "Public domain",
+     "license_url": null,
+     "attribution": "David Cunliffe / Wikimedia Commons / Public domain",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3AThe_Sword_Dance_by_David_Cunliffe%2C_1853.jpg",
+     "description": "Men of the 93rd (Sutherland Highlanders) Regiment of Foot (later amalgamated into the Argyll and Sutherland Highlanders), and the 42nd (Royal Highland) Regiment of Foot (\"Black Watch\"), engaging in, playing music for, and watching a Highland sword dance (with a boy and a dog nearby). The dancer is in the 42nd's special band tartan. The red tartan in background right is uncertain. The dark green ta"
+    }
+   ],
+   "publish_gate": "publish",
+   "movie_ready": false,
+   "tradition_status": "living",
    "related_slugs": [
     "flamenco",
     "sevillanas",
@@ -32648,6 +32789,12 @@
    "_gallery": [],
    "_is_sacred": false,
    "publish_gate": "publish",
+   "research_gate": "review",
+   "qc_score": 9.3,
+   "last_researched_at": "2026-11-29T19:33:49Z",
+   "pipeline_version": "v3.3",
+   "is_sacred": true,
+   "needs_eyes_on": true,
    "related_slugs": [
     "abay",
     "mirzayi"
@@ -35323,14 +35470,14 @@
    "slug": "bear-dance",
    "name": "Bear Dance",
    "country": "Spain",
-   "country_code": null,
-   "flag_emoji": null,
+   "country_code": "US",
+   "flag_emoji": "🇺🇸",
    "region": "Europe",
-   "family": null,
+   "family": "ritual-sacred",
    "era": "15th century",
-   "tagline": "Spain, 15th century — Ute ceremonial dance that occurs in the spring",
-   "profile": "Bear Dance is a Ute ceremonial dance that occurs in the spring. It is a ten-day event to strengthen social ties within the community, encourage courtship, and mark the end of puberty for girls. The event includes dancing, feasting, games, horse racing, and gambling. It is one of the oldest Ute ceremonies. The Bear Dance was first recorded by Spanish conquistadors in the 15th century, but oral tradition dates it to be a thousand years old or older. and continues to be performed by modern Ute. The bear symbolizes leadership, strength, and wisdom.",
-   "insight": "Bear Dance is a Ute ceremonial dance that occurs in the spring.",
+   "tagline": "Ute ceremonial spring dance celebrating renewal, social ties, and bear ancestry",
+   "profile": "The Bear Dance is an ancient Ute ceremonial event held in the spring to strengthen community ties, encourage courtship, and honor bear spirits. Traditionally lasting up to ten days, the ceremony features partners dancing back and forth across from one another to the sound of wooden musical rasps and drums. Women traditionally choose their dance partners, and the event serves as a vital cultural touchstone for the Ute people in Colorado and Utah.",
+   "insight": "First recorded by Spanish conquistadors in the 15th century, the Ute Bear Dance is rooted in oral tradition dating back a thousand years or more.",
    "aliases": [],
    "related": [
     "flamenco",
@@ -35341,7 +35488,9 @@
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Bear_Dance",
-    "Source: Bear Dance on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Bear_Dance"
+    "Source: Bear Dance on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Bear_Dance",
+    "https://www.wikidata.org/wiki/Q55605087",
+    "https://archive.org/details/pawneemusic00dens_0"
    ],
    "wikipedia_url": "https://en.wikipedia.org/wiki/Bear_Dance",
    "wikidata_qid": "Q55605087",
@@ -35352,11 +35501,37 @@
    "image_significance": null,
    "lat": null,
    "lng": null,
-   "tier": "needs_curation",
+   "tier": "content_ready",
    "updated_at": null,
    "_albums": [],
    "_gallery": [],
    "_is_sacred": false,
+   "research_gate": "publish",
+   "qc_score": 9.55,
+   "last_researched_at": "2026-11-29T19:26:49Z",
+   "pipeline_version": "v3.3",
+   "profile_long": "According to Ute tradition, the Bear Dance was first taught to a young hunter by a she-bear, reflecting the belief that bears are the primal ancestors of the Ute Indians. Historically, the dance celebrates both the waking of hibernating bears in winter and the time when Ute people broke winter camps to look for food and game. The ceremony typically begins after the first thunder of spring, usually occurring in March, and historically lasted a week to ten days. In modern times, the event is often held in a shorter four-day format or pushed into summer months around Memorial Day weekend. Ute people of all ages participate, though some traditions note that menstruating or pregnant women should not attend.\n\nThe physical setting of the dance centers around a newly constructed corral built each year by men, with its entrance facing east. Women traditionally prepare the clothing worn during the ceremony. The Bear Dance is directed by a medicine man or chief, alongside a dance leader known as the 'Cat Man' who uses a willow stick to indicate when couples are permitted to touch. The basic dance step, known in Ute as mamakwanika, is a back-and-forth motion designed to emulate bears scratching a tree. For the first two days of the dance, partners face each other without touching; during the final two days, physical touch is permitted. Following the core ceremony, participants engage in recreational dancing, feasting, and socializing. At the conclusion of the event, dancers may leave feathers or clothing fringe at the corral entrance to symbolize leaving behind worries, pain, or bad luck.\n\nThe sonic landscape of the Bear Dance is designed to show respect to bear spirits. Traditional instruments include wooden notched sticks, musical rasps, and drums, played by a group of men. The songs are deliberately crafted to sound like bears scratching and growling. When drums are played, performers sing an incantation believed to carry the noises directly to the caves of the bears, transforming them into thunder. In contemporary settings, modern technologies such as loudspeakers are sometimes utilized, and a master of ceremonies typically banters with the audience between songs. Despite historical shifts and modern adaptations, the Bear Dance remains a cornerstone of Ute cultural identity, practiced primarily in Colorado and Utah into the 21st century.\n\nThroughout its long history, the Bear Dance has maintained deep spiritual and social significance. The bear itself symbolizes leadership, strength, and wisdom to the Ute community. While the core choreography and musical traditions persist, the event has adapted to modern schedules and school calendars, and children frequently learn about its etiquette in school settings. The continuity of the Bear Dance demonstrates its enduring role in preserving Ute heritage, fostering community cohesion, and honoring the natural world through movement, music, and shared oral history.",
+   "albums": [],
+   "album_candidates": [],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/George_Catlin_-_The_Bear_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/George_Catlin_-_The_Bear_Dance.jpg/1280px-George_Catlin_-_The_Bear_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 4674,
+     "height": 3242,
+     "license": "Public domain",
+     "license_url": null,
+     "attribution": "George Catlin / Wikimedia Commons / Public domain",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3AGeorge_Catlin_-_The_Bear_Dance.jpg",
+     "description": ""
+    }
+   ],
+   "publish_gate": "publish",
+   "is_sacred": true,
+   "needs_eyes_on": true,
+   "sacred_note": "The Bear Dance is a sacred Ute ceremony involving spiritual respect for bear spirits; some traditions dictate that menstruating or pregnant women should not attend, and outsiders must respect community rules and ceremonial boundaries.",
+   "movie_ready": false,
+   "tradition_status": "living",
    "hero_source": "crawler:crowd_wisdom_confident",
    "hero_qc": {
     "verdict": "pass",
@@ -43094,20 +43269,6 @@
    },
    "tutorials": [
     {
-     "youtube_id": "TQNvqxtlBFM",
-     "title": "Zumba COCO JAMBO - Mr PRESIDENT (90's) // by A. SULU",
-     "channel": "Zumba Sulu",
-     "level": "general",
-     "pos": 2,
-     "neg": 0,
-     "ratio": 2.0,
-     "evidence": [
-      "I love this song easy to follow the steps",
-      "Oh my goodness, my Mom and I used to dance to this in our living room! ♥️ thank you so much for this routine!"
-     ],
-     "lesson_status": "in_review"
-    },
-    {
      "youtube_id": "keJ7h0tyXmI",
      "title": "\"CoCo\" - O.T. Genasis TUTORIAL [MIRROR SLOWED, STEP BY STEP]",
      "channel": "JUNGKUKA",
@@ -48511,10 +48672,10 @@
    "slug": "itik-itik",
    "name": "Itik-Itik",
    "country": "Philippines",
-   "country_code": null,
-   "flag_emoji": null,
+   "country_code": "PH",
+   "flag_emoji": "🇵🇭",
    "region": "Southeast Asia",
-   "family": null,
+   "family": "folk-circle",
    "era": "Traditional (Surigao)",
    "tagline": "The Philippine duck-mimicking folk dance.",
    "profile": "Itik-itik is a mimetic Philippine folk dance based on the movements of the itik (duck), originating in Cantilan, Surigao del Sur and documented by National Artist Francisca Reyes-Aquino. Folklore traces it to a dancer named Kanang who, performing the Sibay at a baptism, improvised short choppy steps imitating ducks splashing water; spectators imitated her and it spread. Derived from the Sibay bird dance; performed to rondalla music, men in barong tagalog, women in baro’t saya.",
@@ -48532,7 +48693,8 @@
     "pangalay"
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/Itik-itik"
+    "https://en.wikipedia.org/wiki/Itik-itik",
+    "https://www.wikidata.org/wiki/Q6094710"
    ],
    "wikipedia_url": "https://en.wikipedia.org/wiki/Itik-itik",
    "wikidata_qid": "Q6094710",
@@ -48550,6 +48712,16 @@
    "_albums": [],
    "_gallery": [],
    "_is_sacred": false,
+   "research_gate": "publish",
+   "qc_score": 8.7,
+   "last_researched_at": "2026-11-29T19:30:23Z",
+   "pipeline_version": "v3.3",
+   "profile_long": "Itik-itik stands as a prominent mimetic folk dance in the Philippines, rooted deeply in the observational traditions of rural communities. The dance is explicitly based on the movements of ducks, capturing their waddling and splashing behaviors through physical performance. According to historical accounts, the tradition originated in the coastal municipality of Cantilan in Surigao del Sur. Its formal preservation is credited to National Artist for Dance Francisca Reyes-Aquino, who documented the work for posterity.\n\nThe genesis of Itik-itik is preserved in local folklore surrounding a barrio baptismal party in Cantilan. During the celebration, an expert young danseuse named Kanang became deeply carried away by the music of the tune Dejado. In a moment of spontaneous physical expression, she began to improvise short, choppy steps that mirrored ducks and the way they splash water upon their backs. Spectators and fellow guests immediately latched onto the playful imitation, and the impromptu movement vocabulary quickly transitioned into a popular regional phenomenon utilized in both stage performances and social gatherings.\n\nMusically and lyrically, the dance is anchored by traditional compositions and native language. Fellow Cantilan native Antonino Arreza, noted as a grandfather of political figure Prospero Pichay, Jr., is believed to have composed the accompanying lyrics. These verses are preserved in the original Cantilangnon dialect, featuring lines such as 'Itik-itik di-in kaw gikan' and 'Itik-itik naglangoy-langoy', capturing questions about the duck's origin, travels, and weariness ('Luja na an ak' kalawasan'). \n\nItik-itik shares its cultural ecosystem with several other traditional performance forms native to Cantilan and the wider Surigao provinces. Among these related local expressions are Sumyajaw, known as the 'Monkey dance', Manujo-Panujo, identified as a Manobo courtship dance, and Sirong, a traditional war dance. Furthermore, Itik-itik directly descends from an older parent dance known as Sibay, illustrating a clear lineage of avian-inspired folk traditions in the region.\n\nWhile detailed technical breakdowns of footwork counts and costume specifications are not elaborated in the primary sources, the cultural footprint of Itik-itik remains distinct. It bridges spontaneous rural folklore with structured national documentation, reflecting the fauna of the Philippine landscape through human movement. The transition from a single baptismal improvisation into a codified national folk dance underscores the vitality of regional performance art in Southeast Asia.",
+   "albums": [],
+   "album_candidates": [],
+   "images": [],
+   "movie_ready": false,
+   "tradition_status": "living",
    "hero_source": "crawler:crowd_wisdom_confident",
    "hero_qc": {
     "verdict": "pass",
@@ -48682,6 +48854,10 @@
    "_albums": [],
    "_gallery": [],
    "_is_sacred": false,
+   "research_gate": "review",
+   "qc_score": 8.45,
+   "last_researched_at": "2026-11-29T19:32:19Z",
+   "pipeline_version": "v3.3",
    "hero_source": "crawler:crowd_wisdom_confident",
    "hero_qc": {
     "verdict": "pass",
@@ -49942,10 +50118,10 @@
    "slug": "melpa-sing-sing",
    "name": "Melpa sing-sing",
    "country": "Papua New Guinea",
-   "country_code": "PG",
-   "flag_emoji": "🇵🇬",
+   "country_code": null,
+   "flag_emoji": null,
    "region": "Pacific",
-   "family": "ritual-sacred",
+   "family": null,
    "era": "pre-20th c.",
    "tagline": "Feathers, koiwagl headdresses, moka pride.",
    "profile": "Western Highlands group sing-sing; Mount Hagen Show from 1961.",
@@ -49960,15 +50136,9 @@
     "semba",
     "gumboot"
    ],
-   "sources": [
-    "https://en.wikipedia.org/wiki/Mount_Hagen",
-    "https://www.wikidata.org/wiki/Q1017362",
-    "https://fr.wikipedia.org/wiki/Mount_Hagen",
-    "https://de.wikipedia.org/wiki/Mount_Hagen",
-    "https://it.wikipedia.org/wiki/Mount_Hagen"
-   ],
-   "wikipedia_url": "https://en.wikipedia.org/wiki/Mount_Hagen",
-   "wikidata_qid": "Q1017362",
+   "sources": [],
+   "wikipedia_url": "",
+   "wikidata_qid": null,
    "unesco": false,
    "hero_video_youtube_id": null,
    "hero_image": null,
@@ -49977,45 +50147,17 @@
     "status": "pending",
     "captions": []
    },
-   "lat": -5.8666666666667,
-   "lng": 144.21666666667,
+   "lat": null,
+   "lng": null,
    "tier": "content_ready",
    "updated_at": null,
    "_albums": [],
    "_gallery": [],
    "_is_sacred": false,
-   "research_gate": "publish",
+   "research_gate": "reject",
    "qc_score": 8.7,
-   "last_researched_at": "2026-10-30T17:49:26Z",
+   "last_researched_at": "2026-11-29T19:30:41Z",
    "pipeline_version": "v3.3",
-   "profile_long": "The Melpa sing-sing is a cultural performance deeply rooted in the traditions of the tribes inhabiting the fertile Wahgi Valley in the Western Highlands of Papua New Guinea. While the city of Mount Hagen was only established in the 1930s following the arrival of Western explorers, the indigenous cultures of the region have long maintained complex social and ceremonial structures. The sing-sing functions as a powerful manifestation of this heritage, bringing together thousands of participants from various tribes to celebrate their distinct identities through movement, sound, and visual display.\n\nAt the heart of the sing-sing is the Mount Hagen Cultural Show, an event that has evolved into one of the most significant cultural gatherings in the country. During this festival, typically held in August, the landscape of the city transforms as warriors and community members congregate. The visual impact of the performance is defined by the participants' appearance: bodies are often anointed with grease, faces are painted in vivid, multicolored patterns, and dancers wear exceptionally elaborate headdresses that can reach nearly a meter in height. These visual elements are not merely decorative but serve as markers of tribal affiliation and status.\n\nThe performance itself is a collective endeavor, with groups of dancers moving in unison to the steady, driving sound of traditional drums. The atmosphere is one of intense communal focus, reflecting the enduring strength of traditional beliefs and social structures in the Highlands. While the Mount Hagen Cultural Show has become a major tourist attraction, the sing-sing remains a profound expression of local pride and historical continuity. The event provides a space where the diverse tribes of the Western Highlands can maintain their cultural visibility, reinforcing the social bonds that have defined life in the Wahgi Valley for generations.",
-   "albums": [],
-   "album_candidates": [],
-   "images": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Mt_Hagen_Cultural_Show_PNG_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Mt_Hagen_Cultural_Show_PNG_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "width": 1200,
-     "height": 800,
-     "license": "CC BY-SA 3.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-     "attribution": "Jialiang Gao (peace-on-earth.org) / Wikimedia Commons / CC BY-SA 3.0",
-     "source_page": "https://commons.wikimedia.org/wiki/File%3AMt_Hagen_Cultural_Show_PNG_2008.jpg",
-     "description": "Mt Hagen Cultural Show, one of the largest annual cultural events held in Papua New Guinea"
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Mount_Hagen_Cultural_Show%2C_Papua_New_Guinea%2C_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Mount_Hagen_Cultural_Show%2C_Papua_New_Guinea%2C_2009.jpg/1280px-Mount_Hagen_Cultural_Show%2C_Papua_New_Guinea%2C_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "width": 3168,
-     "height": 4752,
-     "license": "CC BY-SA 3.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-     "attribution": "Yves Picq / Wikimedia Commons / CC BY-SA 3.0",
-     "source_page": "https://commons.wikimedia.org/wiki/File%3AMount_Hagen_Cultural_Show%2C_Papua_New_Guinea%2C_2009.jpg",
-     "description": "Mount Hagen Cultural Show, Papua New Guinea"
-    }
-   ],
-   "movie_ready": false,
    "related_slugs": [
     "huli-sing-sing",
     "kizomba",
@@ -50268,9 +50410,9 @@
    "name": "Mwinoghe",
    "country": "Malawi",
    "country_code": "MW",
-   "flag_emoji": null,
+   "flag_emoji": "🇲🇼",
    "region": "NW Malawi (Chitipa)",
-   "family": null,
+   "family": "folk-circle",
    "era": "Modern; modified from Indingala 1953-1955",
    "tagline": "Chitipa's joyous 'let us enjoy ourselves' processional dance",
    "profile": "Mwinoghe is a joyous instrumental processional dance of Chitipa District in north-western Malawi, performed among the Sukwa, Ndali and Bandya communities; in the Chisukwa dialect the name means 'let us enjoy ourselves' (UNESCO ICH). Dancers line up in two rows - men on one side, women on the other - performing twisting body and elaborate foot movements with no singing, accompanied only by three drums (one large ing'ina and two smaller twana), a whistle and the leader's commands (UNESCO ICH; SDNP Malawi). It was modified from the Karonga ceremonial dance Indingala between 1953 and 1955.",
@@ -50288,9 +50430,13 @@
    ],
    "sources": [
     "https://ich.unesco.org/en/RL/mwinoghe-joyous-dance-01293",
-    "https://www.sdnp.org.mw/dance-troupe/dance.html"
+    "https://www.sdnp.org.mw/dance-troupe/dance.html",
+    "https://en.wikipedia.org/wiki/Sukwa_people",
+    "https://www.wikidata.org/wiki/Q112632059",
+    "https://fr.wikipedia.org/wiki/Mwinoghe",
+    "https://ich.unesco.org/en/RL/01293"
    ],
-   "wikipedia_url": "",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Sukwa_people",
    "wikidata_qid": "Q112632059",
    "unesco": true,
    "hero_video_youtube_id": null,
@@ -50308,6 +50454,19 @@
    "_gallery": [],
    "_is_sacred": false,
    "publish_gate": "publish",
+   "research_gate": "publish",
+   "qc_score": 9.6,
+   "last_researched_at": "2026-11-29T19:29:12Z",
+   "pipeline_version": "v3.3",
+   "profile_long": "Mwinoghe is a vibrant and relatively recent traditional instrumental dance originating from the northern region of Malawi, specifically practiced among three primary ethnic communities: the Sukwa, the Ndali, and the Bandya. In the local Chisukwa dialect, the very name of the dance translates directly to \"Let us enjoy ourselves,\" capturing the overarching spirit of festivity, joy, and collective happiness that defines every performance. Historically, the dance emerged as a modified offshoot inspired by Indingala, a traditional ceremonial dance native to the neighboring Karonga district. Despite its relatively recent origins, Mwinoghe has secured a prominent place in the cultural landscape of Malawi, frequently taking center stage during major national events, such as annual independence celebrations, as well as local social gatherings and intercommunity festivals.\n\nThe performance structure of Mwinoghe is striking in its spatial organization and acoustic profile. Participants arrange themselves into two parallel rows, with the men standing on one side and the women directly opposite them on the other. Within this formation, the performers execute dynamic physical routines characterized by twisting body movements and elaborate footwork. Crucially, the tradition incorporates no vocal singing whatsoever. Instead, the auditory landscape is shaped entirely by the rhythmic interplay of three drums, a piercing whistle, and the direct commands issued by the group leader, who guides the pacing and shifts of the dance. This distinct instrumental combination creates an energetic atmosphere that draws spectators from all walks of life, transcending social divisions and fostering community cohesion.\n\nThe transmission of Mwinoghe spans both informal community spaces and formal educational institutions. Younger generations primarily acquire the necessary skills and cultural knowledge through direct observation and active participation during live community performances. In addition to this intergenerational transfer, the dance has been successfully integrated into formal academic curricula across primary, secondary, and tertiary educational levels in Malawi. Individual communities have also established dedicated local dance groups that rehearse and perform regularly, ensuring that the tradition remains a living, evolving expression of northern Malawian heritage. Through these institutional and grassroots efforts, Mwinoghe continues to unite diverse populations, celebrating regional cultural identities on both local and national stages.",
+   "albums": [],
+   "album_candidates": [],
+   "images": [],
+   "is_sacred": true,
+   "needs_eyes_on": true,
+   "sacred_note": "not described as sacred in sources; performed publicly for entertainment and national celebrations",
+   "movie_ready": false,
+   "tradition_status": "living",
    "related_slugs": [
     "indingala",
     "malipenga"
@@ -56475,19 +56634,22 @@
   },
   "cacak": {
    "slug": "cacak",
-   "name": "Čačak",
+   "name": "Cacak",
    "country": "Serbia",
-   "country_code": null,
-   "flag_emoji": null,
+   "country_code": "RS",
+   "flag_emoji": "🇷🇸",
    "region": "SE Serbia",
-   "family": null,
+   "family": "ritual-sacred",
    "era": "traditional",
    "tagline": "Fast 10-measure belt-hold kolo",
    "profile": "Fast 10-measure belt-hold kolo — Čačak (Serbia, SE Serbia). Full sourced 9-field profile in research artifact; concise schema stub pending text expansion.",
    "insight": "",
    "aliases": [
     "Čačak",
-    "Cacak"
+    "Cacak",
+    "Cacak kolo",
+    "Cacanka",
+    "Zaplanjski Cacak"
    ],
    "related": [
     "flamenco",
@@ -56495,9 +56657,13 @@
     "sevillanas",
     "ballet"
    ],
-   "sources": [],
-   "wikipedia_url": "",
-   "wikidata_qid": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Serbian_dances",
+    "https://www.wikidata.org/wiki/Q108438031",
+    "https://it.wikipedia.org/wiki/Danza_serba"
+   ],
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Serbian_dances",
+   "wikidata_qid": "Q108438031",
    "unesco": true,
    "hero_video_youtube_id": "s0AlDY5NqFI",
    "hero_image": null,
@@ -56510,6 +56676,83 @@
    "_albums": [],
    "_gallery": [],
    "_is_sacred": false,
+   "research_gate": "publish",
+   "qc_score": 9.3,
+   "last_researched_at": "2026-11-29T19:34:13Z",
+   "pipeline_version": "v3.3",
+   "profile_long": "Cacak, historically referenced as Čačak Kolo, stands as a prominent traditional dance within the Serbian folk repertoire. Documented as early as the second half of the 19th century, it initially emerged as a dance specific to southeastern Serbia. Despite the common assumption that it derives its name from the town of Čačak, historians and researchers note that its geographic roots point toward a potential link with an older Serbian term. Over time, the dance gained widespread popularity, particularly across the western and central regions of the country. As a dynamic performance, Cacak is defined by fast and energetic steps, typically executed within a traditional circle formation. The structural framework of the dance consists of a 10-measure sequence performed in a 2/4 musical meter. Because of its adaptability and widespread appeal, numerous regional variants have developed over the years. These distinct versions are typically named after the specific localities in which they are practiced and preserved. Among these recognized regional adaptations are the Crnotravski, Banjski, Niški, Medevački, and Šilovački variants, each reflecting local nuances while adhering to the overarching energetic style of the dance. Within the broader context of Serbian folk traditions, Cacak represents a vital link between 19th-century documentation and contemporary participatory or staged folk events, maintaining its vibrant character across generations.",
+   "albums": [],
+   "album_candidates": [],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/GKUD_Serbian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/GKUD_Serbian.jpg/1280px-GKUD_Serbian.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 2272,
+     "height": 1704,
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "attribution": "Björn Láczay / Wikimedia Commons / CC BY 2.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3AGKUD_Serbian.jpg",
+     "description": "Serbian Dance group from Sombor dancing Kolo in East Serbian folk attire"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Praha%2C_Star%C3%A9_M%C4%9Bsto%2C_Ovocn%C3%BD_trh%2C_Pra%C5%BEsk%C3%BD_jarmark%2C_srbsk%C3%A9_lidov%C3%A9_tance_VI.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Praha%2C_Star%C3%A9_M%C4%9Bsto%2C_Ovocn%C3%BD_trh%2C_Pra%C5%BEsk%C3%BD_jarmark%2C_srbsk%C3%A9_lidov%C3%A9_tance_VI.JPG/1280px-Praha%2C_Star%C3%A9_M%C4%9Bsto%2C_Ovocn%C3%BD_trh%2C_Pra%C5%BEsk%C3%BD_jarmark%2C_srbsk%C3%A9_lidov%C3%A9_tance_VI.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 3888,
+     "height": 2592,
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "attribution": "I would appreciate being notified if you use my work outside Wikimedia.\nMore of my work can be found in my personal gallery. / Wikimedia Commons / CC BY 3.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3APraha%2C_Star%C3%A9_M%C4%9Bsto%2C_Ovocn%C3%BD_trh%2C_Pra%C5%BEsk%C3%BD_jarmark%2C_srbsk%C3%A9_lidov%C3%A9_tance_VI.JPG",
+     "description": "This photograph was taken with a DSLR from WMCZ's Camera grant."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Igre_iz_okoline_Leskovca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/00/Igre_iz_okoline_Leskovca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "width": 604,
+     "height": 453,
+     "license": "Public domain",
+     "license_url": null,
+     "attribution": "Sasa.mazinjanin / Wikimedia Commons / Public domain",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3AIgre_iz_okoline_Leskovca.jpg",
+     "description": "Международен фолклорен фестивал „Малешево пее и танцува“ (2008) в с. Микрево, община Струмяни, област Благоевград. Състав от гр. Нова Пазова, Сремски окръг играе танц от района на гр. Лесковац, Ябланишки окръг, Сърбия."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Narodnja_nosnja_Vranje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Narodnja_nosnja_Vranje.jpg/1280px-Narodnja_nosnja_Vranje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 2592,
+     "height": 3888,
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "attribution": "Dmitry Boyarin from Russia / Wikimedia Commons / CC BY 2.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3ANarodnja_nosnja_Vranje.jpg",
+     "description": "Traditional dance from Vranje, Serbia"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/6The_Serbian_National_Folk_Dance_Ensemble_Kolo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/6The_Serbian_National_Folk_Dance_Ensemble_Kolo.jpg/1280px-6The_Serbian_National_Folk_Dance_Ensemble_Kolo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 4000,
+     "height": 3000,
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "attribution": "Laslovarga / Wikimedia Commons / CC BY-SA 3.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3A6The_Serbian_National_Folk_Dance_Ensemble_Kolo.jpg",
+     "description": "The Serbian National Folk Dance Ensemble Kolo presents presents Dances from Gnjilane. Hamilton, Canada - 2011. Choreographer Dejan Milosavljevic"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Ensemble_%22Kolo%22_dancing_folk_dance_of_Gnjilane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Ensemble_%22Kolo%22_dancing_folk_dance_of_Gnjilane.jpg/1280px-Ensemble_%22Kolo%22_dancing_folk_dance_of_Gnjilane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 4000,
+     "height": 3000,
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "attribution": "Laslovarga / Wikimedia Commons / CC BY-SA 3.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3AEnsemble_%22Kolo%22_dancing_folk_dance_of_Gnjilane.jpg",
+     "description": "The Serbian National Folk Dance Ensemble Kolo presents Dances from Gnjilane. Hamilton, Canada - 2011. Choreographer Dejan Milosavljevic"
+    }
+   ],
+   "movie_ready": false,
+   "tradition_status": "living",
    "hero_source": "crawler:crowd_wisdom_confident",
    "hero_qc": {
     "verdict": "pass",
@@ -58924,9 +59167,9 @@
    "name": "Hanter Dro",
    "country": "France",
    "country_code": "FR",
-   "flag_emoji": null,
+   "flag_emoji": "🇫🇷",
    "region": "Brittany",
-   "family": null,
+   "family": "folk-circle",
    "era": "Traditional (declined mid-19th c.; revived in modern fest-noz)",
    "tagline": "Breton Vannetais chain dance, the 'half-turn,' paired with an dro.",
    "profile": "Hanter-dro (Breton, literally 'half-turn') is a Breton chain dance from the pays Vannetais (Wikipedia FR; folk sources). Unlike the 'arm dances' an dro and the ridees, it is held firmly and is a 'feet dance,' like the gavotte; dancers stand in a chain (traditionally alternating men and women) holding hands with arms held still, body turned slightly left. It derives from Renaissance branles and had become moribund by the mid-19th century, progressively supplanted by the larides that derived from it. Combined with an dro it produces the dans tricot (dans trikot); the laride de Kervignac is a particular Hanter-dro form of the Lorient/Hennebont area. It is danced in fest-noz to sung kan-ha-diskan or instrumental accompaniment.",
@@ -58934,7 +59177,8 @@
    "aliases": [
     "hanterdans (half-dance)",
     "enter-dro",
-    "laride de Kervignac"
+    "laride de Kervignac",
+    "hanterdans"
    ],
    "related": [
     "an dro",
@@ -58943,9 +59187,12 @@
    ],
    "sources": [
     "https://fr.wikipedia.org/wiki/Hanter-dro",
-    "https://en.wikipedia.org/wiki/Breton_dance"
+    "https://en.wikipedia.org/wiki/Breton_dance",
+    "https://en.wikipedia.org/wiki/Balfolk",
+    "https://www.wikidata.org/wiki/Q847080",
+    "https://de.wikipedia.org/wiki/Hanter-dro"
    ],
-   "wikipedia_url": "",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Balfolk",
    "wikidata_qid": "Q847080",
    "unesco": true,
    "hero_video_youtube_id": null,
@@ -58960,6 +59207,57 @@
    "_gallery": [],
    "_is_sacred": false,
    "publish_gate": "publish",
+   "research_gate": "publish",
+   "qc_score": 10.0,
+   "last_researched_at": "2026-11-29T19:28:03Z",
+   "pipeline_version": "v3.3",
+   "profile_long": "The Hanter Dro, whose name translates from Breton as 'half-turn' or 'half-dance' (hanterdañs), is a traditional chain dance rooted in the Pays Vannetais of Brittany. Its lineage traces back to the branles of the Renaissance, a period from which many European folk dances draw their structural foundations. By the mid-19th century, the dance had begun to decline in popularity, as younger generations favored the more energetic and fluid movements of the ridées and laridés, which were themselves developments derived from the Hanter Dro. Despite this mid-19th-century decline, the dance was preserved and eventually revitalized through the efforts of researchers and the broader folk revival movement of the 20th century. Today, it is a living tradition, frequently performed at fest-noz events—gatherings that were recognized by UNESCO as intangible cultural heritage in 2012.\n\nTechnically, the Hanter Dro is distinguished from other Vannetais dances by its focus on footwork rather than arm movement. While dances like the An Dro or the ridées are often categorized as 'arm dances' due to their rhythmic, swinging arm gestures, the Hanter Dro requires dancers to hold their arms firmly and still. The standard formation is a chain, with dancers standing side-by-side. The traditional hand hold, which has become the standard in modern fest-noz, is the 'gavotte hold,' where a dancer places their right arm over the left arm of their neighbor. This creates a secure, linked chain that moves collectively to the left.\n\nThe footwork is methodical and grounded. The basic sequence consists of a 'Branle double' to the left, followed by a 'Branle simple' to the right. The Branle double involves stepping to the left, closing the right foot, stepping to the left again, and then a light, weightless pause with the right foot. The Branle simple involves a step to the right, followed by a similar weightless pause. This rhythmic pattern is performed to music that may be in 4/4, 2/4, 3/4, or 3/8 time. The dance is often combined with the An Dro to form a sequence known as the 'dans tricot,' showcasing the versatility of these linked chain dances.\n\nRegional variations exist, reflecting the dance's adaptability. The 'Hanter dro Klamm' introduces a dramatic pause at the end of a musical cycle, where the music stops, and dancers jump into a crouch while shouting 'hey.' Another variant, 'Hanter dro mod Alre,' bridges the gap between the Hanter Dro and the An Dro by incorporating arm movements similar to the An Dro, where arms swing in a loop during the leftward movement and descend during the rightward step. These variations highlight the dance's role as a living, evolving practice rather than a static historical artifact. Whether performed in its standard form or as a variant, the Hanter Dro remains a cornerstone of Breton social dance, emphasizing community participation and the preservation of regional identity through movement.",
+   "albums": [],
+   "album_candidates": [
+    {
+     "title": "Mabig Jeannine",
+     "artist": "not described in sources",
+     "source": "https://fr.wikipedia.org/wiki/Hanter-dro",
+     "verified": false
+    }
+   ],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Fest_noz_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Fest_noz_3.jpg/1280px-Fest_noz_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 1427,
+     "height": 1043,
+     "license": "Public domain",
+     "license_url": null,
+     "attribution": "Man vyi / Wikimedia Commons / Public domain",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3AFest_noz_3.jpg",
+     "description": "Fest noz at the Mill Góll Festival in Pays Gallo 2007"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Bal_deus_DEM_de_Tolosa_-_Trad%27envie_2015_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Bal_deus_DEM_de_Tolosa_-_Trad%27envie_2015_%2802%29.jpg/1280px-Bal_deus_DEM_de_Tolosa_-_Trad%27envie_2015_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 2400,
+     "height": 1600,
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "attribution": "Unuaiga / Wikimedia Commons / CC BY-SA 4.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3ABal_deus_DEM_de_Tolosa_-_Trad%27envie_2015_%2802%29.jpg",
+     "description": "Toulouse DEM ball during Trad'envie 2015."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Votz_en_bal_-_Trad%27envie_2015_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Votz_en_bal_-_Trad%27envie_2015_%2802%29.jpg/1280px-Votz_en_bal_-_Trad%27envie_2015_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 2400,
+     "height": 1600,
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "attribution": "Unuaiga / Wikimedia Commons / CC BY-SA 4.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3AVotz_en_bal_-_Trad%27envie_2015_%2802%29.jpg",
+     "description": "Votz en bal ball during Trad'envie 2015."
+    }
+   ],
+   "movie_ready": false,
+   "tradition_status": "living",
    "related_slugs": [
     "an-dro",
     "laride"
@@ -59800,6 +60098,10 @@
    "_albums": [],
    "_gallery": [],
    "_is_sacred": false,
+   "research_gate": "review",
+   "qc_score": 6.6,
+   "last_researched_at": "2026-11-29T19:30:56Z",
+   "pipeline_version": "v3.3",
    "hero_source": "crawler:crowd_wisdom_confident",
    "hero_qc": {
     "verdict": "pass",
@@ -59855,6 +60157,10 @@
    "_gallery": [],
    "_is_sacred": false,
    "publish_gate": "publish",
+   "research_gate": "reject",
+   "qc_score": 6.4,
+   "last_researched_at": "2026-11-29T19:32:49Z",
+   "pipeline_version": "v3.3",
    "related_slugs": []
   },
   "pravo-horo": {
@@ -60415,6 +60721,7 @@
    "publish_gate": "publish",
    "related_slugs": [
     "sorsornet",
+    "kakilambe",
     "sinte"
    ]
   },
@@ -65204,16 +65511,17 @@
    "slug": "zepol",
    "name": "Zepol",
    "country": "Haiti",
-   "country_code": null,
-   "flag_emoji": null,
+   "country_code": "HT",
+   "flag_emoji": "🇭🇹",
    "region": "Vodou Rada",
-   "family": null,
+   "family": "ritual-sacred",
    "era": "traditional",
    "tagline": "The shoulders dance of the Rada rite",
    "profile": "The shoulders dance of the Rada rite — Zepol (Haiti, Vodou Rada). Full sourced 9-field A+ profile in research artifact W8; concise schema stub pending text expansion.",
    "insight": "",
    "aliases": [
-    "Zepol"
+    "Zepol",
+    "Zépaule Dance"
    ],
    "related": [
     "mayi",
@@ -65221,9 +65529,12 @@
     "rumba",
     "bolero"
    ],
-   "sources": [],
-   "wikipedia_url": "",
-   "wikidata_qid": null,
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dance_in_Haiti",
+    "https://www.wikidata.org/wiki/Q125268369"
+   ],
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Dance_in_Haiti",
+   "wikidata_qid": "Q125268369",
    "unesco": false,
    "hero_video_youtube_id": "hVnZiGLWF_I",
    "hero_image": null,
@@ -65236,6 +65547,86 @@
    "_albums": [],
    "_gallery": [],
    "_is_sacred": false,
+   "research_gate": "publish",
+   "qc_score": 8.6,
+   "last_researched_at": "2026-11-29T19:33:27Z",
+   "pipeline_version": "v3.3",
+   "profile_long": "Zepol, also documented as the Zépaule dance or Zèpòl, is a traditional Haitian dance form whose name is formed from the French word 'épaule', meaning shoulders. It is primarily characterized by fast, back-and-forth shoulder movements. The dance has its historical and cultural origins in the spirits tradition of the Fon religion, connecting it to broader West African heritage. Furthermore, researchers and tradition bearers note that Zepol shares stylistic similarities with the agbekor dance of the Ewe peoples. \n\nWithin the broader framework of Haitian performance arts, Zepol exists as part of the rich tradition of Vodou folklore dances. These ritualistic folklore dances provide energy, timing, coordinated movements, rhythmic footwork, vibrant costumes, and the incorporation of live drumming and singing, drawing directly from African dance origins. As part of the Rada rite family of dances, Zepol interacts with a tradition known for its diverse rhythms, dances, and songs originating from the Dahomey region, which includes Arada, Fon, Mahi, Ewe, and Yoruba nations manifesting predominantly in Haiti's northern provinces. While Rada rite dances as a whole are often described as featuring slow, undulating, snake-like body movements with a calm, fluid, and orderly tone, Zepol specifically brings dynamic shoulder articulation into the ceremonial space.\n\nThe musical accompaniment for these traditions relies heavily on traditional instrumentation, utilizing the Rada drum to establish the rhythmic foundation. Haitian ritual music features a polyrhythm driven by drums, rattles, and bells, where dances are frequently named after both the instruments used and the specific ancestral nations of origin. Throughout Haiti's history, dance has served as an essential medium for expressing religious beliefs, social interactions, and cultural identity. Despite historical obstacles—including Catholic crusade efforts against Vodou orthodoxy during the late 19th and early 20th centuries and periods of foreign occupation—Haitian dance traditions have been preserved and documented by figures such as Zora Neale Hurston, Katherine Dunham, and subsequent folklorists.\n\nToday, Zepol remains a living connection to ancestral practices, embodying the resilience and cultural syncretism of the Haitian people. While specific technical breakdowns of footwork counts and spatial formations are not detailed in current ethnomusicological texts, the cultural significance of the dance within Vodou ceremonies and folk troupes underscores its enduring role in maintaining communal ties and honoring the lwa.",
+   "albums": [],
+   "album_candidates": [],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Haitian_vodou_altar_to_Petwo%2C_Rada%2C_and_Gede_spirits%3B_November_5%2C_2010..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Haitian_vodou_altar_to_Petwo%2C_Rada%2C_and_Gede_spirits%3B_November_5%2C_2010..jpg/1280px-Haitian_vodou_altar_to_Petwo%2C_Rada%2C_and_Gede_spirits%3B_November_5%2C_2010..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 3640,
+     "height": 2476,
+     "license": "CC BY 3.0",
+     "license_url": "https://creativecommons.org/licenses/by/3.0",
+     "attribution": "Calvin Hennick, for WBUR Boston / Wikimedia Commons / CC BY 3.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3AHaitian_vodou_altar_to_Petwo%2C_Rada%2C_and_Gede_spirits%3B_November_5%2C_2010..jpg",
+     "description": "Haitian Vodou altar created during a festival for the Guede spirits, Boston, MA. Top right area is offerings to Rada spirits; top left to Petwo spirits; bottom to Gede."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Rehearsal_of_a_choreography_at_CEDVIG_for_the_Haitian_carnival_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Rehearsal_of_a_choreography_at_CEDVIG_for_the_Haitian_carnival_2020.jpg/1280px-Rehearsal_of_a_choreography_at_CEDVIG_for_the_Haitian_carnival_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 2304,
+     "height": 1728,
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "attribution": "Erwin509 / Wikimedia Commons / CC BY-SA 4.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3ARehearsal_of_a_choreography_at_CEDVIG_for_the_Haitian_carnival_2020.jpg",
+     "description": "rehearsal of a choreography at CEDVIG for the Haitian carnival 2020"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Marabou_de_MOLICAJ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Marabou_de_MOLICAJ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "width": 960,
+     "height": 720,
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "attribution": "Kitanago / Wikimedia Commons / CC BY-SA 4.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3AMarabou_de_MOLICAJ.jpg",
+     "description": "Prestation de Marabou, troupe de Théâtre au sein de MOLICAJ"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Rara_lakay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Rara_lakay.jpg/1280px-Rara_lakay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 1800,
+     "height": 1200,
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "attribution": "Ccini06 / Wikimedia Commons / CC BY-SA 4.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3ARara_lakay.jpg",
+     "description": "This photo has been taken in the country: Haiti"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Folklore_Haitien_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Folklore_Haitien_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "width": 1080,
+     "height": 774,
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "attribution": "FranzoP / Wikimedia Commons / CC BY-SA 4.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3AFolklore_Haitien_2.jpg",
+     "description": "This photo is taken during the 2023 carnival celebration in Haiti, which features carnival fashion shows and folklore dances."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Pan_American_World_Airways_System_%28Wall_Map%29%2C_1955.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Pan_American_World_Airways_System_%28Wall_Map%29%2C_1955.jpg/1280px-Pan_American_World_Airways_System_%28Wall_Map%29%2C_1955.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 3793,
+     "height": 1711,
+     "license": "Public domain",
+     "license_url": null,
+     "attribution": "Pan American World Airways / Wikimedia Commons / Public domain",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3APan_American_World_Airways_System_%28Wall_Map%29%2C_1955.jpg",
+     "description": "A Pan American's continuous wall map of the World, illustrating Pan Am's routes and affiliate carrier routes around the world."
+    }
+   ],
+   "is_sacred": true,
+   "needs_eyes_on": true,
+   "sacred_note": "Zepol originates from the spirits tradition of the Fon religion and is performed within sacred Vodou ritual contexts.",
+   "movie_ready": false,
+   "tradition_status": "living",
    "hero_source": "crawler:crowd_wisdom_confident",
    "hero_qc": {
     "verdict": "pass",
@@ -71174,7 +71565,8 @@
     "soft_fail": []
    },
    "related_slugs": [
-    "sorsornet"
+    "sorsornet",
+    "kakilambe"
    ]
   },
   "sorsornet": {
@@ -71232,6 +71624,7 @@
     ]
    },
    "related_slugs": [
+    "kakilambe",
     "sinte"
    ]
   },
@@ -74881,14 +75274,14 @@
    "family": "ballroom-partner",
    "flag_emoji": "🇩🇪",
    "era": "1950s",
-   "tagline": "An East German state-invented partner dance designed to immunize youth against rock and roll.",
-   "profile": "Created in 1959 in East Germany, the Lipsi was a state-sponsored social dance designed as a wholesome, socialist alternative to Western rock and roll. Conceived by dance teachers Christa and Helmut Seifert in Leipzig, the dance combined classical ballroom holds with steps borrowed from traditional folk dances like the Ländler and Spinnradl. Despite being patented worldwide and heavily promoted by the government, the dance was poorly received by youth who preferred American music and styles. Protests erupted in cities like Leipzig and Halle, leading to police crackdowns and prison sentences for young dissenters before the dance quietly faded away.",
-   "insight": "Created in 1959 by East Germany to immunize youth against Elvis, the Lipsi became a symbol of state control that young protesters mocked in the streets.",
+   "tagline": "An East German state-invented dance designed to block rock and roll.",
+   "profile": "Created in East Germany in 1959, the Lipsi was a state-sponsored partner dance engineered as a wholesome socialist alternative to Western rock and roll. Conceived by Leipzig dance teachers Christa and Helmut Seifert, it blended classical ballroom holds with traditional elements from the Ländler and Spinnradl. Despite being patented worldwide and heavily promoted, the dance failed to capture youth interest, sparking public protests and police crackdowns before fading away.",
+   "insight": "In 1959, East Germany patented a strict sexless partner dance to cure youth of Elvis, only to jail teenagers who chanted for rock and roll in Leipzig.",
    "aliases": [],
    "related": [
-    "Berolina",
+    "Ländler",
     "Spinnradl",
-    "Ländler"
+    "Rock and roll and the fall of communism"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Lipsi_(dance)",
@@ -74915,41 +75308,36 @@
    "publish_gate": "publish",
    "_is_sacred": false,
    "is_sacred": false,
-   "updated_at": "2026-10-30",
+   "updated_at": "2026-11-29",
    "origin": "pipeline",
    "research_gate": "publish",
-   "qc_score": 9.85,
-   "last_researched_at": "2026-10-30T17:09:59Z",
+   "qc_score": 10.0,
+   "last_researched_at": "2026-11-29T19:31:51Z",
    "pipeline_version": "v3.3",
-   "profile_long": "In the late 1950s, the government of the German Democratic Republic sought to counter the growing popularity of Western youth culture, specifically American rock and roll, boogie-woogie, and Elvis Presley-style gyrations. Publications like 'Der Tanz in der Laienkunst' demanded the creation of new socialist dances that would strip away what authorities deemed bourgeois degeneration and return to traditional folk forms. In 1959, dance instructors Christa and Helmut Seifert introduced the Lipsi at a dance music conference in Lauchhammer. Named after 'Lipsia', the Latin version of Leipzig, the dance was intended to serve as a cultural immunization against capitalist influences.\n\nThe dance was written in a 6/4 meter and performed within a classic ballroom dance hold, integrating chassé steps with half-turns, waltz steps, and folk-derived elements. Instructors taught a basic pattern involving side steps and foot taps, accompanied by songs recorded by artists such as Helga Brauer and orchestras led by Kurt Henkels. Rather than fostering enthusiasm, the state's heavy-handed promotion alienated young people who found the rhythm uninspired and the partner mechanics overly rigid. By November 1959, public discontent boiled over when dozens of youths marched through Leipzig chanting slogans in support of Bill Haley and rejecting the Lipsi, resulting in swift arrests and prison terms ranging from months to years.\n\nWhile regime figures like Hans Bentzien later recalled the Lipsi with amusement as a failed propaganda exercise, its disappearance marked a vivid chapter in the cultural Cold War. Composer Kurt Henkels eventually fled to West Germany to escape state interference, and the Amiga label recordings of Lipsi singles remained historical artifacts of ideological choreography. Decades later, pop artists like Bürger Lars Dietrich playfully referenced the Lipsi in music videos, recalling an era when a simple 6/4 step was deployed as a weapon of state ideology.",
+   "profile_long": "The Lipsi emerged in 1959 during a period of intense cultural anxiety within the German Democratic Republic. State authorities and cultural officials viewed Western music trends like rock and roll and boogie-woogie as dangerous capitalist corruption threatening socialist youth. To counter this, the state publication Der Tanz in laienkunst had long called for new socialist dances that treated traditional folk forms as uncorrupted raw material. Dance teachers Christa and Helmut Seifert answered this call by crafting a novel social partner dance named after lipsiens, the Latin term for a resident of Leipzig. Unveiled at a dance music conference in Lauchhammer, the state anticipated massive international appeal and rushed to patent the dance worldwide.\n\nThe choreography of the Lipsi was structured around a distinct 6/4 time signature and paired conventional ballroom positioning with adapted steps from folk dances such as the Spinnradl and the Ländler. The basic footwork required a sequence of chassé movements: stepping to the left with the left foot, tapping the right foot, stepping to the right with the right foot, tapping the left foot, stepping left, and finally closing by bringing the right foot to meet the left. Beyond this basic cadence, the dance incorporated waltz half-turns, turning steps on both feet, and distinct kicks executed in a promenade position. Strict gender roles governed the performance: the male partner retained control over turns and inclinations, while the female executed more stylized movements, including a direct quotation from the Spinnradl where she faced away from her partner and looked back over her shoulder.\n\nMusically, the dance was supported by specially commissioned recordings from artists like Helga Brauer, whose song 'Heute tanzen alle jungen Leute' became a prominent anthem, alongside recordings by the Rundfunk-Tanzorchester Leipzig under Kurt Henkels, the Flamingos, and the Martin Möhle Combo. These tracks featured steady, un-syncopated rhythms intended to provide an immune response against the energetic syncopations of American rock and roll.\n\nDespite heavy radio airplay and state promotion, the Lipsi met with widespread rejection from the public, particularly teenagers who found its stiff, sexless mechanics entirely out of touch with contemporary desires. Discontent quickly spilled into the streets of cities like Halle and Leipzig. On November 2, 1959, a demonstration of forty young people marched through central Leipzig chanting slogans explicitly rejecting the state dance and its creators in favor of Bill Haley and rock and roll. State security forces moved swiftly to break up the protests, resulting in severe political retaliation. Fifteen participants received prison sentences ranging from six months to four and a half years, and orchestra leader Kurt Henkels ultimately fled to West Germany to escape mounting ideological oversight. Deprived of voluntary practitioners, the Lipsi quickly vanished from dance halls within a few years, surviving only as a historical artifact of mid-century state engineering until occasional satirical revivals brought it back into public memory decades later.",
    "albums": [
     {
-     "title": "Lipsi Nr. 1 / Heute tanzen alle jungen Leute",
-     "artist": "Helga Brauer, Die Flamingos",
-     "year": "1958",
-     "mbid": "859833fd-4e27-41db-b88e-b8dec52ec2ec",
-     "musicbrainz_url": "https://musicbrainz.org/release-group/859833fd-4e27-41db-b88e-b8dec52ec2ec",
-     "type": "Single",
+     "title": "Hör' mein Herz",
+     "artist": "Helga Brauer",
+     "year": "1999",
+     "mbid": "e9355d2a-dd07-4aee-af73-0008c1ec49e0",
+     "musicbrainz_url": "https://musicbrainz.org/release-group/e9355d2a-dd07-4aee-af73-0008c1ec49e0",
+     "type": "Album",
      "source": "https://de.wikipedia.org/wiki/Lipsi_(Tanz)",
      "verified": true
     }
    ],
    "album_candidates": [
     {
-     "title": "Lipsi Nr 1",
-     "artist": "Rundfunk-Tanzorchester Leipzig",
-     "source": "https://de.wikipedia.org/wiki/Lipsi_(Tanz)",
-     "verified": false
-    },
-    {
-     "title": "Willibalds Lipsi",
-     "artist": "Martin Möhle Combo",
+     "title": "L’amigamore (Tanzmusik aus der DDR 1963–1970)",
+     "artist": "Various Artists",
      "source": "https://de.wikipedia.org/wiki/Lipsi_(Tanz)",
      "verified": false
     }
    ],
    "images": [],
-   "movie_ready": true,
+   "movie_ready": false,
+   "tradition_status": "historical",
    "hero_source": "crawler:qc_failed_pending_recrawl",
    "hero_qc": {
     "verdict": "fail",
@@ -83382,16 +83770,17 @@
    "family": "street-urban",
    "flag_emoji": "🇯🇵",
    "era": "1980s–present",
-   "tagline": "A synchronized Japanese group dance defined by intricate arm choreography to Eurobeat.",
-   "profile": "Para Para is a synchronized group dance originating in Japanese clubs during the 1980s, characterized by intricate upper-body choreography performed to high-tempo Eurobeat music. Unlike improvisational club styles, each song features a specific, pre-choreographed routine that dancers learn and perform in unison. The dance has evolved through four distinct popularity 'booms,' with routines historically categorized as 'official' or 'maniac.' While footwork remains minimal, the dance relies on precise hand and arm gestures, often compared to the rhythmic patterns of traditional festival dances.",
+   "tagline": "A synchronized Japanese club dance defined by intricate arm choreography to Eurobeat.",
+   "profile": "Para Para is a synchronized group dance originating in Japanese clubs during the 1980s, characterized by intricate upper-body choreography performed to high-tempo Eurobeat music. Unlike improvisational club styles, each song features a specific, pre-choreographed routine that dancers learn and perform in unison. The dance has evolved through four distinct popularity booms, relying heavily on precise hand and arm gestures while the lower body steps simply to the right, left, or in place.",
    "insight": "In 1999, Takuya Kimura’s televised performance of 'Night of Fire' sparked the third Para Para boom, transforming a niche club routine into a nationwide Japanese phenomenon.",
    "aliases": [
-    "ParaPara"
+    "ParaPara",
+    "Para-Para"
    ],
    "related": [
     "Bon Odori",
-    "TechPara",
-    "TraPara"
+    "Italo disco",
+    "Eurobeat"
    ],
    "sources": [
     "https://en.wikipedia.org/wiki/Para_Para",
@@ -83442,57 +83831,29 @@
    "publish_gate": "publish",
    "_is_sacred": false,
    "is_sacred": false,
-   "updated_at": "2026-11-20",
+   "updated_at": "2026-11-29",
    "origin": "pipeline",
    "research_gate": "publish",
    "qc_score": 10.0,
-   "last_researched_at": "2026-11-20T19:24:17Z",
+   "last_researched_at": "2026-11-29T19:25:18Z",
    "pipeline_version": "v3.3",
-   "profile_long": "Para Para is a synchronized dance style that emerged in Japan during the early 1980s, primarily within the high-energy environment of discotheques. Unlike improvisational club dancing, Para Para is defined by specific, pre-choreographed routines that are performed in unison by groups of dancers. The dance is deeply tied to the Eurobeat genre, a high-tempo evolution of Italo disco and Eurodisco. The movement vocabulary is heavily weighted toward the upper body, with dancers executing complex, rhythmic arm and hand gestures while maintaining a relatively stable lower body, occasionally incorporating side-steps, hip movements, or light hops. The structure of a routine typically follows the song's composition, divided into an intro, melos (verses), and sabi (chorus), with distinct choreography for each section. Historically, the dance has experienced four distinct 'booms' of popularity, each marked by shifts in club culture, media exposure, and the rise of specific choreographer groups. The first boom (1987–1992) saw the dance emerge in bubble-era discos, while the second (1993–1995) solidified many of the routines still performed today. The third boom (1999–2001) is widely considered the peak of the dance's cultural influence, triggered by television appearances and the rise of idol groups like the ParaPara Allstars. The fourth boom (2005–2010) saw the integration of anime-themed music and more aggressive commercial distribution of instructional DVDs. Following the decline of commercial video production around 2010, the community shifted toward smaller, independent club events and digital learning via platforms like YouTube. Despite these shifts, Para Para remains a distinct cultural practice, with 'paralists' continuing to preserve and perform routines that have been passed down through decades of club history.",
-   "albums": [
-    {
-     "title": "Super Eurobeat 2025",
-     "artist": "Various Artists",
-     "year": "2025",
-     "mbid": "b540835e-fc84-4cd8-aca6-d788e29a8c60",
-     "musicbrainz_url": "https://musicbrainz.org/release-group/b540835e-fc84-4cd8-aca6-d788e29a8c60",
-     "type": "Album",
-     "source": "https://en.wikipedia.org/wiki/Para_Para",
-     "verified": true
-    }
-   ],
+   "profile_long": "Para Para is a synchronized group dance originating in Japanese clubs during the 1980s, characterized by intricate upper-body choreography performed to high-tempo Eurobeat music. Unlike improvisational club styles, each song features a specific, pre-choreographed routine that dancers learn and perform in unison. The dance has evolved through four distinct popularity booms, relying heavily on precise hand and arm gestures while the lower body steps simply to the right, left, or in place.\n\nThe origins of Para Para trace back to several distinct theories within Japan's nightlife and street subcultures. Some historians point to the early 1980s when men working in VIP rooms of exclusive discos choreographed dances to impress female clientele, while others link its roots to the Takenoko-zoku subculture that gathered in Yoyogi Park to dance to disco music. Etymologically, the name is thought to derive from an onomatopoeic expression of hand movements matched to the beat. Over the decades, the dance expanded globally, supported by communities in Brazil, Chile, Spain, the United States, and beyond.\n\nThe history of Para Para is structured around four major popularity 'booms' punctuated by glacial periods. The first boom (1987–1992) took place in high-end bubble era discos where suits taught routines. The second boom (1993–1995) saw the release of commercial club videos and the formalization of routines associated with venues like TwinStar and Xenon. The third boom (1999–2001) marked the cultural peak of the phenomenon, amplified by mainstream television appearances, gyaru culture, and commercial releases from Avex Trax like the ParaPara Paradise series featuring the ParaPara Allstars. The fourth boom (2005–2010) introduced anime-themed remixes and TechPara variants before entering a glacial phase driven by shifting club schedules and online video sharing.\n\nChoreography in Para Para is traditionally structured into three distinct parts for each song: the intro, the melos (verses), and the sabi (chorus or refrain), each featuring its own signature hand and arm patterns. While footwork remains minimal—consisting mostly of stepping side to side, stepping in place, or occasional hops—the complexity lies entirely in the upper body. Routines are classified broadly into 'official' routines created by prominent club event crews such as Shishō Gundan and Team SEF, and 'maniac' routines developed by independent club dancers. Variants such as TechPara and TraPara adapt the choreography to hyper techno and trance music respectively, ensuring the tradition adapts across electronic music subgenres.",
+   "albums": [],
    "album_candidates": [
+    {
+     "title": "Super Eurobeat (Volumes 1 through 49+)",
+     "artist": "Various Artists",
+     "source": "https://en.wikipedia.org/wiki/Para_Para",
+     "verified": false
+    },
     {
      "title": "ParaPara Paradise",
      "artist": "ParaPara Allstars",
-     "source": "https://en.wikipedia.org/wiki/Para_Para",
+     "source": "https://es.wikipedia.org/wiki/ParaPara",
      "verified": false
     }
    ],
-   "images": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Parapara_Note.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Parapara_Note.jpg/1280px-Parapara_Note.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "width": 4320,
-     "height": 3240,
-     "license": "CC0",
-     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-     "attribution": "Mr.ちゅらさん / Wikimedia Commons / CC0",
-     "source_page": "https://commons.wikimedia.org/wiki/File%3AParapara_Note.jpg",
-     "description": "Parapara Note"
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/HK_North_Point_Piers_%E5%8C%97%E8%A7%92%E7%A2%BC%E9%A0%AD_night_%E8%A1%97%E5%9D%8A_dancing_visitors_June-2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/HK_North_Point_Piers_%E5%8C%97%E8%A7%92%E7%A2%BC%E9%A0%AD_night_%E8%A1%97%E5%9D%8A_dancing_visitors_June-2012.JPG/1280px-HK_North_Point_Piers_%E5%8C%97%E8%A7%92%E7%A2%BC%E9%A0%AD_night_%E8%A1%97%E5%9D%8A_dancing_visitors_June-2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "width": 3264,
-     "height": 2448,
-     "license": "CC BY-SA 3.0",
-     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-     "attribution": "Kiumaonzea / Wikimedia Commons / CC BY-SA 3.0",
-     "source_page": "https://commons.wikimedia.org/wiki/File%3AHK_North_Point_Piers_%E5%8C%97%E8%A7%92%E7%A2%BC%E9%A0%AD_night_%E8%A1%97%E5%9D%8A_dancing_visitors_June-2012.JPG",
-     "description": "Para Para dancing in North Point Ferry Piers, Hong Kong"
-    }
-   ],
+   "images": [],
    "movie_ready": false,
    "tradition_status": "living",
    "hero_source": "crawler:crowd_wisdom_confident",
@@ -84018,7 +84379,7 @@
    "country": "Cameroon",
    "country_code": "CM",
    "region": "Africa",
-   "family": "street-urban",
+   "family": "african-diaspora",
    "flag_emoji": "🇨🇲",
    "era": "20th century",
    "tagline": "A vibrant Cameroonian urban dance and music genre defined by driving electric bass and brass.",
@@ -84075,20 +84436,20 @@
    "publish_gate": "publish",
    "_is_sacred": false,
    "is_sacred": false,
-   "updated_at": "2026-11-21",
+   "updated_at": "2026-11-29",
    "origin": "pipeline",
    "research_gate": "publish",
-   "qc_score": 9.0,
-   "last_researched_at": "2026-11-21T18:44:59Z",
+   "qc_score": 8.7,
+   "last_researched_at": "2026-11-29T19:24:29Z",
    "pipeline_version": "v3.3",
-   "profile_long": "Makossa emerged in the urban landscape of Douala, Cameroon, during the 1950s as a synthesis of traditional Sawa cultural expressions and modern global influences. The genre takes its name from the Duala term 'kossa', which originated as a cry of exhortation used by the artist Nelle Eyoum to stimulate children to dance. Historically, the music developed in the context of the fight for independence, finding a home in the city's 'palm wine bars' and urban dance halls. It represents a rhizomic evolution of musical confluence, blending the rhythmic foundations of assiko and ambasse bey with the harmonic structures of highlife, Congolese rumba, and later, the funk and disco movements of the 1970s. \n\nMusically, makossa is defined by a strong, syncopated electric bass line and a prominent brass section. It typically operates in common time (4/4) with a tempo ranging between 130 and 170 beats per minute. The instrumentation often includes solo and rhythm guitars, percussion—notably the bottle used as an idiophone—and a lead vocalist supported by a choir. The genre's global reach was significantly expanded by Manu Dibango, whose 1972 hit 'Soul Makossa' became one of the most sampled tracks in history, bridging the gap between Cameroonian urban culture and the international stage. \n\nThe dance itself is deeply tied to the music's rhythmic intensity. It is noted for its suggestive hip movements and 'contortions,' which historically drew scrutiny from conservative religious authorities. As a social dance, it was designed to increase the fervency of participants on the dance floor, particularly during the 'secousse' or 'balle à terre' sections of a composition. While it began as a local Duala expression, it was rapidly adopted as a popular dance across Cameroon. Over the decades, the genre has diversified into various sub-styles, including 'makassi,' a lighter, more commercial variant popularized by Sam Fan Thomas in the 1980s. Today, makossa continues to evolve, maintaining its status as a significant African music genre that reflects the sensory experiential interface of modern Cameroonian life.",
+   "profile_long": "Makossa emerged in the mid-20th century in the coastal city of Douala, Cameroon, as a synthesis of traditional Sawa rhythms and modern urban influences. Its name is derived from the Duala word 'kossa', which functioned as a cry of exhortation to stimulate dancers to increase their energy. The genre was pioneered by musicians such as Nelle Eyoum, who used the refrain 'kossa kossa' to encourage children to dance, and later refined by artists like Manu Dibango, Eboa Lotin, and François Missé Ngoh. The music is defined by a strong, syncopated electric bass line, prominent brass sections, and a 'call and response' structure between the lead vocalist and a choir. \n\nHistorically, makossa developed at the intersection of colonial-era musical exchanges and the rise of independent Cameroonian identity. It absorbed elements from diverse sources: the 'muscular' and syncopated rhythms of Bassa assiko, the harmonic structures of Ghanaian and Nigerian highlife, the fluidity of Congolese rumba, and the brass-heavy arrangements of funk and disco. The availability of electricity and the growth of urban social spaces, such as palm wine bars, provided the necessary environment for these experimental forms to coalesce into a standard genre. By the 1970s, the genre achieved global recognition, largely due to Manu Dibango’s 1972 hit 'Soul Makossa', which became one of the most sampled African songs in history. \n\nThe dance itself is deeply rooted in the Duala tradition, often involving suggestive hip movements that reflect the energy of the music. It is frequently performed in urban settings and social gatherings. While the music has evolved into various sub-genres like 'makassi'—a lighter, more commercial variation popularized by Sam Fan Thomas in the 1980s—the core of the dance remains linked to the 'secousse' or 'balle à terre', a frenzied, high-energy section of a composition designed to push dancers to their peak. Despite its international success and adoption by global pop icons, makossa remains a significant marker of Cameroonian cultural sovereignty, reflecting a history of artistic resilience and adaptation.",
    "albums": [
     {
      "title": "Soul Makossa",
      "artist": "Manu Dibango",
-     "year": "1993",
-     "mbid": "052876ee-f433-420c-a606-fceaf30d30d3",
-     "musicbrainz_url": "https://musicbrainz.org/release-group/052876ee-f433-420c-a606-fceaf30d30d3",
+     "year": "1994",
+     "mbid": "5d2dae6c-801c-4066-ae3e-b47df53dc205",
+     "musicbrainz_url": "https://musicbrainz.org/release-group/5d2dae6c-801c-4066-ae3e-b47df53dc205",
      "type": "Single",
      "source": "https://en.wikipedia.org/wiki/Makossa",
      "verified": true
@@ -121089,6 +121450,17 @@
      "ratio": 0.5,
      "evidence": [],
      "lesson_status": "candidate"
+    },
+    {
+     "youtube_id": "rvwbXWys6BE",
+     "title": "Teenmaar Dance Steps Tutorial | ChatalBand Steps | Marfa Dance | PART 1 | PraveenD2D",
+     "channel": "praveenD2D",
+     "level": "general",
+     "pos": 0,
+     "neg": 0,
+     "ratio": 0.5,
+     "evidence": [],
+     "lesson_status": "candidate"
     }
    ],
    "related_slugs": []
@@ -122058,6 +122430,17 @@
      "ratio": 0.25,
      "evidence": [],
      "lesson_status": "candidate"
+    },
+    {
+     "youtube_id": "b7fWpJHobY4",
+     "title": "MWCP E LEARNING BAWA MEK MULUNG - GERAK TEMPUR",
+     "channel": "TATIHSENI TV",
+     "level": "general",
+     "pos": 0,
+     "neg": 0,
+     "ratio": 0.25,
+     "evidence": [],
+     "lesson_status": "candidate"
     }
    ],
    "related_slugs": [
@@ -122456,6 +122839,17 @@
      "ratio": 0.5,
      "evidence": [],
      "lesson_status": "candidate"
+    },
+    {
+     "youtube_id": "78ZRR0pBZSE",
+     "title": "La Raspa Tutorial - Ballet Folklorico DFW",
+     "channel": "Ballet Folklorico DFW Academy",
+     "level": "general",
+     "pos": 0,
+     "neg": 0,
+     "ratio": 0.25,
+     "evidence": [],
+     "lesson_status": "candidate"
     }
    ],
    "related_slugs": [
@@ -122569,6 +122963,17 @@
      "pos": 2,
      "neg": 1,
      "ratio": 0.5,
+     "evidence": [],
+     "lesson_status": "candidate"
+    },
+    {
+     "youtube_id": "mqPkW4FBEnA",
+     "title": "Lezim Dance For Beginners | Learn Dance For Beginners | Indian Traditional Folk Dance Steps Tutorial",
+     "channel": "Pebbles Hindi",
+     "level": "beginner",
+     "pos": 0,
+     "neg": 0,
+     "ratio": 0.25,
      "evidence": [],
      "lesson_status": "candidate"
     }
@@ -123127,6 +123532,17 @@
      "ratio": 0.5,
      "evidence": [],
      "lesson_status": "candidate"
+    },
+    {
+     "youtube_id": "6IANLD6carU",
+     "title": "मटकी ढोल डांस | Dhol Matki Dance | Easy Steps Wedding Sangeet By Raksha Rajpurohit |",
+     "channel": "RAKSHA RAJPUROHIT",
+     "level": "beginner",
+     "pos": 1,
+     "neg": 0,
+     "ratio": 0.25,
+     "evidence": [],
+     "lesson_status": "candidate"
     }
    ],
    "related_slugs": [
@@ -123612,6 +124028,17 @@
      "ratio": 0.25,
      "evidence": [],
      "lesson_status": "candidate"
+    },
+    {
+     "youtube_id": "dMv7Sqa5T0k",
+     "title": "Trying to learn the traditional dance \"Podaraki\" - Ποδαράκι",
+     "channel": "Different Together",
+     "level": "general",
+     "pos": 0,
+     "neg": 0,
+     "ratio": 0.25,
+     "evidence": [],
+     "lesson_status": "candidate"
     }
    ],
    "related_slugs": [
@@ -123768,6 +124195,17 @@
      "pos": 1,
      "neg": 0,
      "ratio": 0.5,
+     "evidence": [],
+     "lesson_status": "candidate"
+    },
+    {
+     "youtube_id": "o4N0OpHyRxI",
+     "title": "Sean-nós Dance Lessons - Jigs",
+     "channel": "seannosdance",
+     "level": "general",
+     "pos": 0,
+     "neg": 0,
+     "ratio": 0.25,
      "evidence": [],
      "lesson_status": "candidate"
     }
@@ -124150,6 +124588,19 @@
     "checked_at": "2026-11-28T18:51:49Z",
     "soft_fail": []
    },
+   "tutorials": [
+    {
+     "youtube_id": "KP5LspIQctE",
+     "title": "Learning Grand Pas de Quatre with Miss Barbara - Robbie 15",
+     "channel": "Robbie Downey",
+     "level": "general",
+     "pos": 0,
+     "neg": 0,
+     "ratio": 0.5,
+     "evidence": [],
+     "lesson_status": "candidate"
+    }
+   ],
    "related_slugs": [
     "pas-de-deux",
     "grand-pas"
@@ -124814,6 +125265,19 @@
      "hd"
     ]
    },
+   "tutorials": [
+    {
+     "youtube_id": "WZYjaxILj9Q",
+     "title": "For The Love of Dance with Sarita Lou - Learning The Peabody with Roddy Caravella",
+     "channel": "LoveofDanceTV",
+     "level": "general",
+     "pos": 0,
+     "neg": 0,
+     "ratio": 0.5,
+     "evidence": [],
+     "lesson_status": "candidate"
+    }
+   ],
    "related_slugs": [
     "foxtrot",
     "one-step",
@@ -125466,6 +125930,19 @@
     "checked_at": "2026-11-28T18:52:39Z",
     "soft_fail": []
    },
+   "tutorials": [
+    {
+     "youtube_id": "Gq0rq4URf4Q",
+     "title": "How to Sokkie | Basic Sokkie Shuffle for Beginners",
+     "channel": "Sokkie Soutie",
+     "level": "beginner",
+     "pos": 0,
+     "neg": 0,
+     "ratio": 0.5,
+     "evidence": [],
+     "lesson_status": "candidate"
+    }
+   ],
    "related_slugs": [
     "two-step",
     "swing",
@@ -125589,6 +126066,19 @@
     "checked_at": "2026-11-28T18:52:18Z",
     "soft_fail": []
    },
+   "tutorials": [
+    {
+     "youtube_id": "vmu6zM0N45Y",
+     "title": "Regency Dance Lesson",
+     "channel": "Riversdale Historic Site & Museum",
+     "level": "general",
+     "pos": 0,
+     "neg": 0,
+     "ratio": 0.5,
+     "evidence": [],
+     "lesson_status": "candidate"
+    }
+   ],
    "related_slugs": [
     "quadrille",
     "waltz",
@@ -126670,8 +127160,16 @@
    "wikipedia_url": "https://en.wikipedia.org/wiki/Snoa_(dance)",
    "wikidata_qid": "Q7547873",
    "unesco": false,
-   "hero_video_youtube_id": null,
-   "video_stack": [],
+   "hero_video_youtube_id": "vAB07uKUKkg",
+   "video_stack": [
+    {
+     "youtube_id": "vAB07uKUKkg",
+     "role": "hero",
+     "title": "Snoa - Schottisch - Polka",
+     "channel": "TimeToPolka",
+     "hd": true
+    }
+   ],
    "image_significance": null,
    "lat": null,
    "lng": null,
@@ -126698,6 +127196,12 @@
    "images": [],
    "movie_ready": false,
    "tradition_status": "living",
+   "hero_source": "crawler:crowd_wisdom_confident",
+   "hero_qc": {
+    "verdict": "pass",
+    "checked_at": "2026-11-29T19:39:07Z",
+    "soft_fail": []
+   },
    "related_slugs": []
   },
   "slovenian-style-polka": {
@@ -126725,8 +127229,16 @@
    "wikipedia_url": "https://en.wikipedia.org/wiki/Slovenian-style_polka",
    "wikidata_qid": "Q7541786",
    "unesco": false,
-   "hero_video_youtube_id": null,
-   "video_stack": [],
+   "hero_video_youtube_id": "NLLERIclZLQ",
+   "video_stack": [
+    {
+     "youtube_id": "NLLERIclZLQ",
+     "role": "hero",
+     "title": "SLOVENIAN SAUSAGE FESTIVAL- National Cleveland Style Polka Hall of Fame!",
+     "channel": "Doodle the Travel Bug",
+     "hd": true
+    }
+   ],
    "image_significance": null,
    "lat": null,
    "lng": null,
@@ -126746,6 +127258,12 @@
    "images": [],
    "movie_ready": false,
    "tradition_status": "living",
+   "hero_source": "crawler:qc_failed_pending_recrawl",
+   "hero_qc": {
+    "verdict": "fail",
+    "checked_at": "2026-11-29T19:39:03Z",
+    "soft_fail": []
+   },
    "related_slugs": [
     "polka"
    ]
@@ -126780,8 +127298,37 @@
    "wikipedia_url": "https://en.wikipedia.org/wiki/Dabus_(dance)",
    "wikidata_qid": "Q7447128",
    "unesco": false,
-   "hero_video_youtube_id": null,
-   "video_stack": [],
+   "hero_video_youtube_id": "ZBqQg0p6Fis",
+   "video_stack": [
+    {
+     "youtube_id": "ZBqQg0p6Fis",
+     "role": "hero",
+     "title": "Artis Tari KSP - Dabus (Dance Music Video)",
+     "channel": "KSP Production",
+     "hd": true
+    },
+    {
+     "youtube_id": "vYNz4k1RQu0",
+     "role": "rendition",
+     "title": "Lagu Tradisional - Tarian Dabus (Tarian Warisan Negeri Perak)",
+     "channel": "salampixel",
+     "hd": true
+    },
+    {
+     "youtube_id": "x36FVWf55qM",
+     "role": "rendition",
+     "title": "The Malaysia Book Of Records \"DABUS DANCE\"",
+     "channel": "Ahmad Hafiz",
+     "hd": true
+    },
+    {
+     "youtube_id": "XnN_AQ3TMxM",
+     "role": "rendition",
+     "title": "JUARA - Pertandingan Tarian Dabus Kreasi Baharu 2024 - Nyala Dance Theatre",
+     "channel": "Nyala Dance Theatre",
+     "hd": true
+    }
+   ],
    "image_significance": null,
    "lat": null,
    "lng": null,
@@ -126803,6 +127350,12 @@
    "sacred_note": "Performances involve religious songs of praise, invocations of spiritual power, and are traditionally governed by a Khalifah.",
    "movie_ready": false,
    "tradition_status": "living",
+   "hero_source": "crawler:crowd_wisdom_confident",
+   "hero_qc": {
+    "verdict": "pass",
+    "checked_at": "2026-11-29T19:38:13Z",
+    "soft_fail": []
+   },
    "related_slugs": []
   },
   "songpasandaenori": {
@@ -126944,8 +127497,16 @@
    "wikipedia_url": "https://en.wikipedia.org/wiki/Ka%C5%9F%C4%B1k_Havas%C4%B1",
    "wikidata_qid": "Q6381954",
    "unesco": false,
-   "hero_video_youtube_id": null,
-   "video_stack": [],
+   "hero_video_youtube_id": "l0cVYFU4lxM",
+   "video_stack": [
+    {
+     "youtube_id": "l0cVYFU4lxM",
+     "role": "hero",
+     "title": "kaşık havası 🥄#dance #emirdağ #ankaraoyunhavaları #düğün #oyun #keşfet #keşfet #oyunhavası #tiktok",
+     "channel": "Ramazan Akkaş",
+     "hd": true
+    }
+   ],
    "image_significance": null,
    "lat": null,
    "lng": null,
@@ -126965,6 +127526,14 @@
    "images": [],
    "movie_ready": false,
    "tradition_status": "living",
+   "hero_source": "crawler:crowd_wisdom_confident",
+   "hero_qc": {
+    "verdict": "pass",
+    "checked_at": "2026-11-29T19:38:34Z",
+    "soft_fail": [
+     "not_vertical"
+    ]
+   },
    "related_slugs": []
   },
   "kalikapatadi": {
@@ -127075,8 +127644,30 @@
    "wikipedia_url": "https://en.wikipedia.org/wiki/Nati_(dance)",
    "wikidata_qid": "Q6414041",
    "unesco": false,
-   "hero_video_youtube_id": null,
-   "video_stack": [],
+   "hero_video_youtube_id": "1g7WDhXstv4",
+   "video_stack": [
+    {
+     "youtube_id": "1g7WDhXstv4",
+     "role": "hero",
+     "title": "Most Viewed Shimla Nati",
+     "channel": "Swati Studio Ramsila Neetin Patial",
+     "hd": true
+    },
+    {
+     "youtube_id": "JXzEp8RB3_o",
+     "role": "rendition",
+     "title": "Pahadi Natti❤️ | | himachal pradesh | | Dance| | Siddhi Goel",
+     "channel": "Siddhi Goel",
+     "hd": true
+    },
+    {
+     "youtube_id": "deb2u_9fp4w",
+     "role": "rendition",
+     "title": "Dunge Naluye Himachali Dance | New Himachali Song 2021 | Pahari Nati Song | Music Dance Records",
+     "channel": "Music Dance Records",
+     "hd": true
+    }
+   ],
    "image_significance": null,
    "lat": null,
    "lng": null,
@@ -127132,6 +127723,12 @@
    "sacred_note": "When performed on sacred occasions, Nati is associated with Hindu deities and traditionally concludes with a formal yagna ritual to pay homage to the gods.",
    "movie_ready": true,
    "tradition_status": "living",
+   "hero_source": "crawler:qc_replaced",
+   "hero_qc": {
+    "verdict": "pass",
+    "checked_at": "2026-11-29T19:38:47Z",
+    "soft_fail": []
+   },
    "related_slugs": []
   },
   "gujo-odori": {
@@ -127158,8 +127755,16 @@
    "wikipedia_url": "https://en.wikipedia.org/wiki/Guj%C5%8D_Odori",
    "wikidata_qid": "Q6430768",
    "unesco": false,
-   "hero_video_youtube_id": null,
-   "video_stack": [],
+   "hero_video_youtube_id": "sw2bBbEf2ok",
+   "video_stack": [
+    {
+     "youtube_id": "sw2bBbEf2ok",
+     "role": "hero",
+     "title": "Nishimonai Bon Odori: Music and Dance for the Spirits of the Departed | Nippon.com: Japan in Video",
+     "channel": "Nippon.com: Japan in Video",
+     "hd": true
+    }
+   ],
    "image_significance": null,
    "lat": null,
    "lng": null,
@@ -127176,11 +127781,86 @@
    "profile_long": "The origins of Gujō Odori are rooted in the Kan'ei era (1624–44) of the early Edo period. It was established by the local lord as a means of social cohesion, intended to bring together people from all walks of life regardless of their social rank. This spirit of egalitarianism persists today, as there is no formal distinction between the dancers and the audience; anyone standing in the street is encouraged to join the circle. The festival has grown from a local rite into a major national event, attracting approximately 300,000 visitors every summer to a town with a permanent population of only 15,000. \n\nHow it is danced involves a large-scale communal circle. Participants move in a circular motion around a central raised stage (yagura) where the musicians and singers perform. The repertoire consists of ten specific dances, each with its own character and history. Among these, 'Kawasaki' and 'Harukoma' are the most widely recognized and are considered the most accessible for beginners to learn on the spot. The 'Harukoma' (Spring Horse) is particularly energetic, mimicking the movements of a rider on a horse. The night always concludes with the 'Matsusaka' dance, serving as a formal closing to the evening's festivities. During the peak of the Obon season from August 13 to 16, the dancing does not stop at midnight but continues until the break of dawn, a practice known as 'Tetsuya Odori' or all-night dancing.\n\nThe music and instruments are central to the rhythm of the town during the festival months. Musicians on the yagura provide live accompaniment using traditional Japanese instruments, though the specific instrumentation beyond the standard Bon Odori ensemble is not detailed in the sources. The songs are traditional folk melodies that have been preserved for centuries, providing the rhythmic backbone for the ten different dance styles. The vocalists lead the crowd, their voices echoing through the narrow streets of the Hachiman district.\n\nCostume and setting are integral to the atmosphere of Gujō Odori. Most participants wear yukata (light summer kimono) and geta (wooden sandals). The sound of thousands of wooden geta striking the pavement in unison is a signature acoustic element of the festival. The setting is the historic Gujō Hachiman district, characterized by its traditional architecture and waterways. The streets become the dance floor, illuminated by lanterns, creating a space where the historical and the contemporary meet through shared movement.\n\nOccasions and meaning for Gujō Odori are tied to the Buddhist Bon Festival, a time to honor the spirits of ancestors. However, its designation as an Important Intangible Folk Cultural Property highlights its significance beyond religious ritual, marking it as a vital piece of Japanese folk history. The dance serves as a living archive of the region's social philosophy, emphasizing harmony and the breaking down of social barriers through the simple act of dancing together in a circle.",
    "albums": [],
    "album_candidates": [],
-   "images": [],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Gujo6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Gujo6.JPG/1280px-Gujo6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 3648,
+     "height": 2736,
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "attribution": "丸山徹 / Wikimedia Commons / CC BY-SA 3.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3AGujo6.JPG",
+     "description": "http://kantan-blog.net/city/snap007/"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Gujo7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Gujo7.JPG/1280px-Gujo7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 3648,
+     "height": 2736,
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "attribution": "丸山徹（虹博）http://kantan-blog.net/city/snap007/ / Wikimedia Commons / CC BY-SA 3.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3AGujo7.JPG",
+     "description": "雨天決行中の、青山「梅窓院」にての郡上踊り"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Gujo_Odori_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/99/Gujo_Odori_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "width": 800,
+     "height": 1248,
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "attribution": "Jialiang Gao www.peace-on-earth.org / Wikimedia Commons / CC BY-SA 3.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3AGujo_Odori_Japan.jpg",
+     "description": "Gujo Odori (郡上おどり) dance festival at Gujo City, Gifu Prefecture, Japan"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Gujo_odori_Yagura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Gujo_odori_Yagura.jpg/1280px-Gujo_odori_Yagura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 2048,
+     "height": 1536,
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "attribution": "tsuda / Wikimedia Commons / CC BY-SA 2.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3AGujo_odori_Yagura.jpg",
+     "description": "Gujo Odori in Gujohachiman, Gifu Prefecture, Japan"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Gujo_Odori2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Gujo_Odori2.jpg/1280px-Gujo_Odori2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 3072,
+     "height": 2048,
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "attribution": "郡上市観光課 / Wikimedia Commons / CC BY-SA 3.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3AGujo_Odori2.jpg",
+     "description": "切り子灯籠の下で踊る郡上踊り. 岐阜県郡上市八幡町旧庁舎記念館前"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Gujo5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Gujo5.JPG/1280px-Gujo5.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 3648,
+     "height": 2736,
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "attribution": "丸山徹（虹博）http://kantan-blog.net/city/snap007/ / Wikimedia Commons / CC BY-SA 3.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3AGujo5.JPG",
+     "description": "雨天決行中の、青山「梅窓院」にての郡上踊り"
+    }
+   ],
    "needs_eyes_on": true,
    "sacred_note": "While part of the Bon Festival (honoring ancestors), the source describes it primarily as a public festival and social cohesion exercise where anyone can participate.",
    "movie_ready": false,
    "tradition_status": "living",
+   "hero_source": "crawler:qc_failed_pending_recrawl",
+   "hero_qc": {
+    "verdict": "fail",
+    "checked_at": "2026-11-29T19:38:30Z",
+    "soft_fail": [
+     "named"
+    ]
+   },
    "related_slugs": [
     "bon-odori"
    ]
@@ -127208,8 +127888,16 @@
    "wikipedia_url": "https://en.wikipedia.org/wiki/Tovlama",
    "wikidata_qid": "Q116232999",
    "unesco": false,
-   "hero_video_youtube_id": null,
-   "video_stack": [],
+   "hero_video_youtube_id": "y5fZPXIpBAE",
+   "video_stack": [
+    {
+     "youtube_id": "y5fZPXIpBAE",
+     "role": "hero",
+     "title": "Tovlama yallısı-Urmu(Qarapapaq)",
+     "channel": "Jaguar Paw",
+     "hd": false
+    }
+   ],
    "image_significance": null,
    "lat": null,
    "lng": null,
@@ -127229,6 +127917,15 @@
    "images": [],
    "movie_ready": false,
    "tradition_status": "living",
+   "hero_source": "crawler:qc_failed_pending_recrawl",
+   "hero_qc": {
+    "verdict": "fail",
+    "checked_at": "2026-11-29T19:39:12Z",
+    "soft_fail": [
+     "hd",
+     "camera_ok"
+    ]
+   },
    "related_slugs": []
   },
   "okeme": {
@@ -127255,8 +127952,23 @@
    "wikipedia_url": "https://en.wikipedia.org/wiki/Okeme",
    "wikidata_qid": "Q125388701",
    "unesco": false,
-   "hero_video_youtube_id": null,
-   "video_stack": [],
+   "hero_video_youtube_id": "5Dm_eBasO0s",
+   "video_stack": [
+    {
+     "youtube_id": "5Dm_eBasO0s",
+     "role": "hero",
+     "title": "Abia Boys Traditional Performance Okeme",
+     "channel": "Kennedy Bobie Entertainment",
+     "hd": true
+    },
+    {
+     "youtube_id": "cCGgB7g2bpY",
+     "role": "rendition",
+     "title": "Okeme Traditional Performance U Boys Company",
+     "channel": "Kennedy Bobie Entertainment TV",
+     "hd": true
+    }
+   ],
    "image_significance": null,
    "lat": null,
    "lng": null,
@@ -127310,6 +128022,12 @@
    ],
    "movie_ready": false,
    "tradition_status": "living",
+   "hero_source": "crawler:qc_failed_pending_recrawl",
+   "hero_qc": {
+    "verdict": "fail",
+    "checked_at": "2026-11-29T19:38:55Z",
+    "soft_fail": []
+   },
    "related_slugs": []
   },
   "letsina": {
@@ -127339,8 +128057,16 @@
    "wikipedia_url": "https://en.wikipedia.org/wiki/Letsina",
    "wikidata_qid": "Q106623333",
    "unesco": false,
-   "hero_video_youtube_id": null,
-   "video_stack": [],
+   "hero_video_youtube_id": "AostmynXteo",
+   "video_stack": [
+    {
+     "youtube_id": "AostmynXteo",
+     "role": "hero",
+     "title": "Letsina (Λετσίνα) Pontic (Pontian) Greek Folk Dances",
+     "channel": "Pontic (Pontian) Greek Folk Dances",
+     "hd": true
+    }
+   ],
    "image_significance": null,
    "lat": null,
    "lng": null,
@@ -127360,6 +128086,14 @@
    "images": [],
    "movie_ready": false,
    "tradition_status": "living",
+   "hero_source": "crawler:qc_replaced",
+   "hero_qc": {
+    "verdict": "pass",
+    "checked_at": "2026-11-29T19:38:38Z",
+    "soft_fail": [
+     "named"
+    ]
+   },
    "related_slugs": []
   },
   "douga": {
@@ -127388,8 +128122,30 @@
    "wikipedia_url": "https://en.wikipedia.org/wiki/Douga",
    "wikidata_qid": "Q97366876",
    "unesco": false,
-   "hero_video_youtube_id": null,
-   "video_stack": [],
+   "hero_video_youtube_id": "Nyc-qh6Le3s",
+   "video_stack": [
+    {
+     "youtube_id": "Nyc-qh6Le3s",
+     "role": "hero",
+     "title": "【代々木】Bad Apple!! Dance 【ハレオフ】",
+     "channel": "xTenshiAi",
+     "hd": false
+    },
+    {
+     "youtube_id": "v0w7cowOi0w",
+     "role": "rendition",
+     "title": "Nico Nico Douga - Dancing Girl",
+     "channel": "WIRED",
+     "hd": false
+    },
+    {
+     "youtube_id": "6KZdXFXLOzI",
+     "role": "rendition",
+     "title": "Nico Nico Douga Kumikyoku Dance by the Zombies!",
+     "channel": "iNSoMNiACk9",
+     "hd": false
+    }
+   ],
    "image_significance": null,
    "lat": null,
    "lng": null,
@@ -127418,6 +128174,14 @@
    "sacred_note": "The douga is a ceremonial dance performed only occasionally at great events, marking religious revival, spiritual dominion over bestial instinct, and the resurrection of the dead.",
    "movie_ready": false,
    "tradition_status": "living",
+   "hero_source": "crawler:qc_failed_pending_recrawl",
+   "hero_qc": {
+    "verdict": "fail",
+    "checked_at": "2026-11-29T19:38:17Z",
+    "soft_fail": [
+     "hd"
+    ]
+   },
    "related_slugs": [
     "buzzard-lope"
    ]
@@ -127779,8 +128543,23 @@
    "wikipedia_url": "https://en.wikipedia.org/wiki/Cinta_Sayang_(dance)",
    "wikidata_qid": "Q7447117",
    "unesco": false,
-   "hero_video_youtube_id": null,
-   "video_stack": [],
+   "hero_video_youtube_id": "xg0Pe_O-pW8",
+   "video_stack": [
+    {
+     "youtube_id": "xg0Pe_O-pW8",
+     "role": "hero",
+     "title": "TARIAN CINTA SAYANG (Cinta Sayang Dance)",
+     "channel": "Pemetaan Budaya",
+     "hd": true
+    },
+    {
+     "youtube_id": "Q4QXuTPZAoo",
+     "role": "rendition",
+     "title": "SPM 2018: PERSEMBAHAN – TARIAN CINTA SAYANG [20 OKT 2018]",
+     "channel": "Berita RTM",
+     "hd": false
+    }
+   ],
    "image_significance": null,
    "lat": null,
    "lng": null,
@@ -127800,6 +128579,12 @@
    "images": [],
    "movie_ready": false,
    "tradition_status": "living",
+   "hero_source": "crawler:crowd_wisdom_confident",
+   "hero_qc": {
+    "verdict": "pass",
+    "checked_at": "2026-11-29T19:38:09Z",
+    "soft_fail": []
+   },
    "related_slugs": [
     "zapin"
    ]
@@ -128023,6 +128808,774 @@
     "coco",
     "quadrille"
    ]
+  },
+  "cachimbo": {
+   "slug": "cachimbo",
+   "name": "Cachimbo",
+   "country": "Chile",
+   "country_code": "CL",
+   "region": "South America",
+   "family": "folk-circle",
+   "flag_emoji": "🇨🇱",
+   "era": "19th century to present",
+   "tagline": "A traditional Chilean courtship dance from the northern valleys and quebradas.",
+   "profile": "The Cachimbo is a traditional folk dance from the Tarapacá and Pica regions of northern Chile. Historically known as 'Baile y Tierra,' it is performed in pairs or individually with a handkerchief. The dance is characterized by refined, gliding footwork and a three-part structure that culminates in a simulated bullfight.",
+   "insight": "Dancers describe the movement as 'dancing on air' or 'sliding on skates,' emphasizing a grounded, gliding style that avoids jumps or heavy stomping.",
+   "aliases": [
+    "cachimbo nortino",
+    "cachimbo de Tarapaca",
+    "baile del cachimbo",
+    "Baile y Tierra"
+   ],
+   "related": [
+    "cueca"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yuka_(music)",
+    "https://www.wikidata.org/wiki/Q5738644",
+    "https://es.wikipedia.org/wiki/Cachimbo_(danza)"
+   ],
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Yuka_(music)",
+   "wikidata_qid": "Q5738644",
+   "unesco": false,
+   "hero_video_youtube_id": "hpMRdBeYj0w",
+   "video_stack": [],
+   "image_significance": null,
+   "lat": null,
+   "lng": null,
+   "tier": "content_ready",
+   "publish_gate": "publish",
+   "_is_sacred": false,
+   "is_sacred": false,
+   "updated_at": "2026-11-29",
+   "origin": "pipeline",
+   "research_gate": "publish",
+   "qc_score": 10.0,
+   "last_researched_at": "2026-11-29T19:25:50Z",
+   "pipeline_version": "v3.3",
+   "profile_long": "The Cachimbo is a traditional dance form originating in the early 19th century within the valleys and quebradas of the Tarapacá and Pica regions in northern Chile. Historically referred to as 'Baile y Tierra,' it belongs to the 'picaresca' family of dances, a classification denoting a style that is traditionally described as lively, festive, and spirited. The dance is performed either in pairs or as a solo exhibition, with the use of a handkerchief being a central element for both the man and the woman. \n\nThe aesthetic of the Cachimbo is defined by its grounded, fluid motion. Practitioners who worked with the researcher Margot Loyola described the movement as if the dancers were 'dancing on air' or 'sliding on skates.' The technique relies on small, even, and dragged steps, keeping the feet close to the ground. It is explicitly noted that the dance involves no jumps or heavy stomping, favoring a slow, cadenced, and elegant flow that is often compared to a 'carpet dance.' \n\nStructurally, the Cachimbo is composed of three distinct sections. The first section includes various evolutions known regionally as the Saludo (greeting), Encuentro (encounter), and Hecha y Desecha. These do not follow a fixed order or repetition count, as the length is determined by the dancers' interpretation of each evolution. The second section typically involves four displacements and an encounter performed first to the right and then to the left. The third and final section is the most expressive, featuring a simulation of a bullfight (toreo) that incorporates circles, changes of direction, rotations, and translations. This final segment is of indeterminate length and serves as the climax of the 'danced duel.' \n\nMusically, the Cachimbo has evolved alongside the communities of the north. Traditional accompaniments include the zampoña, guitar, violin, mandolina, and banjo. In contemporary settings, the dance is often supported by brass bands featuring trumpets, flutes, tubas, and saxophones, accompanied by percussion instruments such as the bass drum, snare, and cymbals. The dance remains a living tradition, appearing in patron saint festivals, carnivals, and family celebrations throughout the interior regions of Iquique.",
+   "albums": [],
+   "album_candidates": [],
+   "images": [],
+   "movie_ready": false,
+   "tradition_status": "living",
+   "hero_source": "crawler:crowd_wisdom_confident",
+   "hero_qc": {
+    "verdict": "pass",
+    "checked_at": "2026-11-13T18:21:20Z",
+    "soft_fail": []
+   },
+   "related_slugs": [
+    "cueca"
+   ]
+  },
+  "treble-reel": {
+   "slug": "treble-reel",
+   "name": "Treble reel",
+   "country": "Ireland",
+   "country_code": "IE",
+   "region": "Europe",
+   "family": "folk-circle",
+   "flag_emoji": "🇮🇪",
+   "era": "18th century to present",
+   "tagline": "A fast, percussive Irish stepdance performed in hard shoes to fast reel music.",
+   "profile": "The treble reel is a percussive variant of the Irish reel executed in hard shoes. Performed to fast music written in simple metre with a strong accent on the first and third beats of the bar, it demands high energy and rapid footwork. While traditional stepdance reels are danced in soft shoes (ghillies), the treble reel relies on hard shoes to produce sharp auditory beats against the floor. Dancers execute crisp battering, rhythmic tapping, and fast travelling figures while maintaining an upright posture.",
+   "insight": "Danced in heavy hard shoes to fast simple-metre reel music, the treble reel transforms Irish stepdance into a rapid, rhythmic percussive showcase.",
+   "aliases": [
+    "reels",
+    "hard shoe reel"
+   ],
+   "related": [
+    "Reel",
+    "Irish stepdance",
+    "Highland Reel",
+    "Hornpipe",
+    "Jig"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Reel_(dance)",
+    "https://www.wikidata.org/wiki/Q118120",
+    "https://es.wikipedia.org/wiki/Reel",
+    "https://fr.wikipedia.org/wiki/Reel",
+    "https://de.wikipedia.org/wiki/Reel",
+    "https://it.wikipedia.org/wiki/Reel"
+   ],
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Reel_(dance)",
+   "wikidata_qid": "Q118120",
+   "unesco": false,
+   "hero_video_youtube_id": null,
+   "video_stack": [],
+   "image_significance": null,
+   "lat": null,
+   "lng": null,
+   "tier": "content_ready",
+   "publish_gate": "publish",
+   "_is_sacred": false,
+   "is_sacred": false,
+   "updated_at": "2026-11-29",
+   "origin": "pipeline",
+   "research_gate": "publish",
+   "qc_score": 10.0,
+   "last_researched_at": "2026-11-29T17:59:04Z",
+   "pipeline_version": "v3.3",
+   "profile_long": "### Origins and History\nThe reel originated in Scotland, where the earliest surviving written reference dates to a 1590 trial record mentioning a \"short dance\" or \"reill.\" The word itself is traced back to Old Norse and Anglo-Saxon roots meaning to whirl. Introduced to Ireland in the late eighteenth century, the reel rapidly expanded across Irish musical and dance culture. Over time, it developed into the most popular musical form and folk dance genre in Ireland. In Irish stepdance, reels split into two primary performance modes: soft-shoe reels danced in ghillies, and the percussive treble reel performed in hard shoes.\n\n### How It Is Danced\nThe treble reel is an energetic, fast-paced hard-shoe competitive and show dance. Unlike soft-shoe reels, dancers wear heavy hard shoes equipped with dense tips and heels to stamp, beat, and click rhythms into the floor. The body maintains a strict upright posture with arms typically held steady by the sides, isolating the rapid foot movement. Dancers move through travelling steps and stationary rhythmic setting phases. Beginners start by mastering basic rhythmic beatings (trebles) on the ball of the foot in step with the steady eighth-note beat of the music.\n\n### Music and Instruments\nMusic for the treble reel is written in simple metre—typically 2/2 or 4/4 time—consisting predominantly of even eighth notes (quavers) played without a heavy swing or dotted rhythm. The musical structure follows a standard binary form (AABB), usually organized into 32-bar blocks composed of eight-bar phrases. Accentuation falls on the first and third beats of the bar. Instrumentation in traditional Irish sessions and performance contexts includes the fiddle, accordion, concertina, flute, tin whistle, bouzouki, and bodhrán. Musical tempo ranges from 85 to 120 beats per minute, demanding extreme clarity and agility from the dancer's feet.\n\n### Costume and Setting\nTreble reels are performed on stage in Irish dance competitions (feiseanna) and formal theatrical shows, as well as informal performance showcases. Dancers wear specialised hard shoes featuring hardened toes and heels designed for crisp sound projection. In competition, dancers wear detailed solo dresses or tailored vests and trousers, emphasizing clean lines and vertical stability while the lower legs execute fast rhythmic patterns.\n\n### Occasions and Meaning\nWhile social reels were historically danced in group formations or couples at céilidhs and country gatherings, the treble reel functions primarily as an exhibition and competition dance. It offers dancers a platform to demonstrate technical virtuosity, foot speed, precision timing, and dynamic rhythmic control before judges and audiences.\n\n### Regional Variants and Lineage\nReel music and dance spread from Scotland across Ireland, Great Britain, and North America, evolving into distinctive regional styles such as Cape Breton, Québécois, and Appalachian step dancing. Within Irish dance, the treble reel stands alongside the soft-shoe reel, treble jig, and hornpipe as one of the central percussive hard-shoe disciplines.",
+   "albums": [],
+   "album_candidates": [],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Jig_shoe_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Jig_shoe_3.jpg/1280px-Jig_shoe_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 1540,
+     "height": 1609,
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "attribution": "Skubik at English Wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3AJig_shoe_3.jpg",
+     "description": "Irische Hard Shoes, auch Hornpipe Shoes oder Jig Shoes genannt. Jig Shoes."
+    }
+   ],
+   "movie_ready": true,
+   "tradition_status": "living",
+   "related_slugs": [
+    "hornpipe",
+    "jig"
+   ]
+  },
+  "hand-dancing": {
+   "slug": "hand-dancing",
+   "name": "Hand dancing",
+   "country": "United States",
+   "country_code": "US",
+   "region": "North America",
+   "family": "ballroom-partner",
+   "flag_emoji": "🇺🇸",
+   "era": "1950s",
+   "tagline": "A Washington, D.C. swing tradition defined by smooth glides and unbroken hand contact.",
+   "profile": "Hand dancing, also known as D.C. hand dancing or D.C. swing, is a partner dance rooted in early twentieth-century swing traditions like the Lindy Hop and Jitterbug. Developed into its distinct regional style during the 1950s in the District of Columbia, it features smooth, gliding footwork and constant hand communication between dance partners. After declining during the disco period, the style experienced a resurgence in the 1980s, eventually achieving official recognition as D.C.'s official dance in 1999.",
+   "insight": "Born from Lindy Hop roots and shaped in 1950s Washington, D.C., hand dancing was designated the district's official dance in 1999 after a 1993 Smithsonian recognition brought it back from its disco-era decline.",
+   "aliases": [
+    "D.C. hand dancing",
+    "D.C. swing",
+    "Hand Dance"
+   ],
+   "related": [
+    "Lindy Hop",
+    "Jitterbug"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hand_dancing",
+    "https://www.wikidata.org/wiki/Q5647143"
+   ],
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Hand_dancing",
+   "wikidata_qid": "Q5647143",
+   "unesco": false,
+   "hero_video_youtube_id": null,
+   "video_stack": [],
+   "image_significance": null,
+   "lat": null,
+   "lng": null,
+   "tier": "content_ready",
+   "publish_gate": "publish",
+   "_is_sacred": false,
+   "is_sacred": false,
+   "updated_at": "2026-11-29",
+   "origin": "pipeline",
+   "research_gate": "publish",
+   "qc_score": 9.7,
+   "last_researched_at": "2026-11-29T18:05:51Z",
+   "pipeline_version": "v3.3",
+   "profile_long": "Hand dancing, also referred to as D.C. hand dancing or D.C. swing, stands as a distinctive regional branch of American swing dance. Its roots extend back to the 1920s through foundational forms such as the Lindy Hop and the Jitterbug. During the 1950s, dancers within the District of Columbia refined these swing influences to establish a unique local tradition. The style is defined structurally by smooth, gliding footwork and a continuous physical connection maintained through hand communication between partners.\n\nThroughout the disco era of the 1970s, hand dancing saw a decline in general popularity. However, by the 1980s, a dedicated resurgence began within the Washington, D.C. dance community. Formal recognition followed in 1993 when the Smithsonian Institution recognized hand dancing as an American Art Form. This national institutional showcase provided momentum that directly led to the founding of the National Hand Dance Association. In 1999, the District of Columbia government formally designated hand dancing as the official dance of D.C.\n\nDocumentation of the form advanced in 2000 with the publication of the book D.C. Hand Dance: Capitol City Swing by Kim L. Frazier. The work outlined the dance's history, philosophy, structure, steps, etiquette, and social norms, alongside both traditional and contemporary variations. Media coverage brought the art form to wider television audiences in 2008 when dancers Markus Smith and Deonna Ball auditioned on the contest program So You Think You Can Dance. The broadcast paired their performance with historical background and archival footage of a social hand dancing gathering at a VFW hall in Suitland, Maryland. Further public commentary included a 2011 Washington Post profile detailing District of Columbia Mayor Vincent Gray participating in the dance.\n\nToday, the community keeps the practice active through structured events and competitive gatherings. The TRI-State Connection hosts an annual hand dance competition in Tyson's Corner every September, demonstrating the enduring presence of this regional partner dance across the Washington metropolitan area.",
+   "albums": [],
+   "album_candidates": [],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/National_Hand_Dancing_Association_July_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/National_Hand_Dancing_Association_July_2011.jpg/1280px-National_Hand_Dancing_Association_July_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 3888,
+     "height": 2592,
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "attribution": "Elvert Barnes / Wikimedia Commons / CC BY-SA 2.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3ANational_Hand_Dancing_Association_July_2011.jpg",
+     "description": "Hand dancers at the 45th Annual Smithsonian Folklife Festival in Washington, D.C., in 2011"
+    }
+   ],
+   "movie_ready": false,
+   "tradition_status": "living",
+   "related_slugs": [
+    "lindy-hop",
+    "swing"
+   ]
+  },
+  "merengue-dance": {
+   "slug": "merengue-dance",
+   "name": "Merengue (dance)",
+   "country": "Dominican Republic",
+   "country_code": "DO",
+   "region": "Caribbean",
+   "family": "folk-circle",
+   "flag_emoji": "🇩🇴",
+   "era": "19th to 20th century",
+   "tagline": "The national step of the Dominican Republic, built on a steady danced walk.",
+   "profile": "Merengue is a national dance of the Dominican Republic that originated as a rural style and evolved into a ballroom form. Dancers hold each other in a closed position while executing a basic pattern described as a danced walk, shifting weight continuously while bending knees slightly to move the hips. The upper body remains steady while partners step sideways, circle each other, or execute turns that twist handholds into intricate shapes. Its musical structure traditionally encompasses three distinct sections: the paseo, the merengue proper, and the closing jaleo.",
+   "insight": "Danced as a weight-shifting walk where upper bodies stay steady above rhythmically moving knees and hips, Merengue historically transformed from rural acoustic roots into a national symbol during the 20th century.",
+   "aliases": [],
+   "related": [
+    "Méringue",
+    "Cuarteto"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Merengue_(dance)",
+    "https://www.wikidata.org/wiki/Q4413211",
+    "https://es.wikipedia.org/wiki/Merengue_(baile)"
+   ],
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Merengue_(dance)",
+   "wikidata_qid": "Q4413211",
+   "unesco": false,
+   "hero_video_youtube_id": null,
+   "video_stack": [],
+   "image_significance": null,
+   "lat": null,
+   "lng": null,
+   "tier": "content_ready",
+   "publish_gate": "publish",
+   "_is_sacred": false,
+   "is_sacred": false,
+   "updated_at": "2026-11-29",
+   "origin": "pipeline",
+   "research_gate": "publish",
+   "qc_score": 10.0,
+   "last_researched_at": "2026-11-29T18:46:59Z",
+   "pipeline_version": "v3.3",
+   "profile_long": "### Origins and History\nMerengue originated as a rural dance in the Dominican Republic before evolving into a ballroom style and becoming central to national identity. According to popular legend, the movement grew out of enslaved workers in sugar beet fields who were chained at the ankles and dragged one leg as they walked. Ramiro Burr explains that merengue actually stems from acoustic groups. During the 20th century, the original lead instrument was the guitar, but by the 1940s and 1950s, the accordion took center stage. This form, known as merengue típico or merengue cibaeño, originated in the rural Northern Cibao region around the city of Santiago. Former dictator Rafael Trujillo, who was from the Cibao region, popularized this style alongside his brother, Jose Arismendy Trujillo, turning merengue into a national cultural symbol by funding bands, controlling the music industry, and transforming social commentary songs into state propaganda. Modern merengue heard in night clubs is today personified by artists such as Elvis Crespo and Olga Tañón.\n\n### How It Is Danced\nMerengue is structured as an accessible danced walk where partners maintain a closed position. The leader holds the follower's waist with their right hand while holding the follower's right hand with their left hand at the follower's eye level. Dancers keep their knees slightly bent left and right, causing the hips of both leader and follower to move in the same direction throughout the song. Most weight is kept on one foot at a time while partners walk sideways or circle one another in small steps. Even when the musical tempo is frenetic, dancers keep their upper body steady and majestic. Partners can transition to an open handhold to execute slow turns—typically taking four beats or steps per complete turn—and can twist their handhold into intricate pretzels without releasing hands. In United States social dancing, chain ballroom studios often teach exaggerated Cuban motion instead of the traditional empalizada style.\n\n### Music and Instruments\nMerengue music draws influences from European and Afro-Cuban styles. Musically, a complete merengue piece consists of three distinct sections: the opening paseo, the central merengue proper, and the closing jaleo, which includes improvisation. The original lead instrument of merengue was the acoustic guitar, which was replaced in the 1940s and 1950s by the accordion in rural ensembles. The traditional ensemble also uses instruments like drums and a charrasca or metal scraper. Merengue típico emphasizes historical songs dating back to the 19th century and relies on a close, complex relationship between performers and their audience.\n\n### Costume and Setting\nHistorically performed by acoustic groups in rural settings, merengue expanded into formal ballrooms and contemporary night clubs. Danced both in intimate community contexts in the Northern Cibao region and on polished dance floors worldwide, the setting dictates the style, ranging from personal acoustic performance spaces to modern nightlife venues.\n\n### Occasions and Meaning\nMerengue serves as the national dance of the Dominican Republic and plays a core role in national identity. Originally providing a platform for rural social commentary, the genre was elevated to an official national cultural symbol under state patronage in the mid-20th century. Merengue típico maintains cultural memory by continuing to highlight traditional 19th-century repertoire and direct audience connection.\n\n### Notable Figures\nFormer Dominican dictator Rafael Trujillo and his brother Jose Arismendy Trujillo were central to elevating merengue to a national symbol, investing heavily in music bands and radio production. In modern popular music and dance spaces, artists like Elvis Crespo and Olga Tañón personify contemporary merengue.\n\n### Regional Variants\nMerengue típico (also called merengue cibaeño) originated in the rural Northern Cibao region around Santiago, focusing on accordion-driven traditional compositions. In the United States, social dance studio chains introduced an exaggerated Cuban motion adaptation that replaced the historical empalizada movement style. Related international forms include the Haitian méringue and the Argentine cuarteto.\n\n### Lineage\nMerengue evolved from rural Dominican acoustic traditions and 19th-century antillean musical roots into a structured national dance form, incorporating European and Afro-Cuban musical influences alongside rural step patterns.",
+   "albums": [],
+   "album_candidates": [],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Merengue_dancing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Merengue_dancing.jpg/1280px-Merengue_dancing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 2495,
+     "height": 3743,
+     "license": "CC BY-SA 2.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+     "attribution": "Garry Knight / Wikimedia Commons / CC BY-SA 2.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3AMerengue_dancing.jpg",
+     "description": "A couple dance to the band Merengada at London's South Bank."
+    }
+   ],
+   "movie_ready": true,
+   "tradition_status": "living",
+   "related_slugs": []
+  },
+  "samba-ballroom-dance": {
+   "slug": "samba-ballroom-dance",
+   "name": "Samba (ballroom dance)",
+   "country": "Brazil",
+   "country_code": "BR",
+   "region": "Global",
+   "family": "ballroom-partner",
+   "flag_emoji": "🇧🇷",
+   "era": "20th century",
+   "tagline": "A traveling Latin dancesport partner dance defined by a distinctive bounce action.",
+   "profile": "Ballroom samba is one of the five official Latin American dances in international dancesport competitions. Originating from early 20th-century Brazilian roots like the maxixe, it evolved independently in European dance halls and standardisation bodies. Dancers progress counter-clockwise around the ballroom floor using quick weight shifts, complex syncopations, and pelvic actions. Its hallmark technique is the Samba bounce, created by bending and straightening the knees to achieve rhythmic knee flexion without significant head elevation.",
+   "insight": "Though sharing its name with Brazil's national rhythm, international ballroom samba evolved via 1900s Parisian halls and features counter-clockwise floor progression powered by knee-driven bounce.",
+   "aliases": [
+    "International Samba",
+    "Ballroom Samba",
+    "Samba internacional"
+   ],
+   "related": [
+    "Samba de Gafieira",
+    "Maxixe",
+    "Cha-cha-cha",
+    "Rumba"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Samba_(ballroom_dance)",
+    "https://www.wikidata.org/wiki/Q1340043",
+    "https://pt.wikipedia.org/wiki/Samba_internacional",
+    "https://es.wikipedia.org/wiki/Samba_(baile_de_salón)",
+    "https://fr.wikipedia.org/wiki/Samba_internationale",
+    "https://de.wikipedia.org/wiki/Samba_(Tanz)"
+   ],
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Samba_(ballroom_dance)",
+   "wikidata_qid": "Q1340043",
+   "unesco": false,
+   "hero_video_youtube_id": null,
+   "video_stack": [],
+   "image_significance": null,
+   "lat": null,
+   "lng": null,
+   "tier": "content_ready",
+   "publish_gate": "publish",
+   "_is_sacred": false,
+   "is_sacred": false,
+   "updated_at": "2026-11-29",
+   "origin": "pipeline",
+   "research_gate": "publish",
+   "qc_score": 10.0,
+   "last_researched_at": "2026-11-29T18:57:51Z",
+   "pipeline_version": "v3.3",
+   "profile_long": "Origins and History:\nBallroom samba traces its origin to early 20th-century Brazil, developing out of dances such as the maxixe, a close partner dance related to tango. The dance reached Paris in 1905 under the name matchiche and gained widespread popularity in European dance halls throughout the 1910s and 1920s. An international meeting of dance teachers recognised its growing status in 1923, and instructional materials were published in France as early as 1928. Following World War II, the dance was systematically codified in Europe. The World Dance Council and European dance teachers incorporated it into medal syllabi, and in 1959, ballroom samba was officially integrated into international competitive Latin dancesport.\n\nHow It Is Danced:\nUnlike stationary Latin dances, ballroom samba progresses counter-clockwise along the line of dance around the ballroom floor. Partners dance together utilizing a variety of figures, syncopated foot patterns, and spatial pathways. The characteristic technique is the Samba bounce action, which is produced by a continuous bending and straightening of the knees on beat intervals. As the knees flex, the ankles compensate by lifting and the pelvis moves forward, keeping head elevation relatively flat rather than producing a vertical hop. Dancers execute steps using various timing structures including full beats, half beats, and quarter beats ('a').\n\nMusic and Instruments:\nBallroom samba is danced to a time signature of 2/4 or 4/4. Official competition bodies specify a strict tempo: the World DanceSport Federation (WDSF) sets the tempo at 50 to 52 bars per minute, while the World DanceSport Council (WDC) specifies 48 bars per minute. Although designed around samba music, competitive ballroom dancers also execute the syllabus to rhythms such as flamenco, cha-cha-chá, salsa, zouk, and other South American musical styles.\n\nOccasions and Meaning:\nToday, ballroom samba operates primarily within competitive dancesport (Latin category), medal examinations run by dance teachers' associations, and social ballroom dance schools. It is largely distinct from Brazilian Samba de Gafieira or Rio carnival parade styles, serving instead as a standardized technical discipline for athletic partnership and rhythmic expression in formal dance halls.",
+   "albums": [],
+   "album_candidates": [],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Samba_Pizzo_d%27Albundo_0572.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Samba_Pizzo_d%27Albundo_0572.JPG/1280px-Samba_Pizzo_d%27Albundo_0572.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 2125,
+     "height": 3188,
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "attribution": "Ailura / Wikimedia Commons / CC BY-SA 3.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3ASamba_Pizzo_d%27Albundo_0572.JPG",
+     "description": "Austrian Open Championships Vienna, 2012 WDSF World Dancesport Championships Latin 16.-18. November 2012\n\n\n\n\n\n\nThe making of this work was supported by Wikimedia Austria.\nFor other files made with the support of Wikimedia Austria, please see the category Supported by Wikimedia Österreich.\n\n\n\n\n\n\nPersonality rights\n\nPersonality rightsPersonality rights warningAlthough this work is freely licensed or"
+    }
+   ],
+   "movie_ready": true,
+   "tradition_status": "living",
+   "related_slugs": [
+    "samba-de-gafieira",
+    "cha-cha-cha",
+    "cuban-rumba"
+   ]
+  },
+  "flexing-dance": {
+   "slug": "flexing-dance",
+   "name": "Flexing (dance)",
+   "country": "United States",
+   "country_code": "US",
+   "region": "North America",
+   "family": "street-urban",
+   "flag_emoji": "🇺🇸",
+   "era": "1990s to present",
+   "tagline": "Brooklyn’s rhythmic contortion and illusion-based street dance evolution.",
+   "profile": "Flexing, also known as FlexN, is a distinct street dance style originating from Brooklyn, New York, characterized by its roots in Jamaican dancehall rather than hip-hop. The form is defined by a modular system of eight movement styles, ranging from the rhythmic contortion of bone-breaking to the frame-by-frame staccato of pausing. It emerged from local talent shows in the early 1990s and has since transitioned from Brooklyn cable television to international stages like the Guggenheim Museum. The dance is inseparable from Flex Dance Music (FDM), a genre specifically produced to support its unique rhythmic demands.",
+   "insight": "Flexing is a rare American street dance that bypasses hip-hop entirely, evolving instead from Jamaican Bruk-up and a specific 'chopped-up' instrumental known as the Volume riddim.",
+   "aliases": [
+    "FlexN"
+   ],
+   "related": [
+    "Bruk-up",
+    "Dancehall",
+    "Tutting",
+    "Popping"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flexing_(dance)",
+    "https://www.wikidata.org/wiki/Q4491043"
+   ],
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Flexing_(dance)",
+   "wikidata_qid": "Q4491043",
+   "unesco": false,
+   "hero_video_youtube_id": null,
+   "video_stack": [],
+   "image_significance": null,
+   "lat": null,
+   "lng": null,
+   "tier": "content_ready",
+   "publish_gate": "publish",
+   "_is_sacred": false,
+   "is_sacred": false,
+   "updated_at": "2026-11-29",
+   "origin": "pipeline",
+   "research_gate": "publish",
+   "qc_score": 9.85,
+   "last_researched_at": "2026-11-29T19:10:24Z",
+   "pipeline_version": "v3.3",
+   "profile_long": "Flexing, or FlexN, emerged as a distinct cultural expression in Brooklyn, New York, during the early 1990s. Unlike many contemporary American street styles, Flexing does not share a lineage with hip-hop dance or funk music. Instead, its foundations are firmly planted in Jamaican street culture, specifically the 'Bruk-up' style, which dancer Mr. Wiggles has described as a 'reggae style of animation.' The dance found its first consistent platform in 1992 through 'Flex N Brooklyn,' a local cable TV show and talent competition hosted by Rocky and Sandra Cummings. This televised environment allowed the style to codify and expand, eventually moving beyond its Caribbean-American roots into a broader urban consciousness.\n\nThe technical structure of Flexing is composed of eight primary movement styles that dancers, known as flexers, often blend into a seamless performance. These styles include Bone-breaking, a rhythmic form of contortion; Bruk Up, which mimics the movement of broken limbs; and Connecting (K'nect'N), a geometric style often compared to tutting but developed independently. Other components include Gliding, which creates the illusion of air walking; Get Lo, which focuses on floor-based transitions; and Hat Tricks, which uses headwear as a prop for illusions. The rhythmic backbone of the dance is Grooving, a foundation derived from Jamaican dancehall that can shift between subtle and aggressive energy. Pausing (Pauzn) adds a cinematic quality, making the dancer appear as if they are being viewed frame-by-frame.\n\nMusic is a critical component of the Flexing ecosystem. The dance evolved alongside a specific sound known as Flex Dance Music (FDM), which traces its origins to a 'chopped-up' instrumental called the Volume riddim. FDM producers like DJ Aaron and Hitmakerchinx create tracks specifically designed for the 'pauzn' and 'konnectn' elements of the dance, providing the sharp rhythmic cues necessary for the style's signature illusions. This symbiotic relationship between the dancer and the producer ensures that the movement and the sound remain inextricably linked, maintaining the dance's unique identity even as it gains global exposure.\n\nIn the 21st century, Flexing has moved from the streets of Brooklyn to major media platforms and high-art institutions. The style gained significant visibility through appearances on 'America's Best Dance Crew' and 'The LXD.' In 2010, the dance was showcased at the Guggenheim Museum, and in 2013, the documentary 'Flex Is Kings' provided an intimate look at the community surrounding BattleFest, a premier Flexing competition. Despite this mainstream attention, the dance remains a deeply local tradition, with its most influential figures, such as Storyboard P, continuing to push the boundaries of the form through complex narrative animations and technical innovation.",
+   "albums": [],
+   "album_candidates": [
+    {
+     "title": "Flex Dance Music (FDM) tracks",
+     "artist": "DJ Aaron",
+     "source": "https://en.wikipedia.org/wiki/Flexing_(dance)",
+     "verified": false
+    },
+    {
+     "title": "Flex Dance Music (FDM) tracks",
+     "artist": "Hitmakerchinx",
+     "source": "https://en.wikipedia.org/wiki/Flexing_(dance)",
+     "verified": false
+    }
+   ],
+   "images": [],
+   "movie_ready": true,
+   "tradition_status": "living",
+   "related_slugs": [
+    "dancehall",
+    "popping"
+   ]
+  },
+  "baile-chino": {
+   "slug": "baile-chino",
+   "name": "Baile chino",
+   "country": "Chile",
+   "country_code": "CL",
+   "region": "South America",
+   "family": "ritual-sacred",
+   "flag_emoji": "🇨🇱",
+   "era": "Pre-Columbian origin (900–1400 AD), codified 16th century",
+   "tagline": "A sacred Chilean devotion of hopping leaps, pifilca flutes, and rhyming couplets.",
+   "profile": "Baile chino is a sacred ritual dance native to the Norte Chico and Zona Central regions of Chile, tracing its musical instrument roots back to the pre-Columbian Aconcagua culture. Arranged into two symmetrical columns led by an alférez singer and a commanding drummer, practitioner brotherhoods execute demanding leg-flexing movements and single-foot hops starting from a squatting posture. Musically, flautists play isometric melodies on pre-Columbian pifilca flutes alongside small drums. Transmitted directly through families, the practice serves as a core tradition of social integration and religious expression.",
+   "insight": "Dancers in central Chile perform intense leg-flexing hops starting from a deep squat, blowing pre-Columbian flutes while escorting religious figures in solemn devotion.",
+   "aliases": [
+    "Bailes chinos"
+   ],
+   "related": [
+    "Diablada"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Baile_chino",
+    "https://www.wikidata.org/wiki/Q18582315",
+    "https://es.wikipedia.org/wiki/Baile_chino",
+    "https://ich.unesco.org/en/RL/00988"
+   ],
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Baile_chino",
+   "wikidata_qid": "Q18582315",
+   "unesco": true,
+   "hero_video_youtube_id": null,
+   "video_stack": [],
+   "image_significance": null,
+   "lat": null,
+   "lng": null,
+   "tier": "content_ready",
+   "publish_gate": "publish",
+   "_is_sacred": true,
+   "is_sacred": true,
+   "updated_at": "2026-11-29",
+   "origin": "pipeline",
+   "research_gate": "publish",
+   "qc_score": 10.0,
+   "last_researched_at": "2026-11-29T19:14:44Z",
+   "pipeline_version": "v3.3",
+   "profile_long": "Baile chino originated in the pre-Columbian era of central Chile between 900 and 1400 AD among the Aconcagua culture, who fabricated stone flutes similar to the pifilca flutes played today. Following the arrival of Spanish conquistadors, a process of religious syncretism fused indigenous ritual dances and instrument designs with Catholic devotion toward Jesus, the Virgin Mary, and the Child God. The word chino itself derives from the Quechua term for a servant, reflecting an expression of humble service to the divine. The earliest recorded modern brotherhood formed in Andacollo in 1585, establishing a longstanding tradition where cofradías carry sacred images out of temples to lead ceremonial processions.\n\nThe dance consists of a structured brotherhood ranging from 12 to 30 dancers organized hierarchically in two parallel symmetrical lines. Positioned at the head of the formation is an alférez singer who recites memorized or improvised rhyming couplets that address holy themes. The movement technique demands high physical stamina: participants begin in a squatting position, executing deep leg flexes and hopping repeatedly from one foot onto the other while playing their flutes. A drummer directs the overall choreography and maintains the strict tempo of the march.\n\nMusically, Baile chino relies on isometric instrumental patterns created by hand-crafted pifilca flutes alongside small drums. Each flute generates raw, piercing tones that combine across the two columns to form a hypnotic sonic environment. The lead alférez sings poetic couplets over this rhythmic backdrop, expressing the collective prayer, petitions, and gratitude of the rural community.\n\nVisual aesthetics center around functional ceremonial attire and sacred iconography. Dancers wear coordinated tunics or trousers suited for physical exertion during long devotional marches. Brotherhoods carry banners and flags guarded by designated attendants, creating a vivid moving procession through rural streets and sanctuary grounds.\n\nBaile chino is performed primarily during religious saints' days, patronal commemorations, and major sanctuary gatherings such as those in Andacollo and across the Valparaíso and Coquimbo regions. The ritual represents a deep expression of rural identity, community solidarity, and spiritual vow fulfillment, earning recognition on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2014.",
+   "albums": [],
+   "album_candidates": [],
+   "images": [],
+   "ich_ref": "988",
+   "needs_eyes_on": true,
+   "sacred_note": "Baile chino is a sacred devotional ritual performed to express religious faith to Jesus, the Virgin Mary, and Catholic saints. Outsiders should observe processions respectfully without interfering with the dancing cofradía or religious icons.",
+   "movie_ready": true,
+   "tradition_status": "living",
+   "related_slugs": [
+    "diablada"
+   ]
+  },
+  "irula-nritham": {
+   "slug": "irula-nritham",
+   "name": "Irula Nritham",
+   "country": "India",
+   "country_code": "IN",
+   "region": "South Asia",
+   "family": "ritual-sacred",
+   "flag_emoji": "🇮🇳",
+   "era": "Ancient to present",
+   "tagline": "The rhythmic ritual dance of the Irula community in the Attappadi hills.",
+   "profile": "Irula Nritham is a traditional tribal dance of the Irula community, primarily located in the Attappadi region of Kerala's Palakkad district. It serves as a vital communal expression, marking life's major transitions from birth and marriage to death. The performance is characterized by its unique musical accompaniment, featuring the kogal wind instrument and the perai earthen pot. Recently, it has transitioned from a purely communal ritual to a recognized art form in state-level festivals.",
+   "insight": "A dance that transitions from the joy of harvest and marriage to the solemnity of funeral rites, performed to the sound of the kogal wind instrument and earthen pots.",
+   "aliases": [
+    "Irular Nritham"
+   ],
+   "related": [
+    "Gadhika"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Irula_Nritham",
+    "https://www.wikidata.org/wiki/Q138993016"
+   ],
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Irula_Nritham",
+   "wikidata_qid": "Q138993016",
+   "unesco": false,
+   "hero_video_youtube_id": null,
+   "video_stack": [],
+   "image_significance": null,
+   "lat": null,
+   "lng": null,
+   "tier": "content_ready",
+   "publish_gate": "publish",
+   "_is_sacred": true,
+   "is_sacred": true,
+   "updated_at": "2026-11-29",
+   "origin": "pipeline",
+   "research_gate": "publish",
+   "qc_score": 9.3,
+   "last_researched_at": "2026-11-29T19:21:04Z",
+   "pipeline_version": "v3.3",
+   "profile_long": "Irula Nritham, also known as Irular Nritham, is the ancestral dance tradition of the Irula tribe inhabiting the southern Indian state of Kerala, specifically within the Attappadi region of the Palakkad district. This dance is not merely a performance but a social fabric that binds the community together during significant life events. It is performed during harvest celebrations, marriages, and communal gatherings, as well as during the solemn funeral rites of the tribe. The dance also holds a deep spiritual connection, being performed during rituals dedicated to Malleeswara, a form of the deity Shiva. This dual nature—both celebratory and funerary—highlights the dance's role as a constant companion to the Irula people throughout their life cycle.\n\nThe music of Irula Nritham is a distinct auditory experience, defined by a specific ensemble of tribal instruments. The kogal, or kokal, is a wind instrument that provides the melodic foundation, while rhythmic drive is provided by the perai (also known as porey), an earthen pot drum. Other percussion instruments like the davil or jaala complement the beat. The accompanying songs are linguistically diverse, reflecting the tribe's geographic position at the intersection of several southern states; the lyrics often blend elements of Kannada, Malayalam, Tamil, and Tulu. This linguistic mix creates a unique oral tradition that is passed down through generations, preserving the Irula dialect and history.\n\nIn terms of setting and attire, the dancers wear traditional tribal clothing that signifies their cultural identity. The dance is typically performed in communal spaces within the tribal hamlets or during specific temple festivals. While the specific footwork and formations are deeply rooted in the community's physical environment, the dance has recently moved onto the public stage. In 2024, Irula Nritham was officially included in the Kerala State School Arts Festival (Kalolsavam), a move intended to preserve and promote indigenous art forms among the youth. Organizations like the Attappadi Community Theatre have played a crucial role in this transition, mentoring students and ensuring the dance is represented accurately outside its original tribal context.\n\nDespite its increasing visibility in competitive festivals, the heart of Irula Nritham remains in the Attappadi hills. The dance serves as a form of resistance against cultural erasure, maintaining the specific rhythms and movements that have defined the Irula people for centuries. Notable performers like Pazhani Swami have become ambassadors for the form, bridging the gap between the secluded tribal rituals and the broader cultural landscape of Kerala. The dance continues to be a living tradition, evolving to meet new social contexts while remaining anchored in the worship of Malleeswara and the celebration of the community's survival and heritage.",
+   "albums": [],
+   "album_candidates": [],
+   "images": [],
+   "needs_eyes_on": true,
+   "sacred_note": "The dance is performed during rituals of Malleeswara (Shiva) and during funeral rites; it should be treated with the respect accorded to religious and mourning ceremonies.",
+   "movie_ready": false,
+   "tradition_status": "living",
+   "related_slugs": [
+    "gadhika"
+   ]
+  },
+  "kakilambe": {
+   "slug": "kakilambe",
+   "name": "Kakilambe",
+   "country": "Guinea",
+   "country_code": "GN",
+   "region": "Africa",
+   "family": "ritual-sacred",
+   "flag_emoji": "🇬🇳",
+   "era": "Traditional (centuries old)",
+   "tagline": "A ritual of prophecy and growth from the Baga people of Guinea.",
+   "profile": "Kakilambe is a sacred ritual dance originating from the Baga people of Guinea, though some traditions link it to Mali. Performed only once a year or once every seven years, it serves as a communal consultation with a prophet regarding the future of crops, health, and childbirth. The dance is characterized by a dramatic transition from a slow, questioning phase to a chaotic, high-speed celebration where the masked figure towers over the village elders.",
+   "insight": "During this rare ritual, the Kakilambe mask physically grows to twice its original height as the rhythm accelerates to three times its starting tempo, signaling the arrival of blessings.",
+   "aliases": [
+    "Kaki lambe",
+    "Kalilambe"
+   ],
+   "related": [
+    "Djembe"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kakilambe",
+    "https://www.wikidata.org/wiki/Q6349444"
+   ],
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Kakilambe",
+   "wikidata_qid": "Q6349444",
+   "unesco": false,
+   "hero_video_youtube_id": null,
+   "video_stack": [],
+   "image_significance": null,
+   "lat": null,
+   "lng": null,
+   "tier": "content_ready",
+   "publish_gate": "publish",
+   "_is_sacred": true,
+   "is_sacred": true,
+   "updated_at": "2026-11-29",
+   "origin": "pipeline",
+   "research_gate": "publish",
+   "qc_score": 9.7,
+   "last_researched_at": "2026-11-29T19:21:44Z",
+   "pipeline_version": "v3.3",
+   "profile_long": "Kakilambe is a profound ritual dance and musical tradition primarily associated with the Baga people of Guinea, though its influence extends into Mali and other West African nations. It is not a social dance for casual entertainment but a sacred event that occurs on a long temporal cycle, appearing either annually or once every seven years. The dance functions as a bridge between the community and the prophetic realm, specifically focused on the vital aspects of survival: the fertility of the land and the growth of the population. The central figure is the Kakilambe mask, a powerful entity that the community welcomes to ensure the prosperity of the coming cycle.\n\nIn the traditional setting, the ritual begins with a slow, deliberate tempo. This initial phase is a formal dialogue between the village elders and the Kakilambe. The elders hold onto ropes extending from the mask, grounding the spirit as they pose critical questions about the future. They seek to know if the crops will be successful, if the community will remain in good health, and if new children will be born to sustain the lineage. This stage of the dance is solemn and investigative, with the music providing a steady, expectant backdrop to the elders' inquiries.\n\nAs the ritual progresses and the prophet provides answers, the energy of the performance undergoes a radical transformation. The Kakilambe begins to grow, physically extending to over twice its original size, a visual manifestation of the power and blessings being channeled. The dance movements become more intense, featuring rapid twirling. The musical accompaniment, typically provided by djembe and other West African percussion, shifts from its measured pace into a chaotic transition before settling into a high-speed rhythm. This final section is performed at three times the original tempo, creating an atmosphere of intense excitement and communal celebration as the positive prophecies are received.\n\nMusically, Kakilambe is recognized by distinct percussion patterns that vary significantly between different lineages. While some versions are played in 4/4 time, others utilize 6/8 or 12/8 meters. The variant popularized globally by master drummer Mamady Keïta is specifically rooted in the Baga musical tradition. The complexity of the rhythm mirrors the complexity of the ritual itself, moving from the structured interrogation of the spirit to the ecstatic, fast-paced release of the celebration. The dance remains a potent symbol of life, growth, and the cyclical nature of West African communal existence.",
+   "albums": [],
+   "album_candidates": [],
+   "images": [],
+   "needs_eyes_on": true,
+   "sacred_note": "Kakilambe is a ritual prophetic dance. In its traditional context, it is performed only once a year or every seven years. Outsiders should respect the gravity of the questioning phase where elders communicate with the mask.",
+   "movie_ready": true,
+   "tradition_status": "living",
+   "related_slugs": []
+  },
+  "kumha-pyakhan-dance": {
+   "slug": "kumha-pyakhan-dance",
+   "name": "Kumha Pyakhan dance",
+   "country": "Nepal",
+   "country_code": "NP",
+   "region": "South Asia",
+   "family": "ritual-sacred",
+   "flag_emoji": "🇳🇵",
+   "era": "traditional",
+   "tagline": "Sacred Newar dance of Kathmandu protecting the goddess Taleju.",
+   "profile": "Kumha Pyakhan is a sacred Nepalese classical dance performed by a young boy impersonating the god Kumha. Originating from the Tuladhar and Kansakar caste groups of the Newars in Kathmandu, the dance takes place during the Mohani festival. Armed with a bow and arrow, the performer symbolically protects the image of the goddess Taleju as it leaves her temple. Although deeply rooted in local religious traditions, the dance has not been performed since 1998 due to a lack of funding and candidates.",
+   "insight": "Unperformed since 1998, a young boy chosen by lot brandishes a bow and arrow to guard the goddess Taleju in Kathmandu's market squares.",
+   "aliases": [
+    "Kumar Pyakhan"
+   ],
+   "related": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kumha_Pyakhan_dance",
+    "https://www.wikidata.org/wiki/Q6443817"
+   ],
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Kumha_Pyakhan_dance",
+   "wikidata_qid": "Q6443817",
+   "unesco": false,
+   "hero_video_youtube_id": null,
+   "video_stack": [],
+   "image_significance": null,
+   "lat": null,
+   "lng": null,
+   "tier": "content_ready",
+   "publish_gate": "publish",
+   "_is_sacred": true,
+   "is_sacred": true,
+   "updated_at": "2026-11-29",
+   "origin": "pipeline",
+   "research_gate": "publish",
+   "qc_score": 9.55,
+   "last_researched_at": "2026-11-29T19:22:51Z",
+   "pipeline_version": "v3.3",
+   "profile_long": "Kumha Pyakhan, also known as Kumar Pyakhan, is a sacred classical dance tradition originating from the Newar communities of Kathmandu, Nepal, specifically tied to the Tuladhar and Kansakar caste groups. As a sacred ritual performance, the dance is enacted during religious festivals within temple and market squares, notably on the stone platform at Asan, Kathmandu, and around Kathmandu Durbar Square. The central figure of the performance is a young boy who impersonates the Hindu deity Kumha. Equipped with a bow and arrow, the young dancer performs a symbolic role, guarding and protecting the image of the goddess Taleju when it is brought out from her temple.\n\nThe selection process for the dancer is a formal community ritual. The performer is chosen by lot exclusively from among the Tuladhars of Asan and the Kansakars of Jana Baha. Once selected, the young boy undergoes formal training under the guidance of a Gubhaju or Bajracharya priest. The tenure of the dancer lasts for approximately five years, during which time he must strictly adhere to the traditional rules of his office. These mandatory obligations include daily worship of Nasadyah, the revered deity of dance, alongside specific dietary restrictions.\n\nPerformances of Kumha Pyakhan traditionally take place during the Mohani festival, also known as Dashain, which occurs annually in October. Specifically, the ritual dances are held on the seventh and tenth days of the festival. During these events, the young dancer is accompanied by a traditional musical band consisting of drum players and ponga trumpet players, whose instruments fill the temple and market squares with ceremonial sound.\n\nThe performance is deeply integrated into the religious life of Kathmandu, serving a protective and devotional function for the goddess Taleju. However, the tradition faces severe preservation challenges. The Kumha Pyakhan has not been performed since 1998, when Dibesh Kaji Tuladhar last played the part of the deity. The suspension of the dance since that year is attributed to a lack of funding and a shortage of candidates eligible and willing to undergo the rigorous selection and training process. Despite its dormancy, the dance remains a significant historical and sacred component of Newar cultural heritage in Kathmandu, documented as a distinct form of Nepalese classical dance.",
+   "albums": [],
+   "album_candidates": [],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Kumah_pyakhan_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/49/Kumah_pyakhan_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "width": 750,
+     "height": 1070,
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "attribution": "Kamal Ratna Tuladhar / Wikimedia Commons / CC BY-SA 3.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3AKumah_pyakhan_dance.jpg",
+     "description": "A boy impersonating a deity performs the Kumha Pyakhan sacred dance to the accompaniment of a drummer and trumpet players in Kathmandu. This dance is performed by the Tuladhar caste."
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Nepalese_lakhe_dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Nepalese_lakhe_dancer.jpg/1280px-Nepalese_lakhe_dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 2400,
+     "height": 1600,
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "attribution": "Less than 3 / Wikimedia Commons / CC BY 2.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3ANepalese_lakhe_dancer.jpg",
+     "description": "Nepalese Lakhe (demon) dancer."
+    }
+   ],
+   "needs_eyes_on": true,
+   "sacred_note": "Kumha Pyakhan is a sacred dance dedicated to protecting the goddess Taleju, requiring the young dancer to undergo strict initiation, daily worship of Nasadyah, and specific eating restrictions.",
+   "movie_ready": false,
+   "tradition_status": "historical",
+   "related_slugs": []
+  },
+  "vikivaki": {
+   "slug": "vikivaki",
+   "name": "Vikivaki",
+   "country": "Iceland",
+   "country_code": "IS",
+   "region": "Europe",
+   "family": "folk-circle",
+   "flag_emoji": "🇮🇸",
+   "era": "Medieval to present",
+   "tagline": "Iceland's medieval ring dance and ballad-song tradition.",
+   "profile": "Vikivaki is the best known of Iceland's sagnadansar, or story dances, connecting traditional poetry performance to a communal ring dance. Originally a specific dance form, the name now encompasses the ballad-songs designed to accompany the movement. Though precise origins remain unknown, scholars trace structural relationships to foreign chorus poetry and the English carol. The tradition experienced a decline in the early 20th century, though contemporary efforts work to keep it alive.",
+   "insight": "Transformed from a medieval dance into a ballad-song tradition, Vikivaki links Icelandic poetry to foreign chorus poetry like the English carol.",
+   "aliases": [
+    "vikivakar",
+    "sagnadans"
+   ],
+   "related": [
+    "Rímur"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Icelandic_folk_music",
+    "https://www.wikidata.org/wiki/Q14917713"
+   ],
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Icelandic_folk_music",
+   "wikidata_qid": "Q14917713",
+   "unesco": false,
+   "hero_video_youtube_id": "qz6sU2wg-8Q",
+   "video_stack": [],
+   "image_significance": null,
+   "lat": null,
+   "lng": null,
+   "tier": "content_ready",
+   "publish_gate": "publish",
+   "_is_sacred": false,
+   "is_sacred": false,
+   "updated_at": "2026-11-29",
+   "origin": "pipeline",
+   "research_gate": "publish",
+   "qc_score": 9.3,
+   "last_researched_at": "2026-11-29T19:27:05Z",
+   "pipeline_version": "v3.3",
+   "profile_long": "Vikivaki stands as the most prominent representative of Iceland's sagnadansar, or traditional story dances, linking medieval performance practices with modern cultural preservation efforts. Originally, the term denoted a specific kind of physical dance movement, but over centuries the name shifted to describe a specialized form of Icelandic song designed specifically to accompany physical movement. These vocal compositions, known in Icelandic as vikivakakvæði, feature distinct poetic structures characterized by a refrain that rhymes directly with the following line. Typically, a poem opens with an introductory stanza where one specific line is selected to serve as the recurring refrain, though new refrains can be introduced as the performance unfolds. The narrative scope of these poems is exceptionally varied, encompassing narrative chronicles, descriptive verses, dialogic exchanges, and both secular and religious themes.\n\nScholars have long examined the roots of this tradition. Margrét Eggertsdóttir notes that the exact origin of the vikivaki tradition remains unknown, yet researchers observe distinct structural relationships pointing toward foreign chorus poetry, most notably comparisons drawn with the English carol. Within the broader landscape of traditional Icelandic vocal music, performance practices are generally split between kveða—associated with poetry performance or kveðskapur—and syngja, the literal act of singing. Kveðskapur was deeply intertwined with the execution of sagnadansar, anchoring the rhythm of the ring dance through human voice before or alongside instrumental accompaniment.\n\nInstrumental traditions supporting these gatherings historically relied on unique folk instruments within the zither family, primarily the langspil and the fiðla, or Icelandic fiddle. Both instruments are played primarily with a bow. While very little documentation survives regarding the precise construction and historical performance of the fiðla, the langspil shares a close structural relationship with the pan-European Scheitholt and the Appalachian dulcimer. These sparse wooden instruments provided a resonant drone or melodic line to support the vocalists and dancers moving in communal formations.\n\nThe broader context of Icelandic vocal expression also includes rímur, a type of epic vocal poem featuring fixed diatonic melodies, though regional exceptions exist such as in Breiðafjörður where traditional melodies are older and more variable. Rímur verses are constructed from trochaic lines utilizing strict patterns of syllabic stress and alliteration, combining couplets where specific stressed syllables link across lines. Dating back to the 14th century, rímur remained the most prolifically produced form of Icelandic literature for six centuries, collected by folklorists like Ólafur Davíðsson and Bjarni Þorsteinsson. Today, forms like the ferskeytla remain popular in social settings, serving as vehicles for jokes, friendly ridicule, and competitive word games during travel or seasonal gatherings.\n\nTraditional Icelandic folk music, including the practices surrounding Vikivaki, remained widely performed into the final decades of the 19th century, coinciding with the earliest organized folk music collecting in the country. However, the advent of Western classical music and other foreign influences during the same period triggered a steady decline in traditional performance. The arrival of popular music further accelerated this shift. Although some folk music was recorded between the World Wars, intense collecting did not begin in earnest until recent decades. Vikivaki saw a steep decline at the beginning of the 20th century, yet dedicated cultural preservation efforts continue across Iceland today to keep the tradition active and prevent its complete disappearance from the living cultural landscape.",
+   "albums": [],
+   "album_candidates": [],
+   "images": [],
+   "movie_ready": false,
+   "tradition_status": "revived",
+   "hero_source": "crawler:crowd_wisdom_weak",
+   "hero_qc": {
+    "verdict": "pass",
+    "checked_at": "2026-11-13T18:23:31Z",
+    "soft_fail": []
+   },
+   "related_slugs": []
+  },
+  "sutartines": {
+   "slug": "sutartines",
+   "name": "Sutartinės",
+   "country": "Lithuania",
+   "country_code": "LT",
+   "region": "Europe",
+   "family": "folk-circle",
+   "flag_emoji": "🇱🇹",
+   "era": "Pre-Christian to 20th century",
+   "tagline": "Ancient Lithuanian multipart polyphonic songs and accompanying circle dances.",
+   "profile": "Sutartinės are archaic Lithuanian multipart songs from the northeastern region of Aukštaitija, characterized by two-to-five-pitch melodies and dissonant polyphony. Primarily performed by women, these songs often incorporate simple, austere dance movements like walking in circles or stars while linking arms. While the tradition largely faded from daily rural life by the 1930s, it is currently maintained by folklore ensembles.",
+   "insight": "Sutartinės are defined by their deliberate use of dissonant seconds, a sound that defies standard Western harmonic resolution to create a unique, pulsing polyphonic texture.",
+   "aliases": [
+    "sutartine",
+    "Lithuanian multipart songs",
+    "dvejines",
+    "trejines",
+    "keturines"
+   ],
+   "related": [
+    "Lithuanian laments",
+    "wedding songs"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Folk_songs_of_Lithuania",
+    "https://www.wikidata.org/wiki/Q988502",
+    "https://fr.wikipedia.org/wiki/Sutartinė",
+    "https://pt.wikipedia.org/wiki/Sutartinė",
+    "https://de.wikipedia.org/wiki/Sutartinė",
+    "https://ich.unesco.org/en/RL/00433"
+   ],
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Folk_songs_of_Lithuania",
+   "wikidata_qid": "Q988502",
+   "unesco": true,
+   "hero_video_youtube_id": "Drc-05yDomg",
+   "video_stack": [],
+   "image_significance": null,
+   "lat": null,
+   "lng": null,
+   "tier": "content_ready",
+   "publish_gate": "publish",
+   "_is_sacred": false,
+   "is_sacred": false,
+   "updated_at": "2026-11-29",
+   "origin": "pipeline",
+   "research_gate": "publish",
+   "qc_score": 10.0,
+   "last_researched_at": "2026-11-29T19:31:21Z",
+   "pipeline_version": "v3.3",
+   "profile_long": "Sutartinės, derived from the Lithuanian word 'sutarti' meaning to be in concordance, represent an ancient form of polyphonic music native to the northeastern and eastern regions of Lithuania. Historically rooted in the rural life of Aukštaitija, these songs are characterized by a distinct polyphonic structure that utilizes two to five pitches. Unlike Western harmonic traditions that seek resolution, Sutartinės are defined by their use of dissonant seconds, which are considered harmonious within the tradition. The songs are structured in two equal-length parts, often featuring a main text and a refrain filled with lexical vocables such as 'sodauto', 'lylio', or 'čiūto'.\n\nThe tradition is categorized by the number of performers: Dvejinės (twosomes), Trejinės (threesomes), and Keturinės (foursomes). In the Trejinės style, the most prevalent form, singers perform in a strict canon where voices enter at staggered intervals, ensuring that while three singers are involved, only two voices are heard simultaneously. This creates a rhythmic counterpoint, often enhanced by syncopation. While the vocal tradition is primarily the domain of women, men have historically performed instrumental versions using traditional instruments such as the skudučiai (panpipes), kanklės (zither), horns, and long wooden trumpets like the daudytės.\n\nThe dance component of Sutartinės is described as reserved, austere, and moderate in tempo. Practitioners typically form circles or star shapes, linking arms and stamping their feet in time with the music. These movements are not elaborate but serve to underscore the rhythmic pulse of the polyphony. The songs were historically performed during work, calendar rituals, weddings, and social gatherings, acting as a vital part of the social fabric. \n\nBy the mid-19th century, the tradition began to decline as it fell out of favor with changing musical tastes and the pressures of industrialization. By the 1930s, the tradition was considered extinct among the general population. However, the 20th century saw extensive documentation by ethnographers like Zenonas Slaviūnas, who collected thousands of songs. Today, the tradition is classified as revived, fostered by Lithuanian folklore ensembles who perform the songs and dances to maintain cultural identity. In 2010, UNESCO inscribed Sutartinės on the Representative List of the Intangible Cultural Heritage of Humanity, recognizing their unique value as a rare example of ancient polyphony.",
+   "albums": [],
+   "album_candidates": [],
+   "images": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Lithuanian_folklore_performance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Lithuanian_folklore_performance.jpg/1280px-Lithuanian_folklore_performance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "width": 1642,
+     "height": 1094,
+     "license": "CC BY-SA 3.0",
+     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "attribution": "Gailė Paštukaitė / Wikimedia Commons / CC BY-SA 3.0",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3ALithuanian_folklore_performance.jpg",
+     "description": "Lithuanian folk music band performance during the Street Music Day festival"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/First-Lithuanian-song-written-down%2C1634.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/15/First-Lithuanian-song-written-down%2C1634.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "width": 1000,
+     "height": 669,
+     "license": "Public domain",
+     "license_url": null,
+     "attribution": "Fryderyk Getkant / Wikimedia Commons / Public domain",
+     "source_page": "https://commons.wikimedia.org/wiki/File%3AFirst-Lithuanian-song-written-down%2C1634.jpg",
+     "description": "First Lithuanian song written down along with melody by Fryderyk Getkant in 1634."
+    }
+   ],
+   "movie_ready": false,
+   "tradition_status": "revived",
+   "hero_source": "crawler:qc_failed_pending_recrawl",
+   "hero_qc": {
+    "verdict": "fail",
+    "checked_at": "2026-11-13T18:23:18Z",
+    "soft_fail": []
+   },
+   "related_slugs": []
   }
  }
 }

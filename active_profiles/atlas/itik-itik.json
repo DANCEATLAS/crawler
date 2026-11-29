@@ -1,13 +1,69 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Short, choppy steps imitating ducks splashing water on their backs.",
+          "name": "Duck splashing steps"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "playful",
+        "mimetic",
+        "lively"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Performed to the tune Dejado, accompanied by lyrics sung in the Cantilangnon dialect.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "d8944a36acc90c74c73180b1cff4c9323e7cc30806bc7093ec4dc42a9df1dd6e",
+  "fingerprint": "e57c35f01b39961cc0903083e5eab53b3a6e055c3e4b2bf009055553c1d83107",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +71,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "music_structure: meter, rhythm_pattern",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -33,8 +88,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there archival recordings of Francisca Reyes-Aquino's documentation demonstrating the exact steps of Kanang's version? Evidence needed: National Commission for Culture and the Arts archives."
     ]
   },
   "id": "atlas:itik-itik",
@@ -45,8 +100,18 @@
   ],
   "music_options": [],
   "name": "Itik-Itik",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "e11a6a5b49c0c604",
+      "next_evidence": "National Commission for Culture and the Arts archives.",
+      "question": "Are there archival recordings of Francisca Reyes-Aquino's documentation demonstrating the exact steps of Kanang's version?",
+      "source": "https://en.wikipedia.org/wiki/Itik-itik",
+      "status": "candidate_unreviewed",
+      "why_needed": "To bridge the gap between historical narrative and precise instructional footwork."
+    }
+  ],
+  "research_file": "research_results/itik-itik.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +122,15 @@
   },
   "slug": "itik-itik",
   "sources": [
-    "https://en.wikipedia.org/wiki/Itik-itik"
+    "https://en.wikipedia.org/wiki/Itik-itik",
+    "https://www.wikidata.org/wiki/Q6094710"
   ],
   "state": "researching",
-  "video_evidence": []
+  "video_evidence": [
+    {
+      "file": "pedagogy/videos/_ktwObAzhdc.json",
+      "status": "candidate_unreviewed",
+      "url": "https://www.youtube.com/watch?v=_ktwObAzhdc"
+    }
+  ]
 }

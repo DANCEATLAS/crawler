@@ -1,0 +1,121 @@
+{
+ "youtube_id": "_35aVCH9Fl4",
+ "slug": "an-dro",
+ "dance": "An Dro",
+ "title": "An Dro retourné, Bretagna, tutorial di Juancarlos Battilani",
+ "channel": "Juan Carlos Battilani",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-11-29T19:55:12Z",
+ "url": "https://www.youtube.com/watch?v=_35aVCH9Fl4",
+ "evidence_version": 2,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "Juancarlos Battilani explains folk dances step by step in Italian, combining verbal instructions with clear demonstrations. He breaks down arm and foot coordination with detailed counts and friendly encouragement.",
+  "language": "Italian",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:30",
+    "segment": "intro",
+    "note": "Introduction to An Dro retourné"
+   },
+   {
+    "t": "0:34",
+    "segment": "breakdown",
+    "note": "Explanation of Brittany dance posture and little finger hold"
+   },
+   {
+    "t": "1:15",
+    "segment": "breakdown",
+    "note": "Explanation of foot and arm coordination"
+   },
+   {
+    "t": "3:28",
+    "segment": "full_demo",
+    "note": "Demonstration with music"
+   }
+  ],
+  "counting_scheme": "1-2-3 / 1-2-3 hop",
+  "cues": [
+   "1-2-3 hop",
+   "carico e scarico"
+  ],
+  "metaphors": [
+   "come per descrivere un nove partendo dalla punta",
+   "il cerchietto"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back",
+    "side"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "An Dro retourné step",
+    "counts": "1-2-3 hop",
+    "description": "Three steps with a hop, coordinating arm movements and turns"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "clear visual demonstrations from different angles",
+    "detailed breakdown of arm and foot coordination"
+   ],
+   "what_hinders": [
+    "explanations can be wordy before showing movement"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:34",
+    "text": "Cominciamo un po' dalle basi di questa danza."
+   },
+   {
+    "t": "1:15",
+    "text": "Per quanto concerne poi i passi, sono molto semplici."
+   },
+   {
+    "t": "2:29",
+    "text": "Perché si chiama retourné? Si chiama retourné perché non è un andro normale."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 34,
+    "end_s": 47,
+    "topic": "teaching",
+    "observation": "Teacher stands in room talking and demonstrating posture",
+    "viewpoint": "high angle, front view, unmirrored",
+    "cannot_infer": "exact foot weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 120,
+    "end_s": 143,
+    "topic": "movement",
+    "observation": "Teacher demonstrates arm openings and foot movement",
+    "viewpoint": "high angle, back view, unmirrored",
+    "cannot_infer": "exact synchronization with music",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Uses vivid arm gestures (like drawing numbers) to teach arm-foot coordination in Breton circle dances."
+ },
+ "attempts": 1
+}

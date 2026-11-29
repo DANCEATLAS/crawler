@@ -1,0 +1,145 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "High-velocity pulling on partner hands"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "15",
+        "game_version": "Partner mirror game focusing on continuous hand contact and smooth sliding foot movements."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Sudden direction changes",
+          "Overextension of shoulders during hand connection"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "Perform hand-to-hand communication exercises and rhythmic arm connection with a partner while seated.",
+        "standing_version": "Execute small, smooth gliding foot steps while maintaining continuous hand contact.",
+        "tempo_and_range": "Reduced glide distance and moderate tempo."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Maintain continuous hand connection while executing gliding footwork.",
+          "source": "https://en.wikipedia.org/wiki/Hand_dancing"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Partner dance based on continuous hand communication.",
+          "source": "https://en.wikipedia.org/wiki/Hand_dancing"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Continuous hand connection and communication between partners",
+      "difficulty": "intermediate",
+      "footwork": "Gliding footwork across the floor",
+      "formation_and_space": "Partner dance",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Continuous hand connection and communication between partners",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Smooth movement across the floor characteristic of D.C. hand dancing.",
+          "name": "Gliding footwork"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Breaking continuous hand connection with the partner."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Gliding footwork pattern across the floor",
+        "Continuous hand-to-hand connection with partner"
+      ],
+      "formation": "Partnering couple",
+      "level_notes": "Focus on smooth gliding footwork while preserving continuous hand communication between partners.",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "55f227552fd03e54641494253fb4bc1505a63df361678c55e85d2ff97e86f97d",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: posture",
+      "music_structure: meter, rhythm_pattern, sound_description",
+      "interaction: feedback_rules, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific musical genres, tempo ranges (BPM), and basic basic step counts for D.C. hand dancing? Evidence needed: Instructional material or detailed dance manual analysis."
+    ]
+  },
+  "id": "atlas:hand-dancing",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Hand dancing",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "16ee1132fb4482ff",
+      "next_evidence": "Instructional material or detailed dance manual analysis.",
+      "question": "What are the specific musical genres, tempo ranges (BPM), and basic basic step counts for D.C. hand dancing?",
+      "source": "https://en.wikipedia.org/wiki/Hand_dancing",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to build precise music and movement profiles for interactive teaching."
+    }
+  ],
+  "research_file": "research_results/hand-dancing.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "hand-dancing",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hand_dancing",
+    "https://www.wikidata.org/wiki/Q5647143"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

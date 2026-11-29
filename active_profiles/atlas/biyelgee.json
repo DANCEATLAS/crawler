@@ -1,13 +1,93 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "balancing liquid-filled mugs",
+          "prolonged cross-legged sitting"
+        ],
+        "counts": "not described in sources",
+        "duration_minutes": "5",
+        "game_version": "A playful mirroring game where children use hand and arm gestures to imitate animal tracking and household chores."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "deep squatting",
+          "cross-legged floor sitting",
+          "balancing heavy mugs"
+        ],
+        "counts": "not described in sources",
+        "seated_version": "Perform the upper-body hand and shoulder gestures from a stable chair seat, mimicking herding and milking actions.",
+        "standing_version": "Perform upper-body movements while standing with a stable support, avoiding floor sitting or squatting.",
+        "tempo_and_range": "Reduced range of motion for shoulders and hands, slower tempo."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "hand and shoulder movements expressing everyday lifestyle, milking cows, cooking, hunting",
+      "difficulty": "intermediate",
+      "footwork": "practically no use of feet due to the limited space before the hearth inside a ger",
+      "formation_and_space": "performed on the rather limited space before the hearth inside a nomadic ger",
+      "hips_and_torso": "upper part of the body used for rhythmic movements expressing identity",
+      "levels_and_jumps": "low levels (half-sitting, cross-legged, squatting)",
+      "partnering": "not described in sources",
+      "posture": "half-sitting or cross-legged, upper body inclined forward in certain variants",
+      "signature_moves": [
+        {
+          "description": "dancing with knees bent outwards, balancing mugs filled with sour mare-milk",
+          "name": "Bayid knee balancing"
+        },
+        {
+          "description": "balancing mugs filled with airag on heads and hands",
+          "name": "Dörvöd mug balancing"
+        },
+        {
+          "description": "squatting while dancing with the body inclined forward",
+          "name": "Zakhchin squat"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "tovshuur",
+        "morin khuur",
+        "ikhel"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "pastoral",
+        "expressive",
+        "nomadic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Accompanied by traditional strings such as the tovshuur, morin khuur, and ikhel, or exclusively by human voice.",
+      "tempo_bpm": "",
+      "vocal_style": "human voice / solo singer with chorus"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Half-sitting or cross-legged posture near the hearth space",
+        "Hand and shoulder movements expressing household labor",
+        "Knee movements outwards in the Bayid style",
+        "Squatting with the body inclined forward in the Zakhchin style"
+      ],
+      "formation": "confined to the small space inside the ger or before the hearth",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "e6de8415c34b797babddcef56f48d84de74339e28bcce8db45a1378f619ba330",
+  "fingerprint": "2468530d83adf5828bf10ef79bf870f31ed6fa3dffb654c8d586d61b85bca0da",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +95,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +113,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact visual angles and spatial orientations used by dancers inside the ger during regional variations? Evidence needed: Field documentation videos from Khovd and Uvs provinces."
     ]
   },
   "id": "atlas:biyelgee",
@@ -45,8 +125,18 @@
   ],
   "music_options": [],
   "name": "Biyelgee",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "57fadd4a428b7e76",
+      "next_evidence": "Field documentation videos from Khovd and Uvs provinces.",
+      "question": "What are the exact visual angles and spatial orientations used by dancers inside the ger during regional variations?",
+      "source": "https://ich.unesco.org/en/USL/00311",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure accurate digital instruction of upper-body positioning."
+    }
+  ],
+  "research_file": "research_results/biyelgee.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +148,17 @@
   "slug": "biyelgee",
   "sources": [
     "https://en.wikipedia.org/wiki/Biyelgee",
-    "Source: Biyelgee on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Biyelgee"
+    "https://www.wikidata.org/wiki/Q2904995",
+    "https://fr.wikipedia.org/wiki/Biyelgee",
+    "https://de.wikipedia.org/wiki/Bijelgee",
+    "https://ich.unesco.org/en/USL/00311"
   ],
-  "state": "researching",
-  "video_evidence": []
+  "state": "teaching_withheld",
+  "video_evidence": [
+    {
+      "file": "pedagogy/videos/JgK_DFYyEBo.json",
+      "status": "candidate_unreviewed",
+      "url": "https://www.youtube.com/watch?v=JgK_DFYyEBo"
+    }
+  ]
 }

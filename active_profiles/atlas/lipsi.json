@@ -1,71 +1,88 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Rigid ballroom holds",
+          "Complex gender-separated styling"
+        ],
+        "counts": "1-2-3-4-5-6 matching the basic foot sequence.",
+        "duration_minutes": "5",
+        "game_version": "A mirrored mirror-dance game where children step and tap to a 6/4 drumbeat."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid turns",
+          "Deep knee bends",
+          "Promenade kicks"
+        ],
+        "counts": "Count in steady 6/4 beats matching the foot taps.",
+        "seated_version": "Perform the side steps and taps while seated in a chair, keeping feet light on the floor.",
+        "standing_version": "Hold a stable chair back while executing the lateral step-tap sequence at a reduced tempo.",
+        "tempo_and_range": "Reduced tempo with smaller lateral range of motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
     "movement_profile": {
-      "arms_and_hands": "Classic partner dance hold, transitioning into promenade positions",
+      "arms_and_hands": "not described in sources",
       "difficulty": "beginner",
-      "footwork": "Step left, tap right, step right, tap left, step left, step right to close",
-      "formation_and_space": "Partner dance formation across the ballroom floor",
-      "hips_and_torso": "Controlled torso movements avoiding Western rock and roll gyrations",
-      "levels_and_jumps": "Floor-level partnering with half-turns and waltz steps",
-      "partnering": "Man maintains control over turns and leans, woman executes stylized movements",
-      "posture": "Classic ballroom dance posture",
+      "footwork": "Schritt mit dem linken Fuß nach links, Tap mit dem rechten Fuß nach links, Schritt mit dem rechten Fuß nach rechts, Tap mit dem linken Fuß nach rechts, Schritt mit dem linken Fuß nach links, Schritt mit dem rechten Fuß nach rechts (Füße schließen)",
+      "formation_and_space": "Paartanz, Trennung der Geschlechter",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Mann kontrolliert Drehungen und Neigungen, Frau führt stilisierte Bewegungen aus",
+      "posture": "klassische Tanzhaltung des Paartanzes",
       "signature_moves": [
         {
-          "description": "Woman stands before the man, turns her back to him, and looks back over her shoulder.",
-          "name": "Spinnradl Glance"
+          "description": "Woman faces away from the man, turning her back and looking over her shoulder.",
+          "name": "Spinnradl-Zitat"
         }
       ],
-      "tempo_feel": "Steady, measured 6/4 feel",
-      "what_to_avoid": "Western rock and roll gyrations and individual improvisation"
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Fremdmaterial und syncopierte Rock-und-Roll-Rhythmen"
     },
     "music_profile": {
-      "instruments": [
-        "dance orchestra instrumentation"
-      ],
+      "instruments": [],
       "meter": "6/4",
       "mood_keywords": [
+        "propaganda",
         "wholesome",
-        "controlled",
-        "propagandistic"
+        "socialist"
       ],
-      "musical_form": "song",
+      "musical_form": "not described in sources",
       "reference_recordings": [
         {
           "artist": "Helga Brauer",
           "title": "Heute tanzen alle jungen Leute"
-        },
-        {
-          "artist": "Rundfunk-Tanzorchester Leipzig",
-          "title": "Lipsi Nr 1"
-        },
-        {
-          "artist": "Martin Möhle Combo",
-          "title": "Willibalds Lipsi"
         }
       ],
-      "rhythm_pattern": "not described in sources",
-      "sound_description": "A mid-century orchestral dance sound in 6/4 time featuring steady rhythms, brass and string arrangements, and clean German pop vocals intended to provide a predictable, unsinful alternative to rock and roll.",
-      "tempo_bpm": "",
-      "vocal_style": "pop vocals"
+      "rhythm_pattern": "chassé-Schritte mit Halbdrehungen",
+      "sound_description": "A steady, wholesome 6/4 beat featuring light orchestration designed to steer dancers away from syncopated rock and roll rhythms.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Schlager vocals as performed by Helga Brauer"
     },
     "teaching": {
       "basic_steps": [
-        "Step with the left foot to the left",
-        "Tap with the right foot to the left",
-        "Step with the right foot to the right",
-        "Tap with the left foot to the right",
-        "Step with the left foot to the left",
-        "Step with the right foot to the left to close the feet"
+        "Schritt mit dem linken Fuß nach links",
+        "Tap mit dem rechten Fuß nach links",
+        "Schritt mit dem rechten Fuß nach rechts",
+        "Tap mit dem linken Fuß nach rechts",
+        "Schritt mit dem linken Fuß nach links",
+        "Schritt mit dem rechten Fuß nach rechts (Füße schließen)"
       ],
-      "formation": "Classic partner dance ballroom hold",
-      "level_notes": "Basic step is relatively simple, but requires synchronization with a strict 6/4 meter and partner framing.",
-      "rhythm": "6/4 meter"
+      "formation": "Paartanz",
+      "level_notes": "Designed as a simple basic step for conventional partner dancing, though rejected by contemporary youth.",
+      "rhythm": "6/4-Takt"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "4ef246389857416ca73eb41343db628bdca0d690ae5d98dc506b8cb5d11e5458",
+  "fingerprint": "3030ab75bf236121c75e7c055ffdd79f67accf5eb6898aae559ef64444c1f83e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -73,8 +90,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "music_structure: rhythm_pattern",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What exact tempo in BPM was specified for the 6/4 time signature during the 1959 Lauchhammer conference? Evidence needed: Original conference proceedings or sheet music editions from the Lauchhammer conference in 1959."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -101,7 +118,17 @@
   ],
   "music_options": [],
   "name": "Lipsi",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "e31c00c5f38ef5f1",
+      "next_evidence": "Original conference proceedings or sheet music editions from the Lauchhammer conference in 1959.",
+      "question": "What exact tempo in BPM was specified for the 6/4 time signature during the 1959 Lauchhammer conference?",
+      "source": "https://de.wikipedia.org/wiki/Lipsi_(Tanz)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To enable exact musical reconstruction for modern instruction."
+    }
+  ],
   "research_file": "research_results/lipsi.json",
   "runtime_active": false,
   "scope": {

@@ -1,8 +1,8 @@
 # Gujō Odori — episode pack
 
-*Status: draft · built 2026-11-28 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-11-29 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed reference footage; posture, arms and hands; notable figures; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed reference footage; posture, arms and hands; notable figures; two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A local Gujō resident who emphasizes that 'there is no audience, only dancers.'
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Town That Never Sleeps: 32 Nights of Gujō Odori
 NARRATION: This is Gujō Odori. 17th century (1624–1644) to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (sw2bBbEf2ok)
 ON SCREEN: Title card: Gujō Odori · Japan · 17th century (1624–1644) to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Dancers move in a circular motion around a center stage.
 NARRATION: The tradition includes 10 different kinds of dances.
 NARRATION: All are traditional Japanese line dances.
 NARRATION: Watch for Kawasaki, Harukoma, Matsusaka.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (sw2bBbEf2ok)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circular motion around a center stage in the streets
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -299,7 +299,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance takes place in the streets of the Gujō Hachiman district in Gujō, Gifu. It is a summer festival where participants typically wear traditional summer attire. The setting is outdoors, utilizing the public streets as a communal dance floor.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'sw2bBbEf2ok', 'checked_by_vision_model': False, 'title': 'Nishimonai Bon Odori: Music and Dance for the Spirits of the Departed | Nippon.com: Japan in Video'}
 Images: 6 licensed — 丸山徹 / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); 丸山徹（虹博）http://kantan-blog.net/city/snap007/ / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Jialiang Gao www.peace-on-earth.org / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); tsuda / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); 郡上市観光課 / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Wooden geta sandals striking stone streets, The central wooden yagura stage illuminated by lanterns, A sea of yukata-clad dancers moving in a perfect circle, The narrow, historic waterways of Gujō Hachiman
@@ -309,9 +309,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 132 tutorial(s) of the folk-circle family studied · videos studied: 132
+Source: 138 tutorial(s) of the folk-circle family studied · videos studied: 138
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; step together step; up knee; hop back; 1 2 3 4 5 6; opa; 1-2-3; putar; mundur; step to the right
+Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right
 
 Sources (2): https://en.wikipedia.org/wiki/Guj%C5%8D_Odori; https://www.wikidata.org/wiki/Q6430768

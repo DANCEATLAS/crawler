@@ -1,8 +1,8 @@
 # Letsina — episode pack
 
-*Status: draft · built 2026-11-28 · judge 9.45 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-11-29 · judge 9.45 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; two or more connections; teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable elder from a Pontic cultural association who emphasizes community and history.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Carried by refugees from Kars to Greece, the Letsina is a co-ed circle dance defined by its 7/8 rhythm and a hand-by-hand grip that links the community across borders.
 NARRATION: This is Letsina. 20th century (refugee migration).
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (AostmynXteo)
 ON SCREEN: Title card: Letsina · Greece; Turkey (Kars) · 20th century (refugee migration)
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 NARRATION: The dance is performed in a circle or line formation.
 NARRATION: It is co-ed, involving both men and women.
 NARRATION: Dancers hold each other hand-by-hand, maintaining a unified group structure throughout the performance.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (AostmynXteo)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Circle or line formation
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -309,7 +309,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance is traditionally performed in communal settings such as festivals or weddings. Dancers typically wear traditional Pontic Greek attire, though the source does not specify costume details.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'AostmynXteo', 'checked_by_vision_model': True, 'title': 'Letsina (Λετσίνα) Pontic (Pontian) Greek Folk Dances'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Interlocked hands, The circular motion of the group, Traditional Pontic embroidery
@@ -319,9 +319,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 132 tutorial(s) of the folk-circle family studied · videos studied: 132
+Source: 138 tutorial(s) of the folk-circle family studied · videos studied: 138
 Counting: count the 7/8 bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; step together step; up knee; hop back; 1 2 3 4 5 6; opa; 1-2-3; putar; mundur; step to the right
+Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right
 
 Sources (2): https://en.wikipedia.org/wiki/Letsina; https://www.wikidata.org/wiki/Q106623333

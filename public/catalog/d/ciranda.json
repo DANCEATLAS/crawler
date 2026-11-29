@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "ciranda",
  "name": "Ciranda",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BR"
@@ -323,24 +323,117 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "dII1mMDJZ1U",
+   "url": "https://www.youtube.com/watch?v=dII1mMDJZ1U",
+   "title": "AULA 02 - Aprendendo a Dançar, com a Dança Circular : Passo de Ciranda e Giro",
+   "channel": "Dançando com Rosana Santos",
+   "analysed_on": "2026-11-29",
+   "level": "beginner",
+   "language": "Portuguese",
+   "counting_scheme": "1-2-3-4 / 1-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to the series and teacher presentation"
+    },
+    {
+     "t": "0:55",
+     "seconds": 55,
+     "segment": "context",
+     "note": "Explanation of circular dance and its history"
+    },
+    {
+     "t": "2:30",
+     "seconds": 150,
+     "segment": "full_demo",
+     "note": "Demonstration of the dance 'Ao redor do mundo' in the garden"
+    },
+    {
+     "t": "3:47",
+     "seconds": 227,
+     "segment": "breakdown",
+     "note": "Detailed breakdown of the Giro and Ciranda steps"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Giro",
+     "counts": "4",
+     "description": "Giro deslocado em quatro tempos finalizado em meia ponta."
+    },
+    {
+     "name": "Balanço",
+     "counts": "4",
+     "description": "Balanços laterais seguidos por união em meia ponta."
+    },
+    {
+     "name": "Ciranda",
+     "counts": "8",
+     "description": "Passo em que se pisa na frente e atrás para se deslocar na roda."
+    }
+   ],
+   "cues": [
+    "pisa na frente e atrás",
+    "gira, gira, gira, junto",
+    "balanço, balanço, balanço, junto"
+   ],
+   "images": [
+    "portal de possibilidades e de autoconhecimento",
+    "conexão céu e terra"
+   ],
+   "common_mistakes": [
+    "ficar fazendo o passo da ciranda sem sair do lugar"
+   ],
+   "teacher_style": "Rosana provides warm, structured introductions to circle dances with cultural context before breaking down steps step-by-step. She speaks in a friendly, encouraging tone and demonstrates movements clearly from a front view.",
+   "distinctive_method": "Combining spiritual and cultural history of circle dance with precise mechanical breakdown of steps on a marked mandala rug.",
+   "what_works": [
+    "explicar o porquê de cada movimento e ajuste corporal",
+    "demonstrar de costas e de frente para facilitar a compreensão"
+   ],
+   "what_hinders": [
+    "falta de contagem musical explícita no início"
+   ],
+   "evidence": [
+    {
+     "start_s": 3,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher speaks directly to the camera in a domestic setting with supportive gestures.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 395,
+     "end_s": 415,
+     "topic": "movement",
+     "observation": "Teacher demonstrates weight transfer during the turn step.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "weight distribution details on carpet",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "LyycRXWtW90",
@@ -407,11 +500,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/ciranda.json"
  },
- "fingerprint": "0587bb5e108ab1ca",
- "updated": "2026-11-28"
+ "fingerprint": "908137b7be31aec7",
+ "updated": "2026-11-29"
 }
