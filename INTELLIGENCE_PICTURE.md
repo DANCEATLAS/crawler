@@ -41,6 +41,7 @@ State: **have** (in the machine), **next** (free, reachable, proposed first), **
 | 15 | Where it lives now | festivals, schools, interest by country | Wikidata events, federations' calendars, OpenStreetMap (`dance:style`), Wikipedia page views by language | later |
 | 16 | The body | strain and injuries by style, intensity, seated and wheelchair forms | open papers, the Compendium of Physical Activities, Para Dance Sport rules | later |
 | 17 | Time | first mentions, the name's rise and fall | old newspapers (Chronicling America, Trove, Europeana, Gallica), Google Books Ngram | later |
+| 19 | The conditions that shaped the movement | why the dance is danced as it is: the room and the crowd, the floor, the shoes and the dress, who was allowed to dance with whom and when | the research the writer already reads, heritage registers, old manuals and newspapers (rows 5, 6, 17); as fields with their sources, not as prose | **next**, with the dossier: it is the answer to a learner's "why do they do that?" (the owner's article of 30 November: a band that began in tiny venues and in suits moves little) |
 | 18 | Motion data | the movement as numbers, for a mentor that sees | AIST++ (ten street genres, 1,408 sequences; its videos have their own terms of use) and other capture sets | later, with the VR and AR mentor |
 
 Checked on the web on 30 November 2026: rows 3b, 5 (Stockton, Library of Congress) and 18. The other rows are written from general knowledge of the sources: each is checked at its first real request, and its licence is read before a chip is kept.
@@ -53,6 +54,7 @@ Checked on the web on 30 November 2026: rows 3b, 5 (Stockton, Library of Congres
 4. A source's text is not copied: the machine writes its own note and gives the address.
 5. No scraping against a platform's terms, no paid service, no sign-in.
 6. The dossier is not secret (the repository is open); it is simply more than the page shows.
+7. A chip credits the person whose work it is: the teacher of a lesson, the movement director of a talk, the photographer, the writer of a description. The mentor learns from named people, and says so.
 
 ## The order proposed
 
@@ -64,6 +66,36 @@ Checked on the web on 30 November 2026: rows 3b, 5 (Stockton, Library of Congres
 
 Then rows 9, 10, 12 and 14.
 
+## The package (the owner's next message, the same day, translated)
+
+"We began with the basic, more human things: a picture, a carefully chosen film, the values of the dance that matter most. Now we have to get into the thick of it: how every profile becomes a very significant package that can be put, with complete confidence, in front of a client who goes and learns a dance from it. That includes the most advanced teaching in the world and the best access to verified information. The verified information will probably come from sources that are not well defined: particles of information that have to be handled and worked into one. I ask you to understand what this means."
+
+### What it means (the reading proposed to him)
+
+**A package has three parts, and the third is what makes it a package.**
+1. *The dance*: what to learn (steps with counts, rhythm, posture, moves, why it is danced so, whom to watch).
+2. *The teaching*: how to teach it to this person. The path in order; for each moment the cue in several kinds (plain words, an image, a count or a sound, a demonstration); what learners find hard there and what helps; how to check oneself; adaptations; bridges from what the learner already knows. The mentor's general DNA exists (`BDF_TEACHING_SYSTEM.md`); this part, dance by dance, is thin today (a lesson plan and common mistakes).
+3. *The proof*: behind every statement of 1 and 2, the particles it stands on and its grade.
+
+**From a particle to verified knowledge: six steps, each written down.** Collected (source, language, date, licence). Read (is it about this dance? names collide). Attached to one statement ("the basic step is three steps and a tap, counted 1, 2, 3, tap"). Compared with the other particles on that statement (agree, differ, silent). Graded. Joined into the statement, with a disagreement kept and shown, never averaged away. A particle is read again when its source changes or after a set time.
+
+**The grade of a statement** (the way intelligence work grades a report: how reliable the source, how well confirmed the content):
+
+| Grade | What stands behind the statement |
+|---|---|
+| 0 | a model wrote it from general knowledge, no source: not shown |
+| 1 | one source says it |
+| 2 | two independent sources of the same kind agree (two lessons by different teachers) |
+| 3 | sources of different kinds agree (a lesson, a written description, a research paper or a register) |
+| 4 | a named person who dances it has confirmed it |
+| 5 | learners have learned from it (the mentor's own sessions, when there are any) |
+
+Independent means not copied from each other: two videos of one teacher are one source, and a page that repeats an encyclopedia is that encyclopedia.
+
+**The confidence line (a draft).** A package can be put before a learner when every statement a learner acts on (steps and counts, rhythm, the path, what to avoid) stands at grade 3, none of them carries an open disagreement, and the dance is not restricted. The machine can reach grade 3 alone: it can show that sources agree. Whether they are right is grade 4, and that needs a person who dances it; "complete confidence" honestly means grade 4 on at least a sample. Grade 5 comes only when the mentor teaches people. The starting line of today (AR-1) asks that each item exists and was read; it does not ask how well each is confirmed, and none of the 45 profiles on it has been measured against this line.
+
+**How to find out what a package costs: five dances built to the end.** One with many video lessons, one folk dance with written descriptions, one historical dance known from manuals, one street style, one barely documented. Each package is built completely, by hand where the machine cannot yet do it; every particle and grade is written down; the work is counted. What the five show is then built into the machine. This comes before step 1 of "The order proposed" or together with it: the five say what to count.
+
 ## A deeper line (a draft for the owner to steer)
 
-AR-1 stays the starting line. A second line could ask of a profile, beyond the fifteen items: its own name in at least three languages; the music as data from two sources; a movement signature two readers agree on; two masters with a recording each; two bridges to other dances; three images from its teachers; what its learners find hard and what helps; one written description of its steps or one primary source. It should be set after step 1 shows what the dances already have.
+AR-1 stays the starting line; the confidence line above is about how well a statement is confirmed, this one about how much is known. A second line could ask of a profile, beyond the fifteen items: its own name in at least three languages; the music as data from two sources; a movement signature two readers agree on; two masters with a recording each; two bridges to other dances; three images from its teachers; what its learners find hard and what helps; one written description of its steps or one primary source. It should be set after step 1 shows what the dances already have.
