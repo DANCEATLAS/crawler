@@ -16,7 +16,7 @@
   python -m pipeline.run door         # the door: manifest, index, one file per dance, machine.json in public/catalog/ (offline; for the site and for any agent)
   python -m pipeline.run health       # self-tuning (pipeline_state/tuning.json) and lessons learned from QC (pipeline_state/lessons_learned.json)
   python -m pipeline.run footage      # read the reference-footage lists: a clip found by a dance's name is kept only when it shows that dance (pipeline/footage.py)
-  python -m pipeline.run pictures     # a licensed picture for the profiles that have none: found near the dance on Wikimedia, read before it is kept (pipeline/pictures.py)
+  python -m pipeline.run pictures     # a licensed picture for the profiles that have none: found near the dance on Wikimedia or in Openverse, read before it is kept (pipeline/pictures.py)
   python -m pipeline.run daily        # bootstrap → health → audit → discover → research → qc → hero_qc → build → teaching → pedagogy → footage → pictures → episodes → translate → activation → readiness → door → sync → report
   python -m pipeline.run selftest     # offline checks, no network
   python -m pipeline.run build,episodes,activation,readiness,door   # several stages in one run, in the order given: it stops at the first that fails

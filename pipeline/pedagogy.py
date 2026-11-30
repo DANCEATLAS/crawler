@@ -391,6 +391,8 @@ def pick_step_targets(budget, only=None):
     """Studied lessons whose dance still lacks the steps with their counts. Nearest the starting line first, lessons in
     which the first study heard the teacher count before the others, one lesson a dance a run."""
     from .readiness import _given
+    if budget <= 0:
+        return []
     line = (load_state("active_ready.json", {}) or {}).get("profiles") or {}
     now, cands = time.time(), []
     for f in sorted(glob.glob(os.path.join(VIDEOS_DIR, "*.json"))):
@@ -704,8 +706,9 @@ def run(budget=6, only=None, performances=None, steps=None, checks=None):
     again = redecide()
     if again:
         rep.inc("steps_weighed_again_changed", again)
-    asks = pick_step_targets((scaled("STEPS_BUDGET", 0) if steps is None else steps) if (llm.gemini_key and not llm.dry and misses < 3) else 0, only=only)
-    rep.note(f"lessons asked for their steps: {len(asks)}")
+    waiting = pick_step_targets(10 ** 6, only=only)       # one lesson a dance: how long the queue is tells whether STEPS_BUDGET keeps pace
+    asks = waiting[:max(0, (scaled("STEPS_BUDGET", 0) if steps is None else steps) if (llm.gemini_key and not llm.dry and misses < 3) else 0)]
+    rep.note(f"lessons asked for their steps: {len(asks)} of {len(waiting)} dances waiting")
     for slug, path, rec in asks:
         if time.time() > deadline or misses >= 3:
             rep.inc("stopped_early"); break

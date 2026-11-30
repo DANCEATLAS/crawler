@@ -53,25 +53,25 @@ class CheckTests(unittest.TestCase):
     def test_one_reading_confirms(self):
         rec, llm = lesson(), TwoModels([SAID("this_dance")])
         self.assertEqual(identity.check(rec, "lesson", identity.card(FORMATION), llm), "this_dance")
-        self.assertEqual((rec["status"], len(llm.asked), rec["identity"]["readings"][0]["model"], "status_before_identity" in rec), ("ok", 1, "lite-a", False))
+        self.assertEqual((rec["status"], len(llm.asked), rec["identity"]["readings"][0]["model"], "status_before_identity" in rec), ("ok", 1, "lite-b", False))
         self.assertIn("WHAT THE LIBRARY SAYS THE DANCE IS\nDANCE: Formation dance", llm.asked[0]["user"])
         self.assertIn("VIDEO TITLE: \"FORMATION\" - Beyonce Dance TUTORIAL", llm.asked[0]["user"])
 
     def test_a_video_is_taken_out_only_when_two_models_both_say_another(self):
         rec, llm = lesson(), TwoModels([SAID("another", "choreography to Beyonce's song Formation"), SAID("another", "a pop song routine")])
         self.assertEqual(identity.check(rec, "lesson", identity.card(FORMATION), llm), "another")
-        self.assertEqual((rec["status"], rec["status_before_identity"], [r["model"] for r in rec["identity"]["readings"]]), ("not_a_lesson", "ok", ["lite-a", "lite-b"]))
-        self.assertEqual([q["avoid"] for q in llm.asked], [{"flash-the-writers"}, {"flash-the-writers", "lite-a"}])     # the second reader is another model; neither is the writer's
+        self.assertEqual((rec["status"], rec["status_before_identity"], [r["model"] for r in rec["identity"]["readings"]]), ("not_a_lesson", "ok", ["lite-b", "lite-a"]))
+        self.assertEqual([q["avoid"] for q in llm.asked], [{"flash-the-writers", "lite-a"}, {"flash-the-writers", "lite-b"}])     # the second reader is another model; neither is the writer's
         seen = show()
         self.assertEqual(identity.check(seen, "performance", identity.card(WAKA), TwoModels([SAID("another"), SAID("another")])), "another")
         self.assertEqual(seen["status"], "not_the_dance")
 
-    def test_the_cheap_models_take_turns_at_the_first_reading(self):
-        first = lambda turn, models=("lite-a", "lite-b"): (lambda llm: (identity.check(lesson(), "lesson", identity.card(FORMATION), llm, turn=turn), llm.asked[0]["avoid"]))(TwoModels([SAID("this_dance")], models=models))
-        self.assertEqual((first(0), first(1), first(2)), (("this_dance", {"flash-the-writers"}), ("this_dance", {"flash-the-writers", "lite-a"}), ("this_dance", {"flash-the-writers"})))
-        self.assertEqual(first(1, models=("lite-b",)), ("this_dance", {"flash-the-writers"}))            # one model left: it is asked, whatever the turn
-        rec, llm = lesson(), TwoModels([SAID("another"), SAID("another")])
-        self.assertEqual((identity.check(rec, "lesson", identity.card(FORMATION), llm, turn=1), [r["model"] for r in rec["identity"]["readings"]]), ("another", ["lite-b", "lite-a"]))
+    def test_the_first_reading_goes_to_the_model_the_other_stages_do_not_ask_first(self):
+        # each cheap model answers 500 questions a day and the other stages ask the first of them: its day is kept for them and for second readings
+        first = lambda models=("lite-a", "lite-b"): (lambda llm: (identity.check(lesson(), "lesson", identity.card(FORMATION), llm), llm.asked[0]["avoid"]))(TwoModels([SAID("this_dance")], models=models))
+        self.assertEqual((first(), first()), (("this_dance", {"flash-the-writers", "lite-a"}), ("this_dance", {"flash-the-writers", "lite-a"})))
+        self.assertEqual(first(models=("lite-a",)), ("this_dance", {"flash-the-writers"}))            # one model left: it is asked
+        self.assertEqual(first(models=("lite-b",)), ("this_dance", {"flash-the-writers"}))
 
     def test_anything_less_leaves_the_record_standing_and_says_so(self):
         for answers, models, verdict, asked in (([SAID("another"), SAID("this_dance")], ("lite-a", "lite-b"), "unsure", 2), ([SAID("another"), SAID("unsure")], ("lite-a", "lite-b"), "unsure", 2),

@@ -27,7 +27,7 @@ class ReadingTests(unittest.TestCase):
     def test_the_word_is_given_only_when_two_readers_say_the_same_each_with_a_sentence_of_the_profile(self):
         read = lambda *answers: (lambda llm: (tradition.read(record(), llm), llm))(TwoModels(list(answers)))
         entry, llm = read(said("revived", NOW), said("revived", NOW))
-        self.assertEqual((entry["verdict"], [r["model"] for r in entry["readings"]], [q["avoid"] for q in llm.asked]), ("revived", ["lite-a", "lite-b"], [{"flash-the-writers"}, {"flash-the-writers", "lite-a"}]))
+        self.assertEqual((entry["verdict"], [r["model"] for r in entry["readings"]], [q["avoid"] for q in llm.asked]), ("revived", ["lite-b", "lite-a"], [{"flash-the-writers", "lite-a"}, {"flash-the-writers", "lite-b"}]))
         self.assertEqual(read(said("revived", NOW), said("historical", PAST))[0]["verdict"], "unknown")               # they read it differently
         self.assertEqual(read(said("revived", NOW), said("revived", "It is danced everywhere today, by everybody."))[0]["verdict"], "unknown")      # a sentence that is not in the profile
         entry, llm = read(said("unknown"), said("revived", NOW))
@@ -53,7 +53,7 @@ class StageTests(TemporaryProject):
             tradition.run_block(llm, rep, 10)
         got = jload("research_results/courante.json")
         self.assertEqual((got["profile"]["tradition_status"], got["tradition_status_read"]["by"], got["tradition_status_read"]["quote"], got["tradition_status_read"]["human_verified"], got["schema"]),
-                         ("revived", ["lite-a", "lite-b"], NOW, False, 4))
+                         ("revived", ["lite-b", "lite-a"], NOW, False, 4))
         self.assertEqual((jload("pipeline_state/research_index.json")["courante"]["tradition_status"], "tradition_status" in jload("research_results/far.json")["profile"],
                           jload("pipeline_state/tradition_readings.json")["far"]["verdict"]), ("revived", False, "unknown"))
         self.assertEqual(sorted(c.args[0] for c in rep.inc.call_args_list), ["tradition_read", "tradition_unknown"])

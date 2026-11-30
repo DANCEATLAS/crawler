@@ -134,6 +134,11 @@ def run(include_review=False):
         else:
             st = existing
             counters["existing_" + gate] += 1
+        # a country or region that the research corrected (sync.build_payload): the old catalogue's word is kept beside it
+        for k in ("country", "region"):
+            if existing is not None and payload.get(k) and existing.get(k) and norm(str(existing[k])) != norm(str(payload[k])):
+                st[k + "_before_research"] = existing[k]
+                counters[k + "_corrected"] += 1
         # apply additive payload (no hero fields in payload)
         for k, v in payload.items():
             if k in ("research", "qc"):  # keep heavy stuff out of the app contract; it goes to profiles_v2 / qc_results

@@ -79,7 +79,9 @@ jobs:
           PERFORMANCE_BUDGET: "50"
           # the steps question (30 Nov 2026): lessons already studied whose dance still lacks the steps with their counts are
           # asked for exactly that, of two models (two video questions a lesson); it counts only when the two agree
-          STEPS_BUDGET: "12"
+          # 24 a night, 12 before: a night studies up to 40 lessons (37 on 29 November), most of them for dances that lack
+          # their counted steps, and about one lesson in four gives steps two readers agree on
+          STEPS_BUDGET: "24"
           # studied videos read against their dance's description (30 Nov 2026): a video found by a dance's NAME may show
           # another thing of that name (a pop song's choreography, a school drill). One text question a video; a video is
           # taken out only when two models both say "another". About a thousand videos were studied before the studies

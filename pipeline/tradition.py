@@ -12,6 +12,7 @@ the profile only when both say the same and it is not "unknown"; the record says
 A profile the writer writes again brings its own word.
 """
 import os
+import calendar
 import time
 
 from .common import jload, jsave, load_state, log, now_iso, save_state
@@ -47,14 +48,14 @@ def _reading(jd, text):
     return {"status": jd["status"], "quote": quote[0] if quote else "", "why": str(jd.get("why") or "").strip()[:200]}
 
 
-def read(rec, llm, turn=0):
+def read(rec, llm):
     """Ask the question of one profile, of two different cheap models. Returns the entry for the state file; its verdict is
     living, revived or historical (both said so, each with a sentence that is in the profile), unknown, one_reading
     (no second reader today) or failed."""
     text = text_of(rec)
     writers = {m for m in llm.gemini_models(False) if "lite" not in m}
     cheap = llm.askable(avoid=writers)
-    rest = set(cheap[:1]) if (turn % 2 and len(cheap) > 1) else set()
+    rest = set(cheap[:1]) if len(cheap) > 1 else set()        # the first reading: not the model the other stages ask first (identity.check)
     ask = dict(strong=False, temperature=0.0, max_tokens=400)
     entry = {"version": VERSION, "fingerprint": fingerprint(rec), "asked_at": now_iso(), "readings": []}
     first = _reading(llm.json(SYSTEM, "THE PROFILE\n" + text, avoid=(writers | rest) or None, **ask), text)
@@ -99,7 +100,7 @@ def targets(budget, only=None, results_dir="research_results"):
             if e.get("verdict") in WORDS + ("unknown",):
                 continue
             try:
-                if now - time.mktime(time.strptime(str(e.get("asked_at"))[:19], "%Y-%m-%dT%H:%M:%S")) < 20 * 3600:
+                if now - calendar.timegm(time.strptime(str(e.get("asked_at"))[:19], "%Y-%m-%dT%H:%M:%S")) < 6 * 3600:     # no second reader in that run: the next run
                     continue
             except Exception:
                 pass
@@ -116,11 +117,11 @@ def run_block(llm, rep, budget, only=None):
     done = load_state(STATE, {}) or {}
     index = load_state("research_index.json", {}) or {}
     misses, given = 0, []
-    for turn, (slug, path, rec) in enumerate(todo):
+    for slug, path, rec in todo:
         if misses >= 3:
             rep.inc("stopped_early"); break
         try:
-            entry = read(rec, llm, turn)
+            entry = read(rec, llm)
             done[slug] = entry
             save_state(STATE, done)
             rep.inc("tradition_" + (entry["verdict"] if entry["verdict"] not in WORDS else "read"))

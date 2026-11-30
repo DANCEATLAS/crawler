@@ -37,12 +37,12 @@ class ReadingTests(unittest.TestCase):
         self.assertNotEqual(restriction.fingerprint(record()), restriction.fingerprint(record(occasions="It is danced at weddings.")))
 
     def test_a_quoted_restriction_from_either_reader_withholds_and_only_two_quoted_open_readings_open(self):
-        read = lambda *answers, **kw: (lambda llm: (restriction.read(record(note=CLOSED_LINE), llm, **kw), llm))(TwoModels(list(answers)))
+        read = lambda *answers: (lambda llm: (restriction.read(record(note=CLOSED_LINE), llm), llm))(TwoModels(list(answers)))
         entry, llm = read(said("restricted", CLOSED_LINE))
-        self.assertEqual((entry["verdict"], len(llm.asked), entry["readings"][0]["model"], entry["fingerprint"]), ("restricted", 1, "lite-a", restriction.fingerprint(record(note=CLOSED_LINE))))
+        self.assertEqual((entry["verdict"], len(llm.asked), entry["readings"][0]["model"], entry["fingerprint"]), ("restricted", 1, "lite-b", restriction.fingerprint(record(note=CLOSED_LINE))))
         self.assertEqual(read(said("open", OPEN_LINE), said("open", OPEN_LINE))[0]["verdict"], "open")
         entry, llm = read(said("open", OPEN_LINE), said("restricted", CLOSED_LINE))
-        self.assertEqual((entry["verdict"], [q["avoid"] for q in llm.asked]), ("restricted", [{"flash-the-writers"}, {"flash-the-writers", "lite-a"}]))     # the second reader caught what the first missed
+        self.assertEqual((entry["verdict"], [q["avoid"] for q in llm.asked]), ("restricted", [{"flash-the-writers", "lite-a"}, {"flash-the-writers", "lite-b"}]))     # the second reader caught what the first missed
         self.assertEqual(read(said("unclear"), said("open", OPEN_LINE))[0]["verdict"], "unclear")
         self.assertEqual(read(said("open", OPEN_LINE), said("unclear"))[0]["verdict"], "unclear")
         # a verdict whose quote is not in the profile is no verdict
@@ -53,7 +53,6 @@ class ReadingTests(unittest.TestCase):
         self.assertEqual(restriction.read(record(), TwoModels([said("open", OPEN_LINE)], models=("lite-a",)))["verdict"], "one_reading")
         self.assertEqual(read(said("open", OPEN_LINE), None)[0]["verdict"], "one_reading")
         self.assertEqual((read(None)[0]["verdict"], read({"verdict": "perhaps"})[0]["verdict"]), ("failed", "failed"))
-        self.assertEqual(read(said("open", OPEN_LINE), said("open", OPEN_LINE), turn=1)[1].asked[0]["avoid"], {"flash-the-writers", "lite-a"})     # the cheap models take turns
 
     def test_what_the_readings_mean_for_one_profile(self):
         rec = record()
@@ -85,7 +84,7 @@ class WhereItReachesTests(TemporaryProject):
         self.assertEqual((episodes.build_pack(rec, {"restriction": "restricted"}, {}, {})["status"], episodes.build_pack(rec, {"restriction": "open"}, {}, {})["status"] == "withheld-chapters"), ("withheld-chapters", False))
 
     def test_profiles_marked_by_keywords_alone_are_read_published_and_nearest_first_and_once(self):
-        days_ago = lambda n: time.strftime("%Y-%m-%dT00:00:00Z", time.gmtime(time.time() - n * 86400))
+        hours_ago = lambda n: time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - n * 3600))
         recs = {"ready": record("ready"), "near": record("near"), "far": record("far"), "review": record("review"), "rejected": record("rejected"), "plain": record("plain", cue=False),
                 "writer": record("writer", sacred=True), "done": record("done"), "rewritten": record("rewritten"), "waits": record("waits"), "again": record("again"), "person": record("person")}
         for slug, rec in recs.items():
@@ -93,9 +92,9 @@ class WhereItReachesTests(TemporaryProject):
         self.save("pipeline_state/research_index.json", dict({s: {"status": "researched"} for s in recs}, queued={"status": "queued"}))
         self.save("pipeline_state/qc_index.json", {s: {"publish_gate": "review" if s == "review" else "reject" if s == "rejected" else "publish"} for s in recs})
         self.save("pipeline_state/active_ready.json", {"profiles": {"ready": {"state": "active_ready", "missing": []}, "near": {"state": "building", "missing": ["picture"]}, "far": {"state": "building", "missing": ["picture", "mistakes", "posture"]}}})
-        mark = lambda slug, verdict, days=0, **more: dict({"version": 1, "verdict": verdict, "fingerprint": restriction.fingerprint(recs[slug]), "asked_at": days_ago(days)}, **more)
-        self.save("pipeline_state/restriction_readings.json", {"done": mark("done", "open"), "rewritten": dict(mark("rewritten", "open"), fingerprint="of-an-older-text"), "waits": mark("waits", "one_reading", 1),
-                                                                "again": mark("again", "failed", 4), "person": mark("person", "unclear", person={"verdict": "open", "by": "an editor"})})
+        mark = lambda slug, verdict, hours=0, **more: dict({"version": 1, "verdict": verdict, "fingerprint": restriction.fingerprint(recs[slug]), "asked_at": hours_ago(hours)}, **more)
+        self.save("pipeline_state/restriction_readings.json", {"done": mark("done", "open"), "rewritten": dict(mark("rewritten", "open"), fingerprint="of-an-older-text"), "waits": mark("waits", "one_reading", 2),
+                                                                "again": mark("again", "one_reading", 7), "person": mark("person", "unclear", person={"verdict": "open", "by": "an editor"})})
         self.assertEqual([slug for slug, rec in restriction.targets(20)], ["ready", "near", "far", "again", "rewritten", "review"])
         self.assertEqual(([slug for slug, rec in restriction.targets(2)], [slug for slug, rec in restriction.targets(20, only={"far", "plain"})]), (["ready", "near"], ["far"]))
 

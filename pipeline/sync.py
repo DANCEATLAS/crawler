@@ -16,7 +16,7 @@ sync works before and after the SQL migration in pipeline/sql/.
 import os, json
 from .common import Supabase, log, warn, norm, now_iso, jload, Report, load_state, save_state, PIPELINE_VERSION
 from .catalog import load_catalog, NameIndex, completeness
-from .taxonomy import country_lookup
+from .taxonomy import country_lookup, country_codes
 from .research import RESULTS_DIR
 from .qc import QC_DIR
 
@@ -54,6 +54,18 @@ def build_payload(rec, qc, existing):
                      ("region", rec.get("region") or region_guess), ("wikipedia_url", rec.get("wikipedia_url")), ("wikidata_qid", rec.get("wikidata_qid")),
                      ("ich_ref", rec.get("unesco_ref")), ("name", p.get("name"))):
             payload.update(_fill(ex, k, v))
+        # The old catalogue's country is kept when it has one (nothing is lost), and 17 of its names were another country
+        # than the page's own text and source say (30 November 2026: Ballos "Italy" beside a Greek island dance, Scottish
+        # sword dances "Spain", Burmese dance "Thailand"); the lesson search then looked in the wrong language. Where the
+        # page shows the research's text and the two name no country in common, the researched country and region are shown.
+        # A page that keeps its own older text keeps its own country: there the research may have read another dance.
+        shown = upgrade or (norm(ex.get("profile") or "") == norm(p.get("profile") or "") and bool((p.get("profile") or "").strip()))
+        was, found = country_codes(ex.get("country")), country_codes(p.get("country"))
+        if shown and was and found and was.isdisjoint(found):
+            payload["country"] = p.get("country")
+            for k, v in (("country_code", rec.get("country_code") or iso), ("region", rec.get("region") or region_guess)):
+                if v:
+                    payload[k] = v
         if rec.get("coords") and ex.get("lat") in (None, ""):
             payload["lat"], payload["lng"] = rec["coords"].get("lat"), rec["coords"].get("lng")
         if rec.get("unesco_ref") or p.get("unesco"):
