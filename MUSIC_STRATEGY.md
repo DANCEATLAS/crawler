@@ -1,5 +1,51 @@
 # Music choices for Active Profiles
 
+## 1 December 2026: where this stands, and the way
+
+**The owner's direction (1 December 2026; his words are in `PRODUCT_VISION.md`).** Dance and music go together. He has not been given confidence that music is solved: whether the mentor can play music, what the rights require, and that the research knows the most important albums and songs of every style. Users should be able to listen to the legendary music and enjoy it. And under all of it: the machine commands the music of a style so well that it can make its own tracks, authentic to the ear and fitted to the dance exactly. No shortcuts.
+
+**What exists (measured on the repository that day).**
+- The strategy below was written on 11 November. Nothing of it was carried out: no track was cleared, checked or made.
+- 1,342 dances have a written profile, each with a music profile (tempo, meter, rhythm pattern, instruments, vocal style, form, mood, a description of the sound). All of it is the writer's text. None of it was measured on sound.
+- 334 dances name recordings: 581 recordings, each with an artist. For 190 the title is found in one of the dance's own quote-checked claims; the other 391 rest on the writer alone, which is grade 0 in the package's terms. None was checked to exist. None has a place where it can be heard. 1,008 dances name no recording.
+- The starting line (AR-1) has two music items, `rhythm` and `sound`. Both are met by text. Nothing on the line asks for music that can be heard.
+
+**What the rights allow (read on 1 December; sources at the end of this section).** A recording carries two rights: the song (its music and words) and the recording itself. To play it under a lesson, a film or a scene needs the permission of both owners for that use.
+
+| Door | What it gives | What it forbids | Cost |
+|---|---|---|---|
+| A. Free recordings | The real, historical sound, played by the mentor anywhere: under a lesson, in a headset, slowed, looped | Whatever the tests below do not let through | Free |
+| B. The official player | The legends themselves, heard inside the product | Not a soundtrack. YouTube's player stays visible and at least 200 by 200 pixels, does not play in the background, and its sound is not separated or altered. Spotify forbids synchronising a recording with visual media, streams through its developer tools only for its Premium subscribers, and forbids commercial streaming integrations | Free; the listener's own account |
+| C. Our own music | Practice tracks made for the lesson: exact tempo, a slow and a full version, a count-in, phrases the steps fit | Not a remake of a named song, not a real singer's voice, not the words of a real song, nothing from a restricted repertoire | Free with an open model; to be measured |
+| D. A licence | A legend as a soundtrack | Negotiated for each song with both owners, or bought through a licensing partner | Money: not now |
+
+Door A, the tests. United States law is the one read; other countries differ, so both keys are asked for. The recording: published before 1926 (recordings of 1925 became free on 1 January 2026, and each 1 January adds a year), or a work of the United States government, or under an open licence that allows adaptation and commercial use. The song: published before 1931, or its authors dead for more than 70 years. Places to look: the Library of Congress National Jukebox, the Internet Archive, Wikimedia Commons, Musopen, the recordings of United States military bands.
+
+Door C, the tools read on 1 December:
+- **Google Lyria 3 on the Gemini API**: priced per song (a 30-second clip or a full song), no free tier, billing has to be attached. Closed by the owner's rule (no billing on the Google project). Its filters refuse a named artist's voice and copyrighted lyrics.
+- **Google Lyria RealTime**: experimental, instrumental only, tempo set as a number (60 to 200), no price on the pages read. Whether the machine's free key may use it is not known. One request would tell: it is answered or refused, and nothing can be charged to a key without billing.
+- **Suno**: songs of the free tier carry no commercial rights, and downloads are for paid accounts. **Udio**: no downloads. Closed.
+- **ACE-Step 1.5**: open source, the code under the MIT licence; runs without a graphics card (slowly); takes duration, tempo, key and time signature as settings; 10 seconds to 10 minutes; can also read tempo, key and meter from a sound file. A copy of its model card says it was trained on licensed, royalty-free and synthetic music and that its output may be used commercially; the project's own page does not describe the training data and asks users to check originality and to say that a machine was involved. The first candidate, because it needs no key, no account and no money and can run on the free GitHub machine. Not yet run. Before a track of its making is shown, its model card is read on its own page.
+- **ElevenLabs Music**: see the finding of 11 November below.
+
+**Rules added that day.**
+1. A recording named in a profile is a statement like any other: it has sources and a grade, or it is not shown.
+2. "The most important recordings of a style" is what the sources about the style say (its own articles in its own language, reference works, registers), never what the writer says.
+3. A track we make is called ours and labelled as made by a machine. It is never named after a real song or artist. Its brief describes the idiom (pulse, accents, the role of each instrument, form, tempo range), never a recording to copy.
+4. A restricted or ceremonial repertoire is not imitated, as its dance is not taught.
+5. A track is not shown until its tempo and meter were measured on the sound and are the dance's, and a person with an ear for the style has heard it. The owner is the first such person; a musician of the tradition is the standard (grade 4 of the package).
+
+**The order of work.**
+1. *Know.* A music stage: for every dance the recordings its sources name; each checked to exist (MusicBrainz, Wikidata: title, performer, year, label), with its official place to listen and its rights by the tests above. Free; the machine alone.
+2. *Hear the real thing.* Door A for every dance old enough; door B for the rest.
+3. *Our own.* For the five dances of the pilot first: a brief from what step 1 knows, tracks from the open model, measured, then heard by the owner.
+
+The pilot is the five dances of `PACKAGE_PILOT.md`: the galop (door A should be fully open), bachata and locking (door B and a track of our own), kalamatianos (its 7/8 is the hard test for a made track), te kaimatoa (nothing is imitated: what the archives hold under a licence, or nothing).
+
+Sources read on 1 December 2026: [YouTube API Services, Required Minimum Functionality](https://developers.google.com/youtube/terms/required-minimum-functionality) and [the guide to its developer policies](https://developers.google.com/youtube/terms/developer-policies-guide); [Spotify Developer Policy](https://developer.spotify.com/policy/); [Duke Law, Public Domain Day 2026](https://web.law.duke.edu/cspd/publicdomainday/2026/); Google's pages on [music generation](https://ai.google.dev/gemini-api/docs/music-generation) and [Lyria RealTime](https://ai.google.dev/gemini-api/docs/realtime-music-generation) and published lists of its prices; [Music Business Worldwide on Suno's terms](https://musicbusinessworldwide.com/5-things-to-know-about-sunos-bmg-licensing-deal-download-caps-watermarks-and-more); [ACE-Step 1.5](https://github.com/ACE-Step/ACE-Step-1.5).
+
+## The strategy of 11 November 2026 (kept as written)
+
 Revision DA-VISION-2026-11-11-ACTIVE. Primary sources checked 11 November 2026. This is an acquisition and vetting strategy; **no tracks have been cleared by this work**.
 
 The goal is outstanding music that makes people want to move, with real choices. A generic royalty-free loop is not an acceptable substitute for musical credibility. An admired recording is a listening/reference candidate until rights for the actual product use are documented.

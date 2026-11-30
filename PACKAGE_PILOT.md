@@ -8,8 +8,8 @@
 |---|---|---|---|---|
 | 1 | Galop | a historical dance known from manuals | active-ready on today's line, so it shows what "active" is worth in grades; the research had listed two dance manuals and read neither | **built** (`packages/galop.json`) |
 | 2 | Bachata | widely taught, many video lessons | what a learner asks for; three lessons found, a hero video of known dancers, and no research record at all | **built** (`packages/bachata.json`) |
-| 3 | Kalamatianos | a folk dance with written descriptions | taught at folk dance camps whose syllabi are open; three lessons found; no research record | next |
-| 4 | Locking | a street style | lessons found; one of the ten genres of the open motion set AIST++; no research record | to build |
+| 3 | Kalamatianos | a folk dance with written descriptions | taught at folk dance camps whose syllabi are open; three lessons found; no research record | waits for its research record: the writing failed in run 80, and it is first in the night's order |
+| 4 | Locking | a street style | lessons found; one of the ten genres of the open motion set AIST++; no research record until run 80 | **built** third, 1 December (`packages/locking.json`) |
 | 5 | Te Kaimatoa (Kiribati) | barely documented | three sources, no lesson: shows where the machine cannot reach grade 3 and a person is needed | to build |
 
 ## What a package file holds (`packages/<slug>.json`, schema `package-pilot-1`)
@@ -58,6 +58,16 @@ What was read by hand: the encyclopedia article in full; excerpts of UNESCO's re
 
 **After the machine's first run on it (run 80, the same evening).** Pull request 51 was merged and the machine was run by hand on bachata, salsa, kalamatianos and locking: research, judging, the lesson study, pictures, the line. Twenty minutes later **bachata and salsa were active-ready (the line went from 45 to 47)**, locking was one item short (a checked hero video), and the writing of kalamatianos failed and waits for the night. The lessons and the hero videos had been there all along; only the research record was missing. For bachata the two measures now stand side by side: 15 of 15 items on the starting line, and 3 of the 10 statements a learner acts on at grade 3. The machine's own particles were folded into the package: its record reads the register as well as the encyclopedia, one lesson on video counts "1-2-3-tap-5-6-7-tap", and two lessons teach the same first figures after the basic (forward and back, in place, a box step, a simple turn for each partner). And once more the record's "what to avoid" is the writer's own sentence, with no source.
 
+## Dance 4: locking (built third, 1 December 2026)
+
+Built before kalamatianos, whose research had failed in the writing in run 80. Locking was researched for the first time in that run (pull request 51 put the widely taught dances first) and stands one item from the starting line: no checked hero video.
+
+- 13 statements, 8 that a learner acts on. On the repository alone none of the 8 is at grade 3: all nine claims of the research record come from one encyclopedia article, though the record lists four more. After one web search read by hand: 3 of the 8 (what the lock is; the vocabulary of named moves; that it is improvised).
+- What the dance is stands on four kinds of source: the article, the originator's own site (campbellock.dance), a school's page and dance journalism. How to teach it stands on one lesson on video; two fuller lessons were found by the crawl and never watched.
+- A disagreement the machine cannot see: the record holds as a quote-checked claim that the lock appeared while Don Campbell was failing at the Robot Shuffle; dance journalism and an older copy of the article say the Funky Chicken. A quotation proves that the source says it, not that it is so.
+- A wrong particle: the record attached a "book" from the Internet Archive that has nothing to do with the dance.
+- New on the list of what the machine lacks: it does not read the dance's own people (here the originator's site, which gives the reason for the point: the "reason for the movement" that the mentor's research looks for), and it does not read dance journalism, which names whom to watch.
+
 ## What the 45 active-ready profiles stand on (measured 30 November)
 
 - Counted steps: 44 from a studied lesson, 1 from the writer's text alone; in 4 profiles two readers agreed on the steps.
@@ -91,4 +101,9 @@ From dance 2:
 
 ## Next
 
-Dance 3 (kalamatianos), by hand, the same file: the open camp syllabi are its written descriptions. Then the two others. Then build points 1 to 5 into the machine, in the order the five dances show to matter most; point 6 is the owner's (who can confirm a dance).
+Since 1 December a package has five parts (`INTELLIGENCE_PICTURE.md`, "The package grows"): the music and the world are added to the dance, the teaching and the proof. What is left of the pilot, in order:
+
+1. The music and the world of the three packages built, by hand, bachata first (the case the owner described: legendary recordings still in copyright, a language of its own, a place). Each adds to the file a `music` part (the recordings its sources name, each checked to exist; where each can be heard; its rights by the tests of `MUSIC_STRATEGY.md`; the brief for a practice track) and a `world` part (place, occasion, dress, the dance's own words with how they are said, invitations).
+2. Dance 3 (kalamatianos) when its research record exists: the open camp syllabi are its written descriptions, and its 7/8 is the hard test for a made track. Then dance 5 (te kaimatoa): nothing of it is imitated.
+3. The first practice tracks for the pilot, from the open model, measured, then heard by the owner.
+4. Then build into the machine what the five showed, in the order they show to matter most. Who can confirm a dance (grade 4) is the owner's question.
