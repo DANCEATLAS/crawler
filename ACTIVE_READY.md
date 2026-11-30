@@ -2,7 +2,7 @@
 
 _Measured 2026-11-30 by `pipeline/readiness.py` (standard AR-1); no model calls. The goal: many thousands._
 
-## 43 profiles are active-ready
+## 45 profiles are active-ready
 
 Active-ready means the machine has gathered and source-checked everything an AI teaching service needs to write the lesson for that dance. It is not human-reviewed, rights-cleared or platform-tested: that comes after this line (ACTIVE_PROFILE_STANDARD.md).
 
@@ -15,15 +15,15 @@ Since 30 November 2026 a studied video is read against what the dance is (`pipel
 | In the atlas | 1,451 |
 | Researched from sources (in the atlas) | 902 |
 | Published (passed every gate) | 754 |
-| **Active-ready** | **43** |
-| One item short | 82 |
+| **Active-ready** | **45** |
+| One item short | 80 |
 | Two items short | 74 |
 | Three to five short | 179 |
 | Story-ready, teaching withheld (sacred or restricted) | 86 |
 
 Video studied so far: 462 lessons, 543 performances.
 
-Pace over the last two weeks: +19 active-ready a week.
+Pace over the last two weeks: +20 active-ready a week.
 Pace over the last two weeks: +198 published a week.
 
 ## What holds profiles back most
@@ -34,7 +34,7 @@ Pace over the last two weeks: +198 published a week.
 | a lesson or performance the machine studied, with timestamps | 271 |
 | what to avoid: common mistakes or safety | 254 |
 | a hero video that passed the vision check | 217 |
-| a licensed picture or licensed footage | 186 |
+| a licensed picture or licensed footage | 184 |
 | two or more signature moves | 182 |
 | tempo, meter or the teacher's count | 164 |
 | posture | 157 |

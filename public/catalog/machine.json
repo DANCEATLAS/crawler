@@ -1,6 +1,6 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-11-30T07:29:41Z",
+ "generated_at": "2026-11-30T08:11:33Z",
  "last_night": {
   "date": "2026-11-29",
   "started": "2026-11-29T17:57:22Z",
@@ -17,13 +17,6 @@
   ]
  },
  "nights": [
-  {
-   "date": "2026-11-01",
-   "minutes": 117,
-   "questions": 0,
-   "unanswered": 0,
-   "errors": 2
-  },
   {
    "date": "2026-11-02",
    "minutes": 22,
@@ -232,8 +225,8 @@
   "listed": 1451,
   "researched": 902,
   "published": 754,
-  "active_ready": 43,
-  "one_short": 82,
+  "active_ready": 45,
+  "one_short": 80,
   "two_short": 74,
   "three_to_five_short": 179,
   "story_ready_teaching_withheld": 86,
@@ -363,7 +356,7 @@
    "listed": 1451,
    "researched": 902,
    "published": 754,
-   "active_ready": 43,
+   "active_ready": 45,
    "lessons_studied": 462,
    "performances_observed": 543
   }
@@ -373,7 +366,7 @@
   "per_night": {
    "listed": 21.1,
    "published": 28.2,
-   "active_ready": 2.7
+   "active_ready": 2.9
   }
  },
  "blockers": [
@@ -400,7 +393,7 @@
   {
    "key": "picture",
    "label": "a licensed picture or licensed footage",
-   "profiles": 186
+   "profiles": 184
   },
   {
    "key": "signature_moves",
@@ -856,12 +849,20 @@
   "verified_at": "2026-11-21"
  },
  "study": {
-  "topics": 80,
+  "topics": 89,
   "topics_read": 71,
   "first": {
-   "topics": 14,
+   "topics": 23,
    "read": 12
   },
+  "next": [
+   "movement_direction",
+   "laban_movement_analysis",
+   "embodying_a_character",
+   "imitation_of_a_person",
+   "recognising_a_mover",
+   "kinesthetic_empathy"
+  ],
   "papers_read": 29,
   "lessons_studied": 156,
   "teachers_studied": 142,
@@ -870,17 +871,18 @@
   "practices_in_dna": 32
  },
  "last_crawl": {
-  "at": "2026-11-29T16:56:44Z",
+  "at": "2026-11-30T07:51:41Z",
   "hero": {
-   "to_try": 24,
-   "tried": 24,
-   "found": 11
+   "to_try": 181,
+   "tried": 181,
+   "found": 110
   },
   "lessons": {
-   "due": 14,
-   "looked_at": 13,
-   "found": 2,
-   "second_looks": 0
+   "due": 443,
+   "looked_at": 150,
+   "found": 54,
+   "second_looks": 77,
+   "one_more_lesson": 41
   },
   "viral": {
    "found": 0
