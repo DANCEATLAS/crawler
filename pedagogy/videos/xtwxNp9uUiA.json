@@ -114,5 +114,81 @@
   ],
   "distinctive_method": "Completely silent video tutorial relying on graphic numbering to separate three footwork moves."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:46:43Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:01",
+      "name": "Move 1",
+      "counts": "",
+      "feet": "Feet cross and uncross alternatively by jumping",
+      "body": ""
+     },
+     {
+      "t": "0:33",
+      "name": "Move 2",
+      "counts": "",
+      "feet": "Stepping forward and backward alternatively with one foot lifting",
+      "body": ""
+     },
+     {
+      "t": "1:05",
+      "name": "Move 3",
+      "counts": "",
+      "feet": "Stepping forward alternatively with heels",
+      "body": ""
+     }
+    ],
+    "pattern": "Three independent footwork dance moves shown sequentially.",
+    "cannot_tell": "The teacher doesn't count aloud.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:00",
+      "name": "Cross-step",
+      "counts": "",
+      "feet": "Feet start wide, then cross one foot over the other, then return to wide stance",
+      "body": "Upper body stays relatively still"
+     },
+     {
+      "t": "0:32",
+      "name": "Heel-toe step",
+      "counts": "",
+      "feet": "One foot taps heel forward, then toe back, then steps forward",
+      "body": "Upper body shifts weight with the feet"
+     },
+     {
+      "t": "1:05",
+      "name": "Side-step",
+      "counts": "",
+      "feet": "Step to the side with one foot, then bring the other foot to meet it",
+      "body": "Upper body stays upright"
+     }
+    ],
+    "pattern": "Each move is a distinct, repeating footwork pattern.",
+    "cannot_tell": "The video does not include any audio of the teacher counting or naming the steps, and the speed of the movements is not specified.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

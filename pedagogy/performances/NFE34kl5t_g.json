@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:58:46Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Peruvian waltz danced by a couple in traditional attire.",
+    "why": "The video shows a couple performing the vals criollo with traditional closed ballroom hold, guitar music, and attire matching the Peruvian waltz.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

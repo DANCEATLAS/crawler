@@ -76,9 +76,16 @@
   "safety": [],
   "steps_taught": [
    {
-    "name": "Harlem Shake",
-    "counts": "5-6-7-8",
-    "description": "A rhythmic movement involving a shoulder shake and hip movement."
+    "name": "The Groove",
+    "counts": "1-2-3-4",
+    "description": "Feet are shoulder-width apart, knees bent, shifting weight from side to side.; Shoulders and hips move in the direction of the weight shift.",
+    "t": "0:19"
+   },
+   {
+    "name": "Double Shake",
+    "counts": "1-2-3-4",
+    "description": "Feet stay in place, knees bent, weight shifts side to side.; Shoulders and hips shake twice on each side.",
+    "t": "0:40"
    }
   ],
   "absorbability": {
@@ -164,7 +171,91 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "The teacher uses a split-screen view to show both the full body and a close-up of the feet, which is a helpful way to teach dance steps."
+  "distinctive_method": "The teacher uses a split-screen view to show both the full body and a close-up of the feet, which is a helpful way to teach dance steps.",
+  "steps_first_study": [
+   {
+    "name": "Harlem Shake",
+    "counts": "5-6-7-8",
+    "description": "A rhythmic movement involving a shoulder shake and hip movement."
+   }
+  ]
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:43:20Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "5-6-7-8",
+    "steps": [
+     {
+      "t": "0:20",
+      "name": "Single shake",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Feet stay in place, knees slightly bent",
+      "body": "Shoulders alternate up and down"
+     },
+     {
+      "t": "0:40",
+      "name": "Double shake",
+      "counts": "1-2-3-4",
+      "feet": "Feet stay in place, knees bouncing",
+      "body": "Shoulders do a double bounce on each side"
+     },
+     {
+      "t": "1:04",
+      "name": "Shake with arm movement",
+      "counts": "",
+      "feet": "Feet stay in place",
+      "body": "Arms swing forward and back with the shoulder shake"
+     }
+    ],
+    "pattern": "Alternate single and double Harlem shakes with shoulders and arms.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "5-6-7-8 / boom-boom-bap",
+    "steps": [
+     {
+      "t": "0:19",
+      "name": "The Groove",
+      "counts": "1-2-3-4",
+      "feet": "Feet are shoulder-width apart, knees bent, shifting weight from side to side.",
+      "body": "Shoulders and hips move in the direction of the weight shift."
+     },
+     {
+      "t": "0:40",
+      "name": "Double Shake",
+      "counts": "1-2-3-4",
+      "feet": "Feet stay in place, knees bent, weight shifts side to side.",
+      "body": "Shoulders and hips shake twice on each side."
+     },
+     {
+      "t": "1:04",
+      "name": "Arms",
+      "counts": "",
+      "feet": "Feet stay in place, knees bent, weight shifts side to side.",
+      "body": "Arms swing in the direction of the shoulder shake."
+     }
+    ],
+    "pattern": "The dance consists of a basic side-to-side groove with shoulder and hip movement, incorporating a double shake and arm swings.",
+    "cannot_tell": "The video is in English, and the steps are clearly visible.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 0.8,
+  "agree": "same_counts"
+ }
 }

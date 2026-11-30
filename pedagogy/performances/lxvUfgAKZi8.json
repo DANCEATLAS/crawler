@@ -68,5 +68,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:15:15Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "dancers performing ballet pointe technique fused with hip-hop movements and music",
+    "why": "The video features dancers in pointe shoes executing ballet steps combined with hip-hop arm gestures and rhythms, which matches the definition of Hiplet.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

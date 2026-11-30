@@ -52,5 +52,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:59:09Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a 19th-century ballroom couple dance featuring a step-hop-step pattern in closed hold",
+    "why": "The video depicts a 19th-century ballroom couple dance with the characteristic step-hop-step pattern and closed hold described for the Bohemian redowa.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

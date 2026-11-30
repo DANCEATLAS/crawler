@@ -65,5 +65,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:00:53Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Teens dancing The Stroll in parallel lines on TV.",
+    "why": "The video shows the exact mid-century social dance formation and steps described, with couples walking down the center aisle.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

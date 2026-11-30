@@ -58,5 +58,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:21:18Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A professional solo flamenco performance of the Soleá.",
+    "why": "The performance features a solo female dancer, traditional flamenco attire, guitar, vocals, palmas, and characteristic arm movements and zapateado consistent with the Soleá.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

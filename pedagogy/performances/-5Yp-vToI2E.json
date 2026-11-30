@@ -52,5 +52,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:19:29Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Rehearsal of the Danse des petits cygnes from Swan Lake.",
+    "why": "The video depicts the specific ballet sequence identified in the library description as a historical landmark pas de quatre.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

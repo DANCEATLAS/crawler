@@ -181,7 +181,7 @@
  },
  "attempts": 1,
  "steps_study": {
-  "version": 1,
+  "version": 2,
   "asked_at": "2026-11-30T03:08:04Z",
   "window": {
    "start_s": 31,
@@ -297,5 +297,18 @@
   ],
   "likeness": 0.0,
   "status": "no_counts"
+ },
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:15:32Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Instruction on ITS belly dance movements including body waves and floreos.",
+    "why": "The video title explicitly mentions ITS and the teacher instructs on specific movements used within the Improvisational Team Synchronization vocabulary.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
  }
 }

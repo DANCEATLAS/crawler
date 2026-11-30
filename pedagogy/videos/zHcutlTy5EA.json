@@ -112,5 +112,74 @@
   ],
   "distinctive_method": "Explaining regional style variations by comparing western rougher footwork to central lighter dancing."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:44:46Z",
+  "window": {
+   "start_s": 10,
+   "end_s": 490,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3 / 2-2-3 / 3-2-3 / 4-2-3",
+    "steps": [
+     {
+      "t": "0:44",
+      "name": "Basic step",
+      "counts": "1-2-3 / 2-2-3 / 3-2-3 / 4-2-3",
+      "feet": "Right foot steps to the right, left foot crosses behind, right foot steps to the right, left foot lifts in front",
+      "body": "Hands on hips, body facing forward, traveling to the right"
+     },
+     {
+      "t": "3:35",
+      "name": "Basic step to the left",
+      "counts": "1-2-3 / 2-2-3 / 3-2-3 / 4-2-3",
+      "feet": "Left foot steps to the left, right foot crosses behind, left foot steps to the left, right foot lifts in front",
+      "body": "Hands on hips, body facing forward, traveling to the left"
+     },
+     {
+      "t": "6:25",
+      "name": "Simple version",
+      "counts": "",
+      "feet": "Stepping side to side, alternating right and left",
+      "body": "Hands on hips, body facing forward"
+     }
+    ],
+    "pattern": "The dance consists of traveling basic steps to the right and left, repeated to the rhythm of the music.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3 / 2-2-3-3 / 2-3-4 / 2-3",
+    "steps": [
+     {
+      "t": "0:44",
+      "name": "Basic step",
+      "counts": "1-2-3 / 2-2-3-3 / 2-3-4 / 2-3",
+      "feet": "Right foot steps to the side, left foot crosses behind, right foot steps to the side, left foot lifts",
+      "body": "Hands on hips, facing forward"
+     },
+     {
+      "t": "6:25",
+      "name": "Simplified step",
+      "counts": "1-2-3-4",
+      "feet": "Right foot steps to the side, left foot closes, right foot steps to the side, left foot closes",
+      "body": "Hands on hips, facing forward"
+     }
+    ],
+    "pattern": "The basic step is a 4-count sequence that repeats, moving to the right and then to the left.",
+    "cannot_tell": "The exact rhythm of the music and the specific footwork details for the simplified step are slightly obscured by the camera angle.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.8
+ }
 }

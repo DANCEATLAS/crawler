@@ -54,5 +54,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:55:29Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Ballet Folklórico performance of the traditional Mexican dance Las Chiapanecas.",
+    "why": "The dancers wear traditional Chiapan costumes and perform the iconic skirt-waving movements associated with this regional Mexican folk dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

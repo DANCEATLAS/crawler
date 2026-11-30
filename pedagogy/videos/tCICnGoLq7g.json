@@ -128,5 +128,50 @@
   ],
   "distinctive_method": "Instruction relies entirely on seated upper body demonstration and verbal description of hand rotation mechanics."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:40:39Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "Start in basic hand position, pivot and under, fan or fan and drop, repeating and varying the flow.",
+    "cannot_tell": "Feet out of frame.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The steps are a continuous, repeating cycle of turning, fanning, and dropping the hands while keeping the wrists connected.",
+    "cannot_tell": "The video focuses on hand movements, so the feet are not visible. The speed of the movement is not counted aloud.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ },
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:14:45Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A tutorial on figure-eight hand and finger movements for gloving.",
+    "why": "The video teaches specific finger-tutting and liquid motion techniques using LED gloves, which are the core components of the gloving dance form.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

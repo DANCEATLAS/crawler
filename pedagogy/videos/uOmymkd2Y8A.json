@@ -103,5 +103,122 @@
   ],
   "distinctive_method": "The teacher relies almost entirely on visual modeling, with very little verbal guidance or breakdown of the steps."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:49:19Z",
+  "window": {
+   "start_s": 108,
+   "end_s": 588,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a group dancing without verbal instruction or breakdown of steps.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "2:11",
+      "name": "step-touch",
+      "counts": "",
+      "feet": "step right foot to the side, touch left toe next to right",
+      "body": "arms swing to the right"
+     },
+     {
+      "t": "2:13",
+      "name": "step-touch",
+      "counts": "",
+      "feet": "step left foot to the side, touch right toe next to left",
+      "body": "arms swing to the left"
+     },
+     {
+      "t": "2:15",
+      "name": "step-touch",
+      "counts": "",
+      "feet": "step right foot to the side, touch left toe next to right",
+      "body": "arms swing to the right"
+     },
+     {
+      "t": "2:17",
+      "name": "step-touch",
+      "counts": "",
+      "feet": "step left foot to the side, touch right toe next to left",
+      "body": "arms swing to the left"
+     },
+     {
+      "t": "2:19",
+      "name": "step-touch",
+      "counts": "",
+      "feet": "step right foot to the side, touch left toe next to right",
+      "body": "arms swing to the right"
+     },
+     {
+      "t": "2:21",
+      "name": "step-touch",
+      "counts": "",
+      "feet": "step left foot to the side, touch right toe next to left",
+      "body": "arms swing to the left"
+     },
+     {
+      "t": "2:23",
+      "name": "step-touch",
+      "counts": "",
+      "feet": "step right foot to the side, touch left toe next to right",
+      "body": "arms swing to the right"
+     },
+     {
+      "t": "2:25",
+      "name": "step-touch",
+      "counts": "",
+      "feet": "step left foot to the side, touch right toe next to left",
+      "body": "arms swing to the left"
+     },
+     {
+      "t": "2:27",
+      "name": "step-touch",
+      "counts": "",
+      "feet": "step right foot to the side, touch left toe next to right",
+      "body": "arms swing to the right"
+     },
+     {
+      "t": "2:29",
+      "name": "step-touch",
+      "counts": "",
+      "feet": "step left foot to the side, touch right toe next to left",
+      "body": "arms swing to the left"
+     },
+     {
+      "t": "2:31",
+      "name": "step-touch",
+      "counts": "",
+      "feet": "step right foot to the side, touch left toe next to right",
+      "body": "arms swing to the right"
+     },
+     {
+      "t": "2:33",
+      "name": "step-touch",
+      "counts": "",
+      "feet": "step left foot to the side, touch right toe next to left",
+      "body": "arms swing to the left"
+     }
+    ],
+    "pattern": "The teacher repeats a step-touch sequence, alternating sides and arm swings.",
+    "cannot_tell": "The video does not contain any audio of the teacher counting or naming the steps.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

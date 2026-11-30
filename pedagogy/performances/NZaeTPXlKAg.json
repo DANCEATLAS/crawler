@@ -57,5 +57,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:56:11Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A 19th-century ballroom performance featuring the galop step.",
+    "why": "The video depicts couples performing the characteristic rapid, sliding chassé steps of the galop in a formal 19th-century ballroom context.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

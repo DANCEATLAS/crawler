@@ -1,23 +1,5 @@
 [
  {
-  "stage": "hero_qc",
-  "started": "2026-10-31T16:29:15Z",
-  "finished": "2026-10-31T16:46:04Z",
-  "counters": {
-   "videos_fetched": 159,
-   "verdict_pass": 35,
-   "verdict_fail": 25,
-   "evicted_for_recrawl": 9,
-   "replaced": 16,
-   "llm_calls": 102
-  },
-  "notes": [
-   "hero qc targets: 60 of 1113 heroes (vision=True)"
-  ],
-  "errors": [],
-  "version": "v3.2"
- },
- {
   "stage": "build",
   "started": "2026-10-31T16:46:04Z",
   "finished": "2026-10-31T16:46:21Z",
@@ -7394,6 +7376,44 @@
    "performances to observe: 0",
    "model trouble: waited_seconds 45, overloaded 1, model_gone 1",
    "playbook: 467 lessons across 335 dances"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "pedagogy",
+  "started": "2026-11-30T03:35:19Z",
+  "finished": "2026-11-30T04:25:07Z",
+  "counters": {
+   "video_ok": 11,
+   "video_not_a_lesson": 1,
+   "steps_weighed_again_changed": 1,
+   "steps_ok": 5,
+   "steps_differ": 9,
+   "steps_no_counts": 26,
+   "performance_ok": 12,
+   "identity_this_dance": 275,
+   "identity_another": 28,
+   "identity_hero_taken_down": 10,
+   "identity_unsure": 4,
+   "identity_failed": 3,
+   "identity_one_reading": 19,
+   "stopped_early": 1,
+   "llm_calls": 478,
+   "llm_failures": 13,
+   "llm_requests": 465,
+   "llm_unanswered": 3,
+   "llm_unserved": 3
+  },
+  "notes": [
+   "lessons to study: 12 (budget 12)",
+   "lessons asked for their steps: 40",
+   "performances to observe: 12",
+   "studied videos to read against their dance's description: 400",
+   "videos that show another thing of the same name, taken out: american-tribal-style-belly-dance (lesson): Tribal fusion belly dance fitness and choreography class.; Tribal Fusion belly dance choreography for fitness. | american-tribal-style-belly-dance (performance): a solo Tribal Fusion belly dance performance; solo tribal fusion belly dance performance | chari-dance (lesson): A modern choreographed dance routine to a Nepali song.; A dance tutorial with jumping motions and hip movements to a song. | formation-dance (lesson): Pop music choreography to Beyoncé's song Formation; Pop music choreography inspired by Beyonce's song Formation. | formation-dance (lesson): Hip-hop choreography tutorial for a pop song.; Beyonce's Formation hip-hop choreography tutorial by Matt Steffanina | formation-dance (performance): School drill with colored cloths at an athletic meet; A school drill or rhythmic gymnastics performance using colored fabric sheets. | galop (lesson): A twerk tutorial teaching hip movements and footwork.; advanced twerk dance tutorial with a move named galop | hustle (performance): A group line dance performed without partners to disco-style music.; A line dance or party routine to the disco song. | la-bamba (lesson): A modern line dance routine choreographed to the song La Bamba.; A line dance tutorial choreographed to the song La Bamba. | la-bamba (performance): A Zumba fitness routine performed in a dance studio.; A Zumba fitness workout routine to a bongo mix of La Bamba. | marfa (lesson): A modern fitness or pop-style dance choreography tutorial.; Teenmaar and Chatal Band dance steps tutorial in Telugu. | matki-dance (lesson): A wedding sangeet choreography tutorial using generic Bollywood-style hand movements.; A wedding sangeet choreography tutorial with basic steps. | and 16 more",
+   "model trouble: waited_seconds 433, overloaded 8, timeout_or_network 3, model_gone 1, day_quota_used_up 1",
+   "refused for quota: gemini-3.5-flash-lite (GenerateRequestsPerMinutePerProjectPerModel-FreeTier limit 15, retry in 38s); gemini-3.5-flash-lite (GenerateRequestsPerMinutePerProjectPerModel-FreeTier limit 15, retry in 31s); gemini-3.5-flash-lite (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 500, retry in 13783s)",
+   "playbook: 460 lessons across 337 dances"
   ],
   "errors": [],
   "version": "v3.3"

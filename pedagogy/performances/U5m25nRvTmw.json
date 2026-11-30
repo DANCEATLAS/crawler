@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:23:48Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Dagbamba cultural dance performance featuring traditional Bamaya waist movements and drumming.",
+    "why": "The video features Dagbamba dancers in traditional skirts performing characteristic waist-shaking movements and circular formations, consistent with the described Bamaya dance-drumming tradition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

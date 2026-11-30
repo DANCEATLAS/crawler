@@ -49,5 +49,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:17:21Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Youth group performing the traditional Mexican folk dance La Raspa.",
+    "why": "The description of heel taps, skirt manipulation, and linking arms to turn matches the traditional choreography and social nature of La Raspa.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

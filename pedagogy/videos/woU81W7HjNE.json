@@ -139,5 +139,73 @@
   ],
   "distinctive_method": "Using explicit angle changes (front, side, and back) paired with descriptive text overlays to explain body mechanics."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:39:23Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": true,
+    "counting": "1-2-3-4 / 5-6-7-8",
+    "steps": [
+     {
+      "t": "0:04",
+      "name": "basic stance",
+      "counts": "",
+      "feet": "feet apart, knees bent",
+      "body": "arms at sides, upper body still"
+     },
+     {
+      "t": "1:27",
+      "name": "soukous tilt",
+      "counts": "1-2-3-4 / 5-6-7-8",
+      "feet": "knees bending alternately",
+      "body": "hips moving up and down like a seesaw, upper body still"
+     }
+    ],
+    "pattern": "Continuous alternating hip tilts driven by knee action, keeping the upper body still.",
+    "cannot_tell": "Music speed",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4 / 5-6-7-8",
+    "steps": [
+     {
+      "t": "1:27",
+      "name": "soukous tilt",
+      "counts": "1-2-3-4 / 5-6-7-8",
+      "feet": "feet apart, knees bent",
+      "body": "hands on hips, alternate bending knees to lift the opposite hip, keeping upper body still"
+     }
+    ],
+    "pattern": "The step is a continuous, rhythmic hip lift alternating sides, repeated to the beat.",
+    "cannot_tell": "none",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ },
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:21:27Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a tutorial on the soukous hip tilt movement",
+    "why": "The video teaches a specific hip movement characteristic of soukous, focusing on the rapid hip motion and weight shifting central to the dance genre.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

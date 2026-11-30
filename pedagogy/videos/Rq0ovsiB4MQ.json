@@ -183,5 +183,24 @@
   ],
   "distinctive_method": "The teacher uses a 'slap prep' to teach the à la seconde turn, which is a unique way to emphasize the timing and energy of the preparation."
  },
- "attempts": 2
+ "attempts": 2,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:10:09Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A tutorial on jazz and ballet pirouettes and à la seconde turns.",
+    "why": "The video teaches general turn technique and à la seconde turns, but does not demonstrate or teach the specific 32 consecutive fouetté turns.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "this_dance",
+    "shows": "A dance tutorial teaching ballet turns including fouettés.",
+    "why": "The video explicitly teaches ballet turns, including fouettés, fitting the classical ballet movement described by the library.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "unsure"
+ }
 }

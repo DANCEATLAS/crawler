@@ -55,5 +55,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:56:37Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Five men performing the Hully Gully line dance in a studio.",
+    "why": "The video shows dancers in a line performing the characteristic side-to-side steps of the Hully Gully dance without partnering.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

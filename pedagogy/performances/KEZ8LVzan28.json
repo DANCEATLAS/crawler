@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "dance studio with wooden floor and wall mural",
   "dancers": "7 women, group",
@@ -63,5 +63,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:00:32Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A fusion choreography blending Sega music with belly dance movements.",
+    "why": "The video features a choreographed fusion performance in a studio setting, lacking the traditional partner-based interaction and cultural context of authentic Mauritian Sega.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Sega belly dance fusion fitness choreography.",
+    "why": "The video features a fusion choreography blending Sega and belly dance elements in a studio, rather than traditional Mauritian Sega.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

@@ -73,9 +73,16 @@
   "safety": [],
   "steps_taught": [
    {
-    "name": "Cow Horns arm and foot movement",
+    "name": "Kneeling step",
     "counts": "1-2-3-4",
-    "description": "Swaying side to side while moving arms to represent cow horns."
+    "description": "Stepping back into a lunge or partial kneel; Hands in prayer position at chest, then reaching out",
+    "t": "2:46"
+   },
+   {
+    "name": "Floor kneel raise",
+    "counts": "1-2-3-4",
+    "description": "Kneeling on the floor; Reaching arms up and bringing them down to the floor",
+    "t": "5:39"
    }
   ],
   "absorbability": {
@@ -130,7 +137,140 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Using a rolled-up green cloth tied around the waist to emphasize hip and lower body posture during traditional cattle-inspired movements."
+  "distinctive_method": "Using a rolled-up green cloth tied around the waist to emphasize hip and lower body posture during traditional cattle-inspired movements.",
+  "steps_first_study": [
+   {
+    "name": "Cow Horns arm and foot movement",
+    "counts": "1-2-3-4",
+    "description": "Swaying side to side while moving arms to represent cow horns."
+   }
+  ]
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:49:28Z",
+  "window": {
+   "start_s": 20,
+   "end_s": 500,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "0:41",
+      "name": "Basic bounce and arms",
+      "counts": "1-2-3-4",
+      "feet": "Bouncing slightly on both feet, alternating knee lifts",
+      "body": "Arms moving up and down representing cow horns"
+     },
+     {
+      "t": "1:13",
+      "name": "Side-to-side arm movement",
+      "counts": "1-2-3-4",
+      "feet": "Feet together, light bouncing",
+      "body": "Arms sweeping to the side and down"
+     },
+     {
+      "t": "1:56",
+      "name": "Squat bounce",
+      "counts": "1-2-3-4-5",
+      "feet": "Deep knee bends and bounces",
+      "body": "Arms pushing forward and up"
+     },
+     {
+      "t": "2:46",
+      "name": "Kneeling step",
+      "counts": "1-2-3-4",
+      "feet": "Stepping back into a lunge or partial kneel",
+      "body": "Hands in prayer position at chest, then reaching out"
+     },
+     {
+      "t": "4:07",
+      "name": "Turning horn swing",
+      "counts": "1-2-3-4",
+      "feet": "Stepping and shifting weight side to side",
+      "body": "Arms swinging overhead in circles"
+     },
+     {
+      "t": "5:39",
+      "name": "Floor kneel raise",
+      "counts": "1-2-3-4",
+      "feet": "Kneeling on the floor",
+      "body": "Reaching arms up and bringing them down to the floor"
+     }
+    ],
+    "pattern": "The teacher breaks down six variations of Ekitaguriro steps incorporating bounce, arm gestures mimicking cow horns, and level changes, which are then performed in sequence to music.",
+    "cannot_tell": "None",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "0:41",
+      "name": "Basic sway",
+      "counts": "1-2-3-4",
+      "feet": "Step side to side, shifting weight",
+      "body": "Arms sway side to side, mimicking cow horns"
+     },
+     {
+      "t": "1:13",
+      "name": "Arm and leg movement",
+      "counts": "1-2-3-4",
+      "feet": "Step side to side, lifting one leg",
+      "body": "Arms move up and down"
+     },
+     {
+      "t": "2:34",
+      "name": "Lunge and clap",
+      "counts": "1-2-3-4",
+      "feet": "Lunge forward, then back to center",
+      "body": "Hands together in prayer, then arms reach up and out"
+     },
+     {
+      "t": "4:07",
+      "name": "Side sway with arm reach",
+      "counts": "1-2-3-4",
+      "feet": "Step side to side",
+      "body": "Arms reach across the body"
+     },
+     {
+      "t": "5:29",
+      "name": "Floor movement",
+      "counts": "1-2-3-4",
+      "feet": "Kneel on the floor",
+      "body": "Arms reach up and down"
+     },
+     {
+      "t": "6:25",
+      "name": "Step and kick",
+      "counts": "1-2-3-4",
+      "feet": "Step and kick one leg back",
+      "body": "Arms swing side to side"
+     },
+     {
+      "t": "7:09",
+      "name": "Squat and kick",
+      "counts": "1-2-3-4",
+      "feet": "Squat and kick one leg back",
+      "body": "Arms swing side to side"
+     }
+    ],
+    "pattern": "The dance consists of a series of repetitive movements that are performed in a sequence and then repeated.",
+    "cannot_tell": "The video is a tutorial and the steps are clearly shown, but the speed of the music is not specified.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 0.33,
+  "agree": "same_moments"
+ }
 }

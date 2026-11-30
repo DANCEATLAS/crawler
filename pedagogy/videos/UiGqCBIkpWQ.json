@@ -99,5 +99,37 @@
   ],
   "distinctive_method": "Using live TV demonstration with humorous commentary and real-time balancing attempts by novices."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:47:49Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video is a TV show segment where hosts talk and joke about the dance rather than breaking it down into steps.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The video is a talk show segment where the guests discuss and demonstrate the Danza de la Botella, but no formal step-by-step breakdown is provided.",
+    "cannot_tell": "The video does not contain a structured dance tutorial; it is a talk show segment where the guests demonstrate the dance while talking.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

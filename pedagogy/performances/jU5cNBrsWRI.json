@@ -54,5 +54,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:59:15Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Hampshire Regency Dancers performing historical social dances at a ball.",
+    "why": "The video title, Regency-period attire, ballroom setting, and longwise country dance formations precisely match Regency social dancing from 1790–1825.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

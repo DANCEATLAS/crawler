@@ -59,5 +59,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:20:23Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Two men performing Argentine tango with role exchange.",
+    "why": "The video features two men dancing Argentine tango in a close embrace, explicitly alternating leading and following roles, which defines Queer Tango.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

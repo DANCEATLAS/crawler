@@ -55,5 +55,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:57:01Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Theatrical jazz dance performance in the style of Bob Fosse.",
+    "why": "The choreography uses Fosse-inspired isolations, jazz walks, and chair-based movements, which are hallmarks of the theatrical jazz dance style described.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

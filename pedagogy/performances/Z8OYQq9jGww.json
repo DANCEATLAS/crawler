@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "A spacious dance studio with a light wooden floor, mirrors lining the walls, and gym equipment visible in the background.",
   "dancers": "A group of women dancing together, led by an instructor at the front.",
@@ -48,5 +48,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:57:29Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A Zumba fitness routine performed in a dance studio.",
+    "why": "The video features a group fitness class with athletic attire and no partnering, which is unrelated to the traditional Mexican son jarocho folk dance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A Zumba fitness workout routine to a bongo mix of La Bamba.",
+    "why": "The video is a Zumba fitness class in athletic attire with a group, not a traditional Mexican son jarocho dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

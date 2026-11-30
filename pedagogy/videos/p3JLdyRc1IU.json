@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The teacher breaks down the dance into small, manageable segments, focusing on feet and arms separately before combining them. She uses a friendly, encouraging tone and provides clear, step-by-step instructions.",
   "language": "English",
@@ -166,5 +166,25 @@
   ],
   "distinctive_method": "The teacher explicitly separates the footwork and arm movements before combining them, which is a common but effective teaching method for beginners."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:01:23Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A hip-hop dance routine inspired by the Shakira pop song.",
+    "why": "The video teaches a hip-hop routine to a pop song, not the traditional Andean satirical bullfight dance from Bolivia and Peru.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Hip-hop dancing tutorial for the pop song Waka Waka.",
+    "why": "The video is a hip-hop dance tutorial by Howcast sharing the name, completely unrelated to the Bolivian folk dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

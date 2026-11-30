@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The teacher introduces and explains the historical context and characteristics of the dance while demonstrating couples in traditional costumes. He verbally breaks down the counts and footwork structure while close-up camera angles show the precise foot movements.",
   "language": "Italian",
@@ -133,5 +133,25 @@
   ],
   "distinctive_method": "Combining cultural history and folklore explanations with microscopic footwork breakdowns in split-screen format."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:02:28Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "Su Passu Torrau, a traditional Sardinian folk dance.",
+    "why": "The video teaches a specific Sardinian dance from Mamoiada, which is distinct from the Greek island courtship dance known as Ballos.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Su Passu Torrau, a traditional Sardinian dance from Italy",
+    "why": "The video teaches Su Passu Torrau from Sardinia, whereas the library describes the Greek island courtship dance Ballos.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

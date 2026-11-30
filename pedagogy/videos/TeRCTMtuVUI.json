@@ -81,5 +81,114 @@
   ],
   "distinctive_method": "Group rehearsal format without spoken instructions or count-ins."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:45:08Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a group dancing outdoors to traditional music without any breakdown or spoken instruction.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "1:27",
+      "name": "Sembah",
+      "counts": "",
+      "feet": "kneeling on both knees",
+      "body": "hands together in front of the chest, bowing the head"
+     },
+     {
+      "t": "1:36",
+      "name": "Opening arm movement",
+      "counts": "",
+      "feet": "kneeling",
+      "body": "arms move from the chest to the sides, palms facing forward"
+     },
+     {
+      "t": "1:42",
+      "name": "Hand gesture",
+      "counts": "",
+      "feet": "kneeling",
+      "body": "hands move to the chest, then extend forward with palms facing up"
+     },
+     {
+      "t": "1:51",
+      "name": "Standing up",
+      "counts": "",
+      "feet": "standing up from kneeling",
+      "body": "arms extend to the sides"
+     },
+     {
+      "t": "3:52",
+      "name": "Sembah",
+      "counts": "",
+      "feet": "kneeling",
+      "body": "hands together in front of the chest, bowing the head"
+     },
+     {
+      "t": "4:01",
+      "name": "Hand gesture",
+      "counts": "",
+      "feet": "kneeling",
+      "body": "hands move from the chest to the sides, palms facing forward"
+     },
+     {
+      "t": "4:15",
+      "name": "Hand gesture",
+      "counts": "",
+      "feet": "kneeling",
+      "body": "hands move in a circular motion in front of the chest"
+     },
+     {
+      "t": "4:33",
+      "name": "Standing up",
+      "counts": "",
+      "feet": "standing up from kneeling",
+      "body": "arms extend to the sides"
+     },
+     {
+      "t": "5:51",
+      "name": "Sembah",
+      "counts": "",
+      "feet": "kneeling",
+      "body": "hands together in front of the chest, bowing the head"
+     }
+    ],
+    "pattern": "The dance begins with a kneeling sembah, followed by standing movements, and ends with a final kneeling sembah.",
+    "cannot_tell": "The video is filmed from a distance, making it difficult to see the precise footwork and hand gestures.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ },
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:23:53Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group practice session of traditional Baksa Kembang dance movements.",
+    "why": "The video title and the teacher's explicit statement confirm they are practicing the specific traditional Banjar welcoming dance described.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

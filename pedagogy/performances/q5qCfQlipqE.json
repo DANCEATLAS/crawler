@@ -42,5 +42,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:02:11Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "The traditional Abbots Bromley Horn Dance performed in a courtyard.",
+    "why": "The presence of the reindeer horns, hobby horse, jester, and the specific processional movement confirms it is the traditional English folk dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

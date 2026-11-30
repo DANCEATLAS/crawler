@@ -58,5 +58,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 2
+ "attempts": 2,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:02:20Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Children performing aerial dance using straps on a talent show stage.",
+    "why": "The video features aerial suspension, straps, and partner choreography, which are core components of the aerial dance discipline described.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

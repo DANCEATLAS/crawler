@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor explains the choreography clearly by breaking it down into 8-count phrases. He demonstrates facing away from the camera to make following along easier.",
   "language": "English",
@@ -129,5 +129,25 @@
   ],
   "distinctive_method": "Breaking down 48 counts into distinct 8-count phrases with back-facing demonstration throughout."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:03:03Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "An advanced 48-count line dance with jazz boxes and lock steps.",
+    "why": "The video teaches a choreographed line dance, whereas the Bump is a 1970s disco couple dance involving hip bumping.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A country line dance tutorial named Backwood Bump.",
+    "why": "The video is a line dance tutorial sharing a name, not the 1970s disco couple hip-bump dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

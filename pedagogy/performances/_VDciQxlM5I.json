@@ -58,5 +58,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:22:47Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Women performing a traditional Gujarati Tippani folk dance with wooden mallets.",
+    "why": "The video features women in traditional Gujarati attire using tippanis to strike the floor rhythmically, matching the historical labor dance description.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

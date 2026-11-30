@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor breaks down footwork step-by-step with close-up inset angles for foot placement. He emphasizes rhythm first and gradually increases tempo.",
   "language": "English",
@@ -126,5 +126,25 @@
   ],
   "distinctive_method": "Uses simultaneous picture-in-picture close-ups of his shoes while explaining foot mechanics."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:00:23Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A footwork tutorial for a dance or style named Sega Genesis.",
+    "why": "The video title and content refer to 'Sega Genesis' footwork, which is a modern dance move/style, not the Mauritian traditional dance Sega.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A footwork tutorial for a dance style unrelated to Mauritian Sega.",
+    "why": "The video teaches 'Sega Genesis' footwork, which is a specific dance move or style unrelated to the traditional Mauritian Sega dance described.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

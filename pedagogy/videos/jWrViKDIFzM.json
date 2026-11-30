@@ -70,5 +70,37 @@
   ],
   "distinctive_method": "Group learning entirely through collective singing and motion without verbal instruction breakdown."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:48:28Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a group of people sitting and practicing a seated dance (Ma'ulu'ulu) along with singing. There is no step-by-step breakdown or instruction given by a teacher.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The dancers sit on the floor and perform a series of hand and arm movements in time with the music.",
+    "cannot_tell": "The video is a performance of a dance, not a tutorial. The steps are not broken down or explained.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor provides detailed breakdown of movements with visual analogies and repetition. She encourages students to practice both sides while maintaining correct posture.",
   "language": "English",
@@ -162,5 +162,25 @@
   ],
   "distinctive_method": "Using imaginary props like pens attached to the chest or drawing numbers on the floor to visualize body paths."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:54:55Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "Tribal fusion belly dance fitness and choreography class.",
+    "why": "The video teaches Tribal Fusion and fitness choreography with chest circles and ribcage slides, not group-improvised American Tribal Style (ATS).",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Tribal Fusion belly dance choreography for fitness.",
+    "why": "Tribal Fusion is a distinct style from ATS; it focuses on choreographed routines for fitness rather than the group-improvised cueing system of ATS.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

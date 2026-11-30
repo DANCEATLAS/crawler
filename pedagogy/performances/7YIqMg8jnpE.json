@@ -48,5 +48,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:56:15Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Instructional video teaching the Scottish country dance Gay Gordons.",
+    "why": "The video features couples in a hall learning the exact steps, formations, and holds characteristic of the traditional Gay Gordons dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

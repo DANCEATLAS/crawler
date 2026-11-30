@@ -48,5 +48,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:21:09Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Drum and bass style skanking featuring high-knee hops and rhythmic movement.",
+    "why": "The video features dnb stepping/skanking, which the library explicitly identifies as a modern variation of the skank dance style.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

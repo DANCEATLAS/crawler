@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor performs the routine facing away from the camera in a mirrored studio while counting aloud. She relies on demonstration and vocal counting without speaking instructional tips.",
   "language": "Korean",
@@ -67,5 +67,25 @@
   ],
   "distinctive_method": "Silent instruction relying entirely on the instructor performing the routine from behind while counting aloud."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:57:21Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A modern line dance routine choreographed to the song La Bamba.",
+    "why": "The video is a line dance choreography, which is a modern social dance style, not the traditional Mexican son jarocho folk dance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A line dance tutorial choreographed to the song La Bamba.",
+    "why": "The video is a line dance tutorial with count-based choreography, not the traditional Mexican son jarocho partner dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

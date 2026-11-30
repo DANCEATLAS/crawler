@@ -7423,28 +7423,15 @@
   "history": []
  },
  "bump": {
-  "checked_at": "2026-10-31T16:44:13Z",
+  "checked_at": "2026-11-30T04:03:12Z",
   "hero": "XScAPkZLXWo",
-  "verdict": "pass",
-  "hard_fail": [],
+  "verdict": "fail",
+  "hard_fail": [
+   "another_dance"
+  ],
   "soft_fail": [],
   "checks": {
-   "exists": true,
-   "embeddable": true,
-   "duration_ok": true,
-   "hd": true,
-   "not_music_video": true,
-   "not_movie": true,
-   "not_live": true,
-   "named": true,
-   "dance_visible": true,
-   "not_talking_head": true,
-   "not_poster": true,
-   "not_vertical": true,
-   "camera_ok": true,
-   "safe": true,
-   "looks_like_dance": true,
-   "vision_quality": 7
+   "another_dance": "A South African 1975 jive dance by The Movers.; South African Jive dance style with close partner embraces and holds."
   },
   "vision": {
    "dance_visible": true,
@@ -7460,7 +7447,9 @@
    "quality": 7,
    "reason": "Single person in dance pose outdoors; clear body visible, likely traditional/social dance context."
   },
-  "history": []
+  "history": [],
+  "remove_from_db": true,
+  "namesake": true
  },
  "bugg": {
   "checked_at": "2026-10-31T16:44:15Z",
@@ -8195,28 +8184,15 @@
   "history": []
  },
  "sega": {
-  "checked_at": "2026-10-31T16:44:58Z",
+  "checked_at": "2026-11-30T04:00:37Z",
   "hero": "KEZ8LVzan28",
-  "verdict": "pass",
-  "hard_fail": [],
+  "verdict": "fail",
+  "hard_fail": [
+   "another_dance"
+  ],
   "soft_fail": [],
   "checks": {
-   "exists": true,
-   "embeddable": true,
-   "duration_ok": true,
-   "hd": true,
-   "not_music_video": true,
-   "not_movie": true,
-   "not_live": true,
-   "named": true,
-   "dance_visible": true,
-   "not_talking_head": true,
-   "not_poster": true,
-   "not_vertical": true,
-   "camera_ok": true,
-   "safe": true,
-   "looks_like_dance": true,
-   "vision_quality": 9
+   "another_dance": "A fusion choreography blending Sega music with belly dance movements.; Sega belly dance fusion fitness choreography."
   },
   "vision": {
    "dance_visible": true,
@@ -8232,7 +8208,9 @@
    "quality": 9,
    "reason": "Clear group dance pose in studio; colorful costumes and title suggest Sega belly dance fusion."
   },
-  "history": []
+  "history": [],
+  "remove_from_db": true,
+  "namesake": true
  },
  "gnawa": {
   "checked_at": "2026-10-31T16:45:00Z",
@@ -48568,32 +48546,15 @@
   "remove_from_db": false
  },
  "la-bamba": {
-  "checked_at": "2026-11-16T21:54:21Z",
+  "checked_at": "2026-11-30T03:57:34Z",
   "hero": "Z8OYQq9jGww",
-  "verdict": "pass",
+  "verdict": "fail",
   "hard_fail": [
-   "dance_visible",
-   "not_poster",
-   "looks_like_dance"
+   "another_dance"
   ],
   "soft_fail": [],
   "checks": {
-   "exists": true,
-   "embeddable": true,
-   "duration_ok": true,
-   "hd": true,
-   "not_music_video": true,
-   "not_movie": true,
-   "not_live": true,
-   "named": true,
-   "dance_visible": true,
-   "not_talking_head": true,
-   "not_poster": true,
-   "not_vertical": true,
-   "camera_ok": true,
-   "safe": true,
-   "looks_like_dance": true,
-   "vision_quality": 7
+   "another_dance": "A Zumba fitness routine performed in a dance studio.; A Zumba fitness workout routine to a bongo mix of La Bamba."
   },
   "vision": {
    "dance_visible": true,
@@ -48621,7 +48582,8 @@
     ]
    }
   ],
-  "replaced_from": "HwjkTH5xCTw"
+  "remove_from_db": true,
+  "namesake": true
  },
  "tecktonik": {
   "checked_at": "2026-11-16T21:54:30Z",
@@ -56082,28 +56044,15 @@
   "history": []
  },
  "waka-waka": {
-  "checked_at": "2026-11-17T21:10:16Z",
+  "checked_at": "2026-11-30T04:02:06Z",
   "hero": "FFtzqqgE3kA",
-  "verdict": "pass",
-  "hard_fail": [],
+  "verdict": "fail",
+  "hard_fail": [
+   "another_dance"
+  ],
   "soft_fail": [],
   "checks": {
-   "exists": true,
-   "embeddable": true,
-   "duration_ok": true,
-   "hd": true,
-   "not_music_video": true,
-   "not_movie": true,
-   "not_live": true,
-   "named": true,
-   "dance_visible": true,
-   "not_talking_head": true,
-   "not_poster": true,
-   "not_vertical": true,
-   "camera_ok": true,
-   "safe": true,
-   "looks_like_dance": true,
-   "vision_quality": 7
+   "another_dance": "A flashmob to Shakira's pop song Waka Waka in a plaza.; A flash mob performing choreography to Shakira's pop song Waka Waka."
   },
   "vision": {
    "dance_visible": true,
@@ -56119,7 +56068,9 @@
    "quality": 7,
    "reason": "High-angle shot of a massive flashmob dancing outdoors in a public square."
   },
-  "history": []
+  "history": [],
+  "remove_from_db": true,
+  "namesake": true
  },
  "baile-folklorico": {
   "checked_at": "2026-11-17T21:10:19Z",
@@ -56326,28 +56277,15 @@
   "replaced_from": "YlhTXzoiRGI"
  },
  "bush-dance": {
-  "checked_at": "2026-11-17T21:11:29Z",
+  "checked_at": "2026-11-30T04:03:17Z",
   "hero": "qHqzjQty7aY",
-  "verdict": "pass",
-  "hard_fail": [],
+  "verdict": "fail",
+  "hard_fail": [
+   "another_dance"
+  ],
   "soft_fail": [],
   "checks": {
-   "exists": true,
-   "embeddable": true,
-   "duration_ok": true,
-   "hd": true,
-   "not_music_video": true,
-   "not_movie": true,
-   "not_live": true,
-   "named": true,
-   "dance_visible": true,
-   "not_talking_head": true,
-   "not_poster": true,
-   "not_vertical": true,
-   "camera_ok": true,
-   "safe": true,
-   "looks_like_dance": true,
-   "vision_quality": 8
+   "another_dance": "A line dance routine performed to the song Nutbush City Limits.; The Nutbush line dance outdoors"
   },
   "vision": {
    "dance_visible": true,
@@ -56363,7 +56301,9 @@
    "quality": 8,
    "reason": "Three people perform the Nutbush line dance outdoors in Australian bushland."
   },
-  "history": []
+  "history": [],
+  "remove_from_db": true,
+  "namesake": true
  },
  "buzzard-lope": {
   "checked_at": "2026-11-17T21:11:45Z",
@@ -56494,31 +56434,15 @@
   "remove_from_db": false
  },
  "hustle": {
-  "checked_at": "2026-11-17T21:11:56Z",
+  "checked_at": "2026-11-30T03:56:49Z",
   "hero": "BzrA38NiyoA",
-  "verdict": "pass",
+  "verdict": "fail",
   "hard_fail": [
-   "dance_visible",
-   "looks_like_dance"
+   "another_dance"
   ],
   "soft_fail": [],
   "checks": {
-   "exists": true,
-   "embeddable": true,
-   "duration_ok": true,
-   "hd": true,
-   "not_music_video": true,
-   "not_movie": true,
-   "not_live": true,
-   "named": true,
-   "dance_visible": true,
-   "not_talking_head": true,
-   "not_poster": true,
-   "not_vertical": true,
-   "camera_ok": true,
-   "safe": true,
-   "looks_like_dance": true,
-   "vision_quality": 9
+   "another_dance": "A group line dance performed without partners to disco-style music.; A line dance or party routine to the disco song."
   },
   "vision": {
    "dance_visible": true,
@@ -56545,7 +56469,8 @@
     ]
    }
   ],
-  "replaced_from": "frCnHr1CmDg"
+  "remove_from_db": true,
+  "namesake": true
  },
  "jurit-ampil-kridha-warastra-dance": {
   "checked_at": "2026-11-17T21:12:58Z",
@@ -58080,28 +58005,15 @@
   "replaced_from": "qmlMspToIpc"
  },
  "american-tribal-style-belly-dance": {
-  "checked_at": "2026-11-19T20:28:33Z",
+  "checked_at": "2026-11-30T03:55:04Z",
   "hero": "_DTMoZf1jis",
-  "verdict": "pass",
-  "hard_fail": [],
+  "verdict": "fail",
+  "hard_fail": [
+   "another_dance"
+  ],
   "soft_fail": [],
   "checks": {
-   "exists": true,
-   "embeddable": true,
-   "duration_ok": true,
-   "hd": true,
-   "not_music_video": true,
-   "not_movie": true,
-   "not_live": true,
-   "named": true,
-   "dance_visible": true,
-   "not_talking_head": true,
-   "not_poster": true,
-   "not_vertical": true,
-   "camera_ok": true,
-   "safe": true,
-   "looks_like_dance": true,
-   "vision_quality": 8
+   "another_dance": "a solo Tribal Fusion belly dance performance; solo tribal fusion belly dance performance"
   },
   "vision": {
    "dance_visible": true,
@@ -58117,7 +58029,9 @@
    "quality": 8,
    "reason": "Dancer performing Tribal Fusion on stage with smoky lighting, clear view of pose and costume."
   },
-  "history": []
+  "history": [],
+  "remove_from_db": true,
+  "namesake": true
  },
  "dalkhai": {
   "checked_at": "2026-11-19T20:28:38Z",
@@ -61406,28 +61320,15 @@
   "history": []
  },
  "formation-dance": {
-  "checked_at": "2026-11-24T00:24:24Z",
+  "checked_at": "2026-11-30T03:56:01Z",
   "hero": "O3D6zvWHHs8",
-  "verdict": "pass",
-  "hard_fail": [],
+  "verdict": "fail",
+  "hard_fail": [
+   "another_dance"
+  ],
   "soft_fail": [],
   "checks": {
-   "exists": true,
-   "embeddable": true,
-   "duration_ok": true,
-   "hd": true,
-   "not_music_video": true,
-   "not_movie": true,
-   "not_live": true,
-   "named": true,
-   "dance_visible": true,
-   "not_talking_head": true,
-   "not_poster": true,
-   "not_vertical": true,
-   "camera_ok": true,
-   "safe": true,
-   "looks_like_dance": true,
-   "vision_quality": 7
+   "another_dance": "School drill with colored cloths at an athletic meet; A school drill or rhythmic gymnastics performance using colored fabric sheets."
   },
   "vision": {
    "dance_visible": true,
@@ -61443,7 +61344,9 @@
    "quality": 7,
    "reason": "Aerial view of a school formation dance performance with students holding colored fabric in a field."
   },
-  "history": []
+  "history": [],
+  "remove_from_db": true,
+  "namesake": true
  },
  "marinera-nortena": {
   "checked_at": "2026-11-24T00:24:30Z",
@@ -62218,30 +62121,15 @@
   "history": []
  },
  "chunaengjeon": {
-  "checked_at": "2026-11-25T20:59:16Z",
+  "checked_at": "2026-11-30T04:05:42Z",
   "hero": "mXhwZCgqY2E",
-  "verdict": "pass",
-  "hard_fail": [],
-  "soft_fail": [
-   "named"
+  "verdict": "fail",
+  "hard_fail": [
+   "another_dance"
   ],
+  "soft_fail": [],
   "checks": {
-   "exists": true,
-   "embeddable": true,
-   "duration_ok": true,
-   "hd": true,
-   "not_music_video": true,
-   "not_movie": true,
-   "not_live": true,
-   "named": false,
-   "dance_visible": true,
-   "not_talking_head": true,
-   "not_poster": true,
-   "not_vertical": true,
-   "camera_ok": true,
-   "safe": true,
-   "looks_like_dance": true,
-   "vision_quality": 9
+   "another_dance": "A solo Korean traditional dance performance on a stage.; Korean traditional court dance performance on stage without the mat."
   },
   "vision": {
    "dance_visible": true,
@@ -62257,7 +62145,9 @@
    "quality": 9,
    "reason": "High-quality professional recording of a traditional Korean Chunaengjeon dance performance on a stage."
   },
-  "history": []
+  "history": [],
+  "remove_from_db": true,
+  "namesake": true
  },
  "cocolo": {
   "checked_at": "2026-11-25T20:59:20Z",
@@ -63715,30 +63605,15 @@
   "history": []
  },
  "matki-dance": {
-  "checked_at": "2026-11-27T20:17:35Z",
+  "checked_at": "2026-11-30T03:58:25Z",
   "hero": "mViKKbRk9xk",
-  "verdict": "pass",
-  "hard_fail": [],
-  "soft_fail": [
-   "not_vertical"
+  "verdict": "fail",
+  "hard_fail": [
+   "another_dance"
   ],
+  "soft_fail": [],
   "checks": {
-   "exists": true,
-   "embeddable": true,
-   "duration_ok": true,
-   "hd": true,
-   "not_music_video": true,
-   "not_movie": true,
-   "not_live": true,
-   "named": true,
-   "dance_visible": true,
-   "not_talking_head": true,
-   "not_poster": true,
-   "not_vertical": false,
-   "camera_ok": true,
-   "safe": true,
-   "looks_like_dance": true,
-   "vision_quality": 5
+   "another_dance": "wedding sangeet dance choreography; a solo Bollywood-style dance routine for a wedding sangeet"
   },
   "vision": {
    "dance_visible": true,
@@ -63754,7 +63629,9 @@
    "quality": 5,
    "reason": "A woman demonstrating dance steps in a tutorial format with overlaid text."
   },
-  "history": []
+  "history": [],
+  "remove_from_db": true,
+  "namesake": true
  },
  "mek-mulung": {
   "checked_at": "2026-11-27T20:17:40Z",

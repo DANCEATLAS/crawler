@@ -73,5 +73,81 @@
    ]
   },
   "quotes": []
+ },
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:50:31Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:13",
+      "name": "Lift your foot",
+      "counts": "",
+      "feet": "Lift one foot slightly up from the ground, keeping weight on the other foot.",
+      "body": "Standing relaxed, lower body in view."
+     },
+     {
+      "t": "0:17",
+      "name": "Then kick your leg",
+      "counts": "",
+      "feet": "Kick the raised leg forward and upward, then bring it back down.",
+      "body": "Leg extends forward."
+     },
+     {
+      "t": "0:20",
+      "name": "Lift your other foot",
+      "counts": "",
+      "feet": "Shift weight and lift the opposite foot.",
+      "body": "Lower body movement reflecting weight transfer."
+     }
+    ],
+    "pattern": "Alternate lifting and kicking with each leg continuously while maintaining a smooth bouncing motion.",
+    "cannot_tell": "Upper body posture and arms are out of frame.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:14",
+      "name": "Lift your foot",
+      "counts": "",
+      "feet": "Lift the right foot off the ground, keeping the left foot planted.",
+      "body": "The body remains upright."
+     },
+     {
+      "t": "0:16",
+      "name": "Kick your leg",
+      "counts": "",
+      "feet": "Extend the right leg forward, then bring it back to the starting position.",
+      "body": "The body remains upright."
+     },
+     {
+      "t": "0:19",
+      "name": "Lift your other foot",
+      "counts": "",
+      "feet": "Lift the left foot off the ground, keeping the right foot planted.",
+      "body": "The body remains upright."
+     }
+    ],
+    "pattern": "The steps alternate between lifting and kicking the right leg, then lifting the left leg, repeating the sequence continuously.",
+    "cannot_tell": "The video does not provide specific counts or rhythm, and the upper body movement is minimal and not explicitly instructed.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
  }
 }

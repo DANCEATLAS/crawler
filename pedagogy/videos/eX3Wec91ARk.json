@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor patiently demonstrates vintage line dance steps while wearing period-appropriate military uniform. He breaks down movements step by step and encourages repetition to build confidence.",
   "language": "English",
@@ -144,5 +144,25 @@
   ],
   "distinctive_method": "Teaching in period military dress with synchronized partner demonstration from behind"
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:00:49Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A line dance with side taps, back taps, and scuff turns.",
+    "why": "The steps described (side taps, back taps, scuff turns) are characteristic of modern line dancing, not the promenade-style social dance known as The Stroll.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A vintage line dance with side taps, back taps, and scuff turns.",
+    "why": "The steps taught are line dance steps with taps and scuff turns, not the 1950s two-line promenade social dance called The Stroll.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

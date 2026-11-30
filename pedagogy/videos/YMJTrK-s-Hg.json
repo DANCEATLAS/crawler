@@ -1,0 +1,156 @@
+{
+ "youtube_id": "YMJTrK-s-Hg",
+ "slug": "cueca",
+ "dance": "Cueca",
+ "title": "Como Bailar la Cueca - Escuela Altamira Coyhaique",
+ "channel": "Escuela Altamira Coyhaique",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-11-30T03:38:15Z",
+ "url": "https://www.youtube.com/watch?v=YMJTrK-s-Hg",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor provides a structured overview of Cueca, breaking down basic steps and dance sections with clear voiceover narration. Demonstrations are performed by dancers in an outdoor courtyard against a colorful mural.",
+  "language": "Spanish",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:01",
+    "segment": "intro",
+    "note": "Introduction title card"
+   },
+   {
+    "t": "0:25",
+    "segment": "breakdown",
+    "note": "Basic steps explanation"
+   },
+   {
+    "t": "1:36",
+    "segment": "breakdown",
+    "note": "Sections of the cueca"
+   },
+   {
+    "t": "4:03",
+    "segment": "full_demo",
+    "note": "Complete cueca dance demonstration with music"
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [
+   "vuelta",
+   "floreo",
+   "escobilla'o",
+   "zapateo",
+   "paseo"
+  ],
+  "metaphors": [
+   "imita el movimiento de una escobilla",
+   "dibujamos un círculo imaginario"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "overhead",
+    "side"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Floreo",
+    "counts": "",
+    "description": "Side-to-side displacement with one foot back and one forward"
+   },
+   {
+    "name": "Escobillado",
+    "counts": "",
+    "description": "Brushing the floor with the feet moving back and forth"
+   },
+   {
+    "name": "Zapateo",
+    "counts": "",
+    "description": "Two strikes with one foot and two with the other"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear section titles and visual text labels",
+    "Demonstration by a couple showing spatial patterns"
+   ],
+   "what_hinders": [
+    "Lack of count breakdown or slow-tempo practice"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:32",
+    "text": "Uno de los primeros pasos que vamos a ver se llama floreo."
+   },
+   {
+    "t": "0:59",
+    "text": "Pasamos al siguiente paso el cual llamamos escobilla'o."
+   },
+   {
+    "t": "1:41",
+    "text": "Vamos con el paseo."
+   },
+   {
+    "t": "2:37",
+    "text": "Necesitamos saber que sigue la media luna."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 42,
+    "end_s": 56,
+    "topic": "movement",
+    "observation": "Dancers demonstrate floreo step moving side to side against a mural wall",
+    "viewpoint": "front, unknown if mirrored",
+    "cannot_infer": "exact weight transfer timing",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 146,
+    "end_s": 152,
+    "topic": "movement",
+    "observation": "Dancers walk together linking arms during paseo",
+    "viewpoint": "side, unknown if mirrored",
+    "cannot_infer": "initial positioning intent",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 218,
+    "end_s": 234,
+    "topic": "movement",
+    "observation": "Overhead view of dancers performing circular path in vuelta inicial",
+    "viewpoint": "overhead, unknown if mirrored",
+    "cannot_infer": "footwork detail from height",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 314,
+    "end_s": 325,
+    "topic": "movement",
+    "observation": "Dancers demonstrate escobillado step facing each other",
+    "viewpoint": "front, unknown if mirrored",
+    "cannot_infer": "exact foot contact with ground",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Use of animated text and hand-drawn title cards alternating with outdoor live-action demonstrations by two dancers."
+ },
+ "attempts": 1
+}

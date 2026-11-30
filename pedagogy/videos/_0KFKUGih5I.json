@@ -64,5 +64,50 @@
   ],
   "distinctive_method": ""
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:39:17Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a couple dancing tango continuously without verbal instruction or demonstration of individual steps.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The video shows a continuous, improvised dance performance with no breakdown of steps.",
+    "cannot_tell": "The video is a continuous performance, not a tutorial, so no steps are taught or counted.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ },
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:20:15Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A private lesson teaching Argentine tango with queer role-exchange concepts.",
+    "why": "The title explicitly mentions 'Tango queer' and the description confirms the teacher is instructing on tango techniques, which aligns with the defined practice.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

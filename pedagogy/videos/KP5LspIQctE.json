@@ -104,5 +104,72 @@
   ],
   "distinctive_method": "Using a tablet to review video playback of the dancers' rehearsal on the spot."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:41:48Z",
+  "window": {
+   "start_s": 14,
+   "end_s": 494,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows performances and practice footage of dancers rather than step-by-step instruction or breakdown.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "0:33",
+      "name": "pas de bourree",
+      "counts": "1-2-3-4",
+      "feet": "step back, step side, step front",
+      "body": "arms move from low to high"
+     },
+     {
+      "t": "1:14",
+      "name": "glissade",
+      "counts": "1-2",
+      "feet": "slide one foot out, transfer weight, close the other foot",
+      "body": "arms move side to side"
+     },
+     {
+      "t": "1:18",
+      "name": "assemble",
+      "counts": "3-4",
+      "feet": "brush one foot out, jump and land with both feet together",
+      "body": "arms move from side to high"
+     }
+    ],
+    "pattern": "The steps are performed in a sequence of glissade, assemble, and pas de bourree, repeating across the floor.",
+    "cannot_tell": "The video does not show the full sequence of the dance, only isolated steps.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ },
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:19:24Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A ballet class teaching a Grand Pas de Quatre variation on pointe.",
+    "why": "The video teaches a classical ballet variation for four dancers, which aligns with the definition of a pas de quatre.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

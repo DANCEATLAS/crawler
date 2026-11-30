@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The teacher learns the dance alongside the viewer by watching and mimicking a video. She uses a casual, conversational tone and frequently laughs at her own mistakes.",
   "language": "English",
@@ -150,5 +150,25 @@
   ],
   "distinctive_method": "The teacher learns the dance in real-time, making mistakes and laughing along with the viewer."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:06:58Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "Learning TikTok dances with a humorous title",
+    "why": "The video title uses 'electric boogaloo' as a pop-culture subtitle for learning TikTok dances, not the funk street dance.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A casual attempt to learn viral TikTok choreography.",
+    "why": "The video features modern social media choreography, not the 1970s funk street dance style known as electric boogaloo.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

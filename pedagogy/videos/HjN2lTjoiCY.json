@@ -88,5 +88,116 @@
   ],
   "distinctive_method": "Using text subtitles on screen for instructions while dancers perform the steps with live music."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:46:31Z",
+  "window": {
+   "start_s": 5,
+   "end_s": 485,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "8 / 3 / 8",
+    "steps": [
+     {
+      "t": "0:25",
+      "name": "Circle clockwise",
+      "counts": "8",
+      "feet": "stepping around in a circle",
+      "body": "holding hands in a circle of 6 people"
+     },
+     {
+      "t": "0:30",
+      "name": "Circle back",
+      "counts": "8",
+      "feet": "stepping around in reverse direction",
+      "body": "holding hands in a circle of 6 people"
+     },
+     {
+      "t": "0:43",
+      "name": "Poussette (jump and kick)",
+      "counts": "3",
+      "feet": "jump and kick, jump and kick",
+      "body": "hands on hips, turning partner around"
+     },
+     {
+      "t": "0:56",
+      "name": "Figure of eight",
+      "counts": "8",
+      "feet": "weaving figure of eight",
+      "body": "holding partner's hand and moving around"
+     },
+     {
+      "t": "1:04",
+      "name": "Stamp and retreat",
+      "counts": "3",
+      "feet": "stamp, retreat and clap",
+      "body": "holding hands in threes, advancing and retreating"
+     }
+    ],
+    "pattern": "Two sets of three form a circle of six, circle clockwise and back, split into threes for poussette and figure of eight, then advance, stamp, retreat, clap, and progress to the next set of three.",
+    "cannot_tell": "none",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "8 / 8",
+    "steps": [
+     {
+      "t": "0:25",
+      "name": "Circle",
+      "counts": "8",
+      "feet": "skip-change steps, moving clockwise in a circle",
+      "body": "holding hands in a circle of six"
+     },
+     {
+      "t": "0:30",
+      "name": "Circle back",
+      "counts": "8",
+      "feet": "skip-change steps, moving counter-clockwise",
+      "body": "holding hands in a circle of six"
+     },
+     {
+      "t": "0:43",
+      "name": "Jump and kick",
+      "counts": "",
+      "feet": "jump and kick, alternating feet",
+      "body": "hands on hips, facing partner"
+     },
+     {
+      "t": "0:46",
+      "name": "Turn",
+      "counts": "",
+      "feet": "skip-change steps",
+      "body": "turning partner around"
+     },
+     {
+      "t": "0:54",
+      "name": "Figure of eight",
+      "counts": "",
+      "feet": "skip-change steps",
+      "body": "weaving in a figure of eight pattern"
+     },
+     {
+      "t": "1:04",
+      "name": "Advance and retire",
+      "counts": "",
+      "feet": "advance towards the other set, stamp, then retreat",
+      "body": "holding hands in threes, then clapping"
+     }
+    ],
+    "pattern": "The dance is a progressive dance where the groups of three move around the room, repeating the sequence of circle, jump and kick, figure of eight, and advance and retire.",
+    "cannot_tell": "The exact rhythm or tempo of the music is not specified, and the specific footwork for the 'jump and kick' is not fully detailed.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.57
+ }
 }

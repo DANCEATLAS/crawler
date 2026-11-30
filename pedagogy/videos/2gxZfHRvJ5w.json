@@ -107,5 +107,37 @@
   ],
   "distinctive_method": "Co-teaching with two instructors demonstrating different routines simultaneously."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:42:49Z",
+  "window": {
+   "start_s": 31,
+   "end_s": 511,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4 / 5-6-7-8",
+    "steps": [],
+    "pattern": "Two hand tutting routines involving square/box shapes and finger transitions.",
+    "cannot_tell": "Feet were not in frame throughout the entire video.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [],
+    "pattern": "The steps are performed in a sequence of 8 counts, starting with the box and transitioning into the rectangle.",
+    "cannot_tell": "The video focuses on hand movements, so feet are not visible. The speed of the dance is moderate.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

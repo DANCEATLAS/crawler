@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The teacher breaks down choreography step by step while facing the camera or turning away for demonstration. She uses verbal counting and explains musicality concepts like off-beat rhythms.",
   "language": "English",
@@ -128,5 +128,25 @@
   ],
   "distinctive_method": "Structuring the dance practice around musical phrasing (AABA) and explicitly teaching off-beat clapping/slapping."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:02:54Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A Charleston choreography set to the song Black Bottom.",
+    "why": "The video title and description explicitly state it is a Charleston dance choreography, not the Black Bottom dance itself.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A Charleston choreography set to a song titled Black Bottom.",
+    "why": "The teacher explicitly identifies the choreography as Charleston, using the song title only as musical accompaniment rather than teaching the Black Bottom dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

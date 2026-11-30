@@ -101,5 +101,50 @@
   ],
   "distinctive_method": "Traditional community-based learning through collective dancing and singing rather than verbal instruction."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:45:24Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a group dancing outdoors with drumming, singing, and movement, but no step-by-step breakdown or verbal dance instruction is given.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The video shows a group of people performing the Bwola dance in a circle, with no breakdown of steps.",
+    "cannot_tell": "The video is a performance of the dance rather than a tutorial, so no steps are broken down or counted.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ },
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:24:10Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Community members practicing the traditional Acholi royal Bwola dance outdoors.",
+    "why": "The video features the specific Acholi royal dance, including traditional drumming, singing, and communal practice of the Bwola basic steps.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

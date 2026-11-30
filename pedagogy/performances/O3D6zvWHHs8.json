@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "open-air sports ground or school field during daytime with an audience watching from the side",
   "dancers": "large group of children in school uniforms, mixed boys and girls",
@@ -48,5 +48,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:55:56Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "School drill with colored cloths at an athletic meet",
+    "why": "The video shows school children performing a mass drill with colored fabrics on a sports field, not competitive ballroom formation dancing.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A school drill or rhythmic gymnastics performance using colored fabric sheets.",
+    "why": "The video shows a school athletic meet drill with fabric props, lacking the ballroom technique, couple partnering, and specific dance styles of formation ballroom.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

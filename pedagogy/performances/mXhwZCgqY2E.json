@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "A formal concert hall with an audience, on a stage with a wooden floor and tiered seating in the background.",
   "dancers": "One female soloist, accompanied by a group of five seated musicians.",
@@ -49,5 +49,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:05:38Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A solo Korean traditional dance performance on a stage.",
+    "why": "Chunaengjeon must be performed entirely on a small floral mat (hwamunseok); this performance takes place on a large stage floor.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Korean traditional court dance performance on stage without the mat.",
+    "why": "Although titled Chunaengjeon, the dancer performs freely on a wooden stage instead of the mandatory small floral mat (hwamunseok).",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

@@ -95,12 +95,6 @@
     "counts": "and-1-and-3-and-5-and-7",
     "description": "start with left, open right foot, then left, then right, knees open and close; upper body stays still",
     "t": "4:37"
-   },
-   {
-    "name": "heel-toe",
-    "counts": "and-1-and-3-and-5-and-7",
-    "description": "stay on right foot, move left heel then toe, then heel then toe; upper body stays still",
-    "t": "5:57"
    }
   ],
   "absorbability": {
@@ -139,7 +133,7 @@
   ]
  },
  "steps_study": {
-  "version": 1,
+  "version": 2,
   "asked_at": "2026-11-30T03:04:12Z",
   "window": {
    "start_s": 28,
@@ -218,7 +212,21 @@
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "likeness": 0.86,
-  "status": "ok"
+  "likeness": 1.0,
+  "status": "ok",
+  "agree": "same_moments"
+ },
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:18:46Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Salsa pachanga footwork basics including weight shifts and knee action.",
+    "why": "The video teaches the specific gliding, knee-bending footwork that evolved from the original Cuban pachanga into modern salsa shines.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
  }
 }

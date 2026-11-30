@@ -58,5 +58,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:24:34Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Chinelos dancers in a parade performing the traditional rhythmic brincon step.",
+    "why": "The description matches the traditional Chinelos costume, masks, brass band music, and the characteristic rhythmic hopping/bouncing movement known as the brincon.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

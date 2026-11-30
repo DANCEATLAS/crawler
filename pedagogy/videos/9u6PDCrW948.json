@@ -81,5 +81,50 @@
     "text": "It's showing off introducing our characters or introducing our dancers."
    }
   ]
+ },
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:41:20Z",
+  "window": {
+   "start_s": 324,
+   "end_s": 804,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "This is an informational and explanatory video about the sections of a grand pas de deux in ballet, not a step-by-step dance tutorial.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The video is a lecture explaining the structure of a grand pas de deux, which consists of an entrance, an adagio, a male variation, a female variation, and a coda.",
+    "cannot_tell": "The video is a discussion and does not break down specific dance steps for the viewer to learn.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ },
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:19:12Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "An educational breakdown of the classical ballet pas de deux structure.",
+    "why": "The video explicitly discusses the classical ballet pas de deux, its definition, and the distinction between standard and grand pas de deux.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
  }
 }

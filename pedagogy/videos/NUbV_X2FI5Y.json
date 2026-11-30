@@ -138,5 +138,67 @@
   ],
   "distinctive_method": "Encouraging students to add their own individual 'swag' and style to a very simple foundational bounce."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:50:45Z",
+  "window": {
+   "start_s": 12,
+   "end_s": 492,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "5-6-7-8 and 1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "0:34",
+      "name": "Shoulder bounce",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Feet apart in place, knees bouncing with the body",
+      "body": "Shoulders lifting up and down alternately in a bouncing motion"
+     },
+     {
+      "t": "1:03",
+      "name": "Arms cross and open",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Feet apart in place, continuous bounce",
+      "body": "Arms with fists in front, crossing and opening in rhythm with the shoulder bounce"
+     }
+    ],
+    "pattern": "Shoulder bounces combined with arm crosses, repeated to counts of 8 facing front or back.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "5-6-7-8 / 1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "0:33",
+      "name": "Shoulder bounce",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Feet are planted shoulder-width apart, knees slightly bent, weight is centered",
+      "body": "Shoulders are lifted and dropped in a rhythmic bounce"
+     },
+     {
+      "t": "1:03",
+      "name": "Arm cross and open",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Feet are planted shoulder-width apart, knees slightly bent, weight is centered",
+      "body": "Arms are held up with fists, crossing and opening in time with the shoulder bounce"
+     }
+    ],
+    "pattern": "The steps are performed simultaneously and repeat in an 8-count cycle.",
+    "cannot_tell": "The video is in English, and the speed is clear.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 1.0
+ }
 }

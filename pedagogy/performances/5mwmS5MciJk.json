@@ -49,5 +49,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:05:51Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A young female dancer performing the classical Balinese Tari Condong.",
+    "why": "The description matches the traditional costume, movements, and musical accompaniment characteristic of the Condong dance, which serves as the prelude to Legong.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

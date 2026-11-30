@@ -137,5 +137,94 @@
   ],
   "distinctive_method": "Categorizing the interaction mechanics strictly into three operations: rolling, replacing, and sliding."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:47:29Z",
+  "window": {
+   "start_s": 3,
+   "end_s": 483,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "1:03",
+      "name": "Rolling the point",
+      "counts": "",
+      "feet": "stepping across to turn around",
+      "body": "turning back-to-back, rolling the point of contact across bodies"
+     },
+     {
+      "t": "1:21",
+      "name": "Replacing the point",
+      "counts": "",
+      "feet": "stepping around",
+      "body": "taking another body part and putting it in the same amount of pressure"
+     },
+     {
+      "t": "1:59",
+      "name": "Sliding",
+      "counts": "",
+      "feet": "stepping sideways",
+      "body": "sliding along partner's body"
+     }
+    ],
+    "pattern": "establishing contact, then choosing whether to roll, replace, or slide.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "1:04",
+      "name": "rolling the point",
+      "counts": "",
+      "feet": "the dancers step around each other while keeping their backs in contact",
+      "body": "the dancers maintain a point of contact between their backs while moving around each other"
+     },
+     {
+      "t": "1:21",
+      "name": "replacing the point",
+      "counts": "",
+      "feet": "the dancers step to change their relative positions",
+      "body": "the dancers switch the point of contact from one arm to another while maintaining pressure"
+     },
+     {
+      "t": "2:02",
+      "name": "sliding",
+      "counts": "",
+      "feet": "the dancers step to move around each other",
+      "body": "the dancers maintain a point of contact while sliding their hands along each other's arms"
+     }
+    ],
+    "pattern": "The dancers maintain a point of contact and use rolling, replacing, and sliding to move around each other.",
+    "cannot_tell": "The video does not show the feet clearly at all times, and there is no specific rhythm or count used.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ },
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:24:46Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Technical instruction on fundamental contact improvisation mechanics and partner movement.",
+    "why": "The video teaches core CI concepts like the point of contact, rolling, and weight sharing, which are foundational to the practice.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

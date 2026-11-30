@@ -52,5 +52,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:20:49Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A solo dancer performing the Serpentine dance using long fabric extensions.",
+    "why": "The description matches Loïe Fuller's style, using wands to manipulate vast silk volumes in fluid, circular motions, characteristic of the 1895 Serpentine dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

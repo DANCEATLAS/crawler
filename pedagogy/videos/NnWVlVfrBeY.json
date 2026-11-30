@@ -209,5 +209,24 @@
    }
   ],
   "distinctive_method": "The teacher uses a 'waiting list' for her upcoming dance technique course as a way to engage her audience."
+ },
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:56:53Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A general fitness and conditioning workout routine.",
+    "why": "The steps taught, such as jumping jacks and sumo squats, are generic fitness exercises rather than jazz dance technique or choreography.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "this_dance",
+    "shows": "A jazz technique class teaching turns, kicks, and leaps.",
+    "why": "The video provides instruction on jazz technique, focusing on body alignment, pliés, and strengthening exercises essential for jazz dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "unsure"
  }
 }

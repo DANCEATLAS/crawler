@@ -54,5 +54,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:57:47Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group line dance lesson and demonstration to music.",
+    "why": "The video title and description show a group dancing in a line without physical contact, following a choreographed sequence.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

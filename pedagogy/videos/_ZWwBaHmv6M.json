@@ -70,9 +70,58 @@
   "safety": [],
   "steps_taught": [
    {
-    "name": "Poco-poco basic step",
-    "counts": "1-8",
-    "description": "Stepping and hopping movements with arm waves."
+    "name": "step 3",
+    "counts": "1-2-3-4",
+    "description": "step right foot out and in four times; right arm punches out and in, alternating with left, bend body down on 4",
+    "t": "1:28"
+   },
+   {
+    "name": "step 5",
+    "counts": "1-2-3-4",
+    "description": "put weight on right leg, lift left leg and turn; bend forward, wave body up, raise arms",
+    "t": "2:19"
+   },
+   {
+    "name": "step 6",
+    "counts": "1-2-3&4",
+    "description": "lift left leg, step in with left foot; drop arms, wave body up",
+    "t": "2:50"
+   },
+   {
+    "name": "step 7",
+    "counts": "1-2",
+    "description": "lift left leg twice; punch down twice, wave body up",
+    "t": "3:37"
+   },
+   {
+    "name": "step 8",
+    "counts": "1-2-3&4&",
+    "description": "step out left, weight shifts; point right index finger out, then left, finger rolls",
+    "t": "4:02"
+   },
+   {
+    "name": "step 9",
+    "counts": "1-2-3-4",
+    "description": "step right foot back and front; arms move back and forth, right leg kicks out",
+    "t": "5:09"
+   },
+   {
+    "name": "step 10",
+    "counts": "1-2-3-4",
+    "description": "step right then left, kick forward; arms bent at chest level, punch forward",
+    "t": "5:25"
+   },
+   {
+    "name": "step 11",
+    "counts": "1-2-3-4",
+    "description": "lift left leg, step back right; arms raised, wave body",
+    "t": "6:18"
+   },
+   {
+    "name": "step 12",
+    "counts": "1-2-3-4",
+    "description": "step right back, left back; punch forward right, then left, wave arms",
+    "t": "6:46"
    }
   ],
   "absorbability": {
@@ -108,7 +157,217 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Dual instructors where one breaks down steps verbally while demonstrating and the other mirrors the movement."
+  "distinctive_method": "Dual instructors where one breaks down steps verbally while demonstrating and the other mirrors the movement.",
+  "steps_first_study": [
+   {
+    "name": "Poco-poco basic step",
+    "counts": "1-8",
+    "description": "Stepping and hopping movements with arm waves."
+   }
+  ]
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:44:04Z",
+  "window": {
+   "start_s": 17,
+   "end_s": 497,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "0:42",
+      "name": "step 1",
+      "counts": "1-2&3-4-5-6-7-8",
+      "feet": "lift left leg, double step jump, weight changes",
+      "body": "arms wide, then twist with fists, cross arms overhead, punch down, wave body"
+     },
+     {
+      "t": "1:13",
+      "name": "step 2",
+      "counts": "1-2",
+      "feet": "step side right, weight shift",
+      "body": "arms bent, punch right then left, chest and stomach wave"
+     },
+     {
+      "t": "1:28",
+      "name": "step 3",
+      "counts": "1-2-3-4",
+      "feet": "step right foot out and in four times",
+      "body": "right arm punches out and in, alternating with left, bend body down on 4"
+     },
+     {
+      "t": "1:49",
+      "name": "step 4",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "repeat step 1",
+      "body": "repeat step 1 arm and body movements"
+     },
+     {
+      "t": "2:19",
+      "name": "step 5",
+      "counts": "1-2-3-4",
+      "feet": "put weight on right leg, lift left leg and turn",
+      "body": "bend forward, wave body up, raise arms"
+     },
+     {
+      "t": "2:50",
+      "name": "step 6",
+      "counts": "1-2-3&4",
+      "feet": "lift left leg, step in with left foot",
+      "body": "drop arms, wave body up"
+     },
+     {
+      "t": "3:37",
+      "name": "step 7",
+      "counts": "1-2",
+      "feet": "lift left leg twice",
+      "body": "punch down twice, wave body up"
+     },
+     {
+      "t": "4:02",
+      "name": "step 8",
+      "counts": "1-2-3&4&",
+      "feet": "step out left, weight shifts",
+      "body": "point right index finger out, then left, finger rolls"
+     },
+     {
+      "t": "5:09",
+      "name": "step 9",
+      "counts": "1-2-3-4",
+      "feet": "step right foot back and front",
+      "body": "arms move back and forth, right leg kicks out"
+     },
+     {
+      "t": "5:25",
+      "name": "step 10",
+      "counts": "1-2-3-4",
+      "feet": "step right then left, kick forward",
+      "body": "arms bent at chest level, punch forward"
+     },
+     {
+      "t": "6:18",
+      "name": "step 11",
+      "counts": "1-2-3-4",
+      "feet": "lift left leg, step back right",
+      "body": "arms raised, wave body"
+     },
+     {
+      "t": "6:46",
+      "name": "step 12",
+      "counts": "1-2-3-4",
+      "feet": "step right back, left back",
+      "body": "punch forward right, then left, wave arms"
+     }
+    ],
+    "pattern": "The dance consists of distinct sequences (poco-poco and malenggang steps) taught progressively and repeated with minor variations.",
+    "cannot_tell": "none",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4 / 5-6-7-8 / 1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "0:42",
+      "name": "Poco-poco basic",
+      "counts": "1-2-3-4",
+      "feet": "Left foot lifts, then double step with a jump",
+      "body": "Arms out to sides, then in front of chest"
+     },
+     {
+      "t": "1:12",
+      "name": "Chest and stomach movement",
+      "counts": "1-2",
+      "feet": "Right foot steps out",
+      "body": "Chest and stomach move forward and back"
+     },
+     {
+      "t": "1:28",
+      "name": "Arm and body movement",
+      "counts": "1-2-3-4",
+      "feet": "Right foot steps out, then left foot steps out",
+      "body": "Arms move in a circular motion, then one arm up, then both arms down"
+     },
+     {
+      "t": "2:17",
+      "name": "Turn and wave",
+      "counts": "1-2-3-4",
+      "feet": "Right foot turns, then left foot turns",
+      "body": "Body waves from bottom to top, then arms up"
+     },
+     {
+      "t": "2:49",
+      "name": "Step and wave",
+      "counts": "1-2-3-4",
+      "feet": "Left foot lifts, then right foot steps",
+      "body": "Arms drop, then wave"
+     },
+     {
+      "t": "3:35",
+      "name": "Chest hit and wave",
+      "counts": "1-2",
+      "feet": "Left foot lifts, then right foot lifts",
+      "body": "Chest hit, then wave"
+     },
+     {
+      "t": "4:02",
+      "name": "Shoulder and arm movement",
+      "counts": "1-2-3-4",
+      "feet": "Right foot steps out, then left foot steps out",
+      "body": "Shoulders move in and out, arms point to the side"
+     },
+     {
+      "t": "5:09",
+      "name": "Malenggang",
+      "counts": "1-2-3-4",
+      "feet": "Right foot steps, then left foot steps",
+      "body": "Arms move in a swinging motion"
+     },
+     {
+      "t": "5:15",
+      "name": "Back and front step",
+      "counts": "1-2-3-4",
+      "feet": "Right foot steps back, then left foot steps forward",
+      "body": "Arms move in a swinging motion"
+     },
+     {
+      "t": "6:18",
+      "name": "Turn and step",
+      "counts": "1-2-3-4",
+      "feet": "Right foot steps back, then left foot steps forward",
+      "body": "Arms rotate, then body turns"
+     },
+     {
+      "t": "6:46",
+      "name": "Palm and wave",
+      "counts": "1-2-3-4",
+      "feet": "Right foot steps, then left foot steps",
+      "body": "Palms push forward, then wave"
+     },
+     {
+      "t": "7:35",
+      "name": "Kick and step",
+      "counts": "1-2-3-4",
+      "feet": "Right foot kicks, then left foot kicks",
+      "body": "Arms follow body movement"
+     }
+    ],
+    "pattern": "The dance consists of a series of steps that are repeated in a specific sequence, with some variations.",
+    "cannot_tell": "The video is in Indonesian, which I cannot understand, but the steps are clearly demonstrated.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 0.75,
+  "agree": "same_moments"
+ }
 }

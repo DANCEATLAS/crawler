@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "Various indoor and outdoor locations including a courtyard, community hall, and room with a green screen backdrop, with spectators watching",
   "dancers": "Mixed group of adult men and women dancing in couples, plus occasional solo dancers and children",
@@ -48,5 +48,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:03:07Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A South African 1975 jive dance by The Movers.",
+    "why": "The video title and music describe a South African jive style by The Movers, not the American disco hip-bump couple dance.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "South African Jive dance style with close partner embraces and holds.",
+    "why": "The video shows a South African Jive style with close embraces, whereas the Bump is defined by hip-bumping without physical contact.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

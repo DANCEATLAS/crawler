@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "on a stage indoors with dark background and floor lighting",
   "dancers": "one female solo dancer",
@@ -54,5 +54,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:54:59Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a solo Tribal Fusion belly dance performance",
+    "why": "ATS is a group-improvised dance form with specific cues, whereas this video shows a solo performance of Tribal Fusion, a different style.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "solo tribal fusion belly dance performance",
+    "why": "The video shows a solo tribal fusion performance, which is a different style from the group-improvised American Tribal Style.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

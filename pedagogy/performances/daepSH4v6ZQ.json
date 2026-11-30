@@ -44,5 +44,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:20:44Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Couples performing a synchronized sequence dance in a ballroom setting.",
+    "why": "The video depicts couples performing a repeating, synchronized step pattern in a ballroom, consistent with the definition and context of British sequence dancing.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

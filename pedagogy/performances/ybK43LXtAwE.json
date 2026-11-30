@@ -59,5 +59,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:23:57Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Baksa Kembang dance performed by five women with floral offerings.",
+    "why": "The performance features the correct traditional attire, headpieces, floral offerings, and graceful movements characteristic of the Banjar welcoming dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

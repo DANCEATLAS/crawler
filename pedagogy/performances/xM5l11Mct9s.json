@@ -48,5 +48,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:02:50Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A solo female dancer performing traditional Mongolian upper-body gestures.",
+    "why": "The fluid arm and hand movements, combined with the traditional robe and the focus on upper-body expression, align with the characteristics of Biyelgee.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

@@ -64,5 +64,24 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:55:34Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A choreographed stage performance with varied formations and rapid, stylized movements.",
+    "why": "The video shows a choreographed stage routine with individual turns and partner work, lacking the specific, slow, communal circle-stepping characteristic of traditional Ciranda.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "this_dance",
+    "shows": "A troupe performing Ciranda in costume with music and circle movements.",
+    "why": "The video features dancers forming circles holding hands and moving in a circular path to Brazilian percussion and accordion music, consistent with Ciranda.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "unsure"
+ }
 }

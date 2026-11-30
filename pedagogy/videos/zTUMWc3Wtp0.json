@@ -181,5 +181,94 @@
   ],
   "distinctive_method": "The teacher uses a character persona (Batman) to teach the dance, which adds a unique and entertaining element to the tutorial."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:47:15Z",
+  "window": {
+   "start_s": 9,
+   "end_s": 489,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:49",
+      "name": "bat eyes",
+      "counts": "",
+      "feet": "feet remain in place",
+      "body": "two fingers of each hand are held up in front of the eyes and wiggle"
+     },
+     {
+      "t": "1:15",
+      "name": "arm sweep",
+      "counts": "",
+      "feet": "feet remain in place",
+      "body": "arms are held up straight and cross over each other in front of the chest repeatedly"
+     },
+     {
+      "t": "2:11",
+      "name": "cape wave",
+      "counts": "",
+      "feet": "feet remain in place",
+      "body": "arms hold the cape edges and swing them outwards"
+     },
+     {
+      "t": "2:41",
+      "name": "leg kick",
+      "counts": "",
+      "feet": "legs kick out to the side alternately",
+      "body": "arms hang down"
+     }
+    ],
+    "pattern": "The steps are demonstrated individually and combined into a short sequence.",
+    "cannot_tell": "The counting and rhythm of the steps are not spoken or indicated.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "2:43",
+      "name": "Leg lift",
+      "counts": "",
+      "feet": "Lift one leg at a time, bending at the knee",
+      "body": "Arms are held at the sides, moving slightly with the rhythm."
+     },
+     {
+      "t": "3:05",
+      "name": "Cape movement",
+      "counts": "",
+      "feet": "Lift one leg at a time, bending at the knee",
+      "body": "Hold the edges of the cape with both hands and swing it rhythmically while performing the leg lifts."
+     }
+    ],
+    "pattern": "The dance consists of alternating between the hand gesture, the arm movement, and the leg lift, often incorporating the cape.",
+    "cannot_tell": "The exact rhythm or counts, as the teacher does not count aloud or use music during the breakdown.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ },
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:24:01Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A tutorial teaching the Batusi dance moves.",
+    "why": "The video teaches the iconic hand-over-eyes movement associated with the Batman Batusi, despite some variations in the leg and arm descriptions.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

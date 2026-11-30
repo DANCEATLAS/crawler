@@ -57,5 +57,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:16:52Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A solo Balinese Kebyar duduk performance by a male dancer.",
+    "why": "The description matches the specific posture, fanwork, intense facial expressions, and gamelan accompaniment characteristic of the Kebyar duduk dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

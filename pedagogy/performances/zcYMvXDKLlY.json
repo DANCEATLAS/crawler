@@ -52,5 +52,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:00:22Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Emma O'Sullivan performing traditional Irish Sean-nós dance on a street.",
+    "why": "The description of loose arms, percussive footwork, and the dancer's identity confirms this is authentic Sean-nós dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

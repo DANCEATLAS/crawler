@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The teacher guides students through the Chari dance step-by-step, breaking down the choreography into manageable parts. She demonstrates each movement clearly while counting aloud and explaining arm and foot placements.",
   "language": "Nepali",
@@ -125,5 +125,25 @@
   ],
   "distinctive_method": "Breaking down a song into three distinct parts and teaching multiple variations per step."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:55:17Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A modern choreographed dance routine to a Nepali song.",
+    "why": "The video teaches a choreographed routine with jumping and hip movements, lacking the traditional Rajasthani balancing of flaming pots on the head.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A dance tutorial with jumping motions and hip movements to a song.",
+    "why": "The video teaches a pop choreography with jumping and arm styling rather than the traditional Rajasthani pot-balancing Chari folk dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

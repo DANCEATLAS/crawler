@@ -45,5 +45,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:10:13Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A ballet tutorial teaching pirouettes and fouetté turns.",
+    "why": "The video is a tutorial explicitly teaching the fouetté turn, which is the specific ballet movement described in the library entry.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

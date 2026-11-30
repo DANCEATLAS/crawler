@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "Yohanna Almagro breaks down advanced twerk combos step by step with a friendly, structured approach. She emphasizes smooth transitions and foot placement between movements.",
   "language": "es",
@@ -142,5 +142,25 @@
   ],
   "distinctive_method": "Progressive layering of three different foot displacement variations onto the same core wine and galop sequence."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:56:01Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A twerk tutorial teaching hip movements and footwork.",
+    "why": "The video teaches a modern twerk move named 'galop' which is unrelated to the 19th-century ballroom dance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "advanced twerk dance tutorial with a move named galop",
+    "why": "The video is a twerk tutorial teaching modern dance combos, not the 19th-century ballroom galop dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

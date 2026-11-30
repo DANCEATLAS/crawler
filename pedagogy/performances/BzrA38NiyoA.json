@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "Television studio, morning news program, 'Dance Party Friday' segment.",
   "dancers": "Four people: two men and two women, dancing in a group.",
@@ -53,5 +53,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:56:44Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A group line dance performed without partners to disco-style music.",
+    "why": "The Hustle is a partner dance; this video shows a non-partnered line dance routine, which is a common misinterpretation of the name.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A line dance or party routine to the disco song.",
+    "why": "The video shows four people dancing in a single line without partners doing solo line dance moves, not the partner Hustle.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

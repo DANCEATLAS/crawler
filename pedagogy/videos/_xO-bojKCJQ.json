@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "Lynn introduces the dance history and structure clearly before breaking down footwork step-by-step. She demonstrates alongside two assistants, separating leader and follower parts.",
   "language": "English",
@@ -146,5 +146,25 @@
   ],
   "distinctive_method": "Breaking down the partner dance by teaching leader footwork and follower footwork separately before putting them together."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:02:41Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A line or partner country-western dance tutorial with counts.",
+    "why": "The video teaches a choreographed 32-count partner dance with modern country-western steps, not the traditional Irish folk barn dance.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A choreographed 32-count partner line dance.",
+    "why": "The video teaches a specific 32-count partner line dance routine, not the traditional folk social dance guided by a caller described in the library.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

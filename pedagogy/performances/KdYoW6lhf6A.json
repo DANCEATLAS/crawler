@@ -48,5 +48,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:05:56Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "historical couples dancing a Renaissance or Baroque courante in costume",
+    "why": "The video features couples in historical dress dancing in a circle to lute and recorder music, matching the description of the courante.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

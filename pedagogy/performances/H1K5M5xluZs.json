@@ -56,5 +56,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:55:12Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "The Big Apple dance performed by a group in a circle.",
+    "why": "The video features the iconic 1930s circle dance, including the 'shiner' solo breaks, synchronized group kicks, and crouches characteristic of the Big Apple.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

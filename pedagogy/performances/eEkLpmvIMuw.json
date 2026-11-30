@@ -55,5 +55,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:57:51Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Teens dancing the Madison line dance in a school gymnasium.",
+    "why": "The video shows teens in 1950s attire performing the Madison line dance with characteristic steps like the double-cross.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

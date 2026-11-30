@@ -70,5 +70,37 @@
   ],
   "distinctive_method": "Group circle dance led directly by teachers holding hands with children in a classroom setting."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:48:37Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a group of children and teachers performing a circle dance (Pop Goes the Weasel) from start to finish without any verbal breakdown or teaching of steps.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The children hold hands in a circle and walk to the left, then crouch down on the word 'pop'.",
+    "cannot_tell": "The teacher does not break down the steps or count aloud; the video shows a group of children following along with the song.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

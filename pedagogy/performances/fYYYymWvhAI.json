@@ -57,5 +57,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:56:24Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Group performing Gumboot dance with stomps, slaps, and rubber boots.",
+    "why": "The dancers wear black rubber boots and perform the characteristic rhythmic stomping, slapping, and saluting gestures of the South African Gumboot dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

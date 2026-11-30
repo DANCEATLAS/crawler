@@ -126,5 +126,81 @@
   ],
   "distinctive_method": "Breaking down the hammerlock by engaging only halfway to let the follower complete the turn."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:48:58Z",
+  "window": {
+   "start_s": 45,
+   "end_s": 525,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-5-6-7",
+    "steps": [
+     {
+      "t": "1:22",
+      "name": "Crossover turn and hand pass",
+      "counts": "1-2-3-5-6-7",
+      "feet": "Follower steps across body on 1, turns on 2-3, steps out on 5-6-7",
+      "body": "Leader passes hand across on 2, catches on 5"
+     },
+     {
+      "t": "1:37",
+      "name": "Apache step 1",
+      "counts": "1-2-3-5-6-7",
+      "feet": "Follower turns on outside turn into hammerlock",
+      "body": "Leader initiates hammerlock halfway"
+     },
+     {
+      "t": "2:23",
+      "name": "Apache solo follower step",
+      "counts": "1-2-3-5-6-7",
+      "feet": "Follower performs outside traveling turns",
+      "body": "Arms styling tracing up from hip and out"
+     },
+     {
+      "t": "3:29",
+      "name": "Combo",
+      "counts": "1-2-3-5-6-7",
+      "feet": "Open break, apache with leader spin, inside turn, cross-body lead, crossover turn, walk-through, open break",
+      "body": "Partnerwork combo linking previously taught elements"
+     }
+    ],
+    "pattern": "The basic pattern combines an open break, crossover turns with hand passes, the apache move with partial hammerlock, and partnerwork combinations, repeating over 8-count phrases.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3 / 5-6-7",
+    "steps": [
+     {
+      "t": "1:22",
+      "name": "crossover turn",
+      "counts": "1-2-3 / 5-6-7",
+      "feet": "1: cross left over right, 2: step right in place, 3: step left in place, 5: cross right over left, 6: step left in place, 7: step right in place",
+      "body": "the leader guides the follower to cross in front of them, then they switch places"
+     },
+     {
+      "t": "1:37",
+      "name": "Apache",
+      "counts": "1-2-3 / 5-6-7",
+      "feet": "1: cross left over right, 2: step right in place, 3: step left in place, 5: cross right over left, 6: step left in place, 7: step right in place",
+      "body": "the leader places the follower in a hammerlock position, then releases the hand to let the follower complete the turn"
+     }
+    ],
+    "pattern": "The steps are combined into a sequence that starts with an open break, followed by the Apache, and then a series of turns and hand passes.",
+    "cannot_tell": "The video is clear and the steps are easy to follow.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.67
+ }
 }

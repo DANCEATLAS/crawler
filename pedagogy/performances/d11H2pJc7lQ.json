@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:14:33Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A solo female dancer performing a stylized Korean sword dance.",
+    "why": "Geommu is a traditional group dance performed by six to eight dancers; this video features a solo performer, which contradicts the essential group formation.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ }
 }

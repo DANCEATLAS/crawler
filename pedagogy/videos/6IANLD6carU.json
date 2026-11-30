@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor provides calm and clear verbal instructions, breaking down movements step by step while demonstrating facing forward. She encourages her students by assuring them the steps are easy and helpful for wedding sangeet performances.",
   "language": "Hindi",
@@ -137,5 +137,25 @@
   ],
   "distinctive_method": "Breaking down complex folk hand gestures by associating them with descriptive words like 'roly-poly' and repetitive directional cues."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:58:16Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A wedding sangeet choreography tutorial using generic Bollywood-style hand movements.",
+    "why": "The video teaches generic wedding dance steps rather than the traditional Malwa region Matki balancing technique described in the library entry.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A wedding sangeet choreography tutorial with basic steps.",
+    "why": "The video teaches wedding sangeet choreography steps to a dhol song rather than the traditional pot-balancing Matki dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

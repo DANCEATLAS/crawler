@@ -66,5 +66,50 @@
   ],
   "distinctive_method": ""
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:38:50Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video is a dance performance, not a tutorial with a step-by-step breakdown.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The video shows a group of dancers performing a choreographed routine, not a step-by-step tutorial.",
+    "cannot_tell": "The video is a performance, not a tutorial, so no steps are broken down or taught.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ },
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:15:14Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A beginner-level Hiplet choreography routine performed in a studio setting.",
+    "why": "The video title explicitly identifies the routine as Hiplet, and the context of a studio choreography aligns with the style's instructional practices.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

@@ -91,7 +91,7 @@
   ]
  },
  "steps_study": {
-  "version": 1,
+  "version": 2,
   "asked_at": "2026-11-30T03:04:38Z",
   "window": {
    "start_s": 73,
@@ -104,15 +104,7 @@
     "teaches_steps": true,
     "counts_aloud": true,
     "counting": "1-2-3-4-5",
-    "steps": [
-     {
-      "t": "1:58",
-      "name": "fireknife spin basic",
-      "counts": "1-2-3-4-5",
-      "feet": "standing",
-      "body": "spinning the fireknife behind and around the body, holding near the end of the shaft, counting each time the blade faces down"
-     }
-    ],
+    "steps": [],
     "pattern": "a 5-count rotation cycle with the fireknife spun around the body, repeated continuously with increasing speed",
     "cannot_tell": "feet are mostly out of frame during the tutorial",
     "model": "gemini-3.5-flash-lite"
@@ -121,49 +113,26 @@
     "teaches_steps": true,
     "counts_aloud": true,
     "counting": "1-2-3-4-5",
-    "steps": [
-     {
-      "t": "1:57",
-      "name": "1",
-      "counts": "1",
-      "feet": "not shown",
-      "body": "The fireknife is held in the right hand, the blade is rotated forward and down, then back up."
-     },
-     {
-      "t": "2:05",
-      "name": "2",
-      "counts": "2",
-      "feet": "not shown",
-      "body": "The fireknife is brought behind the back and grabbed with the left hand."
-     },
-     {
-      "t": "2:10",
-      "name": "3",
-      "counts": "3",
-      "feet": "not shown",
-      "body": "The fireknife is brought from behind the back to the left side, blade facing down."
-     },
-     {
-      "t": "2:12",
-      "name": "4",
-      "counts": "4",
-      "feet": "not shown",
-      "body": "The fireknife is rotated forward and up."
-     },
-     {
-      "t": "2:14",
-      "name": "5",
-      "counts": "5",
-      "feet": "not shown",
-      "body": "The fireknife is brought to the front of the body, blade facing down."
-     }
-    ],
+    "steps": [],
     "pattern": "The steps form a continuous rotation of the fireknife around the body, repeating the 5-count sequence.",
     "cannot_tell": "The feet are not visible in the video, and the speed of the movement varies throughout the tutorial.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
   "likeness": 0.0,
-  "status": "differ"
+  "status": "no_counts"
+ },
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:20:53Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Tutorial on Samoan fireknife dancing techniques and spins.",
+    "why": "The video teaches specific fireknife maneuvers, which is the core component of the Samoan Siva Afi tradition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
  }
 }

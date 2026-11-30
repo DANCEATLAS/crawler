@@ -67,5 +67,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:05:21Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A couple teaching and performing the traditional Philippine Cariñosa folk dance.",
+    "why": "The video shows the correct traditional costumes, steps, props (fan and handkerchief), and explicitly lists figures 1-8 of the Cariñosa dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

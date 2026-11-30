@@ -105,5 +105,93 @@
   ],
   "distinctive_method": "Emphasizing cultural mindset and attitude rather than technical footwork counts."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 2,
+  "asked_at": "2026-11-30T03:46:48Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a continuous performance of the dance without breaking down individual steps or counting.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:16",
+      "name": "Basic waist movement",
+      "counts": "",
+      "feet": "Feet are planted firmly on the ground, shoulder-width apart, knees slightly bent.",
+      "body": "The torso is bent forward at the waist, and the hips are moved in a rhythmic, circular motion."
+     },
+     {
+      "t": "0:24",
+      "name": "Arm and waist coordination",
+      "counts": "",
+      "feet": "Feet remain in the same position.",
+      "body": "The arms are extended and moved in a sweeping motion while the waist continues to move."
+     },
+     {
+      "t": "1:26",
+      "name": "Deep squat with arm movement",
+      "counts": "",
+      "feet": "The dancer lowers into a deep squat, keeping the feet flat on the ground.",
+      "body": "The arms are extended forward and then pulled back, while the waist continues to move."
+     },
+     {
+      "t": "2:12",
+      "name": "Kneeling movement",
+      "counts": "",
+      "feet": "The dancer drops to one knee, then returns to a standing position.",
+      "body": "The torso remains upright, and the arms are moved in a fluid, expressive manner."
+     },
+     {
+      "t": "3:22",
+      "name": "Kneeling and arm extension",
+      "counts": "",
+      "feet": "The dancer kneels on both knees.",
+      "body": "The arms are raised above the head and then brought down, while the torso is arched."
+     },
+     {
+      "t": "5:26",
+      "name": "Floor-based movement",
+      "counts": "",
+      "feet": "The dancer is on all fours, then shifts weight to the knees.",
+      "body": "The hips are moved in a rhythmic, circular motion while the hands are placed on the floor."
+     }
+    ],
+    "pattern": "The dance consists of a series of rhythmic movements of the feet, shoulders, and waist, which are repeated in a fluid, continuous pattern.",
+    "cannot_tell": "The specific rhythm or count of the music is not audible, and the exact timing of the steps cannot be determined from the video.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ },
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:23:40Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Instruction on basic Igbo cultural dance movements and body coordination.",
+    "why": "The video teaches foundational Igbo cultural dance movements, which are the essential components of the Atilogwu dance style.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

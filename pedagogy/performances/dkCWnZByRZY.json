@@ -68,5 +68,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 1,
+  "asked_at": "2026-11-30T04:05:30Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Large groups of people performing synchronized aerobic routines in public spaces.",
+    "why": "The video description matches the core characteristics of guangchangwu: synchronized group choreography, grid formations, middle-aged participants, and fitness-oriented movements in public squares.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }
