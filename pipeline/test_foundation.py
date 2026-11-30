@@ -192,6 +192,21 @@ class CompletionTests(TemporaryProject):
         self.assertEqual(self.pick(items, 0), [])
         self.assertFalse(any(d.get("_completion_retry") for d in self.pick(items, 1)))
 
+    def test_a_dance_that_is_widely_taught_and_was_never_researched_goes_first(self):
+        # 30 November 2026: salsa, bachata, the tango and 546 other pages of the list had no research record; their older
+        # pages are the fullest, and the queue took the least complete page first
+        full = {"profile": "x" * 900, "tagline": "t", "country": "c", "region": "Caribbean", "era": "e"}
+        items = [dict(full, slug="famous", name="famous"), dict(full, slug="loved", name="loved"), {"slug": "thin", "name": "thin", "region": "Europe"},
+                 dict(full, slug="one-lesson", name="one-lesson"), dict(full, slug="researched", name="researched")]
+        lesson = lambda pos: {"youtube_id": "v%d" % pos, "pos": pos}
+        self.save("tutorial_results.json", {"famous": {"lessons": [lesson(2), lesson(1), lesson(0)]}, "loved": {"lessons": [lesson(9), lesson(4)]},
+                                            "one-lesson": {"lessons": [lesson(50)]}, "researched": {"lessons": [lesson(7), lesson(7), lesson(7)]}})
+        self.save("pipeline_state/research_index.json", {"researched": {"status": "researched", "schema": 1, "researched_at": "2026-08-01"}})
+        order = [d["slug"] for d in self.pick(items, 5)]
+        # three lessons before two; then the old order (the least complete first), where a single lesson and a page already researched earn nothing
+        self.assertEqual((order[:2], order[2], set(order[3:])), (["famous", "loved"], "thin", {"one-lesson", "researched"}))
+        self.assertEqual([d["slug"] for d in self.pick(items, 1)], ["famous"])
+
     def test_media_only_gaps_do_not_spend_research_budget(self):
         items = self.setup_queue()
         self.save("pipeline_state/episode_gaps.json", {s: ["a hero video"] for s in ("a", "b", "c", "d")})
