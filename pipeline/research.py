@@ -634,7 +634,21 @@ def pick_enrichment_targets(catalog, n):
         if prev.get("status") == "no_sources" and last and last[:10] >= _days_ago(60):
             continue   # nothing to read yet; try again in two months
         scored.append((completeness(d), d))
-    scored.sort(key=lambda x: x[0])
+    # The dances people most want to learn go first (30 November 2026). 549 pages of the list had never been researched,
+    # among them the best-known dances of the world (salsa, bachata, the tango, ballet, hip-hop): their older pages are
+    # the fullest, so "the least complete first" kept them last, and a page without a research record cannot reach the
+    # starting line. A page never researched for which the crawl found two or more lessons goes before the others: the
+    # most lessons first, then the most praise from learners; after them the old order.
+    lessons = jload("tutorial_results.json", {}) or {}
+    def taught(d):
+        if (done.get(d["slug"]) or {}).get("researched_at"):
+            return (0, 0)
+        ls = [l for l in ((lessons.get(d["slug"]) or {}).get("lessons") or []) if isinstance(l, dict)]
+        return (len(ls), sum(int(l.get("pos") or 0) for l in ls))
+    def order(item):
+        n_lessons, praise = taught(item[1])
+        return (0 if n_lessons >= 2 else 1, -n_lessons if n_lessons >= 2 else 0, -praise if n_lessons >= 2 else 0, item[0])
+    scored.sort(key=order)
     picked = priority[:n]
     finish.sort(key=lambda x: x[:-1])
     slots = min(int(os.environ.get("RESEARCH_COMPLETION_MAX", "5")), n // 3, n - len(picked))
