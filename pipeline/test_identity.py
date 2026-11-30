@@ -97,16 +97,57 @@ class StageTests(TemporaryProject):
         self.save(os.path.join("pedagogy", "videos" if kind == "lesson" else "performances", rec["youtube_id"] + ".json"), rec)
 
     def test_the_dances_at_the_line_are_read_first_and_nothing_is_read_twice(self):
-        days_ago = lambda n: time.strftime("%Y-%m-%dT00:00:00Z", time.gmtime(time.time() - n * 86400))
-        read = lambda verdict, days=0: {"version": identity.VERSION, "verdict": verdict, "asked_at": days_ago(days)}
+        hours_ago = lambda n: time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() - n * 3600))
+        read = lambda verdict, hours=0, version=identity.VERSION: {"version": version, "verdict": verdict, "asked_at": hours_ago(hours)}
         self.put("lesson", lesson(yid="L1")); self.put("performance", show(yid="P1")); self.put("lesson", lesson("far", "L2")); self.put("lesson", lesson("unlisted", "L3"))
         self.put("lesson", lesson("far", "L4", identity=read("this_dance"))); self.put("lesson", lesson("far", "L5", identity=read("unsure")))
-        self.put("lesson", lesson("far", "L6", identity=read("failed", 1))); self.put("lesson", lesson("far", "L7", identity=read("one_reading", 4)))
-        self.put("lesson", lesson("far", "L8", identity_card=True)); self.put("lesson", dict(lesson("far", "L9"), status="not_a_lesson"))
-        self.assertEqual([(slug, kind, rec["youtube_id"]) for kind, path, rec, slug in identity.targets(10)],
-                         [("formation-dance", "lesson", "L1"), ("waka-waka", "performance", "P1"), ("far", "lesson", "L2"), ("far", "lesson", "L7"), ("unlisted", "lesson", "L3")])
-        self.assertEqual([slug for *_, slug in identity.targets(1)], ["formation-dance"])
+        self.put("lesson", lesson("far", "L6", identity=read("failed", 2))); self.put("lesson", lesson("far", "L7", identity=read("one_reading", 21)))      # no second reader yesterday: today
+        self.put("lesson", lesson("far", "L8", identity_card=True)); self.put("lesson", dict(lesson("far", "L9"), status="not_a_lesson"))                  # its own study rejected it
+        self.assertEqual([(slug, kind, rec["youtube_id"]) for kind, path, rec, slug in identity.targets(10)],          # the one that waits for its second reader first
+                         [("far", "lesson", "L7"), ("formation-dance", "lesson", "L1"), ("waka-waka", "performance", "P1"), ("far", "lesson", "L2"), ("unlisted", "lesson", "L3")])
+        self.assertEqual([slug for *_, slug in identity.targets(2)], ["far", "formation-dance"])
         self.assertEqual([slug for *_, slug in identity.targets(10, only={"waka-waka"})], ["waka-waka"])
+
+    def test_what_the_first_looser_question_took_out_or_doubted_is_read_again_first(self):
+        old = lambda verdict: {"version": 1, "verdict": verdict, "asked_at": "2026-11-30T04:10:00Z"}
+        self.put("lesson", lesson(yid="L1")); self.put("lesson", lesson("far", "OUT", identity=old("another"), status="not_a_lesson", status_before_identity="ok"))
+        self.put("performance", show("far", "DOUBT", identity=old("one_reading"))); self.put("lesson", lesson("far", "FINE", identity=old("this_dance"))); self.put("lesson", lesson("far", "STOOD", identity=old("unsure")))
+        self.assertEqual([rec["youtube_id"] for kind, path, rec, slug in identity.targets(10)], ["OUT", "DOUBT", "L1"])
+
+    def test_a_record_taken_out_stands_again_when_the_stricter_question_does_not_confirm_it(self):
+        mat = "performed entirely on a small floral mat"
+        out = lambda **more: dict(show("waka-waka", "P1", status="not_the_dance", status_before_identity="ok", identity={"version": 1, "verdict": "another", "readings": [{"why": "no " + mat}]}), **more)
+        rec = out()
+        self.assertEqual((identity.check(rec, "performance", identity.card(WAKA), TwoModels([SAID("this_dance")])), rec["status"], "status_before_identity" in rec, rec["identity"]["restored"]), ("this_dance", "ok", False, True))
+        rec = out()
+        self.assertEqual((identity.check(rec, "performance", identity.card(WAKA), TwoModels([SAID("unsure")])), rec["status"]), ("unsure", "ok"))
+        for answers, models, verdict in (([SAID("another"), SAID("another")], ("lite-a", "lite-b"), "another"), ([SAID("another")], ("lite-a",), "one_reading"), ([None], ("lite-a", "lite-b"), "failed"),
+                                         ([SAID("another"), SAID("this_dance")], ("lite-a", "lite-b"), "unsure")):
+            rec = out()
+            got = identity.check(rec, "performance", identity.card(WAKA), TwoModels(list(answers), models=models))
+            self.assertEqual((got, rec["status"], rec.get("status_before_identity")), (verdict, "ok" if verdict == "unsure" else "not_the_dance", None if verdict == "unsure" else "ok"), answers)
+        self.assertIn("Never answer \"another\" because something in the description is missing", identity.SYSTEM)
+        # a lesson its own study had rejected is not the identity reading's to put back
+        self.assertFalse(identity.taken_out(dict(lesson(), status="not_a_lesson")))
+
+    def test_a_hero_wrongly_taken_down_is_put_back(self):
+        self.put("performance", show(yid="P1"))
+        with patch("builtins.print"):
+            identity.run_block(TwoModels([SAID("another", "no mat is seen"), SAID("another", "a stage, not a mat")]), Mock(), 10)
+            self.assertEqual((jload("hero_results.json")["waka-waka"]["hero_video_youtube_id"], jload("pedagogy/performances/P1.json")["status"]), (None, "not_the_dance"))
+            rec = jload("pedagogy/performances/P1.json"); rec["identity"]["version"] = 1; self.put("performance", rec)       # as the first question left it
+            llm, rep = TwoModels([SAID("this_dance", "the court dance, on a stage")]), Mock()
+            identity.run_block(llm, rep, 10)
+        hero, check = jload("hero_results.json")["waka-waka"], jload("pipeline_state/hero_qc.json")["waka-waka"]
+        self.assertEqual((hero["hero_video_youtube_id"], "failed_hero" in hero, hero["status"], [v["youtube_id"] for v in hero["video_stack"]]), ("P1", False, "restored", ["P1"]))
+        self.assertEqual((check["verdict"], check["checked_at"], check["vision"], check.get("remove_from_db"), check["history"][-1]["put_back"]), ("pass", "", {"dance_visible": True}, None, "P1"))
+        self.assertEqual((jload("hero_blocklist.json"), jload("pedagogy/performances/P1.json")["status"]), ({}, "ok"))
+        self.assertIn("VIDEO TITLE: Waka Waka Biggest flashmob in the Netherlands", llm.asked[0]["user"])            # the title is still given while the hero is down
+        self.assertEqual(sorted(c.args[0] for c in rep.inc.call_args_list), ["identity_hero_put_back", "identity_stands_again", "identity_this_dance"])
+        # when the crawl has found another video meanwhile, that one stays
+        self.save("hero_results.json", {"waka-waka": {"hero_video_youtube_id": "NEW", "failed_hero": "P1"}})
+        self.assertFalse(hero_qc.restore_identity("waka-waka", "P1"))
+        self.assertEqual(jload("hero_results.json")["waka-waka"]["hero_video_youtube_id"], "NEW")
 
     def test_a_hero_that_shows_a_namesake_comes_off_the_page_and_the_crawl_looks_again(self):
         self.put("lesson", lesson(yid="L1")); self.put("performance", show(yid="P1")); self.put("lesson", lesson("bare", "L3"))

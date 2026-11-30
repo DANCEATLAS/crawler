@@ -162,7 +162,9 @@ def run(only=None, max_n=200, readings=None):
     llm = LLM()
     if llm.enabled:
         from .health import scaled
+        from . import tradition
         restriction.run_block(llm, rep, scaled("RESTRICTION_BUDGET", 0) if readings is None else readings, only=only)
+        tradition.run_block(llm, rep, scaled("TRADITION_BUDGET", 0) if readings is None else min(readings, 100), only=only)
     read = load_state(restriction.STATE, {}) or {}
     sb = Supabase()
     catalog = load_catalog(sb)
