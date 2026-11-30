@@ -89,6 +89,9 @@ jobs:
           # dance sacred) are read for a restriction by two models that must quote the profile (30 Nov 2026,
           # pipeline/restriction.py). 210 such profiles that day; a profile written again is read again.
           RESTRICTION_BUDGET: "40"
+          # profiles written before the writer was asked whether the dance is living, revived or historical (99 on 30 Nov 2026):
+          # the word is read from the profile as it stands, by two models that must quote it (pipeline/tradition.py)
+          TRADITION_BUDGET: "30"
           # teaching research for the Best Dance Friend (BDF_TEACHING_SYSTEM.md): lessons watched a day for HOW the teacher teaches
           # (one free video call each, read together with the public comments; BASICS_SHARE of them teach what every dance shares),
           # free searches a day for such basics lessons (yt-dlp, no API search quota), research topics written a day from open sources,
