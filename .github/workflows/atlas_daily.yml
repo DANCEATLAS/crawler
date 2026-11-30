@@ -80,6 +80,11 @@ jobs:
           # the steps question (30 Nov 2026): lessons already studied whose dance still lacks the steps with their counts are
           # asked for exactly that, of two models (two video questions a lesson); it counts only when the two agree
           STEPS_BUDGET: "12"
+          # studied videos read against their dance's description (30 Nov 2026): a video found by a dance's NAME may show
+          # another thing of that name (a pop song's choreography, a school drill). One text question a video; a video is
+          # taken out only when two models both say "another". About a thousand videos were studied before the studies
+          # were told what the dance is; after that backlog only a few a night are left to read.
+          IDENTITY_BUDGET: "150"
           # teaching research for the Best Dance Friend (BDF_TEACHING_SYSTEM.md): lessons watched a day for HOW the teacher teaches
           # (one free video call each, read together with the public comments; BASICS_SHARE of them teach what every dance shares),
           # free searches a day for such basics lessons (yt-dlp, no API search quota), research topics written a day from open sources,

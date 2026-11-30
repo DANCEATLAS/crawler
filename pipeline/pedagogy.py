@@ -17,6 +17,7 @@ import difflib
 import os, re, json, glob, time, math
 from collections import Counter, defaultdict
 from .common import jload, jsave, load_state, log, warn, Report, LLM, now_iso, norm
+from . import identity
 
 PEDAGOGY_DIR = "pedagogy"
 VIDEOS_DIR = os.path.join(PEDAGOGY_DIR, "videos")
@@ -29,7 +30,7 @@ PERF_TEXT = ("setting", "dancers", "formation_and_space", "posture", "footwork",
              "levels_jumps_turns", "costume_and_props", "cannot_infer")
 PERF_SYSTEM = """You are documenting what a dance LOOKS and SOUNDS like in a public performance video, for a dance encyclopedia. Report only what is seen or heard in the supplied part of the video.
 Output a single JSON object:
-{"shows_dance": true|false  (people are visibly dancing the named dance or a close variant of it; false for talk, slideshows, music-only videos, or a different dance),
+{"shows_dance": true|false  (people are visibly dancing the dance described under DANCE, or a close variant of it; false for talk, slideshows, music-only videos, and false for anything else that only shares the name: choreography or a flash mob to a pop song of that name, a fitness class, a school drill, a dance of another people),
  "setting": "<where and at what kind of occasion, as visible>",
  "dancers": "<how many; men, women, children or mixed as visible; solo, couples or group>",
  "formation_and_space": "<lines, circle, couples, procession; how the group travels>",
@@ -51,7 +52,7 @@ SEGMENT_LABEL = {"intro": "welcome and what you will learn", "context": "where t
 
 EXTRACT_SYSTEM = """You are studying HOW a dance teacher teaches, from a public tutorial video. Report only what is seen or heard in the video.
 Output a single JSON object:
-{"dance_confirmed": true|false  (the video teaches the named dance or a close variant of it; false for performances, vlogs, music videos),
+{"dance_confirmed": true|false  (the video teaches the dance described under DANCE, or a close variant of it; false for performances, vlogs, music videos, and false when it teaches something else that only shares the name: choreography to a song of that name, a fitness or party routine, a move of another dance style),
  "teacher_style": "<two sentences on how this teacher works>", "language": "<spoken language>", "level": "beginner|intermediate|advanced|mixed",
  "lesson_structure": [{"t": "m:ss", "segment": "<one of: """ + ", ".join(SEGMENTS) + """>", "note": "<what happens>"}],
  "counting_scheme": "<how the teacher counts, e.g. 5-6-7-8 / quick-quick-slow / 1-2-3 / and-1-and-2>",
@@ -119,8 +120,11 @@ def keep_or_save(path, rec):
 # line 423 lacked the steps with their counts; 57 of those had a studied lesson, and in 42 of them the first study had heard
 # the teacher count. This second question asks one thing of such a lesson: the steps, each with the teacher's count and the
 # time it is shown. It is asked of two different models, and it counts only when their counts agree.
-STEPS_VERSION = 1
+STEPS_VERSION = 2      # 2 (30 November 2026, after reading the first ten answers): two readings agree when they saw the same moments
 STEPS_SECONDS = 480
+PAIR_SECONDS = 20      # two readings name the same moment of the video when their times are this close (seen live: 1 to 16 seconds apart)
+# "what the feet do" that says nothing about the feet (seen live: five "steps" of a knife-spinning lesson, each "not shown")
+NOTHING = re.compile(r"(?:not (?:shown|visible|seen|clear|described|in frame)|unclear|unknown|n/?a|none|same(?: as (?:above|before))?|standing(?: still)?|(?:the )?feet (?:are )?(?:not (?:shown|visible)|out of frame))\W*", re.I)
 STEPS_SYSTEM = """You are writing down the steps a dance teacher teaches in a public tutorial video, each with the teacher's own count, for a dance encyclopedia. Report only what is seen and heard in the part of the video you are given.
 Output a single JSON object:
 {"teaches_steps": true|false  (the teacher breaks the dance down into steps; false for a talk, a performance, or a follow-along with no breakdown),
@@ -181,7 +185,7 @@ def read_steps(jd, start, end):
         if not isinstance(x, dict):
             continue
         t, feet = _seconds(x.get("t")), re.sub(r"\s+", " ", str(x.get("feet") or "")).strip()
-        if t is None or not start - 5 <= t <= end + 5 or len(feet) < 8:
+        if t is None or not start - 5 <= t <= end + 5 or len(feet) < 8 or NOTHING.fullmatch(feet):
             continue
         counts = _norm_count(x.get("counts"))
         steps.append({"t": str(x.get("t")).strip()[:8], "name": str(x.get("name") or "").strip()[:80], "counts": counts if count_tokens(counts) else "",
@@ -198,20 +202,98 @@ def flat_counts(reading):
     return [tok for s in counted(reading) for tok in count_tokens(s["counts"])]
 
 
-def readings_agree(a, b):
-    """Two readings of the same lesson agree when both heard the teacher count, both found two or more counted steps, and
-    the counts in order are nearly the same however each reading cut them into steps. Returns (agree, likeness 0..1)."""
-    fa, fb = flat_counts(a), flat_counts(b)
-    if not (a and b and a.get("counts_aloud") and b.get("counts_aloud") and len(counted(a)) >= 2 and len(counted(b)) >= 2 and len(fa) >= 2 and len(fb) >= 2):
-        return False, 0.0
-    like = round(difflib.SequenceMatcher(None, fa, fb).ratio(), 2)
-    return like >= 0.75, like
+def _like(x, y):
+    return difflib.SequenceMatcher(None, x, y).ratio()
+
+
+FILLER = {"the", "and", "then", "with", "from", "while", "into", "onto", "are", "is", "both", "each", "one", "other", "slightly", "foot", "feet", "step", "steps", "that", "this",
+          "its", "their", "them", "for", "not", "can", "also", "very", "more", "same", "start", "starts", "starting", "position", "place", "movement", "movements", "move", "moves"}
+
+
+def _words(text):
+    """The words of a description that say something about the movement, endings cut so 'shifting' and 'shifts' are one word."""
+    out = set()
+    for w in re.findall(r"[a-zà-ÿ]{3,}", str(text or "").lower()):
+        if w not in FILLER:
+            out.add(re.sub(r"(?:ing|ed|es|s)$", "", w) if len(w) > 4 else w)
+    return out
+
+
+def _feet_alike(x, y, need=2):
+    """Two descriptions of what the feet do tell the same thing when they share movement words (seen live: one reading wrote
+    'right foot steps behind, side, crossed' where the other wrote 'alternating heel taps' for the same moment and count)."""
+    return len(_words(x) & _words(y)) >= need
+
+
+def same_moments(a, b):
+    """The counted steps both readings saw at the same moment of the video, with the same counts and the feet doing the same
+    thing: [(step of a, step of b)] in the order of the video, each step used once, the nearest in time first."""
+    ca, cb = counted(a), counted(b)
+    near = sorted((abs(_seconds(x["t"]) - _seconds(y["t"])), i, j) for i, x in enumerate(ca) for j, y in enumerate(cb)
+                  if abs(_seconds(x["t"]) - _seconds(y["t"])) <= PAIR_SECONDS and _like(count_tokens(x["counts"]), count_tokens(y["counts"])) >= 0.75
+                  and _feet_alike(x["feet"], y["feet"]))
+    used_a, used_b, out = set(), set(), []
+    for _, i, j in near:
+        if i not in used_a and j not in used_b:
+            used_a.add(i); used_b.add(j); out.append((ca[i], cb[j]))
+    return sorted(out, key=lambda p: _seconds(p[0]["t"]))
+
+
+def decide(first, second):
+    """What two readings of one lesson establish. Returns (status, likeness 0..1, the steps to keep, how they agree).
+
+    Both must have heard the teacher count. Then they agree in one of two ways:
+      same_moments - two or more steps that both readings saw at the same moment of the video, with the same counts and
+                     the feet doing the same thing. Only those steps are kept: what one reading saw and the other did not
+                     is left out.
+      same_counts  - both found two or more counted steps, the counts in order are nearly the same however each reading cut
+                     them into steps, every counted step of the shorter reading stands next to one of the other in the
+                     video, and the two tell the same thing about the feet. The fuller reading's counted steps are kept.
+    Read live on 30 November 2026 (ten lessons): two readings that name the same moments, counts and feet are the lesson
+    (pachanga); the same moments and count with two different stories about the feet are a count and not yet steps
+    (alegrias); a reading that invents "1-2-3-4" for every step finds no partner in the other (kebyar duduk, condong); one
+    move cut into its four counts is not two steps (pogo rock)."""
+    ca, cb = counted(first), counted(second)
+    if len(ca) < 2 and len(cb) < 2:
+        return "no_counts", 0.0, [], None
+    if not (first.get("counts_aloud") and second.get("counts_aloud")):
+        return "differ", 0.0, [], None
+    same = same_moments(first, second)
+    share = round(len(same) / max(1, min(len(ca), len(cb))), 2)
+    if len(same) >= 2:
+        varied = lambda side: (len({p[side]["feet"].lower() for p in same}), sum(len(p[side]["feet"]) for p in same))
+        side = 1 if varied(1) > varied(0) else 0          # the reading that tells the steps apart; the first when they are equal
+        return "ok", share, [p[side] for p in same], "same_moments"
+    fa, fb = flat_counts(first), flat_counts(second)
+    like = round(_like(fa, fb), 2) if fa and fb else 0.0
+    if len(ca) >= 2 and len(cb) >= 2 and like >= 0.75:
+        few, many = (ca, cb) if len(ca) <= len(cb) else (cb, ca)
+        if all(any(abs(_seconds(x["t"]) - _seconds(y["t"])) <= PAIR_SECONDS for y in many) for x in few) \
+                and _feet_alike(" ".join(x["feet"] for x in few), " ".join(y["feet"] for y in many), need=3):
+            return "ok", like, many, "same_counts"
+    return "differ", max(share, like) if len(ca) >= 2 and len(cb) >= 2 else share, [], None
+
+
+def settle(rec, study, keep):
+    """Write what the readings establish into the lesson's record. On ok the agreed steps replace the first study's short
+    list, which is kept beside them; otherwise the first study's list stands (and comes back if an earlier rule had replaced it)."""
+    ex = rec.setdefault("extraction", {})
+    if study.get("status") == "ok" and keep:
+        ex.setdefault("steps_first_study", ex.get("steps_taught") or [])
+        ex["steps_taught"] = [{"name": x["name"] or ("counts " + x["counts"] if x["counts"] else "step"), "counts": x["counts"],
+                               "description": (x["feet"] + ("; " + x["body"] if x.get("body") else ""))[:200], "t": x["t"]} for x in keep]
+        counting = next((r.get("counting") for r in study.get("readings") or [] if r.get("counting")), "")
+        if not _norm_count(ex.get("counting_scheme")) and counting:
+            ex["counting_scheme"] = counting
+    elif "steps_first_study" in ex:
+        ex["steps_taught"] = ex.pop("steps_first_study")
+    rec["steps_study"] = study
 
 
 def study_steps(rec, dance_name, llm):
     """Ask the steps question of one studied lesson, twice, of two different models. Changes rec in place and returns the status:
-    ok (the readings agree: their steps replace the first study's short list, which is kept beside them), no_counts (neither
-    reading found counted steps), differ, one_reading (no second model to ask today), failed."""
+    ok (the readings agree: see decide), no_counts (neither reading found counted steps), differ, one_reading (no second
+    model to ask today), failed."""
     start, seconds = steps_window(rec)
     end = start + seconds
     user = (f"DANCE: {dance_name}\nVIDEO TITLE: {rec.get('title')}\nCHANNEL: {rec.get('channel')}\n"
@@ -222,32 +304,49 @@ def study_steps(rec, dance_name, llm):
     # the flash models are the writer's (twenty answers a day each): this question goes to the flash-lite models only
     writers = {m for m in llm.gemini_models(False) if "lite" not in m}
     first = read_steps(llm.json(STEPS_SYSTEM, user, avoid=writers or None, **ask), start, end)
-    model = llm.last_model
+    model, keep = llm.last_model, []
     if first is None:
         study["status"] = "failed"
     else:
         study["readings"].append(dict(first, model=model))
-        if not llm.askable(video=True, avoid=writers | {model}):
+        second = read_steps(llm.json(STEPS_SYSTEM, user, avoid=writers | {model}, **ask), start, end) if llm.askable(video=True, avoid=writers | {model}) else None
+        if second is None:
             study["status"] = "no_counts" if not counted(first) else "one_reading"
         else:
-            second = read_steps(llm.json(STEPS_SYSTEM, user, avoid=writers | {model}, **ask), start, end)
-            if second is None:
-                study["status"] = "no_counts" if not counted(first) else "one_reading"
-            else:
-                study["readings"].append(dict(second, model=llm.last_model))
-                agree, like = readings_agree(first, second)
-                study["likeness"] = like
-                study["status"] = "ok" if agree else ("no_counts" if len(counted(first)) < 2 and len(counted(second)) < 2 else "differ")
-    if study["status"] == "ok":
-        best = max(study["readings"], key=lambda r: len(counted(r)))     # the fuller of the two; the first when they are equal
-        ex = rec.setdefault("extraction", {})
-        ex.setdefault("steps_first_study", ex.get("steps_taught") or [])
-        ex["steps_taught"] = [{"name": s["name"] or ("counts " + s["counts"] if s["counts"] else "step"), "counts": s["counts"],
-                               "description": (s["feet"] + ("; " + s["body"] if s["body"] else ""))[:200], "t": s["t"]} for s in best["steps"]]
-        if not _norm_count(ex.get("counting_scheme")) and best.get("counting"):
-            ex["counting_scheme"] = best["counting"]
-    rec["steps_study"] = study
+            study["readings"].append(dict(second, model=llm.last_model))
+            study["status"], study["likeness"], keep, how = decide(first, second)
+            if how:
+                study["agree"] = how
+    settle(rec, study, keep)
     return study["status"]
+
+
+def redecide():
+    """Lessons whose two readings were weighed under an older rule are weighed again under this one, from the readings as
+    they were written down: nobody is asked anything. Returns the number of lessons whose outcome changed."""
+    changed = 0
+    for f in sorted(glob.glob(os.path.join(VIDEOS_DIR, "*.json"))):
+        r = jload(f, {}) or {}
+        st = r.get("steps_study") or {}
+        if not st or st.get("version") == STEPS_VERSION:
+            continue
+        before, keep = st.get("status"), None
+        if len(st.get("readings") or []) == 2:
+            for rd in st["readings"]:
+                rd["steps"] = [x for x in rd.get("steps") or [] if not NOTHING.fullmatch(str(x.get("feet") or ""))]
+            st["status"], st["likeness"], keep, how = decide(st["readings"][0], st["readings"][1])
+            st.pop("agree", None)
+            if how:
+                st["agree"] = how
+        st["version"] = STEPS_VERSION
+        if keep is None:
+            r["steps_study"] = st       # one reading or none: there is nothing to weigh, what was written down stands
+        else:
+            settle(r, st, keep)
+        jsave(f, r)
+        changed += before != st["status"]
+        log(f"STEPS weighed again {r.get('slug')} {r.get('youtube_id')}: {before} -> {st['status']}")
+    return changed
 
 
 def pick_step_targets(budget, only=None):
@@ -358,11 +457,13 @@ def pick_performances(budget, only=None):
     cands.sort()
     return [(slug, yid) for *_, slug, yid in cands[:budget]]
 
-def observe(slug, yid, dance_name, llm):
+def observe(slug, yid, dance_name, llm, about=""):
+    """about: what the library says the dance is (pipeline/identity.py, card). With it the video is judged against the dance
+    and not against its name alone."""
     url = f"https://www.youtube.com/watch?v={yid}"
-    jd = llm.json(PERF_SYSTEM, f"DANCE: {dance_name}\nWatch the video (first minutes) and report what is visible and audible, as specified.",
+    jd = llm.json(PERF_SYSTEM, (about if identity.tells(about) else f"DANCE: {dance_name}") + "\nWatch the video (first minutes) and report what is visible and audible, as specified.",
                   strong=False, temperature=0.1, max_tokens=2500, video_url=url, video_seconds=PERF_SECONDS)
-    rec = {"youtube_id": yid, "slug": slug, "dance": dance_name, "kind": "performance", "analysed_at": now_iso(), "url": url,
+    rec = {"youtube_id": yid, "slug": slug, "dance": dance_name, "kind": "performance", "analysed_at": now_iso(), "url": url, "identity_card": identity.tells(about),
            "observation_window": {"start_s": 0, "end_s": PERF_SECONDS, "resolution": "low", "sampling": "provider default; not continuous motion capture", "human_verified": False}}
     if not isinstance(jd, dict):
         rec["status"] = "failed"; return rec
@@ -380,13 +481,14 @@ def observe(slug, yid, dance_name, llm):
     return rec
 
 # ------------------------------------------------------------------ extraction
-def analyse(slug, yid, lesson, dance_name, llm):
+def analyse(slug, yid, lesson, dance_name, llm, about=""):
+    """about: what the library says the dance is (pipeline/identity.py, card)."""
     url = f"https://www.youtube.com/watch?v={yid}"
-    user = (f"DANCE: {dance_name}\nVIDEO TITLE: {lesson.get('title')}\nCHANNEL: {lesson.get('channel')}\n"
+    user = ((about if identity.tells(about) else f"DANCE: {dance_name}") + f"\nVIDEO TITLE: {lesson.get('title')}\nCHANNEL: {lesson.get('channel')}\n"
             f"Watch the video (first minutes) and extract how the teacher teaches, as specified.")
     jd = llm.json(EXTRACT_SYSTEM, user, strong=False, temperature=0.1, max_tokens=3000, video_url=url, video_seconds=480)
     rec = {"youtube_id": yid, "slug": slug, "dance": dance_name, "title": lesson.get("title"), "channel": lesson.get("channel"), "viewer_ratio": lesson.get("ratio"),
-           "analysed_at": now_iso(), "url": url, "evidence_version": 2,
+           "analysed_at": now_iso(), "url": url, "evidence_version": 2, "identity_card": identity.tells(about),
            "observation_window": {"start_s": 0, "end_s": 480, "resolution": "low",
                                   "sampling": "provider default; not continuous motion capture",
                                   "human_verified": False}}
@@ -531,7 +633,7 @@ def render_playbook(pt):
     return "\n".join(L)
 
 # ------------------------------------------------------------------ run
-def run(budget=6, only=None, performances=None, steps=None):
+def run(budget=6, only=None, performances=None, steps=None, checks=None):
     rep = Report("pedagogy")
     os.makedirs(VIDEOS_DIR, exist_ok=True)
     llm = LLM()
@@ -542,6 +644,8 @@ def run(budget=6, only=None, performances=None, steps=None):
         targets = pick_targets(budget, only=only)
     rep.note(f"lessons to study: {len(targets)} (budget {budget})")
     cat = (jload(os.path.join("public", "catalog", "dances.app.json"), {}) or {}).get("styles") or {}
+    # what the library says each dance is: a video found by the dance's name is judged against the dance (pipeline/identity.py)
+    about = lambda slug: identity.card(cat.get(slug) or {}, jload(os.path.join("research_results", slug + ".json"), {}) or {})
     deadline = time.time() + 60 * int(os.environ.get("PEDAGOGY_MAX_MINUTES", "60"))   # lessons and performances share it
     misses = 0   # three unreadable videos in a row mean the model or the day's video quota is gone: stop, do not burn attempts
     for slug, yid, lesson in targets:
@@ -551,7 +655,7 @@ def run(budget=6, only=None, performances=None, steps=None):
         try:
             if llm.dry:
                 rep.inc("dry_run"); continue
-            rec = analyse(slug, yid, lesson, name, llm)
+            rec = analyse(slug, yid, lesson, name, llm, about=about(slug))
             rep.inc("video_" + keep_or_save(os.path.join(VIDEOS_DIR, yid + ".json"), rec))
             misses = misses + 1 if rec["status"] == "failed" else 0
             log(f"PEDAGOGY {slug} {yid}: {rec['status']}" + (f" counting={rec['extraction'].get('counting_scheme')} steps={len(rec['extraction'].get('steps_taught') or [])}" if rec.get("status") == "ok" else ""))
@@ -559,6 +663,9 @@ def run(budget=6, only=None, performances=None, steps=None):
             rep.error(f"pedagogy {slug} {yid}: {e}")
     # the steps question: lessons already studied whose dance still lacks the steps with their counts (STEPS_BUDGET a day)
     from .health import scaled
+    again = redecide()
+    if again:
+        rep.inc("steps_weighed_again_changed", again)
     asks = pick_step_targets((scaled("STEPS_BUDGET", 0) if steps is None else steps) if (llm.gemini_key and not llm.dry and misses < 3) else 0, only=only)
     rep.note(f"lessons asked for their steps: {len(asks)}")
     for slug, path, rec in asks:
@@ -569,7 +676,7 @@ def run(budget=6, only=None, performances=None, steps=None):
             jsave(path, rec)
             rep.inc("steps_" + status)
             misses = misses + 1 if status == "failed" else 0
-            log(f"STEPS {slug} {rec.get('youtube_id')}: {status}" + (f" likeness={rec['steps_study'].get('likeness')} steps={len(rec['extraction'].get('steps_taught') or [])}" if status in ("ok", "differ") else ""))
+            log(f"STEPS {slug} {rec.get('youtube_id')}: {status}" + (f" likeness={rec['steps_study'].get('likeness')} {rec['steps_study'].get('agree') or ''} steps={len(rec['extraction'].get('steps_taught') or [])}" if status in ("ok", "differ") else ""))
         except Exception as e:
             rep.error(f"steps {slug} {rec.get('youtube_id')}: {e}")
     # the second mission: observe the hero performance of dances that have no studied lesson (PERFORMANCE_BUDGET a day)
@@ -581,12 +688,15 @@ def run(budget=6, only=None, performances=None, steps=None):
         if time.time() > deadline or misses >= 3:
             rep.inc("stopped_early"); break
         try:
-            rec = observe(slug, yid, (cat.get(slug) or {}).get("name") or slug.replace("-", " "), llm)
+            rec = observe(slug, yid, (cat.get(slug) or {}).get("name") or slug.replace("-", " "), llm, about=about(slug))
             rep.inc("performance_" + keep_or_save(os.path.join(PERF_DIR, yid + ".json"), rec))
             misses = misses + 1 if rec["status"] == "failed" else 0
             log(f"PERFORMANCE {slug} {yid}: {rec['status']}")
         except Exception as e:
             rep.error(f"performance {slug} {yid}: {e}")
+    # videos studied before the studies were told what the dance is: read against the dance's description (IDENTITY_BUDGET a day)
+    if llm.gemini_key and not llm.dry and misses < 3:
+        identity.run_block(llm, rep, scaled("IDENTITY_BUDGET", 0) if checks is None else checks, only=only)
     pt = aggregate()
     llm.record(rep)
     rep.note(f"playbook: {pt.get('videos_ok')} lessons across {(pt.get('global') or {}).get('dances')} dances")

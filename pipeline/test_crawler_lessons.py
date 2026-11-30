@@ -118,9 +118,11 @@ class LookedForAgainTests(TemporaryProject):
         if line:
             self.save("pipeline_state/active_ready.json", {"profiles": line})
         tried = []
+        self.skipped = {}
 
-        def lesson_eval(d, keys):
+        def lesson_eval(d, keys, skip=()):
             tried.append(d["slug"])
+            self.skipped[d["slug"]] = set(skip)
             answer = (found or {}).get(d["slug"], [])
             if isinstance(answer, Exception):
                 raise answer
@@ -162,6 +164,45 @@ class LookedForAgainTests(TemporaryProject):
         self.assertEqual((len(tried), cache), (5, {}))                                    # the day stops after five; nothing is written down, all are looked for again
         tried, cache, _ = self.crawl(names, {}, {}, found={n: silent for n in names[:4]})
         self.assertEqual((len(tried), sorted(cache)), (8, names[4:]))                     # four broke, then the search answered: the day goes on
+
+    def test_a_dance_whose_every_lesson_the_study_rejected_is_looked_for_again(self):
+        # 30 November 2026: 29 dances had only lessons the video study had rejected; they counted as "found" and were never looked for again
+        today = crawler.time.strftime("%Y-%m-%d")
+        for vid, slug, status in (("bad1", "all-rejected", "not_a_lesson"), ("bad2", "all-rejected", "not_a_lesson"), ("bad3", "one-left", "not_a_lesson"), ("good", "one-left", "ok")):
+            self.save(f"pedagogy/videos/{vid}.json", {"youtube_id": vid, "slug": slug, "status": status})
+        found = lambda *ids: {"lessons": [{"youtube_id": i, "lesson_status": "candidate"} for i in ids], "status": "in_review"}
+        cache = {s: {"n": 2, "at": today, "v": crawler.TUT_RULE} for s in ("all-rejected", "one-left", "unstudied")}
+        results = {"all-rejected": found("bad1", "bad2"), "one-left": found("bad3", "good"), "unstudied": found("u1", "u2")}
+        tried, cache, results = self.crawl(["all-rejected", "one-left", "unstudied"], cache, results, found={"all-rejected": [{"youtube_id": "new", "lesson_status": "candidate"}]})
+        self.assertEqual((tried, self.skipped), (["all-rejected"], {"all-rejected": {"bad1", "bad2"}}))       # the videos already rejected are not offered again
+        self.assertEqual((cache["all-rejected"], [l["youtube_id"] for l in results["all-rejected"]["lessons"]]), ({"n": 1, "at": today, "v": crawler.TUT_RULE, "rej": True}, ["new"]))
+        tried, cache, results = self.crawl(["all-rejected", "one-left", "unstudied"], cache, results)
+        self.assertEqual(tried, [])                                                                    # it has a lesson again
+        # when the second look finds nothing, the dance waits the usual interval like any dance without a lesson
+        stale = {"empty": {"n": 2, "at": today, "v": crawler.TUT_RULE}}
+        self.save("pedagogy/videos/e1.json", {"youtube_id": "e1", "slug": "empty", "status": "not_a_lesson"})
+        tried, cache, _ = self.crawl(["empty"], stale, {"empty": found("e1")})
+        self.assertEqual((tried, cache["empty"]), (["empty"], {"n": 0, "at": today, "v": crawler.TUT_RULE, "rej": True}))
+        self.assertEqual(self.crawl(["empty"], cache, {"empty": found("e1")})[0], [])
+
+    def test_videos_the_study_rejected_are_left_out_of_a_new_search(self):
+        items = [video("old", "Odzemek dance tutorial for beginners"), video("new", "Learn Odzemek - lesson 1")]
+        with patch.object(crawler, "search_ids", return_value=["old", "new"]), patch.object(crawler, "_ytdlp_search", return_value=[]), \
+                patch.object(crawler, "videos", side_effect=lambda ids, keys: [i for i in items if i["id"] in ids]), patch.object(crawler, "comments", return_value=[]):
+            self.assertEqual([l["youtube_id"] for l in crawler.lesson_eval(LessonRuleTests.DANCE, None, skip={"old"})], ["new"])
+            self.assertEqual(crawler.lesson_eval(LessonRuleTests.DANCE, None, skip={"old", "new"}), [])      # the search answered; everything it gave was already rejected
+
+    def test_after_a_namesake_the_hero_search_names_the_country_first(self):
+        asked = []
+        def search_ids(q, keys, n=14):
+            asked.append(q); return ["x"]
+        dance = {"slug": "waka-waka", "name": "Waka Waka", "country": "Bolivia"}
+        with patch.object(crawler, "search_ids", side_effect=search_ids), patch.object(crawler, "evaluate", return_value=[]):
+            with patch.object(crawler, "HERO_BLOCKLIST", {"waka-waka": {"P1": {"reason": "another_dance: a flash mob to a pop song"}}}):
+                crawler.pick_hero(dance, None)
+            with patch.object(crawler, "HERO_BLOCKLIST", {"waka-waka": {"P1": {"reason": "not_poster"}}}):
+                crawler.pick_hero(dance, None)
+        self.assertEqual(asked, ["Waka Waka Bolivia dance", "Waka Waka dance performance", "Waka Waka dance performance", "Waka Waka Bolivia dance"])
 
     def test_the_crawl_writes_down_what_it_did_and_every_part_that_ended_early(self):
         lesson = [{"youtube_id": "v", "lesson_status": "candidate"}]
