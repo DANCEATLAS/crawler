@@ -329,9 +329,13 @@ SCIENCE = [
     ("emotion_in_the_body", "Body language", 'ABSTRACT:"body movement" AND ABSTRACT:emotion AND (ABSTRACT:expression OR ABSTRACT:recognition)', ["character_and_attitude", "feel_and_groove"]),
     ("somatic_practice", "Somatics", 'ABSTRACT:somatic AND ABSTRACT:dance AND (ABSTRACT:education OR ABSTRACT:training OR ABSTRACT:practice)', ["checks_in", "feel_and_groove"]),
     ("non_dancers_learning_to_move", "", 'ABSTRACT:"non-dancers" AND (ABSTRACT:learning OR ABSTRACT:training OR ABSTRACT:movement)', ["dance_is_for_everyone", "body_adaptation"]),
+    # the room, the floor, the clothes and the task shape how a body moves (a band that began in tiny venues and in suits moves little);
+    # in motor learning this is the constraints-led approach: design the conditions and let the movement come, instead of prescribing its shape
+    ("conditions_shape_movement", "Affordance", 'ABSTRACT:"constraints-led" AND (ABSTRACT:skill OR ABSTRACT:movement OR ABSTRACT:coaching)',
+     ["reason_for_the_movement", "from_what_you_already_do", "same_thing_new_situation"]),
 ]
 MOVEMENT_TOPICS = ("movement_direction", "laban_movement_analysis", "embodying_a_character", "imitation_of_a_person", "recognising_a_mover", "kinesthetic_empathy",
-                   "emotion_in_the_body", "somatic_practice", "non_dancers_learning_to_move")
+                   "emotion_in_the_body", "somatic_practice", "non_dancers_learning_to_move", "conditions_shape_movement")
 # The open search: one of these a night, in turn; the most cited papers not yet read get a note each. It never ends.
 PAPER_QUERIES = [
     'ABSTRACT:dance AND ABSTRACT:teaching AND ABSTRACT:learning', 'ABSTRACT:dance AND ABSTRACT:"motor learning"', 'ABSTRACT:dance AND ABSTRACT:motivation AND ABSTRACT:enjoyment',
@@ -391,6 +395,7 @@ WIDER = {
     "laban_movement_analysis": 'ABSTRACT:Laban AND ABSTRACT:movement',
     "kinesthetic_empathy": 'ABSTRACT:empathy AND ABSTRACT:dance AND ABSTRACT:observation',
     "non_dancers_learning_to_move": 'ABSTRACT:novices AND ABSTRACT:dance AND ABSTRACT:learning',
+    "conditions_shape_movement": 'ABSTRACT:affordances AND ABSTRACT:movement AND (ABSTRACT:learning OR ABSTRACT:skill)',
     "embodying_a_character": 'ABSTRACT:acting AND ABSTRACT:embodiment',
 }
 # What every dance shares. Lessons for people who believe they cannot dance: slug, title, searches (free, yt-dlp).
@@ -423,7 +428,11 @@ FOUNDATIONS = [
     (MOVEMENT_TALKS, "How movement directors work", ["movement director interview how I work with actors", "Polly Bennett movement director interview",
                                                      "movement coach explains how an actor learned to move like a real person", "what does a movement director do",
                                                      "movement direction masterclass for actors", "movement director panel discussion the role of movement",
-                                                     "Laban efforts explained for actors", "how actors transform their body for a role movement coach interview"]),
+                                                     "Laban efforts explained for actors", "how actors transform their body for a role movement coach interview",
+                                                     # others of the craft, named in the sources read on 30 November 2026 (the newspaper article the
+                                                     # owner supplied, the panel he named, a 2019 report on the craft's recognition, the machine's own find)
+                                                     "Ellen Kane choreographer movement director interview", "Shelley Maxwell movement director interview",
+                                                     "Vanessa Ewan movement direction for actors", "Ayse Tashkiran movement directors in conversation"]),
 ]
 # In a paper database "dance" is also the honeybee's waggle dance, and those papers are cited most: keep the search on people.
 PEOPLE = (" AND (ABSTRACT:participants OR ABSTRACT:students OR ABSTRACT:dancers OR ABSTRACT:learners OR ABSTRACT:adults OR ABSTRACT:children)"
