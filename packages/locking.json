@@ -1,0 +1,389 @@
+{
+  "schema": "package-pilot-1",
+  "slug": "locking",
+  "name": "Locking",
+  "built_on": "2026-12-01",
+  "built_by": "by hand, for the pilot of five dances (INTELLIGENCE_PICTURE.md, 'The package'); nothing here was written from general knowledge: every statement names its particles",
+  "grades": {
+    "0": "a model wrote it, no source: not shown",
+    "1": "one source",
+    "2": "two independent sources of one kind",
+    "3": "sources of different kinds agree",
+    "4": "a named person who dances it confirmed it",
+    "5": "learners learned from it"
+  },
+  "particles": [
+    {
+      "id": "RECORD",
+      "kind": "encyclopedia, read by the machine",
+      "title": "The research record of run 80 (research_results/locking.json): nine quote-checked claims, all from the English Wikipedia article 'Locking (dance)'",
+      "url": "https://en.wikipedia.org/wiki/Locking_(dance)",
+      "language": "en",
+      "read_on": "2026-11-30",
+      "how_read": "by the research stage; each claim checked against a quotation",
+      "note": "four other Wikipedias are listed as sources and gave no claim; one 'book' attached from the Internet Archive has nothing to do with the dance (a wrong particle, not used)"
+    },
+    {
+      "id": "W-en",
+      "kind": "encyclopedia",
+      "title": "Wikipedia (English): Locking (dance), the list of signature moves",
+      "url": "https://en.wikipedia.org/wiki/Locking_(dance)",
+      "language": "en",
+      "read_on": "2026-12-01",
+      "how_read": "by hand, from the excerpt a web search returned"
+    },
+    {
+      "id": "FOUNDER",
+      "kind": "the dance's own people",
+      "title": "campbellock.dance, 'About Locking', part 5: Don Campbellock's signature moves (the site of the dance's originator)",
+      "url": "https://campbellock.dance/about-locking/the-campbellock-aka-locking-moves/",
+      "language": "en",
+      "read_on": "2026-12-01",
+      "how_read": "by hand, from the excerpt a web search returned",
+      "note": "the originator's side: says the moves were never planned, and tells how the point began"
+    },
+    {
+      "id": "STEEZY",
+      "kind": "teacher's lesson, written",
+      "title": "STEEZY: What is Locking?",
+      "url": "https://www.steezy.co/posts/what-is-locking",
+      "language": "en",
+      "read_on": "2026-12-01",
+      "how_read": "by hand, from the excerpt a web search returned",
+      "note": "a dance school's history and move list"
+    },
+    {
+      "id": "RB1",
+      "kind": "dance journalism",
+      "title": "Red Bull: Street dance history, locking pioneers",
+      "url": "https://www.redbull.com/us-en/street-dance-history-locking-pioneers",
+      "language": "en",
+      "read_on": "2026-12-01",
+      "how_read": "by hand, from the excerpt a web search returned",
+      "note": "a sponsor's dance pages; names the pioneers"
+    },
+    {
+      "id": "RB2",
+      "kind": "dance journalism",
+      "title": "Red Bull: History of street dance; Explore the crews and moments that made locking history",
+      "url": "https://www.redbull.com/us-en/history-of-street-dance",
+      "language": "en",
+      "read_on": "2026-12-01",
+      "how_read": "by hand, from the excerpt a web search returned"
+    },
+    {
+      "id": "FANWIKI",
+      "kind": "unreliable, set aside",
+      "title": "A fan wiki on hip-hop (copies the encyclopedia article in part)",
+      "url": "https://hiphopdatabase.fandom.com/wiki/Locking_(dance)",
+      "language": "en",
+      "read_on": "2026-12-01",
+      "how_read": "by hand, from the excerpt a web search returned",
+      "note": "not independent of the encyclopedia; kept only because it carries the older wording of the origin story"
+    },
+    {
+      "id": "LESSON",
+      "kind": "teacher's lesson, on video",
+      "title": "Locking Dance Choreography Tutorial for Beginners (FitLara Dance)",
+      "url": "https://www.youtube.com/watch?v=uuxFumbQ3WM",
+      "language": "en",
+      "read_on": "2026-11-30",
+      "how_read": "by the machine's lesson study in run 80 (pedagogy/videos/uuxFumbQ3WM.json); identity read by one model",
+      "note": "three moves inside a short routine counted 5-6-7-8"
+    },
+    {
+      "id": "VID2",
+      "kind": "lesson on video, not watched",
+      "title": "How to LOCK, an in-depth tutorial (JoeyTheJAM)",
+      "url": "https://www.youtube.com/watch?v=d4jXQmXnvzo",
+      "language": "en",
+      "read_on": "2026-12-01",
+      "how_read": "found by the crawl; the mentor's study read its teaching method, the library's lesson study never watched it",
+      "note": "unread for steps"
+    },
+    {
+      "id": "VID3",
+      "kind": "lesson on video, not watched",
+      "title": "Locking dance video tutorial, 23 basics (Funky Bros Locking)",
+      "url": "https://www.youtube.com/watch?v=y7_cQiktu7Y",
+      "language": "en",
+      "read_on": "2026-12-01",
+      "how_read": "found by the crawl; never watched",
+      "note": "unread: by its title the fullest list of basics"
+    },
+    {
+      "id": "MOTION",
+      "kind": "motion data, not read",
+      "title": "AIST++: 3D dance motion in ten genres, locking among them",
+      "url": "https://google.github.io/aistplusplus_dataset/factsfigure.html",
+      "language": "en",
+      "read_on": "2026-12-01",
+      "how_read": "named in INTELLIGENCE_PICTURE.md, row 18; not opened",
+      "note": "for the mentor that sees; its videos have their own terms of use"
+    }
+  ],
+  "statements": [
+    {
+      "id": "L1",
+      "part": "the dance",
+      "a_learner_acts_on_it": true,
+      "statement": "The lock is a sudden freeze out of fast movement into a held position, timed to the striking moments of the music.",
+      "particles_that_agree": [
+        "RECORD",
+        "STEEZY"
+      ],
+      "kinds_that_agree": [
+        "encyclopedia",
+        "teacher's lesson"
+      ],
+      "grade": 3,
+      "grade_on_the_repository_alone": 1,
+      "why": "the article says where the name comes from; a school describes the same freeze and its timing"
+    },
+    {
+      "id": "L2",
+      "part": "the dance",
+      "a_learner_acts_on_it": true,
+      "statement": "The dance is a vocabulary of named moves around the lock: points, wrist rolls, giving yourself five, the Scoo B Doo, the Skeeter Rabbit, knee drops and splits.",
+      "particles_that_agree": [
+        "W-en",
+        "FOUNDER",
+        "STEEZY",
+        "RB2",
+        "LESSON"
+      ],
+      "kinds_that_agree": [
+        "encyclopedia",
+        "the dance's own people",
+        "teacher's lesson",
+        "dance journalism"
+      ],
+      "grade": 3,
+      "grade_on_the_repository_alone": 2,
+      "why": "the originator's site calls his signature moves the fundamentals; the article, a school, a journalist and the studied lesson name the same moves",
+      "open": "which move each source names differs; what the body does in each is written down only by the article"
+    },
+    {
+      "id": "L3",
+      "part": "the dance",
+      "a_learner_acts_on_it": true,
+      "statement": "It is improvised: the dancer chooses from the moves as the music and the people around suggest; nothing in it was planned as a set sequence.",
+      "particles_that_agree": [
+        "W-en",
+        "FOUNDER"
+      ],
+      "kinds_that_agree": [
+        "encyclopedia",
+        "the dance's own people"
+      ],
+      "grade": 3,
+      "grade_on_the_repository_alone": 1,
+      "why": "the article and the originator's own site say the same"
+    },
+    {
+      "id": "L4",
+      "part": "the dance",
+      "a_learner_acts_on_it": false,
+      "statement": "Don Campbell made it in Los Angeles at the end of the 1960s ('Campbellocking'); his group, the Lockers, formed in 1973 with Toni Basil; television (Soul Train) carried it across the United States.",
+      "particles_that_agree": [
+        "RECORD",
+        "STEEZY",
+        "RB1",
+        "RB2",
+        "FOUNDER"
+      ],
+      "particles_that_differ": [
+        "RB1",
+        "FANWIKI"
+      ],
+      "kinds_that_agree": [
+        "encyclopedia",
+        "teacher's lesson",
+        "dance journalism",
+        "the dance's own people"
+      ],
+      "grade": 3,
+      "grade_on_the_repository_alone": 1,
+      "why": "four kinds agree on the man, the place, the group and the programme",
+      "open": "which dance he was failing at when the lock appeared: the record's quote-checked claim says the Robot Shuffle; dance journalism and an older copy of the article say the Funky Chicken. A quotation proves that the source says it, not that it is so"
+    },
+    {
+      "id": "L5",
+      "part": "the dance",
+      "a_learner_acts_on_it": false,
+      "statement": "Why the point: it began as his answer to people who laughed at him, and it stayed a way of playing to whoever is watching.",
+      "particles_that_agree": [
+        "RECORD",
+        "FOUNDER"
+      ],
+      "kinds_that_agree": [
+        "encyclopedia",
+        "the dance's own people"
+      ],
+      "grade": 3,
+      "grade_on_the_repository_alone": 1,
+      "why": "the article and the originator's site tell the same beginning: 'the reason for a movement' that the mentor's research looks for"
+    },
+    {
+      "id": "L6",
+      "part": "the dance",
+      "a_learner_acts_on_it": false,
+      "statement": "Dress is part of it: striped socks, knickers, large collars and hats.",
+      "particles_that_agree": [
+        "RECORD",
+        "RB2"
+      ],
+      "kinds_that_agree": [
+        "encyclopedia"
+      ],
+      "grade": 1,
+      "grade_on_the_repository_alone": 1,
+      "why": "the list of garments is the article's alone; a journalist says only that the group set the fashion"
+    },
+    {
+      "id": "L7",
+      "part": "the dance",
+      "a_learner_acts_on_it": true,
+      "statement": "Knee drops and splits belong to it and need protection for the knees.",
+      "particles_that_agree": [
+        "RECORD",
+        "RB2"
+      ],
+      "kinds_that_agree": [
+        "encyclopedia"
+      ],
+      "grade": 1,
+      "grade_on_the_repository_alone": 1,
+      "why": "a journalist names the moves too; only the article speaks of protection, which is the part a learner acts on"
+    },
+    {
+      "id": "L8",
+      "part": "the dance",
+      "a_learner_acts_on_it": false,
+      "statement": "It is alive: danced at today's competitions, and some of its first dancers still teach.",
+      "particles_that_agree": [
+        "RECORD",
+        "RB1"
+      ],
+      "kinds_that_agree": [
+        "encyclopedia",
+        "dance journalism"
+      ],
+      "grade": 3,
+      "grade_on_the_repository_alone": 1,
+      "why": "two kinds"
+    },
+    {
+      "id": "L9",
+      "part": "the dance",
+      "a_learner_acts_on_it": true,
+      "statement": "Dancers tend to pause and rise on the second and fourth beats to mark the lock.",
+      "particles_that_agree": [
+        "RECORD"
+      ],
+      "kinds_that_agree": [
+        "encyclopedia"
+      ],
+      "grade": 1,
+      "grade_on_the_repository_alone": 1,
+      "why": "one sentence of the article"
+    },
+    {
+      "id": "T1",
+      "part": "the teaching",
+      "a_learner_acts_on_it": true,
+      "statement": "A first lesson: the muscle lock, then a point, then the Scooby Doo, joined into a short routine counted 5-6-7-8.",
+      "particles_that_agree": [
+        "LESSON"
+      ],
+      "kinds_that_agree": [
+        "teacher's lesson"
+      ],
+      "grade": 1,
+      "grade_on_the_repository_alone": 1,
+      "why": "one lesson on video; two fuller lessons were found and not watched"
+    },
+    {
+      "id": "T2",
+      "part": "the teaching",
+      "a_learner_acts_on_it": true,
+      "statement": "Images teachers use: 'show your bicep muscles' for the muscle lock, 'Uncle Sam' for the point.",
+      "particles_that_agree": [
+        "LESSON"
+      ],
+      "kinds_that_agree": [
+        "teacher's lesson"
+      ],
+      "grade": 1,
+      "grade_on_the_repository_alone": 1,
+      "why": "one lesson"
+    },
+    {
+      "id": "T3",
+      "part": "the teaching",
+      "a_learner_acts_on_it": true,
+      "statement": "A mistake named: moving both legs where one is enough.",
+      "particles_that_agree": [
+        "LESSON"
+      ],
+      "kinds_that_agree": [
+        "teacher's lesson"
+      ],
+      "grade": 1,
+      "grade_on_the_repository_alone": 1,
+      "why": "one lesson"
+    },
+    {
+      "id": "T4",
+      "part": "the teaching",
+      "a_learner_acts_on_it": false,
+      "statement": "Whom to watch: Don Campbell and the Lockers, Damita Jo Freeman, Tony GoGo, Scoo B Doo, on the television recordings of the 1970s.",
+      "particles_that_agree": [
+        "RB1",
+        "RB2",
+        "W-en",
+        "STEEZY"
+      ],
+      "kinds_that_agree": [
+        "dance journalism",
+        "encyclopedia",
+        "teacher's lesson"
+      ],
+      "grade": 3,
+      "grade_on_the_repository_alone": 1,
+      "why": "three kinds name the same people; no recording was watched or checked"
+    }
+  ],
+  "verdict": {
+    "statements": 13,
+    "a_learner_acts_on": 8,
+    "of_those_at_grade_3": 3,
+    "of_those_at_grade_3_on_the_repository_alone": 0,
+    "below_the_draft_line": [
+      "L7",
+      "L9",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "confirmed_by_a_person": 0,
+    "in_words": "What the dance is stands well: the lock, its vocabulary, that it is improvised, where it came from and why its dancers point (grade 3, four kinds of source). How to teach it stands on one lesson. On the starting line it is one item short (a checked hero video)."
+  },
+  "what_it_cost": {
+    "web_requests": 1,
+    "sources_read_by_hand": "excerpts of the article's move list, the originator's site, a school's page and two pages of dance journalism",
+    "particles_already_in_the_repository": 2,
+    "particles_added": 5,
+    "particles_found_but_unread": 3,
+    "set_aside_as_unreliable": 1
+  },
+  "what_the_machine_lacked": [
+    "All nine of its claims come from one article, though it lists four more; one 'book' it attached is about something else.",
+    "It holds one side of a disagreement as a checked claim (which dance he was failing at) and cannot know that other sources say otherwise.",
+    "It does not read the dance's own people: here the originator's own site, which gives the reason for the point and says the moves were never planned.",
+    "It does not read dance journalism, which names the people to watch.",
+    "Two of the three lessons found were not watched; the fullest by its title ('23 basics') is among them.",
+    "Nobody who dances it has been asked."
+  ],
+  "not_yet_in_this_package": "The music and the world (INTELLIGENCE_PICTURE.md, 'The package grows', 1 December 2026): no recording checked, no place, dress or word of its own as data."
+}
