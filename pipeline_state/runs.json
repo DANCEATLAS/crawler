@@ -1,24 +1,5 @@
 [
  {
-  "stage": "discover",
-  "started": "2026-11-01T16:06:35Z",
-  "finished": "2026-11-01T16:07:34Z",
-  "counters": {
-   "harvested": 3766,
-   "dup_qid": 111,
-   "already_known": 887,
-   "dup_name": 106,
-   "deferred": 1630,
-   "not_dance_like": 10,
-   "queued_new": 40
-  },
-  "notes": [
-   "candidate queue: 173 queued, 277 tracked"
-  ],
-  "errors": [],
-  "version": "v3.2"
- },
- {
   "stage": "research",
   "started": "2026-11-01T16:07:34Z",
   "finished": "2026-11-01T17:37:50Z",
@@ -7446,6 +7427,31 @@
   },
   "notes": [
    "catalogue built: {'generated_at': '2026-11-30T07:29:40Z', 'count': 1451, 'with_hero': 1189, 'hero_qc_pass': 900, 'deep_profiles': 754, 'movie_ready': 221, 'with_albums': 60, 'with_images': 519, 'with_tutorials': 308, 'content_ready': 1177, 'new_from_pipeline': 559, 'retired': 122, 'counters': {'retired_by_audit': 122, 'new_rejected_hidden': 238, 'new_publish': 559, 'existing_research_rejected': 63, 'existing_reject': 63, 'existing_publish': 195, 'new_review_hidden': 178, 'existing_review': 92, 'country_corrected': 17, 'region_corrected': 11}, 'pipeline': 'v3.3', 'research_gates': {'unreviewed': 542, 'publish': 754, 'review': 92, 'reject': 63}}"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "pictures",
+  "started": "2026-11-30T07:30:52Z",
+  "finished": "2026-11-30T07:31:35Z",
+  "counters": {
+   "searched": 8,
+   "searched_in_openverse_only": 8,
+   "nothing_found": 3,
+   "pictures_kept": 16,
+   "pictures_left_out": 12,
+   "profiles_given_a_picture": 4,
+   "profiles_given_a_picture_from_openverse": 4,
+   "nothing_kept": 1,
+   "waiting": 0,
+   "llm_calls": 6,
+   "llm_failures": 0,
+   "llm_requests": 5,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "profiles with a picture: 0; without one and due for a search: 8 (8 of them in Openverse only); this run: 8"
   ],
   "errors": [],
   "version": "v3.3"
