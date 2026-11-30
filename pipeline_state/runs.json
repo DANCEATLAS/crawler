@@ -1,23 +1,5 @@
 [
  {
-  "stage": "hero_qc",
-  "started": "2026-11-01T17:49:35Z",
-  "finished": "2026-11-01T18:02:16Z",
-  "counters": {
-   "videos_fetched": 132,
-   "verdict_fail": 14,
-   "replaced": 8,
-   "verdict_pass": 46,
-   "evicted_for_recrawl": 6,
-   "llm_calls": 77
-  },
-  "notes": [
-   "hero qc targets: 60 of 1119 heroes (vision=True)"
-  ],
-  "errors": [],
-  "version": "v3.2"
- },
- {
   "stage": "build",
   "started": "2026-11-01T18:02:16Z",
   "finished": "2026-11-01T18:02:29Z",
@@ -7471,6 +7453,31 @@
   },
   "notes": [
    "catalogue built: {'generated_at': '2026-11-30T08:11:31Z', 'count': 1451, 'with_hero': 1202, 'hero_qc_pass': 900, 'deep_profiles': 754, 'movie_ready': 221, 'with_albums': 60, 'with_images': 521, 'with_tutorials': 312, 'content_ready': 1177, 'new_from_pipeline': 559, 'retired': 122, 'counters': {'retired_by_audit': 122, 'new_rejected_hidden': 238, 'new_publish': 559, 'existing_research_rejected': 63, 'existing_reject': 63, 'existing_publish': 195, 'new_review_hidden': 178, 'existing_review': 92, 'country_corrected': 17, 'region_corrected': 11}, 'pipeline': 'v3.3', 'research_gates': {'unreviewed': 542, 'publish': 754, 'review': 92, 'reject': 63}}"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "teaching",
+  "started": "2026-11-30T08:14:47Z",
+  "finished": "2026-11-30T08:22:36Z",
+  "counters": {
+   "talks_named_by_the_owner_added": 3,
+   "basics_lessons_found": 3,
+   "science_thin": 2,
+   "science_ok": 4,
+   "paper_thin": 4,
+   "method_ok": 15,
+   "mentor_look_ok": 12,
+   "llm_calls": 39,
+   "llm_failures": 1,
+   "llm_requests": 37,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "teachers ranked: 781; lessons to study for method: 15 (budget 12, 3 on the basics, 1 of them a teacher's talk; 3 read once more for the practices added since they were read, 156 such lessons waiting); engine on",
+   "model trouble: unusable_answer 1",
+   "teaching research: 168 lessons of 154 teachers studied (168 with the mentor look), 75 topic notes and 29 paper notes, 33 practices with two or more kinds of evidence"
   ],
   "errors": [],
   "version": "v3.3"

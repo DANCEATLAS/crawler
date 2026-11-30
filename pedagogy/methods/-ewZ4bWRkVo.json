@@ -6,7 +6,7 @@
  "teacher": "Social Dance Online",
  "teacher_key": "social-dance-online",
  "teacher_score": 65.8,
- "analysed_at": "2026-11-17T21:42:48Z",
+ "analysed_at": "2026-11-30T08:20:30Z",
  "url": "https://www.youtube.com/watch?v=-ewZ4bWRkVo",
  "comments_read": 60,
  "schema": 3,
@@ -17,73 +17,76 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teachers introduce a specific waltz step, demonstrate it with a partner, and then break it down into separate footwork for leaders and followers. They emphasize the importance of connection and alignment, providing clear, step-by-step instructions for each movement. They also offer tips on how to navigate the dance floor and maintain a consistent rhythm.",
-  "signature": "The teachers use the term 'leaders' and 'followers' instead of 'men' and 'women', which is inclusive and helpful for same-sex couples.",
+  "teacher_system": "The instructors introduce seven beginner waltz steps, breaking each down into leader and follower footwork with side and front camera angles. They explain body alignment and frame principles before demonstrating how to connect the steps smoothly.",
+  "signature": "Dividing every pattern strictly into separate leader and follower walk-throughs with side-by-side comparisons of weight shifts.",
   "screen": {
    "views": [
     "front",
-    "back",
-    "side"
+    "side",
+    "split_screen"
    ],
-   "on_screen": [
-    "step_names"
-   ],
-   "editing": [
-    "loop_replay"
-   ]
+   "on_screen": [],
+   "editing": []
   },
   "practices": [
    {
     "tag": "chunking",
-    "t": "1:30",
-    "what": "The teacher breaks down the basic box step into separate footwork for leaders and followers."
+    "t": "1:19",
+    "what": "Teach the basic box step for leaders and followers separately before dancing together."
    },
    {
-    "tag": "repetition",
-    "t": "1:48",
-    "what": "The teacher repeats the basic box step for leaders and followers to ensure clarity."
-   },
-   {
-    "tag": "mirror_view",
-    "t": "2:09",
-    "what": "The teacher turns sideways to show the footwork from a different angle."
+    "tag": "counts_and_rhythm",
+    "t": "1:36",
+    "what": "Count 1-2-3, 4-5-6 aloud while marking foot positions on the floor."
    },
    {
     "tag": "layering",
-    "t": "3:05",
-    "what": "The teacher explains the basic frame and connection between partners."
+    "t": "2:57",
+    "what": "Break down upper body frame, elbow heights, and offset alignment after footwork."
    },
    {
     "tag": "chunking",
-    "t": "5:37",
-    "what": "The teacher breaks down the progressive step into separate footwork for leaders and followers."
+    "t": "5:39",
+    "what": "Introduce the progressive step, showing how it differs from the box by moving down the floor."
    },
    {
     "tag": "chunking",
-    "t": "8:05",
-    "what": "The teacher breaks down the hesitation step into separate footwork for leaders and followers."
+    "t": "7:45",
+    "what": "Learn the hesitation step to create a slower, breathing break in the dance action."
+   },
+   {
+    "tag": "counts_and_rhythm",
+    "t": "8:09",
+    "what": "Speak counts slowly to demonstrate how timing changes during a hesitation step."
    }
   ],
   "adaptations": [
    {
-    "t": "4:02",
-    "difficulty": "The frame may feel awkward or uncomfortable for some learners.",
-    "adjustment": "The teacher suggests adjusting the distance and width of the frame to suit individual comfort.",
+    "t": "2:13",
+    "difficulty": "Stepping flat-footed",
+    "adjustment": "Step with a slight heel lead",
     "kind": "easier"
    },
    {
-    "t": "4:44",
-    "difficulty": "Maintaining diaphragm contact can be challenging for beginners.",
-    "adjustment": "The teacher notes that social dancers can maintain a slightly larger distance while still focusing on alignment.",
-    "kind": "easier"
+    "t": "4:00",
+    "difficulty": "Partner distance and height differences",
+    "adjustment": "Adjust frame width and arm placement",
+    "kind": "different_body"
+   },
+   {
+    "t": "8:51",
+    "difficulty": "Keeping up with full tempo",
+    "adjustment": "Slow down footwork counts for the hesitation",
+    "kind": "slower"
    }
   ],
   "entry_points": [
+   "count_first",
    "feet_first"
   ],
   "pace": {
    "talk_vs_move": "balanced",
-   "seconds_before_first_movement": 29,
+   "seconds_before_first_movement": 119,
    "pieces_taught": 3
   },
   "mentor": {
@@ -96,8 +99,13 @@
    "beliefs": [
     {
      "t": "0:01",
-     "belief": "Anyone can learn to dance for social events, weddings, or cruises.",
+     "belief": "Anyone can learn the waltz with a few fundamental moves to feel confident.",
      "about": "who_can_dance"
+    },
+    {
+     "t": "7:47",
+     "belief": "Dancing should offer moments to breathe and enjoy the movement together.",
+     "about": "what_dancing_is_for"
     }
    ],
    "feelings": [
@@ -144,32 +152,52 @@
   "learner_voice": {
    "struggles": [
     {
-     "theme": "follower's steps are hard to learn when facing the camera",
+     "theme": "Learning follower parts while facing the camera",
+     "tag": "other",
+     "count": 1
+    },
+    {
+     "theme": "In-person learning is generally easier than video",
      "tag": "other",
      "count": 1
     }
    ],
    "clicked": [
     {
-     "theme": "clear and thorough breakdown of steps",
+     "theme": "Clear breakdowns and appropriate detail level",
      "tag": "other",
-     "count": 5
+     "count": 3
+    },
+    {
+     "theme": "Use of leader and follower terminology",
+     "tag": "other",
+     "count": 3
+    },
+    {
+     "theme": "Showing common beginner mistakes",
+     "tag": "other",
+     "count": 1
     }
    ],
    "requests": [],
    "meant": [
     {
-     "theme": "helped them feel confident for prom or events",
+     "theme": "Surprising a partner or preparing for prom and weddings",
      "tag": "other",
-     "count": 3
+     "count": 6
+    },
+    {
+     "theme": "Best dance tutorial found on YouTube",
+     "tag": "other",
+     "count": 4
     }
    ]
   },
-  "limits": "The video only covers the first three steps of the seven mentioned in the title, and the camera angles for the follower's steps could be improved for better visibility."
+  "limits": "The video only covers the first three of the promised seven steps within the 600-second window."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-17T21:46:31Z",
   "attempts": 1,

@@ -3,31 +3,28 @@
  "what_this_is": "The reading list of the mentor's study. A finding is shown only when the words quoted for it were found in the source. Most studies are about learning movement in general, not dance. Read by a machine, not yet checked by a person.",
  "counts": {
   "topics": 89,
-  "read": 71,
-  "next": 6,
-  "waiting": 3,
-  "thin": 9,
+  "read": 75,
+  "next": 3,
+  "waiting": 0,
+  "thin": 11,
   "no_sources": 0,
   "unanswered": 0,
   "owner_topics": 23,
-  "owner_read": 12,
+  "owner_read": 16,
   "papers": 29,
   "papers_shown": 29,
-  "findings_checked": 305,
+  "findings_checked": 317,
   "searches": 58,
-  "searches_asked": 18
+  "searches_asked": 19
  },
  "a_night": {
   "topics": 6,
   "papers": 4
  },
  "next": [
-  "movement_direction",
-  "laban_movement_analysis",
-  "embodying_a_character",
-  "imitation_of_a_person",
-  "recognising_a_mover",
-  "kinesthetic_empathy"
+  "emotion_in_the_body",
+  "somatic_practice",
+  "non_dancers_learning_to_move"
  ],
  "groups": [
   {
@@ -694,61 +691,221 @@
     {
      "key": "movement_direction",
      "name": "movement direction",
-     "state": "next",
+     "state": "thin",
      "tags": [
       "character_and_attitude",
       "reason_for_the_movement"
-     ]
+     ],
+     "on": "2026-11-30"
     },
     {
      "key": "laban_movement_analysis",
      "name": "laban movement analysis",
-     "state": "next",
+     "state": "thin",
      "tags": [
       "reason_for_the_movement",
       "imagery"
-     ]
+     ],
+     "on": "2026-11-30"
     },
     {
      "key": "embodying_a_character",
      "name": "embodying a character",
-     "state": "next",
+     "state": "read",
      "tags": [
       "character_and_attitude",
       "imagery"
+     ],
+     "on": "2026-11-30",
+     "principle": "Embodying a role requires experiencing inner feelings, motives, and tasks parallel to the character rather than merely copying outer shapes.",
+     "for_the_teacher": [
+      "Ask learners to explore the inner motives, feelings, and tasks behind a dance movement rather than just focusing on the physical shape."
+     ],
+     "findings": [
+      {
+       "finding": "Stanislavski's system requires the actor to experience feelings analogous to those of the character.",
+       "quote": "This system is based on \"experiencing a role.\" This principle demands that as an actor, you should \"experience feelings analogous\" to those that the character experiences \"each and every time you do it.\"",
+       "source": "https://en.wikipedia.org/wiki/Stanislavski%27s_system"
+      },
+      {
+       "finding": "The actor must think, want, strive, and behave truthfully in logical sequence within the character.",
+       "quote": "Stanislavski defines the actor's \"experiencing\" as playing \"credibly\", by which he means \"thinking, wanting, striving, behaving truthfully, in logical sequence in a human way, within the character, and in complete parallel to it\"",
+       "source": "https://en.wikipedia.org/wiki/Stanislavski%27s_system"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Stanislavski%27s_system",
+       "title": "Stanislavski's system",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      }
      ]
     },
     {
      "key": "imitation_of_a_person",
      "name": "imitation of a person",
-     "state": "next",
+     "state": "read",
      "tags": [
       "watch_the_masters",
       "demo_first"
+     ],
+     "on": "2026-11-30",
+     "principle": "Imitation is guided by the overarching goal of an action rather than by copying every movement as a whole, meaning learners decompose observed actions into a hierarchy of goals and sub-goals.",
+     "for_the_teacher": [
+      "Explicitly state the primary goal or destination of a movement before demonstrating the details so the learner can anchor their imitation to that objective.",
+      "Break down complex movements into a hierarchy of smaller sub-goals rather than expecting the learner to copy the whole phrase at once."
+     ],
+     "findings": [
+      {
+       "finding": "Imitation performance and the motor system are strongly influenced by the specific goal of the action being performed.",
+       "quote": "Behavioral studies reveal that imitation performance and the motor system are strongly influenced by the goal of the action to be performed.",
+       "source": "https://europepmc.org/article/MED/12122033"
+      },
+      {
+       "finding": "Imitators do not copy a movement as a whole, but break it down into hierarchically ordered aspects with a main goal.",
+       "quote": "According to GOADI, the imitator does not imitate the observed movement as a whole, but rather decomposes it into its separate aspects. These aspects are hierarchically ordered, and the highest aspect becomes the imitator's main goal.",
+       "source": "https://europepmc.org/article/MED/12689376"
+      },
+      {
+       "finding": "Leaders in joint action naturally emphasize kinematic parameters and reduce movement variability to make their movements more predictable and communicative.",
+       "quote": "In particular, they selectively emphasized kinematic parameters and reduced movement variability to provide the partner with implicit cues regarding the action to be jointly performed.",
+       "source": "https://europepmc.org/article/MED/23503771"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/12122033",
+       "title": "Modulation of motor and premotor activity during imitation of target-directed actions",
+       "authors": "Koski L, Wohlschläger A, Bekkering H, Woods RP, Dubeau MC, Mazziotta JC, Iacoboni M.",
+       "year": "2002",
+       "journal": "Cerebral cortex (New York, N.Y. : 1991)"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/12689376",
+       "title": "Action generation and action perception in imitation: an instance of the ideomotor principle",
+       "authors": "Wohlschläger A, Gattis M, Bekkering H.",
+       "year": "2003",
+       "journal": "Philosophical transactions of the Royal Society of London. Series B, Biological sciences"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/23503771",
+       "title": "Kinematics fingerprints of leader and follower role-taking during cooperative joint actions",
+       "authors": "Sacheli LM, Tidoni E, Pavone EF, Aglioti SM, Candidi M.",
+       "year": "2013",
+       "journal": "Experimental brain research"
+      }
      ]
     },
     {
      "key": "recognising_a_mover",
      "name": "recognising a mover",
-     "state": "next",
+     "state": "read",
      "tags": [
       "watch_the_masters",
       "learner_as_dancer"
+     ],
+     "on": "2026-11-30",
+     "principle": "Human perception is highly sensitive to biological motion and shaped by prior experience with actions, meaning that observing and performing movements actively builds our neural capacity to understand them.",
+     "for_the_teacher": [
+      "Present clear full-body movement demonstrations so learners can leverage their natural sensitivity to biological motion."
+     ],
+     "findings": [
+      {
+       "finding": "The human neural network for biological motion relies heavily on the observer's prior experience with those movements, which facilitates embodied learning.",
+       "quote": "The neural network for biological motion is highly sensitive to the observer's prior experience with the action's biological motions, allowing for embodied learning.",
+       "source": "https://en.wikipedia.org/wiki/Biological_motion"
+      },
+      {
+       "finding": "Expert performers show heightened sensitivity to biological motion within their specific domain of expertise compared to non-experts.",
+       "quote": "Compared to people who do not know how to dance, expert dancers show more sensitiveness to the biological motion from the dance style of their expertise.",
+       "source": "https://en.wikipedia.org/wiki/Biological_motion"
+      },
+      {
+       "finding": "The coding of visual and motor actions within the same mirror neuron structures indicates that action perception is influenced by both visual input and motor experience.",
+       "quote": "The coding of both visual and motor actions within same set of neurons suggests that biological motion understanding and perception is influenced by not only the visual information of the motion but also by the observer's experience with the biological motion.",
+       "source": "https://en.wikipedia.org/wiki/Biological_motion"
+      },
+      {
+       "finding": "Infants and humans naturally explore the world and learn by giving preferential attention to social stimuli such as faces and biological motion.",
+       "quote": "Long before infants reach, crawl or walk, they explore the world by looking: they look to learn and to engage, giving preferential attention to social stimuli, including faces, face-like stimuli and biological motion.",
+       "source": "https://europepmc.org/article/MED/28700580"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Biological_motion",
+       "title": "Biological motion",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/28700580",
+       "title": "Infant viewing of social scenes is under genetic control and is atypical in autism",
+       "authors": "Constantino JN, Kennon-McGill S, Weichselbaum C, Marrus N, Haider A, Glowinski AL, Gillespie S, Klaiman C, Klin A, Jones W.",
+       "year": "2017",
+       "journal": "Nature"
+      }
      ]
     },
     {
      "key": "kinesthetic_empathy",
      "name": "kinesthetic empathy",
-     "state": "next",
+     "state": "read",
      "tags": [
       "watch_the_masters",
       "social_connection"
+     ],
+     "on": "2026-11-30",
+     "principle": "Mirroring movements and gestures fosters empathy, rapport, and emotional connection by allowing individuals to subconsciously align their physical states and intentions with others.",
+     "for_the_teacher": [
+      "Use mirroring exercises where the teacher and student alternate between leading and following to build rapport and kinaesthetic empathy.",
+      "Encourage students to observe and mimic the teacher's posture and gestures to help them better understand the intended emotion or attitude of a movement."
+     ],
+     "when_it_does_not_apply": "Individuals with autism or other social difficulties may be less likely to engage in or benefit from mirroring due to differences in social awareness and motor chain reactions.",
+     "findings": [
+      {
+       "finding": "Mirroring helps individuals build rapport and feel more connected by creating a sense of shared attitudes and ideas.",
+       "quote": "Mirroring can establish rapport with the individual who is being mirrored, as the similarities in nonverbal gestures allow the individual to feel more connected with the person exhibiting the mirrored behavior.",
+       "source": "https://en.wikipedia.org/wiki/Mirroring"
+      },
+      {
+       "finding": "Mirroring is a foundational method in dance movement therapy that is used to foster empathy and therapeutic attunement.",
+       "quote": "Mirroring is a foundational method used in Dance Movement Therapy (DMT), assumed to foster empathy and therapeutic attunement, yet its embodied dynamics remain insufficiently studied.",
+       "source": "https://europepmc.org/article/PPR/PPR1220888"
+      },
+      {
+       "finding": "Kinaesthetic empathy involves embodied decision-making that shapes emotional understanding through the observation and prediction of movement.",
+       "quote": "Our findings emphasize the role of kinaesthetic empathy, in which embodied decision-making responds to predicted inner states, shaping and modulating emotional understanding throughout the filming process.",
+       "source": "https://europepmc.org/article/MED/40896333"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Mirroring",
+       "title": "Mirroring",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      },
+      {
+       "url": "https://europepmc.org/article/PPR/PPR1220888",
+       "title": "Tracing the invisible: Quantifying mirroring and embodied attunement in dyadic and triadic Dance Movement Therapy",
+       "authors": "Makris S, Langley B, Page R, Perris E, Karkou V, Cazzato V.",
+       "year": "2026"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/40896333",
+       "title": "Kinaesthetic empathy through the lens of the cinematographer: physiological and phenomenological alignments in the act of creation",
+       "authors": "Primett W, Mukhina K, Burak Yilmaz M, Rietdijk W, Tikka P.",
+       "year": "2025",
+       "journal": "Frontiers in neuroscience"
+      }
      ]
     },
     {
      "key": "emotion_in_the_body",
      "name": "emotion in the body",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "character_and_attitude",
       "feel_and_groove"
@@ -757,7 +914,7 @@
     {
      "key": "somatic_practice",
      "name": "somatic practice",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "checks_in",
       "feel_and_groove"
@@ -766,7 +923,7 @@
     {
      "key": "non_dancers_learning_to_move",
      "name": "non dancers learning to move",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "dance_is_for_everyone",
       "body_adaptation"
@@ -5349,6 +5506,6 @@
    ]
   }
  ],
- "fingerprint": "0acd0cfb43f56719",
+ "fingerprint": "5e80e89ed3f6fee2",
  "updated": "2026-11-30"
 }
