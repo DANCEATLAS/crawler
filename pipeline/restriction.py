@@ -23,6 +23,7 @@ import hashlib
 import json
 import os
 import re
+import calendar
 import time
 
 from .common import jload, load_state, log, now_iso, save_state
@@ -30,6 +31,7 @@ from .common import jload, load_state, log, now_iso, save_state
 STATE = "restriction_readings.json"
 VERSION = 1
 SETTLED = ("restricted", "open", "unclear")
+AGAIN_HOURS = 6
 SYSTEM = (
     "You read one researched profile of a dance for a library that teaches dances to the general public. Answer one "
     "question from the profile's own words only: may this dance be taught to anybody today, or do the profile's words "
@@ -112,13 +114,13 @@ def weigh(first, second=None):
     return "unclear"
 
 
-def read(rec, llm, turn=0):
+def read(rec, llm):
     """Ask the question of one profile. Returns the entry for the state file; its verdict is restricted, open, unclear,
     one_reading (a second reader was needed and there was none to ask today) or failed."""
     text = text_of(rec)
     writers = {m for m in llm.gemini_models(False) if "lite" not in m}       # the flash models are the writer's
     cheap = llm.askable(avoid=writers)
-    rest = set(cheap[:1]) if (turn % 2 and len(cheap) > 1) else set()        # the two cheap models take turns at the first reading
+    rest = set(cheap[:1]) if len(cheap) > 1 else set()        # the first reading: not the model the other stages ask first (identity.check)
     ask = dict(strong=False, temperature=0.0, max_tokens=700)
     entry = {"version": VERSION, "fingerprint": fingerprint(rec), "asked_at": now_iso(), "readings": []}
     first = _reading(llm.json(SYSTEM, "THE PROFILE\n" + text, avoid=(writers | rest) or None, **ask), text)
@@ -190,8 +192,8 @@ def targets(budget, only=None, results_dir="research_results"):
         if e.get("version") == VERSION and e.get("fingerprint") == fingerprint(rec):
             if e.get("verdict") in SETTLED:
                 continue
-            try:
-                if now - time.mktime(time.strptime(str(e.get("asked_at"))[:10], "%Y-%m-%d")) < 3 * 86400:
+            try:      # no second reader in that run (the other model's day was used up), or no answer: the next run, six hours on at least
+                if now - calendar.timegm(time.strptime(str(e.get("asked_at"))[:19], "%Y-%m-%dT%H:%M:%S")) < AGAIN_HOURS * 3600:
                     continue
             except Exception:
                 pass
@@ -208,11 +210,11 @@ def run_block(llm, rep, budget, only=None):
     rep.note(f"profiles marked by keywords alone, to read for a restriction: {len(todo)}")
     readings = load_state(STATE, {}) or {}
     misses, found = 0, []
-    for turn, (slug, rec) in enumerate(todo):
+    for slug, rec in todo:
         if time.time() > deadline or misses >= 3:
             rep.inc("stopped_early"); break
         try:
-            entry = read(rec, llm, turn)
+            entry = read(rec, llm)
             if isinstance((readings.get(slug) or {}).get("person"), dict):
                 entry["person"] = readings[slug]["person"]
             if entry["verdict"] in ("failed", "one_reading") and (readings.get(slug) or {}).get("verdict") == "restricted":

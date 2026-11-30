@@ -13,6 +13,13 @@ each file's title, description and categories, and a picture is kept only on a p
 The kept pictures are written to pipeline_state/picture_finds.json and into the research record's own "images" (it
 had none), so the catalogue, the episode packs, the readiness measure and the mirror need no change. Research takes them
 from the state file when a later deepening again finds none in the article.
+
+30 November 2026, a fourth place: Openverse, the catalogue of openly licensed photographs (most of them on Flickr).
+After every dance had been looked for in the three Wikimedia places, 186 dances on the way to the starting line still
+had no picture, 20 of them nothing else missing; for 95 the places gave only pictures of something else and for 76
+nothing at all. They are mostly social and popular dances (zydeco, waacking, rueda de casino, the Carolina shag), which
+people photograph and Commons hardly holds. Each of them is looked for once more, in the new place only; a dance
+searched from now on is looked for in all four. The same reader decides, on the title and the photographer's tags.
 """
 import json
 import os
@@ -21,16 +28,21 @@ STATE = "picture_finds.json"
 VERSION = 1              # bump to search and read again
 RETRY_DAYS = 45          # a dance with nothing kept is looked for again after this long (Commons grows)
 KEEP = 6
-ASK = 12
+ASK = 12                 # at most this many from the Wikimedia places go to the reader
+MORE = 8                 # and this many from Openverse
+PLACES = 2               # how many kinds of place there are to look in: 1 the Wikimedia places, 2 and Openverse.
+                         # A dance whose search knew fewer is looked for in the new place, once, without waiting RETRY_DAYS.
 UNSERVED_IN_A_ROW = 3
+NOT_REACHED_IN_A_ROW = 3 # Openverse did not answer for this many dances in a row: the rest of the run does not ask it
 LANGUAGES = ("es", "fr", "de", "it", "pt", "ru", "uk", "pl", "nl", "tr", "ja", "zh", "ar", "hi", "id", "el", "cs", "sv", "hu", "ro", "bg", "sr", "ca", "he", "fa", "ko")
 
 SYSTEM = (
     "You check pictures for a library of dances. Every picture in the list was found near the dance: in the Wikimedia "
-    "Commons category of its Wikidata item, on the Wikipedia article about it in another language, or by searching "
-    "Commons for its name. Many show something else: a musician or a band, a singer's portrait, an instrument, a map, "
+    "Commons category of its Wikidata item, on the Wikipedia article about it in another language, by searching "
+    "Commons for its name, or by searching Openverse (openly licensed photographs, most of them on Flickr) for its "
+    "name. Many show something else: a musician or a band, a singer's portrait, an instrument, a map, "
     "a diagram, a building, a poster, another dance, or a thing that merely shares the name. You see only each file's "
-    "title, description and categories, never the picture.\n"
+    "title, description and categories or tags, never the picture.\n"
     "For every picture answer one word:\n"
     "  yes    - the text shows that the picture shows THIS dance: people dancing it, its dancers in their dress, or an "
     "old drawing, painting or photograph of it;\n"
@@ -46,16 +58,18 @@ def kept(slug, finds):
     return [dict(i) for i in (c.get("kept") or []) if isinstance(i, dict) and i.get("url")] if c.get("version") == VERSION else []
 
 
-def candidates(rec, sources=None):
-    """Pictures found near the dance, the surest place first; each says where it was found. Returns the list and the
-    number of places that could not be reached (so "the source was down" is never written down as "nothing there")."""
+def candidates(rec, sources=None, wikimedia=True, openverse=True):
+    """Pictures found near the dance, the surest place first; each says where it was found. Returns the list, the
+    number of Wikimedia places that could not be reached (so "the source was down" is never written down as "nothing
+    there"), and whether Openverse was asked and answered.
+    wikimedia=False: the Wikimedia places were searched not long ago; only Openverse is looked in."""
     if sources is None:
         from . import sources
     p = rec.get("profile") or {}
     qid = rec.get("wikidata_qid")
     out, seen, down = [], set(), [0]
 
-    def look(where, fn, *args):
+    def look(where, fn, *args, into=None):
         try:
             items = fn(*args)
         except Exception:
@@ -64,24 +78,29 @@ def candidates(rec, sources=None):
         for i in (items if isinstance(items, list) else []):
             if isinstance(i, dict) and i.get("url") and i["url"] not in seen:
                 seen.add(i["url"])
-                out.append(dict(i, found_in=where))
+                (out if into is None else into).append(dict(i, found_in=where))
         return items
-    if qid:
-        ent = sources.wikidata_entity(qid) or {}
-        for cat in ((ent.get("claims") or {}).get("commons_category") or [])[:1]:
-            look("the Commons category of its Wikidata item", sources.commons_category_images, cat)
-        links = look(None, sources.wikidata_sitelinks, qid) or {}
-        langs = [l for l in LANGUAGES if l in links] + sorted(l for l in links if l not in LANGUAGES and l != "en")
-        for lang in langs[:6]:
+    names = [n for n in [p.get("name") or rec.get("name")] + [a for a in (p.get("aliases") or []) if isinstance(a, str)][:2] if n]
+    if wikimedia:
+        if qid:
+            ent = sources.wikidata_entity(qid) or {}
+            for cat in ((ent.get("claims") or {}).get("commons_category") or [])[:1]:
+                look("the Commons category of its Wikidata item", sources.commons_category_images, cat)
+            links = look(None, sources.wikidata_sitelinks, qid) or {}
+            langs = [l for l in LANGUAGES if l in links] + sorted(l for l in links if l not in LANGUAGES and l != "en")
+            for lang in langs[:6]:
+                if len(out) >= ASK:
+                    break
+                look(f"the article about it in the {lang} Wikipedia", sources.wiki_images_in, lang, links[lang])
+        for n in names:
             if len(out) >= ASK:
                 break
-            look(f"the article about it in the {lang} Wikipedia", sources.wiki_images_in, lang, links[lang])
-    names = [p.get("name") or rec.get("name")] + [a for a in (p.get("aliases") or []) if isinstance(a, str)][:2]
-    for n in [n for n in names if n]:
-        if len(out) >= ASK:
-            break
-        look("a search of Wikimedia Commons for its name", sources.commons_images_search, n)
-    return out[:ASK], down[0]
+            look("a search of Wikimedia Commons for its name", sources.commons_images_search, n)
+    out, wikimedia_down, answered, more = out[:ASK], down[0], False, []
+    if openverse and names:
+        # its own places in the list: a dance for which Commons gives twelve pictures of something else is still looked for here
+        answered = look("a search of Openverse for its name", sources.openverse_images, names[0], into=more) is not None
+    return out + more[:MORE], wikimedia_down, answered
 
 
 def ask(llm, rec, found):
@@ -92,7 +111,7 @@ def ask(llm, rec, found):
              "country": p.get("country"), "what_it_is": str(p.get("tagline") or "")[:220]}
     listed = [{"n": i + 1, "file": str(f.get("title") or "")[:160], "description": str(f.get("description") or "")[:300],
                "categories": str(f.get("categories") or "")[:300], "found_in": f.get("found_in")} for i, f in enumerate(found)]
-    out = llm.json(SYSTEM, json.dumps({"dance": dance, "pictures": listed}, ensure_ascii=False), temperature=0.0, max_tokens=1500)
+    out = llm.json(SYSTEM, json.dumps({"dance": dance, "pictures": listed}, ensure_ascii=False), temperature=0.0, max_tokens=2200)
     if not isinstance(out, dict) or not isinstance(out.get("pictures"), list):
         return None
     said = {}
@@ -140,9 +159,10 @@ def run(budget=60, only=None, today=None):
             jsave(os.path.join(RESULTS_DIR, slug + ".json"), rec)
             rep.inc("put_back")
             continue
-        if f.get("version") == VERSION and str(f.get("searched_at") or "")[:10] > (today - dt.timedelta(days=RETRY_DAYS)).isoformat():
+        recent = f.get("version") == VERSION and str(f.get("searched_at") or "")[:10] > (today - dt.timedelta(days=RETRY_DAYS)).isoformat()
+        if recent and int(f.get("places") or 1) >= PLACES:
             continue
-        todo.append((slug, rec))
+        todo.append((slug, rec, recent))     # recent: the Wikimedia places were searched not long ago, only the new place is due
 
     def rank(slug):   # the dances a picture would bring to the line first, then the nearest, then the published
         v = line.get(slug) or {}
@@ -151,19 +171,43 @@ def run(budget=60, only=None, today=None):
         return (0 if teachable and "picture" in missing else 1, len(missing) if teachable else 99,
                 0 if (qindex.get(slug) or {}).get("publish_gate") == "publish" else 1, slug)
     todo.sort(key=lambda t: rank(t[0]))
-    rep.note(f"profiles with a picture: {have}; without one and due for a search: {len(todo)}; this run: {min(max(0, budget), len(todo))}")
-    in_a_row = 0
-    for slug, rec in todo[:max(0, budget)]:
-        found, down = candidates(rec)
+    rep.note(f"profiles with a picture: {have}; without one and due for a search: {len(todo)} ({sum(1 for t in todo if t[2])} of them in Openverse only); this run: {min(max(0, budget), len(todo))}")
+    in_a_row, misses, openverse, looked = 0, 0, True, 0
+    for slug, rec, recent in todo:
+        if looked >= max(0, budget):
+            break
+        if recent and not openverse:
+            continue                         # only Openverse is due for this dance, and it is not answering in this run
+        looked += 1
+        prev = (finds.get(slug) or {}) if recent else {}
+        found, down, answered = candidates(rec, wikimedia=not recent, openverse=openverse)
         rep.inc("searched")
+        if recent:
+            rep.inc("searched_in_openverse_only")
         if down:
             rep.inc("places_not_reached", down)
+        if openverse:
+            misses = 0 if answered else misses + 1
+            if not answered:
+                rep.inc("openverse_not_reached")
+            if misses >= NOT_REACHED_IN_A_ROW:
+                openverse = False
+                rep.note(f"Openverse did not answer for {misses} dances in a row: the rest of this run looks in the Wikimedia places only")
+                rep.inc("openverse_given_up")
+
+        def remember(more=None):
+            """What this search found, added to what an earlier search of the other places found. A dance for which
+            Openverse did not answer keeps the lower number of places, and is looked for there on the next run."""
+            entry = dict(prev, searched_at=prev.get("searched_at") or now_iso(), version=VERSION, places=PLACES if answered else PLACES - 1,
+                         found=int(prev.get("found") or 0) + len(found), kept=list(prev.get("kept") or []))
+            entry.update(more or {})
+            finds[slug] = entry
+            save_state(STATE, finds)
         if not found:
-            if down:   # a source was down: the dance keeps its place and is looked for again on the next run
+            if down or (recent and not answered):   # a source was down: the dance keeps its place and is looked for again on the next run
                 rep.inc("search_incomplete")
                 continue
-            finds[slug] = {"searched_at": now_iso(), "version": VERSION, "found": 0, "kept": []}
-            save_state(STATE, finds)
+            remember()
             rep.inc("nothing_found")
             continue
         before = llm.unserved
@@ -179,8 +223,7 @@ def run(budget=60, only=None, today=None):
         in_a_row = 0
         good = [_stored(f) for f, v in zip(found, verdicts) if v == "yes"][:KEEP]
         if good or not down:   # nothing kept while a source was down is not a finished search
-            finds[slug] = {"searched_at": now_iso(), "version": VERSION, "found": len(found), "no": verdicts.count("no"), "unsure": verdicts.count("unsure"), "kept": good}
-            save_state(STATE, finds)
+            remember({"no": int(prev.get("no") or 0) + verdicts.count("no"), "unsure": int(prev.get("unsure") or 0) + verdicts.count("unsure"), "kept": good})
         rep.inc("pictures_kept", len(good))
         rep.inc("pictures_left_out", len(found) - len(good))
         if good:
@@ -189,6 +232,8 @@ def run(budget=60, only=None, today=None):
             if slug in rindex:
                 rindex[slug]["images"] = len(good)
             rep.inc("profiles_given_a_picture")
+            if any("Openverse" in str(i.get("found_in") or "") for i in good):
+                rep.inc("profiles_given_a_picture_from_openverse")
         else:
             rep.inc("nothing_kept")
         log(f"PICTURES {slug}: kept {len(good)} of {len(found)}")

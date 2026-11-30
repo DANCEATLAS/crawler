@@ -20,6 +20,7 @@ is watched (the record then carries identity_card and is not read again here).
 """
 import glob
 import os
+import calendar
 import time
 
 from .common import jload, jsave, load_state, log, now_iso
@@ -108,21 +109,23 @@ def _reading(jd):
     return {"verdict": jd["verdict"], "shows": str(jd.get("shows") or "").strip()[:120], "why": str(jd.get("why") or "").strip()[:220]}
 
 
-def check(rec, kind, card_text, llm, title="", turn=0):
+def check(rec, kind, card_text, llm, title=""):
     """Read one studied video against the dance's card. Changes rec in place and returns the verdict: this_dance, another
     (two models both said so: the record's status changes and its old status is kept beside it), unsure, one_reading
     (the first model said "another" and there was no second model to ask today), failed.
     A record that an earlier reading took out is read the same way: it stands again when this reading says "this_dance"
     or "unsure", and stays out otherwise (also while a second reader is awaited).
-    turn: the cheap models take turns at the first reading, so neither one's day is used up while the other is needed
-    for a second reading."""
+    The first reading goes to the cheap model the night's other questions do not ask first, the second to the other one:
+    each answers 500 questions a day, the other stages ask the newer one first, and a reading that finds its second
+    reader spent has to wait a day (30 November 2026: of 189 videos read in turns the newer model flagged 11 and the
+    older one 20, and two "another" from two models is the same verdict whoever reads first)."""
     user = ("WHAT THE LIBRARY SAYS THE DANCE IS\n" + card_text + "\n\nWHAT A STUDY WROTE DOWN ABOUT THE VIDEO\n"
             + (lesson_text(rec) if kind == "lesson" else show_text(rec, title)))
     writers = {m for m in llm.gemini_models(False) if "lite" not in m}     # the flash models are the writer's
     ask = dict(strong=False, temperature=0.0, max_tokens=300)
     out = {"version": VERSION, "asked_at": now_iso(), "readings": []}
     cheap = llm.askable(avoid=writers)
-    rest = set(cheap[:1]) if (turn % 2 and len(cheap) > 1) else set()
+    rest = set(cheap[:1]) if len(cheap) > 1 else set()
     first = _reading(llm.json(SYSTEM, user, avoid=(writers | rest) or None, **ask))
     model = llm.last_model
     if first is None:
@@ -176,8 +179,8 @@ def targets(budget, only=None, root="."):
             if idn.get("version") == VERSION:
                 if idn.get("verdict") in FINAL:
                     continue
-                try:      # no second reader that day, or no answer: the next day
-                    if now - time.mktime(time.strptime(str(idn.get("asked_at"))[:19], "%Y-%m-%dT%H:%M:%S")) < 20 * 3600:
+                try:      # no second reader in that run (the other model's day was used up), or no answer: the next run, six hours on at least
+                    if now - calendar.timegm(time.strptime(str(idn.get("asked_at"))[:19], "%Y-%m-%dT%H:%M:%S")) < 6 * 3600:
                         continue
                 except Exception:
                     pass
@@ -201,7 +204,7 @@ def run_block(llm, rep, budget, only=None):
     cat = (jload(os.path.join("public", "catalog", "dances.app.json"), {}) or {}).get("styles") or {}
     heroes = jload("hero_results.json", {}) or {}
     misses, taken = 0, []
-    for turn, (kind, path, rec, slug) in enumerate(todo):
+    for kind, path, rec, slug in todo:
         if time.time() > deadline or misses >= 3:
             rep.inc("stopped_early"); break
         style = cat.get(slug) or {}
@@ -212,7 +215,7 @@ def run_block(llm, rep, budget, only=None):
             h = heroes.get(slug) or {}
             title = h.get("title") if rec.get("youtube_id") in (h.get("hero_video_youtube_id"), h.get("failed_hero")) else ""
             was_out = taken_out(rec)
-            verdict = check(rec, kind, text, llm, title or "", turn=turn)
+            verdict = check(rec, kind, text, llm, title or "")
             jsave(path, rec)
             rep.inc("identity_" + verdict)
             misses = misses + 1 if verdict == "failed" else 0

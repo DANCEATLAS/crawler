@@ -404,6 +404,64 @@ def commons_images_search(name, limit=8):
         return commons_file_info(picture_titles(files)[:limit], categories=True, strict=True)
     return cached("commons-image-search:" + norm(name), fetch) or []   # an unreachable source raises: the caller must not take that for an empty one
 
+# ----------------------------------------------------------------- Openverse (openly licensed photographs, most of them on Flickr)
+OPENVERSE_API = "https://api.openverse.org/v1/images/"
+# Licences that allow reuse and change, with or without a share-alike condition: what Commons accepts too. The
+# non-commercial and no-derivatives licences Openverse also lists are left out.
+OPENVERSE_LICENCES = {"by": "CC BY", "by-sa": "CC BY-SA", "cc0": "CC0", "pdm": "Public Domain Mark"}
+_OPENVERSE = {"asked": 0, "last": 0.0}
+
+def openverse_images(name, limit=8):
+    """Openly licensed photographs that Openverse lists for the dance's name (30 November 2026: 186 dances on the way to
+    the starting line lacked a licensed picture after every Wikimedia place had been searched, most of them social and
+    popular dances that Commons hardly holds and Flickr does). Only the licences above, only pictures of at least
+    600 x 400. Found by a name: read before use (pipeline/pictures.py).
+    The API is used without a key, so sparingly: one question at a time, at least 3.5 seconds apart, and at most
+    OPENVERSE_MAX a run (its published description names no numbers for use without a key; a refusal is waited out once).
+    Past that, and whenever Openverse does not answer with a list, this raises like any source that cannot be reached."""
+    if len(norm(name)) < 4:
+        return []
+
+    def one(q):
+        if _OPENVERSE["asked"] >= int(os.environ.get("OPENVERSE_MAX", "100")):
+            raise RuntimeError("the run's questions to Openverse are used up")
+        wait = _OPENVERSE["last"] + 3.5 - time.time()
+        if 0 < wait <= 10:
+            time.sleep(wait)
+        _OPENVERSE["asked"] += 1
+        _OPENVERSE["last"] = time.time()
+        j = get_json(OPENVERSE_API + "?" + urllib.parse.urlencode({"q": q, "license": ",".join(OPENVERSE_LICENCES), "page_size": "20"}), retries=1)
+        if not isinstance(j, dict) or not isinstance(j.get("results"), list):
+            raise ValueError("Openverse answered without a list of results")
+        return j["results"]
+
+    def fetch():
+        # the name as a phrase, with the word "dance" unless the name says it: a pony, a jerk and a skank are other things too
+        word = "" if re.search(r"\b(dance|dances|dancing|danse|danza|baile|tanz)\b", norm(name)) else " dance"
+        rows = one(f'"{name}"{word}')
+        if not rows and word:
+            rows = one(f'"{name}"')
+        out = []
+        for r in rows:
+            if not isinstance(r, dict):
+                continue
+            lic = OPENVERSE_LICENCES.get(str(r.get("license") or "").lower())
+            w, h = r.get("width") or 0, r.get("height") or 0
+            if not lic or r.get("mature") or w < 600 or h < 400 or not str(r.get("url") or "").startswith("https://") or not str(r.get("foreign_landing_url") or "").startswith("http"):
+                continue
+            lic = (lic + " " + str(r.get("license_version") or "")).strip()
+            creator, provider = str(r.get("creator") or "").strip(), str(r.get("provider") or r.get("source") or "").strip()
+            tags = [str(t.get("name") or "").strip() for t in (r.get("tags") or []) if isinstance(t, dict)]
+            out.append({"title": str(r.get("title") or "").strip()[:200], "url": r["url"], "thumb": r["url"], "width": w, "height": h,
+                        "license": lic, "license_url": r.get("license_url"), "artist": creator[:200], "description": "",
+                        "source_page": r["foreign_landing_url"],
+                        # the credit as Openverse words it (title, creator, licence and the licence's address), and the page the
+                        # photograph is on: a credit shown as plain text then still says where the work is
+                        "attribution": ((str(r.get("attribution") or "").strip()[:400] or " / ".join(x for x in (creator, provider, lic) if x)) + " Source: " + r["foreign_landing_url"]).strip(),
+                        "categories": "; ".join(t for t in tags if t)[:300]})
+        return out[:limit]
+    return cached("openverse:" + norm(name), fetch) or []   # an unreachable source raises: the caller must not take that for an empty one
+
 # ----------------------------------------------------------------- reference footage (licensed video, for the future generator)
 def footage_relevant(name, title, desc):
     """A film counts as reference footage when the dance is in its title, or the item is about dancing and names the dance

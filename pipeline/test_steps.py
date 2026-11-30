@@ -247,6 +247,7 @@ class QueueTests(unittest.TestCase):
         # nearest the line first; of a dance's lessons the one whose teacher was heard counting; one lesson a dance; nothing asked twice
         self.assertEqual([(slug, rec["youtube_id"]) for slug, path, rec in picked], [("near", "n2"), ("again", "a1"), ("far", "f1")])
         self.assertEqual([slug for slug, path, rec in pedagogy.pick_step_targets(1)], ["near"])
+        self.assertEqual((pedagogy.pick_step_targets(0), len(pedagogy.pick_step_targets(10 ** 6))), ([], 3))        # none means none; the whole queue, for the stage's note
         self.assertEqual([slug for slug, path, rec in pedagogy.pick_step_targets(10, only={"far"})], ["far"])
         # a differing pair is asked again after a month, not before
         jsave(os.path.join(pedagogy.VIDEOS_DIR, "f1.json"), lesson("far", "f1", steps_study={"version": pedagogy.STEPS_VERSION, "status": "differ", "asked_at": days_ago(10)}))

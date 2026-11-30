@@ -274,6 +274,44 @@ class LookedForAgainTests(TemporaryProject):
         self.assertEqual((tried, cache["empty"]), (["empty"], {"n": 0, "at": today, "v": crawler.TUT_RULE, "rej": True}))
         self.assertEqual(self.crawl(["empty"], cache, {"empty": found("e1")})[0], [])
 
+    def test_a_dance_whose_lessons_did_not_give_what_it_lacks_is_looked_for_once_more(self):
+        # 30 November 2026: half of the studied lessons name no mistake; of 50 lessons asked for their steps 28 had no counting and in 10 the
+        # readers differed. 53 dances had only such lessons, 19 of them one item from the starting line, and none was ever looked for again
+        today = crawler.time.strftime("%Y-%m-%d")
+        studied = lambda vid, slug, status="ok", steps=None: self.save(f"pedagogy/videos/{vid}.json", dict({"youtube_id": vid, "slug": slug, "status": status}, **({"steps_study": {"status": steps}} if steps else {})))
+        for vid, slug, status, steps in (("a1", "stuck", "ok", "no_counts"), ("a2", "stuck", "ok", "differ"), ("p1", "not-asked-yet", "ok", None), ("w1", "second-reader-awaited", "ok", "one_reading"),
+                                         ("b1", "one-unwatched", "ok", "no_counts"), ("c1", "mixed", "not_a_lesson", None), ("c2", "mixed", "ok", "no_counts"),
+                                         ("d1", "has-what-a-lesson-gives", "ok", "no_counts"), ("e1", "nothing-more", "ok", "no_counts"),
+                                         ("m1", "no-mistake-named", "ok", None), ("q1", "mistakes-and-steps", "ok", "one_reading"), ("r1", "mistakes-one-unwatched", "ok", None),
+                                         ("s1", "at-the-line", "ok", None)) + tuple((f"f{i}", "long-list", "ok", "no_counts") for i in range(1, 5)):
+            studied(vid, slug, status, steps)
+        found = lambda *ids: {"lessons": [{"youtube_id": i, "lesson_status": "candidate"} for i in ids], "status": "in_review"}
+        results = {"stuck": found("a1", "a2"), "not-asked-yet": found("p1"), "second-reader-awaited": found("w1"), "one-unwatched": found("b1", "b2"), "mixed": found("c1", "c2"),
+                   "has-what-a-lesson-gives": found("d1"), "nothing-more": found("e1"), "long-list": found("f1", "f2", "f3", "f4", "f5"),
+                   "no-mistake-named": found("m1"), "mistakes-and-steps": found("q1"), "mistakes-one-unwatched": found("r1", "r2"), "at-the-line": found("s1")}
+        lacks = lambda *items: {"state": "building", "missing": list(items)}
+        line = dict({s: lacks("footwork_counts") for s in results}, **{"has-what-a-lesson-gives": lacks("picture", "hero_video"), "no-mistake-named": lacks("mistakes"),
+                                                                     "mistakes-and-steps": lacks("footwork_counts", "mistakes"), "mistakes-one-unwatched": lacks("lesson_plan"),
+                                                                     "at-the-line": {"state": "active_ready", "missing": []}})
+        cache = {s: {"n": len(v["lessons"]), "at": today, "v": crawler.TUT_RULE} for s, v in results.items()}
+        new = lambda *ids: [{"youtube_id": i, "lesson_status": "candidate"} for i in ids]
+        tried, cache, results = self.crawl(list(results), cache, results, line=line, found={"stuck": new("n1", "a2"), "mixed": new("n2"), "long-list": new("f5"), "no-mistake-named": new("n3")})
+        # counted steps alone: only when the steps question has answered for every lesson. A mistake or a lesson plan: as soon as every lesson was watched.
+        self.assertEqual(sorted(tried), ["long-list", "mistakes-and-steps", "mixed", "no-mistake-named", "nothing-more", "stuck"])
+        self.assertEqual((self.skipped["stuck"], self.skipped["mixed"], self.skipped["long-list"], self.skipped["no-mistake-named"]),
+                         ({"a1", "a2"}, {"c1", "c2"}, {"f1", "f2", "f3", "f4"}, {"m1"}))                              # what was watched is not offered again
+        self.assertEqual([[l["youtube_id"] for l in results[s]["lessons"]] for s in ("stuck", "mixed", "long-list", "nothing-more", "no-mistake-named")],
+                         [["n1", "a2", "a1"], ["n2", "c2"], ["f5", "f1", "f2", "f3", "f4"], ["e1"], ["n3", "m1"]])      # the new ones in front; a rejected one is not kept; nothing found, nothing lost
+        self.assertEqual((cache["stuck"], cache["nothing-more"], cache["mixed"]), ({"n": 3, "at": today, "v": crawler.TUT_RULE, "more": True}, {"n": 0, "at": today, "v": crawler.TUT_RULE, "more": True},
+                                                                                  {"n": 2, "at": today, "v": crawler.TUT_RULE, "rej": True, "more": True}))
+        self.assertEqual(jload("pipeline_state/crawl_report.json")["lessons"]["one_more_lesson"], 6)
+        # once: the new lesson is watched first; if it does not give it either, the dance waits the usual interval
+        self.assertEqual(self.crawl(list(results), cache, results, line=line)[0], [])
+        studied("n1", "stuck", steps="no_counts"); studied("n2", "mixed", steps="differ"); studied("f5", "long-list", steps="no_counts"); studied("n3", "no-mistake-named")
+        self.assertEqual(self.crawl(list(results), cache, results, line=line)[0], [])
+        long_ago = dict(cache, stuck=dict(cache["stuck"], at="2026-01-01"))
+        self.assertEqual(self.crawl(list(results), long_ago, results, line=line)[0], ["stuck"])
+
     def test_videos_the_study_rejected_are_left_out_of_a_new_search(self):
         items = [video("old", "Odzemek dance tutorial for beginners"), video("new", "Learn Odzemek - lesson 1")]
         with patch.object(crawler, "search_ids", return_value=["old", "new"]), patch.object(crawler, "_ytdlp_search", return_value=[]), \
@@ -315,7 +353,7 @@ class LookedForAgainTests(TemporaryProject):
         lesson = [{"youtube_id": "v", "lesson_status": "candidate"}]
         self.crawl(["a", "b", "c"], {"c": {"n": 0, "at": "2026-01-01"}}, {}, found={"a": lesson})
         report = jload("pipeline_state/crawl_report.json")
-        self.assertEqual((report["lessons"], report["stops"], report["mode"]), ({"due": 3, "looked_at": 3, "found": 1, "second_looks": 1}, [], "tutorial"))
+        self.assertEqual((report["lessons"], report["stops"], report["mode"]), ({"due": 3, "looked_at": 3, "found": 1, "second_looks": 1, "one_more_lesson": 0}, [], "tutorial"))
         self.assertRegex(report["at"], r"^20\d\d-\d\d-\d\dT\d\d:\d\d:\d\dZ$")
         self.crawl(["a", "b", "c"], {}, {}, found={"b": RuntimeError("all keys exhausted (quota)")})
         report = jload("pipeline_state/crawl_report.json")                                 # the crawl of 24 November 2026, as it would have been written

@@ -100,6 +100,15 @@ def country_lookup(name):
                 return COUNTRIES_N[n[len(pref):]]
     return None, None
 
+def country_codes(name):
+    """Every country a string names ('Bolivia and Peru', 'Albania/Kosovo'), as a set of ISO codes."""
+    out = set()
+    for part in re.split(r",|/|;|\band\b|&|\(|\)", str(name or "")):
+        iso, _ = country_lookup(part)
+        if iso:
+            out.add(iso)
+    return out
+
 ISO_TO_REGION = {v[0]: v[1] for v in COUNTRIES.values()}
 
 SACRED_CUES = ["ritual", "sacred", "ceremon", "temple", "shaman", "trance", "possession", "deity", "deities", "god", "goddess",

@@ -62,6 +62,45 @@ class CatalogueTests(TemporaryProject):
         build_catalog.attach_media("a", style, {}, {}, {})
         self.assertNotIn("tutorials", style)
 
+    def test_the_catalogue_keeps_the_old_country_beside_the_researched_one(self):
+        self.save("app_catalog.json", {"styles": {"old": {"slug": "old", "name": "old", "country": "Spain", "region": "South America"},
+                                                  "own": {"slug": "own", "name": "own", "country": "Spain", "region": "Europe", "tier": "content_ready", "profile": "Its own older text."}}})
+        q = {"publish_gate": "publish", "qc_score": 9, "is_sacred": False}
+        self.save("pipeline_state/qc_index.json", {"old": q, "own": q})
+        for slug in ("old", "own"):
+            self.save(f"research_results/{slug}.json", dict(record(slug), region="Europe"))
+            self.save(f"qc_results/{slug}.json", q)
+        build_catalog.run()
+        styles = jload("public/catalog/dances.app.json")["styles"]
+        self.assertEqual([styles["old"].get(k) for k in ("country", "country_before_research", "region", "region_before_research")], ["France", "Spain", "Europe", "South America"])
+        self.assertEqual([styles["own"].get(k) for k in ("country", "country_before_research", "region", "region_before_research", "profile")], ["Spain", None, "Europe", None, "Its own older text."])
+        with patch("builtins.print"):
+            build_catalog.regen_dance_list()
+        self.assertEqual(next(d["country"] for d in jload("dance_list.json") if d["slug"] == "old"), "France")     # the lesson search reads this list
+
+    def test_a_page_that_shows_the_research_shows_its_country(self):
+        # 30 November 2026: the old catalogue said "Italy" for Ballos beside a profile, a source and a code that say Greece,
+        # and the lesson search looked in Italian. Seventeen such names; a page with its own older text is left alone.
+        from .sync import build_payload
+        from .taxonomy import country_codes
+        self.assertEqual((country_codes("Bolivia and Peru"), country_codes("Albania/Kosovo") >= {"AL"}, country_codes("Scotland"), country_codes(""), country_codes(None)),
+                         ({"BO", "PE"}, True, {"GB"}, set(), set()))
+        rec = {"profile": {"name": "Ballos", "country": "Greece", "tagline": "A Greek island courtship dance.", "profile": "A Greek island courtship dance of the Aegean."},
+               "country_code": "GR", "region": "Europe", "researched_at": "2026-11-20T00:00:00Z"}
+        old = {"tier": "content_ready", "publish_gate": "publish", "profile": "A Greek island courtship dance of the Aegean.", "country": "Italy", "country_code": "GR", "region": "Europe"}
+        got = build_payload(rec, {"publish_gate": "publish"}, old)
+        self.assertEqual((got["country"], got["country_code"], got["region"]), ("Greece", "GR", "Europe"))
+        far = build_payload(dict(rec, profile=dict(rec["profile"], country="India"), country_code="IN", region="South Asia"), {"publish_gate": "publish"}, dict(old, country="Peru", region="South America"))
+        self.assertEqual((far["country"], far["region"]), ("India", "South Asia"))
+        same = lambda payload: "country" not in payload and "region" not in payload
+        self.assertTrue(same(build_payload(rec, {"publish_gate": "publish"}, dict(old, profile="The Afro-Mexican devil dance."))))        # its own older text: the research may have read another dance
+        self.assertTrue(same(build_payload(dict(rec, profile=dict(rec["profile"], country="Italy and Greece")), {"publish_gate": "publish"}, old)))   # the old country is among those the research names
+        self.assertTrue(same(build_payload(rec, {"publish_gate": "reject"}, old)))                                                       # research that did not pass changes nothing
+        self.assertTrue(same(build_payload(rec, {"publish_gate": "publish"}, dict(old, country="Greece"))))
+        self.assertEqual(build_payload(rec, {"publish_gate": "publish"}, dict(old, country="", region=""))["country"], "Greece")        # an empty one is filled, as before
+        fresh = build_payload(rec, {"publish_gate": "publish"}, dict(old, tier="needs_curation", profile=""))                           # a page the research fills now
+        self.assertEqual((fresh["country"], fresh["profile"]), ("Greece", "A Greek island courtship dance of the Aegean."))
+
 
 class ReadinessTests(unittest.TestCase):
     def test_generic_steps_and_unverified_recording_do_not_complete_fields(self):
