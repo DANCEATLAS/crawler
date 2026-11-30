@@ -406,7 +406,9 @@ class LLM:
     def _gemini(self, model, system, user, temperature=0.2, max_tokens=4000, image_b64=None, timeout=300, strong=False, video_url=None, video_seconds=480, video_start=0):
         parts = [{"text": user}]
         if image_b64:
-            parts.append({"inline_data": {"mime_type": "image/jpeg", "data": image_b64}})
+            # the picture's kind is told from its first bytes: a PNG or WebP sent under the name of a JPEG is not always read
+            kind = "image/png" if image_b64.startswith("iVBORw0K") else "image/webp" if image_b64.startswith("UklGR") else "image/jpeg"
+            parts.append({"inline_data": {"mime_type": kind, "data": image_b64}})
         if video_url:
             # a public YouTube URL is read by Gemini itself (nothing is downloaded here); video_seconds of it from video_start, low resolution
             parts.append({"file_data": {"file_uri": video_url},
