@@ -66,6 +66,85 @@ class LessonRuleTests(unittest.TestCase):
         self.assertEqual(self.find([video("a", "Odzemek tutorial", comments=3)], {"a": ["this is wrong", "confusing and too fast"]}), [])
 
 
+class OwnLanguageTests(unittest.TestCase):
+    """Lesson rule 3 (30 November 2026): the dance's name in the languages of its country."""
+
+    def wikipedia(self, pages):
+        asked = []
+
+        def urlopen(req, timeout=30):
+            asked.append((req.full_url, req.get_header("User-agent")))
+            answer = pages.pop(0)
+            if isinstance(answer, Exception):
+                raise answer
+            return io.BytesIO(json.dumps(answer).encode())
+        return patch.object(crawler.urllib.request, "urlopen", side_effect=urlopen), asked
+
+    def test_the_names_are_the_titles_of_the_dances_article_in_the_languages_we_can_search_in(self):
+        links = lambda *pairs: [{"lang": l, "*": title} for l, title in pairs]
+        net, asked = self.wikipedia([{"query": {"pages": {"1": {"langlinks": links(("ko", "검무 (춤)"), ("ja", "剣舞"), ("simple", "Geommu"), ("eo", "Geomuo"))}}}, "continue": {"llcontinue": "1|fr"}},
+                                     {"query": {"pages": {"1": {"langlinks": links(("fr", "Geommu (danse)"), ("zh", "劍舞"))}}}}])
+        with net:
+            self.assertEqual(crawler.other_names("https://en.wikipedia.org/wiki/Geommu_(dance)"), {"ko": "검무", "ja": "剣舞", "fr": "Geommu", "zh": "劍舞"})
+        self.assertEqual(len(asked), 2)
+        self.assertIn("titles=Geommu+%28dance%29", asked[0][0])
+        self.assertTrue(asked[0][0].startswith("https://en.wikipedia.org/w/api.php?") and "llcontinue=1%7Cfr" in asked[1][0] and "DancingAtlasCrawler" in asked[0][1])
+        self.assertEqual(crawler.other_names(""), {})                                        # no article: no names, and nobody is asked
+        net, _ = self.wikipedia([urllib.error.URLError("no route")])
+        with net, self.assertRaises(urllib.error.URLError):                                  # no answer is not "no name"
+            crawler.other_names("https://en.wikipedia.org/wiki/Geommu")
+
+    def test_a_dance_is_looked_for_in_the_languages_of_its_country_in_which_it_has_a_name(self):
+        langs = crawler.lesson_languages
+        self.assertEqual((langs("South Korea", {"ko": "검무", "ja": "剣舞"}), langs("Greece", {"el": "Καλαματιανός"}), langs("Greece", {"ru": "Каламатьянос"}), langs("United States", {"es": "x"})),
+                         (["ko"], ["el"], [], []))
+        self.assertEqual((langs("India", {"hi": "ओयिलाट्टम", "ta": "ஒயிலாட்டம்", "ml": "ഒയിലാട്ടം", "bn": "x"}), langs("United Kingdom (origin)", {}), langs("Bolivia, Peru", {"es": "Waka waka"}), langs(None, None)),
+                         (["ta", "ml"], [], ["es"], []))                                     # the regional languages before Hindi, two at most
+        self.assertEqual(sorted(l for ls in crawler.TUT_LANGS.values() for l in ls if l not in crawler.TUT_LOCAL), [])      # every language of a country can be searched in
+
+    def find(self, dance, items, native, by_query):
+        asked = []
+
+        def ytdlp(q, n=20):
+            asked.append(q)
+            return list(by_query.get(q, []))
+        with patch.object(crawler, "search_ids", side_effect=lambda q, keys, n=14: asked.append(q) or list(by_query.get(q, []))), patch.object(crawler, "_ytdlp_search", side_effect=ytdlp), \
+                patch.object(crawler, "videos", side_effect=lambda ids, keys: [i for i in items if i["id"] in ids]), patch.object(crawler, "comments", return_value=[]):
+            return crawler.lesson_eval(dance, None, native=native), asked
+
+    def test_a_lesson_titled_in_the_dances_own_script_is_asked_for_and_recognised(self):
+        greek = {"slug": "kalamatianos", "name": "Kalamatianos", "country": "Greece", "aliases": []}
+        items = [video("gr", "Καλαματιανός βήματα για αρχάριους"), video("perf", "Καλαματιανός - παράσταση"), video("other", "Τσάμικος βήματα")]
+        lessons, asked = self.find(greek, items, {"el": "Καλαματιανός"}, {"Καλαματιανός βήματα": ["gr", "perf", "other"]})
+        self.assertEqual(([l["youtube_id"] for l in lessons], lessons[0]["lesson_status"]), (["gr"], "candidate"))     # the title names the dance and a lesson, in Greek
+        self.assertEqual(asked, ["Kalamatianos dance tutorial", "Kalamatianos dance for beginners", "learn Kalamatianos dance", "Καλαματιανός χορός μάθημα", "Καλαματιανός βήματα", "Καλαματιανός tutorial"])
+        # without the Greek name the same video cannot be recognised: its title does not hold the name the atlas has
+        self.assertEqual(self.find(greek, items, None, {"Kalamatianos βήματα": ["gr"]})[0], [])
+        self.assertEqual(self.find(greek, items, None, {"Kalamatianos dance tutorial": ["perf"]})[1][3:], ["Kalamatianos χορός μάθημα", "Kalamatianos βήματα"])     # no name in the language known: the old searches
+        # a two-letter Korean name, written into a title without spaces
+        korean = {"slug": "geommu", "name": "Geommu", "country": "South Korea"}
+        lessons, asked = self.find(korean, [video("ko", "한국무용 검무배우기 1강"), video("song", "검무 공연 영상")], {"ko": "검무"}, {"검무 배우기": ["ko", "song"]})
+        self.assertEqual(([l["youtube_id"] for l in lessons], asked[3:]), (["ko"], ["검무 배우기", "검무 강좌", "검무 tutorial"]))
+        self.assertEqual((crawler.name_in("전통검무배우기", ["검무"]), crawler.name_in("a polka for you", ["olka"]), crawler.name_in("the hora step", ["hora"])), (True, False, True))
+
+    def test_the_own_language_finds_go_first_and_one_question_carries_fifty_videos(self):
+        dance = {"slug": "kalamatianos", "name": "Kalamatianos", "country": "Greece"}
+        english, own = ["e%d" % i for i in range(60)], ["g%d" % i for i in range(40)]
+        seen = []
+        with patch.object(crawler, "search_ids", return_value=english), patch.object(crawler, "_ytdlp_search", return_value=own), \
+                patch.object(crawler, "videos", side_effect=lambda ids, keys: seen.extend(ids) or []), patch.object(crawler, "comments", return_value=[]):
+            crawler.lesson_eval(dance, None, skip={"g0"}, native={"el": "Καλαματιανός"})
+        self.assertEqual((len(seen), seen[:2], seen[24:26], "g0" in seen), (50, ["g1", "g2"], ["g25", "e0"], False))
+
+    def test_lesson_words_of_many_languages_are_known(self):
+        for title in ("Пайдушко хоро стъпки", "Ужичко коло кораци", "як танцювати гопак", "Căluşarii pași de bază", "csárdás lépések kezdőknek", "آموزش رقص بندری", "สอนรำไทย รำวงมาตรฐาน",
+                      "hướng dẫn múa sạp", "הורה לימוד ריקוד", "ქართული ცეკვის გაკვეთილი", "Yallı rəqs dərsi", "Քոչարի պարի դաս", "jinsi ya kucheza chakacha", "hambo steg för steg", "halling trinn",
+                      "polka kroky", "ভরতনাট্যম নাচ শেখা", "ஒயிலாட்டம் கற்றுக்கொள்ள", "秧歌教學", "阿波踊り 講座", "탈춤 따라하기"):
+            self.assertTrue(crawler.TUT_WORD.search(title), title)
+        for title in ("Kalamatianos - Greek festival 2019", "Пайдушко хоро - ансамбъл Пирин", "秧歌表演", "a string quartet in Trinidad"):
+            self.assertFalse(crawler.TUT_WORD.search(title), title)
+
+
 class VideoServiceTests(unittest.TestCase):
     """The crawl of 24 November 2026: a video with its comments turned off answers 403; read as a spent key, it retired every
     key in turn on that one video, the lesson search ended after two dances and the viral search found nothing."""
@@ -111,7 +190,7 @@ class VideoServiceTests(unittest.TestCase):
 
 
 class LookedForAgainTests(TemporaryProject):
-    def crawl(self, dances, cache, results, env=None, found=None, line=None):
+    def crawl(self, dances, cache, results, env=None, found=None, line=None, names=None):
         self.save("dance_list.json", [dict({"publish": True, "wikipedia": "https://en.wikipedia.org/wiki/X"}, slug=s, name=s) for s in dances])
         self.save("tutorial_cache.json", cache)
         self.save("tutorial_results.json", results)
@@ -120,15 +199,25 @@ class LookedForAgainTests(TemporaryProject):
         tried = []
         self.skipped = {}
 
-        def lesson_eval(d, keys, skip=()):
+        self.named = {}
+
+        def lesson_eval(d, keys, skip=(), native=None):
             tried.append(d["slug"])
             self.skipped[d["slug"]] = set(skip)
+            self.named[d["slug"]] = native
             answer = (found or {}).get(d["slug"], [])
             if isinstance(answer, Exception):
                 raise answer
             return answer
+        asked = self.wikipedia = []
+
+        def other_names(url):
+            asked.append(url)
+            if isinstance(names, Exception):
+                raise names
+            return dict(names or {})
         with patch.object(crawler, "YT_KEYS", ["k"]), patch.object(crawler, "MODE", "tutorial"), patch.object(crawler, "lesson_eval", side_effect=lesson_eval), \
-                patch.dict("os.environ", env or {}), patch("builtins.print"):
+                patch.object(crawler, "other_names", side_effect=other_names), patch.dict("os.environ", env or {}), patch("builtins.print"):
             crawler.main()
         return tried, jload("tutorial_cache.json"), jload("tutorial_results.json")
 
@@ -203,6 +292,24 @@ class LookedForAgainTests(TemporaryProject):
             with patch.object(crawler, "HERO_BLOCKLIST", {"waka-waka": {"P1": {"reason": "not_poster"}}}):
                 crawler.pick_hero(dance, None)
         self.assertEqual(asked, ["Waka Waka Bolivia dance", "Waka Waka dance performance", "Waka Waka dance performance", "Waka Waka Bolivia dance"])
+
+    def test_a_dances_other_names_are_asked_of_wikipedia_once_and_no_answer_is_not_no_lesson(self):
+        today = crawler.time.strftime("%Y-%m-%d")
+        tried, cache, _ = self.crawl(["a", "b"], {}, {}, names={"el": "Αλφα"})
+        self.assertEqual((tried, self.named, self.wikipedia, jload("native_names.json")), (["a", "b"], {"a": {"el": "Αλφα"}, "b": {"el": "Αλφα"}}, ["https://en.wikipedia.org/wiki/X"] * 2,
+                                                                                         {s: {"at": today, "names": {"el": "Αλφα"}} for s in ("a", "b")}))
+        tried, cache, _ = self.crawl(["a", "c"], {}, {}, names={"el": "Γάμμα"})
+        self.assertEqual((self.named["a"], len(self.wikipedia)), ({"el": "Αλφα"}, 1))                 # "a" was asked before: its names are kept
+        self.save("native_names.json", {"old": {"at": "2026-01-01", "names": {"el": "Παλιό"}}})
+        self.crawl(["old"], {}, {}, names={"el": "Νέο"})
+        self.assertEqual(self.named["old"], {"el": "Νέο"})                                           # after half a year the names are asked for again
+        names = ["d%d" % i for i in range(8)]
+        tried, cache, _ = self.crawl(names, {}, {}, names=urllib.error.URLError("Wikipedia did not answer"))
+        self.assertEqual((tried, cache, len(self.wikipedia)), ([], {}, 5))                           # nobody was looked for; nothing is written down; the day stops after five
+
+    def test_the_dances_that_found_nothing_under_rule_two_are_looked_for_again_under_rule_three(self):
+        tried, cache, _ = self.crawl(["was-empty", "has"], {"was-empty": {"n": 0, "at": crawler.time.strftime("%Y-%m-%d"), "v": 2}, "has": {"n": 1, "v": 2}}, {"has": {"lessons": [{"youtube_id": "v"}]}})
+        self.assertEqual((crawler.TUT_RULE, tried, cache["was-empty"]["v"]), (3, ["was-empty"], 3))
 
     def test_the_crawl_writes_down_what_it_did_and_every_part_that_ended_early(self):
         lesson = [{"youtube_id": "v", "lesson_status": "candidate"}]

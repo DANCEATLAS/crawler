@@ -80,7 +80,7 @@ def main(argv=None):
             elif st == "research":
                 from . import research; results[st] = research.run(budget_new=budget("RESEARCH_NEW", a.new), budget_enrich=budget("RESEARCH_ENRICH", a.enrich), only=only)
             elif st == "qc":
-                from . import qc; results[st] = qc.run(only=only)
+                from . import qc; results[st] = qc.run(only=only, readings=None if daily else _env_int("RESTRICTION_BACKLOG", 250))
             elif st == "hero_qc":
                 from . import hero_qc; results[st] = hero_qc.run(budget=budget("HERO_QC_BUDGET", a.budget), use_vision=not a.no_vision, only=only)
             elif st == "pedagogy":

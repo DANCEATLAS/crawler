@@ -108,9 +108,10 @@ def evaluate(style, rec, qc, lessons=(), shows=()):
     put("study_video", False, lesson=bool(L), performance=bool(S))
     put("picture", bool(rec.get("images") or rec.get("footage") or style.get("images")))
     # Teaching is withheld when the writer, reading the sources, called the dance sacred or restricted, or the original
-    # catalogue marked it so. A bare keyword hit ("ceremony" in a page about court ballet) is not a restriction: it is
-    # recorded as ritual_context so the lesson carries the cultural note and a reviewer looks first.
-    sacred = bool(p.get("is_sacred") or (style.get("_is_sacred") and style.get("origin") != "pipeline"))
+    # catalogue marked it so, or a reading of the profile found a restriction in its own words (pipeline/restriction.py:
+    # the judging stage writes that into its index). A bare keyword hit ("ceremony" in a page about court ballet) is not
+    # a restriction: it is recorded as ritual_context so the lesson carries the cultural note and a reviewer looks first.
+    sacred = bool(p.get("is_sacred") or (style.get("_is_sacred") and style.get("origin") != "pipeline") or qc.get("restriction") == "restricted")
     ritual = bool(rec.get("sacred_cue_flag")) and not sacred
     need = STORY if sacred else tuple(k for k, _ in ITEMS)
     missing = [k for k in need if not got.get(k)]
