@@ -13,6 +13,7 @@ of how the best teachers teach. pipeline/episodes.py follows it when it writes t
 atlas is built on the same evidence rather than on one teacher's habits. The playbook grows a little every day; nothing is
 ever extracted twice; a video that cannot be read is retried after 30 days.
 """
+import calendar
 import difflib
 import os, re, json, glob, time, math
 from collections import Counter, defaultdict
@@ -407,7 +408,7 @@ def pick_step_targets(budget, only=None):
             if st.get("status") in ("ok", "no_counts"):
                 continue
             try:
-                age = (now - time.mktime(time.strptime(str(st.get("asked_at"))[:10], "%Y-%m-%d"))) / 86400
+                age = (now - calendar.timegm(time.strptime(str(st.get("asked_at"))[:10], "%Y-%m-%d"))) / 86400      # the date is a UTC date: read it as one, whatever the machine's time zone
             except Exception:
                 age = 999
             if age < (1 if st.get("status") in ("one_reading", "failed") else RETRY_DAYS):     # no second reader that day: the next day has one
@@ -436,7 +437,7 @@ def pick_targets(budget, only=None):
             return False
         t = v.get("attempted_at") or v.get("analysed_at") or ""
         try:
-            return today - time.mktime(time.strptime(t[:10], "%Y-%m-%d")) >= wait_days(v) * 86400
+            return today - calendar.timegm(time.strptime(t[:10], "%Y-%m-%d")) >= wait_days(v) * 86400
         except Exception:
             return True
     line = (load_state("active_ready.json", {}) or {}).get("profiles") or {}
@@ -488,7 +489,7 @@ def pick_performances(budget, only=None):
         prev = done.get(yid)
         if prev:
             try:
-                if now - time.mktime(time.strptime((prev.get("analysed_at") or "")[:10], "%Y-%m-%d")) < wait_days(prev) * 86400:
+                if now - calendar.timegm(time.strptime((prev.get("analysed_at") or "")[:10], "%Y-%m-%d")) < wait_days(prev) * 86400:
                     continue
             except Exception:
                 pass
