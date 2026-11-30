@@ -13,6 +13,7 @@ of how the best teachers teach. pipeline/episodes.py follows it when it writes t
 atlas is built on the same evidence rather than on one teacher's habits. The playbook grows a little every day; nothing is
 ever extracted twice; a video that cannot be read is retried after 30 days.
 """
+import difflib
 import os, re, json, glob, time, math
 from collections import Counter, defaultdict
 from .common import jload, jsave, load_state, log, warn, Report, LLM, now_iso, norm
@@ -112,6 +113,179 @@ def keep_or_save(path, rec):
     return rec["status"]
 
 # ------------------------------------------------------------------ candidate selection
+# ------------------------------------------------------------------ the steps question: the steps with the teacher's own counts
+# The first study of a lesson asks how the teacher teaches, sixteen things in one question, and its list of steps is often
+# one line for the whole lesson ("basic step, counts 1-8"). On 30 November 2026, of the 505 dances on the way to the starting
+# line 423 lacked the steps with their counts; 57 of those had a studied lesson, and in 42 of them the first study had heard
+# the teacher count. This second question asks one thing of such a lesson: the steps, each with the teacher's count and the
+# time it is shown. It is asked of two different models, and it counts only when their counts agree.
+STEPS_VERSION = 1
+STEPS_SECONDS = 480
+STEPS_SYSTEM = """You are writing down the steps a dance teacher teaches in a public tutorial video, each with the teacher's own count, for a dance encyclopedia. Report only what is seen and heard in the part of the video you are given.
+Output a single JSON object:
+{"teaches_steps": true|false  (the teacher breaks the dance down into steps; false for a talk, a performance, or a follow-along with no breakdown),
+ "counts_aloud": true|false  (while showing the steps the teacher counts or names the rhythm: numbers, "quick, slow", syllables, or counts written on screen),
+ "counting": "<how the teacher counts, e.g. 1-2-3 / 5-6-7-8 / quick-quick-slow / and-1-and-2>",
+ "steps": [{"t": "m:ss", "name": "<the step as the teacher calls it, or a plain name>",
+            "counts": "<the counts this step takes, as the teacher counts them, e.g. 1-2 / 3&4 / slow>",
+            "feet": "<what the feet do on these counts: which foot, where it goes, where the weight is>",
+            "body": "<arms, turn or direction of travel, when shown>"}],
+ "pattern": "<how the steps join into the basic pattern and how it repeats, one or two lines>",
+ "cannot_tell": "<what could not be seen or heard: feet out of frame, speed, a language you could not follow>"}
+Rules: list the steps in the order the teacher shows them, one entry for each step the teacher shows separately, not one entry for the whole dance.
+"t" is the time in the video where the teacher shows that step. Never invent a time.
+"counts" is the teacher's own count for that step. If the teacher does not count a step, leave its "counts" empty. Never work counts out from the music yourself.
+At most 12 steps. An empty list when the video shows no breakdown. Do not transcribe speech: describe."""
+COUNT_TOKEN = re.compile(r"[1-9]|&|\b(?:and|quick|slow|one|two|three|four|five|six|seven|eight)\b", re.I)
+WORD_COUNT = {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6", "seven": "7", "eight": "8", "and": "&"}
+
+
+def _seconds(t):
+    """'m:ss' or 'h:mm:ss' as seconds; None for anything else (a time that cannot be read is no time)."""
+    try:
+        parts = [int(x) for x in str(t).strip().split(":")]
+    except ValueError:
+        return None
+    if not 2 <= len(parts) <= 3 or any(x < 0 for x in parts) or any(x > 59 for x in parts[1:]):
+        return None
+    return sum(x * 60 ** i for i, x in enumerate(reversed(parts)))
+
+
+def steps_window(rec):
+    """Where the steps question looks: from a little before the breakdown the first study marked, when it marked one; eight minutes.
+    The first study saw only the first eight minutes, so a breakdown that begins late was cut short there."""
+    for p in (rec.get("extraction") or {}).get("lesson_structure") or []:
+        if isinstance(p, dict) and p.get("segment") in ("breakdown", "count_in", "slow_practice", "layering"):
+            s = _seconds(p.get("t"))
+            if s is not None:
+                return max(0, s - 20), STEPS_SECONDS
+    return 0, STEPS_SECONDS
+
+
+def count_tokens(counts):
+    """The counts of one step as a list: '1-2' is 1, 2; '3&4' is 3, &, 4; '5-8' (two numbers more than one apart) is 5, 6, 7, 8."""
+    text = str(counts or "").lower()
+    m = re.fullmatch(r"\s*([1-9])\s*(?:-|to|through)\s*([1-9])\s*", text)
+    if m and int(m.group(2)) > int(m.group(1)) + 1:
+        return [str(n) for n in range(int(m.group(1)), int(m.group(2)) + 1)]
+    return [WORD_COUNT.get(x.lower(), x.lower()) for x in COUNT_TOKEN.findall(text)]
+
+
+def read_steps(jd, start, end):
+    """One model's answer to the steps question, kept to what can be checked: a step needs what the feet do and a time
+    inside the part of the video that was supplied; its counts are kept only when they are counts."""
+    if not isinstance(jd, dict):
+        return None
+    steps = []
+    for x in jd.get("steps") or []:
+        if not isinstance(x, dict):
+            continue
+        t, feet = _seconds(x.get("t")), re.sub(r"\s+", " ", str(x.get("feet") or "")).strip()
+        if t is None or not start - 5 <= t <= end + 5 or len(feet) < 8:
+            continue
+        counts = _norm_count(x.get("counts"))
+        steps.append({"t": str(x.get("t")).strip()[:8], "name": str(x.get("name") or "").strip()[:80], "counts": counts if count_tokens(counts) else "",
+                      "feet": feet[:200], "body": re.sub(r"\s+", " ", str(x.get("body") or "")).strip()[:160]})
+    return {"teaches_steps": jd.get("teaches_steps") is True, "counts_aloud": jd.get("counts_aloud") is True, "counting": _norm_count(jd.get("counting")),
+            "steps": steps[:12], "pattern": str(jd.get("pattern") or "")[:300], "cannot_tell": str(jd.get("cannot_tell") or "")[:200]}
+
+
+def counted(reading):
+    return [s for s in (reading or {}).get("steps") or [] if s.get("counts")]
+
+
+def flat_counts(reading):
+    return [tok for s in counted(reading) for tok in count_tokens(s["counts"])]
+
+
+def readings_agree(a, b):
+    """Two readings of the same lesson agree when both heard the teacher count, both found two or more counted steps, and
+    the counts in order are nearly the same however each reading cut them into steps. Returns (agree, likeness 0..1)."""
+    fa, fb = flat_counts(a), flat_counts(b)
+    if not (a and b and a.get("counts_aloud") and b.get("counts_aloud") and len(counted(a)) >= 2 and len(counted(b)) >= 2 and len(fa) >= 2 and len(fb) >= 2):
+        return False, 0.0
+    like = round(difflib.SequenceMatcher(None, fa, fb).ratio(), 2)
+    return like >= 0.75, like
+
+
+def study_steps(rec, dance_name, llm):
+    """Ask the steps question of one studied lesson, twice, of two different models. Changes rec in place and returns the status:
+    ok (the readings agree: their steps replace the first study's short list, which is kept beside them), no_counts (neither
+    reading found counted steps), differ, one_reading (no second model to ask today), failed."""
+    start, seconds = steps_window(rec)
+    end = start + seconds
+    user = (f"DANCE: {dance_name}\nVIDEO TITLE: {rec.get('title')}\nCHANNEL: {rec.get('channel')}\n"
+            f"You are given the video from {start // 60}:{start % 60:02d} to {end // 60}:{end % 60:02d}. Write down the steps the teacher teaches, as specified.")
+    ask = dict(strong=False, temperature=0.1, max_tokens=2500, video_url=rec.get("url") or f"https://www.youtube.com/watch?v={rec.get('youtube_id')}",
+               video_seconds=seconds, video_start=start)
+    study = {"version": STEPS_VERSION, "asked_at": now_iso(), "window": {"start_s": start, "end_s": end, "resolution": "low"}, "human_verified": False, "readings": []}
+    # the flash models are the writer's (twenty answers a day each): this question goes to the flash-lite models only
+    writers = {m for m in llm.gemini_models(False) if "lite" not in m}
+    first = read_steps(llm.json(STEPS_SYSTEM, user, avoid=writers or None, **ask), start, end)
+    model = llm.last_model
+    if first is None:
+        study["status"] = "failed"
+    else:
+        study["readings"].append(dict(first, model=model))
+        if not llm.askable(video=True, avoid=writers | {model}):
+            study["status"] = "no_counts" if not counted(first) else "one_reading"
+        else:
+            second = read_steps(llm.json(STEPS_SYSTEM, user, avoid=writers | {model}, **ask), start, end)
+            if second is None:
+                study["status"] = "no_counts" if not counted(first) else "one_reading"
+            else:
+                study["readings"].append(dict(second, model=llm.last_model))
+                agree, like = readings_agree(first, second)
+                study["likeness"] = like
+                study["status"] = "ok" if agree else ("no_counts" if len(counted(first)) < 2 and len(counted(second)) < 2 else "differ")
+    if study["status"] == "ok":
+        best = max(study["readings"], key=lambda r: len(counted(r)))     # the fuller of the two; the first when they are equal
+        ex = rec.setdefault("extraction", {})
+        ex.setdefault("steps_first_study", ex.get("steps_taught") or [])
+        ex["steps_taught"] = [{"name": s["name"] or ("counts " + s["counts"] if s["counts"] else "step"), "counts": s["counts"],
+                               "description": (s["feet"] + ("; " + s["body"] if s["body"] else ""))[:200], "t": s["t"]} for s in best["steps"]]
+        if not _norm_count(ex.get("counting_scheme")) and best.get("counting"):
+            ex["counting_scheme"] = best["counting"]
+    rec["steps_study"] = study
+    return study["status"]
+
+
+def pick_step_targets(budget, only=None):
+    """Studied lessons whose dance still lacks the steps with their counts. Nearest the starting line first, lessons in
+    which the first study heard the teacher count before the others, one lesson a dance a run."""
+    from .readiness import _given
+    line = (load_state("active_ready.json", {}) or {}).get("profiles") or {}
+    now, cands = time.time(), []
+    for f in sorted(glob.glob(os.path.join(VIDEOS_DIR, "*.json"))):
+        r = jload(f, {}) or {}
+        slug, p = r.get("slug"), line.get(r.get("slug")) or {}
+        if r.get("status") != "ok" or not slug or (only and slug not in only):
+            continue
+        if p.get("state") != "building" or "footwork_counts" not in (p.get("missing") or []):
+            continue
+        st = r.get("steps_study") or {}
+        if st.get("version") == STEPS_VERSION:
+            if st.get("status") in ("ok", "no_counts"):
+                continue
+            try:
+                age = (now - time.mktime(time.strptime(str(st.get("asked_at"))[:10], "%Y-%m-%d"))) / 86400
+            except Exception:
+                age = 999
+            if age < (3 if st.get("status") in ("one_reading", "failed") else RETRY_DAYS):
+                continue
+        e = r.get("extraction") or {}
+        cands.append((len(p.get("missing") or []), 0 if _given(e.get("counting_scheme")) else 1, -(float(r.get("viewer_ratio") or 0)), slug, f, r))
+    cands.sort(key=lambda c: c[:4])
+    out, seen = [], set()
+    for c in cands:
+        if c[3] in seen:
+            continue
+        seen.add(c[3]); out.append((c[3], c[4], c[5]))
+        if len(out) >= budget:
+            break
+    return out
+
+
 def pick_targets(budget, only=None):
     tut = jload("tutorial_results.json", {}) or {}
     qidx = load_state("qc_index.json", {}) or {}
@@ -357,7 +531,7 @@ def render_playbook(pt):
     return "\n".join(L)
 
 # ------------------------------------------------------------------ run
-def run(budget=6, only=None, performances=None):
+def run(budget=6, only=None, performances=None, steps=None):
     rep = Report("pedagogy")
     os.makedirs(VIDEOS_DIR, exist_ok=True)
     llm = LLM()
@@ -383,8 +557,22 @@ def run(budget=6, only=None, performances=None):
             log(f"PEDAGOGY {slug} {yid}: {rec['status']}" + (f" counting={rec['extraction'].get('counting_scheme')} steps={len(rec['extraction'].get('steps_taught') or [])}" if rec.get("status") == "ok" else ""))
         except Exception as e:
             rep.error(f"pedagogy {slug} {yid}: {e}")
-    # the second mission: observe the hero performance of dances that have no studied lesson (PERFORMANCE_BUDGET a day)
+    # the steps question: lessons already studied whose dance still lacks the steps with their counts (STEPS_BUDGET a day)
     from .health import scaled
+    asks = pick_step_targets((scaled("STEPS_BUDGET", 0) if steps is None else steps) if (llm.gemini_key and not llm.dry and misses < 3) else 0, only=only)
+    rep.note(f"lessons asked for their steps: {len(asks)}")
+    for slug, path, rec in asks:
+        if time.time() > deadline or misses >= 3:
+            rep.inc("stopped_early"); break
+        try:
+            status = study_steps(rec, (cat.get(slug) or {}).get("name") or slug.replace("-", " "), llm)
+            jsave(path, rec)
+            rep.inc("steps_" + status)
+            misses = misses + 1 if status == "failed" else 0
+            log(f"STEPS {slug} {rec.get('youtube_id')}: {status}" + (f" likeness={rec['steps_study'].get('likeness')} steps={len(rec['extraction'].get('steps_taught') or [])}" if status in ("ok", "differ") else ""))
+        except Exception as e:
+            rep.error(f"steps {slug} {rec.get('youtube_id')}: {e}")
+    # the second mission: observe the hero performance of dances that have no studied lesson (PERFORMANCE_BUDGET a day)
     want = scaled("PERFORMANCE_BUDGET", 0) if performances is None else performances
     shows = pick_performances(want if (llm.gemini_key and not llm.dry and misses < 3) else 0, only=only)
     rep.note(f"performances to observe: {len(shows)}")

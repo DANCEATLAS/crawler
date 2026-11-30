@@ -294,6 +294,7 @@ class LLM:
         self._openai_avail = None
         self._list_tries, self._lane_logged, self._last_call, self._rest = 0, False, {}, {}
         self.dead = set()
+        self.last_model = None      # the model that answered the last question (None when nobody did)
         self.waited = 0.0          # seconds THIS stage has waited: its own share of the night's waiting (see _may_wait)
         self.unserved = 0          # questions that ended with no answer of any kind from any model (overloaded, limited, spent,
                                    # unreachable, nobody to ask): the provider's side. An unusable answer is the question's side.
@@ -402,13 +403,14 @@ class LLM:
         j = json.loads(txt)
         return j["choices"][0]["message"]["content"]
 
-    def _gemini(self, model, system, user, temperature=0.2, max_tokens=4000, image_b64=None, timeout=300, strong=False, video_url=None, video_seconds=480):
+    def _gemini(self, model, system, user, temperature=0.2, max_tokens=4000, image_b64=None, timeout=300, strong=False, video_url=None, video_seconds=480, video_start=0):
         parts = [{"text": user}]
         if image_b64:
             parts.append({"inline_data": {"mime_type": "image/jpeg", "data": image_b64}})
         if video_url:
-            # a public YouTube URL is read by Gemini itself (nothing is downloaded here); the first video_seconds only, low resolution
-            parts.append({"file_data": {"file_uri": video_url}, "video_metadata": {"start_offset": "0s", "end_offset": f"{int(video_seconds)}s"}})
+            # a public YouTube URL is read by Gemini itself (nothing is downloaded here); video_seconds of it from video_start, low resolution
+            parts.append({"file_data": {"file_uri": video_url},
+                          "video_metadata": {"start_offset": f"{int(video_start)}s", "end_offset": f"{int(video_start) + int(video_seconds)}s"}})
         gen = {"temperature": temperature, "maxOutputTokens": max_tokens, "responseMimeType": "application/json"}
         if video_url:
             gen["mediaResolution"] = "MEDIA_RESOLUTION_LOW"
@@ -531,20 +533,39 @@ class LLM:
         time.sleep(wait)
         return True
 
-    def json(self, system, user, strong=False, temperature=0.2, max_tokens=4000, image_b64=None, prefer=None, video_url=None, video_seconds=480):
-        """Return parsed JSON from the first provider/model that works. None if all fail.
-        video_url: a public YouTube URL to be watched (Gemini only; OpenAI models are skipped for that call)."""
-        if not self.enabled:
-            return None
-        from .spending import SpendingBlocked
-        self.requests += 1
+    def _order(self, strong=False, video=False, prefer=None, avoid=None):
         order = []
         if self.gemini_key:
             order += [("gemini", m) for m in self.gemini_models(strong)]
-        if self.openai_key and not video_url:
+        if self.openai_key and not video:
             order += [("openai", m) for m in self.openai_models(strong)]
         if prefer == "openai":
             order = [o for o in order if o[0] == "openai"] + [o for o in order if o[0] != "openai"]
+        return [o for o in order if o[1] not in (avoid or ())]
+
+    def askable(self, strong=False, video=False, avoid=None):
+        """The models a question could go to now: not retired for the run, not resting, permitted. A second reading that
+        must come from another model is asked only when this is not empty, so a missing second reader is not a lost question."""
+        if not self.enabled:
+            return []
+        self.dead.update(m for m, back in LLM.SPENT_UNTIL.items() if back > time.time())
+        return [m for p, m in self._order(strong, video, avoid=avoid)
+                if m not in self.dead and self._rest.get(m, 0) <= time.time() and self.allowance.permitted(p)]
+
+    def json(self, system, user, strong=False, temperature=0.2, max_tokens=4000, image_b64=None, prefer=None, video_url=None, video_seconds=480,
+             video_start=0, avoid=None):
+        """Return parsed JSON from the first provider/model that works. None if all fail.
+        video_url: a public YouTube URL to be watched (Gemini only; OpenAI models are skipped for that call); video_seconds of
+        it are supplied, from video_start. avoid: models this question must not go to (a second, independent reading).
+        The model that answered is left in self.last_model."""
+        self.last_model = None
+        if not self.enabled:
+            return None
+        from .spending import SpendingBlocked
+        order = self._order(strong, bool(video_url), prefer, avoid)
+        if avoid and not order:
+            return None          # nobody else to ask: not a question that went unanswered
+        self.requests += 1
         system = system + "\nRespond with a single JSON object only."
         timeout = self.timeout_strong if strong else self.timeout_fast
         # a model whose day quota an earlier stage of this night found spent is not asked again (it cost one refused call a stage)
@@ -562,9 +583,12 @@ class LLM:
                 for attempt in (0, 1):
                     try:
                         t0 = time.time()
-                        txt = self._openai(model, system, user, temperature, max_tokens, image_b64, timeout) if prov == "openai" else self._gemini(model, system, user, temperature, max_tokens, image_b64, timeout, strong, video_url, video_seconds)
+                        txt = (self._openai(model, system, user, temperature, max_tokens, image_b64, timeout) if prov == "openai"
+                               else self._gemini(model, system, user, temperature, max_tokens, image_b64, timeout, strong, video_url, video_seconds,
+                                                 **({"video_start": video_start} if video_start else {})))
                         out = self.parse_json(txt)
                         self.strikes[model] = self._busy[model] = self._unusable[model] = 0
+                        self.last_model = model
                         return out
                     except SpendingBlocked:
                         self.unanswered += 1
