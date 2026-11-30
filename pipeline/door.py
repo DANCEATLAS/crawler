@@ -133,13 +133,26 @@ def _said(rows):
     return [r for r in rows or [] if _given(r)]
 
 
+def steps_read(rec):
+    """How the lesson's steps were read, when the steps question was asked of it and its two readings agreed."""
+    st = rec.get("steps_study") or {}
+    if st.get("status") != "ok":
+        return None
+    w = st.get("window") or {}
+    return _full({"readings": len(st.get("readings") or []), "by": [r.get("model") for r in st.get("readings") or [] if r.get("model")],
+                  "counts_alike": st.get("likeness"), "from_s": w.get("start_s"), "to_s": w.get("end_s"), "asked_on": str(st.get("asked_at") or "")[:10],
+                  "checked_by_a_person": bool(st.get("human_verified"))})
+
+
 def lesson(rec):
     """One studied lesson, as the door shows it: what the teacher does, described. The teacher's own words stay out."""
     e, w = rec.get("extraction") or {}, rec.get("observation_window") or {}
     steps = []
     for s in e.get("steps_taught") or []:
         if isinstance(s, dict) and s.get("name"):
-            steps.append(_full({"name": s.get("name"), "counts": s.get("counts") if _given(s.get("counts")) else None, "description": s.get("description")}))
+            # "t" and "seconds": where in the video the teacher shows the step (the steps question, pipeline/pedagogy.py)
+            steps.append(_full({"name": s.get("name"), "counts": s.get("counts") if _given(s.get("counts")) else None, "description": s.get("description"),
+                                "t": s.get("t"), "seconds": _secs(s.get("t")) if s.get("t") else None}))
     parts = [_full({"t": p.get("t"), "seconds": _secs(p.get("t")), "segment": p.get("segment"), "note": p.get("note")})
              for p in e.get("lesson_structure") or [] if isinstance(p, dict)]
     return _full({"youtube_id": rec.get("youtube_id"), "url": rec.get("url"), "title": rec.get("title"), "channel": rec.get("channel"),
@@ -150,6 +163,7 @@ def lesson(rec):
                   "teacher_style": e.get("teacher_style"), "distinctive_method": e.get("distinctive_method"),
                   "what_works": _said((e.get("absorbability") or {}).get("what_works")), "what_hinders": _said((e.get("absorbability") or {}).get("what_hinders")),
                   "evidence": [_full(x) for x in e.get("evidence_segments") or [] if isinstance(x, dict)],
+                  "steps_read": steps_read(rec),
                   "seen": _full({"from_s": w.get("start_s"), "to_s": w.get("end_s"), "checked_by_a_person": bool(w.get("human_verified"))})})
 
 
