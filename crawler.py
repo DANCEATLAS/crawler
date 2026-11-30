@@ -384,15 +384,25 @@ def main():
     if MODE in ("all","tutorial"):
         tcache=jload("tutorial_cache.json",{}); tout=jload("tutorial_results.json",{}); done=0; wrote=0; skipped=0
         TUT_RETRY=int(os.environ.get("TUT_RETRY_DAYS","45")); tday=time.strftime("%Y-%m-%d")
-        TUT_WAVE=int(os.environ.get("TUT_WAVE","100")); TUT_MINUTES=int(os.environ.get("TUT_MAX_MINUTES","100")); t_start=time.time(); redo=0; broke=0
+        TUT_WAVE=int(os.environ.get("TUT_WAVE","100")); TUT_MINUTES=int(os.environ.get("TUT_MAX_MINUTES","100")); t_start=time.time(); redo=0; broke=0; again=0
         line=(jload(os.path.join("pipeline_state","active_ready.json"),{}) or {}).get("profiles") or {}
         # What the video study said about each lesson it watched. A dance whose every lesson was rejected (not a lesson, or a
         # lesson for another thing of the same name) has no lesson, yet until 30 November 2026 it counted as "found" and was
         # never looked for again (29 dances that day). It is looked for once more now, then at the usual interval.
-        rejected={}
+        # A lesson can be a real lesson of the dance and still not give what the dance lacks. Half of the 462 lessons studied
+        # by 30 November 2026 name no mistake and no safety point; of the first 50 asked for their steps, 28 had no counting
+        # at all and in 10 the two readers did not agree. A dance whose lessons were all watched, and that still lacks its
+        # counted steps, its common mistakes or its lesson plan, also counted as "found" for good: 53 dances that day, 19 of
+        # them one item from the starting line. It is looked for once more as well: the lessons already watched are not
+        # offered again, and what is found goes in front of them.
+        rejected={}; watched={}; uncounted={}
         for f in glob.glob(os.path.join("pedagogy","videos","*.json")):
             v=jload(f,{}) or {}
-            if v.get("status")=="not_a_lesson" and v.get("slug") and v.get("youtube_id"): rejected.setdefault(v["slug"],set()).add(v["youtube_id"])
+            if not (v.get("slug") and v.get("youtube_id")): continue
+            if v.get("status")=="not_a_lesson": rejected.setdefault(v["slug"],set()).add(v["youtube_id"])
+            elif v.get("status")=="ok":
+                watched.setdefault(v["slug"],set()).add(v["youtube_id"])
+                if (v.get("steps_study") or {}).get("status") in ("no_counts","differ"): uncounted.setdefault(v["slug"],set()).add(v["youtube_id"])
         ncache=jload("native_names.json",{}) or {}
         def _native(d):
             """The dance's name in other languages (rule 3): asked of Wikipedia once, and again after half a year. When
@@ -408,6 +418,17 @@ def main():
         def _none_left(slug):
             ls=[l.get("youtube_id") for l in ((tout.get(slug) or {}).get("lessons") or []) if isinstance(l,dict)]
             return bool(ls) and all(i in rejected.get(slug,()) for i in ls)
+        def _wants_more(slug):
+            """The dance still lacks something a lesson gives (its counted steps, its common mistakes, its lesson plan), and
+            every lesson of it that the study will watch (the first four of its list: pipeline/pedagogy.py, pick_targets)
+            was watched and did not give it. When the counted steps are all it lacks from a lesson, the steps question has
+            to have been asked of each lesson first: its two readers may still agree."""
+            v=line.get(slug) or {}
+            lacks={"footwork_counts","mistakes","lesson_plan"} & set(v.get("missing") or [])
+            if v.get("state")!="building" or not lacks: return False
+            ls=[l.get("youtube_id") for l in ((tout.get(slug) or {}).get("lessons") or []) if isinstance(l,dict)][:4]
+            if not any(i in watched.get(slug,()) for i in ls) or not all(i in watched.get(slug,()) or i in rejected.get(slug,()) for i in ls): return False
+            return lacks!={"footwork_counts"} or all(i in uncounted.get(slug,()) or i in rejected.get(slug,()) for i in ls)
         def _old_rule(slug):
             c=tcache.get(slug); return isinstance(c,dict) and not c.get("n") and c.get("v")!=TUT_RULE
         def _need(slug):
@@ -421,8 +442,11 @@ def main():
             if c is None: return True
             if not isinstance(c,dict): return False
             if c.get("n"):
-                if not _none_left(slug): return False
-                if not c.get("rej"): return True   # not yet looked for again since its lessons were rejected
+                if _none_left(slug):
+                    if not c.get("rej"): return True   # not yet looked for again since its lessons were rejected
+                elif _wants_more(slug):
+                    if not c.get("more"): return True   # not yet looked for again since its lessons did not give what it lacks
+                else: return False
             if c.get("v")!=TUT_RULE: return True
             try: return (time.mktime(time.strptime(tday,"%Y-%m-%d"))-time.mktime(time.strptime(c.get("at") or "2026-01-01","%Y-%m-%d")))/86400.0>=TUT_RETRY
             except Exception: return True
@@ -434,19 +458,26 @@ def main():
             if _old_rule(d.get("slug")):
                 if redo>=TUT_WAVE: continue
                 redo+=1
-            try: lessons=lesson_eval(d,keys,rejected.get(d.get("slug"),()),_native(d)); done+=1; broke=0
+            more=_wants_more(d.get("slug"))   # it has lessons, and none of them gave what it lacks: one more is looked for
+            try: lessons=lesson_eval(d,keys,set(rejected.get(d.get("slug"),()))|(watched.get(d.get("slug"),set()) if more else set()),_native(d)); done+=1; broke=0
             except RuntimeError as e: stopped("tut",str(e)); break
             except Exception as e:   # a search that broke or gave nothing at all is not "no lesson exists": the dance is looked for again tomorrow
                 print("tut err "+d["slug"]+" "+str(e)[:60]); broke+=1
                 if broke>=5: stopped("tut","five searches in a row broke or gave nothing; the rest wait for tomorrow"); break
                 continue
+            if more:
+                again+=1
+                if lessons:   # the new lessons in front, the watched ones behind them: the study watches the first four of a dance's list
+                    new={l.get("youtube_id") for l in lessons}
+                    lessons=lessons+[l for l in ((tout.get(d["slug"]) or {}).get("lessons") or []) if isinstance(l,dict) and l.get("youtube_id") in watched.get(d["slug"],()) and l.get("youtube_id") not in new]
             tcache[d["slug"]]={"n":len(lessons),"at":tday,"v":TUT_RULE}
             if d["slug"] in rejected: tcache[d["slug"]]["rej"]=True   # looked for again after the study rejected what was found before
+            if more: tcache[d["slug"]]["more"]=True                   # looked for again after its lessons did not give what it lacks
             if lessons: tout[d["slug"]]={"lessons":lessons,"status":"in_review"}; wrote+=1; print("TUT ok "+d["slug"]+" lessons="+str(len(lessons)))
             else: print("TUT -- "+d["slug"]+" none")
             jsave("tutorial_cache.json",tcache); jsave("tutorial_results.json",tout)
         print("tutorial: +"+str(wrote)+" ("+str(len(tout))+" total); looked for again under rule "+str(TUT_RULE)+": "+str(redo)+"; sacred auto-skipped")
-        REPORT["lessons"]={"due":len(elig),"looked_at":done,"found":wrote,"second_looks":redo}
+        REPORT["lessons"]={"due":len(elig),"looked_at":done,"found":wrote,"second_looks":redo,"one_more_lesson":again}
 
     if MODE in ("all","viral"):
         vcache=jload("viral_cache.json",{}); vout=jload("viral_results.json",{}); done=0; wrote=0
