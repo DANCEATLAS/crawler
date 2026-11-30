@@ -1,5 +1,5 @@
 # crawler.py — quality v2 (HD + engagement-health gates across heroes/tutorials/viral; zero extra quota)
-import os, re, sys, glob, json, time, urllib.parse, urllib.request, urllib.error
+import os, re, sys, glob, json, time, unicodedata, urllib.parse, urllib.request, urllib.error
 MODE=os.environ.get("MODE","all").lower()
 YT_KEYS=[k.strip() for k in os.environ.get("YT_API_KEYS","").split(",") if k.strip()]
 OPENAI_KEY=os.environ.get("OPENAI_API_KEY","").strip()
@@ -92,6 +92,24 @@ def other_names(wiki_url):
         if not more: break
     return {k:re.sub(r"\s*\([^)]*\)\s*$","",v).strip() for k,v in found.items() if k in TUT_LOCAL and k!="en" and v.strip()}
 
+def fold(s):
+    """A name as names are compared: no bracketed note, lower case, no accents, no spaces or punctuation, no leading
+    "the" and no closing "dance" ("The Frug" is "Frug (dance)", "Paso Doble" is "Pasodoble")."""
+    s=unicodedata.normalize("NFKD",re.sub(r"\s*\([^)]*\)\s*"," ",str(s or "")).lower())
+    s=re.sub(r"[\W_]+"," ","".join(c for c in s if not unicodedata.combining(c))).strip()
+    return re.sub(r"^the | dances?$| dancing$","",s).replace(" ","")
+def own_article(dance,names):
+    """Is the article at the dance's Wikipedia address about this dance itself? Yes when the article's own title is the
+    dance's name or one of its other names, or its title in another language is the dance's name. By this rule 122 of the 1,235
+    addresses lead to a wider article ("Georgian dance" for khevsuruli, "Halay" for the halay of one town, "Serbian
+    dances" for cacak): the names of the wider thing are not this dance's names, and on 30 November 2026 lessons of other
+    halays were kept for the halay of Akdagmadeni through them. (Other names are not trusted for the other languages:
+    some were themselves taken from the wider article.)"""
+    m=re.match(r"https?://[a-z\-]+\.wikipedia\.org/wiki/(.+)$",dance.get("wikipedia") or "")
+    if not m: return False
+    name=fold(dance.get("name") or dance.get("slug")); title=fold(urllib.parse.unquote(m.group(1)).replace("_"," "))
+    if title and (title==name or title in {fold(a) for a in dance.get("aliases") or []}): return True
+    return bool(name) and any(fold(v)==name for v in (names or {}).values())
 def lesson_languages(country,native):
     """The languages to look for a dance's lessons in: those of its country in which the dance has a name. At most two."""
     c=re.sub(r"\s*\([^)]*\)","",norm((country or "").split(",")[0])).strip()
@@ -384,7 +402,7 @@ def main():
     if MODE in ("all","tutorial"):
         tcache=jload("tutorial_cache.json",{}); tout=jload("tutorial_results.json",{}); done=0; wrote=0; skipped=0
         TUT_RETRY=int(os.environ.get("TUT_RETRY_DAYS","45")); tday=time.strftime("%Y-%m-%d")
-        TUT_WAVE=int(os.environ.get("TUT_WAVE","100")); TUT_MINUTES=int(os.environ.get("TUT_MAX_MINUTES","100")); t_start=time.time(); redo=0; broke=0; again=0
+        TUT_WAVE=int(os.environ.get("TUT_WAVE","100")); TUT_MINUTES=int(os.environ.get("TUT_MAX_MINUTES","100")); t_start=time.time(); redo=0; broke=0; again=0; unwidened=0
         line=(jload(os.path.join("pipeline_state","active_ready.json"),{}) or {}).get("profiles") or {}
         # What the video study said about each lesson it watched. A dance whose every lesson was rejected (not a lesson, or a
         # lesson for another thing of the same name) has no lesson, yet until 30 November 2026 it counted as "found" and was
@@ -415,6 +433,18 @@ def main():
             names=other_names(d.get("wikipedia"))
             ncache[d["slug"]]={"at":tday,"names":names}; jsave("native_names.json",ncache)
             return names
+        def _own(d):
+            """The dance's names in other languages, when the article they come from is the dance's own (own_article);
+            none when it is a wider article: the dance is then looked for in its country's language under the name the atlas has."""
+            names=_native(d)
+            return names if own_article(d,names) else {}
+        bys={d.get("slug"):d for d in dances}
+        def _wider(slug):
+            """Looked for under this rule before 30 November's correction, with the names of a wider article taken for
+            the dance's own: it is looked for once more without them."""
+            c=tcache.get(slug); nc=ncache.get(slug)
+            return (isinstance(c,dict) and c.get("v")==TUT_RULE and not c.get("na") and isinstance(nc,dict) and bool(nc.get("names"))
+                    and slug in bys and not own_article(bys[slug],nc.get("names")))
         def _none_left(slug):
             ls=[l.get("youtube_id") for l in ((tout.get(slug) or {}).get("lessons") or []) if isinstance(l,dict)]
             return bool(ls) and all(i in rejected.get(slug,()) for i in ls)
@@ -441,6 +471,7 @@ def main():
             c=tcache.get(slug)
             if c is None: return True
             if not isinstance(c,dict): return False
+            if _wider(slug): return True
             if c.get("n"):
                 if _none_left(slug):
                     if not c.get("rej"): return True   # not yet looked for again since its lessons were rejected
@@ -459,7 +490,9 @@ def main():
                 if redo>=TUT_WAVE: continue
                 redo+=1
             more=_wants_more(d.get("slug"))   # it has lessons, and none of them gave what it lacks: one more is looked for
-            try: lessons=lesson_eval(d,keys,set(rejected.get(d.get("slug"),()))|(watched.get(d.get("slug"),set()) if more else set()),_native(d)); done+=1; broke=0
+            wider=_wider(d.get("slug"))        # it was looked for with a wider article's names: once more without them
+            brought=wider and bool((tcache.get(d.get("slug")) or {}).get("n"))   # and that look kept lessons
+            try: lessons=lesson_eval(d,keys,set(rejected.get(d.get("slug"),()))|(watched.get(d.get("slug"),set()) if more else set()),_own(d)); done+=1; broke=0
             except RuntimeError as e: stopped("tut",str(e)); break
             except Exception as e:   # a search that broke or gave nothing at all is not "no lesson exists": the dance is looked for again tomorrow
                 print("tut err "+d["slug"]+" "+str(e)[:60]); broke+=1
@@ -470,14 +503,24 @@ def main():
                 if lessons:   # the new lessons in front, the watched ones behind them: the study watches the first four of a dance's list
                     new={l.get("youtube_id") for l in lessons}
                     lessons=lessons+[l for l in ((tout.get(d["slug"]) or {}).get("lessons") or []) if isinstance(l,dict) and l.get("youtube_id") in watched.get(d["slug"],()) and l.get("youtube_id") not in new]
-            tcache[d["slug"]]={"n":len(lessons),"at":tday,"v":TUT_RULE}
+            if wider:
+                unwidened+=1
+                if brought and not more:
+                    # what the wider names brought leaves. A lesson stays when the study watched and accepted it, or when
+                    # its own title names the dance by the dance's own names (the search need not find it a second time).
+                    mine=[x for x in dict.fromkeys([norm(d.get("name") or d["slug"])]+[norm(a) for a in d.get("aliases",[])]) if x and (len(x)>=3 or UNSPACED.search(x))]
+                    new={l.get("youtube_id") for l in lessons}
+                    lessons=lessons+[l for l in ((tout.get(d["slug"]) or {}).get("lessons") or []) if isinstance(l,dict) and l.get("youtube_id") not in new
+                                     and (l.get("youtube_id") in watched.get(d["slug"],()) or name_in(norm(l.get("title")),mine))]
+                    if not lessons and d["slug"] in tout: tout.pop(d["slug"]); print("TUT -- "+d["slug"]+" what a wider article's names had brought is taken out")
+            tcache[d["slug"]]={"n":len(lessons),"at":tday,"v":TUT_RULE,"na":1}
             if d["slug"] in rejected: tcache[d["slug"]]["rej"]=True   # looked for again after the study rejected what was found before
             if more: tcache[d["slug"]]["more"]=True                   # looked for again after its lessons did not give what it lacks
             if lessons: tout[d["slug"]]={"lessons":lessons,"status":"in_review"}; wrote+=1; print("TUT ok "+d["slug"]+" lessons="+str(len(lessons)))
             else: print("TUT -- "+d["slug"]+" none")
             jsave("tutorial_cache.json",tcache); jsave("tutorial_results.json",tout)
         print("tutorial: +"+str(wrote)+" ("+str(len(tout))+" total); looked for again under rule "+str(TUT_RULE)+": "+str(redo)+"; sacred auto-skipped")
-        REPORT["lessons"]={"due":len(elig),"looked_at":done,"found":wrote,"second_looks":redo,"one_more_lesson":again}
+        REPORT["lessons"]={"due":len(elig),"looked_at":done,"found":wrote,"second_looks":redo,"one_more_lesson":again,"without_a_wider_articles_names":unwidened}
 
     if MODE in ("all","viral"):
         vcache=jload("viral_cache.json",{}); vout=jload("viral_results.json",{}); done=0; wrote=0
