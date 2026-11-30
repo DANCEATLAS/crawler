@@ -1,6 +1,6 @@
 # Barn dance — episode pack
 
-*Status: draft · built 2026-11-28 · judge 8.95 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-11-30 · judge 8.95 · 7/7 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; posture, arms and hands; signature moves; teaching steps written out; what to avoid / common mistakes
 
@@ -11,31 +11,31 @@
 ## Episode 1 · Meet Barn dance · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Community Dance That Built American Radio
-NARRATION: This is Barn dance. 20th century.
+NARRATION: This is the community dance that built American radio.
+NARRATION: Welcome to the barn dance of the 20th century.
 ON SCREEN: Hero video, first 10 seconds (20AzpUhcl_E)
 ON SCREEN: Title card: Barn dance · Ireland / United States · 20th century
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: Barn dances evolved as community social events linked to traditional and folk music.
-NARRATION: In Ireland, they enjoyed widespread popularity as social dances until the 1950s, typically performed to 4/4 time signatures.
-NARRATION: In the United States, the tradition transformed the media landscape through the creation of the barn dance radio format.
+NARRATION: Barn dances evolved as social events rooted in traditional and folk music.
+NARRATION: In Ireland, they were popular social dances until the 1950s, typically performed in 4/4 time.
+NARRATION: In the United States, the tradition transformed the media landscape by establishing the barn dance radio format.
 ON SCREEN: Map: Ireland / United States · Europe
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: Barn dances serve as social, family-oriented, and community-oriented celebrations.
-NARRATION: They function as inclusive gatherings designed to bring people together, particularly those who do not normally dance, fostering shared recreation through live music and guided group participation.
-NARRATION: Today it is a living tradition.
+NARRATION: Barn dances are social, family-oriented celebrations.
+NARRATION: They bring people together, including those who do not usually dance, through live music and guided group participation.
+NARRATION: Today, it remains a living tradition.
 ON SCREEN: Footage: "The old american barn dance" (1953) (https://archive.org/details/theOldAmericanBarnDance1953)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: The dance is structured around accessibility, featuring easy movements so that novices can join in.
-NARRATION: It is typically led by a caller who guides participants through formations and steps.
-NARRATION: Styles featured under the barn dance umbrella include square dancing, contra dancing, English country dance, and ceilidh formats.
+NARRATION: The dance is accessible, with simple movements designed for novices.
+NARRATION: A caller leads participants through specific formations and steps.
+NARRATION: Styles include square dancing, contra dancing, English country dance, and ceilidh formats.
 ON SCREEN: Hero video full screen, 30–45 s (20AzpUhcl_E)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: group formations including square dancing, contra dancing, English country dance, and ceilidhs
@@ -43,11 +43,11 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: signature_moves
 
 ### 5. Listen (70 s) · `music`
-NARRATION: Barn dances feature traditional or folk music, frequently performed by a live band alongside a caller.
-NARRATION: In Ireland, historical barn dances were danced to tunes with 4/4 rhythms.
-NARRATION: Listen for the live band, fiddles.
+NARRATION: Barn dances feature traditional folk music, often played by a live band with a caller.
+NARRATION: In Ireland, historical dances followed 4/4 rhythms.
+NARRATION: Listen for the live band and the fiddles.
 NARRATION: The pulse is 4/4.
-NARRATION: Traditional folk and old-time music performed by a live band with fiddles, maintaining a steady 4/4 rhythm designed to accompany guided group social dancing.
+NARRATION: The music provides a steady 4/4 rhythm to accompany guided group dancing.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Morse's New Barn Dance — Theodore Morse; Georgia Barn Dance — Kerry Mills
 ON SCREEN: Waveform or rhythm-pattern graphic: 
@@ -55,25 +55,25 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Historically associated with literal agricultural barns, modern barn dances take place in any suitable community building or hall.
-NARRATION: Events are family-oriented and community-focused, welcoming everyday attire suitable for social dancing rather than formalized theatrical costumes.
+NARRATION: While historically associated with agricultural barns, modern dances take place in any suitable community hall.
+NARRATION: These are community-focused events where everyday attire is standard, not formal theatrical costumes.
 ON SCREEN: Image gallery: 3 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 
 ### 7. The people (60 s) · `people`
-NARRATION: George D. Hay served as the key host and announcer for the National Barn Dance beginning on April 19, 1924, and later launched the WSM Barn Dance in Nashville.
-NARRATION: Musical composers such as Theodore Morse ('Morse's New Barn Dance', 1908) and Kerry Mills ('Georgia Barn Dance', 1909) contributed to the genre's early 20th-century sheet music repertoire.
-NARRATION: Regional expressions include Irish social barn dances (popular until the 1950s and danced to 4/4 rhythms), Scottish and Irish ceilidhs, English country dancing, American square dancing, contra dancing, and regional American radio-format barn dances from Chicago, Wheeling, Kentucky, Louisiana, and Tennessee.
-NARRATION: The barn dance shares lineage and crossover with the ceilidh, square dancing, contra dancing, and English country dance.
+NARRATION: George D. Hay hosted the National Barn Dance starting April 19, 1924, and later launched the WSM Barn Dance in Nashville.
+NARRATION: Composers like Theodore Morse with his 1908 'Morse's New Barn Dance' and Kerry Mills with his 1909 'Georgia Barn Dance' contributed to the early 20th-century repertoire.
+NARRATION: Regional expressions include Irish social dances, Scottish and Irish ceilidhs, English country dancing, American square dancing, contra dancing, and radio-format dances from Chicago, Wheeling, Kentucky, Louisiana, and Tennessee.
+NARRATION: The barn dance shares a lineage with the ceilidh, square dancing, contra dancing, and English country dance.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Barn dance is variant of ceilidh: A barn dance can be a ceilidh featuring traditional Irish or Scottish dancing.
-NARRATION: Barn dance is variant of square dancing: Barn dances frequently feature square dancing formations.
-NARRATION: Barn dance is variant of contra dancing: Contra dancing is among the dance styles featured at barn dances.
+NARRATION: A barn dance can be a ceilidh featuring traditional Irish or Scottish steps.
+NARRATION: Barn dances frequently feature square dancing formations.
+NARRATION: Contra dancing is also a style featured at these events.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
@@ -84,7 +84,7 @@ MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
-NARRATION: Explore how the communal barn dance evolved from Irish social halls into the radio broadcasts that birthed country music.
+NARRATION: We explore how the communal barn dance evolved from Irish social halls into the radio broadcasts that birthed country music.
 NARRATION: Sources: 4 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
@@ -112,7 +112,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Drill: Walking to 4/4 time with a live band or recording
+NARRATION: Drill: Walk to 4/4 time with a live band or recording.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -120,7 +120,7 @@ COUNTS: 5-6-7-8 · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Practicing basic group transitions under caller instructions
+NARRATION: Drill: Practice basic group transitions under caller instructions.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -305,9 +305,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 5-6-7-8
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: right together right touch; left together left touch; spin out; roll her back; 1-2-3 and kick; side-close-side-tap; turn your partner under and then you turn them back
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: right together right touch; left together left touch; spin out; roll her back
 
 Sources (4): https://en.wikipedia.org/wiki/Barn_dance; https://www.wikidata.org/wiki/Q808399; https://archive.org/details/motorking00frana; https://archive.org/details/papapleasebuyme00mill

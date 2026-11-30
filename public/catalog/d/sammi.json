@@ -271,7 +271,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -279,15 +279,12 @@
     "label": "known to be living, revived or historical"
    },
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "formation": "performance",
    "signature_moves": "performance",
@@ -343,7 +340,9 @@
     {
      "name": "Sammi",
      "counts": "1-2-3-4",
-     "description": "Intermediate Bhangra step with alternating knee lifts and clapping arms."
+     "description": "Hop on the left foot, then the right, then step back with the right foot, then bring the right foot back up.; Hands together, left hand higher, clap three times, then bring hands out to the sides at e",
+     "t": "1:15",
+     "seconds": 75
     }
    ],
    "cues": [
@@ -375,6 +374,18 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 8,
+    "to_s": 488,
+    "asked_on": "2026-11-30",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -538,6 +549,6 @@
   "polished": false,
   "file": "episodes/sammi.json"
  },
- "fingerprint": "e43d4f07427d59fd",
- "updated": "2026-11-22"
+ "fingerprint": "0219b875c36ae8cf",
+ "updated": "2026-11-30"
 }

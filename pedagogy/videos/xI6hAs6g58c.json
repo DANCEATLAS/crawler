@@ -134,23 +134,17 @@
  },
  "attempts": 1,
  "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T03:57:59Z",
+  "version": 2,
+  "asked_at": "2026-11-30T04:45:18Z",
   "readings": [
    {
     "verdict": "another",
-    "shows": "A modern fitness or pop-style dance choreography tutorial.",
-    "why": "The video teaches generic pop dance steps and 'Teenmaar' choreography, lacking the specific Afro-Arab rhythmic, sword-wielding, and cultural elements of the traditional Hyderabadi Marfa.",
+    "shows": "a modern fitness or pop-style dance choreography tutorial",
+    "why": "The video teaches generic pop dance steps unrelated to the traditional Afro-Arab martial Marfa dance of the Hyderabadi Siddi community.",
     "model": "gemini-3.1-flash-lite"
-   },
-   {
-    "verdict": "another",
-    "shows": "Teenmaar and Chatal Band dance steps tutorial in Telugu.",
-    "why": "The video title and tutorial content focus on Teenmaar and Chatal Band steps, which are distinct from the traditional Marfa sword dance.",
-    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "another"
+  "verdict": "one_reading"
  },
  "status_before_identity": "ok"
 }

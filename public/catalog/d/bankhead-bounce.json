@@ -273,17 +273,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
@@ -294,11 +286,13 @@
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "formation": "performance",
-   "signature_moves": "performance",
+   "signature_moves": "lesson",
    "rhythm": "lesson",
    "sound": "performance",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   }
  },
@@ -358,9 +352,18 @@
    ],
    "steps": [
     {
-     "name": "Bankhead Bounce",
-     "counts": "8 counts",
-     "description": "Bouncing shoulders up and down with optional arm crossings."
+     "name": "Shoulder bounce",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Feet apart in place, knees bouncing with the body; Shoulders lifting up and down alternately in a bouncing motion",
+     "t": "0:34",
+     "seconds": 34
+    },
+    {
+     "name": "Arms cross and open",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Feet apart in place, continuous bounce; Arms with fists in front, crossing and opening in rhythm with the shoulder bounce",
+     "t": "1:03",
+     "seconds": 63
     }
    ],
    "cues": [
@@ -404,6 +407,18 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 12,
+    "to_s": 492,
+    "asked_on": "2026-11-30",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -466,6 +481,6 @@
   "polished": false,
   "file": "episodes/bankhead-bounce.json"
  },
- "fingerprint": "26a733448ba9a61d",
- "updated": "2026-11-21"
+ "fingerprint": "dd30e3ff13e4eb4b",
+ "updated": "2026-11-30"
 }

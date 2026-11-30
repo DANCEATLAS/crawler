@@ -81,6 +81,12 @@
   "safety": [],
   "steps_taught": [
    {
+    "name": "berjalan memegangg lamak",
+    "counts": "1-2-3-4-5-6",
+    "description": "step forward with right foot, then left, then right, then left, then right, then left; arms held out to the sides, then brought in front of the chest, then extended forward",
+    "t": "1:19"
+   },
+   {
     "name": "Berjalan memegang lamak",
     "counts": "1-6",
     "description": "Walking while holding the lamak."
@@ -138,11 +144,18 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Having the instructor demonstrate the sequence solo first, then coaching a student dancer live on camera with physical adjustments before music practice."
+  "distinctive_method": "Having the instructor demonstrate the sequence solo first, then coaching a student dancer live on camera with physical adjustments before music practice.",
+  "steps_first_study": [
+   {
+    "name": "Berjalan memegang lamak",
+    "counts": "1-6",
+    "description": "Walking while holding the lamak."
+   }
+  ]
  },
  "attempts": 1,
  "steps_study": {
-  "version": 2,
+  "version": 3,
   "asked_at": "2026-11-30T03:05:55Z",
   "window": {
    "start_s": 41,
@@ -285,7 +298,8 @@
    }
   ],
   "likeness": 1.0,
-  "status": "differ"
+  "status": "ok",
+  "agree": "one_step"
  },
  "identity": {
   "version": 1,

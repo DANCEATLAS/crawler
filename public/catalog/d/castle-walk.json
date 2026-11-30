@@ -44,6 +44,19 @@
     "hd"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "iyjagMny14Q",
+    "title": "Castle Walk Dance Tutorial",
+    "channel": "Annual Ball Community",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "salsa",
    "charleston",
@@ -52,6 +65,158 @@
    "breaking"
   ]
  },
+ "lessons": [
+  {
+   "youtube_id": "iyjagMny14Q",
+   "url": "https://www.youtube.com/watch?v=iyjagMny14Q",
+   "title": "Castle Walk Dance Tutorial",
+   "channel": "Annual Ball Community",
+   "analysed_on": "2026-11-30",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "intro",
+     "note": "Introduction to the Castle Walk dance tutorial"
+    },
+    {
+     "t": "0:08",
+     "seconds": 8,
+     "segment": "context",
+     "note": "Explanation of the traditional waltz hold and posture"
+    },
+    {
+     "t": "0:34",
+     "seconds": 34,
+     "segment": "breakdown",
+     "note": "First variation: 16-step turn around the room with direction changes"
+    },
+    {
+     "t": "1:33",
+     "seconds": 93,
+     "segment": "breakdown",
+     "note": "Second variation: circle on the spot with 32 steps"
+    },
+    {
+     "t": "2:01",
+     "seconds": 121,
+     "segment": "breakdown",
+     "note": "Third variation: step pauses with four-count phrasing"
+    },
+    {
+     "t": "2:36",
+     "seconds": 156,
+     "segment": "breakdown",
+     "note": "Fourth variation: sideways travel with pivot turns"
+    },
+    {
+     "t": "3:35",
+     "seconds": 215,
+     "segment": "breakdown",
+     "note": "Fifth variation: lady spin out and waltz entry"
+    },
+    {
+     "t": "4:09",
+     "seconds": 249,
+     "segment": "recap",
+     "note": "Tips on foot starting positions and historical jazz-period sway style"
+    },
+    {
+     "t": "4:29",
+     "seconds": 269,
+     "segment": "music_practice",
+     "note": "Full demonstration of the routine to music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "16-step turn around the room",
+     "counts": "1 to 16",
+     "description": "Progressive traveling turn in waltz hold facing alternating directions."
+    },
+    {
+     "name": "Circle on the spot",
+     "counts": "32 beats",
+     "description": "Double time turning sequence on the spot."
+    },
+    {
+     "name": "Step pauses",
+     "counts": "1-2-3-4",
+     "description": "Basic steps with a hold on the fourth beat."
+    },
+    {
+     "name": "Sideways travel with pivot",
+     "counts": "1 to 4",
+     "description": "Sideways traveling step with partners pivoting on their feet."
+    },
+    {
+     "name": "Lady spin out",
+     "counts": "1 to 4",
+     "description": "Spinning the lady out and back into waltz hold."
+    }
+   ],
+   "cues": [
+    "always begin on their left foot and ladies with their right",
+    "gents should be facing outside of the line of dance",
+    "pause on the fourth beat"
+   ],
+   "teacher_style": "The instructor breaks down historical partner dance steps into counted sequences, explaining footwork and body positioning clearly. He demonstrates variations and full-speed sequences with a partner while maintaining a structured, instructional tone.",
+   "distinctive_method": "Structuring the entire dance into five distinct numbered variations, each practiced with counts before adding period-specific sway style.",
+   "what_works": [
+    "Clear verbal count-ins during demonstrations",
+    "Breaking down step counts into manageable chunks"
+   ],
+   "what_hinders": [
+    "Lack of back or side camera angles for footwork detail"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Instructor stands beside partner facing camera while introducing the dance hold.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "footwork mechanics",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 35,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "Couple demonstrates traveling steps moving in a circle around the room.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight distribution on the floor",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 145,
+     "end_s": 155,
+     "topic": "movement",
+     "observation": "Couple demonstrates turning on the spot with side-by-side footwork.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "upper body tension",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 350,
+     "end_s": 360,
+     "topic": "movement",
+     "observation": "Partner releases hand connection to execute a turn variation.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "lead pressure details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "yp1qZZ0_Hl8",
@@ -105,6 +270,6 @@
    }
   }
  ],
- "fingerprint": "050bddd28da6c772",
- "updated": "2026-11-25"
+ "fingerprint": "474a151292001731",
+ "updated": "2026-11-30"
 }

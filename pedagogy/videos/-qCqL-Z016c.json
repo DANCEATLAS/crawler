@@ -128,23 +128,17 @@
  },
  "attempts": 1,
  "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T04:00:23Z",
+  "version": 2,
+  "asked_at": "2026-11-30T04:46:14Z",
   "readings": [
    {
     "verdict": "another",
-    "shows": "A footwork tutorial for a dance or style named Sega Genesis.",
-    "why": "The video title and content refer to 'Sega Genesis' footwork, which is a modern dance move/style, not the Mauritian traditional dance Sega.",
-    "model": "gemini-3.5-flash-lite"
-   },
-   {
-    "verdict": "another",
-    "shows": "A footwork tutorial for a dance style unrelated to Mauritian Sega.",
-    "why": "The video teaches 'Sega Genesis' footwork, which is a specific dance move or style unrelated to the traditional Mauritian Sega dance described.",
+    "shows": "a modern dance or hip-hop footwork routine",
+    "why": "The video teaches a specific footwork drill for a modern dance style, unrelated to the traditional Mauritian Sega dance described.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "verdict": "another"
+  "verdict": "one_reading"
  },
  "status_before_identity": "ok"
 }

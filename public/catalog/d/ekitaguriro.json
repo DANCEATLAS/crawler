@@ -351,27 +351,21 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "formation": "performance",
    "rhythm": "lesson",
    "sound": "performance",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   }
  },
@@ -419,9 +413,18 @@
    ],
    "steps": [
     {
-     "name": "Cow Horns arm and foot movement",
+     "name": "Kneeling step",
      "counts": "1-2-3-4",
-     "description": "Swaying side to side while moving arms to represent cow horns."
+     "description": "Stepping back into a lunge or partial kneel; Hands in prayer position at chest, then reaching out",
+     "t": "2:46",
+     "seconds": 166
+    },
+    {
+     "name": "Floor kneel raise",
+     "counts": "1-2-3-4",
+     "description": "Kneeling on the floor; Reaching arms up and bringing them down to the floor",
+     "t": "5:39",
+     "seconds": 339
     }
    ],
    "cues": [
@@ -471,6 +474,18 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.33,
+    "from_s": 20,
+    "to_s": 500,
+    "asked_on": "2026-11-30",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -528,6 +543,6 @@
   "polished": false,
   "file": "episodes/ekitaguriro.json"
  },
- "fingerprint": "4159c830f87d6858",
- "updated": "2026-11-26"
+ "fingerprint": "985d4edd82e0f49f",
+ "updated": "2026-11-30"
 }

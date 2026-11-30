@@ -101,6 +101,30 @@
    "checked_at": "2026-11-13T18:21:24Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "dII1mMDJZ1U",
+    "title": "AULA 02 - Aprendendo a Dançar, com a Dança Circular : Passo de Ciranda e Giro",
+    "channel": "Dançando com Rosana Santos",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "BvaJGnK3b_Y",
+    "title": "Como dançar ciranda",
+    "channel": "Canal Da Educação Física",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "coco",
    "quadrille"
@@ -335,6 +359,93 @@
  },
  "lessons": [
   {
+   "youtube_id": "BvaJGnK3b_Y",
+   "url": "https://www.youtube.com/watch?v=BvaJGnK3b_Y",
+   "title": "Como dançar ciranda",
+   "channel": "Canal Da Educação Física",
+   "analysed_on": "2026-11-30",
+   "level": "beginner",
+   "language": "Portuguese",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Host introduces the video topic about Ciranda"
+    },
+    {
+     "t": "1:09",
+     "seconds": 69,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the traditional Ciranda step"
+    },
+    {
+     "t": "1:17",
+     "seconds": 77,
+     "segment": "follow_along",
+     "note": "Group practices the traditional step holding hands"
+    },
+    {
+     "t": "2:16",
+     "seconds": 136,
+     "segment": "music_practice",
+     "note": "Group dances with music playing"
+    },
+    {
+     "t": "5:25",
+     "seconds": 325,
+     "segment": "breakdown",
+     "note": "Teacher explains various movements of Ciranda"
+    },
+    {
+     "t": "7:33",
+     "seconds": 453,
+     "segment": "music_practice",
+     "note": "Group practices with a new song"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Passo Tradicional de Ciranda",
+     "counts": "1-2-3-4",
+     "description": "Cross behind, open, cross in front, open"
+    }
+   ],
+   "cues": [
+    "cruza, abre, cruza, abre",
+    "chuto, cruzo, abro, cruzo"
+   ],
+   "common_mistakes": [
+    "confusing the front and back stepping sequence"
+   ],
+   "teacher_style": "The instructor explains steps clearly by breaking them down into counts while facing the group and demonstrating body positioning. He combines verbal counting with physical demonstration and alternates between slow practice and full tempo.",
+   "distinctive_method": "Integrating traditional Northeastern Brazilian music tracks directly into practice sessions for authentic context.",
+   "what_works": [
+    "clear counting and step breakdown by the teacher",
+    "repetition with music"
+   ],
+   "what_hinders": [
+    "group formation sometimes obscures the view of footwork"
+   ],
+   "evidence": [
+    {
+     "start_s": 109,
+     "end_s": 116,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates footwork placement facing the camera while group observes from behind",
+     "viewpoint": "back",
+     "cannot_infer": "exact weight distribution on the floor",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "dII1mMDJZ1U",
    "url": "https://www.youtube.com/watch?v=dII1mMDJZ1U",
    "title": "AULA 02 - Aprendendo a Dançar, com a Dança Circular : Passo de Ciranda e Giro",
@@ -505,6 +616,6 @@
   "polished": false,
   "file": "episodes/ciranda.json"
  },
- "fingerprint": "908137b7be31aec7",
- "updated": "2026-11-29"
+ "fingerprint": "7d89853c2cbe0c69",
+ "updated": "2026-11-30"
 }

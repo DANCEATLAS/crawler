@@ -386,19 +386,16 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "study_video": "lesson"
   }
@@ -453,6 +450,13 @@
    ],
    "steps": [
     {
+     "name": "Basic step",
+     "counts": "1-2-3 / 2-2-3 / 3-2-3 / 4-2-3",
+     "description": "Right foot steps to the right, left foot crosses behind, right foot steps to the right, left foot lifts in front; Hands on hips, body facing forward, traveling to the right",
+     "t": "0:44",
+     "seconds": 44
+    },
+    {
      "name": "Uzicko Kolo basic step",
      "counts": "1-2-3-2-2-3-3-2-3-4-2-3",
      "description": "Traveling step starting on the right foot moving sideways"
@@ -481,6 +485,18 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.5,
+    "from_s": 10,
+    "to_s": 490,
+    "asked_on": "2026-11-30",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -548,6 +564,6 @@
   "polished": false,
   "file": "episodes/uzicko-kolo.json"
  },
- "fingerprint": "386925502eedbd0e",
- "updated": "2026-11-24"
+ "fingerprint": "e7ae6859ccd2c25b",
+ "updated": "2026-11-30"
 }

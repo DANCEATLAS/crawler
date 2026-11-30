@@ -57,11 +57,141 @@
     "not_talking_head"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "Qo0mRc-Z8m8",
+    "title": "Tutorial Bullerengue",
+    "channel": "Casa Taller El carajo",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "mapale",
    "cumbia"
   ]
  },
+ "lessons": [
+  {
+   "youtube_id": "Qo0mRc-Z8m8",
+   "url": "https://www.youtube.com/watch?v=Qo0mRc-Z8m8",
+   "title": "Tutorial Bullerengue",
+   "channel": "Casa Taller El carajo",
+   "analysed_on": "2026-11-30",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "Introduction and overview of Bullerengue costume requirements"
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "other",
+     "note": "Explanation of how to hold and manipulate the skirt"
+    },
+    {
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "breakdown",
+     "note": "Breakdown and practice of step 1: hip circles"
+    },
+    {
+     "t": "1:20",
+     "seconds": 80,
+     "segment": "breakdown",
+     "note": "Breakdown and practice of step 2: backward skirt movement with foot taps"
+    },
+    {
+     "t": "2:19",
+     "seconds": 139,
+     "segment": "breakdown",
+     "note": "Breakdown and practice of step 3: circular skirt movements with arm positions"
+    },
+    {
+     "t": "3:15",
+     "seconds": 195,
+     "segment": "breakdown",
+     "note": "Breakdown and practice of step 4: skirt overhead with hip circles and travel"
+    },
+    {
+     "t": "3:54",
+     "seconds": 234,
+     "segment": "music_practice",
+     "note": "Full routine performed to music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "círculos con la cadera",
+     "counts": "8 counts",
+     "description": "Circular hip movements with hands on hips"
+    },
+    {
+     "name": "oliage de atrás hacia adelante con los pies",
+     "counts": "16 counts",
+     "description": "Skirt movement with alternating foot taps starting back"
+    },
+    {
+     "name": "pequeños círculos",
+     "counts": "16 counts",
+     "description": "Circular skirt motions with changing arm positions"
+    },
+    {
+     "name": "elevación de la falda",
+     "counts": "8 counts",
+     "description": "Skirt raised behind the head while moving hips"
+    }
+   ],
+   "cues": [
+    "movimientos circulares",
+    "inicia atrás",
+    "hacemos ocho círculos"
+   ],
+   "teacher_style": "The instructor provides calm, structured verbal explanations while demonstrating movements facing the front. She breaks down the routine step-by-step with clear counts before practicing to music.",
+   "distinctive_method": "Detailed instructions on how to fold and manipulate the pollerón skirt to enhance upper body and arm coordination during the dance.",
+   "what_works": [
+    "Clear counting and repetition numbers given for each step",
+    "Step-by-step progression from simple to complex movements"
+   ],
+   "what_hinders": [
+    "Only one camera angle is used throughout the tutorial"
+   ],
+   "evidence": [
+    {
+     "start_s": 5,
+     "end_s": 30,
+     "topic": "teaching",
+     "observation": "Teacher stands stationary facing the camera, speaking while gesturing with hands.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact foot placement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 155,
+     "end_s": 218,
+     "topic": "movement",
+     "observation": "Teacher demonstrates foot stepping and skirt waving counts from 1 to 8 repeatedly.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "weight distribution details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "wKoL8fEOuEU",
@@ -113,6 +243,6 @@
    }
   }
  ],
- "fingerprint": "b1cc34b3f230ccb4",
- "updated": "2026-11-25"
+ "fingerprint": "c2374406a68372e7",
+ "updated": "2026-11-30"
 }

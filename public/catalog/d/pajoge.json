@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "pajoge",
  "name": "Pajoge",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -443,16 +443,11 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
-   "signature_moves": "performance",
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
    "rhythm": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
@@ -478,9 +473,25 @@
    ],
    "steps": [
     {
-     "name": "Pajoge step",
+     "name": "Basic step",
      "counts": "1-8",
-     "description": "Traditional Pajoge dance movement involving foot positioning and fan handling."
+     "description": "Step right, then left, alternating, with a slight bend in the knees; Holding a fan in the right hand, moving it in a circular motion",
+     "t": "0:07",
+     "seconds": 7
+    },
+    {
+     "name": "Kneeling",
+     "counts": "1-8",
+     "description": "Step right, then left, lowering the body to a kneeling position; Arms extended to the sides, fan in the right hand",
+     "t": "1:00",
+     "seconds": 60
+    },
+    {
+     "name": "Side step",
+     "counts": "1-8",
+     "description": "Step right, then left, moving to the side; Arms extended to the sides, fan in the right hand",
+     "t": "1:46",
+     "seconds": 106
     }
    ],
    "cues": [
@@ -509,6 +520,18 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.43,
+    "from_s": 0,
+    "to_s": 480,
+    "asked_on": "2026-11-30",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -688,6 +711,6 @@
   "polished": false,
   "file": "episodes/pajoge.json"
  },
- "fingerprint": "356e677c333a74e6",
- "updated": "2026-11-27"
+ "fingerprint": "1304881aba44691c",
+ "updated": "2026-11-30"
 }

@@ -50,23 +50,17 @@
  "verification": "model_candidate",
  "attempts": 1,
  "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T03:55:56Z",
+  "version": 2,
+  "asked_at": "2026-11-30T04:44:56Z",
   "readings": [
    {
     "verdict": "another",
-    "shows": "School drill with colored cloths at an athletic meet",
-    "why": "The video shows school children performing a mass drill with colored fabrics on a sports field, not competitive ballroom formation dancing.",
-    "model": "gemini-3.5-flash-lite"
-   },
-   {
-    "verdict": "another",
-    "shows": "A school drill or rhythmic gymnastics performance using colored fabric sheets.",
-    "why": "The video shows a school athletic meet drill with fabric props, lacking the ballroom technique, couple partnering, and specific dance styles of formation ballroom.",
+    "shows": "a school drill or rhythmic gymnastics performance with colored cloths",
+    "why": "The video shows a school drill using fabric props, lacking the ballroom technique, couple partnering, and specific dance styles defined for formation ballroom dancing.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "verdict": "another"
+  "verdict": "one_reading"
  },
  "status_before_identity": "ok"
 }

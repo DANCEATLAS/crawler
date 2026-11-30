@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "la-bamba",
  "name": "La Bamba",
- "state": "active_ready",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MX"
@@ -35,30 +35,6 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/La_Bamba_(song)",
   "wikidata_qid": "Q641677",
   "unesco": false,
-  "hero_video_youtube_id": "Z8OYQq9jGww",
-  "video_stack": [
-   {
-    "youtube_id": "Z8OYQq9jGww",
-    "role": "hero",
-    "title": "La Bamba (bongo mix) by Monkey Circus - Basic Warm up - JamieZumba - 줌바댄스",
-    "channel": "JamieZumba",
-    "hd": true
-   },
-   {
-    "youtube_id": "6WG_nyDIvOo",
-    "role": "rendition",
-    "title": "Bob Makes a Scene During Ritchie's Performance | La Bamba (1987) | Now Playing",
-    "channel": "NOW PLAYING",
-    "hd": true
-   },
-   {
-    "youtube_id": "0RmtJhusECY",
-    "role": "rendition",
-    "title": "\"La Bamba Dance\" ( Ignacio Villamor High School Field Demonstration )",
-    "channel": "Sir Billy Estanislao",
-    "hd": true
-   }
-  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -115,10 +91,9 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "pass",
-   "checked_at": "2026-11-16T21:54:21Z",
+   "verdict": "fail",
+   "checked_at": "2026-11-30T03:57:34Z",
    "soft_fail": []
   },
   "tutorials": [
@@ -126,17 +101,6 @@
     "youtube_id": "rV7-FY94Jjo",
     "title": "1 Tutorial La Bamba: pasos",
     "channel": "folkloricouv",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "UBwzJ9BdR9c",
-    "title": "Para Bailar La Bamba 2024 Line Dance (Tutorial)",
-    "channel": "Susie Line Dance(수지라인댄스 ) ",
     "level": "general",
     "pos": 0,
     "neg": 0,
@@ -445,61 +409,28 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 15,
+  "have": 12,
   "of": 15,
+  "missing": [
+   {
+    "key": "story",
+    "label": "origins, meaning and occasions, dress and setting — written from sources"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   }
+  ],
   "via": {
    "footwork_counts": "lesson",
-   "arms": "performance",
    "study_video": "lesson"
   }
  },
  "lessons": [
-  {
-   "youtube_id": "UBwzJ9BdR9c",
-   "url": "https://www.youtube.com/watch?v=UBwzJ9BdR9c",
-   "title": "Para Bailar La Bamba 2024 Line Dance (Tutorial)",
-   "channel": "Susie Line Dance(수지라인댄스 ) ",
-   "analysed_on": "2026-11-20",
-   "level": "beginner",
-   "language": "Korean",
-   "counting_scheme": "1-2-3-and-4-5-6-7-and-8",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "full_demo",
-     "note": "Instructor demonstrates the full line dance routine from behind, counting along to the music."
-    }
-   ],
-   "cues": [
-    "One, two, three and four"
-   ],
-   "teacher_style": "The instructor performs the routine facing away from the camera in a mirrored studio while counting aloud. She relies on demonstration and vocal counting without speaking instructional tips.",
-   "distinctive_method": "Silent instruction relying entirely on the instructor performing the routine from behind while counting aloud.",
-   "what_works": [
-    "Clear counting and consistent tempo"
-   ],
-   "what_hinders": [
-    "No verbal breakdown or explanation of steps",
-    "Instructor faces away from the camera the entire time"
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 10,
-     "topic": "movement",
-     "observation": "Instructor stands ready and begins stepping forward on count one while counting aloud in Korean.",
-     "viewpoint": "back, unknown mirror",
-     "cannot_infer": "exact foot placement details from behind",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
   {
    "youtube_id": "rV7-FY94Jjo",
    "url": "https://www.youtube.com/watch?v=rV7-FY94Jjo",
@@ -638,61 +569,15 @@
    }
   }
  ],
- "performances": [
-  {
-   "youtube_id": "Z8OYQq9jGww",
-   "url": "https://www.youtube.com/watch?v=Z8OYQq9jGww",
-   "analysed_on": "2026-11-17",
-   "observation": {
-    "setting": "A spacious dance studio with a light wooden floor, mirrors lining the walls, and gym equipment visible in the background.",
-    "dancers": "A group of women dancing together, led by an instructor at the front.",
-    "formation_and_space": "Dancers arranged in rows facing the front mirror, stepping in place and moving side-to-side.",
-    "posture": "Upright torso with soft knees and continuous weight shifts between feet.",
-    "footwork": "Rhythmic stepping in place, marching knees up, and stepping side to side matching the beat.",
-    "arms_and_hands": "Arms alternate between pumping by the sides, pushing forward, and raising overhead in sweeping motions.",
-    "hips_and_torso": "Natural hip movement and torso twisting accompanying the directional steps.",
-    "partnering": "None",
-    "levels_jumps_turns": "Low to moderate level changes with knee lifts and quick turns.",
-    "costume_and_props": "Athletic fitness attire including sleeveless tops and leggings, sneakers.",
-    "cannot_infer": "Exact foot placement on fast steps due to rapid motion and camera angles.",
-    "music_heard": {
-     "instruments": [
-      "synthesizer",
-      "percussion"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 34,
-      "end_s": 50,
-      "what": "Stepping wide to the side while sweeping arms horizontally and alternating overhead reaches."
-     },
-     {
-      "start_s": 107,
-      "end_s": 120,
-      "what": "Stretching arms wide to the sides while stepping side to side."
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/la-bamba.json"
  },
- "fingerprint": "0fc492d017afcd04",
- "updated": "2026-11-24"
+ "fingerprint": "29eaea856cff97cd",
+ "updated": "2026-11-30"
 }

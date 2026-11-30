@@ -238,23 +238,17 @@
   "distinctive_method": "The teacher uses a 'storytelling' approach, assigning a narrative or scenario to each dance step to make it more relatable and easier to remember."
  },
  "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T04:01:19Z",
+  "version": 2,
+  "asked_at": "2026-11-30T04:46:24Z",
   "readings": [
    {
     "verdict": "another",
-    "shows": "A tutorial for Shakira's pop song choreography called Waka Waka.",
-    "why": "The video teaches Shakira's pop song choreography and aerobic moves, not the traditional Andean satirical bullfight dance.",
-    "model": "gemini-3.5-flash-lite"
-   },
-   {
-    "verdict": "another",
-    "shows": "A pop-style aerobic dance routine to Shakira's song.",
-    "why": "The video teaches a pop choreography to a Shakira song, not the traditional Andean satirical bullfight dance from Bolivia and Peru.",
+    "shows": "a pop-inspired aerobic dance routine to Shakira's song",
+    "why": "The video teaches a modern pop choreography for Shakira's song, not the traditional Andean satirical bullfight dance described.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "verdict": "another"
+  "verdict": "one_reading"
  },
  "status_before_identity": "ok"
 }

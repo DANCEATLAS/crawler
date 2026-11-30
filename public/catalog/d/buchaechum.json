@@ -102,8 +102,99 @@
    }
   ],
   "_is_sacred": false,
-  "publish_gate": "publish"
+  "publish_gate": "publish",
+  "tutorials": [
+   {
+    "youtube_id": "zG7R3m4Le1Q",
+    "title": "【TVPP】 Twice – Korean fan dance, 트와이스 - 비틀비틀 부채춤 배우기 @My Little Television",
+    "channel": "TV-People",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ]
  },
- "fingerprint": "6b4ce6de7f2d05c6",
- "updated": "2026-11-21"
+ "lessons": [
+  {
+   "youtube_id": "zG7R3m4Le1Q",
+   "url": "https://www.youtube.com/watch?v=zG7R3m4Le1Q",
+   "title": "【TVPP】 Twice – Korean fan dance, 트와이스 - 비틀비틀 부채춤 배우기 @My Little Television",
+   "channel": "TV-People",
+   "analysed_on": "2026-11-30",
+   "level": "beginner",
+   "language": "Korean",
+   "parts": [
+    {
+     "t": "0:43",
+     "seconds": 43,
+     "segment": "full_demo",
+     "note": "Traditional dancers perform a demonstration of Buchaechum for the students."
+    },
+    {
+     "t": "1:52",
+     "seconds": 112,
+     "segment": "breakdown",
+     "note": "Instructor teaches students how to hold and open the fans in a V shape."
+    },
+    {
+     "t": "2:30",
+     "seconds": 150,
+     "segment": "breakdown",
+     "note": "Instructor demonstrates turning and walking movements with fans."
+    },
+    {
+     "t": "2:55",
+     "seconds": 175,
+     "segment": "breakdown",
+     "note": "Instructor guides students to form a circle and create a flower formation with the fans."
+    }
+   ],
+   "steps": [
+    {
+     "name": "부채 펼치기",
+     "description": "Opening folding fans in a V shape."
+    },
+    {
+     "name": "턴 동작",
+     "description": "Turning while holding and manipulating fans."
+    }
+   ],
+   "cues": [
+    "V자로",
+    "주고 당기고"
+   ],
+   "images": [
+    "한 송이 꽃"
+   ],
+   "teacher_style": "The instructor demonstrates traditional fan dance postures in a studio setting, guiding students step-by-step through fan manipulation and formations. She maintains a patient and encouraging demeanor while correcting student positions.",
+   "distinctive_method": "Integrating traditional Korean court dance instruction into a K-pop variety show format with costume props like ceremonial headpieces.",
+   "what_works": [
+    "Visual demonstrations by professional dancers provide clear examples of formations."
+   ],
+   "what_hinders": [
+    "Fast-paced editing and comedic variety show interruptions make it difficult to follow detailed instruction."
+   ],
+   "evidence": [
+    {
+     "start_s": 44,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "Dancers in traditional hanbok hold large folding fans and spin in circular formations.",
+     "viewpoint": "front",
+     "cannot_infer": "exact footwork details due to wide skirts",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "e31f28e948110736",
+ "updated": "2026-11-30"
 }

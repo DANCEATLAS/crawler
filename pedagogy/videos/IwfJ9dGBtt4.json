@@ -152,23 +152,17 @@
  },
  "attempts": 1,
  "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T04:06:58Z",
+  "version": 2,
+  "asked_at": "2026-11-30T04:47:11Z",
   "readings": [
    {
     "verdict": "another",
-    "shows": "Learning TikTok dances with a humorous title",
-    "why": "The video title uses 'electric boogaloo' as a pop-culture subtitle for learning TikTok dances, not the funk street dance.",
-    "model": "gemini-3.5-flash-lite"
-   },
-   {
-    "verdict": "another",
-    "shows": "A casual attempt to learn viral TikTok choreography.",
-    "why": "The video features modern social media choreography, not the 1970s funk street dance style known as electric boogaloo.",
+    "shows": "a TikTok dance routine",
+    "why": "The video teaches a modern TikTok choreography, not the 1970s funk style of Electric Boogaloo.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "verdict": "another"
+  "verdict": "one_reading"
  },
  "status_before_identity": "ok"
 }

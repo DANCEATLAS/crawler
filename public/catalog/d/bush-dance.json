@@ -33,37 +33,6 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bush_dance",
   "wikidata_qid": "Q5001436",
   "unesco": false,
-  "hero_video_youtube_id": "qHqzjQty7aY",
-  "video_stack": [
-   {
-    "youtube_id": "qHqzjQty7aY",
-    "role": "hero",
-    "title": "Koala Nutbush - Line Dance",
-    "channel": "Bob Deacon",
-    "hd": true
-   },
-   {
-    "youtube_id": "OvX4Ii_ej5c",
-    "role": "rendition",
-    "title": "Nutbush Dance - 2 versions - Old / New - Trucker Pete",
-    "channel": "Pete Gaston - Dance Music Movies Art",
-    "hd": true
-   },
-   {
-    "youtube_id": "HWcKwYsBAvI",
-    "role": "rendition",
-    "title": "Australian bush dance (mission month) national dance",
-    "channel": "Edelyn Angoy",
-    "hd": true
-   },
-   {
-    "youtube_id": "CAyGvoixx_g",
-    "role": "rendition",
-    "title": "Australian Bush dance (grade12 ABNHS)",
-    "channel": "meldan Salazar",
-    "hd": true
-   }
-  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -112,10 +81,9 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
-   "verdict": "pass",
-   "checked_at": "2026-11-17T21:11:29Z",
+   "verdict": "fail",
+   "checked_at": "2026-11-30T04:03:17Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -398,79 +366,32 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   }
-  ],
-  "via": {
-   "study_video": "performance"
-  }
- },
- "performances": [
-  {
-   "youtube_id": "qHqzjQty7aY",
-   "url": "https://www.youtube.com/watch?v=qHqzjQty7aY",
-   "analysed_on": "2026-11-17",
-   "observation": {
-    "setting": "Outdoors in a rural, dry, scrubby field with trees and a tractor in the background.",
-    "dancers": "Three dancers: two men and one woman.",
-    "formation_and_space": "The dancers are in a line, facing the camera, and they move in place.",
-    "posture": "Upright torso, knees slightly bent, weight shifts from side to side.",
-    "footwork": "The dancers perform a repetitive step-touch pattern, alternating weight between feet on the beat. They also perform a kick-step sequence where they lift one knee and then extend the leg forward.",
-    "arms_and_hands": "Arms are used for rhythmic gestures, including clapping overhead, swinging to the sides, and placing hands on hips.",
-    "hips_and_torso": "The torso remains relatively still, with slight swaying to match the footwork.",
-    "partnering": "None; the dancers perform the same movements independently.",
-    "levels_jumps_turns": "The dancers stay at a standing level, with no jumps, squats, or turns.",
-    "costume_and_props": "Casual clothing: jeans, shirts, and hats. The woman wears denim overalls.",
-    "cannot_infer": "The low-resolution video makes it difficult to see the precise weight transfer or the exact footwork.",
-    "music_heard": {
-     "instruments": [
-      "Guitar",
-      "Drums",
-      "Bass"
-     ],
-     "vocals": "solo",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 0,
-      "end_s": 5,
-      "what": "The dancers stand in a line and perform a synchronized step-touch pattern with hands on hips."
-     },
-     {
-      "start_s": 15,
-      "end_s": 20,
-      "what": "The dancers clap their hands overhead in time with the music."
-     },
-     {
-      "start_s": 32,
-      "end_s": 37,
-      "what": "The dancers perform a kick-step sequence, lifting one knee and then extending the leg forward."
-     }
-    ]
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  }
- ],
+  ]
+ },
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 2,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/bush-dance.json"
  },
- "fingerprint": "a88bbfa51c6924c2",
- "updated": "2026-11-24"
+ "fingerprint": "f77cef1d655d4bfc",
+ "updated": "2026-11-30"
 }

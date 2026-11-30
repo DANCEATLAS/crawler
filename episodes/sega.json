@@ -2,7 +2,7 @@
  "slug": "sega",
  "name": "Sega",
  "pack_version": "e2",
- "built_at": "2026-11-24T03:20:28Z",
+ "built_at": "2026-11-30T04:51:23Z",
  "researched_at": "2026-11-18T20:30:43Z",
  "qc_score": 9.5,
  "status": "draft",
@@ -68,7 +68,7 @@
      "This is Sega. 18th century."
     ],
     "on_screen": [
-     "Hero video, first 10 seconds (KEZ8LVzan28)",
+     "Hero video — MISSING",
      "Title card: Sega · Mauritius · 18th century"
     ],
     "music": "theme (30 s)"
@@ -114,7 +114,7 @@
      "Watch for Hip Rotation."
     ],
     "on_screen": [
-     "Hero video full screen, 30–45 s (KEZ8LVzan28)",
+     "Hero video — MISSING",
      "Captions name each signature move as it appears",
      "Formation: Couples or groups moving in circular paths."
     ],
@@ -330,8 +330,7 @@
      "narration": [
       "Lifting the feet off the ground.",
       "Teachers of this dance warn against: putting too much weight on the front leg",
-      "Teachers of this dance warn against: keeping the top part of the body still",
-      "Teachers of this dance warn against: confusion while using the left leg"
+      "Teachers of this dance warn against: keeping the top part of the body still"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -482,8 +481,7 @@
      "narration": [
       "Lifting the feet off the ground.",
       "Teachers of this dance warn against: putting too much weight on the front leg",
-      "Teachers of this dance warn against: keeping the top part of the body still",
-      "Teachers of this dance warn against: confusion while using the left leg"
+      "Teachers of this dance warn against: keeping the top part of the body still"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -632,8 +630,7 @@
      "narration": [
       "Lifting the feet off the ground.",
       "Teachers of this dance warn against: putting too much weight on the front leg",
-      "Teachers of this dance warn against: keeping the top part of the body still",
-      "Teachers of this dance warn against: confusion while using the left leg"
+      "Teachers of this dance warn against: keeping the top part of the body still"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -737,11 +734,7 @@
   ]
  },
  "visual_brief": {
-  "hero_video": {
-   "youtube_id": "KEZ8LVzan28",
-   "checked_by_vision_model": true,
-   "title": null
-  },
+  "hero_video": null,
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -796,8 +789,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "3 tutorial(s) of this dance studied",
-  "videos_studied": 3,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-1-2",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -811,24 +804,17 @@
    "loosen those hips",
    "connect with the earth",
    "knees have to be bent",
-   "arms and your hands are free",
-   "kick",
-   "inside",
-   "out",
-   "keep it down"
+   "arms and your hands are free"
   ],
   "common_mistakes": [
    "putting too much weight on the front leg",
-   "keeping the top part of the body still",
-   "confusion while using the left leg"
+   "keeping the top part of the body still"
   ],
   "segment_order": [
    "intro",
-   "full_demo",
    "breakdown",
    "context",
-   "music_practice",
-   "slow_practice"
+   "music_practice"
   ],
   "steps_as_taught": [
    {
@@ -860,17 +846,13 @@
     "name": "Shuffle",
     "counts": "",
     "description": "A step where the back foot is lifted and the dancer moves."
-   },
-   {
-    "name": "Basic Kick and Slide",
-    "counts": "1-2-3-4",
-    "description": "Kick the foot down, bring it inside and out."
    }
   ]
  },
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
+  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -887,6 +869,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "f35247a064dd71c683f2a4a47ac589bf1c365769318df68ef899c8988d186b76",
- "hero_checked": "pass"
+ "input_fingerprint": "abf2ccf35d49beea7fb9a3bbdedbf73d5ccbf4b0c3c99b372637f722ea067704",
+ "hero_checked": "fail"
 }

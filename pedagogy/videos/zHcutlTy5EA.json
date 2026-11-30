@@ -71,6 +71,12 @@
   "safety": [],
   "steps_taught": [
    {
+    "name": "Basic step",
+    "counts": "1-2-3 / 2-2-3 / 3-2-3 / 4-2-3",
+    "description": "Right foot steps to the right, left foot crosses behind, right foot steps to the right, left foot lifts in front; Hands on hips, body facing forward, traveling to the right",
+    "t": "0:44"
+   },
+   {
     "name": "Uzicko Kolo basic step",
     "counts": "1-2-3-2-2-3-3-2-3-4-2-3",
     "description": "Traveling step starting on the right foot moving sideways"
@@ -110,11 +116,18 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Explaining regional style variations by comparing western rougher footwork to central lighter dancing."
+  "distinctive_method": "Explaining regional style variations by comparing western rougher footwork to central lighter dancing.",
+  "steps_first_study": [
+   {
+    "name": "Uzicko Kolo basic step",
+    "counts": "1-2-3-2-2-3-3-2-3-4-2-3",
+    "description": "Traveling step starting on the right foot moving sideways"
+   }
+  ]
  },
  "attempts": 1,
  "steps_study": {
-  "version": 2,
+  "version": 3,
   "asked_at": "2026-11-30T03:44:46Z",
   "window": {
    "start_s": 10,
@@ -179,7 +192,8 @@
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "differ",
-  "likeness": 0.8
+  "status": "ok",
+  "likeness": 0.5,
+  "agree": "one_step"
  }
 }

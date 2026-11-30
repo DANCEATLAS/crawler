@@ -127,20 +127,20 @@
  },
  "attempts": 1,
  "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T03:55:17Z",
+  "version": 2,
+  "asked_at": "2026-11-30T04:44:12Z",
   "readings": [
    {
     "verdict": "another",
-    "shows": "A modern choreographed dance routine to a Nepali song.",
-    "why": "The video teaches a choreographed routine with jumping and hip movements, lacking the traditional Rajasthani balancing of flaming pots on the head.",
-    "model": "gemini-3.1-flash-lite"
+    "shows": "A modern pop song choreography and dance tutorial",
+    "why": "The tutorial teaches a modern song choreography with jumping and arm swings, not the traditional Rajasthani pot-balancing Chari folk dance.",
+    "model": "gemini-3.5-flash-lite"
    },
    {
     "verdict": "another",
-    "shows": "A dance tutorial with jumping motions and hip movements to a song.",
-    "why": "The video teaches a pop choreography with jumping and arm styling rather than the traditional Rajasthani pot-balancing Chari folk dance.",
-    "model": "gemini-3.5-flash-lite"
+    "shows": "a modern Nepali pop or film dance choreography",
+    "why": "The video teaches a modern dance routine to a Nepali song, which is unrelated to the traditional Rajasthani Chari folk dance.",
+    "model": "gemini-3.1-flash-lite"
    }
   ],
   "verdict": "another"

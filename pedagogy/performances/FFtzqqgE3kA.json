@@ -56,23 +56,17 @@
  "verification": "model_candidate",
  "attempts": 1,
  "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T04:02:01Z",
+  "version": 2,
+  "asked_at": "2026-11-30T04:46:33Z",
   "readings": [
    {
     "verdict": "another",
-    "shows": "A flashmob to Shakira's pop song Waka Waka in a plaza.",
-    "why": "The video shows a flashmob dance to a pop song in casual clothes, which is different from the traditional Bolivian folk dance.",
-    "model": "gemini-3.5-flash-lite"
-   },
-   {
-    "verdict": "another",
-    "shows": "A flash mob performing choreography to Shakira's pop song Waka Waka.",
-    "why": "The video shows a modern flash mob in street clothes to a pop song, not the traditional Andean satirical bullfight dance.",
+    "shows": "a pop song flash mob choreography",
+    "why": "The video shows a modern flash mob to a pop song, not the traditional Andean satirical bullfight dance described.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "verdict": "another"
+  "verdict": "one_reading"
  },
  "status_before_identity": "ok"
 }

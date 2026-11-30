@@ -48,7 +48,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 3,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -64,43 +64,69 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
    },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
- "fingerprint": "c6cf25122551677c",
- "updated": "2026-11-29"
+ "performances": [
+  {
+   "youtube_id": "CKbjwUPAmus",
+   "url": "https://www.youtube.com/watch?v=CKbjwUPAmus",
+   "analysed_on": "2026-11-30",
+   "observation": {
+    "setting": "indoor hall with wood flooring and light wood walls, possibly a community or dance center",
+    "dancers": "mixed group of adult men and women dancing in couples",
+    "formation_and_space": "couples moving in a counterclockwise circle around the room",
+    "posture": "upright, relaxed torso with knees slightly bent during steps",
+    "footwork": "alternating sliding steps, hops, and turning steps in closed couple position, matching the rhythm of the accordion music",
+    "arms_and_hands": "held in closed ballroom hold, sometimes releasing one hand for turns or side-by-side travel",
+    "hips_and_torso": "minimal isolation, moving naturally with the turning and traveling steps",
+    "partnering": "traditional couple dance hold with framing, leading, and rotational turns",
+    "levels_jumps_turns": "frequent rotational turns in couples, and a moment where dancers kneel on one knee in a group formation",
+    "costume_and_props": "casual modern attire including jeans, sweaters, shirts, and trousers",
+    "cannot_infer": "exact weight transfer details on fast footwork due to video resolution",
+    "music_heard": {
+     "instruments": [
+      "accordion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 12,
+      "end_s": 20,
+      "what": "couples side-by-side holding hands and taking short traveling steps followed by turns"
+     },
+     {
+      "start_s": 152,
+      "end_s": 160,
+      "what": "all couples drop to one knee on the floor while holding hands in a circle"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "c18079eb11d512ee",
+ "updated": "2026-11-30"
 }

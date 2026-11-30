@@ -77,12 +77,127 @@
     "not_vertical"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "F-8POZXpKdc",
+    "title": "Tutorial Caporales",
+    "channel": "Emprendedoras Latinas Indiana",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "diablada",
    "tinku",
    "saya"
   ]
  },
+ "lessons": [
+  {
+   "youtube_id": "F-8POZXpKdc",
+   "url": "https://www.youtube.com/watch?v=F-8POZXpKdc",
+   "title": "Tutorial Caporales",
+   "channel": "Emprendedoras Latinas Indiana",
+   "analysed_on": "2026-11-30",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "greeting and introducing the dance caporales"
+    },
+    {
+     "t": "0:32",
+     "seconds": 32,
+     "segment": "breakdown",
+     "note": "breaking down the basic step and bounce"
+    },
+    {
+     "t": "1:27",
+     "seconds": 87,
+     "segment": "layering",
+     "note": "adding arm movements and gender variations"
+    },
+    {
+     "t": "2:36",
+     "seconds": 156,
+     "segment": "breakdown",
+     "note": "teaching sequence counting in fours and triangle step"
+    },
+    {
+     "t": "3:33",
+     "seconds": 213,
+     "segment": "breakdown",
+     "note": "teaching step with turning and coordination"
+    },
+    {
+     "t": "4:47",
+     "seconds": 287,
+     "segment": "music_practice",
+     "note": "practicing the full sequence with music"
+    },
+    {
+     "t": "6:03",
+     "seconds": 363,
+     "segment": "recap",
+     "note": "closing remarks and call to action"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso básico",
+     "counts": "1-2",
+     "description": "basic bouncing step starting on the left foot"
+    },
+    {
+     "name": "Triángulo",
+     "counts": "1-2-3-4",
+     "description": "stepping in a triangular pattern with ankle and arm coordination"
+    }
+   ],
+   "cues": [
+    "puntero",
+    "abajo sol",
+    "arriba sol"
+   ],
+   "images": [
+    "imaginar que tengo dos resortes en los talones",
+    "como un pincel"
+   ],
+   "teacher_style": "The teacher is energetic and encouraging, guiding students through steps with cheerful enthusiasm. She breaks down movements clearly by contrasting female and male variations.",
+   "distinctive_method": "contrastive teaching of female and male styling for the same fundamental footwork",
+   "what_works": [
+    "breaking down steps into counts of four",
+    "showing differences between female and male styles"
+   ],
+   "what_hinders": [
+    "rapid transitions between steps without long pauses"
+   ],
+   "evidence": [
+    {
+     "start_s": 59,
+     "end_s": 65,
+     "topic": "movement",
+     "observation": "teacher demonstrates basic step on tiles facing front",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact foot weight distribution due to shoe style",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "JLp4Ty-w-LQ",
@@ -144,6 +259,6 @@
    }
   }
  ],
- "fingerprint": "c6fbd28ddded2b8a",
- "updated": "2026-11-25"
+ "fingerprint": "29ecbc6a5eeef1ba",
+ "updated": "2026-11-30"
 }

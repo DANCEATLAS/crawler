@@ -70,10 +70,160 @@
    "checked_at": "2026-11-01T17:58:29Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "lgSQeK1BRBo",
+    "title": "Fix your posture | NIHON-BUYO Lesson｜1 Min KIMONO Stretch 🔥",
+    "channel": "NIHON-BUYO channel",
+    "level": "general",
+    "pos": 1,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "kabuki"
   ]
  },
+ "lessons": [
+  {
+   "youtube_id": "lgSQeK1BRBo",
+   "url": "https://www.youtube.com/watch?v=lgSQeK1BRBo",
+   "title": "Fix your posture | NIHON-BUYO Lesson｜1 Min KIMONO Stretch 🔥",
+   "channel": "NIHON-BUYO channel",
+   "analysed_on": "2026-11-30",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "other",
+   "parts": [
+    {
+     "t": "0:17",
+     "seconds": 17,
+     "segment": "intro",
+     "note": "Teacher introduces herself and the channel"
+    },
+    {
+     "t": "0:26",
+     "seconds": 26,
+     "segment": "context",
+     "note": "Explains today's lesson on correct posture in Nihon-Buyo"
+    },
+    {
+     "t": "0:38",
+     "seconds": 38,
+     "segment": "breakdown",
+     "note": "First posture point: toe positioning"
+    },
+    {
+     "t": "0:59",
+     "seconds": 59,
+     "segment": "breakdown",
+     "note": "Second posture point: hand and finger positioning"
+    },
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "breakdown",
+     "note": "Third posture point: hand placement at the front"
+    },
+    {
+     "t": "2:04",
+     "seconds": 124,
+     "segment": "breakdown",
+     "note": "Fourth posture point: opening chest and head position"
+    },
+    {
+     "t": "5:35",
+     "seconds": 335,
+     "segment": "music_practice",
+     "note": "1-minute timed follow-along practice stretch with countdown on screen"
+    },
+    {
+     "t": "6:48",
+     "seconds": 408,
+     "segment": "recap",
+     "note": "Closing remarks, channel promotion, and online class details"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Toe closing",
+     "description": "Keep toes together and closed."
+    },
+    {
+     "name": "Finger closing",
+     "description": "Close fingers and tuck thumb."
+    },
+    {
+     "name": "Hand placement",
+     "description": "Hands placed near front with fingertips pointing slightly inward."
+    },
+    {
+     "name": "Chest open and chin tuck",
+     "description": "Open chest, pull head back as if pulling ponytail, and tuck chin slightly."
+    }
+   ],
+   "cues": [
+    "Please make sure your toe is closed",
+    "Close your fingers",
+    "Tuck your chin in a little bit",
+    "Keep breathing with your nose"
+   ],
+   "images": [
+    "like someone is pulling back your ponytail",
+    "look at mountain"
+   ],
+   "common_mistakes": [
+    "Opening toes outward",
+    "Opening fingers wide instead of closed with thumb tucked",
+    "Straight down hands instead of slightly inside"
+   ],
+   "teacher_style": "The teacher is encouraging, friendly, and structured, breaking down complex posture rules step by step. She demonstrates movements in traditional attire and uses gentle self-correction and comparisons to make subtle details accessible.",
+   "what_works": [
+    "Clear visual contrasts of incorrect vs correct forms",
+    "On-screen countdown during the practice stretch"
+   ],
+   "what_hinders": [
+    "Multiple subtle upper body adjustments required simultaneously"
+   ],
+   "evidence": [
+    {
+     "start_s": 39,
+     "end_s": 57,
+     "topic": "movement",
+     "observation": "Teacher demonstrates correct and incorrect foot and toe positioning while standing on tatami mat.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 100,
+     "end_s": 137,
+     "topic": "movement",
+     "observation": "Teacher holds hands up close to camera, showing finger closure and thumb placement.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "precise muscular tension",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 214,
+     "end_s": 253,
+     "topic": "movement",
+     "observation": "Teacher turns to the side to demonstrate head retraction and chin tuck.",
+     "viewpoint": "side, mirrored",
+     "cannot_infer": "spine alignment under kimono layers",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "bYmAalptKpI",
@@ -125,6 +275,6 @@
    }
   }
  ],
- "fingerprint": "38f659d52f35e64b",
- "updated": "2026-11-25"
+ "fingerprint": "0e96b8003c861872",
+ "updated": "2026-11-30"
 }

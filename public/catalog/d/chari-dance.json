@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "chari-dance",
  "name": "Chari Dance",
- "state": "active_ready",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -113,20 +113,7 @@
    "verdict": "pass",
    "checked_at": "2026-11-17T21:03:34Z",
    "soft_fail": []
-  },
-  "tutorials": [
-   {
-    "youtube_id": "lIWBYJ3mCDo",
-    "title": "Chari Jastai Udna Paye Dance Tutorial (Part1)",
-    "channel": "Susma Dangal",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ]
+  }
  },
  "profile": {
   "sections": {
@@ -341,111 +328,20 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 15,
+  "have": 14,
   "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
   "via": {
-   "footwork_counts": "lesson",
-   "signature_moves": "lesson",
-   "rhythm": "lesson",
-   "study_video": "lesson"
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
   }
  },
- "lessons": [
-  {
-   "youtube_id": "lIWBYJ3mCDo",
-   "url": "https://www.youtube.com/watch?v=lIWBYJ3mCDo",
-   "title": "Chari Jastai Udna Paye Dance Tutorial (Part1)",
-   "channel": "Susma Dangal",
-   "analysed_on": "2026-11-17",
-   "level": "beginner",
-   "language": "Nepali",
-   "counting_scheme": "1-2-3-4-5-6-7-8",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "intro",
-     "note": "The teacher introduces the Chari dance tutorial and explains the lesson structure."
-    },
-    {
-     "t": "0:54",
-     "seconds": 54,
-     "segment": "breakdown",
-     "note": "The teacher breaks down the first signature step of the dance."
-    },
-    {
-     "t": "2:04",
-     "seconds": 124,
-     "segment": "breakdown",
-     "note": "The teacher demonstrates the second step of the dance with counts."
-    },
-    {
-     "t": "3:13",
-     "seconds": 193,
-     "segment": "breakdown",
-     "note": "The teacher teaches the third step of the dance."
-    },
-    {
-     "t": "4:28",
-     "seconds": 268,
-     "segment": "breakdown",
-     "note": "The teacher continues breaking down steps with music cues."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Signature Step",
-     "counts": "1-8",
-     "description": "Hands up and jumping motion."
-    },
-    {
-     "name": "First Step",
-     "counts": "1-8",
-     "description": "Hip movement alternating right and left with arm swings."
-    },
-    {
-     "name": "Second Step",
-     "counts": "1-8",
-     "description": "Forward and backward jump with arms up."
-    },
-    {
-     "name": "Third Step",
-     "counts": "1-8",
-     "description": "Arm styling and stepping side to side."
-    }
-   ],
-   "cues": [
-    "1-2-3-4",
-    "1-2",
-    "3-4"
-   ],
-   "teacher_style": "The teacher guides students through the Chari dance step-by-step, breaking down the choreography into manageable parts. She demonstrates each movement clearly while counting aloud and explaining arm and foot placements.",
-   "distinctive_method": "Breaking down a song into three distinct parts and teaching multiple variations per step.",
-   "what_works": [
-    "Clear counting and demonstration",
-    "Breaking down the song into parts"
-   ],
-   "what_hinders": [
-    "Fast transitions between steps"
-   ],
-   "evidence": [
-    {
-     "start_s": 55,
-     "end_s": 60,
-     "topic": "movement",
-     "observation": "The teacher demonstrates arms up and jumping motion facing the front.",
-     "viewpoint": "front, mirror",
-     "cannot_infer": "exact foot weight distribution",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
  "performances": [
   {
    "youtube_id": "7yhQfDX1Djk",
@@ -502,6 +398,6 @@
   "polished": false,
   "file": "episodes/chari-dance.json"
  },
- "fingerprint": "5ef31d8f8a9c7b35",
- "updated": "2026-11-24"
+ "fingerprint": "e69805a41262b5ea",
+ "updated": "2026-11-30"
 }

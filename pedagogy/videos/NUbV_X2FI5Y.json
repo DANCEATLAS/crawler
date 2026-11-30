@@ -81,9 +81,16 @@
   "safety": [],
   "steps_taught": [
    {
-    "name": "Bankhead Bounce",
-    "counts": "8 counts",
-    "description": "Bouncing shoulders up and down with optional arm crossings."
+    "name": "Shoulder bounce",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Feet apart in place, knees bouncing with the body; Shoulders lifting up and down alternately in a bouncing motion",
+    "t": "0:34"
+   },
+   {
+    "name": "Arms cross and open",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Feet apart in place, continuous bounce; Arms with fists in front, crossing and opening in rhythm with the shoulder bounce",
+    "t": "1:03"
    }
   ],
   "absorbability": {
@@ -136,11 +143,18 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Encouraging students to add their own individual 'swag' and style to a very simple foundational bounce."
+  "distinctive_method": "Encouraging students to add their own individual 'swag' and style to a very simple foundational bounce.",
+  "steps_first_study": [
+   {
+    "name": "Bankhead Bounce",
+    "counts": "8 counts",
+    "description": "Bouncing shoulders up and down with optional arm crossings."
+   }
+  ]
  },
  "attempts": 1,
  "steps_study": {
-  "version": 2,
+  "version": 3,
   "asked_at": "2026-11-30T03:50:45Z",
   "window": {
    "start_s": 12,
@@ -198,7 +212,8 @@
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "differ",
-  "likeness": 1.0
+  "status": "ok",
+  "likeness": 1.0,
+  "agree": "same_moments"
  }
 }

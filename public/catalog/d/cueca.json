@@ -133,11 +133,138 @@
    "checked_at": "2026-11-07T17:41:47Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "YMJTrK-s-Hg",
+    "title": "Como Bailar la Cueca - Escuela Altamira Coyhaique",
+    "channel": "Escuela Altamira Coyhaique",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "marinera",
    "chacarera"
   ]
  },
+ "lessons": [
+  {
+   "youtube_id": "YMJTrK-s-Hg",
+   "url": "https://www.youtube.com/watch?v=YMJTrK-s-Hg",
+   "title": "Como Bailar la Cueca - Escuela Altamira Coyhaique",
+   "channel": "Escuela Altamira Coyhaique",
+   "analysed_on": "2026-11-30",
+   "level": "beginner",
+   "language": "Spanish",
+   "parts": [
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "intro",
+     "note": "Introduction title card"
+    },
+    {
+     "t": "0:25",
+     "seconds": 25,
+     "segment": "breakdown",
+     "note": "Basic steps explanation"
+    },
+    {
+     "t": "1:36",
+     "seconds": 96,
+     "segment": "breakdown",
+     "note": "Sections of the cueca"
+    },
+    {
+     "t": "4:03",
+     "seconds": 243,
+     "segment": "full_demo",
+     "note": "Complete cueca dance demonstration with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Floreo",
+     "description": "Side-to-side displacement with one foot back and one forward"
+    },
+    {
+     "name": "Escobillado",
+     "description": "Brushing the floor with the feet moving back and forth"
+    },
+    {
+     "name": "Zapateo",
+     "description": "Two strikes with one foot and two with the other"
+    }
+   ],
+   "cues": [
+    "vuelta",
+    "floreo",
+    "escobilla'o",
+    "zapateo",
+    "paseo"
+   ],
+   "images": [
+    "imita el movimiento de una escobilla",
+    "dibujamos un círculo imaginario"
+   ],
+   "teacher_style": "The instructor provides a structured overview of Cueca, breaking down basic steps and dance sections with clear voiceover narration. Demonstrations are performed by dancers in an outdoor courtyard against a colorful mural.",
+   "distinctive_method": "Use of animated text and hand-drawn title cards alternating with outdoor live-action demonstrations by two dancers.",
+   "what_works": [
+    "Clear section titles and visual text labels",
+    "Demonstration by a couple showing spatial patterns"
+   ],
+   "what_hinders": [
+    "Lack of count breakdown or slow-tempo practice"
+   ],
+   "evidence": [
+    {
+     "start_s": 42,
+     "end_s": 56,
+     "topic": "movement",
+     "observation": "Dancers demonstrate floreo step moving side to side against a mural wall",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "exact weight transfer timing",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 146,
+     "end_s": 152,
+     "topic": "movement",
+     "observation": "Dancers walk together linking arms during paseo",
+     "viewpoint": "side, unknown if mirrored",
+     "cannot_infer": "initial positioning intent",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 218,
+     "end_s": 234,
+     "topic": "movement",
+     "observation": "Overhead view of dancers performing circular path in vuelta inicial",
+     "viewpoint": "overhead, unknown if mirrored",
+     "cannot_infer": "footwork detail from height",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 314,
+     "end_s": 325,
+     "topic": "movement",
+     "observation": "Dancers demonstrate escobillado step facing each other",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "exact foot contact with ground",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "2LgAbnsXaNQ",
@@ -191,6 +318,6 @@
    }
   }
  ],
- "fingerprint": "ed8d025c872f7238",
- "updated": "2026-11-26"
+ "fingerprint": "7326066d57d9fb7b",
+ "updated": "2026-11-30"
 }

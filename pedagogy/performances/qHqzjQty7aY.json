@@ -56,23 +56,17 @@
  "verification": "model_candidate",
  "attempts": 1,
  "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T04:03:12Z",
+  "version": 2,
+  "asked_at": "2026-11-30T04:47:03Z",
   "readings": [
    {
     "verdict": "another",
-    "shows": "A line dance routine performed to the song Nutbush City Limits.",
-    "why": "The video shows a modern line dance to a pop song, not the traditional Australian bush dance social formations like quadrilles or longways sets.",
+    "shows": "a line dance routine to the Nutbush City Limits song",
+    "why": "The video shows a line dance to the Nutbush, which is a specific pop-culture line dance, not the traditional Australian bush dance described.",
     "model": "gemini-3.1-flash-lite"
-   },
-   {
-    "verdict": "another",
-    "shows": "The Nutbush line dance outdoors",
-    "why": "The video shows the modern Nutbush line dance, which is a pop-line dance, not traditional Australian bush social dancing.",
-    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "another"
+  "verdict": "one_reading"
  },
  "status_before_identity": "ok"
 }

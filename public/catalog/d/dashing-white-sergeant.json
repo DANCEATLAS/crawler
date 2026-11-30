@@ -298,19 +298,16 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   }
  },
@@ -348,7 +345,16 @@
     {
      "name": "Circle",
      "counts": "8",
-     "description": "Go clockwise in a circle for eight and back for eight."
+     "description": "skip-change steps, moving clockwise in a circle; holding hands in a circle of six",
+     "t": "0:25",
+     "seconds": 25
+    },
+    {
+     "name": "Circle back",
+     "counts": "8",
+     "description": "skip-change steps, moving counter-clockwise; holding hands in a circle of six",
+     "t": "0:30",
+     "seconds": 30
     }
    ],
    "cues": [
@@ -374,6 +380,18 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 5,
+    "to_s": 485,
+    "asked_on": "2026-11-30",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -440,6 +458,6 @@
   "polished": false,
   "file": "episodes/dashing-white-sergeant.json"
  },
- "fingerprint": "604465e4b46dad9c",
- "updated": "2026-11-25"
+ "fingerprint": "84dbb155cd9b15b9",
+ "updated": "2026-11-30"
 }

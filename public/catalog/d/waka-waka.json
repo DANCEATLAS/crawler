@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "waka-waka",
  "name": "Waka Waka",
- "state": "active_ready",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BO",
@@ -39,37 +39,6 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Waka_waka_(dance)",
   "wikidata_qid": "Q13191101",
   "unesco": true,
-  "hero_video_youtube_id": "FFtzqqgE3kA",
-  "video_stack": [
-   {
-    "youtube_id": "FFtzqqgE3kA",
-    "role": "hero",
-    "title": "Waka Waka Biggest flashmob in the Netherlands",
-    "channel": "jbaijens",
-    "hd": true
-   },
-   {
-    "youtube_id": "Ye2OMov9dQs",
-    "role": "rendition",
-    "title": "Shakira - Waka Waka (This Time for Africa) | 2010 FIFA World Cup Performance",
-    "channel": "FIFA",
-    "hd": true
-   },
-   {
-    "youtube_id": "LyffghxvSoE",
-    "role": "rendition",
-    "title": "Waka Waka (Esto es Africa) CELEBRITY COREOGRAFIA",
-    "channel": "Celebrity",
-    "hd": true
-   },
-   {
-    "youtube_id": "SshfCU-E7lM",
-    "role": "rendition",
-    "title": "Prudential Kick Start 2017 - Waka Waka Dance",
-    "channel": "J Platform",
-    "hd": true
-   }
-  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -96,43 +65,11 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "pass",
-   "checked_at": "2026-11-17T21:10:16Z",
+   "verdict": "fail",
+   "checked_at": "2026-11-30T04:02:06Z",
    "soft_fail": []
   },
-  "tutorials": [
-   {
-    "youtube_id": "dB_Ah5fgrGI",
-    "title": "Shakira - Waka Waka *STEP BY STEP TUTORIAL* (Beginner Friendly)",
-    "channel": "Abraar Bawazeer",
-    "level": "beginner",
-    "pos": 5,
-    "neg": 0,
-    "ratio": 5.0,
-    "evidence": [
-     "After getting through this video.. finally i learnt this choreo for my covers ... Thank you so much.. hands off to you 🙌🏻✨💗🌿 .,.",
-     "Thank you so much 😭❤❤❤",
-     "Omg thank you so much I really need this thank you and love you😭"
-    ],
-    "lesson_status": "in_review"
-   },
-   {
-    "youtube_id": "p3JLdyRc1IU",
-    "title": "How to Do the Waka Waka | Hip-Hop Dancing",
-    "channel": "Howcast",
-    "level": "general",
-    "pos": 2,
-    "neg": 0,
-    "ratio": 2.0,
-    "evidence": [
-     "Amazing. You are a great teacher 👏👏👏👏. Thank you 🙏🙏🙏👍❤️❤️❤️❤️❤️",
-     "thank you so much for showing us this dance"
-    ],
-    "lesson_status": "in_review"
-   }
-  ],
   "related_slugs": [
    "tinku",
    "diablada",
@@ -369,409 +306,36 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 15,
+  "have": 11,
   "of": 15,
-  "via": {
-   "footwork_counts": "lesson",
-   "rhythm": "lesson",
-   "study_video": "lesson"
-  }
- },
- "lessons": [
-  {
-   "youtube_id": "dB_Ah5fgrGI",
-   "url": "https://www.youtube.com/watch?v=dB_Ah5fgrGI",
-   "title": "Shakira - Waka Waka *STEP BY STEP TUTORIAL* (Beginner Friendly)",
-   "channel": "Abraar Bawazeer",
-   "analysed_on": "2026-11-15",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "5-6-7-8",
-   "parts": [
-    {
-     "t": "0:19",
-     "seconds": 19,
-     "segment": "intro",
-     "note": "The teacher introduces the first step, emphasizing the need to get up from a sleep position."
-    },
-    {
-     "t": "0:32",
-     "seconds": 32,
-     "segment": "breakdown",
-     "note": "The teacher breaks down the first step, explaining the arm and body movements."
-    },
-    {
-     "t": "0:46",
-     "seconds": 46,
-     "segment": "slow_practice",
-     "note": "The teacher demonstrates the first step in slow motion, focusing on the punch and tap."
-    },
-    {
-     "t": "1:14",
-     "seconds": 74,
-     "segment": "breakdown",
-     "note": "The teacher introduces the jump and hand movement, connecting it to the previous step."
-    },
-    {
-     "t": "1:40",
-     "seconds": 100,
-     "segment": "slow_practice",
-     "note": "The teacher practices the jump and hand movement at a slower speed."
-    },
-    {
-     "t": "1:51",
-     "seconds": 111,
-     "segment": "breakdown",
-     "note": "The teacher explains the hip movement and the 'aerobic dance' style."
-    },
-    {
-     "t": "2:46",
-     "seconds": 166,
-     "segment": "breakdown",
-     "note": "The teacher introduces the swimming arm movement and the weight transfer."
-    },
-    {
-     "t": "3:13",
-     "seconds": 193,
-     "segment": "breakdown",
-     "note": "The teacher explains the box-pulling movement and the importance of pelvis movement."
-    },
-    {
-     "t": "4:16",
-     "seconds": 256,
-     "segment": "breakdown",
-     "note": "The teacher introduces the drop and toe-stand movement."
-    },
-    {
-     "t": "5:08",
-     "seconds": 308,
-     "segment": "music_practice",
-     "note": "The teacher practices the sequence at 50% speed with music."
-    },
-    {
-     "t": "5:23",
-     "seconds": 323,
-     "segment": "recap",
-     "note": "The teacher reviews the lyrics and the corresponding dance steps."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Getting up from sleep",
-     "counts": "5-6-7-8",
-     "description": "Start with right hand up, left hand out, and pretend to wake up."
-    },
-    {
-     "name": "Jump and hand pull",
-     "counts": "5-6-7-8",
-     "description": "Jump with hands up and pull them down."
-    },
-    {
-     "name": "Aerobic dance",
-     "counts": "5-6-7-8",
-     "description": "Move hips side to side with optional hand shaking."
-    },
-    {
-     "name": "Swimming arms",
-     "counts": "5-6-7-8",
-     "description": "Throw hands out and swim."
-    },
-    {
-     "name": "Box pull",
-     "counts": "5-6-7-8",
-     "description": "Switch body weight and pull an imaginary box to yourself."
-    },
-    {
-     "name": "Drop and toe stand",
-     "counts": "5-6-7-8",
-     "description": "Drop on the right leg and stand on your toes."
-    }
-   ],
-   "cues": [
-    "get up from the sleep",
-    "take your chest out",
-    "punch it",
-    "jump like a baby",
-    "switch your body weight"
-   ],
-   "images": [
-    "pretend like you are getting up from the sleep",
-    "it's like you are telling your girlfriend this heart is your baby",
-    "pretend like you are having a box, you are just pulling that box to yourself",
-    "pretend like you are playing basketball"
-   ],
-   "common_mistakes": [
-    "not taking the chest out",
-    "not transferring the body weight correctly"
-   ],
-   "safety": [
-    "body language is super important"
-   ],
-   "teacher_style": "The teacher uses a casual, encouraging tone and breaks down complex movements into simple, manageable steps. He frequently uses analogies and body-language cues to help students understand the rhythm and feel of the dance.",
-   "distinctive_method": "The teacher uses a 'storytelling' approach, assigning a narrative or scenario to each dance step to make it more relatable and easier to remember.",
-   "what_works": [
-    "clear, step-by-step breakdown",
-    "frequent use of analogies",
-    "slow-motion demonstrations"
-   ],
-   "what_hinders": [
-    "the teacher sometimes goes a bit fast",
-    "the mirrored video can be confusing for some"
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 10,
-     "topic": "movement",
-     "observation": "The teacher performs a sequence of dance steps, including arm movements and jumps, in a studio setting.",
-     "viewpoint": "front, mirrored",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 20,
-     "end_s": 30,
-     "topic": "teaching",
-     "observation": "The teacher explains the first step by demonstrating the arm and body movements.",
-     "viewpoint": "front, mirrored",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 46,
-     "end_s": 55,
-     "topic": "teaching",
-     "observation": "The teacher demonstrates the first step in slow motion, focusing on the punch and tap.",
-     "viewpoint": "front, mirrored",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 114,
-     "end_s": 125,
-     "topic": "teaching",
-     "observation": "The teacher introduces the jump and hand movement, connecting it to the previous step.",
-     "viewpoint": "front, mirrored",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 151,
-     "end_s": 160,
-     "topic": "teaching",
-     "observation": "The teacher explains the hip movement and the 'aerobic dance' style.",
-     "viewpoint": "front, mirrored",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 246,
-     "end_s": 255,
-     "topic": "teaching",
-     "observation": "The teacher introduces the swimming arm movement and the weight transfer.",
-     "viewpoint": "front, mirrored",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "p3JLdyRc1IU",
-   "url": "https://www.youtube.com/watch?v=p3JLdyRc1IU",
-   "title": "How to Do the Waka Waka | Hip-Hop Dancing",
-   "channel": "Howcast",
-   "analysed_on": "2026-11-16",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "5-6-7-8",
-   "parts": [
-    {
-     "t": "0:12",
-     "seconds": 12,
-     "segment": "intro",
-     "note": "The teacher introduces the dance and herself."
-    },
-    {
-     "t": "0:27",
-     "seconds": 27,
-     "segment": "breakdown",
-     "note": "The teacher breaks down the footwork."
-    },
-    {
-     "t": "1:12",
-     "seconds": 72,
-     "segment": "breakdown",
-     "note": "The teacher breaks down the arm movements."
-    },
-    {
-     "t": "1:36",
-     "seconds": 96,
-     "segment": "layering",
-     "note": "The teacher adds the chest movement."
-    },
-    {
-     "t": "2:24",
-     "seconds": 144,
-     "segment": "breakdown",
-     "note": "The teacher explains how to coordinate the waist with the arms and legs."
-    },
-    {
-     "t": "2:36",
-     "seconds": 156,
-     "segment": "music_practice",
-     "note": "The teacher performs the dance with music."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Waka Waka chorus",
-     "counts": "1-2-3-4-5-6-7-8",
-     "description": "A sequence involving specific footwork, arm movements, and chest pushes."
-    }
-   ],
-   "cues": [
-    "step up",
-    "step back",
-    "tiny steps in your spot",
-    "hands placed here",
-    "chest pushes up",
-    "hit your hands out"
-   ],
-   "images": [
-    "hands placed here like you're praying"
-   ],
-   "common_mistakes": [
-    "separating the arms and waist"
-   ],
-   "teacher_style": "The teacher breaks down the dance into small, manageable segments, focusing on feet and arms separately before combining them. She uses a friendly, encouraging tone and provides clear, step-by-step instructions.",
-   "distinctive_method": "The teacher explicitly separates the footwork and arm movements before combining them, which is a common but effective teaching method for beginners.",
-   "what_works": [
-    "The teacher breaks down the movements into small, manageable parts.",
-    "The teacher demonstrates the steps slowly before speeding up."
-   ],
-   "what_hinders": [
-    "The teacher does not provide a mirror-image view, which can make it harder for the student to follow along."
-   ],
-   "evidence": [
-    {
-     "start_s": 37,
-     "end_s": 42,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the footwork by stepping forward with the right foot, then back with the left foot.",
-     "viewpoint": "front",
-     "cannot_infer": "unknown",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 126,
-     "end_s": 129,
-     "topic": "movement",
-     "observation": "The teacher moves her hands from side to side.",
-     "viewpoint": "front",
-     "cannot_infer": "unknown",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 139,
-     "end_s": 142,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the chest push from the side.",
-     "viewpoint": "side",
-     "cannot_infer": "unknown",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 150,
-     "end_s": 153,
-     "topic": "movement",
-     "observation": "The teacher combines the footwork and arm movements.",
-     "viewpoint": "front",
-     "cannot_infer": "unknown",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 226,
-     "end_s": 229,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the waist movement.",
-     "viewpoint": "front",
-     "cannot_infer": "unknown",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "FFtzqqgE3kA",
-   "url": "https://www.youtube.com/watch?v=FFtzqqgE3kA",
-   "analysed_on": "2026-11-17",
-   "observation": {
-    "setting": "A large paved public plaza outdoors, surrounded by modern buildings and a crowd of onlookers holding cameras and phones.",
-    "dancers": "A large group of mixed participants including children, teenagers, and adults of both men and women, performing in unison as a flash mob.",
-    "formation_and_space": "Spread out across the open plaza in loose rows and groups facing the same direction, expanding into a large crowd formation.",
-    "posture": "Upright torso with soft knees, bouncing on the beat, occasionally squatting low.",
-    "footwork": "Stepping side to side, hopping, and squatting on beat; precise footwork cannot be clearly verified due to camera distance.",
-    "arms_and_hands": "Arms sweeping out to the sides, hands clapping overhead, pushing forward, and raised in the air.",
-    "hips_and_torso": "Bouncing torso with occasional knee-bending dips, keeping upper body engaged with arm movements.",
-    "partnering": "None; solo movement performed in unison within a group.",
-    "levels_jumps_turns": "Transitions between standing, hopping, and squatting down low toward the ground.",
-    "costume_and_props": "Casual everyday street clothes such as jeans, t-shirts, jackets, and sweaters; some holding flags.",
-    "cannot_infer": "Precise weight transfer, individual footwork details, and rapid foot placements are obscured by distance and camera angles.",
-    "music_heard": {
-     "instruments": [
-      "synthesizer",
-      "percussion",
-      "electronic beats"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 34,
-      "end_s": 42,
-      "what": "Dancers hop lightly from side to side while extending arms outward."
-     },
-     {
-      "start_s": 43,
-      "end_s": 46,
-      "what": "The group squats down low together while keeping arms in front."
-     },
-     {
-      "start_s": 105,
-      "end_s": 112,
-      "what": "Dancers clap hands overhead in unison while stepping on the beat."
-     }
-    ]
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  }
- ],
+  ]
+ },
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 8,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/waka-waka.json"
  },
- "fingerprint": "8a12f12451603f69",
- "updated": "2026-11-24"
+ "fingerprint": "0e29d626a12258a8",
+ "updated": "2026-11-30"
 }

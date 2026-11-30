@@ -175,22 +175,19 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "status",
     "label": "known to be living, revived or historical"
-   },
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "performance",
+   "signature_moves": "lesson",
    "rhythm": "lesson",
    "sound": "performance",
    "mistakes": "lesson",
@@ -229,9 +226,18 @@
    ],
    "steps": [
     {
-     "name": "Xibelani waist shaking",
+     "name": "Hand action",
      "counts": "1-2-3-4",
-     "description": "Isolating movement in the lower body/waist while keeping the upper body still."
+     "description": "feet planted; one arm moves in a circular motion, then the other",
+     "t": "06:56",
+     "seconds": 416
+    },
+    {
+     "name": "Combined basic and hand action",
+     "counts": "1-2-3-4",
+     "description": "feet planted, knees slightly bent; arms move in a circular motion while hips shake",
+     "t": "07:18",
+     "seconds": 438
     }
    ],
    "cues": [
@@ -254,6 +260,18 @@
    "what_hinders": [
     "long conversational intros before getting into the movement"
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.4,
+    "from_s": 327,
+    "to_s": 807,
+    "asked_on": "2026-11-30",
+    "checked_by_a_person": false
+   },
    "seen": {
     "checked_by_a_person": false
    }
@@ -319,6 +337,6 @@
   "polished": false,
   "file": "episodes/xibelani.json"
  },
- "fingerprint": "743a41fb80c65d6e",
- "updated": "2026-11-21"
+ "fingerprint": "b7be07cb2cac6bf4",
+ "updated": "2026-11-30"
 }

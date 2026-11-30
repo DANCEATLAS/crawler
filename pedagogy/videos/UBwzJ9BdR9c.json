@@ -69,23 +69,17 @@
  },
  "attempts": 1,
  "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T03:57:21Z",
+  "version": 2,
+  "asked_at": "2026-11-30T04:45:09Z",
   "readings": [
    {
     "verdict": "another",
-    "shows": "A modern line dance routine choreographed to the song La Bamba.",
-    "why": "The video is a line dance choreography, which is a modern social dance style, not the traditional Mexican son jarocho folk dance.",
+    "shows": "a modern line dance choreography",
+    "why": "The video teaches a line dance routine, which is a different style of dance than the traditional Mexican son jarocho folk dance.",
     "model": "gemini-3.1-flash-lite"
-   },
-   {
-    "verdict": "another",
-    "shows": "A line dance tutorial choreographed to the song La Bamba.",
-    "why": "The video is a line dance tutorial with count-based choreography, not the traditional Mexican son jarocho partner dance.",
-    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "another"
+  "verdict": "one_reading"
  },
  "status_before_identity": "ok"
 }

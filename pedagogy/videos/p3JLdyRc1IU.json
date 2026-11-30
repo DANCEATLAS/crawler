@@ -168,23 +168,17 @@
  },
  "attempts": 1,
  "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T04:01:23Z",
+  "version": 2,
+  "asked_at": "2026-11-30T04:46:29Z",
   "readings": [
    {
     "verdict": "another",
-    "shows": "A hip-hop dance routine inspired by the Shakira pop song.",
-    "why": "The video teaches a hip-hop routine to a pop song, not the traditional Andean satirical bullfight dance from Bolivia and Peru.",
+    "shows": "a hip-hop dance routine to the song Waka Waka",
+    "why": "The video teaches a hip-hop choreography to a pop song, not the traditional Andean satirical bullfight dance described.",
     "model": "gemini-3.1-flash-lite"
-   },
-   {
-    "verdict": "another",
-    "shows": "Hip-hop dancing tutorial for the pop song Waka Waka.",
-    "why": "The video is a hip-hop dance tutorial by Howcast sharing the name, completely unrelated to the Bolivian folk dance.",
-    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "another"
+  "verdict": "one_reading"
  },
  "status_before_identity": "ok"
 }

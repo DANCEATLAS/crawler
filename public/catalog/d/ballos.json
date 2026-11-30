@@ -86,17 +86,6 @@
     "ratio": 0.5,
     "evidence": [],
     "lesson_status": "candidate"
-   },
-   {
-    "youtube_id": "UXN_eew90ho",
-    "title": "Su Passu Torrau - Video tutorial di ballo sardo | Ballamus nois ca sos ballos sunt sos nostros",
-    "channel": "Bye Sardegna",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -267,131 +256,31 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 12,
   "of": 15,
   "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
-   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "lesson",
-   "rhythm": "lesson",
+   "signature_moves": "performance",
+   "rhythm": "performance",
    "sound": "performance",
-   "lesson_plan": "lesson",
-   "study_video": "lesson"
+   "study_video": "performance"
   }
  },
- "lessons": [
-  {
-   "youtube_id": "UXN_eew90ho",
-   "url": "https://www.youtube.com/watch?v=UXN_eew90ho",
-   "title": "Su Passu Torrau - Video tutorial di ballo sardo | Ballamus nois ca sos ballos sunt sos nostros",
-   "channel": "Bye Sardegna",
-   "analysed_on": "2026-11-21",
-   "level": "beginner",
-   "language": "Italian",
-   "counting_scheme": "6 movimenti per battuta / 1-2-3-4-5-6",
-   "parts": [
-    {
-     "t": "0:22",
-     "seconds": 22,
-     "segment": "intro",
-     "note": "The host introduces the traditional Sardinian dance Su Passu Torrau of Mamoiada."
-    },
-    {
-     "t": "0:35",
-     "seconds": 35,
-     "segment": "context",
-     "note": "Explanation of what 'passu torrau' means in Sardinian dances."
-    },
-    {
-     "t": "1:35",
-     "seconds": 95,
-     "segment": "breakdown",
-     "note": "Detailed breakdown of the 6 movements per musical bar for the male step."
-    },
-    {
-     "t": "3:58",
-     "seconds": 238,
-     "segment": "breakdown",
-     "note": "Demonstration and breakdown of the male steps with close-up footwork."
-    },
-    {
-     "t": "4:47",
-     "seconds": 287,
-     "segment": "breakdown",
-     "note": "Demonstration and breakdown of the female steps with close-up footwork."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Passo base maschile",
-     "counts": "6 movimenti",
-     "description": "Six-count step starting with weight on left, moving right then left with constant trembling."
-    },
-    {
-     "name": "Passo base femminile",
-     "counts": "6 movimenti",
-     "description": "Microscopic steps forward and backward following the same 6-count structure."
-    }
-   ],
-   "cues": [
-    "Destro destro sinistro destro sinistro sinistro"
-   ],
-   "images": [
-    "tremolio ritmico costante",
-    "passi microscopici"
-   ],
-   "teacher_style": "The teacher introduces and explains the historical context and characteristics of the dance while demonstrating couples in traditional costumes. He verbally breaks down the counts and footwork structure while close-up camera angles show the precise foot movements.",
-   "distinctive_method": "Combining cultural history and folklore explanations with microscopic footwork breakdowns in split-screen format.",
-   "what_works": [
-    "Use of close-up shots focusing entirely on the feet",
-    "Clear verbal counting synchronized with foot placement"
-   ],
-   "what_hinders": [
-    "The host talks over the demonstration without real-time voiceover matching the exact foot counts"
-   ],
-   "evidence": [
-    {
-     "start_s": 35,
-     "end_s": 41,
-     "topic": "movement",
-     "observation": "Dancer's feet standing together in traditional shoes.",
-     "viewpoint": "front close-up, unknown mirror",
-     "cannot_infer": "exact weight distribution",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 136,
-     "end_s": 155,
-     "topic": "movement",
-     "observation": "Dancer stepping right and left with close-up on footwear.",
-     "viewpoint": "back close-up, unknown mirror",
-     "cannot_infer": "full body posture",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 400,
-     "end_s": 435,
-     "topic": "movement",
-     "observation": "Male dancer performing solo steps with split screen showing upper body and foot close-up.",
-     "viewpoint": "front, unknown mirror",
-     "cannot_infer": "exact floor friction",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
  "performances": [
   {
    "youtube_id": "YuaxA8EsFvI",
@@ -450,9 +339,9 @@
   "scenes": 37,
   "gaps": 13,
   "runtime_min": 50,
-  "polished": false,
+  "polished": true,
   "file": "episodes/ballos.json"
  },
- "fingerprint": "e9a03ff18c008155",
- "updated": "2026-11-24"
+ "fingerprint": "d7697b0db3cd5c11",
+ "updated": "2026-11-30"
 }

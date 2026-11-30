@@ -175,23 +175,17 @@
   "distinctive_method": "The teacher uses a mirror-image approach, which is a common and effective method in dance instruction to help students follow along more easily."
  },
  "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T03:55:47Z",
+  "version": 2,
+  "asked_at": "2026-11-30T04:44:17Z",
   "readings": [
    {
     "verdict": "another",
-    "shows": "Pop music choreography to Beyoncé's song Formation",
-    "why": "The video teaches pop choreography to Beyoncé's song 'Formation', not the team ballroom formation dance.",
-    "model": "gemini-3.5-flash-lite"
-   },
-   {
-    "verdict": "another",
-    "shows": "Pop music choreography inspired by Beyonce's song Formation.",
-    "why": "The video teaches pop choreography for a music video, not the competitive ballroom formation dance involving synchronized couples and specific ballroom styles.",
+    "shows": "Pop music choreography inspired by Beyonce's song Formation",
+    "why": "The video teaches pop choreography to a song, not the competitive ballroom formation dance style involving teams of couples.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "verdict": "another"
+  "verdict": "one_reading"
  },
  "status_before_identity": "ok"
 }

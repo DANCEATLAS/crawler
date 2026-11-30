@@ -57,9 +57,16 @@
   ],
   "steps_taught": [
    {
-    "name": "Xibelani waist shaking",
+    "name": "Hand action",
     "counts": "1-2-3-4",
-    "description": "Isolating movement in the lower body/waist while keeping the upper body still."
+    "description": "feet planted; one arm moves in a circular motion, then the other",
+    "t": "06:56"
+   },
+   {
+    "name": "Combined basic and hand action",
+    "counts": "1-2-3-4",
+    "description": "feet planted, knees slightly bent; arms move in a circular motion while hips shake",
+    "t": "07:18"
    }
   ],
   "absorbability": {
@@ -92,10 +99,17 @@
     "t": "5:47",
     "text": "So now that we have the Xibelani on, let us try and see what I'm saying makes sense."
    }
+  ],
+  "steps_first_study": [
+   {
+    "name": "Xibelani waist shaking",
+    "counts": "1-2-3-4",
+    "description": "Isolating movement in the lower body/waist while keeping the upper body still."
+   }
   ]
  },
  "steps_study": {
-  "version": 2,
+  "version": 3,
   "asked_at": "2026-11-30T03:43:04Z",
   "window": {
    "start_s": 327,
@@ -195,7 +209,8 @@
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "differ",
-  "likeness": 1.0
+  "status": "ok",
+  "likeness": 0.4,
+  "agree": "same_moments"
  }
 }

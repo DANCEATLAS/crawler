@@ -56,19 +56,19 @@
  "verification": "model_candidate",
  "attempts": 1,
  "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T03:54:59Z",
+  "version": 2,
+  "asked_at": "2026-11-30T04:44:07Z",
   "readings": [
    {
     "verdict": "another",
-    "shows": "a solo Tribal Fusion belly dance performance",
-    "why": "ATS is a group-improvised dance form with specific cues, whereas this video shows a solo performance of Tribal Fusion, a different style.",
+    "shows": "Tribal Fusion belly dance solo performance",
+    "why": "The video shows a solo Tribal Fusion performance, whereas American Tribal Style is strictly a group-improvised dance form with standardized cues.",
     "model": "gemini-3.1-flash-lite"
    },
    {
     "verdict": "another",
-    "shows": "solo tribal fusion belly dance performance",
-    "why": "The video shows a solo tribal fusion performance, which is a different style from the group-improvised American Tribal Style.",
+    "shows": "Tribal Fusion belly dance solo",
+    "why": "The video shows Tribal Fusion belly dance, a distinct style with solo choreography, not the group-improvised American Tribal Style (ATS).",
     "model": "gemini-3.5-flash-lite"
    }
   ],

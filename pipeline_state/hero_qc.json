@@ -62121,16 +62121,12 @@
   "history": []
  },
  "chunaengjeon": {
-  "checked_at": "2026-11-30T04:05:42Z",
+  "checked_at": "",
   "hero": "mXhwZCgqY2E",
-  "verdict": "fail",
-  "hard_fail": [
-   "another_dance"
-  ],
+  "verdict": "pass",
+  "hard_fail": [],
   "soft_fail": [],
-  "checks": {
-   "another_dance": "A solo Korean traditional dance performance on a stage.; Korean traditional court dance performance on stage without the mat."
-  },
+  "checks": {},
   "vision": {
    "dance_visible": true,
    "people_count": 4,
@@ -62145,9 +62141,13 @@
    "quality": 9,
    "reason": "High-quality professional recording of a traditional Korean Chunaengjeon dance performance on a stage."
   },
-  "history": [],
-  "remove_from_db": true,
-  "namesake": true
+  "history": [
+   {
+    "put_back": "mXhwZCgqY2E",
+    "at": "2026-11-30T04:47:11Z",
+    "reason": "a stricter identity reading did not confirm a namesake"
+   }
+  ]
  },
  "cocolo": {
   "checked_at": "2026-11-25T20:59:20Z",
