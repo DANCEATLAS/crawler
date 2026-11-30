@@ -77,6 +77,9 @@ jobs:
           PEDAGOGY_BUDGET: "40"
           # performances observed per day: what a dance looks and sounds like in its own hero video (dances without a lesson on the web)
           PERFORMANCE_BUDGET: "50"
+          # the steps question (30 Nov 2026): lessons already studied whose dance still lacks the steps with their counts are
+          # asked for exactly that, of two models (two video questions a lesson); it counts only when the two agree
+          STEPS_BUDGET: "12"
           # teaching research for the Best Dance Friend (BDF_TEACHING_SYSTEM.md): lessons watched a day for HOW the teacher teaches
           # (one free video call each, read together with the public comments; BASICS_SHARE of them teach what every dance shares),
           # free searches a day for such basics lessons (yt-dlp, no API search quota), research topics written a day from open sources,
