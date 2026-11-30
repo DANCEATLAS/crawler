@@ -111,7 +111,8 @@ def build_pack(rec, qc, st, patterns):
     slug, name = rec.get("slug"), p.get("name") or rec.get("name") or rec.get("slug")
     secs, teach = p.get("sections") or {}, p.get("teaching") or {}
     mp, mv, eb = p.get("music_profile") or {}, p.get("movement_profile") or {}, p.get("episode_brief") or {}
-    sacred = bool(p.get("is_sacred"))   # the sources' verdict; QC's cue flag only asks for a sacred note
+    # the sources' verdict, or a restriction read in the profile's own words (pipeline/restriction.py); QC's cue flag alone only asks for a sacred note
+    sacred = bool(p.get("is_sacred")) or (qc or {}).get("restriction") == "restricted"
     images = [i for i in (rec.get("images") or []) if isinstance(i, dict) and i.get("url")]
     footage = [f for f in (rec.get("footage") or []) if isinstance(f, dict) and f.get("url")]
     albums = [a for a in (rec.get("albums") or []) if isinstance(a, dict)]

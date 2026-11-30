@@ -10,6 +10,7 @@ from .common import LLM, log, warn, norm, now_iso, jsave, jload, Report, load_st
 from .catalog import load_catalog, NameIndex
 from .taxonomy import REGIONS, FAMILIES, country_lookup
 from .research import RESULTS_DIR
+from . import restriction
 
 QC_DIR = os.environ.get("QC_DIR", "qc_results")
 os.makedirs(QC_DIR, exist_ok=True)
@@ -48,7 +49,8 @@ def _overrides():
         _OVR = jload("audit_overrides.json", {}) or {}
     return _OVR
 
-def deterministic_gates(rec, idx, catalog_by_slug):
+def deterministic_gates(rec, idx, catalog_by_slug, reading=None):
+    """reading: what the two readers found when the profile was read for a restriction (pipeline/restriction.py), if it was."""
     p = rec.get("profile") or {}
     gates = []
     tag, ins, prof, long = (p.get("tagline") or ""), (p.get("insight") or ""), (p.get("profile") or ""), (p.get("profile_long") or "")
@@ -89,8 +91,13 @@ def deterministic_gates(rec, idx, catalog_by_slug):
             if f2 and f2 != slug and not dup:
                 dup = {"slug": f2, "score": round(s2, 3), "via_alias": a}
     gates.append(_gate("not_duplicate", dup is None, json.dumps(dup) if dup else ""))
-    sacred = bool(p.get("is_sacred")) or bool(rec.get("sacred_cue_flag"))
-    gates.append(_gate("sacred_handled", (not sacred) or bool(p.get("sacred_note")), f"sacred={sacred} cues={rec.get('sacred_cues')}"))
+    # Sacred for the pipeline: the writer said so, or a reading found a restriction in the profile's own words, or the
+    # keyword check marked the profile and it has not yet been read as open. A profile read as open is not held back by
+    # its keywords any more, and needs no sacred note (30 November 2026, pipeline/restriction.py).
+    read = restriction.verdict(reading, rec)
+    sacred = restriction.standing(rec, reading) != "open"
+    noted = bool(p.get("sacred_note")) or read == "restricted"      # a restriction that was read carries its own sentence
+    gates.append(_gate("sacred_handled", (not sacred) or noted, f"sacred={sacred} cues={rec.get('sacred_cues')} read={read}"))
     return gates, dup, sacred
 
 def judge(rec, llm):
@@ -127,8 +134,8 @@ def decide(gates, jd, dup, sacred):
     reasons = hard_fail + soft_fail + ([f"judge_score={score}"] if jd else ["no_judge"]) + ([f"doubts={len(doubts)}"] if doubts else []) + (["harm"] if harm else []) + (["not_a_dance"] if not_dance else []) + (["sacred"] if sacred else []) + (["adaptations_unsafe"] if (jd or {}).get("adaptations_safe") is False else [])
     return gate, score, reasons
 
-def qc_one(rec, idx, catalog_by_slug, llm):
-    gates, dup, sacred = deterministic_gates(rec, idx, catalog_by_slug)
+def qc_one(rec, idx, catalog_by_slug, llm, reading=None):
+    gates, dup, sacred = deterministic_gates(rec, idx, catalog_by_slug, reading)
     prev = jload(os.path.join(QC_DIR, rec["slug"] + ".json")) or {}
     prev_jv = prev.get("judge_version") or ("j2" if prev.get("version") == "v3.2" else None)
     # j3 only added the adaptations check: a j2 reading of a record without adaptations is still complete
@@ -144,14 +151,19 @@ def qc_one(rec, idx, catalog_by_slug, llm):
             jd, reused = flat_judge(prev["judge"]), True
     gate, score, reasons = decide(gates, jd, dup, sacred)
     out = {"slug": rec["slug"], "qc_at": now_iso(), "version": PIPELINE_VERSION, "judge_version": JUDGE_VERSION, "publish_gate": gate, "qc_score": score,
-           "gates": gates, "judge": jd, "judge_reused": reused, "duplicate_of": dup, "is_sacred": sacred, "reasons": reasons,
+           "gates": gates, "judge": jd, "judge_reused": reused, "duplicate_of": dup, "is_sacred": sacred, "restriction": restriction.verdict(reading, rec), "reasons": reasons,
            "citation": rec.get("citation"), "researched_at": rec.get("researched_at")}
     jsave(os.path.join(QC_DIR, rec["slug"] + ".json"), out)
     return out
 
-def run(only=None, max_n=200):
+def run(only=None, max_n=200, readings=None):
+    """readings: how many keyword-marked profiles to read for a restriction in this run (None: the night's budget)."""
     rep = Report("qc")
     llm = LLM()
+    if llm.enabled:
+        from .health import scaled
+        restriction.run_block(llm, rep, scaled("RESTRICTION_BUDGET", 0) if readings is None else readings, only=only)
+    read = load_state(restriction.STATE, {}) or {}
     sb = Supabase()
     catalog = load_catalog(sb)
     idx = NameIndex(catalog)
@@ -165,7 +177,10 @@ def run(only=None, max_n=200):
         if meta.get("status") != "researched":
             continue
         q = qindex.get(slug)
-        if q and q.get("researched_at") == meta.get("researched_at") and q.get("version") == PIPELINE_VERSION:
+        # a profile read for a restriction since it was judged is decided again (its gates and its sacred mark; the judge's
+        # reading of the same research is reused, so this asks nobody)
+        newly_read = slug in read and (read[slug].get("asked_at") != (q or {}).get("restriction_read")) and read[slug].get("verdict") in restriction.SETTLED
+        if q and q.get("researched_at") == meta.get("researched_at") and q.get("version") == PIPELINE_VERSION and not newly_read:
             continue
         todo.append(slug)
     todo = todo[:max_n]
@@ -175,10 +190,12 @@ def run(only=None, max_n=200):
         if not rec or rec.get("status") != "researched":
             continue
         try:
-            out = qc_one(rec, idx, by_slug, llm)
+            out = qc_one(rec, idx, by_slug, llm, read.get(slug))
             # a record judged while the model was unavailable (quota, outage) is not locked in: it is re-judged on the next run
             ver = PIPELINE_VERSION if (out.get("judge") or not llm.enabled) else "nojudge"
             qindex[slug] = {"qc_at": out["qc_at"], "publish_gate": out["publish_gate"], "qc_score": out["qc_score"], "researched_at": rec.get("researched_at"), "version": ver, "reasons": out["reasons"][:8]}
+            if slug in read:
+                qindex[slug].update({"restriction": out.get("restriction"), "restriction_read": read[slug].get("asked_at")})
             rep.inc("gate_" + out["publish_gate"])
             log(f"QC {slug}: {out['publish_gate']} score={out['qc_score']} reasons={out['reasons']}")
         except Exception as e:
