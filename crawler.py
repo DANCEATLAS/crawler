@@ -17,18 +17,35 @@ MOVIE=re.compile(r"(movieclips|netflix|\bmovie\b|\bfilm\b|trailer|scene\s*\(|\(2
 STRONG=re.compile(r"(choreo|coreograf|baile|danza|dance|dancing|folklor|tradition|festival|ballet|competition|championship|ensemble|troupe|performance)",re.I)
 DANCE_OK=re.compile(r"(danc|choreo|coreograf|footwork|\bmoves\b|performance|beautiful|tradition|culture|heritage|proud|\bfolk\b|costume|steps)",re.I)
 SONG_SIG=re.compile(r"(\bsong\b|\blyric|\baudio\b|on\s*repeat|spotify|apple\s*music|great\s*song|love\s*this\s*song)",re.I)
-TUT_WORD=re.compile(r"(tutorial|lesson|how\s*to|learn|beginner|step[\s-]*by[\s-]*step|basics|class|breakdown|easy|paso\s*a\s*paso|aprend|c[oó]mo\s*bailar|pasos\s*b[aá]sicos|passo\s*a\s*passo|como\s*dan[cç]ar|tutoriel|apprendre|cours\s*de|lernen|grundschritt|lezione|imparare|урок|обучение|как\s*танцевать|öğren|dersi|belajar|cara\s*menari|教学|教程|踊り方|レッスン|배우기|강좌|μάθημα|nauka|kroki|सीखें|تعليم|تعلم)",re.I)
+TUT_WORD=re.compile(r"(tutorial|lesson|how\s*to|learn|beginner|step[\s-]*by[\s-]*step|basics|class|breakdown|easy|paso\s*a\s*paso|aprend|c[oó]mo\s*bailar|pasos\s*b[aá]sicos|passo\s*a\s*passo|como\s*dan[cç]ar|tutoriel|apprendre|cours\s*de|lernen|grundschritt|lezione|imparare|урок|обучение|как\s*танцевать|öğren|dersi|belajar|cara\s*menari|教学|教程|踊り方|レッスン|배우기|강좌|μάθημα|nauka|kroki|सीखें|تعليم|تعلم|βήματα|μαθήματα|стъпки|чекори|кораци|koraci|уроки?|навчання|як\s*танцювати|как\s*се\s*играе|како\s*се\s*игра|kako\s*se\s*igra|kako\s*plesati|pa[sș]i\b|cum\s*se\s*dans|[iî]nva[tț][aă]|lépések|tánctanítás|oktatás|آموزش|سیکھ|สอน|ท่ารำ|ฝึก|hướng\s*dẫn|\bdạy\b|học\s*múa|học\s*nhảy|לימוד|הדרכה|צעדים|שיעור|გაკვეთილი|სწავლ|dərs|öyrən|դաս|ուսուց|सिक|शिका|सिखें|kucheza|jifunze|lär\s*dig|\blær\b|\bsteg\b|\btrinn?\b|\bleren\b|\bpassen\b|askele|opettele|\bkroky\b|jak\s*tan[cč]it|ako\s*tancova|žingsniai|kaip\s*šokti|\bsoļi\b|kā\s*dejot|sammud|\bhapat\b|শেখ|শিখ|கற்று|பயிற்சி|నేర్చు|പഠി|શીખ|ਸਿੱਖ|ಕಲಿ|រៀន|заах|сурах|\bpaano\b|教學|入门|入門|講座|따라하기)",re.I)
 # the same search in the tradition's own language: most teachers of a regional dance do not title their lessons in English
 TUT_LOCAL={"es":["como bailar {n} paso a paso","aprender {n} pasos basicos"],"pt":["como dançar {n} passo a passo","aula de {n} para iniciantes"],"fr":["apprendre {n} danse tutoriel","cours de {n} débutant"],
            "de":["{n} tanz lernen","{n} grundschritt tutorial"],"it":["imparare {n} ballo tutorial","lezione di {n} passi base"],"ru":["{n} танец обучение","как танцевать {n}"],"tr":["{n} oyunu öğren","{n} dersi"],
            "id":["belajar tari {n}","tutorial tari {n}"],"ja":["{n} 踊り方","{n} レッスン"],"ko":["{n} 배우기","{n} 강좌"],"zh":["{n} 教学","{n} 教程"],"hi":["{n} dance sikhe","{n} नृत्य सीखें"],
            "ar":["تعلم رقصة {n}","تعليم {n}"],"el":["{n} χορός μάθημα","{n} βήματα"],"pl":["{n} taniec nauka kroków","{n} kroki podstawowe"]}
-TUT_LANG={}
+TUT_LOCAL.update({"bg":["{n} стъпки","как се играе {n}"],"mk":["{n} чекори","како се игра {n}"],"sr":["{n} кораци","kako se igra {n}"],"hr":["{n} koraci","kako plesati {n}"],
+           "bs":["{n} koraci","kako se igra {n}"],"uk":["як танцювати {n}","{n} танець урок"],"ro":["{n} pași","cum se dansează {n}"],"hu":["{n} lépések","{n} tánctanítás"],
+           "fa":["آموزش رقص {n}"],"th":["สอนรำ {n}","ท่ารำ {n}"],"vi":["hướng dẫn múa {n}","dạy múa {n}"],"he":["{n} לימוד ריקוד","{n} הדרכה"],"ka":["{n} ცეკვის გაკვეთილი"],
+           "az":["{n} rəqs dərsi"],"hy":["{n} պարի դաս"],"ne":["{n} नाच सिक्ने"],"sw":["jinsi ya kucheza {n}"],"sv":["lär dig dansa {n}","{n} steg"],"no":["lær å danse {n}","{n} trinn"],
+           "da":["lær at danse {n}","{n} trin"],"fi":["{n} askeleet"],"nl":["{n} leren dansen","{n} passen"],"cs":["{n} kroky","jak tančit {n}"],"sk":["{n} kroky","ako tancovať {n}"],
+           "lt":["{n} žingsniai","kaip šokti {n}"],"lv":["{n} soļi","kā dejot {n}"],"et":["{n} sammud"],"sq":["{n} hapat"],"ur":["{n} رقص سیکھیں"],"bn":["{n} নাচ শেখা"],
+           "ta":["{n} கற்றுக்கொள்ள"],"te":["{n} నేర్చుకోండి"],"ml":["{n} പഠിക്കാം"],"mr":["{n} नृत्य शिका"],"gu":["{n} શીખો"],"pa":["{n} ਸਿੱਖੋ"],"kn":["{n} ಕಲಿಯಿರಿ"],"km":["រៀនរាំ {n}"],
+           "mn":["{n} бүжиг заах"],"tl":["paano sumayaw ng {n}"],"ms":["belajar tarian {n}","tutorial tarian {n}"],"or":[],"as":[],"si":[],"my":[],"lo":[]})
+# The languages a country's lessons are titled in, the likeliest first. A dance is searched in a language only when its
+# Wikipedia article exists in that language: that article's title is the dance's name in the language (lesson rule 3).
+TUT_LANGS={}
 for _l,_cs in {"es":"mexico,argentina,spain,colombia,peru,chile,cuba,venezuela,bolivia,ecuador,dominican republic,puerto rico,uruguay,paraguay,guatemala,panama,costa rica,honduras,nicaragua,el salvador",
-               "pt":"brazil,portugal,angola,mozambique,cape verde","fr":"france,haiti,senegal,mali,ivory coast,côte d'ivoire,cameroon,guinea,martinique,guadeloupe,réunion","de":"germany,austria,switzerland","it":"italy",
-               "ru":"russia,belarus,kazakhstan","tr":"turkey,türkiye","id":"indonesia,malaysia","ja":"japan","ko":"south korea,korea","zh":"china,taiwan","hi":"india","ar":"egypt,saudi arabia,morocco,algeria,tunisia,iraq,syria,lebanon,jordan,united arab emirates,yemen,oman,palestine",
-               "el":"greece,cyprus","pl":"poland"}.items():
-    for _c in _cs.split(","): TUT_LANG[_c]=_l
+               "pt":"brazil,portugal,angola,mozambique,cape verde","fr":"france,haiti,senegal,mali,ivory coast,côte d'ivoire,cameroon,guinea,martinique,guadeloupe,réunion,belgium,switzerland","de":"germany,austria,switzerland","it":"italy,switzerland",
+               "ru":"russia,belarus,kazakhstan","tr":"turkey,türkiye","id":"indonesia","ms":"malaysia,brunei,indonesia","ja":"japan","ko":"south korea,korea,republic of korea,north korea","zh":"china,taiwan,people's republic of china,hong kong",
+               "ta":"india,sri lanka","te":"india","ml":"india","bn":"india,bangladesh","mr":"india","gu":"india","pa":"india,pakistan","kn":"india","or":"india","as":"india","hi":"india","ur":"pakistan","si":"sri lanka","ne":"nepal",
+               "ar":"egypt,saudi arabia,morocco,algeria,tunisia,iraq,syria,lebanon,jordan,united arab emirates,yemen,oman,palestine,sudan,libya,kuwait,qatar,bahrain",
+               "el":"greece,cyprus","pl":"poland","bg":"bulgaria","mk":"north macedonia,macedonia","sr":"serbia,montenegro,bosnia and herzegovina","hr":"croatia","bs":"bosnia and herzegovina","uk":"ukraine","ro":"romania,moldova",
+               "hu":"hungary","fa":"iran,afghanistan,tajikistan","th":"thailand","vi":"vietnam","he":"israel","ka":"georgia","az":"azerbaijan","hy":"armenia","sw":"kenya,tanzania","sv":"sweden","no":"norway","da":"denmark",
+               "fi":"finland","nl":"netherlands,belgium","cs":"czech republic,czechia","sk":"slovakia","lt":"lithuania","lv":"latvia","et":"estonia","sq":"albania,kosovo","km":"cambodia","mn":"mongolia","tl":"philippines","my":"myanmar","lo":"laos"}.items():
+    for _c in _cs.split(","): TUT_LANGS.setdefault(_c,[]).append(_l)
+# the country's main language: its searches are made with the name the atlas has when the dance has no name in a language of its country
+TUT_MAIN={"india":"hi","pakistan":"ur","sri lanka":"si","switzerland":"de","belgium":"nl","bosnia and herzegovina":"bs"}
+TUT_LANG={_c:TUT_MAIN.get(_c,_ls[0]) for _c,_ls in TUT_LANGS.items()}
 TUT_POS=["finally clicked","best teacher","so clear","i learned so much","wish i had this earlier","made it simple","thank you so much","understand now","perfect breakdown","amazing instructor","patient teacher","easy to follow","changed my life","this works","helped me a lot","great teacher","well explained","makes sense now"]
 TUT_NEG=["too fast","confusing","wrong","misleading","inappropriate","cultural appropriation","incorrect","misrepresents","hard to follow","can't keep up"]
 TUT_HARD=["cultural appropriation","misrepresents","inappropriate","disrespectful"]
@@ -37,18 +54,48 @@ TUT_HARD=["cultural appropriation","misrepresents","inappropriate","disrespectfu
 # 1,500 views, and 277 of the 312 published dances that lack "the steps with their counts" had no lesson found at all,
 # while the nightly video study (40 lessons a night) had one lesson left to watch. A candidate is not shown anywhere until
 # that study has watched it and found that it teaches this dance (pipeline/pedagogy.py, build_catalog.attach_media).
-TUT_RULE=2
+# 3 (30 November 2026): the dance's name in its own language. Under rule 2 every search and every title check used the
+# name the atlas has, which for most dances is an English transliteration: a Greek lesson titled "Καλαματιανός βήματα" or
+# a Korean one titled "검무 배우기" could neither be asked for nor recognised. A lesson was found for 70 in 100 dances of
+# English- and Spanish-speaking countries, 33 in 100 of Greece, 31 of Turkey, 1 of Georgia's 14, none of Nepal's 18. The
+# name comes from the title of the dance's Wikipedia article in the languages of its country (other_names).
+TUT_RULE=3
 LEVELS=[("advanced",re.compile(r"\badvanced\b|\bpro\b|\bexpert\b",re.I)),("intermediate",re.compile(r"intermediate|level\s*2|improver",re.I)),("beginner",re.compile(r"beginner|basics|for\s*beginners|level\s*1|\bintro\b|\beasy\b|first\s*lesson",re.I))]
 
 def norm(s): return str(s or "").lower()
 def slugify(s):
     s=re.sub(r"[^a-z0-9]+","-",str(s or "").lower()).strip("-"); return s[:60]
+UNSPACED=re.compile(r"[\u0e00-\u0eff\u1000-\u109f\u1780-\u17ff\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]")   # Thai, Lao, Burmese, Khmer, Japanese, Chinese, Korean
 def name_in(text,names):
     for nm in names:
-        if len(nm)<=4:
+        if len(nm)<=4 and not UNSPACED.search(nm):
             if re.search(r"\b"+re.escape(nm)+r"\b",text): return True
-        elif nm in text: return True
+        elif nm in text: return True   # a short name in a script written without spaces between words cannot be asked to stand between two spaces
     return False
+
+WIKI_UA="DancingAtlasCrawler/1.0 (https://github.com/DANCEATLAS/crawler; lesson search)"
+def other_names(wiki_url):
+    """The dance's name in other languages: the title of its Wikipedia article in each language we can search in, without
+    a bracketed note ("검무 (춤)" is "검무"). Raises when Wikipedia does not answer, so "no answer" is never kept as "no name"."""
+    m=re.match(r"https?://([a-z\-]+)\.wikipedia\.org/wiki/(.+)$",wiki_url or "")
+    if not m: return {}
+    lang,title=m.group(1),urllib.parse.unquote(m.group(2)).replace("_"," ")
+    found,more={lang:title},{}
+    for _ in range(3):
+        q=dict({"action":"query","prop":"langlinks","lllimit":"500","redirects":"1","format":"json","titles":title},**more)
+        req=urllib.request.Request("https://"+lang+".wikipedia.org/w/api.php?"+urllib.parse.urlencode(q),headers={"User-Agent":WIKI_UA})
+        with urllib.request.urlopen(req,timeout=30) as r: j=json.loads(r.read().decode())
+        for page in ((j.get("query") or {}).get("pages") or {}).values():
+            for l in page.get("langlinks") or []:
+                if l.get("lang") and l.get("*"): found[l["lang"]]=l["*"]
+        more=j.get("continue") or {}
+        if not more: break
+    return {k:re.sub(r"\s*\([^)]*\)\s*$","",v).strip() for k,v in found.items() if k in TUT_LOCAL and k!="en" and v.strip()}
+
+def lesson_languages(country,native):
+    """The languages to look for a dance's lessons in: those of its country in which the dance has a name. At most two."""
+    c=re.sub(r"\s*\([^)]*\)","",norm((country or "").split(",")[0])).strip()
+    return [l for l in TUT_LANGS.get(c,[]) if (native or {}).get(l)][:2]
 def isodur(s):
     m=re.match(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?",s or "")
     if not m: return 0
@@ -184,18 +231,26 @@ def pick_hero(dance,keys):
             return {"status":status,"hero_video_youtube_id":c["id"],"title":c["title"],"channel":c["channel"],"crowd_score":round(c["score"]),"video_stack":video_stack,"challengers":[x["id"] for x in cands if x["id"]!=c["id"]][:2]}
     return {"status":"blank","reason":"failed" if cands else "all_filtered"}
 
-def lesson_eval(dance,keys,skip=()):
-    """skip: videos the study already watched for this dance and found not to teach it; they are not offered again."""
+def lesson_eval(dance,keys,skip=(),native=None):
+    """skip: videos the study already watched for this dance and found not to teach it; they are not offered again.
+    native: the dance's name in other languages, {"ko": "검무"} (other_names); None when it was not asked for."""
     name=dance.get("name") or dance.get("slug")
-    names=[norm(name)]+[norm(a) for a in dance.get("aliases",[])]; names=[x for x in names if x and len(x)>=3]
-    ids=[]
-    local=TUT_LOCAL.get(TUT_LANG.get(norm((dance.get("country") or "").split(",")[0]).strip()),[])
+    native=native or {}
+    names=[norm(name)]+[norm(a) for a in dance.get("aliases",[])]+[norm(v) for v in native.values()]
+    names=list(dict.fromkeys(x for x in names if x and (len(x)>=3 or UNSPACED.search(x))))
+    ids=[]; own=[]
     for q in [name+" dance tutorial", name+" dance for beginners", "learn "+name+" dance"]:
         ids+=search_ids(q,keys,12)
-    for t in local:   # own-language searches cost no API quota: yt-dlp only
-        ids+=_ytdlp_search(t.replace("{n}",name),20)
-    found=bool(ids)
-    ids=[i for i in dict.fromkeys(ids) if i not in skip][:45]
+    langs=lesson_languages(dance.get("country"),native)
+    for l in langs:   # the dance's own name, in the languages of its country
+        for t in TUT_LOCAL.get(l,[])[:2]+["{n} tutorial"]:
+            own+=_ytdlp_search(t.replace("{n}",native[l]),20)
+    if not langs:     # no name in a language of its country is known: that language's searches with the name the atlas has
+        for t in TUT_LOCAL.get(TUT_LANG.get(re.sub(r"\s*\([^)]*\)","",norm((dance.get("country") or "").split(",")[0])).strip()),[]):
+            own+=_ytdlp_search(t.replace("{n}",name),20)   # own-language searches cost no API quota: yt-dlp only
+    found=bool(ids or own)
+    own=[i for i in dict.fromkeys(own) if i not in skip][:25]
+    ids=[i for i in dict.fromkeys(own+ids) if i not in skip][:50]   # the own-language finds first: one question to the video service takes fifty
     if not found: raise LookupError("no search gave any video")   # three plain searches with nothing at all: the search did not answer (blocked, timed out, the day's cap); that is not "this dance has no lesson"
     cands=[]
     for it in videos(ids,keys):
@@ -338,6 +393,18 @@ def main():
         for f in glob.glob(os.path.join("pedagogy","videos","*.json")):
             v=jload(f,{}) or {}
             if v.get("status")=="not_a_lesson" and v.get("slug") and v.get("youtube_id"): rejected.setdefault(v["slug"],set()).add(v["youtube_id"])
+        ncache=jload("native_names.json",{}) or {}
+        def _native(d):
+            """The dance's name in other languages (rule 3): asked of Wikipedia once, and again after half a year. When
+            Wikipedia does not answer this raises, and the dance is looked for again tomorrow like after any broken search."""
+            c=ncache.get(d["slug"])
+            if isinstance(c,dict):
+                try:
+                    if (time.mktime(time.strptime(tday,"%Y-%m-%d"))-time.mktime(time.strptime(c.get("at") or "","%Y-%m-%d")))/86400.0<180: return c.get("names") or {}
+                except Exception: pass
+            names=other_names(d.get("wikipedia"))
+            ncache[d["slug"]]={"at":tday,"names":names}; jsave("native_names.json",ncache)
+            return names
         def _none_left(slug):
             ls=[l.get("youtube_id") for l in ((tout.get(slug) or {}).get("lessons") or []) if isinstance(l,dict)]
             return bool(ls) and all(i in rejected.get(slug,()) for i in ls)
@@ -367,7 +434,7 @@ def main():
             if _old_rule(d.get("slug")):
                 if redo>=TUT_WAVE: continue
                 redo+=1
-            try: lessons=lesson_eval(d,keys,rejected.get(d.get("slug"),())); done+=1; broke=0
+            try: lessons=lesson_eval(d,keys,rejected.get(d.get("slug"),()),_native(d)); done+=1; broke=0
             except RuntimeError as e: stopped("tut",str(e)); break
             except Exception as e:   # a search that broke or gave nothing at all is not "no lesson exists": the dance is looked for again tomorrow
                 print("tut err "+d["slug"]+" "+str(e)[:60]); broke+=1
