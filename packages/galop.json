@@ -1,0 +1,440 @@
+{
+  "schema": "package-pilot-1",
+  "slug": "galop",
+  "name": "Galop",
+  "built_on": "2026-11-30",
+  "built_by": "by hand, for the pilot of five dances (INTELLIGENCE_PICTURE.md, 'The package'); nothing here was written from general knowledge: every statement names its particles",
+  "grades": {
+    "0": "a model wrote it, no source: not shown",
+    "1": "one source",
+    "2": "two independent sources of one kind",
+    "3": "sources of different kinds agree",
+    "4": "a named person who dances it confirmed it",
+    "5": "learners learned from it"
+  },
+  "particles": [
+    {
+      "id": "W-en",
+      "kind": "encyclopedia",
+      "title": "Wikipedia (English): Galop",
+      "url": "https://en.wikipedia.org/wiki/Galop",
+      "language": "en",
+      "read_on": "2026-11-10",
+      "how_read": "by the research stage; three sentences quote-checked (claims 1, 2, 6 of research_results/galop.json)"
+    },
+    {
+      "id": "W-es",
+      "kind": "encyclopedia",
+      "title": "Wikipedia (Spanish): Galop",
+      "url": "https://es.wikipedia.org/wiki/Galop",
+      "language": "es",
+      "read_on": "2026-11-10",
+      "how_read": "by the research stage; one sentence quote-checked (claim 3)"
+    },
+    {
+      "id": "W-fr",
+      "kind": "encyclopedia",
+      "title": "Wikipedia (French): Galop (danse)",
+      "url": "https://fr.wikipedia.org/wiki/Galop_(danse)",
+      "language": "fr",
+      "read_on": "2026-11-10",
+      "how_read": "by the research stage; one sentence quote-checked (claim 4)"
+    },
+    {
+      "id": "W-de",
+      "kind": "encyclopedia",
+      "title": "Wikipedia (German): Galopp (Tanz)",
+      "url": "https://de.wikipedia.org/wiki/Galopp_(Tanz)",
+      "language": "de",
+      "read_on": "2026-11-10",
+      "how_read": "by the research stage; one sentence quote-checked (claim 5)"
+    },
+    {
+      "id": "BRIT",
+      "kind": "encyclopedia",
+      "title": "Britannica Kids: galop",
+      "url": "https://kids.britannica.com/students/article/galop/324211",
+      "language": "en",
+      "read_on": "2026-11-30",
+      "how_read": "by hand, from the excerpt a web search returned",
+      "note": "another publisher than Wikipedia; whether the Wikipedia articles draw on an older Britannica was not checked, so the encyclopedias count as one kind"
+    },
+    {
+      "id": "M1904",
+      "kind": "primary manual",
+      "title": "Dancing Without an Instructor (New York, 1904), section 'The Galop'",
+      "url": "https://gutenberg.org/files/59067/59067-h/59067-h.htm",
+      "language": "en",
+      "read_on": "2026-11-30",
+      "how_read": "by hand, the whole section through a page reader's report",
+      "note": "public domain (Project Gutenberg 59067); gives the gentleman's part only and no hold"
+    },
+    {
+      "id": "DG1875",
+      "kind": "primary manual, at second hand",
+      "title": "W. B. De Garmo, The Dance of Society (New York, 1875), as quoted by KICK",
+      "url": "https://www.kickery.com/2012/10/galop-a-trois-pas.html",
+      "language": "en",
+      "read_on": "2026-11-30",
+      "how_read": "by hand, a quotation inside KICK",
+      "note": "not read in its own pages"
+    },
+    {
+      "id": "KICK",
+      "kind": "dance-history reference",
+      "title": "Kickery (a historical-dance writer's site): 'An 1830s Galop Pattern', 'Galop a Trois Pas', 'Another Country Dance Gallopade'",
+      "url": "https://www.kickery.com/category/galop",
+      "language": "en",
+      "read_on": "2026-11-30",
+      "how_read": "by hand, from the excerpts a web search returned",
+      "note": "a modern reconstruction that names the manuals it rests on; says its four-slide pattern agrees with most galop sources from the middle of the century on"
+    },
+    {
+      "id": "LOD",
+      "kind": "dance-history reference",
+      "title": "Library of Dance (Nick Enge): Three-Slide Galop, Hecla Galop, Ripple Galop, Waltz Galop",
+      "url": "https://www.libraryofdance.org/dances/three-slide-galop",
+      "language": "en",
+      "read_on": "2026-11-30",
+      "how_read": "by hand, from the excerpts a web search returned",
+      "note": "another author than KICK; quotes Gilbert 1890 and Lopp 1903"
+    },
+    {
+      "id": "LESSON",
+      "kind": "lesson on video",
+      "title": "Historic Victorian Galop Dance Tutorial (Adventures In Dance)",
+      "url": "https://www.youtube.com/watch?v=ey8sorwT9Ko",
+      "language": "en",
+      "read_on": "2026-11-29",
+      "how_read": "by the machine's lesson study: the first 8 minutes at low resolution (pedagogy/videos/ey8sorwT9Ko.json); identity read by one model",
+      "note": "the study wrote down the names and counts of three variations, not what the feet do"
+    },
+    {
+      "id": "PERF",
+      "kind": "performance on video",
+      "title": "A staged galop of ten couples",
+      "url": "https://www.youtube.com/watch?v=NZaeTPXlKAg",
+      "language": "-",
+      "read_on": "2026-11-29",
+      "how_read": "by the machine's performance study: 5 minutes at low resolution (pedagogy/performances/NZaeTPXlKAg.json); identity read by one model",
+      "note": "the feet are partly hidden by long skirts, as the study itself notes"
+    },
+    {
+      "id": "M1863",
+      "kind": "primary manual, not read",
+      "title": "T. Hillgrove, A complete practical guide to the art of dancing (1863)",
+      "url": "https://archive.org/details/danceman093",
+      "language": "en",
+      "read_on": "2026-11-30",
+      "how_read": "listed by the research stage as a book; the page reader saw the first third only; its contents list a section near page 166",
+      "note": "unread: a particle waiting"
+    },
+    {
+      "id": "D1900",
+      "kind": "primary manual, not read",
+      "title": "A. Dodworth, Dancing and its relations to education and social life (1900 edition)",
+      "url": "https://www.loc.gov/item/00002075/",
+      "language": "en",
+      "read_on": "2026-11-30",
+      "how_read": "listed by the research stage as a book; its contents name a four-slide galop",
+      "note": "unread: a particle waiting; the Library of Congress knows of no copyright on it"
+    }
+  ],
+  "statements": [
+    {
+      "id": "D1",
+      "part": "the dance",
+      "a_learner_acts_on_it": true,
+      "statement": "The galop is in duple time (2/4) and is played fast.",
+      "particles_that_agree": [
+        "W-en",
+        "W-de",
+        "BRIT",
+        "M1904",
+        "LOD",
+        "KICK"
+      ],
+      "kinds_that_agree": [
+        "encyclopedia",
+        "primary manual",
+        "dance-history reference"
+      ],
+      "grade": 3,
+      "grade_on_the_repository_alone": 2,
+      "why": "two encyclopedia articles said it; a manual of 1904 and two reconstructions now say the same"
+    },
+    {
+      "id": "D2",
+      "part": "the dance",
+      "a_learner_acts_on_it": true,
+      "statement": "The couple stands in the closed position of the waltz: his right hand at her waist, his left hand holding her right.",
+      "particles_that_agree": [
+        "W-en",
+        "BRIT",
+        "LOD",
+        "PERF"
+      ],
+      "kinds_that_agree": [
+        "encyclopedia",
+        "dance-history reference",
+        "performance on video"
+      ],
+      "grade": 3,
+      "grade_on_the_repository_alone": 3,
+      "why": "the article and the observed performance already agreed; the detail of the hands is from one encyclopedia"
+    },
+    {
+      "id": "D3",
+      "part": "the dance",
+      "a_learner_acts_on_it": true,
+      "statement": "The step is a slide to the side with one foot and the other foot brought up to it (it 'chases' the first), again and again along the line of dance; the slide carries the accent and the closing is quick and light.",
+      "particles_that_agree": [
+        "W-en",
+        "M1904",
+        "DG1875",
+        "BRIT",
+        "KICK",
+        "PERF"
+      ],
+      "kinds_that_agree": [
+        "encyclopedia",
+        "primary manual",
+        "dance-history reference",
+        "performance on video"
+      ],
+      "grade": 3,
+      "grade_on_the_repository_alone": 3,
+      "why": "the article names a glissade and a chasse, the performance shows one foot leading and the other closing; the manual of 1904 gives it foot by foot"
+    },
+    {
+      "id": "D4",
+      "part": "the dance",
+      "a_learner_acts_on_it": true,
+      "statement": "The usual pattern is four slides and then a half turn, after which the other foot leads for four more ('1 and 2 and 3 and turn', twice). Eight slides in a row are counted 1 and 2 and ... 8. With two slides between the turns it comes close to the polka.",
+      "particles_that_agree": [
+        "M1904",
+        "KICK",
+        "LOD",
+        "LESSON"
+      ],
+      "kinds_that_agree": [
+        "primary manual",
+        "dance-history reference",
+        "lesson on video"
+      ],
+      "grade": 3,
+      "grade_on_the_repository_alone": 1,
+      "why": "the lesson taught an eight-count, a four-count and a two-count galop 'that looks like a polka'; the manual of 1904 and two reconstructions describe exactly these",
+      "open": "the lady's part is not given by the manual; the lesson study did not write down what the feet do"
+    },
+    {
+      "id": "D5",
+      "part": "the dance",
+      "a_learner_acts_on_it": false,
+      "statement": "The name is the gallop of a horse. The dance is said to be of German origin under older names (Hopser, Rutscher) and became fashionable in Paris in the 1820s around the Duchesse de Berry.",
+      "particles_that_agree": [
+        "W-en",
+        "W-es",
+        "W-fr",
+        "BRIT"
+      ],
+      "kinds_that_agree": [
+        "encyclopedia"
+      ],
+      "grade": 2,
+      "grade_on_the_repository_alone": 2,
+      "why": "four articles of two publishers; no source of another kind was read"
+    },
+    {
+      "id": "D6",
+      "part": "the dance",
+      "a_learner_acts_on_it": false,
+      "statement": "Why it looks as it does: around 1825 dresses were shortened to the ankle so that the fast sliding steps could be danced.",
+      "particles_that_agree": [
+        "W-fr"
+      ],
+      "kinds_that_agree": [
+        "encyclopedia"
+      ],
+      "grade": 1,
+      "grade_on_the_repository_alone": 1,
+      "why": "one sentence of one article: the kind of 'condition that shaped the movement' the plan's row 19 asks for"
+    },
+    {
+      "id": "D7",
+      "part": "the dance",
+      "a_learner_acts_on_it": false,
+      "statement": "As a ballroom dance it belongs to the nineteenth century; it lives on in folk dance and is taught today by people who reconstruct historical dances.",
+      "particles_that_agree": [
+        "W-de",
+        "LESSON",
+        "KICK",
+        "LOD"
+      ],
+      "kinds_that_agree": [
+        "encyclopedia",
+        "lesson on video",
+        "dance-history reference"
+      ],
+      "grade": 2,
+      "grade_on_the_repository_alone": 1,
+      "why": "the page says 'living' on one German sentence about folk dance; the lesson and the two sites show a revival of the ballroom form",
+      "open": "the page's single word says less than the sources: 'living' and 'revived' both apply, to different forms"
+    },
+    {
+      "id": "D8",
+      "part": "the dance",
+      "a_learner_acts_on_it": false,
+      "statement": "Music: a 'Post Horn Galop' still signals the last dance at some balls; the rhythm is heard in ballet and opera finales.",
+      "particles_that_agree": [
+        "W-en",
+        "BRIT"
+      ],
+      "kinds_that_agree": [
+        "encyclopedia"
+      ],
+      "grade": 1,
+      "grade_on_the_repository_alone": 1,
+      "why": "each half stands on one article",
+      "open": "the page's list of instruments (orchestra, cornet, piano) has no particle behind it: grade 0, not shown here"
+    },
+    {
+      "id": "D9",
+      "part": "the dance",
+      "a_learner_acts_on_it": true,
+      "statement": "Couples travel around the room along the line of dance.",
+      "particles_that_agree": [
+        "BRIT",
+        "KICK",
+        "M1904"
+      ],
+      "kinds_that_agree": [
+        "encyclopedia",
+        "dance-history reference",
+        "primary manual"
+      ],
+      "grade": 3,
+      "grade_on_the_repository_alone": 1,
+      "why": "the staged performance (a circle, a line, pairs across the stage) is a choreography and was not counted"
+    },
+    {
+      "id": "T1",
+      "part": "the teaching",
+      "a_learner_acts_on_it": true,
+      "statement": "Learn the slides in a straight line first, then add the half turn.",
+      "particles_that_agree": [
+        "M1904",
+        "LESSON"
+      ],
+      "kinds_that_agree": [
+        "primary manual",
+        "lesson on video"
+      ],
+      "grade": 3,
+      "grade_on_the_repository_alone": 1,
+      "why": "the manual describes the slides before the turn; the lesson teaches eight slides (1:39), then four (2:06), then two (2:26)",
+      "open": "the three-rung ladder itself stands on the one lesson"
+    },
+    {
+      "id": "T2",
+      "part": "the teaching",
+      "a_learner_acts_on_it": true,
+      "statement": "Cues: count aloud '1 and 2 and ...'; say 'slide, close'; make the slide the accent.",
+      "particles_that_agree": [
+        "LESSON",
+        "KICK",
+        "BRIT",
+        "M1904"
+      ],
+      "kinds_that_agree": [
+        "lesson on video",
+        "dance-history reference",
+        "encyclopedia",
+        "primary manual"
+      ],
+      "grade": 2,
+      "grade_on_the_repository_alone": 1,
+      "why": "each cue has one or two particles; no particle says which cue helps a learner most",
+      "open": "no learner's comment was read for this dance (the lesson has no praising or complaining comments counted)"
+    },
+    {
+      "id": "T3",
+      "part": "the teaching",
+      "a_learner_acts_on_it": true,
+      "statement": "Style: keep it sliding, with at most a slight spring; the sources describe no hop.",
+      "particles_that_agree": [
+        "M1904",
+        "KICK"
+      ],
+      "kinds_that_agree": [
+        "primary manual",
+        "dance-history reference"
+      ],
+      "grade": 2,
+      "grade_on_the_repository_alone": 0,
+      "why": "the page said 'avoid heavy, flat-footed steps': no particle says so, it was the writer's own sentence (grade 0). It is replaced here by what two sources say",
+      "open": "the manual speaks of a slight spring, the reconstruction of no hop: how much spring is not settled"
+    },
+    {
+      "id": "T4",
+      "part": "the teaching",
+      "a_learner_acts_on_it": false,
+      "statement": "If you know the polka or the two-step: the two-slide galop is close to the polka, and a manual of 1904 calls the two-step a galop with another accent.",
+      "particles_that_agree": [
+        "LESSON",
+        "LOD",
+        "M1904"
+      ],
+      "kinds_that_agree": [
+        "lesson on video",
+        "dance-history reference",
+        "primary manual"
+      ],
+      "grade": 3,
+      "grade_on_the_repository_alone": 1,
+      "why": "three kinds agree on the polka; the two-step is one manual's word"
+    },
+    {
+      "id": "T5",
+      "part": "the teaching",
+      "a_learner_acts_on_it": false,
+      "statement": "A recording to watch: ten couples dancing it on a stage.",
+      "particles_that_agree": [
+        "PERF"
+      ],
+      "kinds_that_agree": [
+        "performance on video"
+      ],
+      "grade": 1,
+      "grade_on_the_repository_alone": 1,
+      "why": "one recording, its identity read by one model; no dancer is named"
+    }
+  ],
+  "verdict": {
+    "statements": 14,
+    "a_learner_acts_on": 8,
+    "of_those_at_grade_3": 6,
+    "of_those_at_grade_3_on_the_repository_alone": 2,
+    "below_the_draft_line": [
+      "T2",
+      "T3"
+    ],
+    "confirmed_by_a_person": 0,
+    "in_words": "Not yet a package to put before a learner: the cues (T2) and the style note (T3) stand at grade 2, and nobody who dances it has confirmed anything. On the starting line of today the profile counts as active-ready."
+  },
+  "what_it_cost": {
+    "sources_read_by_hand": "one manual section, and excerpts of two reconstruction sites and one encyclopedia",
+    "web_requests": 4,
+    "particles_already_in_the_repository": 6,
+    "particles_added": 5,
+    "particles_found_but_unread": 2
+  },
+  "what_the_machine_lacked": [
+    "It listed two dance manuals as books and never read them (research_results/galop.json, 'books').",
+    "It has no place to read written dance descriptions: reconstructions, camp syllabi, old manuals (INTELLIGENCE_PICTURE.md, row 5).",
+    "Its lesson study wrote down the names of the three variations and their counts, not what the feet do.",
+    "Its claims are tied to a source one by one; nothing joins claims of several sources on one statement, so nothing can say 'agree' or 'differ'.",
+    "The item 'what to avoid' of the starting line is met by the writer's own sentence when no lesson names a mistake: here that sentence had no source.",
+    "Nobody who dances it has been asked."
+  ]
+}
