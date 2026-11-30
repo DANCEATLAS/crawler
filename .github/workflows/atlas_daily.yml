@@ -85,6 +85,10 @@ jobs:
           # taken out only when two models both say "another". About a thousand videos were studied before the studies
           # were told what the dance is; after that backlog only a few a night are left to read.
           IDENTITY_BUDGET: "150"
+          # profiles marked "sacred" by keywords alone (two words of a list anywhere in the text; the writer did not call the
+          # dance sacred) are read for a restriction by two models that must quote the profile (30 Nov 2026,
+          # pipeline/restriction.py). 210 such profiles that day; a profile written again is read again.
+          RESTRICTION_BUDGET: "40"
           # teaching research for the Best Dance Friend (BDF_TEACHING_SYSTEM.md): lessons watched a day for HOW the teacher teaches
           # (one free video call each, read together with the public comments; BASICS_SHARE of them teach what every dance shares),
           # free searches a day for such basics lessons (yt-dlp, no API search quota), research topics written a day from open sources,
