@@ -96,6 +96,40 @@ Independent means not copied from each other: two videos of one teacher are one 
 
 **How to find out what a package costs: five dances built to the end.** One with many video lessons, one folk dance with written descriptions, one historical dance known from manuals, one street style, one barely documented. Each package is built completely, by hand where the machine cannot yet do it; every particle and grade is written down; the work is counted. What the five show is then built into the machine. This comes before step 1 of "The order proposed" or together with it: the five say what to count.
 
+## The package grows: the music and the world (owner, 1 December 2026)
+
+His words are in `PRODUCT_VISION.md`, "Owner update — 1 December 2026". The reading:
+
+**A package has five parts.** To the dance, the teaching and the proof are added:
+
+4. *The music*: what it is as data (pulse, meter, tempo range, the pattern of each instrument, form), the recordings that matter with their sources, where each can be heard, and a practice track made for the lesson. `MUSIC_STRATEGY.md`, the section of 1 December, holds the rights, the doors and the order of work.
+5. *The world*: what a traveller would meet. The table below.
+
+The proof covers all five: a recording, a garment, a word and how it is said are statements with particles and grades, like a step.
+
+| The world: a chip | What the mentor does with it | Where it is, free (a lead until read; each item's licence is read) | State on 1 December |
+|---|---|---|---|
+| The place: the region, and the kind of space it is danced in (a square, a yard, a hall, a street corner, a club) | Changes the set; says where we are | The research record; the dance's article in its own language; Wikidata coordinates; real 360° photographs under free licences (Wikimedia Commons); free photographs of surroundings (Poly Haven) | A paragraph per dance (`costume_and_setting`, 1,334 dances), the writer's text; no place as data |
+| The occasion: when, why, who with whom | Tells it; chooses the mood | The record (`occasions_and_meaning`); registers | A paragraph per dance |
+| The dress: each garment by its own name, who wears it, what it means, what is not worn as a costume | Changes outfit; names what it wears | Museum collections with open images (The Met, the Smithsonian; Europeana per item); Wikimedia Commons; registers | The same paragraph; no garment as data, no picture of dress as such |
+| The dance's own words: names of steps, the count, the calls, a greeting and a thanks, in the language the music was made in, with how they are said | Offers them; uses them if the learner says yes | The dance's article in its own language; Wiktionary; pronunciations recorded by native speakers under free licences (Wikimedia Commons, Lingua Libre) | The dance's name in other languages (crawler); no terms, no pronunciation |
+| The sound of the place | Sets the scene before the music | Field recordings under free licences (Freesound, per item) | Nothing |
+| The people and the manners: how one asks for a dance, what is polite, what is not done | Teaches it as part of the dance | Registers; teachers' lessons; ethnography | Partly, inside prose |
+| Invitations: the short offers the mentor may make, and when | "Do you want to hear what this word means?" at a pause, never inside a count | Built from the chips above | Nothing |
+
+**The lesson first: the mentor's sheet.** He asked that the world never harm the teaching, and that information be retrieved at once. So the mentor reads a package as one small core and several drawers:
+- *The core* (always loaded, a few kilobytes): the path of the lesson, the counts, the cue for each moment, what goes wrong and what helps, the tempo. Nothing else.
+- *The drawers* (opened when the learner says yes, or asks): the music, the world, the history, the proof. Each chip in a drawer has a spoken form of one or two sentences and a longer one.
+- An invitation belongs to a pause of the lesson, and the learner's no is remembered.
+
+The files are static and are served as they are (`public/catalog/`): one request for the core, one for a drawer.
+
+**Is the method right? (his question; the answer given.)**
+- Right for what the mentor knows and says: small statements, each with its sources and grade, one file per dance, the same for a step, a song or a garment. A mentor that speaks must not invent and must find a fact at once; the method is built for both.
+- Two additions were needed and are made here: music and the world as parts of the package; the core kept apart from the drawers.
+- What the method does not produce: the avatar, the clothes and the sets as things seen in a headset, the voice, the motion. Those are production. The research gives each an exact brief with licensed references, and says what may not be made (a ceremonial dress is not a costume). The tools for making them are chosen when the pilot's packages exist; nothing is decided or spent now.
+- What a machine cannot give: that a track sounds right, that a garment is right, that a word is said so. A person who knows confirms it (grade 4). For music the owner's ear is the first.
+
 ## A deeper line (a draft for the owner to steer)
 
 AR-1 stays the starting line; the confidence line above is about how well a statement is confirmed, this one about how much is known. A second line could ask of a profile, beyond the fifteen items: its own name in at least three languages; the music as data from two sources; a movement signature two readers agree on; two masters with a recording each; two bridges to other dances; three images from its teachers; what its learners find hard and what helps; one written description of its steps or one primary source. It should be set after step 1 shows what the dances already have.
