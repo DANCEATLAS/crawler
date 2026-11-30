@@ -8,8 +8,8 @@ Evaluated 2026-11-30. No model calls; existing budgets unchanged.
 
 | Work stream | Profiles with gaps |
 |---|---:|
-| research | 1629 |
-| video | 1582 |
+| research | 1628 |
+| video | 1580 |
 | rights | 1634 |
 | review | 1634 |
 | platform | 1634 |

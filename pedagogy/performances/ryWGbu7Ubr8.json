@@ -55,5 +55,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-11-30T12:28:16Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Instructional video teaching the 12-step pattern of the Kalamatianos dance.",
+    "why": "The video demonstrates the specific 12-step pattern characteristic of the Kalamatianos, even though it is performed solo for instructional purposes.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

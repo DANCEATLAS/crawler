@@ -1,103 +1,5 @@
 [
  {
-  "stage": "build",
-  "started": "2026-11-01T18:02:16Z",
-  "finished": "2026-11-01T18:02:29Z",
-  "counters": {
-   "retired_by_audit": 110,
-   "new_rejected_hidden": 47,
-   "new_publish": 39,
-   "existing_research_rejected": 15,
-   "existing_reject": 15,
-   "existing_publish": 28,
-   "existing_review": 26,
-   "new_review_hidden": 25
-  },
-  "notes": [
-   "catalogue built: {'generated_at': '2026-11-01T18:02:29Z', 'count': 943, 'with_hero': 829, 'hero_qc_pass': 199, 'deep_profiles': 67, 'movie_ready': 20, 'with_albums': 6, 'with_images': 40, 'with_tutorials': 65, 'content_ready': 579, 'new_from_pipeline': 39, 'retired': 110, 'counters': {'retired_by_audit': 110, 'new_rejected_hidden': 47, 'new_publish': 39, 'existing_research_rejected': 15, 'existing_reject': 15, 'existing_publish': 28, 'existing_review': 26, 'new_review_hidden': 25}, 'pipeline': 'v3.2'}"
-  ],
-  "errors": [],
-  "version": "v3.2"
- },
- {
-  "stage": "sync",
-  "started": "2026-11-01T18:02:29Z",
-  "finished": "2026-11-01T18:03:26Z",
-  "counters": {
-   "skipped_reject_new": 8,
-   "inserted_review": 13,
-   "inserted_publish": 18
-  },
-  "notes": [
-   "dances columns known: 32; pipeline columns present: []",
-   "sync targets: 39"
-  ],
-  "errors": [
-   "edges wheelchair-dancesport: HTTP 500 https://maojpsywvbksrwkrxmjx.supabase.co/rest/v1/dance_edges?on_conflict=src_id,dst_id,relation :: {\"code\":\"21000\",\"details\":null,\"hint\":\"Ensure that no rows proposed for insertion within the same command have duplicate constrained values.\",\"message\":\"ON CONF",
-   "edges zapin: HTTP 500 https://maojpsywvbksrwkrxmjx.supabase.co/rest/v1/dance_edges?on_conflict=src_id,dst_id,relation :: {\"code\":\"21000\",\"details\":null,\"hint\":\"Ensure that no rows proposed for insertion within the same command have duplicate constrained values.\",\"message\":\"ON CONF"
-  ],
-  "version": "v3.2"
- },
- {
-  "stage": "report",
-  "started": "2026-11-01T18:03:26Z",
-  "finished": "2026-11-01T18:03:27Z",
-  "counters": {
-   "review_items": 113
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.2"
- },
- {
-  "stage": "audit",
-  "started": "2026-11-02T14:31:57Z",
-  "finished": "2026-11-02T14:31:57Z",
-  "counters": {
-   "retired_or_merged_total": 110
-  },
-  "notes": [
-   "audit: 110 entries retired/merged of 1014; judged so far 929"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "discover",
-  "started": "2026-11-02T14:31:57Z",
-  "finished": "2026-11-02T14:33:48Z",
-  "counters": {
-   "harvested": 3681,
-   "already_known": 864,
-   "dup_name": 107,
-   "dup_qid": 112,
-   "deferred": 1615,
-   "not_dance_like": 10,
-   "queued_new": 5
-  },
-  "notes": [
-   "candidate queue: 153 queued, 282 tracked"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "research",
-  "started": "2026-11-02T14:33:48Z",
-  "finished": "2026-11-02T14:46:59Z",
-  "counters": {
-   "researched_researched": 4,
-   "researched_no_sources": 1,
-   "llm_calls": 13,
-   "llm_failures": 9
-  },
-  "notes": [
-   "targets: 5 (llm enabled=True)"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "qc",
   "started": "2026-11-02T14:46:59Z",
   "finished": "2026-11-02T14:51:34Z",
@@ -7478,6 +7380,125 @@
    "teachers ranked: 781; lessons to study for method: 15 (budget 12, 3 on the basics, 1 of them a teacher's talk; 3 read once more for the practices added since they were read, 156 such lessons waiting); engine on",
    "model trouble: unusable_answer 1",
    "teaching research: 168 lessons of 154 teachers studied (168 with the mentor look), 75 topic notes and 29 paper notes, 33 practices with two or more kinds of evidence"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "research",
+  "started": "2026-11-30T12:10:56Z",
+  "finished": "2026-11-30T12:26:31Z",
+  "counters": {
+   "researched_researched": 3,
+   "researched_llm_failed": 1,
+   "llm_calls": 12,
+   "llm_failures": 8,
+   "llm_requests": 4,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "targets: 4 (llm enabled=True)",
+   "model trouble: overloaded 6, timeout_or_network 2"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "qc",
+  "started": "2026-11-30T12:26:31Z",
+  "finished": "2026-11-30T12:26:48Z",
+  "counters": {
+   "gate_publish": 3,
+   "llm_calls": 4,
+   "llm_failures": 0,
+   "llm_requests": 3,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "profiles marked by keywords alone, to read for a restriction: 0",
+   "profiles without the word living, revived or historical, to read: 0",
+   "qc targets: 3 (judge enabled=True)"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "hero_qc",
+  "started": "2026-11-30T12:26:48Z",
+  "finished": "2026-11-30T12:26:49Z",
+  "counters": {
+   "new_video_requeued": 106,
+   "videos_fetched": 0,
+   "llm_calls": 0,
+   "llm_failures": 0,
+   "llm_requests": 0,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "hero qc targets: 0 of 1504 heroes (vision=True)"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "build",
+  "started": "2026-11-30T12:26:49Z",
+  "finished": "2026-11-30T12:27:17Z",
+  "counters": {
+   "retired_by_audit": 122,
+   "new_rejected_hidden": 238,
+   "new_publish": 559,
+   "existing_research_rejected": 63,
+   "existing_reject": 63,
+   "existing_publish": 198,
+   "new_review_hidden": 178,
+   "existing_review": 92,
+   "country_corrected": 17,
+   "region_corrected": 11
+  },
+  "notes": [
+   "catalogue built: {'generated_at': '2026-11-30T12:27:17Z', 'count': 1451, 'with_hero': 1202, 'hero_qc_pass': 900, 'deep_profiles': 757, 'movie_ready': 223, 'with_albums': 61, 'with_images': 524, 'with_tutorials': 312, 'content_ready': 1178, 'new_from_pipeline': 559, 'retired': 122, 'counters': {'retired_by_audit': 122, 'new_rejected_hidden': 238, 'new_publish': 559, 'existing_research_rejected': 63, 'existing_reject': 63, 'existing_publish': 198, 'new_review_hidden': 178, 'existing_review': 92, 'country_corrected': 17, 'region_corrected': 11}, 'pipeline': 'v3.3', 'research_gates': {'unreviewed': 539, 'publish': 757, 'review': 92, 'reject': 63}}"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "pedagogy",
+  "started": "2026-11-30T12:27:17Z",
+  "finished": "2026-11-30T12:29:02Z",
+  "counters": {
+   "video_ok": 3,
+   "performance_ok": 1,
+   "identity_this_dance": 6,
+   "llm_calls": 11,
+   "llm_failures": 0,
+   "llm_requests": 10,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "lessons to study: 3 (budget 12)",
+   "lessons asked for their steps: 0 of 0 dances waiting",
+   "performances to observe: 1",
+   "studied videos to read against their dance's description: 6",
+   "playbook: 465 lessons across 338 dances"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "pictures",
+  "started": "2026-11-30T12:29:02Z",
+  "finished": "2026-11-30T12:29:02Z",
+  "counters": {
+   "kept_before_looking": 0,
+   "waiting": 0,
+   "llm_calls": 0,
+   "llm_failures": 0,
+   "llm_requests": 0,
+   "llm_unanswered": 0
+  },
+  "notes": [
+   "profiles with a picture: 3; without one and due for a search: 0 (0 of them in Openverse only); this run: 0"
   ],
   "errors": [],
   "version": "v3.3"

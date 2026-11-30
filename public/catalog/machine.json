@@ -1,29 +1,24 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-11-30T08:22:36Z",
+ "generated_at": "2026-11-30T12:29:03Z",
  "last_night": {
-  "date": "2026-11-29",
-  "started": "2026-11-29T17:57:22Z",
-  "finished": "2026-11-29T20:14:59Z",
-  "minutes": 138,
-  "questions": 310,
-  "unanswered": 0,
-  "stages": 15,
+  "date": "2026-11-30",
+  "started": "2026-11-30T03:04:12Z",
+  "finished": "2026-11-30T12:29:02Z",
+  "minutes": 565,
+  "questions": 613,
+  "unanswered": 4,
+  "stages": 16,
   "errors": [],
   "trouble": [
-   "research: model trouble: overloaded 32, timeout_or_network 5, day_quota_used_up 5, unusable_answer 5, model_gone 1",
-   "teaching: model trouble: waited_seconds 139, overloaded 2, model_gone 2",
-   "pedagogy: model trouble: waited_seconds 135, unusable_answer 5, overloaded 3, model_gone 2"
+   "pedagogy: model trouble: waited_seconds 45, overloaded 1, model_gone 1",
+   "pedagogy: model trouble: waited_seconds 433, overloaded 8, timeout_or_network 3, model_gone 1, day_quota_used_up 1",
+   "pedagogy: model trouble: day_quota_used_up 1, model_gone 1",
+   "teaching: model trouble: unusable_answer 1",
+   "research: model trouble: overloaded 6, timeout_or_network 2"
   ]
  },
  "nights": [
-  {
-   "date": "2026-11-02",
-   "minutes": 22,
-   "questions": 0,
-   "unanswered": 0,
-   "errors": 0
-  },
   {
    "date": "2026-11-02",
    "minutes": 105,
@@ -219,19 +214,26 @@
    "questions": 310,
    "unanswered": 0,
    "errors": 0
+  },
+  {
+   "date": "2026-11-30",
+   "minutes": 565,
+   "questions": 613,
+   "unanswered": 4,
+   "errors": 0
   }
  ],
  "counts": {
   "listed": 1451,
-  "researched": 902,
-  "published": 754,
-  "active_ready": 45,
-  "one_short": 80,
+  "researched": 905,
+  "published": 757,
+  "active_ready": 47,
+  "one_short": 81,
   "two_short": 74,
   "three_to_five_short": 179,
   "story_ready_teaching_withheld": 86,
-  "lessons_studied": 462,
-  "performances_observed": 543
+  "lessons_studied": 465,
+  "performances_observed": 544
  },
  "line": [
   {
@@ -354,19 +356,19 @@
   {
    "date": "2026-11-30",
    "listed": 1451,
-   "researched": 902,
-   "published": 754,
-   "active_ready": 45,
-   "lessons_studied": 462,
-   "performances_observed": 543
+   "researched": 905,
+   "published": 757,
+   "active_ready": 47,
+   "lessons_studied": 465,
+   "performances_observed": 544
   }
  ],
  "pace": {
   "days": 14,
   "per_night": {
    "listed": 21.1,
-   "published": 28.2,
-   "active_ready": 2.9
+   "published": 28.4,
+   "active_ready": 3.0
   }
  },
  "blockers": [
@@ -388,7 +390,7 @@
   {
    "key": "hero_video",
    "label": "a hero video that passed the vision check",
-   "profiles": 217
+   "profiles": 218
   },
   {
    "key": "picture",
@@ -849,16 +851,17 @@
   "verified_at": "2026-11-21"
  },
  "study": {
-  "topics": 89,
+  "topics": 90,
   "topics_read": 75,
   "first": {
-   "topics": 23,
+   "topics": 24,
    "read": 16
   },
   "next": [
    "emotion_in_the_body",
    "somatic_practice",
-   "non_dancers_learning_to_move"
+   "non_dancers_learning_to_move",
+   "conditions_shape_movement"
   ],
   "papers_read": 29,
   "lessons_studied": 168,

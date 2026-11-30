@@ -1,13 +1,129 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex partner leads",
+          "Over-twisting lower back during turns"
+        ],
+        "counts": "1-2-3 pause, 5-6-7 pause",
+        "duration_minutes": "20",
+        "game_version": "Salsa Freeze Game: Dance basic steps and solo shines, freezing in place on beat 4 and beat 8 pauses when the music stops."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid spins",
+          "Acrobatic dips",
+          "Sudden direction changes"
+        ],
+        "counts": "Count 1-2-3 (pause 4), 5-6-7 (pause 8).",
+        "seated_version": "Perform basic weight shifts using alternating foot taps on counts 1-2-3 and 5-6-7 from a sturdy chair, maintaining upper torso posture.",
+        "standing_version": "Execute gentle front-and-back basic steps near a ballet barre or chair back for balance support.",
+        "tempo_and_range": "Reduce music tempo to 120-140 BPM with small step lengths."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Mastering the basic 8-count footwork weight shift on 1-2-3 (pause 4) and 5-6-7 (pause 8).",
+          "source": "https://es.wikipedia.org/wiki/Salsa_(baile)"
+        },
+        {
+          "description": "Executing Cuban hip movement by keeping upper torso level during weight shifts.",
+          "source": "https://es.wikipedia.org/wiki/Salsa_(baile)"
+        },
+        {
+          "description": "Performing the cross-body lead pattern to exchange places within a linear slot.",
+          "source": "https://en.wikipedia.org/wiki/Salsa_(dance)"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Partnered couple dancing in linear slot or circular formation.",
+          "source": "https://en.wikipedia.org/wiki/Salsa_(dance)"
+        },
+        {
+          "description": "Solo performance during shines (pasitos).",
+          "source": "https://en.wikipedia.org/wiki/Salsa_(dance)"
+        },
+        {
+          "description": "Group circle dance in Rueda de Casino with caller-directed partner swaps.",
+          "source": "https://en.wikipedia.org/wiki/Salsa_(dance)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Closed position with leader's right hand below follower's left scapula, or open position holding one or both hands; used for tension/compression leading, frame stability, and expressive shines",
+      "difficulty": "intermediate",
+      "footwork": "Three step weight shifts per 4-beat measure (counts 1-2-3 and 5-6-7) with a pause or foot tap on beats 4 and 8",
+      "formation_and_space": "Linear slot (New York / Los Angeles style) where partners swap places, or circular orbit (Cuban Casino / Salsa Caleña)",
+      "hips_and_torso": "Cuban hip movement generated through natural knee bending and weight transfers while keeping the upper torso steady",
+      "levels_and_jumps": "Grounded footwork with optional acrobatics, lifts, and high kicks in stage/competition LA and Caleña styles",
+      "partnering": "Leader guides follower using precise physical cues via hand contact and frame tension; follower responds to direction changes during spins and cross-body leads",
+      "posture": "Level upper body posture keeping the torso stable while hips flex freely to absorb weight shifts",
+      "signature_moves": [
+        {
+          "description": "The leader opens the slot by stepping aside on 1-2-3, guiding the follower straight past them on 5-6-7 to exchange positions in a 180-degree turn.",
+          "name": "Cross-body lead"
+        },
+        {
+          "description": "Partners break contact to perform intricate solo footwork, kicks, body isolations, and rhythmic taps.",
+          "name": "Shines"
+        },
+        {
+          "description": "Rapid skipping and foot-tapping footwork characteristic of Colombian salsa caleña.",
+          "name": "Repique"
+        }
+      ],
+      "tempo_feel": "Driving, crisp, and syncopated across a moderate to fast tempo range",
+      "what_to_avoid": "Bouncing the upper torso up and down during steps, losing connection in the frame, or stepping through the beat 4/8 pauses"
+    },
+    "music_profile": {
+      "instruments": [
+        "congas",
+        "bongos",
+        "timbales",
+        "clave",
+        "piano",
+        "bass",
+        "brass"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "energetic",
+        "polyrhythmic",
+        "sensual",
+        "syncopated",
+        "vibrant"
+      ],
+      "musical_form": "Two-measure 4/4 phrasing organized around the 2-3 or 3-2 clave metric",
+      "reference_recordings": [],
+      "rhythm_pattern": "Three weight-shifting steps per 4-beat measure structured over an 8-beat phrase, synchronized to the clave rhythm and bass tumbao",
+      "sound_description": "Vibrant Afro-Caribbean dance music driven by a syncopated clave percussive metric, layered conga/bongo/timbale polyrhythms, piano montunos, driving bass tumbao, and sharp brass horn sections topped with call-and-response vocals.",
+      "tempo_bpm": "160-220 bpm",
+      "vocal_style": "Call-and-response lead vocals (sonero) and chorus (coro)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step forward on left foot on count 1",
+        "Transfer weight in place to right foot on count 2",
+        "Step left foot back next to right foot on count 3",
+        "Pause on count 4",
+        "Step back on right foot on count 5",
+        "Transfer weight in place to left foot on count 6",
+        "Step right foot forward next to left foot on count 7",
+        "Pause on count 8"
+      ],
+      "formation": "Partnered couple in open or closed position (linear slot or circular orientation); also performed solo for shines or in group circles (Rueda)",
+      "level_notes": "Beginners focus on weight transfers, holding the 4 and 8 pauses, level torso posture, and smooth Cuban hip movement before advancing to turn patterns and shines.",
+      "rhythm": "4/4 meter with weight changes on beats 1, 2, 3 and 5, 6, 7; pause on beats 4 and 8"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "9ab2f4e29f060a29be396c642e8454b1e37980c141feeb7c07dc9c92eeb42280",
+  "fingerprint": "9cb416396e88de3243befffa90519a07a130bf180bfac8c80a07c1ff1d70ed23",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +131,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +146,7 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Investigate: What high-frame-rate multi-angle footage is needed to capture detailed footwork differences between NY on-2 timing, LA on-1 timing, and Colombian repique? Evidence needed: Synchronized multi-camera video recordings of professional dancers performing basic steps and turn patterns across different regional styles."
     ]
   },
   "id": "atlas:salsa",
@@ -44,8 +157,18 @@
   ],
   "music_options": [],
   "name": "Salsa",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "b3a6240be13ed5fb",
+      "next_evidence": "Synchronized multi-camera video recordings of professional dancers performing basic steps and turn patterns across different regional styles.",
+      "question": "What high-frame-rate multi-angle footage is needed to capture detailed footwork differences between NY on-2 timing, LA on-1 timing, and Colombian repique?",
+      "source": "https://en.wikipedia.org/wiki/Salsa_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required for computer vision models to accurately detect micro-timing and step placement across salsa styles."
+    }
+  ],
+  "research_file": "research_results/salsa.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,10 +180,18 @@
   "slug": "salsa",
   "sources": [
     "https://en.wikipedia.org/wiki/Salsa_(dance)",
-    "Source: Salsa (dance) on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Salsa_(dance)"
+    "https://www.wikidata.org/wiki/Q189825",
+    "https://es.wikipedia.org/wiki/Salsa_(baile)",
+    "https://de.wikipedia.org/wiki/Salsa_(Tanz)",
+    "https://it.wikipedia.org/wiki/Salsa_(danza)"
   ],
   "state": "researching",
   "video_evidence": [
+    {
+      "file": "pedagogy/videos/aVtWSZOttC0.json",
+      "status": "candidate_unreviewed",
+      "url": "https://www.youtube.com/watch?v=aVtWSZOttC0"
+    },
     {
       "file": "pedagogy/videos/jpIJMKjxkQ0.json",
       "status": "candidate_unreviewed",

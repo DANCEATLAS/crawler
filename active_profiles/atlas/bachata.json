@@ -1,25 +1,137 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Overly sensual body waves",
+          "Complex partner dip entries"
+        ],
+        "counts": "Count aloud 1-2-3-TAP, 5-6-7-TAP.",
+        "duration_minutes": "15",
+        "game_version": "Rhythm Freeze Game: Dance the 8-count steps and freeze with a hip accent when beat 4 arrives."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid twists",
+          "Deep dips",
+          "Sharp back bends"
+        ],
+        "counts": "Counts 1-2-3-4 (tap) and 5-6-7-8 (tap).",
+        "seated_version": "Perform 8-count foot taps side-to-side while seated, raising hips slightly in chair on counts 4 and 8.",
+        "standing_version": "Execute side steps with small stride width, keeping soft knees and holding a supportive bar or partner hand.",
+        "tempo_and_range": "Slower tempos (90-110 bpm) with gentle lateral range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Ensure weight is not shifted onto the tapping foot on counts 4 and 8.",
+          "source": "https://en.wikipedia.org/wiki/Bachata_(dance)"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Mastering the basic 8-count side step with beat 4 toe tap and hip accent.",
+          "source": "https://en.wikipedia.org/wiki/Bachata_(dance)"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Basic rhythmic pulse awareness and soft weight transfer.",
+          "source": "https://en.wikipedia.org/wiki/Bachata_(dance)"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Partner dance executed in open, semi-closed, or close embrace positions.",
+          "source": "https://en.wikipedia.org/wiki/Bachata_(dance)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Leader holds follower's hands in open position or places right hand on follower's back in closed embrace.",
+      "difficulty": "beginner",
+      "footwork": "Eight-count side-to-side or box pattern; three steps followed by a toe tap or syncopated double-step on beat 4 and 8.",
+      "formation_and_space": "Couples move within localized spaces on social dance floors, traveling laterally or in compact box movements.",
+      "hips_and_torso": "Natural, rhythmic hip accent or lift on beats 4 and 8, integrated with subtle torso rotation.",
+      "levels_and_jumps": "Grounded work with constant floor contact; no high jumps.",
+      "partnering": "Lead-and-follow connection established through hand frame, forearm contact, or torso alignment.",
+      "posture": "Upright yet relaxed spine with soft flexed knees allowing smooth weight transfers and hip mobility.",
+      "signature_moves": [
+        {
+          "description": "Three lateral steps punctuated on count 4 by a toe tap and upward hip lift.",
+          "name": "Side Basic with Hip Pop"
+        },
+        {
+          "description": "Traditional step sequence moving forward, side, and back in a compact square.",
+          "name": "Box Step (Paso de Caja)"
+        }
+      ],
+      "tempo_feel": "Smooth and lyrical at slower tempos (100 bpm); energetic and springy at faster tempos (160 bpm).",
+      "what_to_avoid": "Avoid rigid knees or over-extending lower back during hip movements."
+    },
+    "music_profile": {
+      "instruments": [
+        "Requinto (lead guitar)",
+        "Segunda (rhythm guitar)",
+        "Bass guitar",
+        "Bongos",
+        "Güira"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "romantic",
+        "melancholic",
+        "passionate",
+        "sensual",
+        "rhythmic"
+      ],
+      "musical_form": "Verse-chorus structure accented by instrumental guitar solos.",
+      "reference_recordings": [
+        {
+          "artist": "Juan Luis Guerra",
+          "title": "Bachata Rosa"
+        },
+        {
+          "artist": "Aventura",
+          "title": "Obsesión"
+        },
+        {
+          "artist": "Luis Segura",
+          "title": "Pena"
+        }
+      ],
+      "rhythm_pattern": "Dotted quarter - eighth - quarter - quarter bass accents with steady güira scrape and rapid requinto guitar embellishments.",
+      "sound_description": "Bright, high-pitched lead guitar arpeggios layering over a driving güira pattern, grounded by warm bass lines and crisp bongo fills.",
+      "tempo_bpm": "100-160 bpm",
+      "vocal_style": "Passionate, emotional lead vocals conveying romantic longing, nostalgia, or heartbreak."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step left foot to the side on count 1",
+        "Step right foot next to left foot on count 2",
+        "Step left foot to the side on count 3",
+        "Tap right toe beside left foot with a hip check on count 4",
+        "Step right foot to the side on count 5",
+        "Step left foot next to right foot on count 6",
+        "Step right foot to the side on count 7",
+        "Tap left toe beside right foot with a hip check on count 8"
+      ],
+      "formation": "Partner couple dance (open, semi-closed, or closed embrace position).",
+      "level_notes": "Beginners start with basic side-to-side 8-count movements and soft hip taps before adding turns or syncopated footwork.",
+      "rhythm": "4/4 meter with steps on 1, 2, 3 and tap/hip-accent on 4; repeated on 5, 6, 7 with tap on 8."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "5e5ba4e32f07b91a044f31ce9d41fbf77d546c40718f86fb8fd93f289f36f092",
+  "fingerprint": "b01c60ef8eafd57faf8d21d5373208fe1e8d2877c5dca6758e6f081df796b8ef",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
       "Human BDF consent/matching, moderation and measured session synchronization",
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
-    "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
-    ],
+    "research": [],
     "review": [
       "practitioner: current human review with evidence and scope",
       "teaching: current human review with evidence and scope",
@@ -32,9 +144,7 @@
     "rights": [
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
-    "video": [
-      "Compare independent teachers/variants; preserve unique methods"
-    ]
+    "video": []
   },
   "id": "atlas:bachata",
   "kind": "atlas",
@@ -45,7 +155,7 @@
   "music_options": [],
   "name": "Bachata",
   "open_questions": [],
-  "research_file": null,
+  "research_file": "research_results/bachata.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,8 +166,12 @@
   },
   "slug": "bachata",
   "sources": [
-    "https://ich.unesco.org/en/RL/music-and-dance-of-dominican-bachata-01514",
-    "https://en.wikipedia.org/wiki/Bachata_(dance)"
+    "https://en.wikipedia.org/wiki/Bachata_(dance)",
+    "https://www.wikidata.org/wiki/Q12414569",
+    "https://es.wikipedia.org/wiki/Bachata_(baile)",
+    "https://fr.wikipedia.org/wiki/Bachata_(danse)",
+    "https://de.wikipedia.org/wiki/Bachata",
+    "https://ich.unesco.org/en/RL/01514"
   ],
   "state": "researching",
   "video_evidence": [
@@ -65,6 +179,11 @@
       "file": "pedagogy/videos/oj-S6T4oZeU.json",
       "status": "candidate_unreviewed",
       "url": "https://www.youtube.com/watch?v=oj-S6T4oZeU"
+    },
+    {
+      "file": "pedagogy/videos/uYogZ8wGrv0.json",
+      "status": "candidate_unreviewed",
+      "url": "https://www.youtube.com/watch?v=uYogZ8wGrv0"
     }
   ]
 }

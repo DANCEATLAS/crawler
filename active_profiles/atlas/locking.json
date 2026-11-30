@@ -1,13 +1,121 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Unpadded knee drops",
+          "Sudden splits",
+          "Repetitive high pendulum kicks without warm-up"
+        ],
+        "counts": "Simple 1-2-3-4 counts emphasizing the freeze on 2 and 4.",
+        "duration_minutes": "25",
+        "game_version": "Musical Freezes: Dance with continuous wrist rolls and funky walks, snapping instantly into an Up Lock or Uncle Sam Point when music pauses."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Knee drops",
+          "Jazz splits",
+          "Floor sweep ground work",
+          "Alpha kicks from crouched positions"
+        ],
+        "counts": "Standard 4/4 counts with deliberate holds on beats 2 and 4.",
+        "seated_version": "Perform wrist rolls, Uncle Sam pointing gestures, pacing jabs, and upper-body locks while seated upright in a sturdy chair.",
+        "standing_version": "Execute standing locks, arm rolls, and stationary two-step weight shifts without jumping or deep squatting.",
+        "tempo_and_range": "Slow the music tempo down and restrict arm extensions to comfortable shoulder height."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Rapid wrist twirls, Uncle Sam pointing gestures, pacing jabs with loose wrists, and downward curved lock poses.",
+      "difficulty": "intermediate",
+      "footwork": "Exaggerated sliding steps, Pendulum Whichaway kicks, Scoo B Doo kick-steps, and Skeeter Rabbit shuffle sequences.",
+      "formation_and_space": "Solo freestyle, cypher circles, or staged group choreography with coordinated routines and handshakes.",
+      "hips_and_torso": "Relaxed, bouncy hips contrasted against a stabilized torso during kicks, shifting side to center during breakdowns.",
+      "levels_and_jumps": "Alternates high kicking and standing twirls with deep squats, jazz splits, and knee drops.",
+      "partnering": "Solo or two or more dancers performing synchronized steps, mimed acting, and handshakes.",
+      "posture": "Upright yet relaxed in the hips and knees, with forward flexion during downward locks.",
+      "signature_moves": [
+        {
+          "description": "Bending slightly forward with arms forming a circular downward shape as if lifting a heavy object.",
+          "name": "Lock"
+        },
+        {
+          "description": "Drawing both arms above the shoulders into a static muscle man pose.",
+          "name": "Up Lock"
+        },
+        {
+          "description": "Twirling the wrists while bringing the hands and arms upward close to the torso.",
+          "name": "Wrist Twirl"
+        },
+        {
+          "description": "Extending an index finger sharply across from the opposite shoulder towards an onlooker.",
+          "name": "Point"
+        },
+        {
+          "description": "Stepping out in an exaggerated direction and sliding the trailing foot across the floor to close.",
+          "name": "Leo Walk"
+        },
+        {
+          "description": "A six-count hopping, kicking, and shuffling sequence created by Tony Go Go.",
+          "name": "The Skeeter Rabbit"
+        },
+        {
+          "description": "Dropping directly to the floor with knees turned inward in a W-shaped leg position.",
+          "name": "Knee Drop"
+        }
+      ],
+      "tempo_feel": "Energetic, dynamic, punctuated by sudden frozen stops that briefly suspend the rapid flow.",
+      "what_to_avoid": "Avoid executing unpadded knee drops and deep ground splits on hard surfaces without knee protection."
+    },
+    "music_profile": {
+      "instruments": [
+        "Electric bass",
+        "Drums",
+        "Brass section",
+        "Rhythm guitar"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "Exuberant",
+        "Funky",
+        "Playful",
+        "Comical",
+        "Sharp"
+      ],
+      "musical_form": "Rhythmic verse-chorus funk grooves built on repeated vamps.",
+      "reference_recordings": [
+        {
+          "artist": "Don Campbell",
+          "title": "The Campbellock"
+        }
+      ],
+      "rhythm_pattern": "Syncopated funk grooves emphasizing backbeats and strong horn or bass accents.",
+      "sound_description": "Classic 1970s funk driven by prominent, syncopated electric basslines, crisp snare backbeats, and punchy horn arrangements. Dancers react directly to sudden stops and accents in the track, matching rhythmic fills with wrist rolls and freezes.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Soulful, energetic funk vocal calls and shouts."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Lock: Bend slightly forward with curved arms downward as if lifting a heavy object.",
+        "Up Lock: Draw arms up above shoulders in a flexed muscle pose and freeze.",
+        "Wrist Twirl: Roll the wrists inward and upward close to the torso while moving the arms.",
+        "Uncle Sam Point: Rapidly extend the arm from the opposite shoulder to point a finger at the audience.",
+        "Pacing: Execute a sharp horizontal jab to the side with a loose wrist and taut arm.",
+        "Leo Walk: Take an exaggerated directional step and slide the trailing foot smoothly across the floor to meet it."
+      ],
+      "formation": "Solo performance, cypher circles, or staged unison lines and partner formations.",
+      "level_notes": "Beginners master wrist rolls, points, and basic locks standing before attempting ground drops or knee splits.",
+      "rhythm": "Accented pauses and upward extensions on beats 2 and 4 over syncopated 4/4 funk timing."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "76675a07c8add23e915823fc4f9803a2e2f0436bf1ce03160df1b5a60429a460",
+  "fingerprint": "c834272e7e11f48af23c92ce446af9bb6215cc3b0c6602b983515ebf1dd44388",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +123,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How do contemporary international curricula (such as those derived from Tony Go Go in Japan) standardize the foundational 6-count Skeeter Rabbit sequence? Evidence needed: Curriculum documentation and instructional materials from Japanese locking academies founded by Tony Go Go."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +139,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What precise optical angles and frame rates capture the distinction between intentional comic mime and improper upper-body posture during the Up Lock? Evidence needed: Frame-by-frame analysis of original Campbellock archival footage and competition battle judges' criteria at Juste Debout."
     ]
   },
   "id": "atlas:locking",
@@ -44,8 +151,27 @@
   ],
   "music_options": [],
   "name": "Locking",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "6bf2b9ce4616214e",
+      "next_evidence": "Frame-by-frame analysis of original Campbellock archival footage and competition battle judges' criteria at Juste Debout.",
+      "question": "What precise optical angles and frame rates capture the distinction between intentional comic mime and improper upper-body posture during the Up Lock?",
+      "source": "https://en.wikipedia.org/wiki/Locking_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Automated pose feedback needs to differentiate expressive slouching from joint instability during high-speed freezes."
+    },
+    {
+      "domain": "research",
+      "id": "83e4c960c15d7a4c",
+      "next_evidence": "Curriculum documentation and instructional materials from Japanese locking academies founded by Tony Go Go.",
+      "question": "How do contemporary international curricula (such as those derived from Tony Go Go in Japan) standardize the foundational 6-count Skeeter Rabbit sequence?",
+      "source": "https://de.wikipedia.org/wiki/Locking_(Tanz)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To construct an interactive learning drill ladder that avoids conflict between regional funk school variants."
+    }
+  ],
+  "research_file": "research_results/locking.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +183,12 @@
   "slug": "locking",
   "sources": [
     "https://en.wikipedia.org/wiki/Locking_(dance)",
-    "Source: Locking (dance) on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Locking_(dance)"
+    "https://www.wikidata.org/wiki/Q661609",
+    "https://es.wikipedia.org/wiki/Locking",
+    "https://fr.wikipedia.org/wiki/Locking",
+    "https://de.wikipedia.org/wiki/Locking_(Tanz)",
+    "https://it.wikipedia.org/wiki/Locking_(danza)",
+    "https://archive.org/details/ushanbornwithindependantmarseille"
   ],
   "state": "researching",
   "video_evidence": [
