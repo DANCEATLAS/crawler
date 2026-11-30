@@ -41,6 +41,7 @@ RETRY_DAYS, SCIENCE_REFRESH_DAYS = 30, 180
 PAPER_DEPTH_MAX = 120   # how far down a query's most-cited list the open search may look (20 more with every turn through the queries)
 BASICS = "basics-"   # slug prefix of the lessons that teach what every dance shares
 TALKS = "how-teachers-teach"   # the basics topic that holds talks, not lessons
+MOVEMENT_TALKS = "movement-directors"   # talks and interviews of movement directors and movement coaches (the owner, 30 November 2026)
 # A search for talks also returns ordinary step lessons: a talk is kept only when its title speaks of teaching or learning
 # and does not announce a lesson. The word "teacher" alone is not enough: fan videos about a star who is "a dance teacher"
 # carry it too. Nor are "improve", "secrets" or "tips": the night of 21 November 2026 kept "Improve Your Footwork!" and
@@ -55,6 +56,28 @@ NOT_A_TALK = re.compile(r"tutorial|follow[- ]along|step[- ]by[- ]step|\broutine|
 def is_talk(title):
     t = str(title or "")
     return bool(TALK_TITLE.search(t)) and not NOT_A_TALK.search(t)
+
+# The owner's direction of 30 November 2026 (PRODUCT_VISION.md): a movement director brings people who have never danced into
+# another person's way of moving (an actor into Freddie Mercury or Elvis), and the best of them speak of why a body moves, not of
+# steps. Their talks and interviews are studied like a teacher's talk. A search for them also returns trailers and film clips:
+# a talk is kept only when its title names the craft, or the director the owner named, and does not announce something else.
+MOVEMENT_TITLE = re.compile(r"movement (?:director|direction|coach|coaching|choreographer|consultant)|director of movement|polly bennett|\blaban\b|\blecoq\b", re.I)
+NOT_A_MOVEMENT_TALK = re.compile(r"tutorial|follow[- ]along|\btrailer\b|show ?reel|\breel\b|official (?:video|audio|clip)|\blyrics?\b|full (?:movie|film|show|episode)"
+                                 r"|warm[- ]?up|work[- ]?out|\b(?:class|lesson|part|day) \d", re.I)
+
+def is_movement_talk(title):
+    t = str(title or "")
+    return bool(MOVEMENT_TITLE.search(t)) and not NOT_A_MOVEMENT_TALK.search(t)
+
+TALK_TOPICS = {TALKS: is_talk, MOVEMENT_TALKS: is_movement_talk}
+# Talks the owner named. 30 November 2026: his research brief on the movement director Polly Bennett (an AI wrote the brief;
+# each address was looked up that day and is what its title says: a television demonstration of how she taught an actor to
+# move like Elvis, a panel of three movement directors at Shakespeare's Globe, a long interview). The brief also named her
+# showreel (finished work, not a talk) and an interview with the actor (the learner's side, which this study does not read yet).
+NAMED_TALKS = {MOVEMENT_TALKS: ("auc7f1OPRr0", "iTB0jI7tdPo", "5t1X9AzJMsg")}
+NAMED = frozenset(yid for ids in NAMED_TALKS.values() for yid in ids)
+NAMED_BY = "named by the owner"   # basics topic -> what a title must say to be kept
+FIRST_TALKS = (MOVEMENT_TALKS,)                                      # searched once each before the talk searches take their turns
 
 # One vocabulary for all three kinds of evidence (teachers, learners, research): the join is on these keys.
 # key: (what it is, what a teacher does about it)
@@ -72,6 +95,20 @@ PRACTICE = {
     "recap_and_practice_plan": ("a recap, homework or a practice routine to take away", "End with a recap and one small practice to take away."),
     "imagery": ("an image or comparison instead of anatomy (\"paint the floor with your toe\")", "Give an image to aim at instead of a muscle to control."),
     "feel_and_groove": ("the feeling, bounce, weight and musicality before precision", "Teach the feeling and the bounce before precision."),
+    "reason_for_the_movement": ("why this movement: the intention, the story or the history that makes a dancer move this way, given with its shape",
+                                "Say what a movement is for, or where it comes from, before showing its shape, so that it is lived and not copied."),
+    "character_and_attitude": ("the learner is asked to take on the character, the energy or the attitude of the dance or of one of its dancers, not only its shapes",
+                               "Ask the learner to take on the dance's character and attitude, the way an actor takes on a part."),
+    "watch_the_masters": ("the learner is sent to watch how the dance's own people or its great dancers move, and told what to look for",
+                          "Point the learner to great dancers of this dance and say what to notice in them."),
+    # looked for since 30 November 2026, from the owner's brief on how the movement director Polly Bennett works; like every
+    # practice here they are things to look for, and count for the mentor only as far as lessons, talks and research show them
+    "what_prepares_the_move": ("what the body does just before the move is shown and practised alone: the shift of weight, the bend, the breath or the accent that prepares it",
+                               "Show what the body does one beat before the move, practise that small thing alone, then put the whole move back."),
+    "from_what_you_already_do": ("the movement is built from something the learner already does: walking, an everyday action, a sport, an instrument, another dance",
+                                 "Ask what already feels natural to the learner, and start the movement from there."),
+    "same_thing_new_situation": ("the learner does what was just learned in a changed situation: other music, another direction, from the middle, after a pause or a missed beat",
+                                 "Once a step holds, change one thing (the song, the direction, where it starts) and let the learner find it again."),
     "culture_and_meaning": ("where the dance comes from and what it means, inside the lesson", "Say where the dance comes from and what it means."),
     "play_and_variation": ("improvise, vary, make it yours", "Invite the learner to vary it and make it their own."),
     "quick_win": ("the learner is dancing something real within the first minutes", "Get the learner dancing something real in the first minutes."),
@@ -101,10 +138,12 @@ PRACTICE = {
 }
 PRACTICES = {k: v[0] for k, v in PRACTICE.items()}
 THEMES = [("See it", ["mirror_view", "split_screen", "on_screen_counts", "demo_first"]),
-          ("Build it", ["chunking", "layering", "tempo_ramp", "counts_and_rhythm", "music_early", "repetition", "recap_and_practice_plan"]),
-          ("Feel it", ["imagery", "feel_and_groove", "culture_and_meaning", "play_and_variation", "moment_of_presence"]),
+          ("Build it", ["chunking", "layering", "tempo_ramp", "counts_and_rhythm", "music_early", "repetition", "recap_and_practice_plan",
+                        "what_prepares_the_move", "same_thing_new_situation"]),
+          ("Feel it", ["imagery", "feel_and_groove", "culture_and_meaning", "play_and_variation", "moment_of_presence",
+                       "reason_for_the_movement", "character_and_attitude", "watch_the_masters"]),
           ("Stay with it", ["quick_win", "praise_and_expectancy", "normalise_mistakes", "fun_and_energy", "autonomy", "social_connection", "reason_to_return"]),
-          ("Fit the person", ["error_correction", "regression", "progression", "body_adaptation", "self_check"]),
+          ("Fit the person", ["error_correction", "regression", "progression", "body_adaptation", "self_check", "from_what_you_already_do"]),
           ("Be a mentor", ["names_the_feeling", "own_story", "dance_is_for_everyone", "learner_as_dancer", "long_road", "checks_in", "rest_and_kindness"]),
           ("Pass it on", ["teach_back", "method_made_visible"])]
 VIEWS = ("front", "back", "mirror", "side", "overhead", "feet_closeup", "split_screen", "picture_in_picture")
@@ -113,6 +152,7 @@ EDITING = ("slow_motion", "loop_replay", "freeze_frame", "speed_labels")
 ENTRY = ("watch_first", "count_first", "rhythm_first", "feet_first", "feel_first", "story_first")
 VOICE = ("warm", "playful", "calm", "energetic", "precise", "humorous", "patient", "direct", "gentle", "passionate")
 FEELINGS = ("awkward", "afraid_of_looking_silly", "frustrated", "overwhelmed", "bored", "tired", "self_doubt", "impatient", "proud", "joyful")
+TALK_KINDS = ("teacher_talk", "movement_talk")   # what a studied video can be besides a lesson: said, not shown
 SCHEMA = 3   # 2 = the mentor block (voice, beliefs, feelings met) and what a lesson meant to learners; 3 = a belief is about dancing and learning, never a step technique.
              # A record older than this is watched once more, in its teacher's turn.
 ADAPT_KINDS = {"easier": "regression", "harder": "progression", "slower": "tempo_ramp", "different_body": "body_adaptation",
@@ -127,13 +167,14 @@ MENTOR_TAGS = [k for name, keys in THEMES if name in ("Stay with it", "Fit the p
 METHOD_SYSTEM = """You are studying HOW an online dance class teaches, for the design of an AI dance teacher. Two sources, kept apart:
 (A) the VIDEO: report only what is seen or heard in it. (B) the LEARNER COMMENTS written under it: report only what the comments say.
 Output a single JSON object:
-{"is_lesson": true|false  (true for a dance lesson, and for a talk in which a dance teacher explains how to teach or how to learn dancing;
+{"is_lesson": true|false  (true for a dance lesson, for a talk in which a dance teacher explains how to teach or how to learn dancing, and for a
+                           talk or interview in which a movement director or movement coach explains how they bring a performer into a way of moving;
                            false for performances, music videos, trailers and vlogs about something else),
- "kind": "lesson|teacher_talk",
+ "kind": "lesson|teacher_talk|movement_talk",
  "teacher_system": "<two or three sentences: what this teacher does, in order, to get a beginner dancing>",
  "signature": "<the one thing this teacher does that most teachers do not; empty if nothing stands out>",
  "screen": {"views": [<any of: """ + ", ".join(VIEWS) + """>], "on_screen": [<any of: """ + ", ".join(ON_SCREEN) + """>], "editing": [<any of: """ + ", ".join(EDITING) + """>]},
- "practices": [{"tag": "<one tag from the list below>", "t": "m:ss", "what": "<what the teacher does (in a talk: what the teacher says a teacher or a learner should do), at most 25 words; describe, do not transcribe>"}],
+ "practices": [{"tag": "<one tag from the list below>", "t": "m:ss", "what": "<what the teacher does (in a talk: what the speaker says a teacher, a coach or a learner should do), at most 25 words; describe, do not transcribe>"}],
  "adaptations": [{"t": "m:ss", "difficulty": "<what a learner may find hard, as the teacher frames it>", "adjustment": "<what the teacher offers instead>",
                   "kind": "<one of: """ + ", ".join(ADAPT_KINDS) + """>"}],
  "entry_points": [<any of: """ + ", ".join(ENTRY) + """>],
@@ -156,7 +197,7 @@ learner_voice comes ONLY from the comments: no names, no quotations, themes in y
 say nothing of the kind or none are supplied. Do not judge how good the teacher is. If is_lesson is false, keep every list empty.
 Only the first """ + str(METHOD_SECONDS) + """ seconds of the video are supplied."""
 
-MENTOR_SYSTEM = """You are studying how a dance teacher MENTORS in one online lesson or talk, for the design of an AI dance mentor: not which
+MENTOR_SYSTEM = """You are studying how a dance teacher (or, in a talk about their work, a movement coach who prepares performers) MENTORS in one online lesson or talk, for the design of an AI dance mentor: not which
 steps are taught, but how the teacher makes a learner feel able to dance, keeps them going when it is hard, and gives them a reason to come back.
 Report only what is seen or heard in the VIDEO. Output a single JSON object:
 {"voice": [<up to four of: """ + ", ".join(VOICE) + """>],
@@ -277,7 +318,20 @@ SCIENCE = [
     ("peer_mentoring", "Peer mentoring", 'ABSTRACT:"peer mentoring" AND ABSTRACT:"self-efficacy"', ["teach_back", "own_story"]),
     ("life_skills_that_transfer", "", 'ABSTRACT:"life skills" AND ABSTRACT:transfer AND ABSTRACT:sport', ["method_made_visible", "long_road"]),
     ("how_teachers_learn_to_teach", "", 'ABSTRACT:"dance teachers" AND (ABSTRACT:teaching OR ABSTRACT:pedagogy OR ABSTRACT:education)', ["method_made_visible"]),
+    # The owner's direction of 30 November 2026 (PRODUCT_VISION.md): how a person with no dance training is brought into another
+    # body's way of moving, and into the spirit of a dance: the craft of movement directors, and what research says under it.
+    ("movement_direction", "Movement director", '(ABSTRACT:"actor training" OR ABSTRACT:"acting students" OR ABSTRACT:"theatre training" OR ABSTRACT:"drama students") AND (ABSTRACT:movement OR ABSTRACT:body OR ABSTRACT:embodiment)', ["character_and_attitude", "reason_for_the_movement"]),
+    ("laban_movement_analysis", "Laban movement analysis", 'ABSTRACT:"Laban Movement Analysis"', ["reason_for_the_movement", "imagery"]),
+    ("embodying_a_character", "Stanislavski's system", 'ABSTRACT:actors AND (ABSTRACT:embodiment OR ABSTRACT:embodied) AND (ABSTRACT:character OR ABSTRACT:acting OR ABSTRACT:role)', ["character_and_attitude", "imagery"]),
+    ("imitation_of_a_person", "Imitation", 'ABSTRACT:imitation AND (ABSTRACT:"motor learning" OR ABSTRACT:movement) AND (ABSTRACT:goal OR ABSTRACT:intention OR ABSTRACT:style)', ["watch_the_masters", "demo_first"]),
+    ("recognising_a_mover", "Biological motion", 'ABSTRACT:"biological motion" AND (ABSTRACT:identity OR ABSTRACT:"person recognition" OR ABSTRACT:individual)', ["watch_the_masters", "learner_as_dancer"]),
+    ("kinesthetic_empathy", "Mirroring", 'ABSTRACT:"kinesthetic empathy" OR ABSTRACT:"kinaesthetic empathy"', ["watch_the_masters", "social_connection"]),
+    ("emotion_in_the_body", "Body language", 'ABSTRACT:"body movement" AND ABSTRACT:emotion AND (ABSTRACT:expression OR ABSTRACT:recognition)', ["character_and_attitude", "feel_and_groove"]),
+    ("somatic_practice", "Somatics", 'ABSTRACT:somatic AND ABSTRACT:dance AND (ABSTRACT:education OR ABSTRACT:training OR ABSTRACT:practice)', ["checks_in", "feel_and_groove"]),
+    ("non_dancers_learning_to_move", "", 'ABSTRACT:"non-dancers" AND (ABSTRACT:learning OR ABSTRACT:training OR ABSTRACT:movement)', ["dance_is_for_everyone", "body_adaptation"]),
 ]
+MOVEMENT_TOPICS = ("movement_direction", "laban_movement_analysis", "embodying_a_character", "imitation_of_a_person", "recognising_a_mover", "kinesthetic_empathy",
+                   "emotion_in_the_body", "somatic_practice", "non_dancers_learning_to_move")
 # The open search: one of these a night, in turn; the most cited papers not yet read get a note each. It never ends.
 PAPER_QUERIES = [
     'ABSTRACT:dance AND ABSTRACT:teaching AND ABSTRACT:learning', 'ABSTRACT:dance AND ABSTRACT:"motor learning"', 'ABSTRACT:dance AND ABSTRACT:motivation AND ABSTRACT:enjoyment',
@@ -304,15 +358,24 @@ FIRST_QUERIES = [
     'ABSTRACT:dance AND ABSTRACT:community AND ABSTRACT:belonging', 'ABSTRACT:"peer mentoring" AND ABSTRACT:youth', 'ABSTRACT:dance AND ABSTRACT:transcendence',
     'ABSTRACT:"life skills" AND ABSTRACT:sport AND ABSTRACT:transfer',
 ]
+# The owner's direction of 30 November 2026: the same way, after those. A search already asked is not asked again as "first"
+# (the count of first searches done is kept in the state), so these are the next eight nights' open searches.
+FIRST_QUERIES += [
+    'ABSTRACT:actors AND ABSTRACT:movement AND ABSTRACT:training', 'ABSTRACT:Laban AND ABSTRACT:movement', 'ABSTRACT:dance AND ABSTRACT:embodiment AND ABSTRACT:identity',
+    'ABSTRACT:dance AND ABSTRACT:"non-dancers"', 'ABSTRACT:imitation AND ABSTRACT:dance', 'ABSTRACT:dance AND ABSTRACT:expressiveness',
+    'ABSTRACT:"movement quality" AND ABSTRACT:dance', 'ABSTRACT:dance AND ABSTRACT:empathy',
+]
 PAPER_QUERIES += FIRST_QUERIES
 FIRST_TOPICS = ("psychological_safety", "learning_by_teaching", "awe_and_transcendence", "learning_climate", "peer_teaching", "spirituality_and_dance",
                 "mindful_movement", "peer_mentoring", "meaning_and_staying", "embodied_learning", "life_skills_that_transfer", "ritual_and_belonging",
-                "peer_tutoring_of_movement", "how_teachers_learn_to_teach")
+                "peer_tutoring_of_movement", "how_teachers_learn_to_teach") + MOVEMENT_TOPICS
 FIRST_FOUNDATIONS = ("arriving", "teaching-others")
 # The same topics by the three strands of his words (PRODUCT_VISION.md, point 8), for the reading list shown to him.
 STRANDS = [("ease", "Ease and openness", ("psychological_safety", "learning_climate", "mindful_movement")),
            ("inspires", "An experience that inspires", ("awe_and_transcendence", "spirituality_and_dance", "ritual_and_belonging", "meaning_and_staying", "embodied_learning")),
-           ("teach", "People who learn to teach", ("learning_by_teaching", "peer_teaching", "peer_tutoring_of_movement", "peer_mentoring", "life_skills_that_transfer", "how_teachers_learn_to_teach"))]
+           ("teach", "People who learn to teach", ("learning_by_teaching", "peer_teaching", "peer_tutoring_of_movement", "peer_mentoring", "life_skills_that_transfer", "how_teachers_learn_to_teach")),
+           # his words of 30 November 2026: to take the spirit of a dance into oneself, as movement directors bring actors into a mover
+           ("embody", "Becoming the dance, not copying it", MOVEMENT_TOPICS)]
 # A second, wider search for a topic whose own search finds fewer than two papers. The searches of the owner's topics were
 # asked of the paper database on 21 November: two found nothing at all and four found fewer than five papers; those were
 # rewritten (hits now: 3 to 1,856), and the narrower ones keep this net. A topic left without sources waits for its next turn.
@@ -324,6 +387,11 @@ WIDER = {
     "mindful_movement": 'ABSTRACT:"mindful movement"',
     "peer_teaching": 'ABSTRACT:"peer teaching" AND ABSTRACT:skills',
     "life_skills_that_transfer": 'ABSTRACT:"life skills" AND ABSTRACT:sport',
+    "movement_direction": 'ABSTRACT:actors AND ABSTRACT:training AND ABSTRACT:movement',
+    "laban_movement_analysis": 'ABSTRACT:Laban AND ABSTRACT:movement',
+    "kinesthetic_empathy": 'ABSTRACT:empathy AND ABSTRACT:dance AND ABSTRACT:observation',
+    "non_dancers_learning_to_move": 'ABSTRACT:novices AND ABSTRACT:dance AND ABSTRACT:learning',
+    "embodying_a_character": 'ABSTRACT:acting AND ABSTRACT:embodiment',
 }
 # What every dance shares. Lessons for people who believe they cannot dance: slug, title, searches (free, yt-dlp).
 FOUNDATIONS = [
@@ -351,6 +419,11 @@ FOUNDATIONS = [
     ("how-teachers-teach", "How teachers teach", ["how to teach dance to adult beginners tips for teachers", "how to teach rhythm to someone with no rhythm", "what makes a great dance teacher",
                                                    "dance teaching philosophy master teacher interview", "how to teach dance to shy beginners", "how to learn dance faster advice from a teacher",
                                                    "why adults struggle to learn to dance and how to fix it", "how to motivate dance students to keep practicing"]),
+    # movement directors and movement coaches on how they bring a performer with no dance training into a way of moving (the owner, 30 November 2026)
+    (MOVEMENT_TALKS, "How movement directors work", ["movement director interview how I work with actors", "Polly Bennett movement director interview",
+                                                     "movement coach explains how an actor learned to move like a real person", "what does a movement director do",
+                                                     "movement direction masterclass for actors", "movement director panel discussion the role of movement",
+                                                     "Laban efforts explained for actors", "how actors transform their body for a role movement coach interview"]),
 ]
 # In a paper database "dance" is also the honeybee's waggle dance, and those papers are cited most: keep the search on people.
 PEOPLE = (" AND (ABSTRACT:participants OR ABSTRACT:students OR ABSTRACT:dancers OR ABSTRACT:learners OR ABSTRACT:adults OR ABSTRACT:children)"
@@ -426,32 +499,68 @@ def fetch_comments(yid, n=60):
         warn("comments", yid, type(e).__name__)
         return []
 
-def video_facts(ids):
-    """Title, channel, length, views and comment count for up to 50 videos (one quota unit). Music videos and films are left out."""
+def video_facts(ids, talk=False):
+    """Title, channel, length, views and comment count for up to 50 videos (one quota unit). Music videos and films are left out.
+    talk: a movement director's talk or panel is long, little watched and often without comments: up to three hours,
+    300 views, and no comment is asked of it (a lesson needs learners' comments; such a talk is kept on its title)."""
     from .hero_qc import _api, _isodur, SONGHARD, MOVIE
-    out = []
+    out, longest, views, comments = [], (10800 if talk else 3600), (300 if talk else 1500), (0 if talk else 1)
     for it in (_api("videos", {"part": "snippet,statistics,contentDetails,status", "id": ",".join(ids[:50])}) or {}).get("items") or []:
         sn, st = it.get("snippet") or {}, it.get("statistics") or {}
         title, ch = sn.get("title") or "", sn.get("channelTitle") or ""
         d = _isodur((it.get("contentDetails") or {}).get("duration"))
-        if (120 <= d <= 3600 and int(st.get("commentCount") or 0) > 0 and int(st.get("viewCount") or 0) >= 1500 and (it.get("status") or {}).get("embeddable")
+        if (120 <= d <= longest and int(st.get("commentCount") or 0) >= comments and int(st.get("viewCount") or 0) >= views and (it.get("status") or {}).get("embeddable")
                 and str(sn.get("categoryId")) != "10" and not SONGHARD.search(title + " " + ch) and not MOVIE.search(title + " " + ch)):
             out.append({"youtube_id": it["id"], "title": title[:140], "channel": ch, "comments": int(st.get("commentCount") or 0)})
     return sorted(out, key=lambda c: -c["comments"])
 
+def named_facts(ids):
+    """The videos behind addresses the owner named, as the video service gives them: title and channel, nothing filtered
+    (he chose them; the study decides what each one is). An address that is no video does not come back."""
+    from .hero_qc import _api
+    out = []
+    for it in (_api("videos", {"part": "snippet,statistics", "id": ",".join(ids[:50])}) or {}).get("items") or []:
+        sn = it.get("snippet") or {}
+        out.append({"youtube_id": it["id"], "title": (sn.get("title") or "")[:140], "channel": sn.get("channelTitle") or "",
+                    "comments": int((it.get("statistics") or {}).get("commentCount") or 0)})
+    return out
+
+def discover_named(store, state, today=None):
+    """Talks the owner named are added once, before any search: the lessons the night studies first among their kind."""
+    done, added = set(state.get("named_talks") or []), 0
+    waiting = [(slug, yid) for slug, ids in NAMED_TALKS.items() for yid in ids if yid not in done]
+    if not waiting:
+        return 0
+    facts = {c["youtube_id"]: c for c in named_facts([yid for _, yid in waiting])}
+    for slug, yid in waiting:
+        c = facts.get(yid)
+        if not c or not c["channel"]:
+            continue                # not answered, or no such video: asked again on the next night (one request for all of them)
+        have = store.setdefault("topics", {}).setdefault(slug, {"lessons": []})["lessons"]
+        if not any(l.get("youtube_id") == yid for l in have):
+            have.insert(0, {"youtube_id": yid, "title": c["title"], "channel": c["channel"], "pos": 0, "neg": 0, "ratio": 0.0, "lesson_status": "foundation",
+                            "found_by": NAMED_BY, "found_at": (today or dt.date.today()).isoformat()})
+            added += 1
+        done.add(yid)
+    state["named_talks"] = sorted(done)
+    return added
+
 def discover_foundations(store, state, searches, per_search=4, today=None):
     """A few searches a night, in turn through FOUNDATIONS. A video becomes a lesson only when learners praise it."""
-    flat = [(slug, q) for slug, _, qs in FOUNDATIONS for q in qs if slug != TALKS]
+    flat = [(slug, q) for slug, _, qs in FOUNDATIONS for q in qs if slug not in TALK_TOPICS]
     first = [(slug, q) for slug, q in flat if slug in FIRST_FOUNDATIONS]
-    talks = [(slug, q) for slug, _, qs in FOUNDATIONS for q in qs if slug == TALKS]
+    talks = [(slug, q) for slug, _, qs in FOUNDATIONS for q in qs if slug in TALK_TOPICS]
+    first_talks = [(slug, q) for slug, q in talks if slug in FIRST_TALKS]
     seen, added = set(state.get("videos_seen") or []), 0
     topics = store.setdefault("topics", {})
     for n in range(max(0, searches)):
         # the night's last search looks for a teacher explaining how they teach: the mentor's own words must not wait their turn
         pool, counter = (talks, "talk_search") if (talks and searches >= 2 and n == searches - 1) else (flat, "foundation_search")
-        used = int(state.get("foundation_first") or 0)
+        used, heard = int(state.get("foundation_first") or 0), int(state.get("talk_first") or 0)
         if pool is flat and used < len(first):      # the owner's topics of 21 November, once each, before the turn goes on
             (slug, q), state["foundation_first"] = first[used], used + 1
+        elif pool is talks and heard < len(first_talks):   # the movement directors' talks (30 November), once each, before the turn goes on
+            (slug, q), state["talk_first"] = first_talks[heard], heard + 1
         else:
             i = int(state.get(counter) or 0)
             slug, q = pool[i % len(pool)]
@@ -461,10 +570,13 @@ def discover_foundations(store, state, searches, per_search=4, today=None):
         if not new:
             continue
         have = topics.setdefault(slug, {"lessons": []})["lessons"]
-        facts = [c for c in video_facts(new) if slug != TALKS or is_talk(c.get("title"))]
+        keep = TALK_TOPICS.get(slug)
+        facts = [c for c in video_facts(new, talk=slug == MOVEMENT_TALKS) if keep is None or keep(c.get("title"))]
         for c in facts[:per_search]:
             pos, neg = praise(fetch_comments(c["youtube_id"], n=100))
-            if pos >= 2 and pos > neg and len(have) < 40:
+            # learners' praise makes a video a lesson; an interview with a movement director gets few comments of that kind
+            # and is kept on what its title says (the study then decides whether it is such a talk at all)
+            if ((pos >= 2 and pos > neg) or slug == MOVEMENT_TALKS) and len(have) < 40:
                 have.append({"youtube_id": c["youtube_id"], "title": c["title"], "channel": c["channel"], "pos": pos, "neg": neg, "ratio": round(pos / (neg + 1.0), 2),
                              "lesson_status": "foundation", "found_by": q, "found_at": (today or dt.date.today()).isoformat()})
                 added += 1
@@ -532,17 +644,24 @@ def tonight(teachers, methods, n, per=3, basics_share=3, talk_share=1, today=Non
     lesson on arriving at ease or on teaching someone else (the owner's direction of 21 November), then the basics, then the dances."""
     ids = lambda picked: {l["youtube_id"] for _, l in picked}
     talk = pick_methods(teachers, methods, min(n, talk_share), per, today=today, want=lambda l: l["slug"] == BASICS + TALKS and is_talk(l["title"]))
+    # and one talk of a movement director, when one is waiting (the owner's direction of 30 November 2026)
+    room = min(max(0, n - len(talk)), 1)
+    named = pick_methods(teachers, methods, room, per, today=today, want=lambda l: l["slug"] == BASICS + MOVEMENT_TALKS and l["youtube_id"] in NAMED, skip=ids(talk))
+    talk += named or pick_methods(teachers, methods, room, per, today=today, want=lambda l: l["slug"] == BASICS + MOVEMENT_TALKS and is_movement_talk(l["title"]), skip=ids(talk))
     room = max(0, min(n, basics_share) - len(talk))
+    # a video stored among the movement directors' talks whose title is not such a talk (a trailer, a clip) is nobody's lesson
+    stray = lambda l: l["slug"] == BASICS + MOVEMENT_TALKS and not is_movement_talk(l["title"]) and l["youtube_id"] not in NAMED
     lead = talk + pick_methods(teachers, methods, min(room, 1), per, today=today, want=lambda l: l["slug"] in {BASICS + x for x in FIRST_FOUNDATIONS}, skip=ids(talk))
-    basics = lead + pick_methods(teachers, methods, max(0, min(n, basics_share) - len(lead)), per, today=today, want=lambda l: l["slug"].startswith(BASICS), skip=ids(lead))
-    rest = pick_methods(teachers, methods, n - len(basics), per, today=today, skip=ids(basics))
+    basics = lead + pick_methods(teachers, methods, max(0, min(n, basics_share) - len(lead)), per, today=today, want=lambda l: l["slug"].startswith(BASICS) and not stray(l), skip=ids(lead))
+    rest = pick_methods(teachers, methods, n - len(basics), per, today=today, want=lambda l: not stray(l), skip=ids(basics))
     return basics + rest, len(basics), len(talk)
 
 # The practices added on 21 November 2026 (the owner's direction of that day: a moment of presence, ease and openness,
 # learners who pass it on) are looked for only in lessons read since: the 51 lessons read before that day were never
 # asked about them. They are read once more, a few a night BESIDE the night's new lessons. Raising SCHEMA would have had
 # every lesson read again, teacher by teacher, before any new one: eleven nights without a new teacher.
-WIDENED = "2026-11-21"
+WIDENED = "2026-11-30"   # 21 November: presence, ease, passing it on; 30 November: the reason for a movement, character, watching the masters,
+                         # what prepares a move, building from what the learner already does, the same thing in a new situation
 REFRESH_A_NIGHT = 3
 
 def refresh(teachers, methods, n, skip=(), today=None):
@@ -621,7 +740,7 @@ def study(teacher, lesson, dance_name, llm, comments=()):
         rec["status"] = "not_a_lesson"
     else:
         rec["method"] = normalise_method(jd)
-        rec["kind"] = "teacher_talk" if jd.get("kind") == "teacher_talk" else "lesson"
+        rec["kind"] = jd.get("kind") if jd.get("kind") in ("teacher_talk", "movement_talk") else "lesson"
         rec["status"] = "ok" if (rec["method"]["practices"] or rec["method"]["teacher_system"]) else "failed"
     return rec
 
@@ -859,7 +978,7 @@ def fuse(teachers, methods, notes, family_of=None, today=None):
                     seen.add(m["teacher"])
                     examples.append({"teacher": m["teacher"], "dance": m.get("dance"), "t": p["t"], "what": p["what"], "url": _link(m, p["t"])})
         share = lambda group: (round(sum(1 for m in group if any(p["tag"] == tag for p in _practices(m))) / len(group), 2) if group else None)
-        shown, said = [m for m in using if m.get("kind") != "teacher_talk"], [m for m in using if m.get("kind") == "teacher_talk"]
+        shown, said = [m for m in using if m.get("kind") not in TALK_KINDS], [m for m in using if m.get("kind") in TALK_KINDS]
         practices.append({"tag": tag, "meaning": meaning, "do": PRACTICE[tag][1], "lessons": len(shown), "talks": len(said), "teachers": len(who),
                           "show_it": len({m["teacher_key"] for m in shown}), "say_it": len({m["teacher_key"] for m in said}), "families": len({fam(m) for m in using}),
                           "share_of_lessons": share(oks),
@@ -955,7 +1074,8 @@ def fuse(teachers, methods, notes, family_of=None, today=None):
                        "basics_lessons_studied": sum(1 for m in oks if str(m.get("slug") or "").startswith(BASICS)),
                        "families_covered": len({fam(m) for m in oks}), "adaptations_seen": len(adapt),
                        "comments_read": sum(int(m.get("comments_read") or 0) for m in oks),
-                       "talks_studied": sum(1 for m in oks if m.get("kind") == "teacher_talk"), "beliefs_recorded": len(beliefs),
+                       "talks_studied": sum(1 for m in oks if m.get("kind") in TALK_KINDS), "movement_talks_studied": sum(1 for m in oks if m.get("kind") == "movement_talk"),
+                       "beliefs_recorded": len(beliefs),
                        "feelings_answered": sum(f["seen"] for f in felt), "lessons_with_mentor_reading": sum(1 for m in oks if int(m.get("schema") or 1) >= 2),
                        "lessons_with_mentor_look": sum(1 for m in oks if looked(m)), "mentor_moments": sum(len(v) for v in moments.values()),
                        "science_notes": len(topics), "science_topics_total": len(SCIENCE), "paper_notes": len(papers),
@@ -1123,6 +1243,7 @@ def run(budget=8, science=None, only=None, looks=None):
     gone = lambda: why("no_model_available", "day_quota_used_up", "rate_limited")   # a model was refused its quota during the question: the engine's trouble, not the lesson's
     if live and not only:
         try:
+            rep.inc("talks_named_by_the_owner_added", discover_named(store, state))
             rep.inc("basics_lessons_found", discover_foundations(store, state, env("FOUNDATION_SEARCHES", "3")))
             jsave(FOUNDATION_LESSONS, store); jsave(STATE, state)
         except Exception as e:
@@ -1173,7 +1294,7 @@ def run(budget=8, science=None, only=None, looks=None):
     if only:
         targets = [(t, l) for t, l in targets if l["slug"] in only or l["youtube_id"] in only]
     rep.note(f"teachers ranked: {len(teachers)}; lessons to study for method: {len(targets)} (budget {budget}, {n_basics} on the basics, {n_talks} of them a teacher's talk; "
-             f"{len(again)} read once more for the practices of 21 November, {waiting} such lessons waiting); engine {'on' if live else 'off: tables only'}")
+             f"{len(again)} read once more for the practices added since they were read, {waiting} such lessons waiting); engine {'on' if live else 'off: tables only'}")
     misses = 0
     for t, l in targets:
         if time.time() > deadline or misses >= 3:   # three videos in a row without a reading: the models are away, the lessons are not to blame

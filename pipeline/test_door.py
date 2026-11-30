@@ -297,9 +297,9 @@ class Door(unittest.TestCase):
             door.run(self.root, DAY2 + dt.timedelta(days=1))   # nothing was read in between
         self.assertEqual(r["contract"], "da_research_v1")
         c = r["counts"]
-        self.assertEqual((c["topics"], c["read"], c["unanswered"], c["next"], c["owner_topics"], c["owner_read"], c["papers"], c["findings_checked"]), (len(teaching.SCIENCE), 1, 1, 3, 14, 1, 1, 2))
-        # the owner's three strands first, in his order, then the themes of the vocabulary; every topic stands in one place
-        self.assertEqual([(g["key"], g["owner"]) for g in r["groups"][:3]], [("ease", True), ("inspires", True), ("teach", True)])
+        self.assertEqual((c["topics"], c["read"], c["unanswered"], c["next"], c["owner_topics"], c["owner_read"], c["papers"], c["findings_checked"]), (len(teaching.SCIENCE), 1, 1, 3, sum(len(keys) for _, _, keys in teaching.STRANDS), 1, 1, 2))
+        # the owner's strands first, in his order (three of 21 November, one of 30 November), then the themes of the vocabulary; every topic stands in one place
+        self.assertEqual([(g["key"], g["owner"]) for g in r["groups"][:4]], [("ease", True), ("inspires", True), ("teach", True), ("embody", True)])
         keys = [t["key"] for g in r["groups"] for t in g["topics"]]
         self.assertEqual((sorted(keys), {k for g in r["groups"] if g["owner"] for k in [t["key"] for t in g["topics"]]}), (sorted(i[0] for i in teaching.SCIENCE), set(teaching.FIRST_TOPICS)))
         read_one, unanswered = r["groups"][0]["topics"][0], r["groups"][0]["topics"][1]

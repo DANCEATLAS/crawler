@@ -458,7 +458,10 @@ def openverse_images(name, limit=8):
                         # the credit as Openverse words it (title, creator, licence and the licence's address), and the page the
                         # photograph is on: a credit shown as plain text then still says where the work is
                         "attribution": ((str(r.get("attribution") or "").strip()[:400] or " / ".join(x for x in (creator, provider, lic) if x)) + " Source: " + r["foreign_landing_url"]).strip(),
-                        "categories": "; ".join(t for t in tags if t)[:300]})
+                        "categories": "; ".join(t for t in tags if t)[:300],
+                        # for the look at the picture (pipeline/pictures.py): a photograph hosted elsewhere at its own address;
+                        # Openverse's rendering only where the address is not an image host known to serve a modest size
+                        "preview": None if re.match(r"https://(live\.staticflickr\.com|upload\.wikimedia\.org)/", r["url"]) else (r.get("thumbnail") or None)})
         return out[:limit]
     return cached("openverse:" + norm(name), fetch) or []   # an unreachable source raises: the caller must not take that for an empty one
 

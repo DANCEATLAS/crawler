@@ -190,8 +190,9 @@ class VideoServiceTests(unittest.TestCase):
 
 
 class LookedForAgainTests(TemporaryProject):
-    def crawl(self, dances, cache, results, env=None, found=None, line=None, names=None):
-        self.save("dance_list.json", [dict({"publish": True, "wikipedia": "https://en.wikipedia.org/wiki/X"}, slug=s, name=s) for s in dances])
+    def crawl(self, dances, cache, results, env=None, found=None, line=None, names=None, articles=None):
+        """articles: the title of a dance's Wikipedia address when it is not the dance's own name ({"khevsuruli": "Georgian_dance"})."""
+        self.save("dance_list.json", [dict({"publish": True, "wikipedia": "https://en.wikipedia.org/wiki/" + (articles or {}).get(s, s)}, slug=s, name=s) for s in dances])
         self.save("tutorial_cache.json", cache)
         self.save("tutorial_results.json", results)
         if line:
@@ -264,14 +265,14 @@ class LookedForAgainTests(TemporaryProject):
         results = {"all-rejected": found("bad1", "bad2"), "one-left": found("bad3", "good"), "unstudied": found("u1", "u2")}
         tried, cache, results = self.crawl(["all-rejected", "one-left", "unstudied"], cache, results, found={"all-rejected": [{"youtube_id": "new", "lesson_status": "candidate"}]})
         self.assertEqual((tried, self.skipped), (["all-rejected"], {"all-rejected": {"bad1", "bad2"}}))       # the videos already rejected are not offered again
-        self.assertEqual((cache["all-rejected"], [l["youtube_id"] for l in results["all-rejected"]["lessons"]]), ({"n": 1, "at": today, "v": crawler.TUT_RULE, "rej": True}, ["new"]))
+        self.assertEqual((cache["all-rejected"], [l["youtube_id"] for l in results["all-rejected"]["lessons"]]), ({"n": 1, "at": today, "v": crawler.TUT_RULE, "na": 1, "rej": True}, ["new"]))
         tried, cache, results = self.crawl(["all-rejected", "one-left", "unstudied"], cache, results)
         self.assertEqual(tried, [])                                                                    # it has a lesson again
         # when the second look finds nothing, the dance waits the usual interval like any dance without a lesson
         stale = {"empty": {"n": 2, "at": today, "v": crawler.TUT_RULE}}
         self.save("pedagogy/videos/e1.json", {"youtube_id": "e1", "slug": "empty", "status": "not_a_lesson"})
         tried, cache, _ = self.crawl(["empty"], stale, {"empty": found("e1")})
-        self.assertEqual((tried, cache["empty"]), (["empty"], {"n": 0, "at": today, "v": crawler.TUT_RULE, "rej": True}))
+        self.assertEqual((tried, cache["empty"]), (["empty"], {"n": 0, "at": today, "v": crawler.TUT_RULE, "na": 1, "rej": True}))
         self.assertEqual(self.crawl(["empty"], cache, {"empty": found("e1")})[0], [])
 
     def test_a_dance_whose_lessons_did_not_give_what_it_lacks_is_looked_for_once_more(self):
@@ -302,8 +303,8 @@ class LookedForAgainTests(TemporaryProject):
                          ({"a1", "a2"}, {"c1", "c2"}, {"f1", "f2", "f3", "f4"}, {"m1"}))                              # what was watched is not offered again
         self.assertEqual([[l["youtube_id"] for l in results[s]["lessons"]] for s in ("stuck", "mixed", "long-list", "nothing-more", "no-mistake-named")],
                          [["n1", "a2", "a1"], ["n2", "c2"], ["f5", "f1", "f2", "f3", "f4"], ["e1"], ["n3", "m1"]])      # the new ones in front; a rejected one is not kept; nothing found, nothing lost
-        self.assertEqual((cache["stuck"], cache["nothing-more"], cache["mixed"]), ({"n": 3, "at": today, "v": crawler.TUT_RULE, "more": True}, {"n": 0, "at": today, "v": crawler.TUT_RULE, "more": True},
-                                                                                  {"n": 2, "at": today, "v": crawler.TUT_RULE, "rej": True, "more": True}))
+        self.assertEqual((cache["stuck"], cache["nothing-more"], cache["mixed"]), ({"n": 3, "at": today, "v": crawler.TUT_RULE, "na": 1, "more": True}, {"n": 0, "at": today, "v": crawler.TUT_RULE, "na": 1, "more": True},
+                                                                                  {"n": 2, "at": today, "v": crawler.TUT_RULE, "na": 1, "rej": True, "more": True}))
         self.assertEqual(jload("pipeline_state/crawl_report.json")["lessons"]["one_more_lesson"], 6)
         # once: the new lesson is watched first; if it does not give it either, the dance waits the usual interval
         self.assertEqual(self.crawl(list(results), cache, results, line=line)[0], [])
@@ -334,7 +335,7 @@ class LookedForAgainTests(TemporaryProject):
     def test_a_dances_other_names_are_asked_of_wikipedia_once_and_no_answer_is_not_no_lesson(self):
         today = crawler.time.strftime("%Y-%m-%d")
         tried, cache, _ = self.crawl(["a", "b"], {}, {}, names={"el": "Αλφα"})
-        self.assertEqual((tried, self.named, self.wikipedia, jload("native_names.json")), (["a", "b"], {"a": {"el": "Αλφα"}, "b": {"el": "Αλφα"}}, ["https://en.wikipedia.org/wiki/X"] * 2,
+        self.assertEqual((tried, self.named, self.wikipedia, jload("native_names.json")), (["a", "b"], {"a": {"el": "Αλφα"}, "b": {"el": "Αλφα"}}, ["https://en.wikipedia.org/wiki/a", "https://en.wikipedia.org/wiki/b"],
                                                                                          {s: {"at": today, "names": {"el": "Αλφα"}} for s in ("a", "b")}))
         tried, cache, _ = self.crawl(["a", "c"], {}, {}, names={"el": "Γάμμα"})
         self.assertEqual((self.named["a"], len(self.wikipedia)), ({"el": "Αλφα"}, 1))                 # "a" was asked before: its names are kept
@@ -345,6 +346,44 @@ class LookedForAgainTests(TemporaryProject):
         tried, cache, _ = self.crawl(names, {}, {}, names=urllib.error.URLError("Wikipedia did not answer"))
         self.assertEqual((tried, cache, len(self.wikipedia)), ([], {}, 5))                           # nobody was looked for; nothing is written down; the day stops after five
 
+    def test_the_names_of_a_wider_article_are_not_the_dances_names(self):
+        # 30 November 2026, the first crawl under rule 3: 22 of the 150 dances asked had an address that leads to a wider article
+        own = lambda name, article, names=None, aliases=(): crawler.own_article({"name": name, "aliases": list(aliases), "wikipedia": "https://en.wikipedia.org/wiki/" + article}, names or {})
+        self.assertEqual([own("Khevsuruli", "Georgian_dance", {"fr": "Danse traditionnelle géorgienne"}), own("Cacak", "Serbian_dances", {"sr": "Српска народна кола"}),
+                          own("Akdağmadeni halay", "Halay", {"tr": "Halay", "el": "Χαλάι"}, aliases=["Khalái", "Χαλάι"]),     # an other name that itself came from the wider article
+                          own("Samba de Gafieira", "Samba"), own("Sneak-Up Dance", "Homework_(Remixes)"), own("No address", "")],
+                         [False, False, False, False, False, False])
+        self.assertEqual([own("Čačak", "Cacak_(dance)"), own("Paso Doble", "Pasodoble"), own("The Frug", "Frug_(dance)"), own("Javanese dance", "Javanese_dances"),
+                          own("Danza de la Botella", "Paraguayan_bottle_dance", {"es": "Danza de la botella"}), own("Verbunk", "Verbunkos", aliases=["Verbunkos"]),
+                          own("Geommu", "%EA%B2%80%EB%AC%B4", aliases=["검무"])], [True] * 7)             # an address in the dance's own language: its title is one of the dance's other names
+        self.assertFalse(crawler.own_article({"name": "X"}, {"fr": "X"}))                                     # no address at all
+        # the wider article's names are not handed to the search; the dance's own are
+        today = crawler.time.strftime("%Y-%m-%d")
+        tried, cache, _ = self.crawl(["khevsuruli", "a"], {}, {}, names={"fr": "Danse traditionnelle géorgienne"}, articles={"khevsuruli": "Georgian_dance"})
+        self.assertEqual((self.named, cache["khevsuruli"]), ({"khevsuruli": {}, "a": {"fr": "Danse traditionnelle géorgienne"}}, {"n": 0, "at": today, "v": 3, "na": 1}))
+        # a dance looked for before the correction with a wider article's names is looked for once more without them: what
+        # those names brought leaves, a lesson the study watched and accepted stays, and nobody is looked for a third time
+        self.save("native_names.json", {"town-halay": {"at": today, "names": {"tr": "Halay"}}, "kolo": {"at": today, "names": {"sr": "Српска народна кола"}},
+                                        "own": {"at": today, "names": {"tr": "own"}}, "none": {"at": today, "names": {}}})
+        self.save("pedagogy/videos/kolo-good.json", {"slug": "kolo", "youtube_id": "good", "status": "ok"})
+        self.save("native_names.json", dict(jload("native_names.json"), **{"earlier": {"at": today, "names": {"fr": "Bal folk"}}}))
+        before = {"town-halay": {"n": 2, "at": today, "v": 3}, "kolo": {"n": 3, "at": today, "v": 3}, "own": {"n": 1, "at": today, "v": 3}, "none": {"n": 1, "at": today, "v": 3},
+                  "earlier": {"n": 0, "at": today, "v": 3}}
+        results = {"town-halay": {"lessons": [{"youtube_id": "other-halay", "title": "Cida halayi nasil oynanir"}, {"youtube_id": "another", "title": "Agir halay egitim"}]},
+                   "kolo": {"lessons": [{"youtube_id": "family", "title": "Srpska narodna kola - Moravac"}, {"youtube_id": "good", "title": "Moravac"}, {"youtube_id": "named", "title": "Kolo koraci za pocetnike"}]},
+                   "own": {"lessons": [{"youtube_id": "o"}]}, "none": {"lessons": [{"youtube_id": "n"}]},
+                   "earlier": {"lessons": [{"youtube_id": "from-an-earlier-look", "title": "A lesson"}]}}
+        wide = {"town-halay": "Halay", "kolo": "Serbian_dances", "none": "Something_else", "earlier": "Balfolk"}
+        tried, cache, out = self.crawl(["town-halay", "kolo", "own", "none", "earlier"], before, results, articles=wide, found={"kolo": [{"youtube_id": "new"}]})
+        # "good" was watched and accepted by the study; "named" names the dance in its own title; "family" came through the wider name only.
+        # The look that kept nothing brought nothing: what an earlier look had found for that dance stays.
+        self.assertEqual((sorted(tried), "town-halay" in out, [l["youtube_id"] for l in out["kolo"]["lessons"]], out["own"], out["none"], out["earlier"]),
+                         (["earlier", "kolo", "town-halay"], False, ["new", "good", "named"], results["own"], results["none"], results["earlier"]))
+        self.assertEqual((cache["town-halay"], cache["kolo"], cache["own"], jload("pipeline_state/crawl_report.json")["lessons"]["without_a_wider_articles_names"]),
+                         ({"n": 0, "at": today, "v": 3, "na": 1}, {"n": 3, "at": today, "v": 3, "na": 1}, before["own"], 3))
+        again, _, _ = self.crawl(["town-halay", "kolo", "own", "none", "earlier"], cache, out, articles=wide)
+        self.assertEqual(again, [])
+
     def test_the_dances_that_found_nothing_under_rule_two_are_looked_for_again_under_rule_three(self):
         tried, cache, _ = self.crawl(["was-empty", "has"], {"was-empty": {"n": 0, "at": crawler.time.strftime("%Y-%m-%d"), "v": 2}, "has": {"n": 1, "v": 2}}, {"has": {"lessons": [{"youtube_id": "v"}]}})
         self.assertEqual((crawler.TUT_RULE, tried, cache["was-empty"]["v"]), (3, ["was-empty"], 3))
@@ -353,7 +392,7 @@ class LookedForAgainTests(TemporaryProject):
         lesson = [{"youtube_id": "v", "lesson_status": "candidate"}]
         self.crawl(["a", "b", "c"], {"c": {"n": 0, "at": "2026-01-01"}}, {}, found={"a": lesson})
         report = jload("pipeline_state/crawl_report.json")
-        self.assertEqual((report["lessons"], report["stops"], report["mode"]), ({"due": 3, "looked_at": 3, "found": 1, "second_looks": 1, "one_more_lesson": 0}, [], "tutorial"))
+        self.assertEqual((report["lessons"], report["stops"], report["mode"]), ({"due": 3, "looked_at": 3, "found": 1, "second_looks": 1, "one_more_lesson": 0, "without_a_wider_articles_names": 0}, [], "tutorial"))
         self.assertRegex(report["at"], r"^20\d\d-\d\d-\d\dT\d\d:\d\d:\d\dZ$")
         self.crawl(["a", "b", "c"], {}, {}, found={"b": RuntimeError("all keys exhausted (quota)")})
         report = jload("pipeline_state/crawl_report.json")                                 # the crawl of 24 November 2026, as it would have been written

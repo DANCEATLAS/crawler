@@ -292,17 +292,18 @@ class TeachingResearchTests(Project):
         self.assertEqual(pick(before, 2), ["A1", "B1"])
 
     def test_lessons_read_before_the_practices_were_widened_are_read_once_more_a_few_a_night(self):
-        today = dt.date(2026, 11, 24)
+        widened = dt.date.fromisoformat(teaching.WIDENED)
+        today, day = widened + dt.timedelta(days=3), lambda n: (widened + dt.timedelta(days=n)).isoformat()
         ok = lambda day, **more: dict({"status": "ok", "schema": teaching.SCHEMA, "analysed_at": day + "T20:00:00Z", "method": teaching.normalise_method(METHOD)}, **more)
-        methods = {"A1": ok("2026-11-18", youtube_id="A1"), "B1": ok("2026-11-17", youtube_id="B1"), "C1": ok("2026-11-22", youtube_id="C1"),
-                   "A2": ok("2026-11-19", youtube_id="A2", attempted_at="2026-11-23T20:00:00Z"),        # its second reading failed last night
+        methods = {"A1": ok(day(-3), youtube_id="A1"), "B1": ok(day(-4), youtube_id="B1"), "C1": ok(day(1), youtube_id="C1"),
+                   "A2": ok(day(-2), youtube_id="A2", attempted_at=day(2) + "T20:00:00Z"),        # its second reading failed last night
                    "GONE": ok("2026-11-17", youtube_id="GONE"), "X9": {"status": "not_a_lesson", "analysed_at": "2026-11-17T20:00:00Z", "youtube_id": "X9"}}
         teachers = teaching.build_teachers(LESSONS, {}, methods)
         ids = lambda picked: [l["youtube_id"] for _, l in picked]
         self.assertEqual(ids(teaching.refresh(teachers, methods, 3, today=today)), ["B1", "A1"])            # the oldest reading first; not the one read since, not last night's failure
         self.assertEqual(ids(teaching.refresh(teachers, methods, 1, today=today)), ["B1"])
         self.assertEqual(ids(teaching.refresh(teachers, methods, 3, skip={"B1"}, today=today)), ["A1"])     # already among tonight's lessons
-        self.assertEqual(ids(teaching.refresh(teachers, methods, 3, today=dt.date(2026, 12, 8))), ["B1", "A1", "A2"])   # two weeks on, the failed one is tried again
+        self.assertEqual(ids(teaching.refresh(teachers, methods, 3, today=widened + dt.timedelta(days=17))), ["B1", "A1", "A2"])   # two weeks on, the failed one is tried again
         self.assertEqual(teaching.refresh(teachers, methods, 0, today=today), [])
 
     def test_a_teachers_talk_is_studied_first_each_night_when_one_is_waiting(self):
@@ -317,6 +318,14 @@ class TeachingResearchTests(Project):
         again = teaching.tonight(teaching.build_teachers(lessons, out, done), done, 4, today=today)
         # no talk waiting: its place goes back to the basics and the dances
         self.assertEqual((ids(again), again[1], again[2]), (["F1", "A1", "B1", "C1"], 1, 0))
+        # 30 November 2026: a movement director's talk is studied beside the teacher's talk when one is waiting, kept on its title alone
+        directors = dict(lessons, **{teaching.BASICS + teaching.MOVEMENT_TALKS: {"lessons": [
+            {"youtube_id": "M1", "channel": "Stage Talks", "title": "Movement director Polly Bennett on how an actor becomes Elvis", "pos": 0, "neg": 0},
+            {"youtube_id": "M9", "channel": "Studio", "title": "ELVIS | Official Trailer", "pos": 0, "neg": 0}]}})
+        got = teaching.tonight(teaching.build_teachers(directors, out, {}), {}, 4, today=today)
+        self.assertEqual((ids(got), got[1], got[2]), (["T1", "M1", "F1", "A1"], 3, 2))
+        heard = dict(done, M1={"status": "ok", "schema": teaching.SCHEMA, "teacher_key": teaching.channel_key("Stage Talks"), "kind": "movement_talk", "method": teaching.normalise_method(METHOD)})
+        self.assertEqual(ids(teaching.tonight(teaching.build_teachers(directors, out, heard), heard, 4, today=today)), ["F1", "A1", "B1", "C1"])
         # a stored video under the talk topic whose title is not about teaching or learning does not get the talk's place,
         # and a video the study found not to be a lesson no longer counts for its channel
         fans = dict(lessons, **{teaching.BASICS + teaching.TALKS: {"lessons": [{"youtube_id": "S1", "channel": "Star Fans", "title": "STAR IS A DANCE TEACHER 2022", "pos": 90, "neg": 0}]}})
@@ -434,6 +443,15 @@ class TeachingResearchTests(Project):
         self.assertEqual(set(t for _, tags in teaching.THEMES for t in tags), set(teaching.PRACTICES))
         # two teachers show the practice in a lesson, one says it in a talk
         self.assertEqual((first["show_it"], first["say_it"], first["lessons"], first["talks"], s["counts"]["talks_studied"]), (2, 1, 2, 1, 1))
+        # 30 November 2026: a movement director's talk is said, not shown, like a teacher's talk, and counted by its own name too
+        talk = next(k for k, m in methods.items() if m.get("kind") == "teacher_talk")
+        as_director = dict(methods, **{talk: dict(methods[talk], kind="movement_talk")})
+        s2 = teaching.fuse(teaching.build_teachers(LESSONS, {}, as_director), as_director, notes, family_of={"salsa": "latin"}, today=dt.date(2026, 11, 17))
+        self.assertEqual((s2["practices"][0]["say_it"], s2["practices"][0]["talks"], s2["counts"]["talks_studied"], s2["counts"]["movement_talks_studied"], s["counts"]["movement_talks_studied"]), (1, 1, 1, 1, 0))
+        ana = teaching.build_teachers(LESSONS)[0]
+        self.assertEqual([teaching.study(ana, ana["lessons"][0], "Salsa", Model(method=dict(METHOD, kind=k)))["kind"] for k in ("movement_talk", "teacher_talk", "lesson", "something else")],
+                         ["movement_talk", "teacher_talk", "lesson", "lesson"])
+        self.assertTrue("movement director or movement coach" in teaching.METHOD_SYSTEM and "lesson|teacher_talk|movement_talk" in teaching.METHOD_SYSTEM and "movement coach" in teaching.MENTOR_SYSTEM)
         # the mentor: voice, beliefs (said once, kept once), feelings met, what the lessons meant; and what to remember about a learner
         mentor = s["mentor"]
         self.assertEqual((dict(mentor["voice"]), len(mentor["beliefs"]), mentor["feelings"][0]["feeling"], mentor["feelings"][0]["seen"]), ({"warm": 3, "playful": 3}, 1, "awkward", 3))
@@ -504,15 +522,80 @@ class TeachingResearchTests(Project):
         with patch.object(teaching, "ytdlp_search", side_effect=lambda q, n=15: asked.append(q) or []):
             teaching.discover_foundations({}, state2, 3)
         talk_phrases = [q for slug, _, qs in teaching.FOUNDATIONS if slug == teaching.TALKS for q in qs]
-        self.assertEqual((asked[2], asked[0] in talk_phrases, state2["foundation_search"], state2["talk_search"]), (talk_phrases[0], False, 2, 1))
+        movement = [q for slug, _, qs in teaching.FOUNDATIONS if slug == teaching.MOVEMENT_TALKS for q in qs]
+        # 30 November 2026: the talks of movement directors are searched once each before the talk searches take their turns
+        self.assertEqual((asked[2], asked[0] in talk_phrases + movement, state2["foundation_search"], state2["talk_first"], "talk_search" in state2), (movement[0], False, 2, 1, False))
+        asked.clear(); state2["talk_first"] = len(movement)
+        with patch.object(teaching, "ytdlp_search", side_effect=lambda q, n=15: asked.append(q) or []):
+            teaching.discover_foundations({}, state2, 3)
+        self.assertEqual((asked[2], state2["talk_search"]), (talk_phrases[0], 1))
         # a talk is kept only when its title speaks of teaching or learning: the search also returns ordinary step lessons
         store3 = {}
         found = [{"youtube_id": "T1", "title": "5 steps every beginner should know", "channel": "Steps", "comments": 80},
                  {"youtube_id": "T2", "title": "How I teach adults who think they cannot dance", "channel": "Quiet Teacher", "comments": 70}]
         with patch.object(teaching, "ytdlp_search", side_effect=lambda q, n=15: ["T1", "T2"] if q in talk_phrases else []), patch.object(teaching, "video_facts", return_value=found), \
                 patch.object(teaching, "fetch_comments", return_value=said["F1"]):
-            teaching.discover_foundations(store3, {}, 2)
+            teaching.discover_foundations(store3, {"talk_first": 99}, 2)
         self.assertEqual([l["youtube_id"] for l in store3["topics"][teaching.TALKS]["lessons"]], ["T2"])
+        # a movement director's talk is kept on what its title says, praised or not; a trailer and a step lesson are not such talks
+        store4 = {}
+        found = [{"youtube_id": "M1", "title": "ELVIS | Official Trailer", "channel": "Studio", "comments": 900},
+                 {"youtube_id": "M2", "title": "Movement director Polly Bennett on how an actor becomes Elvis", "channel": "Stage Talks", "comments": 4},
+                 {"youtube_id": "M3", "title": "Laban efforts tutorial part 1", "channel": "Drills", "comments": 30},
+                 {"youtube_id": "M4", "title": "What does a movement director do?", "channel": "Theatre School", "comments": 0}]
+        with patch.object(teaching, "ytdlp_search", side_effect=lambda q, n=15: ["M1", "M2", "M3", "M4"] if q in movement else []), patch.object(teaching, "video_facts", return_value=found), \
+                patch.object(teaching, "fetch_comments", return_value=[]):
+            teaching.discover_foundations(store4, {}, 2)
+        self.assertEqual([(l["youtube_id"], l["pos"], l["found_by"]) for l in store4["topics"][teaching.MOVEMENT_TALKS]["lessons"]], [("M2", 0, movement[0]), ("M4", 0, movement[0])])
+        self.assertEqual([teaching.is_movement_talk(t) for t in ("Polly Bennett: channeling Freddie Mercury", "Movement coach breaks down the scene", "Director of Movement in conversation",
+                                                                 "Bohemian Rhapsody full movie", "Movement direction showreel 2025", "A choreographer's vlog")], [True, True, True, False, False, False])
+
+    def test_talks_the_owner_named_are_added_once_and_studied_first(self):
+        # 30 November 2026: the owner's brief named a demonstration, a panel and a long interview; each address was looked up that day
+        named = list(teaching.NAMED_TALKS[teaching.MOVEMENT_TALKS])
+        self.assertEqual((len(named), len(set(named)), teaching.NAMED), (3, 3, frozenset(named)))
+        item = lambda yid, title, ch="Dance Umbrella", secs="PT1H31M", views=900, comments=0: {
+            "id": yid, "snippet": {"title": title, "channelTitle": ch, "categoryId": "24"}, "statistics": {"viewCount": str(views), "commentCount": str(comments)},
+            "contentDetails": {"duration": secs}, "status": {"embeddable": True}}
+        answers = {"items": [item(named[0], "Meet the coach who taught Austin Butler how to dance like Elvis", "TODAY"), item(named[1], "What is the role of a movement director? | Panel discussion")]}
+        store, state, asked = {}, {}, []
+        with patch("pipeline.hero_qc._api", side_effect=lambda what, q: asked.append(q["id"]) or answers):
+            self.assertEqual(teaching.discover_named(store, state, today=dt.date(2026, 11, 30)), 2)
+            # the address that did not come back is asked again, alone; what was added is not added twice
+            self.assertEqual((teaching.discover_named(store, state), state["named_talks"], asked), (0, sorted(named[:2]), [",".join(named), named[2]]))
+            answers["items"].append(item(named[2], "Polly Bennett, SALTBURN choreographer and ELVIS movement coach", "The Betoota Advocate"))
+            self.assertEqual((teaching.discover_named(store, state), teaching.discover_named(store, state), len(asked)), (1, 0, 3))      # all three in: nothing more is asked
+        got = store["topics"][teaching.MOVEMENT_TALKS]["lessons"]
+        self.assertEqual(([l["youtube_id"] for l in got], {l["found_by"] for l in got}, got[-1]["found_at"]), ([named[2], named[1], named[0]], {teaching.NAMED_BY}, "2026-11-30"))
+        # nothing is asked of the video service when it gives nothing (no key, or it is down): the talks wait
+        with patch("pipeline.hero_qc._api", return_value=None):
+            self.assertEqual((teaching.discover_named({}, {}), teaching.named_facts(named)), (0, []))
+        # the night studies a named talk first among the movement directors' talks, whatever its title says; it is nobody's stray
+        today, out = dt.date(2026, 11, 30), {}
+        lessons = dict(LESSONS, **{teaching.BASICS + teaching.MOVEMENT_TALKS: {"lessons": [
+            {"youtube_id": "M1", "channel": "Stage Talks", "title": "Movement director Polly Bennett on how an actor becomes Elvis", "pos": 0, "neg": 0},
+            {"youtube_id": named[0], "channel": "TODAY", "title": "Meet the coach who taught Austin Butler how to dance like Elvis", "pos": 0, "neg": 0}]}})
+        ids = lambda r: [l["youtube_id"] for _, l in r[0]]
+        first = teaching.tonight(teaching.build_teachers(lessons, out, {}), {}, 4, today=today)
+        self.assertEqual((ids(first)[0], first[2]), (named[0], 1))
+        heard = {named[0]: {"status": "ok", "schema": teaching.SCHEMA, "teacher_key": teaching.channel_key("TODAY"), "kind": "movement_talk", "analysed_at": "2026-11-30T20:00:00Z",
+                            "method": teaching.normalise_method(METHOD)}}
+        self.assertEqual(ids(teaching.tonight(teaching.build_teachers(lessons, out, heard), heard, 4, today=today))[0], "M1")
+        # a movement director's talk found by a search may be long, little watched and without comments; a lesson may not
+        found = {"items": [item("L1", "Movement direction masterclass", secs="PT2H10M", views=450), item("L2", "Movement direction masterclass", secs="PT4H", views=450),
+                           item("L3", "Movement direction masterclass", secs="PT20M", views=120), item("L4", "Movement direction masterclass", secs="PT20M", views=5000, comments=12)]}
+        with patch("pipeline.hero_qc._api", return_value=found):
+            self.assertEqual(([c["youtube_id"] for c in teaching.video_facts(["L1", "L2", "L3", "L4"], talk=True)], [c["youtube_id"] for c in teaching.video_facts(["L1", "L2", "L3", "L4"])]),
+                             (["L4", "L1"], ["L4"]))
+        seen = []
+        with patch.object(teaching, "ytdlp_search", side_effect=lambda q, n=15: [q]), patch.object(teaching, "fetch_comments", return_value=[]), \
+                patch.object(teaching, "video_facts", side_effect=lambda ids, talk=False: seen.append(talk) or []):
+            teaching.discover_foundations({}, {}, 2)                                    # one ordinary search, then the first movement directors' search
+            teaching.discover_foundations({}, {"talk_first": 99, "videos_seen": []}, 2)   # one ordinary search, then a teacher's-talk search
+        self.assertEqual(seen, [False, True, False, False])
+        # three more things looked for in every lesson from that day, each in one theme
+        self.assertTrue(all(tag in teaching.PRACTICES and sum(tag in tags for _, tags in teaching.THEMES) == 1
+                            for tag in ("what_prepares_the_move", "from_what_you_already_do", "same_thing_new_situation")))
 
     def test_the_owners_direction_is_read_before_everything_that_was_waiting(self):
         today = dt.date(2026, 11, 21)
@@ -524,6 +607,20 @@ class TeachingResearchTests(Project):
         self.assertEqual([i[0] for i in teaching.pick_science({}, 3, today)], list(teaching.FIRST_TOPICS[:3]))
         read = {k: {"status": "ok", "written_at": "2026-11-21T20:00:00Z"} for k in teaching.FIRST_TOPICS}
         self.assertEqual([i[0] for i in teaching.pick_science(read, 2, today)], [k for k in keys if k not in read][:2])
+        # 30 November 2026: the owner's new topics (movement directors) come before everything that was still waiting, in the order given
+        before = {k: {"status": "ok", "written_at": "2026-11-21T20:00:00Z"} for k in teaching.FIRST_TOPICS if k not in teaching.MOVEMENT_TOPICS}
+        self.assertEqual([i[0] for i in teaching.pick_science(before, 3, dt.date(2026, 11, 30))], list(teaching.MOVEMENT_TOPICS[:3]))
+        self.assertEqual(([k for _, _, ks in teaching.STRANDS for k in ks if k in teaching.MOVEMENT_TOPICS], teaching.STRANDS[-1][0]), (list(teaching.MOVEMENT_TOPICS), "embody"))
+        # his searches of that day follow those of 21 November: the count of first searches done is kept, so none is asked twice
+        asked30, state30 = [], {"paper_first": 10, "paper_search": 4}
+        with patch.object(teaching, "europe_pmc", side_effect=lambda q, n=20: asked30.append(q) or []):
+            teaching.discover_papers(state30, {}, 2)
+        self.assertEqual((asked30, state30["paper_first"], state30["paper_search"]), ([teaching.FIRST_QUERIES[10]], 11, 4))
+        self.assertEqual((len(teaching.FIRST_QUERIES), "ABSTRACT:Laban AND ABSTRACT:movement" in teaching.FIRST_QUERIES[10:]), (18, True))
+        # the three practices looked for from that day stand in the vocabulary, each in one theme
+        new = ("reason_for_the_movement", "character_and_attitude", "watch_the_masters")
+        self.assertTrue(all(sum(tag in tags for _, tags in teaching.THEMES) == 1 and tag in teaching.PRACTICES for tag in new))
+        self.assertEqual(sorted(tag for _, tags in teaching.THEMES for tag in tags), sorted(teaching.PRACTICE))
         old = {k: {"status": "ok", "written_at": "2025-01-01T00:00:00Z"} for k in keys}
         old.pop(teaching.FIRST_TOPICS[5]); old.pop(keys[0])
         self.assertEqual([i[0] for i in teaching.pick_science(old, 3, today)], [teaching.FIRST_TOPICS[5], keys[0], keys[1]])
@@ -553,9 +650,9 @@ class TeachingResearchTests(Project):
         self.assertEqual((state["paper_first"], state["paper_search"]), (len(teaching.FIRST_QUERIES), 10))
         # the basics searches: the owner's two topics first, then the turn goes on where it stood; the talk search keeps its place
         first = [q for slug, _, qs in teaching.FOUNDATIONS if slug in teaching.FIRST_FOUNDATIONS for q in qs]
-        flat = [q for slug, _, qs in teaching.FOUNDATIONS if slug != teaching.TALKS for q in qs]
-        talks = [q for slug, _, qs in teaching.FOUNDATIONS if slug == teaching.TALKS for q in qs]
-        asked2, state2 = [], {"foundation_search": 18, "talk_search": 6}
+        flat = [q for slug, _, qs in teaching.FOUNDATIONS if slug not in teaching.TALK_TOPICS for q in qs]
+        talks = [q for slug, _, qs in teaching.FOUNDATIONS if slug in teaching.TALK_TOPICS for q in qs]
+        asked2, state2 = [], {"foundation_search": 18, "talk_search": 6, "talk_first": 99}
         with patch.object(teaching, "ytdlp_search", side_effect=lambda q, n=15: asked2.append(q) or []):
             for _ in range(len(first) // 2 + 1):
                 teaching.discover_foundations({}, state2, 3)
@@ -608,7 +705,7 @@ class TeachingResearchTests(Project):
         # three topics and two papers; the second paper's quotes are not in its own abstract, so its note is not used
         self.assertEqual((rec["counters"].get("science_ok"), rec["counters"].get("paper_ok"), rec["counters"].get("paper_thin"), model.asked), (3, 1, 1, ["science"] * 5))
         counts = jload("pedagogy/bdf_system.json")["counts"]
-        self.assertEqual((counts["science_notes"], counts["paper_notes"], counts["practices_total"]), (3, 1, 37))
+        self.assertEqual((counts["science_notes"], counts["paper_notes"], counts["practices_total"]), (3, 1, len(teaching.PRACTICE)))
         with open("BDF_TEACHING_SYSTEM.md", encoding="utf-8") as f:
             self.assertIn("## Papers found by the open search (1;", f.read())
 
