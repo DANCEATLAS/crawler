@@ -1,5 +1,5 @@
 # crawler.py — quality v2 (HD + engagement-health gates across heroes/tutorials/viral; zero extra quota)
-import os, re, sys, json, time, urllib.parse, urllib.request, urllib.error
+import os, re, sys, glob, json, time, urllib.parse, urllib.request, urllib.error
 MODE=os.environ.get("MODE","all").lower()
 YT_KEYS=[k.strip() for k in os.environ.get("YT_API_KEYS","").split(",") if k.strip()]
 OPENAI_KEY=os.environ.get("OPENAI_API_KEY","").strip()
@@ -167,9 +167,15 @@ def pick_hero(dance,keys):
     name=dance.get("name") or dance.get("slug")
     names=[norm(name)]+[norm(a) for a in dance.get("aliases",[])]; names=[x for x in names if x and len(x)>=3]
     blocked=set((HERO_BLOCKLIST.get(dance.get("slug")) or {}).keys())  # videos rejected by hero QC (pipeline/hero_qc.py)
-    cands=[c for c in evaluate(search_ids(name+" dance performance",keys),names,keys) if c["id"] not in blocked]
-    if not cands and dance.get("country"):
-        cands=[c for c in evaluate(search_ids(name+" "+dance.get("country","")+" dance",keys),names,keys) if c["id"] not in blocked]
+    # a video taken down because it showed another thing of the same name (a pop song, a drill): the name alone finds the
+    # namesake again, so the search that names the country goes first
+    namesake=any("another_dance" in str((v or {}).get("reason") or "") for v in (HERO_BLOCKLIST.get(dance.get("slug")) or {}).values() if isinstance(v,dict))
+    qs=[name+" dance performance"]
+    if dance.get("country"): qs=([name+" "+dance["country"]+" dance"]+qs) if namesake else (qs+[name+" "+dance["country"]+" dance"])
+    cands=[]
+    for q in qs:
+        cands=[c for c in evaluate(search_ids(q,keys),names,keys) if c["id"] not in blocked]
+        if cands: break
     for c in cands[:3]:
         if verify(name,comments(c["id"],keys,20)):
             status="crowd_wisdom_confident" if c["own"] else "crowd_wisdom_weak"
@@ -178,7 +184,8 @@ def pick_hero(dance,keys):
             return {"status":status,"hero_video_youtube_id":c["id"],"title":c["title"],"channel":c["channel"],"crowd_score":round(c["score"]),"video_stack":video_stack,"challengers":[x["id"] for x in cands if x["id"]!=c["id"]][:2]}
     return {"status":"blank","reason":"failed" if cands else "all_filtered"}
 
-def lesson_eval(dance,keys):
+def lesson_eval(dance,keys,skip=()):
+    """skip: videos the study already watched for this dance and found not to teach it; they are not offered again."""
     name=dance.get("name") or dance.get("slug")
     names=[norm(name)]+[norm(a) for a in dance.get("aliases",[])]; names=[x for x in names if x and len(x)>=3]
     ids=[]
@@ -187,8 +194,9 @@ def lesson_eval(dance,keys):
         ids+=search_ids(q,keys,12)
     for t in local:   # own-language searches cost no API quota: yt-dlp only
         ids+=_ytdlp_search(t.replace("{n}",name),20)
-    ids=list(dict.fromkeys(ids))[:45]
-    if not ids: raise LookupError("no search gave any video")   # three plain searches with nothing at all: the search did not answer (blocked, timed out, the day's cap); that is not "this dance has no lesson"
+    found=bool(ids)
+    ids=[i for i in dict.fromkeys(ids) if i not in skip][:45]
+    if not found: raise LookupError("no search gave any video")   # three plain searches with nothing at all: the search did not answer (blocked, timed out, the day's cap); that is not "this dance has no lesson"
     cands=[]
     for it in videos(ids,keys):
         sn=it.get("snippet",{}); st=it.get("statistics",{}); cd=it.get("contentDetails",{})
@@ -323,6 +331,16 @@ def main():
         TUT_RETRY=int(os.environ.get("TUT_RETRY_DAYS","45")); tday=time.strftime("%Y-%m-%d")
         TUT_WAVE=int(os.environ.get("TUT_WAVE","100")); TUT_MINUTES=int(os.environ.get("TUT_MAX_MINUTES","100")); t_start=time.time(); redo=0; broke=0
         line=(jload(os.path.join("pipeline_state","active_ready.json"),{}) or {}).get("profiles") or {}
+        # What the video study said about each lesson it watched. A dance whose every lesson was rejected (not a lesson, or a
+        # lesson for another thing of the same name) has no lesson, yet until 30 November 2026 it counted as "found" and was
+        # never looked for again (29 dances that day). It is looked for once more now, then at the usual interval.
+        rejected={}
+        for f in glob.glob(os.path.join("pedagogy","videos","*.json")):
+            v=jload(f,{}) or {}
+            if v.get("status")=="not_a_lesson" and v.get("slug") and v.get("youtube_id"): rejected.setdefault(v["slug"],set()).add(v["youtube_id"])
+        def _none_left(slug):
+            ls=[l.get("youtube_id") for l in ((tout.get(slug) or {}).get("lessons") or []) if isinstance(l,dict)]
+            return bool(ls) and all(i in rejected.get(slug,()) for i in ls)
         def _old_rule(slug):
             c=tcache.get(slug); return isinstance(c,dict) and not c.get("n") and c.get("v")!=TUT_RULE
         def _need(slug):
@@ -334,7 +352,10 @@ def main():
             tried and found nothing at least TUT_RETRY days ago (lessons appear on the web all the time)."""
             c=tcache.get(slug)
             if c is None: return True
-            if not isinstance(c,dict) or c.get("n"): return False
+            if not isinstance(c,dict): return False
+            if c.get("n"):
+                if not _none_left(slug): return False
+                if not c.get("rej"): return True   # not yet looked for again since its lessons were rejected
             if c.get("v")!=TUT_RULE: return True
             try: return (time.mktime(time.strptime(tday,"%Y-%m-%d"))-time.mktime(time.strptime(c.get("at") or "2026-01-01","%Y-%m-%d")))/86400.0>=TUT_RETRY
             except Exception: return True
@@ -346,13 +367,14 @@ def main():
             if _old_rule(d.get("slug")):
                 if redo>=TUT_WAVE: continue
                 redo+=1
-            try: lessons=lesson_eval(d,keys); done+=1; broke=0
+            try: lessons=lesson_eval(d,keys,rejected.get(d.get("slug"),())); done+=1; broke=0
             except RuntimeError as e: stopped("tut",str(e)); break
             except Exception as e:   # a search that broke or gave nothing at all is not "no lesson exists": the dance is looked for again tomorrow
                 print("tut err "+d["slug"]+" "+str(e)[:60]); broke+=1
                 if broke>=5: stopped("tut","five searches in a row broke or gave nothing; the rest wait for tomorrow"); break
                 continue
             tcache[d["slug"]]={"n":len(lessons),"at":tday,"v":TUT_RULE}
+            if d["slug"] in rejected: tcache[d["slug"]]["rej"]=True   # looked for again after the study rejected what was found before
             if lessons: tout[d["slug"]]={"lessons":lessons,"status":"in_review"}; wrote+=1; print("TUT ok "+d["slug"]+" lessons="+str(len(lessons)))
             else: print("TUT -- "+d["slug"]+" none")
             jsave("tutorial_cache.json",tcache); jsave("tutorial_results.json",tout)
