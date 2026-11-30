@@ -1,0 +1,69 @@
+# The intelligence picture: what else can be known about a dance, and where it is
+
+**Written 30 November 2026. A plan. Nothing here is built unless its row says "have". Read `LEDGER.md` first; this file is its open item 14.**
+
+## The owner's question (30 November 2026, translated from Hebrew)
+
+"It may be that our thinking, that we have enough information to make a profile active, is not right, and we need more. Which further elements can lift our understanding of a dance style? Perhaps a library built from reels on TikTok, Instagram and YouTube, and many ends joined into one source of knowledge. That is one example; there are surely dozens of techniques for taking chips of information and joining them into the profile. The platform has to give a solution so complete that nobody in the world thinks 'I could do that too, it is easy'. What we defined as an active profile is the surface, the beginning. Perhaps everything sitting on an ordered profile is one element, and there should be another department inside the profile, not all of it shown to people outside: chips of information, particles, ideas, in every language, from every kind of research and connection. We need an intelligence picture of very many profiles, starting with every possible language but going far beyond, down to things that do not exist in video channels at all: where they are, how we reach them, and how to do all of it free."
+
+## The idea: a profile has two floors
+
+- **The page** is what a visitor reads. The starting line (AR-1, `pipeline/readiness.py`) asks fifteen things of it: published, story, living or historical, steps with counts, posture, arms, formation, signature moves, rhythm, sound, a lesson plan, mistakes, a checked hero video, a studied video, a licensed picture.
+- **The dossier** is everything known about the dance, kept whether or not the page shows it: one chip per fact, each with what it says, where it came from, in which language, on what date, under what licence, and how it was checked. The page is written from the best-supported chips. The mentor (BDF) reads the whole dossier: a mentor in conversation needs ten times what a page shows.
+- The chips of today exist but lie apart: `research_results/`, `pedagogy/videos/`, `pedagogy/performances/`, `tutorial_results.json`, `native_names.json`, `picture_finds.json`, `footage_checks.json`, the identity, restriction and tradition readings. Nothing counts them per dance.
+- **The measure changes with it.** Not "does the page have the item" but "how many independent kinds of evidence stand behind this dance", the way the mentor's DNA already counts kinds of evidence behind a practice.
+
+## What the fifteen items do not ask
+
+The dance's names in other languages. Who its masters are and which recordings to watch. What carries over from a dance the learner already knows. The images and cues its teachers use. What its learners struggle with. Its music as data (tempo range, meter, pattern). Its movement as a signature that can be compared with other dances. Its etiquette. Where it is danced now. The body: who can dance it, how it is adapted, what it strains. A dated primary source. Dress and props as fields.
+
+## The families of chips
+
+State: **have** (in the machine), **next** (free, reachable, proposed first), **later**, **closed** (the owner of the data does not allow it).
+
+| # | Family | What it gives | Where it is, free | State |
+|---|---|---|---|---|
+| 1 | Names in every language | search words, and recognition of a lesson's title in any language | the labels and other names of the dance's **own Wikidata item** (one request, hundreds of languages); Wikipedia titles | have in part (`native_names.json`, from the article's links; 122 addresses lead to a wider article). **next:** from the item itself |
+| 2 | The words of lessons | counts as spoken, cues, "a common mistake is", in the teacher's language, for the whole lesson | the captions of the videos already found (yt-dlp, no download of the video; to be tried from the Actions runner) | **next**. The study watches the first ten minutes of a video; the words cover all of it for few tokens |
+| 3 | Short clips | the dance as people do it now; one move a clip; many bodies and places | YouTube Shorts: the same free search, and the study can watch them (the lesson rule asks two minutes at least, so they are left out today) | **next** |
+| 3b | TikTok, Instagram at scale | the same | TikTok's research tools are for non-profit researchers in the US, Europe, Canada and Brazil. Instagram's hashtag search needs a business account, app review and business verification, 30 hashtags a week, for brand and campaign uses | **closed**. No scraping against a platform's terms. A clip a source names can be shown by its public embed |
+| 4 | Other platforms, other languages | Chinese, Japanese, Russian, Korean teaching lives elsewhere | Bilibili, Niconico, VK, Rutube, Naver, Dailymotion, Vimeo, the Internet Archive, Wikimedia Commons | later: titles and captions; the study can watch only YouTube addresses |
+| 5 | Dance descriptions on paper | steps with counts for dances no video teaches | folk dance camp syllabi (Stockton: every dance taught since 1948, all years open), federations' dance descriptions, the Scottish, contra and English country dance databases; old manuals (Library of Congress: over 200, about 1490 to 1920, with 75 clips) | **next**: 421 dances lack counted steps. The machine writes its own note with the source's address; it does not copy the text |
+| 6 | Heritage registers | official descriptions, communities, living status | UNESCO's lists; national inventories (France, Switzerland, Finland, Indonesia, Korea, Peru and others) | later; each has its own licence |
+| 7 | Research beyond medicine | ethnochoreology, dance history, theses | OpenAlex, CORE, DOAJ, open thesis catalogues | have Europe PMC only; **next** |
+| 8 | Music as data | meter, tempo range, rhythm pattern, instruments | Wikidata, MusicBrainz, The Session (tune types), federations' tempo tables | later |
+| 9 | A movement signature | the same 25 questions for every dance (what leads, level, energy, hold, footwork kind, set or improvised), so dances can be compared | the performance study that already runs, two readers | **next**; after Lomax's choreometrics |
+| 10 | Masters and landmark recordings | whom to watch and what to notice | Wikidata (dancers by genre), federations' and festivals' own channels and lists of champions | **next**: the practice `watch_the_masters` needs it |
+| 11 | Bridges between dances | "you dance X: this part of Y will feel familiar" | shared rhythm, steps and family; Wikidata relations; the signatures of row 9 | later |
+| 12 | The image bank | the images and cues teachers use for each move, with teacher and timestamp | rows 2 and the lesson study | **next**: the movement directors' craft, dance by dance |
+| 13 | What learners struggle with | per dance, in learners' words | the comments under its lessons (have, pooled for the mentor; per dance: next), row 2 | have in part |
+| 14 | Pictures and objects | dress, instruments, old pictures, with an open licence | museums' open collections (The Met, Smithsonian, Europeana, Library of Congress, New York Public Library) | **next**: 186 dances lack a picture |
+| 15 | Where it lives now | festivals, schools, interest by country | Wikidata events, federations' calendars, OpenStreetMap (`dance:style`), Wikipedia page views by language | later |
+| 16 | The body | strain and injuries by style, intensity, seated and wheelchair forms | open papers, the Compendium of Physical Activities, Para Dance Sport rules | later |
+| 17 | Time | first mentions, the name's rise and fall | old newspapers (Chronicling America, Trove, Europeana, Gallica), Google Books Ngram | later |
+| 18 | Motion data | the movement as numbers, for a mentor that sees | AIST++ (ten street genres, 1,408 sequences; its videos have their own terms of use) and other capture sets | later, with the VR and AR mentor |
+
+Checked on the web on 30 November 2026: rows 3b, 5 (Stockton, Library of Congress) and 18. The other rows are written from general knowledge of the sources: each is checked at its first real request, and its licence is read before a chip is kept.
+
+## Rules for every chip
+
+1. A chip names its source, language, date and licence, and how it was checked. A chip without a source is not kept.
+2. What a search by name brings is read before it counts (names collide: videos, pictures and Wikipedia addresses all showed it on 30 November).
+3. Anything a model judges is judged by two readers, or looked at as well as read.
+4. A source's text is not copied: the machine writes its own note and gives the address.
+5. No scraping against a platform's terms, no paid service, no sign-in.
+6. The dossier is not secret (the repository is open); it is simply more than the page shows.
+
+## The order proposed
+
+1. **Count what we have**: a dossier index per dance and its number of kinds of evidence. No new source; it shows where every dance is thin.
+2. **Names from the dance's own Wikidata item**, then searches in every language it has a name in, for the dances still without a lesson.
+3. **The words of lessons**: try captions from the runner on ten lessons; if they come, read mistakes, counts and cues from every studied lesson.
+4. **Dance descriptions on paper**: match the open syllabi to the dances that lack counted steps.
+5. **Shorts** as a library of single moves.
+
+Then rows 9, 10, 12 and 14.
+
+## A deeper line (a draft for the owner to steer)
+
+AR-1 stays the starting line. A second line could ask of a profile, beyond the fifteen items: its own name in at least three languages; the music as data from two sources; a movement signature two readers agree on; two masters with a recording each; two bridges to other dances; three images from its teachers; what its learners find hard and what helps; one written description of its steps or one primary source. It should be set after step 1 shows what the dances already have.
