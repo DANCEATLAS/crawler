@@ -50,6 +50,8 @@ def attach_media(slug, style, heroes, hero_qc, tutorials, studied=None):
         style["hero_source"] = "crawler:" + str(h.get("status") or "")
     elif e.get("remove_from_db"):
         style["hero_video_youtube_id"] = None
+        if e.get("namesake"):   # the video showed another thing of the same name, and the stack was found by the same name
+            style.pop("video_stack", None)
     if e:
         style["hero_qc"] = {k: e.get(k) for k in ("verdict", "checked_at", "soft_fail")}
     t = tutorials.get(slug) or {}
@@ -211,7 +213,10 @@ def regen_dance_list():
     hq = load_state("hero_qc.json", {})
     rows, reset = [], 0
     for slug, s in sorted(styles.items()):
-        has_hero = bool(s.get("hero_video_youtube_id"))
+        # "has a hero" means a video that did not fail the check. Until 30 November 2026 a failed video still counted, so the
+        # crawl never looked again for the 222 dances whose video had failed with no passing challenger (157 of their pages
+        # still carried the failed video), although the check had taken them out of the crawl's cache for exactly that.
+        has_hero = bool(s.get("hero_video_youtube_id")) and (s.get("hero_qc") or {}).get("verdict") != "fail"
         rows.append({"slug": slug, "name": s.get("name") or slug, "aliases": [a for a in (s.get("aliases") or []) if isinstance(a, str)][:8],
                      "wikipedia": s.get("wikipedia_url") or "", "country": s.get("country") or "", "publish": s.get("publish_gate") != "reject",
                      "has_hero": has_hero, "is_sacred": bool(s.get("_is_sacred") or s.get("is_sacred"))})

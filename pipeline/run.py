@@ -85,7 +85,8 @@ def main(argv=None):
                 from . import hero_qc; results[st] = hero_qc.run(budget=budget("HERO_QC_BUDGET", a.budget), use_vision=not a.no_vision, only=only)
             elif st == "pedagogy":
                 from . import pedagogy; results[st] = pedagogy.run(budget=budget("PEDAGOGY_BUDGET", _env_int("PEDAGOGY_BUDGET", 6)) if daily else min(a.budget, 12), only=only, performances=None if daily else min(a.budget, 12),
-                                                                              steps=None if daily else _env_int("STEPS_BACKLOG", 40))
+                                                                              steps=None if daily else _env_int("STEPS_BACKLOG", 40),
+                                                                              checks=None if daily else _env_int("IDENTITY_BACKLOG", 400))
             elif st == "footage":   # after the lesson study, so on a congested night it takes only the waiting that is left; by hand it reads the whole backlog
                 from . import footage; results[st] = footage.run(budget=_env_int("FOOTAGE_BUDGET", 150) if daily else _env_int("FOOTAGE_BACKLOG", 600), only=only)
             elif st == "pictures":   # beside the footage check: both read what a search by name brought, and both take only the waiting that is left

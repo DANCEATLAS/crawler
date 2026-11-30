@@ -15,7 +15,8 @@ from .common import LLM, log, warn, norm, now_iso, jload, jsave, Report, load_st
 YT_KEYS = [k.strip() for k in os.environ.get("YT_API_KEYS", "").split(",") if k.strip()]
 SONGHARD = re.compile(r"(official\s*(video|audio|music)|\blyric|vevo|-\s*topic|\bremix\b|karaoke|instrumental|full\s*song|\bcover\b|prod\.|\bft\.|feat\.)", re.I)
 MOVIE = re.compile(r"(movieclips|netflix|\bmovie\b|\bfilm\b|trailer|full\s*episode|cartoon)", re.I)
-VISION_PROMPT = """You check a video thumbnail for an encyclopedia of dance. Dance: "{name}" ({country}). Video title: "{title}".
+VISION_PROMPT = """You check a video thumbnail for an encyclopedia of dance. Dance: "{name}" ({country}).{what} Video title: "{title}".
+The video was found by the dance's name, and names collide. Answer looks_like_named_dance "no" when the title or the picture plainly shows something else that shares the name: choreography or a flash mob to a pop song of that name, a fitness class, a school drill, a film, a dance of another country. Answer "unsure" when dancers are shown and you cannot tell.
 Answer JSON: dance_visible (bool: people clearly dancing or in a dance pose, bodies visible), people_count (int), talking_head (bool), text_poster_or_graphic (bool: mostly text, logo, poster, lyric card, album art), music_video_or_concert_crowd (bool), vertical_phone_video (bool: tall phone framing / black side bars), camera_quality ("professional"|"steady_amateur"|"shaky_or_blurry"|"unclear"), traditional_or_authentic_context (bool), unsafe_or_explicit (bool), looks_like_named_dance ("yes"|"no"|"unsure"), quality (1-10), reason (<=20 words)."""
 
 def _api(path, params):
@@ -118,7 +119,9 @@ def check_video(vid, dance, meta, llm, use_vision=True):
     if use_vision and llm.enabled:
         b64, url = thumbnail_b64(vid)
         if b64:
-            vision = llm.json(VISION_PROMPT.format(name=dance.get("name"), country=dance.get("country") or "", title=m["title"][:120]),
+            what = str(dance.get("tagline") or "").strip()
+            vision = llm.json(VISION_PROMPT.format(name=dance.get("name"), country=dance.get("country") or "", title=m["title"][:120],
+                                                   what=(" What it is: " + what[:200].rstrip(".") + ".") if what else ""),
                               "Classify this thumbnail.", strong=False, temperature=0.0, max_tokens=400, image_b64=b64, prefer="gemini")
     if vision:
         checks["dance_visible"] = bool(vision.get("dance_visible"))
@@ -160,10 +163,21 @@ def run(budget=80, recheck_days=120, use_vision=True, only=None):
             if e.get("verdict") != "fail" and not e.get("vision") and e.get("checked_at"):
                 e["checked_at"] = ""
                 rep.inc("vision_pending_requeued")
-    dances = {d.get("slug"): d for d in (jload("dance_list.json", []) or [])}
+    # a check is a check of one video. When the crawl has since found another for the dance, that one has not been looked at:
+    # it goes to the front of the queue (before 30 November 2026 it waited 120 days behind the old video's verdict)
+    for s, e in hq.items():
+        now_hero = (heroes.get(s) or {}).get("hero_video_youtube_id")
+        if e.get("checked_at") and e.get("hero") and now_hero and now_hero != e.get("hero"):
+            e["checked_at"] = ""
+            rep.inc("new_video_requeued")
+    dances = {d.get("slug"): dict(d) for d in (jload("dance_list.json", []) or [])}
     from .catalog import load_app_catalog
     for d in load_app_catalog():
-        dances.setdefault(d["slug"], d)
+        dances.setdefault(d["slug"], dict(d))
+    # what each dance is, in a line, so the frame is judged against the dance and not against its name alone
+    for s, st in ((jload(os.path.join("public", "catalog", "dances.app.json"), {}) or {}).get("styles") or {}).items():
+        if st.get("tagline") and s in dances:
+            dances[s]["tagline"] = st["tagline"]
     # queue: never-checked first, then oldest checks
     slugs = [s for s in heroes if (heroes[s] or {}).get("hero_video_youtube_id")]
     if only:
@@ -240,6 +254,30 @@ def run(budget=80, recheck_days=120, use_vision=True, only=None):
     jsave("hero_blocklist.json", block)
     llm.record(rep)
     return rep.finish()
+
+def fail_identity(slug, vid, why=""):
+    """A studied performance turned out to show another thing that shares the dance's name (pipeline/identity.py).
+    The video is blocked for this dance. When it is the dance's hero it comes off the page, with the rest of its stack
+    (found by the same name and not yet read), and the crawl looks again. Returns True when it was the hero."""
+    block = jload("hero_blocklist.json", {}) or {}
+    block.setdefault(slug, {})[vid] = {"reason": "another_dance" + (": " + str(why)[:120] if why else ""), "at": now_iso()}
+    jsave("hero_blocklist.json", block)
+    heroes = jload("hero_results.json", {}) or {}
+    h = heroes.get(slug) or {}
+    if not vid or h.get("hero_video_youtube_id") != vid:
+        return False
+    cache = jload("crawler_cache.json", {}) or {}
+    hq = load_state("hero_qc.json", {})
+    prev = hq.get(slug) or {}
+    cache.pop(slug, None)
+    heroes[slug] = dict(h, status="qc_failed_pending_recrawl", qc_at=now_iso(), failed_hero=vid, hero_video_youtube_id=None, video_stack=[])
+    hq[slug] = {"checked_at": now_iso(), "hero": vid, "verdict": "fail", "hard_fail": ["another_dance"], "soft_fail": [], "checks": {"another_dance": str(why)[:200]},
+                "vision": prev.get("vision"), "history": (prev.get("history") or [])[-5:], "remove_from_db": True, "namesake": True}
+    save_state("hero_qc.json", hq)
+    jsave("hero_results.json", heroes)
+    jsave("crawler_cache.json", cache)
+    log(f"HERO-QC {slug}: {vid} shows another thing of the same name ({str(why)[:80]}) -> off the page, re-crawl")
+    return True
 
 def _days_ago(n):
     from datetime import datetime, timedelta, timezone
