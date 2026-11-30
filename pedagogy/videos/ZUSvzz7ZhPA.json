@@ -179,5 +179,123 @@
   ],
   "distinctive_method": "The teacher uses the concept of a 'lazy susan' to explain the rotation of the body during the turn."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:08:04Z",
+  "window": {
+   "start_s": 31,
+   "end_s": 511,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:53",
+      "name": "Posture and body wave core movement",
+      "counts": "",
+      "feet": "Feet are flat, knees are soft.",
+      "body": "Pelvis is neutral, chest is lifted, pole ring straight through the body. Slide the rib cage forward, lift it up, engage muscles through the abdominal area as pe"
+     },
+     {
+      "t": "3:35",
+      "name": "Floreo arm movement",
+      "counts": "",
+      "feet": "Feet are flat.",
+      "body": "Pick up wrists from outside wall, bring them to the inside wall, push wrists through, and settle the palms."
+     },
+     {
+      "t": "4:22",
+      "name": "Body wave with floreo",
+      "counts": "",
+      "feet": "Feet are flat.",
+      "body": "Arms up, slide rib cage forward with wrists on the outside wall, lift it up, bring wrists to the inside wall, push through as core settles."
+     },
+     {
+      "t": "5:00",
+      "name": "One-arm floreo variation",
+      "counts": "",
+      "feet": "Feet are flat.",
+      "body": "Both arms up, bring down one arm while continuing floreo with the other arm."
+     },
+     {
+      "t": "6:15",
+      "name": "Turn and level change",
+      "counts": "",
+      "feet": "Feet pivot in a circle.",
+      "body": "Queue the turn with the head in the direction of the turn, moving in a continuous fluid circle (Lazy Susan)."
+     },
+     {
+      "t": "7:45",
+      "name": "Level change in body wave",
+      "counts": "",
+      "feet": "Feet rise on the balls of the feet.",
+      "body": "Raise arms up, get slightly taller on balls of feet, come down bending knees as far as comfortable, back up to standing."
+     }
+    ],
+    "pattern": "The basic body wave movement can be combined with floreos, one-arm variations, turns, and level changes.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:53",
+      "name": "Body Wave",
+      "counts": "",
+      "feet": "flat, knees soft",
+      "body": "pelvis neutral, chest lifted, arms in position 1"
+     },
+     {
+      "t": "1:37",
+      "name": "Body Wave",
+      "counts": "",
+      "feet": "flat, knees soft",
+      "body": "rib cage slides forward, lifts up, then engages core, pelvis resets to neutral"
+     },
+     {
+      "t": "3:35",
+      "name": "Florio",
+      "counts": "",
+      "feet": "flat, knees soft",
+      "body": "wrists on outside wall, pick up, bring to inside wall, push through, resettle palms"
+     },
+     {
+      "t": "5:00",
+      "name": "One-arm Body Wave",
+      "counts": "",
+      "feet": "flat, knees soft",
+      "body": "one arm up, other arm down, elbow not pointing down, arm uplifted"
+     },
+     {
+      "t": "6:11",
+      "name": "Turn",
+      "counts": "",
+      "feet": "pivoting",
+      "body": "head turns in direction of turn"
+     },
+     {
+      "t": "7:44",
+      "name": "Level Change",
+      "counts": "",
+      "feet": "rise to balls of feet, knees bend",
+      "body": "arms up, body wave gets smaller"
+     }
+    ],
+    "pattern": "The steps are combined into a continuous, fluid movement that repeats.",
+    "cannot_tell": "The exact rhythm or counts as the teacher does not count aloud.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "likeness": 0.0,
+  "status": "no_counts"
+ }
 }

@@ -133,5 +133,74 @@
   ],
   "distinctive_method": "Teaching a foundational transition rock by emphasizing repetition as a spring-like loop."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:08:44Z",
+  "window": {
+   "start_s": 10,
+   "end_s": 490,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "1:04",
+      "name": "Pogo Rock",
+      "counts": "1-2-3-4",
+      "feet": "Start lying on back with right knee bent and right foot crossed over left thigh. On count 1 push up using the right foot as a spring, landing on hands and feet. On count 2 land with weight on hands an",
+      "body": "Torso lifts off the floor into a push-up/freeze position using hands and feet, then lowers back down to the floor."
+     }
+    ],
+    "pattern": "The pogo rock is performed as a continuous loop starting from the back, pushing up into a freeze position, and rolling back down.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "1:04",
+      "name": "Pogo Rock",
+      "counts": "1",
+      "feet": "Start on back, one leg bent with foot on floor, other leg extended straight up",
+      "body": "Arms extended to sides on floor"
+     },
+     {
+      "t": "1:06",
+      "name": "Pogo Rock",
+      "counts": "2",
+      "feet": "Push off floor with hands and bent foot, lifting hips",
+      "body": "Torso lifts off floor, hands support weight"
+     },
+     {
+      "t": "1:07",
+      "name": "Pogo Rock",
+      "counts": "3",
+      "feet": "Land on floor with one foot",
+      "body": "Torso returns to floor"
+     },
+     {
+      "t": "1:11",
+      "name": "Pogo Rock",
+      "counts": "4",
+      "feet": "Return to starting position",
+      "body": "Back on floor"
+     }
+    ],
+    "pattern": "The steps form a single cycle that is repeated multiple times in succession.",
+    "cannot_tell": "The exact speed of the movement as it is demonstrated at different tempos.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "likeness": 0.0,
+  "status": "differ"
+ }
 }

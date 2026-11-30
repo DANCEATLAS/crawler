@@ -128,5 +128,88 @@
   ],
   "distinctive_method": "Using bowls placed on knees or held to emphasize posture and stability during the dance."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:05:42Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "0:13",
+      "name": "Bayad biyelgee posture and basic arm movement",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "knees bent in squat position, feet apart",
+      "body": "arms extended forward, hands dropping and swaying following shoulder and head movements"
+     },
+     {
+      "t": "0:45",
+      "name": "Counting and repeating arm movement",
+      "counts": "1-2-3-4-5-6-7",
+      "feet": "same squat position",
+      "body": "repeating shoulder drops and arm sways"
+     }
+    ],
+    "pattern": "a series of squatting variations with shoulders and head movements combined with arm sways",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "0:00",
+      "name": "Basic Biyelgee stance",
+      "counts": "",
+      "feet": "feet apart, knees bent in a deep squat",
+      "body": "arms extended to the sides, hands open, palms facing forward"
+     },
+     {
+      "t": "0:06",
+      "name": "Arm movement",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "feet remain in a deep squat",
+      "body": "arms move in a rhythmic, wave-like motion, alternating between extending forward and pulling back towards the chest"
+     },
+     {
+      "t": "3:41",
+      "name": "Arm movement variation",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "feet remain in a deep squat",
+      "body": "arms move in a diagonal, sweeping motion, one arm reaching up while the other stays near the chest"
+     },
+     {
+      "t": "3:53",
+      "name": "Clapping movement",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "feet remain in a deep squat",
+      "body": "arms extend out and then bring hands together in a clap in front of the chest"
+     },
+     {
+      "t": "7:04",
+      "name": "Full sequence",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "feet remain in a deep squat, occasionally shifting weight",
+      "body": "a combination of the previously taught arm movements, including the wave, diagonal sweep, and clap"
+     }
+    ],
+    "pattern": "The dance is performed in a deep squat position, with the arms moving in a continuous, rhythmic pattern that repeats throughout the sequence.",
+    "cannot_tell": "The exact speed of the dance cannot be determined as it is a demonstration, and the specific cultural context of the hand gestures is not explained.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "likeness": 0.64,
+  "status": "differ"
+ }
 }

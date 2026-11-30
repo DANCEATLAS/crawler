@@ -144,5 +144,116 @@
    }
   ],
   "distinctive_method": "Breaking down a continuous aerial flow into numbered distinct tricks (1-6) with dedicated practice segments for each."
+ },
+ "steps_study": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:04:54Z",
+  "window": {
+   "start_s": 13,
+   "end_s": 493,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:49",
+      "name": "Trick 1",
+      "counts": "",
+      "feet": "Bring knees up, straighten legs, legs together",
+      "body": "Keep the hammock around the waist, lean down and invert"
+     },
+     {
+      "t": "1:40",
+      "name": "Trick 2",
+      "counts": "",
+      "feet": "Bring feet inside silks, legs straight, open legs",
+      "body": "From inversion, bend knees, push hip up"
+     },
+     {
+      "t": "2:36",
+      "name": "Trick 3",
+      "counts": "",
+      "feet": "Swing left leg to draw a circle",
+      "body": "Use left hand to reach clockwise and grab silks to turn body forward into hip lock"
+     },
+     {
+      "t": "4:04",
+      "name": "Trick 4",
+      "counts": "",
+      "feet": "Draw a reverse circle with left leg",
+      "body": "Grab hammock, hook right elbow on silks"
+     },
+     {
+      "t": "4:18",
+      "name": "Trick 5",
+      "counts": "",
+      "feet": "Slide right leg down to a split",
+      "body": "Keep right leg in split position"
+     },
+     {
+      "t": "4:28",
+      "name": "Trick 6",
+      "counts": "",
+      "feet": "Bend right knee to hook on the silk, grab left foot",
+      "body": "From split, bend right knee"
+     }
+    ],
+    "pattern": "Six aerial hammock tricks performed in sequence from inversion and sitting positions.",
+    "cannot_tell": "exact tempo or musical timing",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:49",
+      "name": "Inverted L-shape",
+      "counts": "",
+      "feet": "knees pulled up to chest, then legs straighten and come together",
+      "body": "lean body down while holding the hammock behind the back"
+     },
+     {
+      "t": "1:40",
+      "name": "Sitting position from inversion",
+      "counts": "",
+      "feet": "knees bend to bring feet inside the silks, then legs straighten and open",
+      "body": "reach for the silks and push the hip up"
+     },
+     {
+      "t": "2:36",
+      "name": "Hip lock",
+      "counts": "",
+      "feet": "left leg swings to draw a circle",
+      "body": "left hand reaches clockwise to grab the silks, turning the body"
+     },
+     {
+      "t": "4:04",
+      "name": "Reverse circle and split",
+      "counts": "",
+      "feet": "left leg draws a reverse circle, then right leg slides down into a split",
+      "body": "grab the hammock, hook right elbow on the silks"
+     },
+     {
+      "t": "4:28",
+      "name": "Final trick",
+      "counts": "",
+      "feet": "right knee bends to hook on the silk, left foot is grabbed by the hand",
+      "body": "body is in a split position"
+     }
+    ],
+    "pattern": "The steps are taught as individual tricks that are then combined into a single flow.",
+    "cannot_tell": "The speed of the movements is not specified, and the teacher does not use counts.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "likeness": 0.0,
+  "status": "no_counts"
  }
 }

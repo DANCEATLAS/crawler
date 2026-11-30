@@ -79,9 +79,28 @@
   ],
   "steps_taught": [
    {
-    "name": "Pachanga Basic Step",
-    "counts": "and-1, and-3, and-5, and-7",
-    "description": "Basic pachanga footwork with forward and back torso action and weight shifts."
+    "name": "basic step",
+    "counts": "and-1-and-3-and-5-and-7",
+    "description": "weight shifts from right to left and back, knees bent, feet stay close together; lean slightly forward, keep upper body still, arms relaxed",
+    "t": "0:59"
+   },
+   {
+    "name": "weight shift",
+    "counts": "and-1-and-3-and-5-and-7",
+    "description": "weight shifts from right to left, feet stay close together; hips follow the weight shift",
+    "t": "2:18"
+   },
+   {
+    "name": "footwork",
+    "counts": "and-1-and-3-and-5-and-7",
+    "description": "start with left, open right foot, then left, then right, knees open and close; upper body stays still",
+    "t": "4:37"
+   },
+   {
+    "name": "heel-toe",
+    "counts": "and-1-and-3-and-5-and-7",
+    "description": "stay on right foot, move left heel then toe, then heel then toe; upper body stays still",
+    "t": "5:57"
    }
   ],
   "absorbability": {
@@ -110,6 +129,96 @@
     "t": "6:51",
     "text": "imagine you are like a doll and it's a plastic doll"
    }
+  ],
+  "steps_first_study": [
+   {
+    "name": "Pachanga Basic Step",
+    "counts": "and-1, and-3, and-5, and-7",
+    "description": "Basic pachanga footwork with forward and back torso action and weight shifts."
+   }
   ]
+ },
+ "steps_study": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:04:12Z",
+  "window": {
+   "start_s": 28,
+   "end_s": 508,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-and-3-and-5-and-7-and",
+    "steps": [
+     {
+      "t": "0:48",
+      "name": "basic chord beat basic",
+      "counts": "and-1-and-3-and-5-and-7",
+      "feet": "weight shifting back and forth from right to left",
+      "body": "arms relaxed, chest and hips moving forward and back"
+     },
+     {
+      "t": "2:11",
+      "name": "weight shift / feet together",
+      "counts": "and-1-and-3-and-5-and-7",
+      "feet": "weight shifting from right to left, feet together",
+      "body": "arms relaxed, hips following weight shifts"
+     },
+     {
+      "t": "4:32",
+      "name": "work your feet",
+      "counts": "and-1-and-3-and-5-and-7",
+      "feet": "left foot open and back, right foot open and back",
+      "body": "upper body forward, lower body back"
+     }
+    ],
+    "pattern": "Steps are practiced individually for coordination and weight shift and then combined into the basic pachanga rhythm.",
+    "cannot_tell": "none",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "and-1-and-3-and-5-and-7",
+    "steps": [
+     {
+      "t": "0:59",
+      "name": "basic step",
+      "counts": "and-1-and-3-and-5-and-7",
+      "feet": "weight shifts from right to left and back, knees bent, feet stay close together",
+      "body": "lean slightly forward, keep upper body still, arms relaxed"
+     },
+     {
+      "t": "2:18",
+      "name": "weight shift",
+      "counts": "and-1-and-3-and-5-and-7",
+      "feet": "weight shifts from right to left, feet stay close together",
+      "body": "hips follow the weight shift"
+     },
+     {
+      "t": "4:37",
+      "name": "footwork",
+      "counts": "and-1-and-3-and-5-and-7",
+      "feet": "start with left, open right foot, then left, then right, knees open and close",
+      "body": "upper body stays still"
+     },
+     {
+      "t": "5:57",
+      "name": "heel-toe",
+      "counts": "and-1-and-3-and-5-and-7",
+      "feet": "stay on right foot, move left heel then toe, then heel then toe",
+      "body": "upper body stays still"
+     }
+    ],
+    "pattern": "The basic step is a continuous, rhythmic weight shift from side to side, with knees bent and feet close together, while maintaining a slight forward lean.",
+    "cannot_tell": "The video is in English, and the speed is clear.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "likeness": 0.86,
+  "status": "ok"
  }
 }

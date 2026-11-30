@@ -110,5 +110,109 @@
   ],
   "distinctive_method": "Separating compas rhythm counting, footwork, and arm placement entirely before merging them together"
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 1,
+  "asked_at": "2026-11-30T03:05:27Z",
+  "window": {
+   "start_s": 21,
+   "end_s": 501,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "12-1-2-3-4-5-6-7-8-9-10-11-12",
+    "steps": [
+     {
+      "t": "2:10",
+      "name": "Basic step variation 1",
+      "counts": "12-1-2-3-4-5-6-7-8-9-10",
+      "feet": "weight on left foot, right foot steps behind, side, crossed, turning",
+      "body": "arms in rounded position framing the body, torso turning"
+     },
+     {
+      "t": "3:29",
+      "name": "Basic step variation 2",
+      "counts": "12-1-2-3-4-5-6-7-8-9-10",
+      "feet": "weight on left foot, right foot steps behind, side, crossed, turning",
+      "body": "arms raised above head in flamenco position"
+     },
+     {
+      "t": "5:10",
+      "name": "Basic step variation 3",
+      "counts": "12-1-2-3-4-5-6-7-8-9-10",
+      "feet": "weight on left foot, right foot steps behind, side, crossed, turning",
+      "body": "one hand on hip, other arm extended or framing skirt"
+     },
+     {
+      "t": "7:25",
+      "name": "Basic step variation 4",
+      "counts": "12-1-2-3-4-5-6-7-8-9-10",
+      "feet": "weight on left foot, right foot steps behind, side, crossed, turning",
+      "body": "arms alternating raised above head and lowered"
+     }
+    ],
+    "pattern": "a 12-count flamenco rhythm pattern combining footwork and arm movements, repeated with variations",
+    "cannot_tell": "none",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "12-1-2-3-4-5-6-7-8-9-10-11-12",
+    "steps": [
+     {
+      "t": "0:44",
+      "name": "clapping",
+      "counts": "12-1-2-3-4-5-6-7-8-9-10-11-12",
+      "feet": "standing still",
+      "body": "clapping hands in front of chest"
+     },
+     {
+      "t": "2:11",
+      "name": "footwork",
+      "counts": "12-1-2-3-4-5-6-7-8-9-10-11-12",
+      "feet": "alternating heel taps",
+      "body": "hands on hips"
+     },
+     {
+      "t": "3:01",
+      "name": "arm movements",
+      "counts": "12-1-2-3-4-5-6-7-8-9-10-11-12",
+      "feet": "standing still",
+      "body": "arms moving in a circular motion"
+     },
+     {
+      "t": "3:28",
+      "name": "combination",
+      "counts": "12-1-2-3-4-5-6-7-8-9-10-11-12",
+      "feet": "alternating heel taps",
+      "body": "arms moving in a circular motion"
+     },
+     {
+      "t": "5:11",
+      "name": "skirt work",
+      "counts": "12-1-2-3-4-5-6-7-8-9-10-11-12",
+      "feet": "alternating heel taps",
+      "body": "one hand on hip, one hand holding skirt"
+     },
+     {
+      "t": "7:19",
+      "name": "two-arm movement",
+      "counts": "12-1-2-3-4-5-6-7-8-9-10-11-12",
+      "feet": "alternating heel taps",
+      "body": "both arms moving in a circular motion"
+     }
+    ],
+    "pattern": "The steps are combined into a sequence that repeats with variations in arm and skirt movements.",
+    "cannot_tell": "The exact rhythm of the music is not audible, and the feet are sometimes partially obscured by the skirt.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "likeness": 0.54,
+  "status": "differ"
+ }
 }

@@ -1,6 +1,6 @@
 # THE ULTIMATE TEACHER — how the best online dance teachers teach
 
-*Built by the machine from 467 tutorial lessons across 335 dances and 8 dance families (studied: 545 videos; 76 were not lessons; 2 could not be read). Updated 2026-11-29. It grows every day. The chapter scripts in `episodes/` follow it. See `MOVIE_PHASE.md`.*
+*Built by the machine from 467 tutorial lessons across 335 dances and 8 dance families (studied: 545 videos; 76 were not lessons; 2 could not be read). Updated 2026-11-30. It grows every day. The chapter scripts in `episodes/` follow it. See `MOVIE_PHASE.md`.*
 
 ## The lesson skeleton the best teachers share
 
@@ -350,7 +350,7 @@ Most common: **5-6-7-8** — also: 1-2-3-4-5-6-7-8 (59); 1-2-3-4 (29); 1-2-3 (17
 - **ngoma-tanzania** — 1 lesson; counting 1-2 / 1-2-3 / gi-ta-ta gi-ta; steps as taught: Jeketera Basic (1-2 (forward) 1-2-3 (back)); Jeketera with Hop (1-2 gi-ta-ta gi-ta); Mujibha Closing (1-2 mujibha)
 - **odissi-india** — 1 lesson; counting —; steps as taught: Pataka; Mayura; Mushti; Shikhara
 - **otea** — 1 lesson; counting 1-2-3-4-5-6-7-8; steps as taught: Tamau (1-8); Ami (1-8); Varu (1-8); Fa'arapu (1-8); mistakes: moving upper body, moving head
-- **pachanga** — 3 lessons; counting 1-and-3-and-5-and-7; steps as taught: Pachanga basic (1-and-3-and-5-and-7); Pachanga Basic Step (and-1, and-3, and-5, and-7); Pachanga bounce and basic footwork (8-1-2-3-5-6-7); mistakes: bending both ankles, turning on the toes instead of the heels, putting the leg too far behind
+- **pachanga** — 3 lessons; counting 1-and-3-and-5-and-7; steps as taught: Pachanga basic (1-and-3-and-5-and-7); basic step (and-1-and-3-and-5-and-7); weight shift (and-1-and-3-and-5-and-7); footwork (and-1-and-3-and-5-and-7); mistakes: bending both ankles, turning on the toes instead of the heels, putting the leg too far behind
 - **pajoge** — 2 lessons; counting 1-2-3-4-5-6-7-8; steps as taught: Pajoge step (1-8); Pajoge basic step (tum-ta-ta-tum-tum); mistakes: incorrect hand positioning
 - **pandanallur-style** — 1 lesson; counting taiyum-tat-tat-taiyum-taha; steps as taught: Tattadavu 1 (taiyum tat tat taiyum taha); Tattadavu 2 (taiyum tat tat taiyum taha); Tattadavu 3 (taiyum tat tat taiyum taha); Tattadavu 4 (taiyum tat tat taiyum taha)
 - **pantsula** — 3 lessons; counting 1-2-3; steps as taught: Right Outer-lock (1-2-3); Left Outer-lock (1-2-3); Dual Outer-locks (1-2-3); Spharaphara (5-6-7-8); mistakes: not hearing the sound of the step harder on the floor
