@@ -35,6 +35,16 @@
       "note": "the reader noted weak sourcing in places (the late-1990s change of the step, the styles)"
     },
     {
+      "id": "RECORD",
+      "kind": "encyclopedia and register, read by the machine",
+      "title": "The research record written in run 80 (research_results/bachata.json): six quote-checked claims from the English and German Wikipedia and UNESCO's register",
+      "url": "repository",
+      "language": "en",
+      "read_on": "2026-11-30",
+      "how_read": "by the research stage; each claim checked against a quotation",
+      "note": "its sentence on what to avoid ('rigid knees', 'over-extending the lower back') has no quotation behind it: the writer's own, grade 0, not used here"
+    },
+    {
       "id": "DOJO",
       "kind": "teacher's lesson, written",
       "title": "The Dance Dojo: How to Dance Bachata, a beginner's guide",
@@ -141,23 +151,23 @@
     },
     {
       "id": "VID1",
-      "kind": "lesson on video, not watched",
+      "kind": "teacher's lesson, on video",
       "title": "25 Beginner Bachata Moves (Roberto & Magdalena Bachata)",
       "url": "https://www.youtube.com/watch?v=oj-S6T4oZeU",
       "language": "en",
       "read_on": "2026-11-30",
-      "how_read": "found by the crawl; the mentor's study read its teaching method, the library's lesson study never watched it",
-      "note": "unread for steps"
+      "how_read": "by the machine's lesson study in run 80 (pedagogy/videos/oj-S6T4oZeU.json); identity read by one model",
+      "note": "names six steps (side-to-side basic, front basic, box step, three turns); the teachers do not count aloud; the study wrote the names, not what the feet do"
     },
     {
       "id": "VID2",
-      "kind": "lesson on video, not watched",
+      "kind": "teacher's lesson, on video",
       "title": "20 Bachata Basic Moves, part 1 (Marius & Elena)",
       "url": "https://www.youtube.com/watch?v=uYogZ8wGrv0",
       "language": "en",
       "read_on": "2026-11-30",
-      "how_read": "found by the crawl; never watched",
-      "note": "unread"
+      "how_read": "by the machine's lesson study in run 80 (pedagogy/videos/uYogZ8wGrv0.json); identity not yet read",
+      "note": "counts '1-2-3-tap-5-6-7-tap'; names the basic, forward and back, in place, a simple turn for each partner, a box step; one mistake and two safety notes about a later figure"
     },
     {
       "id": "VID3",
@@ -192,7 +202,9 @@
         "BPAGES",
         "GODS",
         "W-en",
-        "UNESCO"
+        "UNESCO",
+        "VID2",
+        "RECORD"
       ],
       "kinds_that_agree": [
         "teacher's lesson, written",
@@ -200,7 +212,7 @@
         "register"
       ],
       "grade": 3,
-      "grade_on_the_repository_alone": 0,
+      "grade_on_the_repository_alone": 3,
       "why": "four teaching sites, the article and the register's 'eight-step structure' say the same"
     },
     {
@@ -216,7 +228,10 @@
         "VIDA",
         "GODS",
         "SHEET",
-        "OLD"
+        "OLD",
+        "VID2",
+        "VID1",
+        "RECORD"
       ],
       "particles_that_differ": [
         "SHOPWIKI"
@@ -227,8 +242,8 @@
         "dancers' own notation"
       ],
       "grade": 3,
-      "grade_on_the_repository_alone": 1,
-      "why": "six weight changes and two taps in eight counts: an article, five teaching sites and a step sheet agree"
+      "grade_on_the_repository_alone": 3,
+      "why": "six weight changes and two taps in eight counts: an article, five teaching sites, a step sheet, and now a lesson on video counted '1-2-3-tap-5-6-7-tap' agree; since run 80 the repository alone holds two kinds for it"
     },
     {
       "id": "B3",
@@ -241,7 +256,8 @@
         "DWM",
         "FUEGO",
         "SHEET",
-        "UNESCO"
+        "UNESCO",
+        "RECORD"
       ],
       "kinds_that_agree": [
         "encyclopedia",
@@ -250,7 +266,7 @@
         "register"
       ],
       "grade": 3,
-      "grade_on_the_repository_alone": 0,
+      "grade_on_the_repository_alone": 1,
       "why": "the register speaks only of a sensual movement of the hips; the rest describe the lift on 4",
       "open": "one site has the hip move with every step: a matter of style, not of the basic"
     },
@@ -314,14 +330,15 @@
       "particles_that_agree": [
         "UNESCO",
         "W-en",
-        "OLD"
+        "OLD",
+        "RECORD"
       ],
       "kinds_that_agree": [
         "register",
         "encyclopedia"
       ],
       "grade": 3,
-      "grade_on_the_repository_alone": 1,
+      "grade_on_the_repository_alone": 3,
       "why": "the register and the article agree; the older page repeats them",
       "open": "the article gives the 1960s in one place and the middle of the century in another"
     },
@@ -380,15 +397,36 @@
         "DOJO",
         "DWM",
         "VIDA",
-        "BPAGES"
+        "BPAGES",
+        "RECORD"
       ],
       "kinds_that_agree": [
         "register",
         "teacher's lesson, written"
       ],
       "grade": 3,
-      "grade_on_the_repository_alone": 0,
+      "grade_on_the_repository_alone": 1,
       "why": "the register says it of its home; the teaching sites are themselves the evidence abroad"
+    },
+    {
+      "id": "B12",
+      "part": "the dance",
+      "a_learner_acts_on_it": true,
+      "statement": "After the side basic come the same three steps and a tap forward and back and in place, a box step, and a simple turn for each partner.",
+      "particles_that_agree": [
+        "VID1",
+        "VID2",
+        "GODS",
+        "W-en"
+      ],
+      "kinds_that_agree": [
+        "teacher's lesson",
+        "encyclopedia"
+      ],
+      "grade": 2,
+      "grade_on_the_repository_alone": 2,
+      "why": "two lessons on video and one written lesson teach these first; the article speaks only of the small box of the Dominican way",
+      "open": "what the feet do in each is not written down by the lesson study"
     },
     {
       "id": "T1",
@@ -428,59 +466,63 @@
       "id": "T3",
       "part": "the teaching",
       "a_learner_acts_on_it": true,
-      "statement": "A common mistake: stepping on 4 because one is waiting for the tap.",
+      "statement": "Common mistakes named so far: stepping on 4 because one is waiting for the tap; later, in a hammerlock, signalling with the wrong hand.",
       "particles_that_agree": [
-        "MDI"
+        "MDI",
+        "VID2"
       ],
       "kinds_that_agree": [
         "teacher's lesson, written"
       ],
       "grade": 1,
-      "grade_on_the_repository_alone": 0,
-      "why": "one teaching site; another site's list of two mistakes was not read to its end",
-      "open": "the three lessons on video and their learners' comments would say more"
+      "grade_on_the_repository_alone": 1,
+      "why": "two teachers, two different mistakes: each stands on one source",
+      "open": "the record's own 'what to avoid' is the writer's sentence without a source; no learner's comment was read"
     },
     {
       "id": "T4",
       "part": "the teaching",
       "a_learner_acts_on_it": false,
-      "statement": "Recordings to watch: the register's own ten-minute film from the Dominican Republic; the page's video of two well-known couples.",
+      "statement": "Recordings: two lessons on video have now been studied; the register's own ten-minute film from the Dominican Republic and the page's video of two well-known couples are still unwatched for what they show.",
       "particles_that_agree": [
+        "VID1",
+        "VID2",
         "FILM",
         "HERO"
       ],
       "kinds_that_agree": [
-        "register's own film, not watched",
-        "performance on video, not observed"
+        "teacher's lesson, on video"
       ],
       "grade": 1,
-      "grade_on_the_repository_alone": 0,
+      "grade_on_the_repository_alone": 1,
       "why": "both are named, neither was watched: what to look for in them is not known yet"
     }
   ],
   "verdict": {
-    "statements": 15,
-    "a_learner_acts_on": 9,
+    "statements": 16,
+    "a_learner_acts_on": 10,
     "of_those_at_grade_3": 3,
-    "of_those_at_grade_3_on_the_repository_alone": 0,
+    "of_those_at_grade_3_on_the_repository_alone": 2,
     "below_the_draft_line": [
       "B4",
       "B5",
       "B6",
+      "B12",
       "T1",
       "T2",
       "T3"
     ],
     "confirmed_by_a_person": 0,
-    "in_words": "The step, its count and the hip are settled (grade 3). The hold, the size of the steps, the roles and all of the teaching stand on teachers' sites alone. Five recordings are named and none was watched. The page has no research record, so on the starting line of today this dance, one of the most asked for, does not appear at all."
+    "in_words": "The count, the step and the hip are settled (grade 3). The first figures, the hold, the size of the steps, the roles and all of the teaching stand on teachers alone. Since run 80 the page has a research record and two studied lessons and counts as active-ready on the starting line; by grades it is not yet a package for a learner."
   },
   "what_it_cost": {
     "web_requests": 3,
     "sources_read_by_hand": "one article in full, and excerpts of a register and of seven teaching sites",
     "particles_already_in_the_repository": 1,
     "particles_added": 10,
-    "particles_found_but_unread": 6,
-    "set_aside_as_unreliable": 1
+    "particles_found_but_unread": 4,
+    "set_aside_as_unreliable": 1,
+    "the_machines_run": "about twenty minutes for four dances; 3 research records written, 1 failed in the writing"
   },
   "what_the_machine_lacked": [
     "A research record: the page was never researched (the queue took the least complete pages first).",
@@ -489,5 +531,11 @@
     "It has no way to set a source aside as unreliable and still keep its disagreement on record.",
     "Nothing reads the register's own film, or observes the hero video.",
     "Nobody who dances it has been asked."
-  ]
+  ],
+  "after_the_machines_first_run": {
+    "run": "atlas_daily 80, 30 November 2026 (research, qc, hero_qc, build, pedagogy, pictures, activation, readiness, door for four dances)",
+    "on_the_starting_line": "active-ready: 15 of 15 items, twenty minutes after its first research",
+    "by_grades": "3 of the 10 statements a learner acts on stand at grade 3",
+    "note": "both are true: the line asks whether each item exists and was read, the grade asks how well each statement is confirmed"
+  }
 }
