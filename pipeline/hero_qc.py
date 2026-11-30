@@ -279,6 +279,33 @@ def fail_identity(slug, vid, why=""):
     log(f"HERO-QC {slug}: {vid} shows another thing of the same name ({str(why)[:80]}) -> off the page, re-crawl")
     return True
 
+def restore_identity(slug, vid):
+    """A stricter reading did not confirm that the video shows another thing (pipeline/identity.py): fail_identity is
+    undone. The video is the dance's hero again when the crawl has not found another meanwhile, and the vision check
+    looks at it afresh on its next run. Returns True when the hero was put back."""
+    block = jload("hero_blocklist.json", {}) or {}
+    if str(((block.get(slug) or {}).get(vid) or {}).get("reason") or "").startswith("another_dance"):
+        del block[slug][vid]
+        if not block[slug]:
+            del block[slug]
+        jsave("hero_blocklist.json", block)
+    heroes = jload("hero_results.json", {}) or {}
+    h = heroes.get(slug) or {}
+    if not vid or h.get("failed_hero") != vid or h.get("hero_video_youtube_id"):
+        return False
+    heroes[slug] = dict({k: v for k, v in h.items() if k != "failed_hero"}, hero_video_youtube_id=vid, status="restored", qc_at=now_iso(),
+                        video_stack=[{"youtube_id": vid, "role": "hero", "title": str(h.get("title") or "")[:140], "channel": h.get("channel") or ""}])
+    hq = load_state("hero_qc.json", {})
+    e = hq.get(slug) or {}
+    if e.get("namesake") and e.get("hero") == vid:
+        # as it stood before: it had passed the vision check (kept in the record); an empty date puts it first in the next check
+        hq[slug] = {"checked_at": "", "hero": vid, "verdict": "pass" if e.get("vision") else "weak", "hard_fail": [], "soft_fail": [], "checks": {}, "vision": e.get("vision"),
+                    "history": (e.get("history") or [])[-5:] + [{"put_back": vid, "at": now_iso(), "reason": "a stricter identity reading did not confirm a namesake"}]}
+        save_state("hero_qc.json", hq)
+    jsave("hero_results.json", heroes)
+    log(f"HERO-QC {slug}: {vid} is the hero again (the stricter identity reading did not confirm a namesake)")
+    return True
+
 def _days_ago(n):
     from datetime import datetime, timedelta, timezone
     return (datetime.now(timezone.utc) - timedelta(days=n)).strftime("%Y-%m-%d")

@@ -89,8 +89,13 @@ def evaluate(style, rec, qc, lessons=(), shows=()):
         and (_said(secs.get("costume_and_setting")) or any(_said(s.get("costume_and_props")) for s in S)))
     put("status", p.get("tradition_status") in ("living", "revived", "historical"))
     steps = [str(s) for s in (teach.get("basic_steps") or []) if len(str(s).strip()) >= 12 and not _said_not(str(s))]
+    # From a lesson: two or more steps with the counts the teacher gave. Or one: a lesson of a dance that is one step
+    # teaches no second, and that one counts when two different readers of the video named the same moment, the same
+    # count and the same feet (pipeline/pedagogy.py, the steps question, agreement "one_step"; 30 November 2026).
     put("footwork_counts", (_said(mv.get("footwork")) and has_count_sequence(mv.get("footwork"))) or has_count_sequence(" ".join(steps)),
-        lesson=any(len([s for s in (x.get("steps_taught") or []) if _given(s.get("counts"))]) >= 2 for x in L))
+        lesson=any(len([s for s in (x.get("steps_taught") or []) if _given(s.get("counts"))]) >= 2 for x in L)
+        or any((x.get("steps_study") or {}).get("status") == "ok" and (x.get("steps_study") or {}).get("agree") == "one_step"
+               and any(_given(s.get("counts")) for s in ((x.get("extraction") or {}).get("steps_taught") or [])[:1]) for x in lessons))
     put("posture", _said(mv.get("posture")), performance=any(_said(s.get("posture")) for s in S))
     put("arms", _said(mv.get("arms_and_hands")), performance=any(_said(s.get("arms_and_hands")) for s in S))
     put("formation", _said(mv.get("formation_and_space")) or _said(teach.get("formation")), performance=any(_said(s.get("formation_and_space")) for s in S))

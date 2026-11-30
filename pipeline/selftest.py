@@ -127,7 +127,8 @@ def run():
     from . import test_steps                                          # 30 November 2026: the steps question, asked of two models
     from . import test_identity                                       # 30 November 2026: a video found by a name is read against what the dance is
     from . import test_restriction                                    # 30 November 2026: a keyword mark is read by two models before it holds a dance back
+    from . import test_tradition                                      # 30 November 2026: living, revived or historical, read for the profiles written before the writer was asked
     suite = unittest.TestSuite(unittest.defaultTestLoader.loadTestsFromModule(module) for module in (test_foundation, test_progress_digest, test_activation, test_readiness_research, test_spending, test_engine, test_teaching, test_door,
-                                                                                                      test_footage, test_pictures, test_crawler_lessons, test_steps, test_identity, test_restriction))
+                                                                                                      test_footage, test_pictures, test_crawler_lessons, test_steps, test_identity, test_restriction, test_tradition))
     result = unittest.TextTestRunner(verbosity=1).run(suite)
     return {"counters": {"failures": len(fails) + len(result.failures) + len(result.errors)}}

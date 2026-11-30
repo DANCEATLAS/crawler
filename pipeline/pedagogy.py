@@ -30,7 +30,7 @@ PERF_TEXT = ("setting", "dancers", "formation_and_space", "posture", "footwork",
              "levels_jumps_turns", "costume_and_props", "cannot_infer")
 PERF_SYSTEM = """You are documenting what a dance LOOKS and SOUNDS like in a public performance video, for a dance encyclopedia. Report only what is seen or heard in the supplied part of the video.
 Output a single JSON object:
-{"shows_dance": true|false  (people are visibly dancing the dance described under DANCE, or a close variant of it; false for talk, slideshows, music-only videos, and false for anything else that only shares the name: choreography or a flash mob to a pop song of that name, a fitness class, a school drill, a dance of another people),
+{"shows_dance": true|false  (people are visibly dancing the dance described under DANCE, or a close variant of it; false for talk, slideshows, music-only videos, and false for anything else that only shares the name: choreography or a flash mob to a pop song of that name, a fitness class, a school drill, a dance of another people. A detail of the description that this video does not show - fewer or more dancers, a stage, a prop that is not used - does not make it another dance),
  "setting": "<where and at what kind of occasion, as visible>",
  "dancers": "<how many; men, women, children or mixed as visible; solo, couples or group>",
  "formation_and_space": "<lines, circle, couples, procession; how the group travels>",
@@ -52,7 +52,7 @@ SEGMENT_LABEL = {"intro": "welcome and what you will learn", "context": "where t
 
 EXTRACT_SYSTEM = """You are studying HOW a dance teacher teaches, from a public tutorial video. Report only what is seen or heard in the video.
 Output a single JSON object:
-{"dance_confirmed": true|false  (the video teaches the dance described under DANCE, or a close variant of it; false for performances, vlogs, music videos, and false when it teaches something else that only shares the name: choreography to a song of that name, a fitness or party routine, a move of another dance style),
+{"dance_confirmed": true|false  (the video teaches the dance described under DANCE, or a close variant of it; false for performances, vlogs, music videos, and false when it teaches something else that only shares the name: choreography to a song of that name, a fitness or party routine, a move of another dance style. A class that is simpler than the description, or that teaches one part of the dance, still teaches it),
  "teacher_style": "<two sentences on how this teacher works>", "language": "<spoken language>", "level": "beginner|intermediate|advanced|mixed",
  "lesson_structure": [{"t": "m:ss", "segment": "<one of: """ + ", ".join(SEGMENTS) + """>", "note": "<what happens>"}],
  "counting_scheme": "<how the teacher counts, e.g. 5-6-7-8 / quick-quick-slow / 1-2-3 / and-1-and-2>",
@@ -120,7 +120,7 @@ def keep_or_save(path, rec):
 # line 423 lacked the steps with their counts; 57 of those had a studied lesson, and in 42 of them the first study had heard
 # the teacher count. This second question asks one thing of such a lesson: the steps, each with the teacher's count and the
 # time it is shown. It is asked of two different models, and it counts only when their counts agree.
-STEPS_VERSION = 2      # 2 (30 November 2026, after reading the first ten answers): two readings agree when they saw the same moments
+STEPS_VERSION = 3      # 2, 3 (30 November 2026, after reading the first ten and then fifty answers): what makes two readings agree, see decide()
 STEPS_SECONDS = 480
 PAIR_SECONDS = 20      # two readings name the same moment of the video when their times are this close (seen live: 1 to 16 seconds apart)
 # "what the feet do" that says nothing about the feet (seen live: five "steps" of a knife-spinning lesson, each "not shown")
@@ -206,32 +206,59 @@ def _like(x, y):
     return difflib.SequenceMatcher(None, x, y).ratio()
 
 
-FILLER = {"the", "and", "then", "with", "from", "while", "into", "onto", "are", "is", "both", "each", "one", "other", "slightly", "foot", "feet", "step", "steps", "that", "this",
-          "its", "their", "them", "for", "not", "can", "also", "very", "more", "same", "start", "starts", "starting", "position", "place", "movement", "movements", "move", "moves"}
+FILLER = {"the", "and", "then", "with", "from", "while", "into", "onto", "are", "is", "both", "each", "one", "other", "slightly", "foot", "feet", "step", "stepp", "that", "this",
+          "its", "their", "them", "for", "not", "can", "also", "very", "more", "same", "start", "position", "place", "movement", "move", "basic", "variation", "time"}
 
 
-def _words(text):
+def _stem(w):
+    if len(w) > 5 and w.endswith("ing"):
+        w = w[:-3]
+    elif len(w) > 4 and w.endswith("ed"):
+        w = w[:-2]
+    elif w.endswith(("sses", "shes", "ches", "xes")):
+        w = w[:-2]
+    elif len(w) > 3 and w.endswith("s") and not w.endswith("ss"):
+        w = w[:-1]
+    return w
+
+
+def _words(*texts):
     """The words of a description that say something about the movement, endings cut so 'shifting' and 'shifts' are one word."""
-    out = set()
-    for w in re.findall(r"[a-zà-ÿ]{3,}", str(text or "").lower()):
-        if w not in FILLER:
-            out.add(re.sub(r"(?:ing|ed|es|s)$", "", w) if len(w) > 4 else w)
-    return out
+    return {w for w in (_stem(x) for t in texts for x in re.findall(r"[a-zà-ÿ]{3,}", str(t or "").lower())) if w not in FILLER}
 
 
-def _feet_alike(x, y, need=2):
-    """Two descriptions of what the feet do tell the same thing when they share movement words (seen live: one reading wrote
-    'right foot steps behind, side, crossed' where the other wrote 'alternating heel taps' for the same moment and count)."""
-    return len(_words(x) & _words(y)) >= need
+def counts_alike(x, y):
+    """Two counts of one step are the same count when they are the same, token for token. A long count may differ a
+    little (a twelve-count written out to ten by one reading and to twelve by the other); a short one may not: "1-2" is
+    not "1-2-3"."""
+    a, b = count_tokens(x), count_tokens(y)
+    return bool(a) and (a == b or (min(len(a), len(b)) >= 8 and _like(a, b) >= 0.85))
 
 
-def same_moments(a, b):
-    """The counted steps both readings saw at the same moment of the video, with the same counts and the feet doing the same
-    thing: [(step of a, step of b)] in the order of the video, each step used once, the nearest in time first."""
+def _told(step):
+    """What one reading says a step is: its name and what the feet do."""
+    return _words(step.get("name"), step.get("feet"))
+
+
+def same_step(x, y, strong=False):
+    """Do two readings tell the same step? By what the feet do (two shared movement words), or by the step's name: two
+    shared words of the name ("arms cross and open"), or one with one of the feet. What the arms and body do is not
+    asked: every reading writes "arms" and "hands", and two readings of different steps then seemed to agree (seen live:
+    'right foot steps behind, side, crossed' against 'alternating heel taps', joined only by a skirt and an arm).
+    strong: for a step that stands alone - four shared words about the feet, or the name and two."""
+    names = _words(x.get("name")) & _words(y.get("name"))
+    feet = _words(x.get("feet")) & _words(y.get("feet"))
+    if strong:
+        return len(feet) >= 4 or (bool(names) and len(feet) >= 2)
+    return len(feet) >= 2 or len(names) >= 2 or (bool(names) and bool(feet))
+
+
+def same_moments(a, b, strong=False):
+    """The counted steps both readings saw at the same moment of the video, with the same counts, and told alike
+    (same_step): [(step of a, step of b)] in the order of the video, each step used once, the nearest in time first."""
     ca, cb = counted(a), counted(b)
     near = sorted((abs(_seconds(x["t"]) - _seconds(y["t"])), i, j) for i, x in enumerate(ca) for j, y in enumerate(cb)
-                  if abs(_seconds(x["t"]) - _seconds(y["t"])) <= PAIR_SECONDS and _like(count_tokens(x["counts"]), count_tokens(y["counts"])) >= 0.75
-                  and _feet_alike(x["feet"], y["feet"]))
+                  if abs(_seconds(x["t"]) - _seconds(y["t"])) <= PAIR_SECONDS and counts_alike(x["counts"], y["counts"]) and same_step(x, y, strong))
     used_a, used_b, out = set(), set(), []
     for _, i, j in near:
         if i not in used_a and j not in used_b:
@@ -242,35 +269,44 @@ def same_moments(a, b):
 def decide(first, second):
     """What two readings of one lesson establish. Returns (status, likeness 0..1, the steps to keep, how they agree).
 
-    Both must have heard the teacher count. Then they agree in one of two ways:
-      same_moments - two or more steps that both readings saw at the same moment of the video, with the same counts and
-                     the feet doing the same thing. Only those steps are kept: what one reading saw and the other did not
-                     is left out.
+    Both must have heard the teacher count. Then they agree in one of three ways:
+      same_moments - two or more steps that both readings saw at the same moment of the video, with the same counts, and
+                     told alike (same_step: by the feet, or by the step's name). Only those steps are kept: what one
+                     reading saw and the other did not is left out.
       same_counts  - both found two or more counted steps, the counts in order are nearly the same however each reading cut
                      them into steps, every counted step of the shorter reading stands next to one of the other in the
-                     video, and the two tell the same thing about the feet. The fuller reading's counted steps are kept.
-    Read live on 30 November 2026 (ten lessons): two readings that name the same moments, counts and feet are the lesson
-    (pachanga); the same moments and count with two different stories about the feet are a count and not yet steps
-    (alegrias); a reading that invents "1-2-3-4" for every step finds no partner in the other (kebyar duduk, condong); one
-    move cut into its four counts is not two steps (pogo rock)."""
+                     video, and the two tell the same thing. The fuller reading's counted steps are kept.
+      one_step     - one step that both readings saw at the same moment, with the same count of two or more counts, and
+                     told alike strongly (four shared words about the feet, or the step's name and two). A lesson of
+                     a dance that is one step (a kolo's basic step, to the right and back) teaches no second one.
+    Read live on 30 November 2026 (fifty lessons): two readings that name the same moments, counts and movement are the
+    lesson (pachanga, poco-poco; bankhead bounce, whose feet stay in place, by its named arm movements); the same
+    moments and count with two different stories about the feet are a count and not yet steps (alegrias); a reading that
+    writes "1-2-3-4" under every step finds no partner in the other (kebyar duduk, condong); one move cut into its four
+    counts is not two steps (pogo rock)."""
     ca, cb = counted(first), counted(second)
-    if len(ca) < 2 and len(cb) < 2:
-        return "no_counts", 0.0, [], None
-    if not (first.get("counts_aloud") and second.get("counts_aloud")):
-        return "differ", 0.0, [], None
+    aloud = bool(first.get("counts_aloud") and second.get("counts_aloud"))
+    if not ca or not cb or not aloud:
+        return ("no_counts" if len(ca) < 2 and len(cb) < 2 else "differ"), 0.0, [], None
+    varied = lambda pairs, side: (len({p[side]["feet"].lower() for p in pairs}), sum(len(p[side]["feet"]) for p in pairs))
     same = same_moments(first, second)
     share = round(len(same) / max(1, min(len(ca), len(cb))), 2)
     if len(same) >= 2:
-        varied = lambda side: (len({p[side]["feet"].lower() for p in same}), sum(len(p[side]["feet"]) for p in same))
-        side = 1 if varied(1) > varied(0) else 0          # the reading that tells the steps apart; the first when they are equal
+        side = 1 if varied(same, 1) > varied(same, 0) else 0          # the reading that tells the steps apart; the first when they are equal
         return "ok", share, [p[side] for p in same], "same_moments"
     fa, fb = flat_counts(first), flat_counts(second)
     like = round(_like(fa, fb), 2) if fa and fb else 0.0
     if len(ca) >= 2 and len(cb) >= 2 and like >= 0.75:
         few, many = (ca, cb) if len(ca) <= len(cb) else (cb, ca)
         if all(any(abs(_seconds(x["t"]) - _seconds(y["t"])) <= PAIR_SECONDS for y in many) for x in few) \
-                and _feet_alike(" ".join(x["feet"] for x in few), " ".join(y["feet"] for y in many), need=3):
+                and len(set().union(*map(_told, few)) & set().union(*map(_told, many))) >= 3:
             return "ok", like, many, "same_counts"
+    strong = [p for p in same_moments(first, second, strong=True) if min(len(count_tokens(p[0]["counts"])), len(count_tokens(p[1]["counts"]))) >= 2]
+    if strong:
+        side = 1 if varied(strong[:1], 1) > varied(strong[:1], 0) else 0
+        return "ok", share, [strong[0][side]], "one_step"
+    if len(ca) < 2 and len(cb) < 2:
+        return "no_counts", 0.0, [], None       # one counted step in each reading, and they are not the same step
     return "differ", max(share, like) if len(ca) >= 2 and len(cb) >= 2 else share, [], None
 
 
@@ -282,6 +318,8 @@ def settle(rec, study, keep):
         ex.setdefault("steps_first_study", ex.get("steps_taught") or [])
         ex["steps_taught"] = [{"name": x["name"] or ("counts " + x["counts"] if x["counts"] else "step"), "counts": x["counts"],
                                "description": (x["feet"] + ("; " + x["body"] if x.get("body") else ""))[:200], "t": x["t"]} for x in keep]
+        if study.get("agree") == "one_step":     # the one agreed step leads; what else the first study listed stays behind it
+            ex["steps_taught"] += [x for x in ex["steps_first_study"] if isinstance(x, dict) and norm(x.get("name") or "") != norm(ex["steps_taught"][0]["name"])]
         counting = next((r.get("counting") for r in study.get("readings") or [] if r.get("counting")), "")
         if not _norm_count(ex.get("counting_scheme")) and counting:
             ex["counting_scheme"] = counting
@@ -370,7 +408,7 @@ def pick_step_targets(budget, only=None):
                 age = (now - time.mktime(time.strptime(str(st.get("asked_at"))[:10], "%Y-%m-%d"))) / 86400
             except Exception:
                 age = 999
-            if age < (3 if st.get("status") in ("one_reading", "failed") else RETRY_DAYS):
+            if age < (1 if st.get("status") in ("one_reading", "failed") else RETRY_DAYS):     # no second reader that day: the next day has one
                 continue
         e = r.get("extraction") or {}
         cands.append((len(p.get("missing") or []), 0 if _given(e.get("counting_scheme")) else 1, -(float(r.get("viewer_ratio") or 0)), slug, f, r))

@@ -102,11 +102,36 @@ class ReadingTests(unittest.TestCase):
 
     def test_the_same_moment_and_count_with_another_story_about_the_feet_is_not_yet_a_step(self):
         ten, twelve = "12-1-2-3-4-5-6-7-8-9-10", "12-1-2-3-4-5-6-7-8-9-10-11-12"                    # the flamenco lesson as it really came back
-        a = [step(t, ten, "weight on left foot, right foot steps behind, side, crossed, turning") for t in ("2:10", "3:29", "5:10", "7:25")]
-        b = [step("2:11", twelve, "alternating heel taps"), step("3:28", twelve, "alternating heel taps"), step("5:11", twelve, "alternating heel taps"), step("7:19", twelve, "alternating heel taps")]
-        self.assertEqual(self.weigh(a, b)[0], "differ")
-        self.assertEqual((pedagogy._words("Weight shifting back and forth; the feet stay close"), pedagogy._feet_alike("left foot opens", "open the left foot"), pedagogy._feet_alike("the feet", "both feet step")),
-                         ({"weight", "shift", "back", "forth", "stay", "close"}, True, False))
+        a = [step(t, ten, "weight on left foot, right foot steps behind, side, crossed, turning", name="Basic step variation %d" % i, body="arms rise with the skirt") for i, t in enumerate(("2:10", "3:29", "5:10", "7:25"))]
+        b = [step("2:11", twelve, "alternating heel taps", name="footwork", body="arms rise"), step("3:28", twelve, "alternating heel taps", name="combination", body="arms and skirt"),
+             step("5:11", twelve, "alternating heel taps", name="skirt work", body="the skirt is lifted"), step("7:19", twelve, "alternating heel taps", name="two-arm movement", body="both arms rise")]
+        self.assertEqual(self.weigh(a, b)[0], "differ")                    # arms and skirt in both readings do not make the feet agree
+        self.assertEqual(pedagogy._words("Weight shifting back and forth; the feet stay close", "She crosses and steps"), {"weight", "shift", "back", "forth", "stay", "close", "she", "cross"})
+        alike = pedagogy.counts_alike
+        self.assertEqual((alike("1-2", "1 and 2"), alike("1-2", "1-2-3"), alike("1-2-3", "1-2-3-4"), alike("5-8", "5-6-7-8"), alike(ten, twelve), alike("", ""), alike("slow", "slow")),
+                         (False, False, False, True, True, False, True))
+
+    def test_two_readings_can_agree_on_a_step_by_the_name_the_teacher_gives_it(self):
+        eight = "1-2-3-4-5-6-7-8"                                          # a hip-hop groove whose feet stay in place, as it really came back
+        a = [step("0:34", eight, "Feet apart in place, knees bouncing with the body", name="Shoulder bounce"), step("1:03", eight, "Feet apart in place, continuous bounce", name="Arms cross and open")]
+        b = [step("0:33", eight, "Feet are planted shoulder-width apart, knees slightly bent", name="Shoulder bounce"), step("1:03", eight, "Feet are planted shoulder-width apart, knees slightly bent", name="Arm cross and open")]
+        self.assertEqual(self.weigh(a, b)[:2], ("ok", "same_moments"))
+        same = lambda x, y, **kw: pedagogy.same_step(step("1:00", "1-2", x[1], name=x[0]), step("1:00", "1-2", y[1], name=y[0]), **kw)
+        self.assertEqual((same(("Hand action", "feet planted in place"), ("Hand action", "weight on both feet")),               # two words of the name
+                          same(("Circle", "skip-change steps in a circle"), ("Circle clockwise", "stepping around in a circle")),  # one of the name, one of the feet
+                          same(("Apache", "the follower turns outside"), ("Apache step 1", "cross left over right in place")),    # the lesson's own title word is not a step
+                          same(("Basic step", "step right then left"), ("Basic step", "small jumps on both heels"))),             # "basic step" names nothing
+                         (True, True, False, False))
+
+    def test_a_dance_that_is_one_step_can_agree_on_that_one_step(self):
+        kolo = "1-2-3 / 2-2-3 / 3-2-3 / 4-2-3"                              # a Serbian kolo's basic step, as it really came back
+        a = [step("0:44", kolo, "Right foot steps to the right, left foot crosses behind, right foot steps to the right, left foot lifts in front", name="Basic step"),
+             step("3:35", kolo, "Left foot steps to the left, right foot crosses behind, left foot steps to the left, right foot lifts in front", name="Basic step to the left")]
+        b = [step("0:44", kolo, "Right foot steps to the side, left foot crosses behind, right foot steps to the side, left foot lifts", name="Basic step"), step("6:25", "1-2-3-4", "Right foot steps to the side, left foot closes", name="Simplified step")]
+        self.assertEqual(self.weigh(a, b), ("ok", "one_step", [("0:44", kolo)]))
+        weak = [step("0:44", "1-2-3-4", "step right, then left", name="Basic step")]
+        self.assertEqual(self.weigh(weak, [step("0:50", "1-2-3-4", "step to the right and to the left", name="Basic step")])[0], "no_counts")   # two shared words do not carry a step that stands alone
+        self.assertEqual(self.weigh([step("0:44", "1", "Right foot steps to the right, left foot crosses behind and lifts")], [step("0:44", "1", "Right foot steps right, left crosses behind, then lifts")])[0], "no_counts")   # one count is no count
 
     def test_the_same_counts_cut_differently_agree_only_side_by_side_in_the_video(self):
         self.assertEqual(self.weigh(FOUR, TWO), ("ok", "same_counts", [("1:10", "1-2"), ("1:40", "3-4"), ("2:15", "5-6"), ("2:50", "7-8")]))
@@ -155,6 +180,21 @@ class StudyTests(unittest.TestCase):
                          ("1:10", 70, 2, 1.0, False))
         self.assertNotIn("steps_read", door.lesson(lesson()))
 
+    def test_one_agreed_step_leads_the_first_studys_list_and_counts_on_the_line(self):
+        kolo = "1-2-3 / 2-2-3 / 3-2-3 / 4-2-3"
+        feet = "Right foot steps to the right, left foot crosses behind, right foot steps to the right, left foot lifts in front"
+        first = [{"name": "Basic step", "counts": "", "description": "the kolo's step"}, {"name": "Turn under the arm", "counts": "", "description": "a variation"}, {"name": "Stamp", "counts": "", "description": "an accent"}]
+        rec = lesson(steps=first, structure=[{"t": "0:30", "segment": "breakdown"}, {"t": "3:00", "segment": "slow_practice"}, {"t": "6:00", "segment": "music_practice"}])
+        llm = TwoModels([answer([step("0:44", kolo, feet, name="Basic step")]), answer([step("0:44", kolo, feet.replace("to the right", "to the side"), name="Basic step")])])
+        self.assertEqual((pedagogy.study_steps(rec, "Užičko kolo", llm), rec["steps_study"]["agree"]), ("ok", "one_step"))
+        self.assertEqual([(s["name"], s["counts"]) for s in rec["extraction"]["steps_taught"]], [("Basic step", kolo), ("Turn under the arm", ""), ("Stamp", "")])   # nothing the first study listed is lost
+        published = ({}, {"status": "researched", "profile": {}}, {"publish_gate": "publish"})
+        before, after = readiness.evaluate(*published, lessons=[lesson(steps=first)]), readiness.evaluate(*published, lessons=[rec])
+        self.assertEqual(("footwork_counts" in before["missing"], "footwork_counts" in after["missing"], after["via"]["footwork_counts"]), (True, False, "lesson"))
+        # one counted step that the readers did not agree on is still one step short of two
+        alone = lesson(steps=[{"name": "Basic step", "counts": kolo, "description": "x"}])
+        self.assertIn("footwork_counts", readiness.evaluate(*published, lessons=[alone])["missing"])
+
     def test_readings_that_differ_change_nothing(self):
         rec = lesson()
         waltz = [step("1:10", "1-2-3"), step("1:50", "1-2-3")]
@@ -198,8 +238,8 @@ class QueueTests(unittest.TestCase):
         recs = [lesson("near", "n1", scheme=""), lesson("near", "n2", scheme="1-2-3"), lesson("far", "f1"), lesson("ready", "r1"), lesson("other", "o1"), lesson("withheld", "w1"),
                 lesson("done", "d1", steps_study={"version": pedagogy.STEPS_VERSION, "status": "ok", "asked_at": days_ago(40)}),
                 lesson("silent", "s1", steps_study={"version": pedagogy.STEPS_VERSION, "status": "no_counts", "asked_at": days_ago(40)}),
-                lesson("again", "a1", steps_study={"version": pedagogy.STEPS_VERSION, "status": "failed", "asked_at": days_ago(5)}),
-                lesson("wait", "x1", steps_study={"version": pedagogy.STEPS_VERSION, "status": "one_reading", "asked_at": days_ago(1)}),
+                lesson("again", "a1", steps_study={"version": pedagogy.STEPS_VERSION, "status": "failed", "asked_at": days_ago(2)}),
+                lesson("wait", "x1", steps_study={"version": pedagogy.STEPS_VERSION, "status": "one_reading", "asked_at": days_ago(0)}),      # no second reader today: tomorrow
                 dict(lesson("near", "n3"), status="not_a_lesson")]
         for r in recs:
             jsave(os.path.join(pedagogy.VIDEOS_DIR, r["youtube_id"] + ".json"), r)
@@ -233,8 +273,9 @@ class QueueTests(unittest.TestCase):
         jsave(os.path.join(pedagogy.VIDEOS_DIR, "single.json"), lesson("y", "single", steps_study=old("one_reading", [a])))
         self.assertEqual(pedagogy.redecide(), 3)
         got = {k: jload(os.path.join(pedagogy.VIDEOS_DIR, k + ".json")) for k in ("differed", "knife", "wasok", "single")}
+        now = pedagogy.STEPS_VERSION
         self.assertEqual({k: (v["steps_study"]["status"], v["steps_study"]["version"]) for k, v in got.items()},
-                         {"differed": ("ok", 2), "knife": ("no_counts", 2), "wasok": ("differ", 2), "single": ("one_reading", 2)})
+                         {"differed": ("ok", now), "knife": ("no_counts", now), "wasok": ("differ", now), "single": ("one_reading", now)})
         self.assertEqual(([s["t"] for s in got["differed"]["extraction"]["steps_taught"]], got["differed"]["extraction"]["steps_first_study"], got["differed"]["steps_study"]["agree"]),
                          (["2:10", "3:29"], first, "same_moments"))
         self.assertEqual((got["wasok"]["extraction"]["steps_taught"], "steps_first_study" in got["wasok"]["extraction"]), (first, False))   # the first study's list comes back
