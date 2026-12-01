@@ -1,6 +1,6 @@
 # Tanztheater — episode pack
 
-*Status: draft · built 2026-11-24 · judge 9.55 · 12/12 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.55 · 12/12 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; teaching steps written out
 
@@ -28,6 +28,7 @@ MUSIC: underscore
 NARRATION: Conceived as an art of social engagement, Tanztheater rejects mere entertainment and technical showing-off in favor of humanism, politics, and emotional inquiry.
 NARRATION: The form tackles themes drawn from philosophy, psychoanalysis, and religion.
 NARRATION: As Pina Bausch famously articulated, the core concern of the medium is not how people move, but what moves them from within.
+NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 

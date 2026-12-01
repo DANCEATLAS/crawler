@@ -284,30 +284,207 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "formation": "performance",
-   "signature_moves": "performance",
+   "signature_moves": "lesson",
    "sound": "performance",
-   "study_video": "performance"
+   "lesson_plan": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "LoIAE0IgLSw",
+   "url": "https://www.youtube.com/watch?v=LoIAE0IgLSw",
+   "title": "Обучение крымскотатарским танцам - Урок 3 \"Введение в танец хайтарма\"",
+   "channel": "Крымскотатарский ансамбль Янардагъ",
+   "analysed_on": "2026-12-01",
+   "level": "beginner",
+   "language": "Russian",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:09",
+     "seconds": 9,
+     "segment": "intro",
+     "note": "The teacher introduces the lesson and the dance."
+    },
+    {
+     "t": "0:37",
+     "seconds": 37,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the footwork."
+    },
+    {
+     "t": "1:36",
+     "seconds": 96,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the arm movements."
+    },
+    {
+     "t": "2:35",
+     "seconds": 155,
+     "segment": "layering",
+     "note": "The teacher combines the footwork and arm movements."
+    },
+    {
+     "t": "3:20",
+     "seconds": 200,
+     "segment": "layering",
+     "note": "The teacher adds a jump to the footwork."
+    },
+    {
+     "t": "3:53",
+     "seconds": 233,
+     "segment": "layering",
+     "note": "The teacher adds a rotation to the movement."
+    },
+    {
+     "t": "4:34",
+     "seconds": 274,
+     "segment": "music_practice",
+     "note": "The teacher practices the dance with music."
+    },
+    {
+     "t": "5:12",
+     "seconds": 312,
+     "segment": "recap",
+     "note": "The teacher concludes the lesson."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Hammer step",
+     "counts": "1-2",
+     "description": "Right foot extends forward, then pulls back to place; Arms at sides",
+     "t": "0:42",
+     "seconds": 42
+    },
+    {
+     "name": "Arm positions",
+     "counts": "1-2-3-4 / 5-6-7-8",
+     "description": "Stationary; Arms move from extended to one arm up and one on waist",
+     "t": "1:42",
+     "seconds": 102
+    },
+    {
+     "name": "Combined arms and feet",
+     "counts": "1-2-3-4 / 5-6-7-8",
+     "description": "Hammer step; Arms move between positions",
+     "t": "2:41",
+     "seconds": 161
+    },
+    {
+     "name": "Hammer step with hop",
+     "counts": "1-2",
+     "description": "Right foot extends forward, then pulls back with a hop; Arms on waist",
+     "t": "3:28",
+     "seconds": 208
+    },
+    {
+     "name": "Turning step",
+     "counts": "1-2-3-4 / 5-6-7-8",
+     "description": "Hammer step with rotation; Arms in extended position",
+     "t": "4:05",
+     "seconds": 245
+    }
+   ],
+   "cues": [
+    "выбиваем ножку вперед",
+    "подбиваем ножку",
+    "ручки в основном положении"
+   ],
+   "images": [
+    "движение молоточки"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions, breaking down complex movements into manageable parts. He maintains a professional and encouraging tone, emphasizing the importance of consistent practice.",
+   "distinctive_method": "The teacher emphasizes that the steps are not strict rules and encourages improvisation.",
+   "what_works": [
+    "The teacher breaks down the movements into small, manageable parts.",
+    "The teacher uses clear, consistent counting."
+   ],
+   "what_hinders": [
+    "The video lacks close-ups of the footwork, making it difficult to see the details."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in a studio and introduces the lesson.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 37,
+     "end_s": 45,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the footwork.",
+     "viewpoint": "side",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 140,
+     "end_s": 150,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the arm movements.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 240,
+     "end_s": 250,
+     "topic": "movement",
+     "observation": "The teacher combines the footwork and arm movements.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 328,
+     "end_s": 338,
+     "topic": "movement",
+     "observation": "The teacher adds a jump to the footwork.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 404,
+     "end_s": 414,
+     "topic": "movement",
+     "observation": "The teacher adds a rotation to the movement.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.76,
+    "from_s": 17,
+    "to_s": 497,
+    "asked_on": "2026-12-01",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "5wEsNTvSJ_I",
@@ -370,6 +547,6 @@
   "polished": false,
   "file": "episodes/qaytarma.json"
  },
- "fingerprint": "4b1eb9168fb799a6",
- "updated": "2026-11-24"
+ "fingerprint": "d3e72ea7fc9fa6a6",
+ "updated": "2026-12-01"
 }

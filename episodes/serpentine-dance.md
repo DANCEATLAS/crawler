@@ -1,311 +1,284 @@
 # Serpentine dance — episode pack
 
-*Status: draft · built 2026-11-24 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** A visionary stage historian and movement specialist who emphasizes the intersection of technology and art.
+**Instructor:** A theatrical historian and movement artist
 **Say it:** Serpentine dance, Serpentinentanz, Danse serpentine, Dança serpentina
 
 ## Episode 1 · Meet Serpentine dance · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Woman Who Danced with Light
+NARRATION: The Woman Who Set Silk on Fire with Light
 NARRATION: This is Serpentine dance. 1890s.
 ON SCREEN: Hero video, first 10 seconds (5yx3xhz_svg)
 ON SCREEN: Title card: Serpentine dance · United States · 1890s
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: The dance was created by Loïe Fuller at the Park Theatre in Brooklyn on February 15, 1892.
-NARRATION: It evolved from the 'skirt dance,' a burlesque form from England that reacted against academic ballet.
-NARRATION: Fuller took the dance to Paris in 1892, performing at the Folies Bergère, where she became an icon of the Belle Époque and Art Nouveau.
-ON SCREEN: Map: United States · North America
+NARRATION: The Serpentine dance was created by American dancer Loïe Fuller on February 15, 1892, at the Park Theatre of Brooklyn in New York.
+NARRATION: Fuller developed the style spontaneously after observing how stage lighting affected the gauze fabric of a costume in the play Quack M.D. Finding limited serious recognition in America, she relocated to Europe in June 1892, debuting at the Folies Bergère in Paris to immediate acclaim.
+ON SCREEN: Map: United States · Europe
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: Originally a theatrical entr'acte, the dance became a symbol of technological progress and artistic abstraction.
-NARRATION: It evokes the natural world—flowers, birds, and butterflies—through the lens of Art Nouveau.
-NARRATION: It represented a shift toward 'total art' where movement, light, and costume are inseparable.
+NARRATION: Performed in vaudeville houses, upscale Parisian variety theaters, and international stage venues during the Belle Époque.
+NARRATION: It embodied the era's fascination with scientific progress, electricity, and the natural forms celebrated by Art Nouveau and symbolist aesthetics, evoking elements like flowers, fire, and butterflies.
 NARRATION: Today it is a revived tradition.
 ON SCREEN: Footage: File:Serpentine Dance (1895) - yt.webm (https://upload.wikimedia.org/wikipedia/commons/d/d0/Serpentine_Dance_%281895%29_-_yt.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: The dancer manipulates a vast silk skirt using arms and concealed wands to create continuous, flowing shapes.
-NARRATION: Movement is characterized by 'dance libre,' focusing on arm extensions and torso rotations rather than complex footwork.
-NARRATION: The dancer creates curves, volutes, and arabesques, often standing in one place or moving in small circles while the fabric billows around them.
-NARRATION: Watch for The Butterfly, The Lily, The Serpent.
+NARRATION: Technique relies on the upper body and arms rather than traditional ballet footwork.
+NARRATION: The dancer stands upright or moves gracefully while holding concealed rods sewn into the fabric, using arm extensions to sweep, wave, and billow hundreds of yards of China silk into continuous curves, spirals, and volutes that completely envelop the human form.
+NARRATION: Watch for Silk billow.
 ON SCREEN: Hero video full screen, 30–45 s (5yx3xhz_svg)
 ON SCREEN: Captions name each signature move as it appears
-ON SCREEN: Formation: Stationary or circular path; requires a large clearance for the silk's radius.
+ON SCREEN: Formation: solo performance centered on stage, utilizing spatial paths of curving textiles
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: Performances were typically accompanied by orchestral or band music.
-NARRATION: Historical records mention the use of string bands, such as the String Band of the Shropshire Light Infantry during an 1894 performance.
-NARRATION: Listen for the Strings, Brass, Woodwinds, Percussion.
-NARRATION: The pulse is Often 3/4 (waltz) or 4/4 (march/orchestral) at about 95 beats a minute.
-NARRATION: The sound is typically that of a late 19th-century theater orchestra or brass band, providing a grand, rhythmic backdrop that supports the visual scale of the billowing silk.
+NARRATION: Original musical accompaniments varied by venue, featuring theatrical orchestras or local ensembles such as the string band of the Shropshire Light Infantry during 1894 performances in Hong Kong, and later orchestral works like Maurice Ravel's Boléro in twentieth-century revivals.
+NARRATION: Listen for the string band, orchestral instruments.
 ON SCREEN: Instrument names on screen as each is mentioned
-ON SCREEN: Listen later: Boléro — Maurice Ravel; Boléro — Maurice Ravel (year unknown)
-ON SCREEN: Waveform or rhythm-pattern graphic: Continuous and sweeping, matching the undulation of the fabric.
+ON SCREEN: Verified recording — MISSING
+ON SCREEN: Waveform or rhythm-pattern graphic: 
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
+NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: The costume consists of hundreds of yards of lightweight China silk, sometimes arranged in a circular pattern of tapered strips.
-NARRATION: It is often fastened at the shoulders or head rather than the waist.
-NARRATION: Aluminum or wooden rods are sewn into the fabric to serve as arm extensions.
+NARRATION: The costume features an over-sized garment constructed from conically tapered strips of lightweight China silk, spanning hundreds of yards, attached at the shoulders or head rather than the hips.
+NARRATION: Hidden aluminum or bamboo rods serve as arm extensions.
+NARRATION: The setting utilizes specialized multi-colored electric lighting gels, mirrors, and darkened stages to project shifting hues onto the billowing fabric.
 ON SCREEN: Image gallery: 1 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
 
 ### 7. The people (60 s) · `people`
-NARRATION: Loïe Fuller is the creator and primary innovator.
-NARRATION: Notable imitators and early film performers include Annabelle Whitford Moore (Edison's 'Annabelle Serpentine Dance'), Minnie 'Renwood' Bemis, and Cinira Polónio.
-NARRATION: While originating in the US, it became a Parisian sensation.
-NARRATION: The Serpentine dance is a direct descendant of the English skirt dance and a precursor to modern 'dance libre.' It influenced the development of early modern dance (Isadora Duncan) and performance art.
+NARRATION: Loïe Fuller as the inventor and master practitioner; Minnie Renwood (Bemis) and Annabelle Moore as prominent early imitators; and modern interpreters like Jody Sperling and Brygida Ochaim who staged twentieth and twenty-first-century revivals.
+NARRATION: Travelled internationally from the United States to major European cultural capitals like Paris and London, as well as colonial performance hubs like Hong Kong, inspiring localized imitations and early silent film adaptations globally.
+NARRATION: Evolved directly from the nineteenth-century skirt dance, which itself reacted against academic ballet.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Serpentine dance is parent of Skirt dance: The Serpentine dance is described as an evolution of the skirt dance.
-NARRATION: Serpentine dance is influence of Modern dance: Fuller's 'dance libre' broke classical rules and influenced pioneers like Isadora Duncan.
-NARRATION: Serpentine dance is influence of Belly dance (Isis Wings): The large pleated wings used in modern Raqs Sharqi were likely inspired by Fuller's costume.
+NARRATION: Serpentine dance is parent of Skirt dance: The Serpentine dance evolved directly from the Victorian skirt dance.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
+NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Grasp the concealed wands (baguettes) firmly to extend the reach of the arms.
-NARRATION: Initiate a rhythmic swaying of the torso to begin the fabric's momentum.
-NARRATION: Count it: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Before we go, one step. Standing base posture with fabric secured to shoulders or head
+NARRATION: Holding concealed rods in each hand
+NARRATION: Count it: .
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
 MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
-NARRATION: Discover how a Brooklyn actress used hundreds of yards of silk and the dawn of electricity to invent the modern stage spectacle.
+NARRATION: Discover how Loïe Fuller conjured the Belle Époque's greatest illusion using electricity and silk.
 NARRATION: Sources: 6 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Mastering fabric momentum · 13 min
+## Chapter 1 · First steps — the first steps of Serpentine dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Mastering fabric momentum.
-NARRATION: Level: Beginner. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A visionary stage historian and movement specialist who emphasizes the intersection of technology and art.
+NARRATION: Chapter 1 — First steps. Today: the first steps of Serpentine dance.
+NARRATION: Level: beginner. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: A theatrical historian and movement artist
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Upright but flexible torso, allowing for deep leans and rotations.
-NARRATION: The primary engine of the dance; arms are extended by rods to manipulate massive fabric volumes.
-NARRATION: Used to generate the initial momentum for the fabric's waves.
+NARRATION: upright standing posture with support from shoulders or head for the massive costume weight
+NARRATION: holding hidden rods as arm extensions to drive continuous fluid motions
+NARRATION: submerged and concealed beneath voluminous billows of fabric
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is Often 3/4 (waltz) or 4/4 (march/orchestral).
-NARRATION: Rhythm pattern: Continuous and sweeping, matching the undulation of the fabric..
+NARRATION: Count: .
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 66 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Grasp the concealed wands (baguettes) firmly to extend the reach of the arms.
-NARRATION: Step 2: Initiate a rhythmic swaying of the torso to begin the fabric's momentum.
-NARRATION: Footwork from the sources: Minimal; primarily used for stabilization and slow rotations or pivots.
-NARRATION: Drill: Basic torso sway to initiate fabric movement
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+NARRATION: Step 1: Standing base posture with fabric secured to shoulders or head
+NARRATION: Step 2: Holding concealed rods in each hand
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Execute large, circular arm movements to create 'volutes' or spirals in the silk.
-NARRATION: Step 4: Alternate between high and low arm positions to suggest shapes like 'flowers' or 'clouds'.
-NARRATION: Drill: Horizontal figure-eight arm patterns
+NARRATION: Step 3: Executing wide circular arm sweeps to billow silk
+NARRATION: Step 4: Creating spiral and wave patterns overhead and outward
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Vertical 'wave' motions with handheld silk
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid jerky movements that collapse the fabric; do not step on the hem of the oversized skirt.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm and wand movements while seated, using lighter, shorter silk veils to reduce weight. · For children: The 'Butterfly Game': children use colorful scarves to mimic different animals described by the instructor.
+ON SCREEN: Correction withheld until evidence is available
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm and wand movements while seated, using lighter, shorter silk veils to reduce weight. · For children: The 'Butterfly Game': children use colorful scarves to mimic different animals described by the instructor. (options are derived teaching suggestions, not facts from the sources)
+NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: .
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 95 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Mastering fabric momentum.
-NARRATION: Originally a theatrical entr'acte, the dance became a symbol of technological progress and artistic abstraction.
+NARRATION: You can now: the first steps of Serpentine dance.
+NARRATION: Performed in vaudeville houses, upscale Parisian variety theaters, and international stage venues during the Belle Époque.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 2 · Building the dance — Using the wands (baguettes) · 13 min
+## Chapter 2 · Building the dance — the building the dance of Serpentine dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Using the wands (baguettes).
-NARRATION: Level: Intermediate. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A visionary stage historian and movement specialist who emphasizes the intersection of technology and art.
+NARRATION: Chapter 2 — Building the dance. Today: the building the dance of Serpentine dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: A theatrical historian and movement artist
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Upright but flexible torso, allowing for deep leans and rotations.
-NARRATION: The primary engine of the dance; arms are extended by rods to manipulate massive fabric volumes.
-NARRATION: Used to generate the initial momentum for the fabric's waves.
+NARRATION: upright standing posture with support from shoulders or head for the massive costume weight
+NARRATION: holding hidden rods as arm extensions to drive continuous fluid motions
+NARRATION: submerged and concealed beneath voluminous billows of fabric
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is Often 3/4 (waltz) or 4/4 (march/orchestral).
-NARRATION: Rhythm pattern: Continuous and sweeping, matching the undulation of the fabric..
+NARRATION: Count: .
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 66 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Incorporate small pivots or turns to keep the fabric billowing in a continuous flow.
-NARRATION: Drill: Coordinating arm extensions with the rods
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+NARRATION: Step 1: Standing base posture with fabric secured to shoulders or head
+NARRATION: Step 2: Holding concealed rods in each hand
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: The Butterfly: Rapidly flapping the silk wings at shoulder height.
-NARRATION: The Lily: Raising the fabric overhead and allowing it to spiral down around the body.
-NARRATION: Drill: Creating the 'Butterfly' flap without tangling
+NARRATION: Step 3: Executing wide circular arm sweeps to billow silk
+NARRATION: Step 4: Creating spiral and wave patterns overhead and outward
+NARRATION: Silk billow: waving hundreds of yards of China silk via concealed wands to create flame or flower shapes
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Executing a 360-degree pivot while maintaining fabric loft
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid jerky movements that collapse the fabric; do not step on the hem of the oversized skirt.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm and wand movements while seated, using lighter, shorter silk veils to reduce weight. · For children: The 'Butterfly Game': children use colorful scarves to mimic different animals described by the instructor.
+ON SCREEN: Correction withheld until evidence is available
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm and wand movements while seated, using lighter, shorter silk veils to reduce weight. · For children: The 'Butterfly Game': children use colorful scarves to mimic different animals described by the instructor. (options are derived teaching suggestions, not facts from the sources)
+NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
-NARRATION: Full tempo, the whole sequence, twice. Formation: Stationary or circular path; requires a large clearance for the silk's radius.
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice. Formation: solo performance centered on stage, utilizing spatial paths of curving textiles
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 95 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Using the wands (baguettes).
-NARRATION: Loïe Fuller is the creator and primary innovator.
+NARRATION: You can now: the building the dance of Serpentine dance.
+NARRATION: Loïe Fuller as the inventor and master practitioner; Minnie Renwood (Bemis) and Annabelle Moore as prominent early imitators; and modern interpreters like Jody Sperling and Brygida Ochaim who staged twentieth and twenty-first-century revivals.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
 
-## Chapter 3 · Dancing it fully — Shape creation and lighting timing · 13 min
+## Chapter 3 · Dancing it fully — the dancing it fully of Serpentine dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Shape creation and lighting timing.
-NARRATION: Level: Advanced. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A visionary stage historian and movement specialist who emphasizes the intersection of technology and art.
+NARRATION: Chapter 3 — Dancing it fully. Today: the dancing it fully of Serpentine dance.
+NARRATION: Level: advanced. Difficulty of the dance overall: intermediate.
+NARRATION: Your instructor: A theatrical historian and movement artist
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Upright but flexible torso, allowing for deep leans and rotations.
-NARRATION: The primary engine of the dance; arms are extended by rods to manipulate massive fabric volumes.
-NARRATION: Used to generate the initial momentum for the fabric's waves.
+NARRATION: upright standing posture with support from shoulders or head for the massive costume weight
+NARRATION: holding hidden rods as arm extensions to drive continuous fluid motions
+NARRATION: submerged and concealed beneath voluminous billows of fabric
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is Often 3/4 (waltz) or 4/4 (march/orchestral).
-NARRATION: Rhythm pattern: Continuous and sweeping, matching the undulation of the fabric..
+NARRATION: Count: .
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome at 66 bpm
+ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
 MUSIC: lesson_slow (clicks only until the step lands)
+NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Alternate between high and low arm positions to suggest shapes like 'flowers' or 'clouds'.
-NARRATION: Step 2: Incorporate small pivots or turns to keep the fabric billowing in a continuous flow.
-NARRATION: Drill: Transitioning between 'The Lily' and 'The Serpent'
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+NARRATION: Step 1: Executing wide circular arm sweeps to billow silk
+NARRATION: Step 2: Creating spiral and wave patterns overhead and outward
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: The Serpent: Low, undulating waves created by horizontal arm movements.
-NARRATION: Drill: Sustaining fabric height for extended periods
+NARRATION: Silk billow: waving hundreds of yards of China silk via concealed wands to create flame or flower shapes
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Coordinating movement peaks with lighting color shifts
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid jerky movements that collapse the fabric; do not step on the hem of the oversized skirt.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform arm and wand movements while seated, using lighter, shorter silk veils to reduce weight. · For children: The 'Butterfly Game': children use colorful scarves to mimic different animals described by the instructor.
+ON SCREEN: Correction withheld until evidence is available
 MUSIC: silence
-OPTIONS: Seated or supported option: Perform arm and wand movements while seated, using lighter, shorter silk veils to reduce weight. · For children: The 'Butterfly Game': children use colorful scarves to mimic different animals described by the instructor. (options are derived teaching suggestions, not facts from the sources)
+NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
-NARRATION: Full tempo, the whole sequence, twice. Formation: Stationary or circular path; requires a large clearance for the silk's radius.
+NARRATION: Count-in: .
+NARRATION: Full tempo, the whole sequence, twice. Formation: solo performance centered on stage, utilizing spatial paths of curving textiles
 ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full at 95 bpm
+ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now: Shape creation and lighting timing.
-NARRATION: The Serpentine dance is a direct descendant of the English skirt dance and a precursor to modern 'dance libre.' It influenced the development of early modern dance (Isadora Duncan) and performance art.
+NARRATION: You can now: the dancing it fully of Serpentine dance.
+NARRATION: Evolved directly from the nineteenth-century skirt dance, which itself reacted against academic ballet.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -313,32 +286,30 @@ MUSIC: theme (10 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Serpentine dance (United States). Meter Often 3/4 (waltz) or 4/4 (march/orchestral). Tempo about 95 bpm. Rhythm pattern: Continuous and sweeping, matching the undulation of the fabric.. Instruments: Strings, Brass, Woodwinds, Percussion. Form: Sectional orchestral pieces or popular theater music.. Mood: Ethereal, Spectacular, Luminous, Fluid. It should sound like this: The sound is typically that of a late 19th-century theater orchestra or brass band, providing a grand, rhythmic backdrop that supports the visual scale of the billowing silk. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Serpentine dance (United States). Instruments: string band, orchestral instruments. Mood: luminous, theatrical, evocative, magical. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
-Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s, 66 bpm); lesson_full (chapters: dance it to the music, 240 s, 95 bpm)
-
-Listen before composing (never copy): Boléro — Maurice Ravel; Boléro — Maurice Ravel (year unknown)
+Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
 Rules: Original composition only — no sampling, no melody of any existing recording, no lyrics from any song. Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom. Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe. Label every generated track with the tool, the date and this brief, so provenance is always clear.
 
 ## Visual brief
 
-Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The costume consists of hundreds of yards of lightweight China silk, sometimes arranged in a circular pattern of tapered strips. It is often fastened at the shoulders or head rather than the waist. Aluminum or wooden rods are sewn into the fabric to serve as arm extensions. The setting is a darkened stage equipped with complex multi-colored electric lighting and sometimes mirrors or glass floors for under-lighting.
+Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The costume features an over-sized garment constructed from conically tapered strips of lightweight China silk, spanning hundreds of yards, attached at the shoulders or head rather than the hips. Hidden aluminum or bamboo rods serve as arm extensions. The setting utilizes specialized multi-colored electric lighting gels, mirrors, and darkened stages to project shifting hues onto the billowing fabric.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': '5yx3xhz_svg', 'checked_by_vision_model': True, 'title': 'Annabelle Serpentine Dance (1895) William L. Dickson'}
 Images: 1 licensed — Frederick Whitman Glasier / Wikimedia Commons / Public domain (Public domain)
 Footage: File:Serpentine Dance (1895) - yt.webm — https://upload.wikimedia.org/wikipedia/commons/d/d0/Serpentine_Dance_%281895%29_-_yt.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; File:Butterfly dance (1895).webm — https://upload.wikimedia.org/wikipedia/commons/2/25/Butterfly_dance_%281895%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; File:Lumière Brothers - The Serpentine Dance (c.1899).webm — https://upload.wikimedia.org/wikipedia/commons/4/4f/Lumi%C3%A8re_Brothers_-_The_Serpentine_Dance_%28c.1899%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; File:Danse serpentine (Lumière, 1897).webm — https://upload.wikimedia.org/wikipedia/commons/1/11/Danse_serpentine_%28Lumi%C3%A8re%2C_1897%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; File:Annabelle Dances and Dances (1894-1897).webm — https://upload.wikimedia.org/wikipedia/commons/8/81/Annabelle_Dances_and_Dances_%281894-1897%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; Serpentine Dance — https://archive.org/details/dance1895; Miss Lina Esbrard, danseuse cosmopolitaine et serpentine AKA Serpentine Dance — https://archive.org/details/silent-miss-lina-esbrard-danseuse-cosmopolitaine-et-serpentine-aka-serpentine-dance
-Motifs: Swirling multi-colored silk against a black background, Close-ups of the wooden/aluminum wands inside the fabric, Hand-tinted archival film footage, Art Nouveau posters of Fuller
-Costume notes: The costume consists of hundreds of yards of lightweight China silk, sometimes arranged in a circular pattern of tapered strips. It is often fastened at the shoulders or head rather than the waist. Aluminum or wooden rods are sewn into the fabric to serve as arm extensions. The setting is a darkened stage equipped with complex multi-colored electric lighting and sometimes mirrors or glass floors for under-lighting.
+Motifs: billowing white silk, colored lighting gels, Art Nouveau curves
+Costume notes: The costume features an over-sized garment constructed from conically tapered strips of lightweight China silk, spanning hundreds of yards, attached at the shoulders or head rather than the hips. Hidden aluminum or bamboo rods serve as arm extensions. The setting utilizes specialized multi-colored electric lighting gels, mirrors, and darkened stages to project shifting hues onto the billowing fabric.
 
 Rules: Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen. No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe. Licensed images and footage are shown with their attribution and licence text.
 
 ## Teaching formula
 
-Source: 12 tutorial(s) of the stage-contemporary family studied · videos studied: 12
-Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → half → full; repetitions per step: about 4
+Source: 14 tutorial(s) of the stage-contemporary family studied · videos studied: 14
+Counting: 
+Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → half → full; repetitions per step: about 3
 Cues: reach out; through the pli; relax the chest; push three and four; up seven down eight; roll six up seven; keep your feet pointed; use your core; lean your body back; pick up one foot; weight is going to transfer; slide back
 
 Sources (6): https://en.wikipedia.org/wiki/Serpentine_dance; https://www.wikidata.org/wiki/Q7455127; https://fr.wikipedia.org/wiki/Danse_serpentine; https://pt.wikipedia.org/wiki/Dança_serpentina; https://de.wikipedia.org/wiki/Serpentinentanz; https://archive.org/details/NPTG18941018

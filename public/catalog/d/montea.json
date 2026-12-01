@@ -295,7 +295,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -305,13 +305,98 @@
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "zvUlt-Z4Ft0",
+   "url": "https://www.youtube.com/watch?v=zvUlt-Z4Ft0",
+   "title": "Seychelles students learn the Moutya, to revive the traditional dance",
+   "channel": "CGTN Africa",
+   "analysed_on": "2026-12-01",
+   "level": "mixed",
+   "language": "English",
+   "parts": [
+    {
+     "t": "1:13",
+     "seconds": 73,
+     "segment": "breakdown",
+     "note": "Students practice hip movements and skirt work in a classroom setting."
+    },
+    {
+     "t": "1:28",
+     "seconds": 88,
+     "segment": "other",
+     "note": "A student demonstrates how to play the goatskin drum."
+    },
+    {
+     "t": "1:35",
+     "seconds": 95,
+     "segment": "follow_along",
+     "note": "Students practice the dance steps in pairs."
+    }
+   ],
+   "steps": [
+    {
+     "name": "hip swaying",
+     "description": "rhythmic movement of the hips"
+    },
+    {
+     "name": "foot shuffling",
+     "description": "rhythmic movement of the feet"
+    }
+   ],
+   "images": [
+    "It's like you are free."
+   ],
+   "teacher_style": "The teacher uses a supportive and encouraging tone to help students connect with their cultural heritage. She emphasizes the emotional and liberating aspects of the dance to foster a deeper understanding.",
+   "distinctive_method": "The teacher emphasizes the emotional and liberating aspects of the dance to help students connect with their cultural heritage.",
+   "what_works": [
+    "The teacher focuses on the emotional connection to the dance, which helps students engage more deeply."
+   ],
+   "what_hinders": [
+    "The video lacks a clear, step-by-step breakdown of the movements."
+   ],
+   "evidence": [
+    {
+     "start_s": 113,
+     "end_s": 118,
+     "topic": "movement",
+     "observation": "Students are moving their hips and skirts in a classroom.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 129,
+     "end_s": 134,
+     "topic": "movement",
+     "observation": "A student is playing a goatskin drum.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 135,
+     "end_s": 140,
+     "topic": "movement",
+     "observation": "Students are dancing in pairs, moving their hips and feet.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -321,6 +406,6 @@
   "polished": false,
   "file": "episodes/montea.json"
  },
- "fingerprint": "3b571166484423e3",
- "updated": "2026-11-21"
+ "fingerprint": "a8de5327f72a87b2",
+ "updated": "2026-12-01"
 }

@@ -1,6 +1,6 @@
 # Jatjatin Dance — episode pack
 
-*Status: withheld-chapters · built 2026-11-29 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-01 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; two or more connections
 
@@ -26,6 +26,7 @@ MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
 NARRATION: The dance serves two main purposes: depicting the emotional narrative of a couple's separation due to work migration and acting as a religious ritual to appease Lord Indra during times of drought.
+NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
@@ -104,7 +105,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 138 tutorial(s) of the folk-circle family studied · videos studied: 138
+Source: 145 tutorial(s) of the folk-circle family studied · videos studied: 145
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right

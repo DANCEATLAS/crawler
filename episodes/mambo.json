@@ -1,0 +1,855 @@
+{
+ "slug": "mambo",
+ "name": "Mambo",
+ "pack_version": "e2",
+ "built_at": "2026-12-01T01:16:36Z",
+ "researched_at": "2026-11-30T23:32:39Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A knowledgeable Latin dance historian and instructor fluent in both traditional Cuban expression and New York on-2 technique.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Mambo",
+   "mambo on 2",
+   "danzon-mambo",
+   "modern mambo"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Mambo",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Knife and the Palladium: How Mambo Conquered the World",
+     "This is Mambo. 1938-1950s."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (6YqZpSDhu-g)",
+     "Title card: Mambo · Cuba · 1938-1950s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Mambo emerged in the late 1930s and 1940s in Cuba, developing from the danzón when Orestes and Israel 'Cachao' Lopez composed the song 'Mambo' for Antonio Arcaño's charanga.",
+     "It was subsequently expanded by Dámaso Pérez Prado in Mexico and Cuba, incorporating jazz elements and driving horn arrangements before taking the United States by storm in the 1940s and 1950s."
+    ],
+    "on_screen": [
+     "Map: Cuba · Caribbean",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The word mambo is traced to Afro-Congolese linguistic roots, signifying a conversation with the gods or a sacred vocal chorus.",
+     "It became a global social phenomenon, fueling a mid-century 'mambomania' across cabarets, dance halls, and international cinema.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Mimi 8mm film titled: NUDE MAMBO DANCE (https://archive.org/details/nc-40-nude-mambo-dance-mimi-16.27min)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The original mambo featured total freedom of movement with no fixed basic steps or breaking steps, described simply as 'feeling the music'.",
+     "In contrast, French and New York traditions note that the dance is performed to a 4/4 rhythm with a basic step spanning 8 counts across 12 movements, featuring small pauses on even counts, and a direction change on count 2 for modern mambo on 2.",
+     "Watch for Mambo Break on 2, Palladium Freestyle."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (6YqZpSDhu-g)",
+     "Captions name each signature move as it appears",
+     "Formation: Couples facing each other in closed Latin position or dancing independently in social dance settings."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Mambo music features a syncopated 4/4 rhythm with strong emphasis on beats two and four.",
+     "Pérez Prado expanded traditional rumba instrumentation by incorporating four to five trumpets, four to five saxophones, contrabass, drums, maracas, cencerro (cowbell), bongós, and tumbadoras, blended with American jazz sensibilities.",
+     "Listen for the trumpets, saxophones, contrabass, drums.",
+     "The pulse is 4/4.",
+     "A driving, brass-heavy fusion of Cuban rhythm and American big band jazz, propelled by competing counters between trumpets and saxophones, punctuated by cowbells, congas, and sharp vocal grunts."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Mambo No. 5 — Dámaso Pérez Prado; Que Rico el Mambo — Dámaso Pérez Prado",
+     "Waveform or rhythm-pattern graphic: Syncopated rhythm with emphasis on beats two and four, featuring breaks at the end of musical phrases."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Mambo gained high visibility in Mexican rumberas films and legendary New York dance halls such as the Palladium Ballroom, which proclaimed itself 'The Temple of Mambo'.",
+     "Dancers wore glamorous social evening attire typical of mid-century cabaret and ballroom scenes."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures include Orestes and Israel 'Cachao' Lopez, Dámaso Pérez Prado, Beny Moré, Pedro Aguilar ('Cuban Pete'), Killer Joe Piro, Augie and Margo Rodriguez, George Vascones, Eddie Torres, and Angel Rodriguez.",
+     "Regional variants include the original Cuban danzón-mambo, the Mexican film-style mambo popularized by Pérez Prado, the classic New York Palladium mambo, and the modern New York 'mambo on 2' or salsa on 2 developed by instructors like Eddie Torres and the RazzM'Tazz company.",
+     "Mambo descends directly from the Cuban danzón and son, incorporates elements of Afro-Cuban rumba and American jazz, and serves as an important predecessor and sibling style to modern salsa and cha-cha-chá."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Mambo is parent of Danzon: Mambo evolved directly from the syncopated closing section of the danzón.",
+     "Mambo is sibling of Cha-cha-cha: Succeeded mambo in popularity during the mid-1950s.",
+     "Mambo is parent of Son montuno: Shared timing and structural elements with Palladium mambo variants."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Face partner in closed Latin ballroom position or individual alignment.",
+     "Execute the basic timing structure with a direction change or break on count 2.",
+     "Count it: 1-2-3-4-5-6.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore the evolution of mambo from Havana's danzón-mambo to the electric energy of New York's Palladium Ballroom.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Understand the basic 4/4 timing and feel the music without rigid steps.",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Understand the basic 4/4 timing and feel the music without rigid steps..",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A knowledgeable Latin dance historian and instructor fluent in both traditional Cuban expression and New York on-2 technique."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright Latin posture with engaged core and fluid upper body connection.",
+      "Expressive use of arms, hands, and head during open freestyle movements and partnering.",
+      "Natural Latin hip motion driven by weight shifts and body fusion with sound."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6. The meter is 4/4.",
+      "Rhythm pattern: Syncopated rhythm with emphasis on beats two and four, featuring breaks at the end of musical phrases..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Face partner in closed Latin ballroom position or individual alignment.",
+      "Step 2: Execute the basic timing structure with a direction change or break on count 2.",
+      "Footwork from the sources: Unstructured freedom in original Cuban style; 8-count timing with breaks on count 2 or pauses on 1 and 5 in New York style.",
+      "Drill: Listen to horn section counters and identify beats two and four."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Incorporate freestyle steps derived from jazz and tap during open movement sections.",
+      "Drill: Practice basic weight shifts to 4/4 timing."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Upper body isolation and fluid torso movement."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Seated upper body weight shifts and arm styling to mambo rhythm. · For children: A rhythm-matching game responding to brass cues and percussion hits."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper body weight shifts and arm styling to mambo rhythm.",
+      "For children: A rhythm-matching game responding to brass cues and percussion hits."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Understand the basic 4/4 timing and feel the music without rigid steps..",
+      "The word mambo is traced to Afro-Congolese linguistic roots, signifying a conversation with the gods or a sacred vocal chorus.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute the mambo on 2 break timing.",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute the mambo on 2 break timing..",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A knowledgeable Latin dance historian and instructor fluent in both traditional Cuban expression and New York on-2 technique."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright Latin posture with engaged core and fluid upper body connection.",
+      "Expressive use of arms, hands, and head during open freestyle movements and partnering.",
+      "Natural Latin hip motion driven by weight shifts and body fusion with sound."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6. The meter is 4/4.",
+      "Rhythm pattern: Syncopated rhythm with emphasis on beats two and four, featuring breaks at the end of musical phrases..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Face partner in closed Latin ballroom position or individual alignment.",
+      "Step 2: Execute the basic timing structure with a direction change or break on count 2.",
+      "Drill: Count 8-beat phrasing with pauses on 1 and 5."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Incorporate freestyle steps derived from jazz and tap during open movement sections.",
+      "Mambo Break on 2: Direction change occurring on count 2 of an 8-count phrase.",
+      "Palladium Freestyle: Expressive leg, arm, and head movements adapted from jazz and tap steps.",
+      "Drill: Practice the direction change on count 2."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Basic partner connection in closed Latin position."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Seated upper body weight shifts and arm styling to mambo rhythm. · For children: A rhythm-matching game responding to brass cues and percussion hits."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper body weight shifts and arm styling to mambo rhythm.",
+      "For children: A rhythm-matching game responding to brass cues and percussion hits."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6.",
+      "Full tempo, the whole sequence, twice. Formation: Couples facing each other in closed Latin position or dancing independently in social dance settings."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the mambo on 2 break timing..",
+      "Key figures include Orestes and Israel 'Cachao' Lopez, Dámaso Pérez Prado, Beny Moré, Pedro Aguilar ('Cuban Pete'), Killer Joe Piro, Augie and Margo Rodriguez, George Vascones, Eddie Torres, and Angel Rodriguez.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Incorporate jazz-inspired styling and freestyle footwork.",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Incorporate jazz-inspired styling and freestyle footwork..",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A knowledgeable Latin dance historian and instructor fluent in both traditional Cuban expression and New York on-2 technique."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright Latin posture with engaged core and fluid upper body connection.",
+      "Expressive use of arms, hands, and head during open freestyle movements and partnering.",
+      "Natural Latin hip motion driven by weight shifts and body fusion with sound."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6. The meter is 4/4.",
+      "Rhythm pattern: Syncopated rhythm with emphasis on beats two and four, featuring breaks at the end of musical phrases..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Execute the basic timing structure with a direction change or break on count 2.",
+      "Step 2: Incorporate freestyle steps derived from jazz and tap during open movement sections.",
+      "Drill: Arm and head styling inspired by Palladium era masters."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Mambo Break on 2: Direction change occurring on count 2 of an 8-count phrase.",
+      "Palladium Freestyle: Expressive leg, arm, and head movements adapted from jazz and tap steps.",
+      "Drill: Fast footwork adaptation from jazz and tap influences."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Improvisation during the mambo musical section."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Seated upper body weight shifts and arm styling to mambo rhythm. · For children: A rhythm-matching game responding to brass cues and percussion hits."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper body weight shifts and arm styling to mambo rhythm.",
+      "For children: A rhythm-matching game responding to brass cues and percussion hits."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6.",
+      "Full tempo, the whole sequence, twice. Formation: Couples facing each other in closed Latin position or dancing independently in social dance settings."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Incorporate jazz-inspired styling and freestyle footwork..",
+      "Mambo descends directly from the Cuban danzón and son, incorporates elements of Afro-Cuban rumba and American jazz, and serves as an important predecessor and sibling style to modern salsa and cha-cha-chá.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "4/4",
+  "rhythm_pattern": "Syncopated rhythm with emphasis on beats two and four, featuring breaks at the end of musical phrases.",
+  "instruments": [
+   "trumpets",
+   "saxophones",
+   "contrabass",
+   "drums",
+   "maracas",
+   "cencerro",
+   "bongós",
+   "tumbadoras"
+  ],
+  "vocal_style": "Exclamatory vocal outbursts and chorus vocals, including Pérez Prado's signature guttural expressions.",
+  "musical_form": "Derived from danzón and montuno structures with an improvised or high-energy mambo closing section.",
+  "mood": [
+   "exuberant",
+   "syncopated",
+   "energetic",
+   "swing-influenced"
+  ],
+  "sound_description": "A driving, brass-heavy fusion of Cuban rhythm and American big band jazz, propelled by competing counters between trumpets and saxophones, punctuated by cowbells, congas, and sharp vocal grunts.",
+  "listen_before_composing": [
+   "Mambo No. 5 — Dámaso Pérez Prado",
+   "Que Rico el Mambo — Dámaso Pérez Prado"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Mambo (Cuba). Meter 4/4. Rhythm pattern: Syncopated rhythm with emphasis on beats two and four, featuring breaks at the end of musical phrases.. Instruments: trumpets, saxophones, contrabass, drums, maracas, cencerro, bongós, tumbadoras. Vocal style: Exclamatory vocal outbursts and chorus vocals, including Pérez Prado's signature guttural expressions.. Form: Derived from danzón and montuno structures with an improvised or high-energy mambo closing section.. Mood: exuberant, syncopated, energetic, swing-influenced. It should sound like this: A driving, brass-heavy fusion of Cuban rhythm and American big band jazz, propelled by competing counters between trumpets and saxophones, punctuated by cowbells, congas, and sharp vocal grunts. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "6YqZpSDhu-g",
+   "checked_by_vision_model": true,
+   "title": "LILIA PRADO baila que rico mambo (Alta calidad)"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Mambo gained high visibility in Mexican rumberas films and legendary New York dance halls such as the Palladium Ballroom, which proclaimed itself 'The Temple of Mambo'. Dancers wore glamorous social evening attire typical of mid-century cabaret and ballroom scenes.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ACCMDonation28.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/CCMDonation28.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/CCMDonation28.JPG/1280px-CCMDonation28.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Angélica Martínez / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACCMDonation28.JPG",
+    "description": "Mambo dancers of the representative group at ITESM, CCM"
+   }
+  ],
+  "footage": [
+   {
+    "title": "Mimi 8mm film titled: NUDE MAMBO DANCE",
+    "url": "https://archive.org/details/nc-40-nude-mambo-dance-mimi-16.27min",
+    "year": 1950,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Vintage cabaret lights",
+   "Brass instruments in a mid-century bandstand",
+   "Monochrome film clips of rumberas dancers",
+   "Crowded wooden dance floors"
+  ],
+  "costume_notes": "Mambo gained high visibility in Mexican rumberas films and legendary New York dance halls such as the Palladium Ballroom, which proclaimed itself 'The Temple of Mambo'. Dancers wore glamorous social evening attire typical of mid-century cabaret and ballroom scenes.",
+  "setting_notes": "The word mambo is traced to Afro-Congolese linguistic roots, signifying a conversation with the gods or a sacred vocal chorus. It became a global social phenomenon, fueling a mid-century 'mambomania' across cabarets, dance halls, and international cinema.",
+  "map": {
+   "country": "Cuba",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4-5-6",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: back",
+   "tempo progression: full"
+  ],
+  "cues": [
+   "march on the spot",
+   "walk forward",
+   "do it again",
+   "to the side",
+   "turn"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "breakdown"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Merengue March",
+    "counts": "1-6",
+    "description": "Marching in place starting with the left foot"
+   },
+   {
+    "name": "Mambo Basic",
+    "counts": "1-4",
+    "description": "Stepping forward and back with basic mambo rhythm"
+   },
+   {
+    "name": "Cha Cha Time Step",
+    "counts": "1-3",
+    "description": "Time steps and Cuban breaks for cha cha"
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mambo_(dance)",
+  "https://www.wikidata.org/wiki/Q333002",
+  "https://es.wikipedia.org/wiki/Mambo_(baile)",
+  "https://fr.wikipedia.org/wiki/Mambo",
+  "https://pt.wikipedia.org/wiki/Mambo",
+  "https://de.wikipedia.org/wiki/Mambo"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "3de06a29a03a6b3ec9b3f72b20c8dd9d0984c38029eb9fd5932ba710bf39a15d",
+ "hero_checked": "pass"
+}

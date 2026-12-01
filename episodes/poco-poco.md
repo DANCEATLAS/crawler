@@ -1,6 +1,6 @@
 # Poco-poco — episode pack
 
-*Status: draft · built 2026-11-21 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; two or more connections; what to avoid / common mistakes
 
@@ -117,7 +117,7 @@ NARRATION: Step 1: Two steps to the right
 NARRATION: Step 2: Two steps to the left
 NARRATION: Footwork from the sources: Two steps right, two steps left, back, forward, turn
 NARRATION: Drill: Side-step rhythm practice
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -188,7 +188,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Two steps to the right
 NARRATION: Step 2: Two steps to the left
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -259,7 +259,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step backward
 NARRATION: Step 2: Step forward
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -326,9 +326,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → full; repetitions per step: about 2
-Cues: 1-2-3; tutup; putar; wave; satu dua tiga empat lima enam tujuh delapan
+Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 4
+Cues: 1-2-3; tutup; putar; wave; satu dua tiga empat lima enam tujuh delapan; right foot open left foot close; open close open clap
 
 Sources (4): https://en.wikipedia.org/wiki/Poco-poco; https://www.wikidata.org/wiki/Q3392977; https://fr.wikipedia.org/wiki/Poco-poco; https://pt.wikipedia.org/wiki/Poco-poco

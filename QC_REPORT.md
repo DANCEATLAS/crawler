@@ -1,5 +1,5 @@
 # QC review queue
-_Generated 2026-11-29T20:14:59Z_
+_Generated 2026-12-01T01:19:42Z_
 
 | slug | gate | score | reasons | duplicate of |
 |---|---|---|---|---|
@@ -36,6 +36,7 @@ _Generated 2026-11-29T20:14:59Z_
 | table-dance | reject | 9.7 | country, judge_score=9.7, not_a_dance |  |
 | cheerleading-in-japan | reject | 9.7 | judge_score=9.7, not_a_dance |  |
 | mudra-afrique | reject | 9.7 | banned_phrasing, sacred_handled, judge_score=9.7, not_a_dance, sacred |  |
+| folk-dances-of-sindh | reject | 9.7 | judge_score=9.7, not_a_dance, sacred |  |
 | right-and-left-grand | reject | 9.65 | insight_concrete, sacred_handled, judge_score=9.65, doubts=1, not_a_dance, sacred |  |
 | grapevine | reject | 9.6 | country, sections_filled, judge_score=9.6, not_a_dance |  |
 | coaster-step | reject | 9.6 | insight_concrete, banned_phrasing, judge_score=9.6, not_a_dance |  |
@@ -65,6 +66,7 @@ _Generated 2026-11-29T20:14:59Z_
 | mexican-folk-dance | reject | 9.45 | not_duplicate, judge_score=9.45, not_a_dance, sacred | baile-folklorico |
 | circle-dance | reject | 9.45 | country, judge_score=9.45, not_a_dance, sacred |  |
 | money-dance | reject | 9.45 | country, sacred_handled, judge_score=9.45, not_a_dance, sacred |  |
+| carol-music | reject | 9.45 | judge_score=9.45, not_a_dance, sacred |  |
 | postmodern-dance | reject | 9.3 | insight_concrete, judge_score=9.3, not_a_dance |  |
 | austrian-folk-dance | reject | 9.3 | judge_score=9.3, not_a_dance |  |
 | tyrolienne | reject | 9.3 | sections_filled, judge_score=9.3, not_a_dance |  |
@@ -93,6 +95,7 @@ _Generated 2026-11-29T20:14:59Z_
 | dagbon-music-and-dance | reject | 8.95 | judge_score=8.95, not_a_dance, sacred |  |
 | italian-folk-dance | reject | 8.95 | judge_score=8.95, not_a_dance |  |
 | ismay-andrews | reject | 8.95 | banned_phrasing, judge_score=8.95, not_a_dance |  |
+| powwow-north-america | reject | 8.95 | judge_score=8.95, not_a_dance, sacred |  |
 | moresche | reject | 8.9 | judge_score=8.9, not_a_dance |  |
 | israeli-dance | reject | 8.85 | judge_score=8.85, not_a_dance |  |
 | variation | reject | 8.85 | country, insight_concrete, sections_filled, judge_score=8.85, not_a_dance |  |
@@ -119,6 +122,7 @@ _Generated 2026-11-29T20:14:59Z_
 | banda-haiti | reject | 8.7 | judge_score=8.7, not_a_dance |  |
 | bwiti-dance | reject | 8.7 | insight_concrete, judge_score=8.7, not_a_dance, sacred |  |
 | prophetic-dance | reject | 8.7 | judge_score=8.7, not_a_dance, sacred |  |
+| latin-dance | reject | 8.7 | judge_score=8.7, not_a_dance |  |
 | party-of-the-people | reject | 8.65 | citations, profile_long_len, sections_filled, judge_score=8.65, not_a_dance |  |
 | the-maid-of-cashmere | reject | 8.65 | sections_filled, sacred_handled, judge_score=8.65, not_a_dance, sacred |  |
 | crow-hop | reject | 8.65 | citations, sections_filled, judge_score=8.65, not_a_dance, sacred |  |
@@ -299,10 +303,6 @@ _Generated 2026-11-29T20:14:59Z_
 | kothammuriyattam | reject | 2.0 | citations, sources, country, profile_long_len, sacred_handled, judge_score=2.0, doubts=2, sacred |  |
 | stamoulo | reject | 2.0 | citations, sources, profile_len, profile_long_len, sections_filled, judge_score=2.0, doubts=2 |  |
 | pavri-nach | reject | 2.0 | citations, sources, country, profile_long_len, sections_filled, judge_score=2.0, doubts=2 |  |
-| dinki-mini | reject | 1.0 | citations, country, insight_len, insight_concrete, profile_len, profile_long_len, sections_filled, region |  |
-| hinde | reject | 1.0 | profile_long_len, sections_filled, judge_score=1.0, doubts=1, not_a_dance |  |
-| kyrgyzstani-dance | reject | 1.0 | insight_len, insight_concrete, profile_len, profile_long_len, sections_filled, judge_score=1.0, doubts=1, harm |  |
-| xianzi | reject | 1.0 | sections_filled, judge_score=1.0, doubts=1, not_a_dance |  |
 
 ## Audit: possible duplicates kept live, need a human (1)
 

@@ -93,11 +93,13 @@
   "sacred_note": "Performers describe themselves as devotees of Lord Shiva and the performance often begins with or centers on religious ballads dedicated to him.",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:crowd_wisdom_weak",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
-   "checked_at": "2026-11-18T21:22:39Z",
-   "soft_fail": []
+   "checked_at": "2026-11-30T23:53:20Z",
+   "soft_fail": [
+    "camera_ok"
+   ]
   },
   "related_slugs": [
    "odissi"
@@ -273,6 +275,6 @@
   "polished": false,
   "file": "episodes/dasakathia.json"
  },
- "fingerprint": "2cb32d3fa8f191ff",
- "updated": "2026-11-30"
+ "fingerprint": "c58469217cba6ab1",
+ "updated": "2026-12-01"
 }

@@ -1,0 +1,170 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "aerials",
+          "fast tempos",
+          "complex holds"
+        ],
+        "counts": "Simple 4-count timing",
+        "duration_minutes": "15",
+        "game_version": "Snow-ball mixer game where children tag partners to music"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "balance challenges",
+          "knees stress",
+          "spins",
+          "jumps"
+        ],
+        "counts": "Simplified 4-count or slow 8-count",
+        "seated_version": "Seated upper-body bounce and hand-connection drills with a partner",
+        "standing_version": "Supported standing basic steps without jumps or deep knee flexion",
+        "tempo_and_range": "Reduced tempo and minimized arm extensions"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "hand-to-hand open connection or embraced closed position",
+      "difficulty": "intermediate",
+      "footwork": "8-count basic structure incorporating rock steps and triple steps",
+      "formation_and_space": "partnered couples moving around a central axis or in a circular pattern",
+      "hips_and_torso": "torso movements and pelvic bounce echoing African American vernacular dance",
+      "levels_and_jumps": "floor steps and advanced aerials/air steps",
+      "partnering": "led through physical connection and weight transfer",
+      "posture": "slight forward inclination with a pronounced downward bounce in the pelvis and heels",
+      "signature_moves": [
+        {
+          "description": "Defining 8-count open position move where partners rotate around a central axis",
+          "name": "Swingout"
+        },
+        {
+          "description": "Acrobatic aerial lift executed in time with the music",
+          "name": "Air step"
+        }
+      ],
+      "tempo_feel": "energetic swing feel, varying from slow blues to rapid tempos",
+      "what_to_avoid": "executing air steps on social dance floors where safety is compromised"
+    },
+    "music_profile": {
+      "instruments": [
+        "horns",
+        "piano",
+        "drums",
+        "bass"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "energetic",
+        "joyful",
+        "swinging"
+      ],
+      "musical_form": "AABA or blues form",
+      "reference_recordings": [
+        {
+          "artist": "Te Roy Williams and His Orchestra",
+          "title": "Lindbergh Hop"
+        },
+        {
+          "artist": "Memphis Jug Band",
+          "title": "Lindberg Hop- Overseas stomp"
+        }
+      ],
+      "rhythm_pattern": "swing eighth notes and syncopated jazz rhythms",
+      "sound_description": "Driven by big band instrumentation featuring wailing horns, a heavy driving rhythm section, and syncopated swing beats that inspire an immediate downward bounce.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "big band swing vocals"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Rock step",
+        "Triple step"
+      ],
+      "formation": "Partnered (open and closed position)",
+      "level_notes": "Focuses on rhythmic bounce, physical connection, and partner communication.",
+      "rhythm": "8-count"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "24caad4f10baa05c7ea97061cd8a6ad15c4d1e6f493681eb549c55f69a18ae57",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do modern digital motion-capture systems capture the subtle weight transfers of Savoy-style bounce without losing the improvisational freedom? Evidence needed: Comparative analysis of motion capture trials in partner swing dancing."
+    ]
+  },
+  "id": "atlas:lindy-hop-usa",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Lindy Hop",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "0557925e1e25cfa2",
+      "next_evidence": "Comparative analysis of motion capture trials in partner swing dancing.",
+      "question": "How do modern digital motion-capture systems capture the subtle weight transfers of Savoy-style bounce without losing the improvisational freedom?",
+      "source": "https://en.wikipedia.org/wiki/Lindy_Hop",
+      "status": "candidate_unreviewed",
+      "why_needed": "Ensure pedagogical tools respect the improvisational nature of African American vernacular dance."
+    }
+  ],
+  "research_file": "research_results/lindy-hop-usa.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "lindy-hop-usa",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lindy_Hop",
+    "https://www.wikidata.org/wiki/Q1134329",
+    "https://es.wikipedia.org/wiki/Lindy_hop",
+    "https://fr.wikipedia.org/wiki/Lindy_hop",
+    "https://pt.wikipedia.org/wiki/Lindy_Hop",
+    "https://de.wikipedia.org/wiki/Lindy_Hop",
+    "https://archive.org/details/danceindexunse_7"
+  ],
+  "state": "researching",
+  "video_evidence": [
+    {
+      "file": "pedagogy/videos/XRmwURoKFrQ.json",
+      "status": "candidate_unreviewed",
+      "url": "https://www.youtube.com/watch?v=XRmwURoKFrQ"
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 # Faroese chain dance — episode pack
 
-*Status: draft · built 2026-11-29 · judge 8.9 · 6/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 8.9 · 6/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; the hero video's vision check; licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Experienced Faroese chain dance leader, knowledgeable in kvæði singing and dance variations, patient and encouraging
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Circle of Stories: The Faroese Chain Dance
 NARRATION: This is Faroese chain dance. Medieval to present.
-ON SCREEN: Hero video, first 10 seconds (__iXQgJencw)
+ON SCREEN: Hero video, first 10 seconds (LjrOFCM2Is8)
 ON SCREEN: Title card: Faroese chain dance · Faroe Islands · Medieval to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Dancers form a continuous circle holding hands, with the right hand o
 NARRATION: The basic step, stígingarstev, involves six rhythmic foot movements to the left: left foot steps forward left, right foot steps to left, left foot steps forward left, right foot follows, right foot steps sideways or backward, left foot follows.
 NARRATION: This pattern repeats steadily to the ballad's rhythm.
 NARRATION: Watch for Stígingarstev, Trokingarstev, Bandadansur.
-ON SCREEN: Hero video full screen, 30–45 s (__iXQgJencw)
+ON SCREEN: Hero video full screen, 30–45 s (LjrOFCM2Is8)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Continuous circle or multiple concentric circles; dancers follow chain's curves, passing face-to-face twice per round
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -320,7 +320,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance is traditionally performed indoors during the dark winter months, from autumn until the start of Lent, often in community halls or private gatherings. At large events like Ólavsøka, the national holiday, the dance takes place outdoors late at night. There is no specific costume mandated, but dancers often wear traditional or everyday clothing suitable for communal folk dancing. The setting emphasizes communal participation rather than performance spectacle.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '__iXQgJencw', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'LjrOFCM2Is8', 'checked_by_vision_model': True, 'title': 'The Faroese Dance'}
 Images: 3 licensed — Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Eileen Sandá / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Eileen Sandá / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Hands overlapping in chain, Feet stamping rhythmically, Concentric circles of dancers, Raised ribbons forming tunnels, Expressive faces reflecting ballad stories
@@ -330,7 +330,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 138 tutorial(s) of the folk-circle family studied · videos studied: 138
+Source: 145 tutorial(s) of the folk-circle family studied · videos studied: 145
 Counting: count the six-bar phrases bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right

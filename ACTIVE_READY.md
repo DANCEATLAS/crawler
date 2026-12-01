@@ -1,8 +1,8 @@
 # Active-ready — the starting line
 
-_Measured 2026-11-30 by `pipeline/readiness.py` (standard AR-1); no model calls. The goal: many thousands._
+_Measured 2026-12-01 by `pipeline/readiness.py` (standard AR-1); no model calls. The goal: many thousands._
 
-## 47 profiles are active-ready
+## 70 profiles are active-ready
 
 Active-ready means the machine has gathered and source-checked everything an AI teaching service needs to write the lesson for that dance. It is not human-reviewed, rights-cleared or platform-tested: that comes after this line (ACTIVE_PROFILE_STANDARD.md).
 
@@ -12,38 +12,38 @@ Since 30 November 2026 a studied video is read against what the dance is (`pipel
 
 | Step | Profiles |
 |---|---:|
-| In the atlas | 1,451 |
-| Researched from sources (in the atlas) | 905 |
-| Published (passed every gate) | 757 |
-| **Active-ready** | **47** |
-| One item short | 81 |
-| Two items short | 74 |
-| Three to five short | 179 |
-| Story-ready, teaching withheld (sacred or restricted) | 86 |
+| In the atlas | 1,471 |
+| Researched from sources (in the atlas) | 937 |
+| Published (passed every gate) | 787 |
+| **Active-ready** | **70** |
+| One item short | 103 |
+| Two items short | 76 |
+| Three to five short | 156 |
+| Story-ready, teaching withheld (sacred or restricted) | 96 |
 
-Video studied so far: 465 lessons, 544 performances.
+Video studied so far: 492 lessons, 594 performances.
 
-Pace over the last two weeks: +21 active-ready a week.
-Pace over the last two weeks: +199 published a week.
+Pace over the last two weeks: +26 active-ready a week.
+Pace over the last two weeks: +198 published a week.
 
 ## What holds profiles back most
 
 | Missing item | Profiles |
 |---|---:|
 | the steps with their counts | 421 |
-| a lesson or performance the machine studied, with timestamps | 271 |
-| what to avoid: common mistakes or safety | 254 |
-| a hero video that passed the vision check | 218 |
-| a licensed picture or licensed footage | 184 |
-| two or more signature moves | 182 |
-| tempo, meter or the teacher's count | 164 |
-| posture | 157 |
-| arms and hands | 123 |
+| what to avoid: common mistakes or safety | 260 |
+| a lesson or performance the machine studied, with timestamps | 243 |
+| a hero video that passed the vision check | 205 |
+| a licensed picture or licensed footage | 183 |
+| two or more signature moves | 172 |
+| tempo, meter or the teacher's count | 154 |
+| posture | 152 |
 | ordered basic steps or a lesson ladder | 122 |
-| the instruments and what the music sounds like | 105 |
-| origins, meaning and occasions, dress and setting — written from sources | 95 |
-| formation and use of space | 58 |
-| known to be living, revived or historical | 28 |
+| arms and hands | 118 |
+| the instruments and what the music sounds like | 101 |
+| origins, meaning and occasions, dress and setting — written from sources | 92 |
+| formation and use of space | 55 |
+| known to be living, revived or historical | 9 |
 
 ## Closest to the line
 
@@ -51,42 +51,42 @@ Pace over the last two weeks: +199 published a week.
 - **Aerial dance** — needs: the steps with their counts
 - **Agwara** — needs: the steps with their counts
 - **Alegrías** — needs: the steps with their counts
+- **Ballet** — needs: a hero video that passed the vision check
 - **Barn dance** — needs: what to avoid: common mistakes or safety
+- **Batuque** — needs: the steps with their counts
 - **Biyelgee** — needs: the steps with their counts
 - **Bugg** — needs: ordered basic steps or a lesson ladder
+- **Cachimbo** — needs: a licensed picture or licensed footage
+- **Cakewalk** — needs: the steps with their counts
 - **Cariñosa** — needs: what to avoid: common mistakes or safety
 - **Carolina shag** — needs: a licensed picture or licensed footage
 - **Chari Dance** — needs: the steps with their counts
-- **Charleston Stroll** — needs: a lesson or performance the machine studied, with timestamps
+- **Charleston** — needs: a hero video that passed the vision check
+- **Charleston** — needs: what to avoid: common mistakes or safety
 - **Chinese square dancing** — needs: the steps with their counts
 - **Choobazi** — needs: the steps with their counts
+- **Chopi Timbila** — needs: the steps with their counts
 - **Chunaengjeon** — needs: the steps with their counts
 - **Cinta Sayang** — needs: a licensed picture or licensed footage
-- **Courante** — needs: known to be living, revived or historical
+- **clog dance** — needs: the steps with their counts
+- **Contact Improvisation** — needs: the steps with their counts
+- **Country Swing** — needs: a licensed picture or licensed footage
 - **Dance of Osman Taka** — needs: the steps with their counts
+- **Danza de la Botella** — needs: the steps with their counts
+- **Danza Prima** — needs: the steps with their counts
 - **Dashing White Sergeant** — needs: a licensed picture or licensed footage
-- **Dikir barat** — needs: the steps with their counts
+- **Dunhuang dance** — needs: the steps with their counts
 - **Dutty Wine** — needs: a licensed picture or licensed footage
 - **Eccentric dance** — needs: the steps with their counts
 - **Ekitaguriro** — needs: what to avoid: common mistakes or safety
 - **Electric Slide** — needs: origins, meaning and occasions, dress and setting — written from sources
+- **Fa’ataupati** — needs: the instruments and what the music sounds like
 - **Fancy Shawl Dance** — needs: what to avoid: common mistakes or safety
 - **Farruca** — needs: a licensed picture or licensed footage
+- **Formation dance** — needs: the steps with their counts
 - **Fouetté** — needs: the instruments and what the music sounds like
 - **Fusion Dance** — needs: what to avoid: common mistakes or safety
 - **Garrotín** — needs: what to avoid: common mistakes or safety
-- **Geommu** — needs: the steps with their counts
-- **Gloving** — needs: the steps with their counts
-- **Gombey** — needs: the steps with their counts
-- **Grotesque dance** — needs: the steps with their counts
-- **Hiplet** — needs: the steps with their counts
-- **Huaylas (Huaylarsh)** — needs: a licensed picture or licensed footage
-- **Hustle** — needs: a hero video that passed the vision check
-- **Improv Tribal Style Belly Dance** — needs: the steps with their counts
-- **J-Setting** — needs: the steps with their counts
-- **Jacking** — needs: a licensed picture or licensed footage
-- **Jota Aragonesa** — needs: known to be living, revived or historical
-- **Kaşık Havası** — needs: the steps with their counts
 
 ## The fifteen items
 

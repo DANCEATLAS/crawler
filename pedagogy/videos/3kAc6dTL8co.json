@@ -1,0 +1,123 @@
+{
+ "youtube_id": "3kAc6dTL8co",
+ "slug": "electric-boogaloo",
+ "dance": "electric boogaloo",
+ "title": "Electric Boogaloo Tutorial Folge 1   Dance Grooves  DASDING",
+ "channel": "Melvin Dickson",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-01T00:18:15Z",
+ "url": "https://www.youtube.com/watch?v=3kAc6dTL8co",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor explains foundational groove concepts verbally while demonstrating movements from a frontal perspective. He breaks down body parts sequentially, adding shoulders and hips to the basic rhythm.",
+  "language": "German",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:04",
+    "segment": "full_demo",
+    "note": "Demonstration of electric boogaloo movement"
+   },
+   {
+    "t": "0:16",
+    "segment": "breakdown",
+    "note": "Explanation of groove and the bring-up step"
+   },
+   {
+    "t": "0:45",
+    "segment": "layering",
+    "note": "Adding shoulder isolation to the movement"
+   },
+   {
+    "t": "1:05",
+    "segment": "layering",
+    "note": "Adding hip movement"
+   },
+   {
+    "t": "1:25",
+    "segment": "other",
+    "note": "Moving and grooving across the floor"
+   }
+  ],
+  "counting_scheme": "base-snare",
+  "cues": [
+   "bring up",
+   "base und snare"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "not being stiff enough with the shoulders"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Bring Up",
+    "counts": "base-snare",
+    "description": "Upward pulsing movement starting from the knees and feet matching the base and snare"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "sequential building from feet to shoulders to hips",
+    "clear demonstrations"
+   ],
+   "what_hinders": [
+    "lacks verbal count breakdowns"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:16",
+    "text": "Fangen wir mal an mit Groove, bring up."
+   },
+   {
+    "t": "0:45",
+    "text": "Hierzu kommen jetzt die Schultern."
+   },
+   {
+    "t": "1:06",
+    "text": "Kommt die Hüfte dazu."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 16,
+    "end_s": 30,
+    "topic": "teaching",
+    "observation": "Instructor talking facing the camera and explaining groove concepts",
+    "viewpoint": "front, unknown if mirrored",
+    "cannot_infer": "weight transfer",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 38,
+    "end_s": 44,
+    "topic": "movement",
+    "observation": "Close-up on feet demonstrating the rhythm",
+    "viewpoint": "front, unknown if mirrored",
+    "cannot_infer": "exact foot pressure",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Building the dance layer by layer from the feet and knees up through the shoulders and hips while emphasizing musicality."
+ },
+ "attempts": 1
+}

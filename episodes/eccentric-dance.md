@@ -1,6 +1,6 @@
 # Eccentric dance — episode pack
 
-*Status: draft · built 2026-11-24 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed)
 
@@ -119,7 +119,7 @@ NARRATION: Step 1: Rubber legging: loosen knees and ankles to snake and wobble t
 NARRATION: Step 2: Oppositional lean: tilt the torso in the opposite direction of traveling feet
 NARRATION: Footwork from the sources: Loose-jointed footwork, rubbery leg shaking, sliding, and syncopated taps combined with snaking foot placements
 NARRATION: Drill: Side-to-side knee softening and snaking
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -189,7 +189,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Rubber legging: loosen knees and ankles to snake and wobble the legs from side to side
 NARRATION: Step 2: Oppositional lean: tilt the torso in the opposite direction of traveling feet
 NARRATION: Drill: Loose-leg crossing strides
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -262,7 +262,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Legmania kick: whip one leg into an elevated comic kick while collapsing the supporting knee
 NARRATION: Step 2: Acrobatic recovery: drop low into a loose contortion and pop back up to standing
 NARRATION: Drill: Air kick into soft-knee landing
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -329,9 +329,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 12 tutorial(s) of the stage-contemporary family studied · videos studied: 12
+Source: 14 tutorial(s) of the stage-contemporary family studied · videos studied: 14
 Counting: 
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → half → full; repetitions per step: about 4
+Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → half → full; repetitions per step: about 3
 Cues: reach out; through the pli; relax the chest; push three and four; up seven down eight; roll six up seven; keep your feet pointed; use your core; lean your body back; pick up one foot; weight is going to transfer; slide back
 
 Sources (2): https://en.wikipedia.org/wiki/Eccentric_dance; https://www.wikidata.org/wiki/Q19571554

@@ -1,6 +1,6 @@
 # Booger Dance — episode pack
 
-*Status: withheld-chapters · built 2026-11-27 · judge 8.95 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-01 · judge 8.95 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; the music & instruments section; two or more connections
 
@@ -21,7 +21,7 @@ MUSIC: theme (30 s)
 NARRATION: The Booger Dance is a traditional Cherokee practice that was performed until the 20th century.
 NARRATION: After a period of abandonment, the dance has been recently resurrected by the Cherokee community.
 ON SCREEN: Map: United States · North America
-ON SCREEN: Image 1 with attribution
+ON SCREEN: Image — MISSING
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -47,7 +47,7 @@ NEEDS: music_and_instruments, tempo, meter
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Performers wear masks fashioned from gourds, animal skins, or buckeye wood.
 NARRATION: The dance takes place at night, usually in late fall or winter, around a campfire.
-ON SCREEN: Image gallery: 1 licensed images with attribution
+ON SCREEN: Images — MISSING
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
@@ -89,7 +89,7 @@ Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric onl
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: MISSING
-Images: 1 licensed — Unknown authorUnknown author or not provided / Wikimedia Commons / Public domain (Public domain)
+Images: 0 licensed
 Footage: MISSING
 
 Costume notes: Performers wear masks fashioned from gourds, animal skins, or buckeye wood. The dance takes place at night, usually in late fall or winter, around a campfire.
@@ -98,9 +98,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 20 tutorial(s) of the ritual-sacred family studied · videos studied: 20
+Source: 26 tutorial(s) of the ritual-sacred family studied · videos studied: 26
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: uno dos; stretch one and two; lift three and four; shift your weight; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; criss-cross now; forward and back; plant the left foot
+Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors
 
 Sources (2): https://en.wikipedia.org/wiki/Booger_dance; https://www.wikidata.org/wiki/Q16208918

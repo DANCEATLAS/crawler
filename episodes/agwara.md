@@ -1,6 +1,6 @@
 # Agwara — episode pack
 
-*Status: draft · built 2026-11-29 · judge 9.85 · 7/7 claims verified · narration polished by the model and verified*
+*Status: draft · built 2026-12-01 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; two or more connections
 
@@ -11,7 +11,7 @@
 ## Episode 1 · Meet Agwara · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The trumpets of the mud-smearers.
+NARRATION: The Trumpets of the Mud-Smearers
 NARRATION: This is Agwara. Pre-colonial to present.
 ON SCREEN: Hero video, first 10 seconds (5zkeepMiErg)
 ON SCREEN: Title card: Agwara · Uganda · Pre-colonial to present
@@ -20,7 +20,7 @@ MUSIC: theme (30 s)
 ### 2. Where and when (70 s) · `where`
 NARRATION: The dance originated from the Alur people's process of mixing and smearing mud on their houses.
 NARRATION: Over time, these utilitarian movements were refined into a formal dance.
-NARRATION: It became a royal tradition performed for the Rwot, the king, and was historically used in rituals to appease gods for rain or successful harvests.
+NARRATION: It became a royal tradition performed for the Rwot (King) and was historically used in rituals to appease gods for rain or successful harvests.
 ON SCREEN: Map: Uganda · Africa
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
@@ -36,17 +36,17 @@ MUSIC: underscore
 NARRATION: Dancers perform in linear and circular formations.
 NARRATION: The technique involves specific twisting of the legs and waist.
 NARRATION: Both men and women participate, often wearing ankle bells to provide a percussive accompaniment to their footwork.
-NARRATION: Watch for the mud-smearing twist.
+NARRATION: Watch for Mud-smearing twist.
 ON SCREEN: Hero video full screen, 30–45 s (5zkeepMiErg)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Linear and circular formations.
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: The dance is named after the agwara horns, which are long trumpets.
+NARRATION: The dance is named after the 'agwara' horns, which are long trumpets.
 NARRATION: These are accompanied by drums.
-NARRATION: Listen for the agwara horns, drums, and ankle bells.
-NARRATION: The sound is dominated by the resonant, heraldic tones of long wooden trumpets and the steady pulse of drums, punctuated by the sharp, metallic jingling of dancers' ankle bells.
+NARRATION: Listen for the Agwara horns (long trumpets), Drums, Ankle bells.
+NARRATION: The sound is dominated by the resonant, heraldic tones of long wooden trumpets (agwara) and the steady pulse of drums, punctuated by the sharp, metallic jingling of dancers' ankle bells.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: Percussive footwork accented by ankle bells against a melodic trumpet backdrop.
@@ -61,15 +61,15 @@ ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 
 MUSIC: underscore
 
 ### 7. The people (60 s) · `people`
-NARRATION: The Rwot, the king of the Alur, is the central figure for whom the royal versions of the dance are performed.
-NARRATION: There are three primary variants: Kwaya and Mbaka, which are competitive and royal forms lasting two days, and Selewa, which is a shorter form used for general thanksgiving.
+NARRATION: The Rwot (King of the Alur) is the central figure for whom the royal versions of the dance are performed.
+NARRATION: There are three primary variants: 'Kwaya' and 'Mbaka', which are competitive and royal forms lasting two days, and 'Selewa', which is a shorter form used for general thanksgiving.
 NARRATION: The dance is a traditional heritage of the Alur people of Northern Uganda and the West Nile sub-region.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Agwara is in the same region as Otole, another traditional dance from Northern Uganda and the West Nile.
+NARRATION: Agwara is same region of Otole: Another traditional dance from Northern Uganda/West Nile.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
@@ -77,7 +77,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Stand in a linear or circular formation with ankle bells attached.
 NARRATION: Initiate a rhythmic twisting motion of the waist.
-NARRATION: Count it.
+NARRATION: Count it: .
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -85,16 +85,16 @@ MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover how the Alur people of Uganda transformed the labor of building homes into a thunderous royal dance of trumpets and twisting rhythms.
-NARRATION: Sources: two references are listed with the profile.
+NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
 ## Chapter 1 · First steps — Master the waist twist · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1, first steps. Today: Master the waist twist.
+NARRATION: Chapter 1 — First steps. Today: Master the waist twist.
 NARRATION: Level: 1. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A respected Alur elder or cultural leader who emphasizes the connection between hard work, mud-smearing, and royal grace.
+NARRATION: Your instructor: A respected Alur elder or cultural leader who emphasizes the connection between hard work (mud-smearing) and royal grace.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -151,7 +151,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now master the waist twist.
+NARRATION: You can now: Master the waist twist.
 NARRATION: Agwara is performed for royal celebrations, clan competitions, and thanksgiving for good harvests.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -161,9 +161,9 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — Coordinate legs and bells · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2, building the dance. Today: Coordinate legs and bells.
+NARRATION: Chapter 2 — Building the dance. Today: Coordinate legs and bells.
 NARRATION: Level: 2. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A respected Alur elder or cultural leader who emphasizes the connection between hard work, mud-smearing, and royal grace.
+NARRATION: Your instructor: A respected Alur elder or cultural leader who emphasizes the connection between hard work (mud-smearing) and royal grace.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -190,7 +190,7 @@ MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Mud-smearing twist: A rhythmic twisting of the waist and legs derived from the physical action of applying mud to house walls.
-NARRATION: Drill: Focus on the twist of the foot as it hits the ground to maximize bell sound.
+NARRATION: Drill: Focus on the 'twist' of the foot as it hits the ground to maximize bell sound.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -218,8 +218,8 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now coordinate legs and bells.
-NARRATION: The Rwot, the king of the Alur, is the central figure for whom the royal versions of the dance are performed.
+NARRATION: You can now: Coordinate legs and bells.
+NARRATION: The Rwot (King of the Alur) is the central figure for whom the royal versions of the dance are performed.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -228,9 +228,9 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — Formation movement · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3, dancing it fully. Today: Formation movement.
+NARRATION: Chapter 3 — Dancing it fully. Today: Formation movement.
 NARRATION: Level: 3. Difficulty of the dance overall: intermediate.
-NARRATION: Your instructor: A respected Alur elder or cultural leader who emphasizes the connection between hard work, mud-smearing, and royal grace.
+NARRATION: Your instructor: A respected Alur elder or cultural leader who emphasizes the connection between hard work (mud-smearing) and royal grace.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -286,7 +286,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now master formation movement.
+NARRATION: You can now: Formation movement.
 NARRATION: The dance is a traditional heritage of the Alur people of Northern Uganda and the West Nile sub-region.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -316,7 +316,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 138 tutorial(s) of the folk-circle family studied · videos studied: 138
+Source: 145 tutorial(s) of the folk-circle family studied · videos studied: 145
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right

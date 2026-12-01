@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "apache",
  "name": "Apache",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "FR"
@@ -45,18 +45,11 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Apache_(dance)",
   "wikidata_qid": "Q3702326",
   "unesco": false,
-  "hero_video_youtube_id": "BGZmiRSJnzY",
+  "hero_video_youtube_id": "NPShAmfCafw",
   "video_stack": [
    {
-    "youtube_id": "BGZmiRSJnzY",
-    "role": "hero",
-    "title": "Just Dance 3 - Apache (Jump On It) by The Sugarhill Gang",
-    "channel": "JUST LIAMZ",
-    "hd": false
-   },
-   {
     "youtube_id": "NPShAmfCafw",
-    "role": "rendition",
+    "role": "hero",
     "title": "\"L'Apache\" (French Apache Dance) by Michael and Evita",
     "channel": "Marg b",
     "hd": true
@@ -116,10 +109,10 @@
   ],
   "movie_ready": true,
   "tradition_status": "revived",
-  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-17T21:00:50Z",
+   "verdict": "pass",
+   "checked_at": "2026-11-30T23:51:18Z",
    "soft_fail": [
     "hd"
    ]
@@ -375,23 +368,11 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
+   "posture": "performance",
    "study_video": "lesson"
   }
  },
@@ -544,6 +525,13 @@
    ],
    "steps": [
     {
+     "name": "Apache step",
+     "counts": "5-6-7-8",
+     "description": "Pick up one foot, step out to the side, transfer weight to that foot, and slide the supporting foot back; Arms swing naturally with the movement",
+     "t": "0:47",
+     "seconds": 47
+    },
+    {
      "name": "Apache Toprock Step",
      "counts": "5-6-7-8",
      "description": "A right-to-left stepping movement with weight transfer and sliding foot action."
@@ -589,9 +577,81 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 12,
+    "to_s": 492,
+    "asked_on": "2026-12-01",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "NPShAmfCafw",
+   "url": "https://www.youtube.com/watch?v=NPShAmfCafw",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "A formal, indoor event with guests in evening wear, likely a gala or reception in a library or ballroom.",
+    "dancers": "One couple, a man and a woman.",
+    "formation_and_space": "The couple performs in a central open space, moving around each other and across the floor.",
+    "posture": "The dancers maintain a dynamic, upright posture that shifts into aggressive, low-to-the-ground stances during combat sequences.",
+    "footwork": "The footwork is varied, including rhythmic stepping, quick pivots, and lunges, often synchronized with the music's beat, though the acrobatic nature makes precise footwork difficult to track.",
+    "arms_and_hands": "Arms are used for dramatic gestures, mock strikes, and to facilitate lifts and throws; hands are often used to grip the partner.",
+    "hips_and_torso": "The torso is active, with frequent twists, bends, and leans, especially during the lifts and dramatic falls.",
+    "partnering": "The dance is highly physical, involving close contact, lead-and-follow, and complex acrobatic partnering, including lifts, throws, and mock combat.",
+    "levels_jumps_turns": "The dance features significant level changes, including floor work, dramatic falls, and high-impact lifts and throws.",
+    "costume_and_props": "The woman wears a black dress and red shoes; the man wears a striped shirt and grey trousers.",
+    "cannot_infer": "The fast-paced, acrobatic nature of the dance and the camera's movement make it difficult to discern specific, subtle footwork or the exact mechanics of every lift.",
+    "music_heard": {
+     "instruments": [
+      "accordion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 1,
+      "end_s": 15,
+      "what": "The woman performs a series of rhythmic, aggressive steps while holding a small purse."
+     },
+     {
+      "start_s": 115,
+      "end_s": 125,
+      "what": "The man lifts the woman, and she performs a dramatic, acrobatic flip."
+     },
+     {
+      "start_s": 133,
+      "end_s": 136,
+      "what": "The man dips the woman, and she extends her leg high in the air."
+     },
+     {
+      "start_s": 202,
+      "end_s": 205,
+      "what": "The man dips the woman, and she arches her back deeply."
+     },
+     {
+      "start_s": 244,
+      "end_s": 247,
+      "what": "The man lifts the woman, and she performs a full rotation in the air."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
     "checked_by_a_person": false
    }
   }
@@ -600,11 +660,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/apache.json"
  },
- "fingerprint": "f527884253b16898",
- "updated": "2026-11-30"
+ "fingerprint": "37af832acbabfb38",
+ "updated": "2026-12-01"
 }

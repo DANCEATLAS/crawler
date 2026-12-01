@@ -51,11 +51,9 @@
   "pipeline_version": "v3.3",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-03T18:27:26Z",
-   "soft_fail": [
-    "hd"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-11-30T23:58:59Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "khon",
@@ -66,7 +64,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 1,
+  "have": 2,
   "of": 15,
   "missing": [
    {
@@ -118,15 +116,11 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
   ]
  },
- "fingerprint": "0aae0080c33ceda9",
- "updated": "2026-11-30"
+ "fingerprint": "72d2cd410beae3a1",
+ "updated": "2026-12-01"
 }

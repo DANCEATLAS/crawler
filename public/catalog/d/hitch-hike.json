@@ -307,9 +307,100 @@
    }
   ],
   "via": {
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "mkzRxtFjitg",
+   "url": "https://www.youtube.com/watch?v=mkzRxtFjitg",
+   "title": "ロックダンスの基本｜ヒッチハイクのやり方 - Basic Movement of Locking | How to Hitchhike",
+   "channel": "Locking - BS",
+   "analysed_on": "2026-12-01",
+   "level": "beginner",
+   "language": "Japanese",
+   "parts": [
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "intro",
+     "note": "Introduction by the instructor BS."
+    },
+    {
+     "t": "0:35",
+     "seconds": 35,
+     "segment": "breakdown",
+     "note": "Step-by-step breakdown of the hitchhike."
+    },
+    {
+     "t": "0:55",
+     "seconds": 55,
+     "segment": "mistakes",
+     "note": "Key points on body posture and weight shift."
+    },
+    {
+     "t": "1:23",
+     "seconds": 83,
+     "segment": "other",
+     "note": "Additional tip on face direction."
+    },
+    {
+     "t": "2:16",
+     "seconds": 136,
+     "segment": "music_practice",
+     "note": "Practicing the movement to music."
+    },
+    {
+     "t": "3:00",
+     "seconds": 180,
+     "segment": "recap",
+     "note": "Closing remarks and call to action."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Hitchhike",
+     "description": "Roll the wrist and move the thumb over to the opposite side while shifting weight."
+    }
+   ],
+   "cues": [
+    "右手でトゥエル",
+    "グットの形",
+    "右側に体重"
+   ],
+   "images": [
+    "車に乗せてくれる",
+    "通り過ぎる車"
+   ],
+   "common_mistakes": [
+    "棒立ちになってやってしまうこと"
+   ],
+   "teacher_style": "The teacher presents the steps in a clear, structured sequence starting with a verbal overview and breaking down each motion. He follows up with common tips on posture and gaze, finishing with a demonstration alongside music.",
+   "distinctive_method": "Breaking down the movement by first addressing hand placement, then layering body weight shifts and face orientation.",
+   "what_works": [
+    "Clear breakdown of posture and weight distribution tips."
+   ],
+   "what_hinders": [
+    "Lack of explicit counts or rhythm cues during breakdown."
+   ],
+   "evidence": [
+    {
+     "start_s": 38,
+     "end_s": 54,
+     "topic": "movement",
+     "observation": "Instructor demonstrates the arm movement and thumbs-up shape while explaining step execution.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "exact weight transfer details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "hqukP-JABKI",
@@ -362,6 +453,6 @@
   "polished": false,
   "file": "episodes/hitch-hike.json"
  },
- "fingerprint": "bf65f5a7af0433ba",
- "updated": "2026-11-25"
+ "fingerprint": "91e6ec4ab7682587",
+ "updated": "2026-12-01"
 }

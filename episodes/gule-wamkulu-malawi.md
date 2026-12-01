@@ -1,6 +1,6 @@
 # Gule Wamkulu — episode pack
 
-*Status: withheld-chapters · built 2026-11-28 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; two or more connections
 
@@ -105,9 +105,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 20 tutorial(s) of the ritual-sacred family studied · videos studied: 20
+Source: 26 tutorial(s) of the ritual-sacred family studied · videos studied: 26
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: uno dos; stretch one and two; lift three and four; shift your weight; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; criss-cross now; forward and back; plant the left foot
+Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors
 
 Sources (6): https://en.wikipedia.org/wiki/Nyau; https://www.wikidata.org/wiki/Q2104822; https://pt.wikipedia.org/wiki/Gule_Wamkulu; https://es.wikipedia.org/wiki/Gule_Wamkulu; https://fr.wikipedia.org/wiki/Gule_Wamkulu; https://ich.unesco.org/en/RL/00142

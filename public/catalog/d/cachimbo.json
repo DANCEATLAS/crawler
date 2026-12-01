@@ -233,28 +233,168 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "arms": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "9L_BgA_3BqU",
+   "url": "https://www.youtube.com/watch?v=9L_BgA_3BqU",
+   "title": "Taller práctico: Cómo bailar cachimbo",
+   "channel": "Centro Caminos",
+   "analysed_on": "2026-12-01",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces herself and the dance."
+    },
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the basic steps and handkerchief movement."
+    },
+    {
+     "t": "0:58",
+     "seconds": 58,
+     "segment": "breakdown",
+     "note": "The teacher explains the structure of the dance."
+    },
+    {
+     "t": "3:25",
+     "seconds": 205,
+     "segment": "context",
+     "note": "The teacher explains the roles of the man and woman."
+    },
+    {
+     "t": "3:36",
+     "seconds": 216,
+     "segment": "full_demo",
+     "note": "The teacher and a partner perform the full dance."
+    },
+    {
+     "t": "5:18",
+     "seconds": 318,
+     "segment": "other",
+     "note": "The teacher provides cultural context and attire recommendations."
+    }
+   ],
+   "steps": [
+    {
+     "name": "pasos base",
+     "counts": "1-2-3-4",
+     "description": "Basic steps with handkerchief movement."
+    },
+    {
+     "name": "círculo",
+     "counts": "1-2-3-4",
+     "description": "A small circle with the partner."
+    },
+    {
+     "name": "saludo",
+     "counts": "1-2-3-4",
+     "description": "A small reverence to the partner."
+    },
+    {
+     "name": "desprecio",
+     "counts": "1-2-3-4",
+     "description": "A small displacement."
+    },
+    {
+     "name": "torero",
+     "counts": "1-2-3-4",
+     "description": "A simulated bullfight with circles and rotations."
+    }
+   ],
+   "cues": [
+    "siempre al ritmo de la música",
+    "cabeza arriba y buena postura",
+    "pie por delante y un poco agachado"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions for each section of the dance. She maintains a calm and encouraging tone throughout the tutorial.",
+   "distinctive_method": "The teacher uses a partner to demonstrate the interaction between dancers, which is crucial for this courtship dance.",
+   "what_works": [
+    "The teacher breaks the dance into distinct, manageable sections.",
+    "The teacher provides clear, step-by-step instructions."
+   ],
+   "what_hinders": [
+    "The video lacks slow-motion demonstrations for complex steps."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of the camera and introduces the dance.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 20,
+     "end_s": 30,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the handkerchief movement.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 45,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic footwork.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 115,
+     "end_s": 125,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the circle step.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 340,
+     "end_s": 350,
+     "topic": "movement",
+     "observation": "The teacher and partner demonstrate the greeting.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 400,
+     "end_s": 410,
+     "topic": "movement",
+     "observation": "The teacher and partner demonstrate the rotation.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "hpMRdBeYj0w",
@@ -307,6 +447,6 @@
   "polished": false,
   "file": "episodes/cachimbo.json"
  },
- "fingerprint": "e50dc788c4858556",
- "updated": "2026-11-29"
+ "fingerprint": "003f789f854215bf",
+ "updated": "2026-12-01"
 }

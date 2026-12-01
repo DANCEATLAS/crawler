@@ -1,8 +1,8 @@
 # Treble reel — episode pack
 
-*Status: draft · built 2026-11-29 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed images (3 needed); notable figures
+**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced, highly disciplined Irish stepdance champion focusing on rhythm precision and bodily posture.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Thunder of the Heels: The Irish Treble Reel
 NARRATION: This is Treble reel. 18th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (woLSpd61sC0)
 ON SCREEN: Title card: Treble reel · Ireland · 18th century to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: The treble reel is an energetic, fast-paced hard-shoe competitive and
 NARRATION: Unlike soft-shoe reels, dancers wear heavy hard shoes equipped with dense tips and heels to stamp, beat, and click rhythms into the floor.
 NARRATION: The body maintains a strict upright posture with arms typically held steady by the sides, isolating the rapid foot movement.
 NARRATION: Watch for Treble.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (woLSpd61sC0)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Solo line or stage movement along linear paths.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -319,7 +319,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Treble reels are performed on stage in Irish dance competitions (feiseanna) and formal theatrical shows, as well as informal performance showcases. Dancers wear specialised hard shoes featuring hardened toes and heels designed for crisp sound projection. In competition, dancers wear detailed solo dresses or tailored vests and trousers, emphasizing clean lines and vertical stability while the lower legs execute fast rhythmic patterns.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'woLSpd61sC0', 'checked_by_vision_model': True, 'title': 'Treble Reel Irish Dance by Rince na Chroi at 2018 St. Paul Irish Fair'}
 Images: 1 licensed — Skubik at English Wikipedia / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: treble reel at American Legion in Woodbridge — https://archive.org/details/youtube-yIyFpmW7558
 Motifs: Extreme close-ups on hard shoe tips hitting wooden floors., Vertical split frame showing motionless upper body versus ultra-fast feet., Sheet music animated with highlighted 1st and 3rd beat accents.
@@ -329,7 +329,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 138 tutorial(s) of the folk-circle family studied · videos studied: 138
+Source: 145 tutorial(s) of the folk-circle family studied · videos studied: 145
 Counting: count the 2/2 or 4/4 bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right

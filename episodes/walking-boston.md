@@ -1,6 +1,6 @@
 # Walking Boston — episode pack
 
-*Status: draft · built 2026-11-29 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; a hero video; licensed reference footage; the costume & setting section; notable figures
 
@@ -113,7 +113,7 @@ NARRATION: Step 1: Step forward (man) or backward (lady) on the count of one, tw
 NARRATION: Step 2: Rise on toes with each step.
 NARRATION: Footwork from the sources: Walking steps, balancing, skipping, and pivoting.
 NARRATION: Drill: Walk in place to 3/4 time.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -184,7 +184,7 @@ NEEDS: tempo
 NARRATION: Step 1: Step forward (man) or backward (lady) on the count of one, two, three.
 NARRATION: Step 2: Rise on toes with each step.
 NARRATION: Drill: Practice weight transfer without moving the trailing foot.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -256,7 +256,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Balance by shifting weight between feet without bringing the trailing foot forward or backward.
 NARRATION: Step 2: Pivot on the man's right foot (lady's left) to perform turns.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -324,7 +324,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 22 tutorial(s) of the ballroom-partner family studied · videos studied: 22
 Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: walk walk; aprovechar la inercia; todo tiene que ir fluido; no se debera cortar el movimiento; step point; side by side; quick quick slow; push with the palm; use your right arm; slightly activate the arm; side with the left; bring it in
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
+Cues: walk walk; triple step; step point; side by side; quick quick slow; push with the palm; use your right arm; slightly activate the arm; side with the left; bring it in; switch weight; change weight onto the left
 
 Sources (2): https://en.wikipedia.org/wiki/Walking_Boston; https://www.wikidata.org/wiki/Q7962441

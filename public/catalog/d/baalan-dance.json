@@ -70,11 +70,9 @@
   "movie_ready": false,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-15T17:59:53Z",
+   "verdict": "pass",
+   "checked_at": "2026-11-30T23:48:51Z",
    "soft_fail": [
-    "hd",
-    "not_talking_head",
     "camera_ok"
    ]
   }
@@ -137,7 +135,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 2,
+  "have": 3,
   "of": 6,
   "missing": [
    {
@@ -147,10 +145,6 @@
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "picture",
@@ -163,11 +157,11 @@
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/baalan-dance.json"
  },
- "fingerprint": "4d35815c2c768431",
- "updated": "2026-11-30"
+ "fingerprint": "5fc5646507401481",
+ "updated": "2026-12-01"
 }

@@ -49,8 +49,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-05",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -85,8 +85,6 @@
     "description": "Letkajenkkaa tanssitaan itsenäisyyspäivän vastaanotolla."
    }
   ],
-  "needs_eyes_on": true,
-  "sacred_note": "not applicable",
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
@@ -295,24 +293,67 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "formation": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "AZxL4rdeJ44",
+   "url": "https://www.youtube.com/watch?v=AZxL4rdeJ44",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "A large, formal hall with wooden floors, chandeliers, and paintings on the walls, likely a public or civic building.",
+    "dancers": "Six dancers, mixed men and women, in a single line.",
+    "formation_and_space": "A single line, moving in a conga-style procession around the room.",
+    "posture": "Upright torso, knees slightly bent to facilitate the hopping motion.",
+    "footwork": "A rhythmic sequence of two kicks with the left foot, two kicks with the right foot, followed by a series of small hops or jumps forward.",
+    "arms_and_hands": "Each dancer holds the shoulders of the person in front of them.",
+    "hips_and_torso": "The torso remains relatively stable while the hips and legs move in rhythm with the hops.",
+    "partnering": "The dancers maintain contact by holding the shoulders of the person in front, forming a chain.",
+    "levels_jumps_turns": "The dance consists primarily of small, rhythmic hops and jumps; no floor work or complex turns are visible.",
+    "costume_and_props": "Formal attire: men in tuxedos, women in long evening gowns.",
+    "cannot_infer": "The exact weight transfer is difficult to determine due to the camera angle and the long, flowing dresses worn by the women.",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "bass",
+      "drums"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "The line of dancers performs a rhythmic sequence of two kicks with the left foot followed by two kicks with the right foot."
+     },
+     {
+      "start_s": 17,
+      "end_s": 22,
+      "what": "Close-up of the footwork showing the repetitive hopping and kicking pattern."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -322,6 +363,6 @@
   "polished": false,
   "file": "episodes/letkajenkka.json"
  },
- "fingerprint": "a0fbba75614cace2",
- "updated": "2026-11-24"
+ "fingerprint": "e1c0063004231494",
+ "updated": "2026-12-01"
 }

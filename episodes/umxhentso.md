@@ -1,8 +1,8 @@
 # Umxhentso — episode pack
 
-*Status: withheld-chapters · built 2026-11-27 · judge 9.45 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-01 · judge 9.45 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); the how-it-is-danced section; notable figures; lineage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); the how-it-is-danced section; notable figures; lineage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable cultural practitioner from the Eastern Cape.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Rhythms of the Transkei
 NARRATION: This is Umxhentso. Traditional.
-ON SCREEN: Hero video, first 10 seconds (dt6uRc_T8S4)
+ON SCREEN: Hero video, first 10 seconds (T6Uvu6f7Y4A)
 ON SCREEN: Title card: Umxhentso · South Africa · Traditional
 MUSIC: theme (30 s)
 
@@ -33,7 +33,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Ukutyityimba.
-ON SCREEN: Hero video full screen, 30–45 s (dt6uRc_T8S4)
+ON SCREEN: Hero video full screen, 30–45 s (T6Uvu6f7Y4A)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced
@@ -97,7 +97,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'dt6uRc_T8S4', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'T6Uvu6f7Y4A', 'checked_by_vision_model': True, 'title': 'Sinovuyo Traditional Dancers_ Xhosa Traditional Singing And Dancing'}
 Images: 1 licensed — Mabindla / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: File:AmaXhosa traditional dance.webm — https://upload.wikimedia.org/wikipedia/commons/b/bc/AmaXhosa_traditional_dance.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Beaded umbhaco garments, Bare feet on earth, Reed whistles
@@ -107,9 +107,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 20 tutorial(s) of the ritual-sacred family studied · videos studied: 20
+Source: 26 tutorial(s) of the ritual-sacred family studied · videos studied: 26
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: uno dos; stretch one and two; lift three and four; shift your weight; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; criss-cross now; forward and back; plant the left foot
+Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors
 
 Sources (2): https://en.wikipedia.org/wiki/Umxhentso; https://www.wikidata.org/wiki/Q20982044

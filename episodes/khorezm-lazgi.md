@@ -1,6 +1,6 @@
 # Khorezm Lazgi — episode pack
 
-*Status: draft · built 2026-11-26 · judge 10.0 · 4/4 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 10.0 · 4/4 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; two or more connections
 
@@ -29,6 +29,7 @@ MUSIC: underscore
 NARRATION: Lazgi serves as a cultural expression of Khorezmian identity.
 NARRATION: It is performed to demonstrate heroic and courageous traits in men and lyrical, humorous traits in women.
 NARRATION: It is also linked to the legend of the soul's creation.
+NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 

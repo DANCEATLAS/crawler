@@ -1,13 +1,106 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "acrobatic elements",
+          "deep bends"
+        ],
+        "counts": "4-count",
+        "duration_minutes": "3",
+        "game_version": "Circle calling game shouting refrains like Bale-Bale with simple arm thrusts"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "leaps",
+          "vigorous kicks",
+          "extreme spine bends"
+        ],
+        "counts": "4-count steady rhythm",
+        "seated_version": "Seated upper-body version focusing on upraised arm and shoulder movements",
+        "standing_version": "Supported standing stepping without leaps or vigorous kicks",
+        "tempo_and_range": "Reduced tempo and smaller range of motion for arms and torso"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Verify syncopated arm and shoulder timing against dhol drum accents",
+          "source": "https://en.wikipedia.org/wiki/Bhangra_(dance)"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Execute upraised arm and shoulder thrusts in a circle formation",
+          "source": "https://en.wikipedia.org/wiki/Bhangra_(dance)"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Basic cardiovascular endurance for vigorous movement",
+          "source": "https://en.wikipedia.org/wiki/Bhangra_(dance)"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Communal circle performance with vocal call-and-response refrains",
+          "source": "https://archive.org/details/celebrationoflif0000pani"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "upraised, thrusting arm or shoulder movements",
+      "difficulty": "intermediate",
+      "footwork": "vigorous kicks, leaps, and bends of the body",
+      "formation_and_space": "performed in a circle in an open place",
+      "hips_and_torso": "bends of the body",
+      "levels_and_jumps": "incorporates leaps and acrobatic elements",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Vigorous kicks, leaps, and bends of the body paired with upraised thrusting arm movements",
+          "name": "Kicks and Leaps"
+        }
+      ],
+      "tempo_feel": "enlivening and vigorous",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "dhol",
+        "cymbals",
+        "chimta"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "energetic",
+        "exhilarating",
+        "syncopated"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "syncopated with accents on weak beats and a swinging character",
+      "sound_description": "Driven by the double-headed dhol drum played with a heavy beater and a lighter stick, creating a syncopated, swinging rhythm accompanied by short sung couplets and energetic vocal refrains.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "short sung couplets (boliyan, boll, dhola) and shouted refrains like Bale-Bale, Oai-Oai, and U hun-Uhun"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Vigorous kicks",
+        "Leaps",
+        "Bends of the body",
+        "Upraised thrusting arm movements",
+        "Shoulder movements"
+      ],
+      "formation": "Circle",
+      "level_notes": "Traditional community form in a circle; modern staged forms incorporate free-form footwork and acrobatic sequences.",
+      "rhythm": "Syncopated with accents on the weak beats, creating a swinging character"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "594b38afd66a4ff0ba53c01aba62debca10827611640fdb391cf07473b9e3bd1",
+  "fingerprint": "6a1f28104f4b8e21589153b0f7a6dbc6ea41c27b15e8ca23537ed951557a5d56",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +108,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture, what_to_avoid",
+      "music_structure: meter",
+      "Investigate: What specific tempo ranges characterize traditional bhangra dhol rhythms? Evidence needed: Ethnomusicological field recordings and dhol instructional archives."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,8 +136,18 @@
   ],
   "music_options": [],
   "name": "Bhangra",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "89dc06bf7a93f507",
+      "next_evidence": "Ethnomusicological field recordings and dhol instructional archives.",
+      "question": "What specific tempo ranges characterize traditional bhangra dhol rhythms?",
+      "source": "https://en.wikipedia.org/wiki/Bhangra_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources describe the syncopated swinging character but lack exact BPM measurements."
+    }
+  ],
+  "research_file": "research_results/bhangra.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +159,8 @@
   "slug": "bhangra",
   "sources": [
     "https://en.wikipedia.org/wiki/Bhangra_(dance)",
-    "https://www.britannica.com/art/bhangra"
+    "https://www.wikidata.org/wiki/Q13479601",
+    "https://archive.org/details/celebrationoflif0000pani"
   ],
   "state": "researching",
   "video_evidence": [

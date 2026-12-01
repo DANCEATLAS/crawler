@@ -1,0 +1,135 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Gestures corresponding to Islamic prayer call (banku) and namaz offerings",
+      "difficulty": "advanced",
+      "footwork": "footwork not described in sources",
+      "formation_and_space": "Solo ritual space within Hindu temple courtyards and tharavadu compounds",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Lying or kneeling positions associated with namaz prayer postures",
+      "partnering": "None",
+      "posture": "Includes body postures of Islamic prayer (namaz)",
+      "signature_moves": [
+        {
+          "description": "Vocal and gestural enactment of the Islamic call to prayer within the sacred ritual precinct",
+          "name": "Banku offering"
+        },
+        {
+          "description": "Performance of ritual prayer positions as part of the Theyyam divine presentation",
+          "name": "Namaz enactment"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Do not perform or copy sacred ritual acts or prayer recitations outside of traditional lineage permissions."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "reverent",
+        "devotional",
+        "ritualistic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Vocal recitation of the banku combined with spoken storytelling dialogues delivered in local Malayalam dialects, accompanied by traditional ritual drum sequences standard to North Malabar shrine ceremonies.",
+      "tempo_bpm": "",
+      "vocal_style": "Vocal recitation of Islamic prayer call (banku) and spoken ritual dialogues"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Solo performer facing sacred shrine ground and congregation",
+      "level_notes": "Ritual performance restricted to designated traditional caste lineage members.",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "75962e3ed764ca04d78bbc9c49227e2ecc8cf6d7403dfcfffe38195e4c585d97",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What primary percussion instruments (such as Chenda or Tudi) accompany the Mappila Theyyam performance? Evidence needed: Ethnomusicological studies of ritual music in North Malabar shrines."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific movement sequences and footwork patterns accompany the vocal dialogues in Mappila Theyyam variants? Evidence needed: Field video analysis of live Mappila Theyyam performances at Kasaragod shrines."
+    ]
+  },
+  "id": "atlas:mappila-theyyam",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Mappila Theyyam",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "bc95917ed1445ea6",
+      "next_evidence": "Field video analysis of live Mappila Theyyam performances at Kasaragod shrines.",
+      "question": "What specific movement sequences and footwork patterns accompany the vocal dialogues in Mappila Theyyam variants?",
+      "source": "https://en.wikipedia.org/wiki/Mappila_Theyyam",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profiles lack footwork counts and spatial pathways, which are not described in available text sources."
+    },
+    {
+      "domain": "research",
+      "id": "515faf07f03f5f19",
+      "next_evidence": "Ethnomusicological studies of ritual music in North Malabar shrines.",
+      "question": "What primary percussion instruments (such as Chenda or Tudi) accompany the Mappila Theyyam performance?",
+      "source": "https://en.wikipedia.org/wiki/Mappila_Theyyam",
+      "status": "candidate_unreviewed",
+      "why_needed": "Music profile details and instrumentation are completely absent in current text sources."
+    }
+  ],
+  "research_file": "research_results/mappila-theyyam.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "mappila-theyyam",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mappila_Theyyam",
+    "https://www.wikidata.org/wiki/Q13114011"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

@@ -160,5 +160,60 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-01T00:20:53Z",
+  "window": {
+   "start_s": 36,
+   "end_s": 516,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "1:04",
+      "name": "Side tap tap tap side cross",
+      "counts": "1-2-3-4-5-6",
+      "feet": "Step side left, tap right, tap right, tap right, step side left, cross right over left",
+      "body": "Relaxed arms, turning body slightly on cross"
+     },
+     {
+      "t": "1:35",
+      "name": "Stroll action in line",
+      "counts": "1-2-3-4-5-6",
+      "feet": "Tap left foot, tap, tap, step side left, cross right",
+      "body": "Facing partner in two lines, stroll action"
+     }
+    ],
+    "pattern": "Two lines face each other, stroll down the line doing tap steps, meet at the top, and stroll down together.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-tap-tap-tap-side-cross",
+    "steps": [
+     {
+      "t": "0:59",
+      "name": "side tap tap tap side cross",
+      "counts": "1-tap-tap-tap-side-cross",
+      "feet": "step left to side, tap right foot three times, step right to side, cross left foot over right",
+      "body": "arms are held out to the sides"
+     }
+    ],
+    "pattern": "The dancers stand in two lines facing each other and perform the step until they reach the top of the line, then repeat to the right.",
+    "cannot_tell": "The video does not show the full sequence of the mixer, only the basic step.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
  }
 }

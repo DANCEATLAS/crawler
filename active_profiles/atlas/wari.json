@@ -5,66 +5,85 @@
       "withheld": "sacred or restricted dance: no teaching adaptations"
     },
     "interaction_profile": {
-      "feedback_rules": [],
-      "learning_units": [],
-      "prerequisites": [],
-      "social_formats": []
+      "feedback_rules": [
+        {
+          "description": "Ensure rhythmic support lands on the fourth compás",
+          "source": "https://es.wikipedia.org/wiki/Huaridanza"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Execute the arrebato light step within a circular path",
+          "source": "https://es.wikipedia.org/wiki/Huaridanza"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Physical stamina to carry heavy bell-laden knee pads and maintain circular formations",
+          "source": "https://es.wikipedia.org/wiki/Huaridanza"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Performed by four to eight dancers forming circles, accompanied by two musicians",
+          "source": "https://es.wikipedia.org/wiki/Huaridanza"
+        }
+      ]
     },
     "movement_profile": {
-      "arms_and_hands": "not described in sources",
-      "difficulty": "beginner to intermediate",
-      "footwork": "Light stepping (arrebato) and strong stamping (zapateo) with rhythmic emphasis on the fourth beat",
-      "formation_and_space": "Circular formations of four to eight dancers, moving in coordinated patterns",
+      "arms_and_hands": "holding handkerchiefs holding chicotillo or baton",
+      "difficulty": "intermediate",
+      "footwork": "light step (arrebato) and strong zapateo ending",
+      "formation_and_space": "circular paths",
       "hips_and_torso": "not described in sources",
       "levels_and_jumps": "not described in sources",
       "partnering": "not described in sources",
-      "posture": "Upright posture with formal bearing",
+      "posture": "formal upright posture with strict costume elements",
       "signature_moves": [
         {
-          "description": "A light, quick stepping movement emphasizing rhythm",
+          "description": "A light step performed during circular movements",
           "name": "Arrebato"
         },
         {
-          "description": "A strong foot stamping step concluding the dance",
+          "description": "A strong step like a huayno escape used to end presentations",
           "name": "Jaleo or Zapateo"
         }
       ],
-      "tempo_feel": "Alternates between light quick steps and strong stamping, rhythmic and steady",
-      "what_to_avoid": "Avoid disrespecting the ritual context and symbolic costume elements"
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Disrespecting sacred penitential elements or handling sacred costume pieces without cultural understanding."
     },
     "music_profile": {
       "instruments": [
-        "pinkullo flute",
-        "wanqar drum"
+        "pinkullo",
+        "caja",
+        "wanqar"
       ],
-      "meter": "not explicitly described, but rhythmic emphasis on fourth beat suggests a 4/4 pattern",
+      "meter": "not described in sources",
       "mood_keywords": [
-        "ritual",
         "festive",
-        "devotional"
+        "devotional",
+        "ceremonial"
       ],
-      "musical_form": "Traditional repeated patterns with variations for general dances",
+      "musical_form": "traditional tunes and chuscadas",
       "reference_recordings": [],
-      "rhythm_pattern": "Traditional pattern with rhythmic support on the fourth beat; includes chuscadas during general dances",
-      "sound_description": "Music features the piercing, melodic tone of the pinkullo flute combined with the deep, resonant beats of the wanqar drum, creating a rhythmic pattern typical of northern Peruvian highlands.",
-      "tempo_bpm": "not described in sources",
+      "rhythm_pattern": "rhythmic support on the fourth beat",
+      "sound_description": "A high-pitched wooden flute paired with a large eucalyptus-bark drum creating a resonant northern Peruvian highland Andean soundscape.",
+      "tempo_bpm": "0",
       "vocal_style": "not described in sources"
     },
     "teaching": {
       "basic_steps": [
-        "Form a circle with fellow dancers",
-        "Step lightly on the arrebato step, quick and rhythmic",
-        "Perform the jaleo or zapateo with strong foot stamping",
-        "Maintain rhythmic emphasis on the fourth beat",
-        "Conclude with a zapateo resembling a huayno fugue"
+        "Circular progression",
+        "Arrebato (light step)",
+        "Zapateo or jaleo (strong closing step)"
       ],
-      "formation": "Circular formation of four to eight dancers, sometimes led by a captain",
-      "level_notes": "Beginners start with basic circular walking and simple foot taps, progressing to arrebato and zapateo steps",
-      "rhythm": "Rhythmic emphasis on the fourth beat with alternating light and strong steps"
+      "formation": "Circles of four to eight dancers",
+      "level_notes": "not described in sources",
+      "rhythm": "Support on the fourth beat"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "f9295d7a4e10a4a3675b84db99e41c1831b0d72480115e05dfe4907209aee886",
+  "fingerprint": "e0dc70c65d43913b060771f228d5c0f2267c3836099f3c1b1bf9c3de19fb7b89",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -72,7 +91,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -88,7 +107,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the precise visual angles of the arrebato footwork during festival processions? Evidence needed: Field recordings from Huari festivals."
     ]
   },
   "id": "atlas:wari",
@@ -99,7 +119,17 @@
   ],
   "music_options": [],
   "name": "Wari",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "34450d668b40846c",
+      "next_evidence": "Field recordings from Huari festivals.",
+      "question": "What are the precise visual angles of the arrebato footwork during festival processions?",
+      "source": "https://es.wikipedia.org/wiki/Huaridanza",
+      "status": "candidate_unreviewed",
+      "why_needed": "To capture instructional clarity for learners."
+    }
+  ],
   "research_file": "research_results/wari.json",
   "runtime_active": false,
   "scope": {

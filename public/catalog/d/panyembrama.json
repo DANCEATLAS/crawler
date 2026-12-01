@@ -66,8 +66,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-19",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -165,8 +165,6 @@
     "description": "Tari Saman yg merupakan Tari dari daerah Aceh diperagakan pelajar Jakarta dalam peringatan Ulang tahun TMII"
    }
   ],
-  "needs_eyes_on": true,
-  "sacred_note": "Designed as a secular dance to protect sacral temple rites, though now sometimes performed in temples as a welcoming dance for deities.",
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -479,24 +477,65 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "1WeW-oimh0c",
+   "url": "https://www.youtube.com/watch?v=1WeW-oimh0c",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "A room with patterned wallpaper and purple curtains, likely a home or studio.",
+    "dancers": "One woman.",
+    "formation_and_space": "Solo dancer moving within a small, confined space.",
+    "posture": "Torso is upright but frequently shifts into a deep, wide-legged squat (agem) with knees bent and turned outward.",
+    "footwork": "Slow, deliberate steps, often involving shifting weight between legs while in a squatting position; precise foot placement is difficult to see due to the long sarong.",
+    "arms_and_hands": "Arms are held out to the sides, often at shoulder height, with elbows bent and hands making delicate, expressive gestures (mudras) with fingers extended.",
+    "hips_and_torso": "The torso remains relatively stable while the hips and knees are used to create deep, rhythmic bends and shifts in level.",
+    "partnering": "None.",
+    "levels_jumps_turns": "The dancer alternates between standing and deep, low-level squats; no jumps or turns are performed.",
+    "costume_and_props": "The dancer wears a green top and a long, dark-patterned sarong; she holds a small, round, metallic dish in her hands throughout the dance.",
+    "cannot_infer": "The long sarong obscures the precise footwork and weight transfer; the camera angle is fixed, limiting the view of the full range of motion.",
+    "music_heard": {
+     "instruments": [
+      "gamelan"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 24,
+      "end_s": 30,
+      "what": "The dancer transitions into a deep, wide-legged squat (agem) with arms extended to the sides."
+     },
+     {
+      "start_s": 41,
+      "end_s": 48,
+      "what": "The dancer performs a series of rhythmic, low-level weight shifts while maintaining a deep squat."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -506,6 +545,6 @@
   "polished": false,
   "file": "episodes/panyembrama.json"
  },
- "fingerprint": "66e81aea9b16db9b",
- "updated": "2026-11-22"
+ "fingerprint": "baa2f87575c46f4e",
+ "updated": "2026-12-01"
 }

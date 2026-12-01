@@ -2,9 +2,9 @@
  "slug": "serpentine-dance",
  "name": "Serpentine dance",
  "pack_version": "e2",
- "built_at": "2026-11-24T03:20:28Z",
- "researched_at": "2026-11-22T19:33:00Z",
- "qc_score": 10.0,
+ "built_at": "2026-12-01T01:16:37Z",
+ "researched_at": "2026-11-30T23:13:09Z",
+ "qc_score": 9.7,
  "status": "draft",
  "release_status": "not_validated",
  "sacred": false,
@@ -45,7 +45,7 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A visionary stage historian and movement specialist who emphasizes the intersection of technology and art.",
+   "persona": "A theatrical historian and movement artist",
    "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
   },
   "pronunciation": [
@@ -63,7 +63,7 @@
     "title": "Cold open",
     "duration_s": 35,
     "narration": [
-     "The Woman Who Danced with Light",
+     "The Woman Who Set Silk on Fire with Light",
      "This is Serpentine dance. 1890s."
     ],
     "on_screen": [
@@ -77,12 +77,11 @@
     "title": "Where and when",
     "duration_s": 70,
     "narration": [
-     "The dance was created by Loïe Fuller at the Park Theatre in Brooklyn on February 15, 1892.",
-     "It evolved from the 'skirt dance,' a burlesque form from England that reacted against academic ballet.",
-     "Fuller took the dance to Paris in 1892, performing at the Folies Bergère, where she became an icon of the Belle Époque and Art Nouveau."
+     "The Serpentine dance was created by American dancer Loïe Fuller on February 15, 1892, at the Park Theatre of Brooklyn in New York.",
+     "Fuller developed the style spontaneously after observing how stage lighting affected the gauze fabric of a costume in the play Quack M.D. Finding limited serious recognition in America, she relocated to Europe in June 1892, debuting at the Folies Bergère in Paris to immediate acclaim."
     ],
     "on_screen": [
-     "Map: United States · North America",
+     "Map: United States · Europe",
      "Image 1 with attribution"
     ],
     "music": "underscore"
@@ -92,9 +91,8 @@
     "title": "When it is danced",
     "duration_s": 60,
     "narration": [
-     "Originally a theatrical entr'acte, the dance became a symbol of technological progress and artistic abstraction.",
-     "It evokes the natural world—flowers, birds, and butterflies—through the lens of Art Nouveau.",
-     "It represented a shift toward 'total art' where movement, light, and costume are inseparable.",
+     "Performed in vaudeville houses, upscale Parisian variety theaters, and international stage venues during the Belle Époque.",
+     "It embodied the era's fascination with scientific progress, electricity, and the natural forms celebrated by Art Nouveau and symbolist aesthetics, evoking elements like flowers, fire, and butterflies.",
      "Today it is a revived tradition."
     ],
     "on_screen": [
@@ -107,15 +105,14 @@
     "title": "Watch it",
     "duration_s": 75,
     "narration": [
-     "The dancer manipulates a vast silk skirt using arms and concealed wands to create continuous, flowing shapes.",
-     "Movement is characterized by 'dance libre,' focusing on arm extensions and torso rotations rather than complex footwork.",
-     "The dancer creates curves, volutes, and arabesques, often standing in one place or moving in small circles while the fabric billows around them.",
-     "Watch for The Butterfly, The Lily, The Serpent."
+     "Technique relies on the upper body and arms rather than traditional ballet footwork.",
+     "The dancer stands upright or moves gracefully while holding concealed rods sewn into the fabric, using arm extensions to sweep, wave, and billow hundreds of yards of China silk into continuous curves, spirals, and volutes that completely envelop the human form.",
+     "Watch for Silk billow."
     ],
     "on_screen": [
      "Hero video full screen, 30–45 s (5yx3xhz_svg)",
      "Captions name each signature move as it appears",
-     "Formation: Stationary or circular path; requires a large clearance for the silk's radius."
+     "Formation: solo performance centered on stage, utilizing spatial paths of curving textiles"
     ],
     "music": "diegetic (the video's own sound), underscore under narration"
    },
@@ -124,27 +121,28 @@
     "title": "Listen",
     "duration_s": 70,
     "narration": [
-     "Performances were typically accompanied by orchestral or band music.",
-     "Historical records mention the use of string bands, such as the String Band of the Shropshire Light Infantry during an 1894 performance.",
-     "Listen for the Strings, Brass, Woodwinds, Percussion.",
-     "The pulse is Often 3/4 (waltz) or 4/4 (march/orchestral) at about 95 beats a minute.",
-     "The sound is typically that of a late 19th-century theater orchestra or brass band, providing a grand, rhythmic backdrop that supports the visual scale of the billowing silk."
+     "Original musical accompaniments varied by venue, featuring theatrical orchestras or local ensembles such as the string band of the Shropshire Light Infantry during 1894 performances in Hong Kong, and later orchestral works like Maurice Ravel's Boléro in twentieth-century revivals.",
+     "Listen for the string band, orchestral instruments."
     ],
     "on_screen": [
      "Instrument names on screen as each is mentioned",
-     "Listen later: Boléro — Maurice Ravel; Boléro — Maurice Ravel (year unknown)",
-     "Waveform or rhythm-pattern graphic: Continuous and sweeping, matching the undulation of the fabric."
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
     ],
-    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
    },
    {
     "code": "costume",
     "title": "The costume and the setting",
     "duration_s": 60,
     "narration": [
-     "The costume consists of hundreds of yards of lightweight China silk, sometimes arranged in a circular pattern of tapered strips.",
-     "It is often fastened at the shoulders or head rather than the waist.",
-     "Aluminum or wooden rods are sewn into the fabric to serve as arm extensions."
+     "The costume features an over-sized garment constructed from conically tapered strips of lightweight China silk, spanning hundreds of yards, attached at the shoulders or head rather than the hips.",
+     "Hidden aluminum or bamboo rods serve as arm extensions.",
+     "The setting utilizes specialized multi-colored electric lighting gels, mirrors, and darkened stages to project shifting hues onto the billowing fabric."
     ],
     "on_screen": [
      "Image gallery: 1 licensed images with attribution",
@@ -160,10 +158,9 @@
     "title": "The people",
     "duration_s": 60,
     "narration": [
-     "Loïe Fuller is the creator and primary innovator.",
-     "Notable imitators and early film performers include Annabelle Whitford Moore (Edison's 'Annabelle Serpentine Dance'), Minnie 'Renwood' Bemis, and Cinira Polónio.",
-     "While originating in the US, it became a Parisian sensation.",
-     "The Serpentine dance is a direct descendant of the English skirt dance and a precursor to modern 'dance libre.' It influenced the development of early modern dance (Isadora Duncan) and performance art."
+     "Loïe Fuller as the inventor and master practitioner; Minnie Renwood (Bemis) and Annabelle Moore as prominent early imitators; and modern interpreters like Jody Sperling and Brygida Ochaim who staged twentieth and twenty-first-century revivals.",
+     "Travelled internationally from the United States to major European cultural capitals like Paris and London, as well as colonial performance hubs like Hong Kong, inspiring localized imitations and early silent film adaptations globally.",
+     "Evolved directly from the nineteenth-century skirt dance, which itself reacted against academic ballet."
     ],
     "on_screen": [
      "Names on screen as they are spoken",
@@ -176,23 +173,24 @@
     "title": "Family tree",
     "duration_s": 40,
     "narration": [
-     "Serpentine dance is parent of Skirt dance: The Serpentine dance is described as an evolution of the skirt dance.",
-     "Serpentine dance is influence of Modern dance: Fuller's 'dance libre' broke classical rules and influenced pioneers like Isadora Duncan.",
-     "Serpentine dance is influence of Belly dance (Isis Wings): The large pleated wings used in modern Raqs Sharqi were likely inspired by Fuller's costume."
+     "Serpentine dance is parent of Skirt dance: The Serpentine dance evolved directly from the Victorian skirt dance."
     ],
     "on_screen": [
      "Graph: the connections with their relation labels"
     ],
-    "music": "underscore"
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
    },
    {
     "code": "first_step",
     "title": "Try one step",
     "duration_s": 60,
     "narration": [
-     "Before we go, one step. Grasp the concealed wands (baguettes) firmly to extend the reach of the arms.",
-     "Initiate a rhythmic swaying of the torso to begin the fabric's momentum.",
-     "Count it: 1-2-3, 2-2-3 (three counts a bar).",
+     "Before we go, one step. Standing base posture with fabric secured to shoulders or head",
+     "Holding concealed rods in each hand",
+     "Count it: .",
      "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
@@ -206,7 +204,7 @@
     "title": "Until next time",
     "duration_s": 25,
     "narration": [
-     "Discover how a Brooklyn actress used hundreds of yards of silk and the dawn of electricity to invent the modern stage spectacle.",
+     "Discover how Loïe Fuller conjured the Belle Époque's greatest illusion using electricity and silk.",
      "Sources: 6 references are listed with the profile."
     ],
     "on_screen": [
@@ -221,17 +219,17 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Mastering fabric momentum",
-   "level": "Beginner",
+   "goal": "the first steps of Serpentine dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Mastering fabric momentum.",
-      "Level: Beginner. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A visionary stage historian and movement specialist who emphasizes the intersection of technology and art."
+      "Chapter 1 — First steps. Today: the first steps of Serpentine dance.",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A theatrical historian and movement artist"
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -243,9 +241,9 @@
      "title": "Body and posture",
      "duration_s": 60,
      "narration": [
-      "Upright but flexible torso, allowing for deep leans and rotations.",
-      "The primary engine of the dance; arms are extended by rods to manipulate massive fabric volumes.",
-      "Used to generate the initial momentum for the fabric's waves."
+      "upright standing posture with support from shoulders or head for the massive costume weight",
+      "holding hidden rods as arm extensions to drive continuous fluid motions",
+      "submerged and concealed beneath voluminous billows of fabric"
      ],
      "on_screen": [
       "Instructor front then side view; freeze-frame on validated posture"
@@ -257,32 +255,33 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is Often 3/4 (waltz) or 4/4 (march/orchestral).",
-      "Rhythm pattern: Continuous and sweeping, matching the undulation of the fabric..",
+      "Count: .",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 66 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Grasp the concealed wands (baguettes) firmly to extend the reach of the arms.",
-      "Step 2: Initiate a rhythmic swaying of the torso to begin the fabric's momentum.",
-      "Footwork from the sources: Minimal; primarily used for stabilization and slow rotations or pivots.",
-      "Drill: Basic torso sway to initiate fabric movement"
+      "Step 1: Standing base posture with fabric secured to shoulders or head",
+      "Step 2: Holding concealed rods in each hand"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "counts": "",
      "repetitions": 3
     },
     {
@@ -290,15 +289,14 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Execute large, circular arm movements to create 'volutes' or spirals in the silk.",
-      "Step 4: Alternate between high and low arm positions to suggest shapes like 'flowers' or 'clouds'.",
-      "Drill: Horizontal figure-eight arm patterns"
+      "Step 3: Executing wide circular arm sweeps to billow silk",
+      "Step 4: Creating spiral and wave patterns overhead and outward"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "counts": "",
      "repetitions": 3
     },
     {
@@ -308,8 +306,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Vertical 'wave' motions with handheld silk"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -321,31 +318,28 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [
-      "Avoid jerky movements that collapse the fabric; do not step on the hem of the oversized skirt."
-     ],
+     "narration": [],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm and wand movements while seated, using lighter, shorter silk veils to reduce weight. · For children: The 'Butterfly Game': children use colorful scarves to mimic different animals described by the instructor."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm and wand movements while seated, using lighter, shorter silk veils to reduce weight.",
-      "For children: The 'Butterfly Game': children use colorful scarves to mimic different animals described by the instructor."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
     },
     {
      "code": "music_run",
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Count-in: .",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 95 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -354,8 +348,8 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Mastering fabric momentum.",
-      "Originally a theatrical entr'acte, the dance became a symbol of technological progress and artistic abstraction.",
+      "You can now: the first steps of Serpentine dance.",
+      "Performed in vaudeville houses, upscale Parisian variety theaters, and international stage venues during the Belle Époque.",
       "Next: Chapter 2."
      ],
      "on_screen": [
@@ -369,17 +363,17 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Using the wands (baguettes)",
-   "level": "Intermediate",
+   "goal": "the building the dance of Serpentine dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Using the wands (baguettes).",
-      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A visionary stage historian and movement specialist who emphasizes the intersection of technology and art."
+      "Chapter 2 — Building the dance. Today: the building the dance of Serpentine dance.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A theatrical historian and movement artist"
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -391,9 +385,9 @@
      "title": "Body and posture",
      "duration_s": 60,
      "narration": [
-      "Upright but flexible torso, allowing for deep leans and rotations.",
-      "The primary engine of the dance; arms are extended by rods to manipulate massive fabric volumes.",
-      "Used to generate the initial momentum for the fabric's waves."
+      "upright standing posture with support from shoulders or head for the massive costume weight",
+      "holding hidden rods as arm extensions to drive continuous fluid motions",
+      "submerged and concealed beneath voluminous billows of fabric"
      ],
      "on_screen": [
       "Instructor front then side view; freeze-frame on validated posture"
@@ -405,30 +399,33 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is Often 3/4 (waltz) or 4/4 (march/orchestral).",
-      "Rhythm pattern: Continuous and sweeping, matching the undulation of the fabric..",
+      "Count: .",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 66 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Incorporate small pivots or turns to keep the fabric billowing in a continuous flow.",
-      "Drill: Coordinating arm extensions with the rods"
+      "Step 1: Standing base posture with fabric secured to shoulders or head",
+      "Step 2: Holding concealed rods in each hand"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "counts": "",
      "repetitions": 3
     },
     {
@@ -436,16 +433,16 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "The Butterfly: Rapidly flapping the silk wings at shoulder height.",
-      "The Lily: Raising the fabric overhead and allowing it to spiral down around the body.",
-      "Drill: Creating the 'Butterfly' flap without tangling"
+      "Step 3: Executing wide circular arm sweeps to billow silk",
+      "Step 4: Creating spiral and wave patterns overhead and outward",
+      "Silk billow: waving hundreds of yards of China silk via concealed wands to create flame or flower shapes"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "counts": "",
      "repetitions": 3
     },
     {
@@ -455,8 +452,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Executing a 360-degree pivot while maintaining fabric loft"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -468,31 +464,28 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [
-      "Avoid jerky movements that collapse the fabric; do not step on the hem of the oversized skirt."
-     ],
+     "narration": [],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm and wand movements while seated, using lighter, shorter silk veils to reduce weight. · For children: The 'Butterfly Game': children use colorful scarves to mimic different animals described by the instructor."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm and wand movements while seated, using lighter, shorter silk veils to reduce weight.",
-      "For children: The 'Butterfly Game': children use colorful scarves to mimic different animals described by the instructor."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
     },
     {
      "code": "music_run",
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
-      "Full tempo, the whole sequence, twice. Formation: Stationary or circular path; requires a large clearance for the silk's radius."
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: solo performance centered on stage, utilizing spatial paths of curving textiles"
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 95 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -501,8 +494,8 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Using the wands (baguettes).",
-      "Loïe Fuller is the creator and primary innovator.",
+      "You can now: the building the dance of Serpentine dance.",
+      "Loïe Fuller as the inventor and master practitioner; Minnie Renwood (Bemis) and Annabelle Moore as prominent early imitators; and modern interpreters like Jody Sperling and Brygida Ochaim who staged twentieth and twenty-first-century revivals.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -516,17 +509,17 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Shape creation and lighting timing",
-   "level": "Advanced",
+   "goal": "the dancing it fully of Serpentine dance",
+   "level": null,
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Shape creation and lighting timing.",
-      "Level: Advanced. Difficulty of the dance overall: intermediate.",
-      "Your instructor: A visionary stage historian and movement specialist who emphasizes the intersection of technology and art."
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Serpentine dance.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A theatrical historian and movement artist"
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -538,9 +531,9 @@
      "title": "Body and posture",
      "duration_s": 60,
      "narration": [
-      "Upright but flexible torso, allowing for deep leans and rotations.",
-      "The primary engine of the dance; arms are extended by rods to manipulate massive fabric volumes.",
-      "Used to generate the initial momentum for the fabric's waves."
+      "upright standing posture with support from shoulders or head for the massive costume weight",
+      "holding hidden rods as arm extensions to drive continuous fluid motions",
+      "submerged and concealed beneath voluminous billows of fabric"
      ],
      "on_screen": [
       "Instructor front then side view; freeze-frame on validated posture"
@@ -552,31 +545,33 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is Often 3/4 (waltz) or 4/4 (march/orchestral).",
-      "Rhythm pattern: Continuous and sweeping, matching the undulation of the fabric..",
+      "Count: .",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
       "Counts on screen, flashing on the beat",
-      "Metronome at 66 bpm"
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
      ],
-     "music": "lesson_slow (clicks only until the step lands)"
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
     },
     {
      "code": "step_a",
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Alternate between high and low arm positions to suggest shapes like 'flowers' or 'clouds'.",
-      "Step 2: Incorporate small pivots or turns to keep the fabric billowing in a continuous flow.",
-      "Drill: Transitioning between 'The Lily' and 'The Serpent'"
+      "Step 1: Executing wide circular arm sweeps to billow silk",
+      "Step 2: Creating spiral and wave patterns overhead and outward"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "counts": "",
      "repetitions": 3
     },
     {
@@ -584,15 +579,14 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "The Serpent: Low, undulating waves created by horizontal arm movements.",
-      "Drill: Sustaining fabric height for extended periods"
+      "Silk billow: waving hundreds of yards of China silk via concealed wands to create flame or flower shapes"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "counts": "",
      "repetitions": 3
     },
     {
@@ -602,8 +596,7 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Coordinating movement peaks with lighting color shifts"
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -615,31 +608,28 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [
-      "Avoid jerky movements that collapse the fabric; do not step on the hem of the oversized skirt."
-     ],
+     "narration": [],
      "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform arm and wand movements while seated, using lighter, shorter silk veils to reduce weight. · For children: The 'Butterfly Game': children use colorful scarves to mimic different animals described by the instructor."
+      "Correction withheld until evidence is available"
      ],
      "music": "silence",
-     "options": [
-      "Seated or supported option: Perform arm and wand movements while seated, using lighter, shorter silk veils to reduce weight.",
-      "For children: The 'Butterfly Game': children use colorful scarves to mimic different animals described by the instructor."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
     },
     {
      "code": "music_run",
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
-      "Full tempo, the whole sequence, twice. Formation: Stationary or circular path; requires a large clearance for the silk's radius."
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: solo performance centered on stage, utilizing spatial paths of curving textiles"
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
-      "Track: lesson_full at 95 bpm"
+      "Track: lesson_full (tempo MISSING)"
      ],
      "music": "lesson_full"
     },
@@ -648,8 +638,8 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Shape creation and lighting timing.",
-      "The Serpentine dance is a direct descendant of the English skirt dance and a precursor to modern 'dance libre.' It influenced the development of early modern dance (Isadora Duncan) and performance art.",
+      "You can now: the dancing it fully of Serpentine dance.",
+      "Evolved directly from the nineteenth-century skirt dance, which itself reacted against academic ballet.",
       "You know the dance. Go and dance it with people."
      ],
      "on_screen": [
@@ -665,29 +655,24 @@
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
-  "tempo_bpm": 95,
-  "meter": "Often 3/4 (waltz) or 4/4 (march/orchestral)",
-  "rhythm_pattern": "Continuous and sweeping, matching the undulation of the fabric.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
   "instruments": [
-   "Strings",
-   "Brass",
-   "Woodwinds",
-   "Percussion"
+   "string band",
+   "orchestral instruments"
   ],
   "vocal_style": null,
-  "musical_form": "Sectional orchestral pieces or popular theater music.",
+  "musical_form": null,
   "mood": [
-   "Ethereal",
-   "Spectacular",
-   "Luminous",
-   "Fluid"
+   "luminous",
+   "theatrical",
+   "evocative",
+   "magical"
   ],
-  "sound_description": "The sound is typically that of a late 19th-century theater orchestra or brass band, providing a grand, rhythmic backdrop that supports the visual scale of the billowing silk.",
-  "listen_before_composing": [
-   "Boléro — Maurice Ravel",
-   "Boléro — Maurice Ravel (year unknown)"
-  ],
-  "prompt": "Original instrumental composition in the musical world of Serpentine dance (United States). Meter Often 3/4 (waltz) or 4/4 (march/orchestral). Tempo about 95 bpm. Rhythm pattern: Continuous and sweeping, matching the undulation of the fabric.. Instruments: Strings, Brass, Woodwinds, Percussion. Form: Sectional orchestral pieces or popular theater music.. Mood: Ethereal, Spectacular, Luminous, Fluid. It should sound like this: The sound is typically that of a late 19th-century theater orchestra or brass band, providing a grand, rhythmic backdrop that supports the visual scale of the billowing silk. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "sound_description": null,
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Serpentine dance (United States). Instruments: string band, orchestral instruments. Mood: luminous, theatrical, evocative, magical. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -703,13 +688,13 @@
     "id": "lesson_slow",
     "use": "chapters: step practice",
     "length_s": 240,
-    "tempo_bpm": 66
+    "tempo_bpm": null
    },
    {
     "id": "lesson_full",
     "use": "chapters: dance it to the music",
     "length_s": 240,
-    "tempo_bpm": 95
+    "tempo_bpm": null
    }
   ],
   "rules": [
@@ -729,7 +714,7 @@
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
    "restricted_attire": false,
-   "from_sources": "The costume consists of hundreds of yards of lightweight China silk, sometimes arranged in a circular pattern of tapered strips. It is often fastened at the shoulders or head rather than the waist. Aluminum or wooden rods are sewn into the fabric to serve as arm extensions. The setting is a darkened stage equipped with complex multi-colored electric lighting and sometimes mirrors or glass floors for under-lighting.",
+   "from_sources": "The costume features an over-sized garment constructed from conically tapered strips of lightweight China silk, spanning hundreds of yards, attached at the shoulders or head rather than the hips. Hidden aluminum or bamboo rods serve as arm extensions. The setting utilizes specialized multi-colored electric lighting gels, mirrors, and darkened stages to project shifting hues onto the billowing fabric.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3ALoie_Fuller.jpg"
    ],
@@ -802,16 +787,15 @@
    }
   ],
   "motifs": [
-   "Swirling multi-colored silk against a black background",
-   "Close-ups of the wooden/aluminum wands inside the fabric",
-   "Hand-tinted archival film footage",
-   "Art Nouveau posters of Fuller"
+   "billowing white silk",
+   "colored lighting gels",
+   "Art Nouveau curves"
   ],
-  "costume_notes": "The costume consists of hundreds of yards of lightweight China silk, sometimes arranged in a circular pattern of tapered strips. It is often fastened at the shoulders or head rather than the waist. Aluminum or wooden rods are sewn into the fabric to serve as arm extensions. The setting is a darkened stage equipped with complex multi-colored electric lighting and sometimes mirrors or glass floors for under-lighting.",
-  "setting_notes": "Originally a theatrical entr'acte, the dance became a symbol of technological progress and artistic abstraction. It evokes the natural world—flowers, birds, and butterflies—through the lens of Art Nouveau. It represented a shift toward 'total art' where movement, light, and costume are inseparable. In its time, it also reflected the 'Fairy of Electricity' persona, celebrating the novelty of the electric age.",
+  "costume_notes": "The costume features an over-sized garment constructed from conically tapered strips of lightweight China silk, spanning hundreds of yards, attached at the shoulders or head rather than the hips. Hidden aluminum or bamboo rods serve as arm extensions. The setting utilizes specialized multi-colored electric lighting gels, mirrors, and darkened stages to project shifting hues onto the billowing fabric.",
+  "setting_notes": "Performed in vaudeville houses, upscale Parisian variety theaters, and international stage venues during the Belle Époque. It embodied the era's fascination with scientific progress, electricity, and the natural forms celebrated by Art Nouveau and symbolist aesthetics, evoking elements like flowers, fire, and butterflies.",
   "map": {
    "country": "United States",
-   "region": "North America",
+   "region": "Europe",
    "coords": null
   },
   "generation_rules": [
@@ -821,14 +805,14 @@
   ]
  },
  "teaching_formula": {
-  "source": "12 tutorial(s) of the stage-contemporary family studied",
-  "videos_studied": 12,
-  "counting": "1-2-3, 2-2-3 (three counts a bar)",
-  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "source": "14 tutorial(s) of the stage-contemporary family studied",
+  "videos_studied": 14,
+  "counting": "",
+  "counting_basis": "missing",
   "demonstration": [
    "views used by most teachers: front, side, mirror",
    "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
+   "repetitions per step: about 3"
   ],
   "cues": [
    "reach out",
@@ -852,13 +836,17 @@
    "context",
    "slow_practice",
    "breakdown",
-   "music_practice",
-   "layering"
+   "music_practice"
   ],
   "steps_as_taught": []
  },
  "gaps": [
-  "licensed images (3 needed)"
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "two or more connections",
+  "what to avoid / common mistakes"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Serpentine_dance",
@@ -871,6 +859,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "2be72ea4fc039fb46d487413de13282488f9e009ddcd1cba512d4a448e5959dd",
+ "input_fingerprint": "bddcfcfd938dda4be74bda4da96dbba28a0cb5bbf603dc221903364b372432bd",
  "hero_checked": "pass"
 }

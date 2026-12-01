@@ -2,19 +2,24 @@
  "contract": "da_dance_v1",
  "slug": "ballet",
  "name": "Ballet",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
+  "FR",
   "IT"
  ],
  "card": {
   "slug": "ballet",
   "name": "Ballet",
   "country": "Italy",
+  "country_code": "FR",
+  "flag_emoji": "🇫🇷",
   "region": "Europe",
-  "tagline": "Italian Renaissance courts, perfected in France — turnout, line, and four centuries of perfectionism.",
-  "profile": "Ballet (French: [balɛ]) is a type of performance dance that originated during the Italian Renaissance in the fifteenth century and later developed into a concert dance form in France and Russia. It has since become a widespread and highly technical form of dance with its own vocabulary. Ballet has been influential globally and has defined the foundational techniques which are used in many other dance genres and cultures. Various schools around the world have incorporated their own cultures. As a result, ballet has evolved in distinct ways.",
-  "insight": "The first ballet was \"Le Ballet Comique de la Reine,\" performed in Paris in 1581 at the wedding of Marguerite de Lorraine.",
+  "family": "classical-court",
+  "era": "15th century to present",
+  "tagline": "Italian Renaissance courts, perfected in France — turnout, line, and codification.",
+  "profile": "Ballet is a performance dance form that originated in the 15th-century Italian Renaissance courts and developed into a rigorous concert dance tradition in France and Russia. It relies on a codified vocabulary, upright posture, and external rotation of the legs known as en dehors. Over centuries, it expanded from noble amateur court spectacles to professional stage productions encompassing classical, romantic, neoclassical, and contemporary styles.",
+  "insight": "In 1581, the five-hour-and-a-half court spectacle 'Balet comique de la Royne' was performed in Paris for a royal wedding.",
   "related": [
    "tarantella",
    "il-canto-dei-sanfedisti",
@@ -24,7 +29,16 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Ballet",
-   "Source: Ballet on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Ballet"
+   "Source: Ballet on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Ballet",
+   "https://www.wikidata.org/wiki/Q41425",
+   "https://it.wikipedia.org/wiki/Balletto",
+   "https://es.wikipedia.org/wiki/Ballet",
+   "https://fr.wikipedia.org/wiki/Ballet",
+   "https://pt.wikipedia.org/wiki/Balé",
+   "https://ich.unesco.org/en/RL/00060",
+   "https://archive.org/details/gramaticadelale00bourgoog",
+   "https://archive.org/details/romanticballetme00bake",
+   "https://archive.org/details/gri_33125008255891"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ballet",
   "wikidata_qid": "Q41425",
@@ -39,7 +53,7 @@
     "viral_score": 0
    }
   ],
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "_albums": [
    {
     "title": "Swan Lake",
@@ -63,6 +77,104 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-11-30T23:15:43Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Ballet originated in the Italian Renaissance courts of the fifteenth and sixteenth centuries. Under Catherine de' Medici's influence as Queen, it spread to France, where it developed even further. The dancers in these early court ballets were mostly noble amateurs, performing in large chambers with viewers on three sides. The implementation of the proscenium arch from 1618 on distanced performers from audience members, who could then better view and appreciate the technical feats of the professional dancers in the productions. French court ballet reached its height under the reign of King Louis XIV, who founded the Académie Royale de Danse in 1661 to establish standards and certify dance instructors. Pierre Beauchamp served as ballet-master, credited alongside Jean-Baptiste Lully for the creation of the five major positions of the feet. By 1681, the first ballerinas took the stage following years of training at the Académie.\n\nStylistic variations and subgenres have evolved over time. Early classical variations are primarily associated with geographic origin, including Russian ballet, French ballet, and Italian ballet. Romantic ballet emerged during the early to mid-nineteenth century, marked by the appearance of pointe work, the dominance of female dancers, and longer, flowy tutus. The 1827 ballet La Sylphide is widely considered to be the first romantic ballet, and Coppélia (1870) is considered the last. Neoclassical ballet, spearheaded by George Balanchine with the 1928 work Apollo, introduced an abstract, plotless approach with deep pliés and extreme speed. Contemporary ballet further integrated twentieth-century modern dance concepts, such as floor work and bare feet, while retaining essential ballet technique.\n\nTechnical methods of instruction became internationally recognized through six major systems: the French School, the Vaganova Method, the Cecchetti Method, the Bournonville Method, the Royal Academy of Dance method, and the Balanchine method. Each system outlines specific progressions of strength, flexibility, and alignment. Because initial instruction requires standing still and concentrating on posture rather than dancing, formal ballet training historically begins around age eight, preceded by creative movement or pre-ballet classes.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Anna_Pavlova_1912.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Anna_Pavlova_1912.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 900,
+    "height": 1408,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAnna_Pavlova_1912.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Ballet_de_la_nuit_1653.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/06/Ballet_de_la_nuit_1653.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1020,
+    "height": 1566,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Henri de Gissey / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABallet_de_la_nuit_1653.jpg",
+    "description": "Louis XIV dans Le Ballet de la nuit. The ballet was choreographed in 1653. It was significant because Louis XIV made his debut at court. This court ballet lasted 12 hours, beginning at sundown and lasting until morning, and consisted of 45 dances. Louis XIV appeared in 5 of them. The most famous dance of Ballet de la Nuit portrays Louis XIV as Apollo the Sun King. Art by Henri de Gissey published "
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Ballets_Russes_-_Apollo_musag%C3%A8te.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Ballets_Russes_-_Apollo_musag%C3%A8te.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 640,
+    "height": 474,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABallets_Russes_-_Apollo_musag%C3%A8te.jpg",
+    "description": "Ballets Russes with Apollo_musagète. Dancers are Alexandrova Danilova and Serge Lifar - Apollon Musagetes 1928 (info from source)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Giselle_-Carlotta_Grisi_-1841_-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/72/Giselle_-Carlotta_Grisi_-1841_-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 700,
+    "height": 941,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "The original uploader was Mrlopez2681 at English Wikipedia. / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGiselle_-Carlotta_Grisi_-1841_-2.jpg",
+    "description": "Lithograph by unknown of the ballerina Carlotta Grisi in en:Giselle. Paris, 1841.\nImage was scanned from the book The Romantic Ballet in Paris by Ivor Guest."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Agrippina_Vaganova_-Esmeralda_1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Agrippina_Vaganova_-Esmeralda_1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 957,
+    "height": 1233,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Unknown〔The original uploader was Mrlopez2681 at English Wikipedia.〕 / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAgrippina_Vaganova_-Esmeralda_1910.jpg",
+    "description": "Photo taken by an unknown photographer of Agrippina Vaganova in \"La Esmeralda\". St. Petersburg, circa 1910. Photo comes from Mrlopez2681's own collection and was scanned by Mrlopez2681. 05:40, 9 September 2006 (UTC)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Grace_in_winter%2C_contemporary_ballet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Grace_in_winter%2C_contemporary_ballet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 819,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "jeff from denver, US / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGrace_in_winter%2C_contemporary_ballet.jpg",
+    "description": "contemporary ballet"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/August_Bournonville_by_E._Lange.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f8/August_Bournonville_by_E._Lange.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 1605,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "E. Lange / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAugust_Bournonville_by_E._Lange.jpg",
+    "description": "August Bournonville"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Edgar_Degas_-_La_Classe_de_danse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Edgar_Degas_-_La_Classe_de_danse.jpg/1280px-Edgar_Degas_-_La_Classe_de_danse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4618,
+    "height": 5300,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Edgar Degas / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEdgar_Degas_-_La_Classe_de_danse.jpg",
+    "description": ""
+   }
+  ],
+  "publish_gate": "publish",
+  "movie_ready": false,
+  "tradition_status": "living",
   "tutorials": [
    {
     "youtube_id": "FD6bB3Mz7q0",
@@ -116,6 +228,289 @@
    "bacchu-ber",
    "furlana"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Ballet emerged during the Italian Renaissance in the fifteenth and sixteenth centuries before spreading to France under Catherine de' Medici. King Louis XIV founded the Académie Royale de Danse in 1661 to establish standards and professionalize the art form, leading to the creation of the Paris Opera Ballet. After a decline in France after 1830, the art form flourished in Denmark, Russia, and later returned to international prominence through Sergei Diaghilev's Ballets Russes.",
+   "how_it_is_danced": "Ballet is executed with an upright posture, body verticality, and external rotation of the lower limbs known as en dehors. Dancers utilize five codified positions of the feet, precise port de bras for the arms, and épaulement. Advanced dancers execute rapid footwork, elevations, and pointe work, supported by a partner or performing within a corps de ballet.",
+   "music_and_instruments": "Traditional classical ballets are performed with classical music accompaniment, ranging from orchestral scores by Tchaikovsky to neoclassical compositions by Stravinsky and modern rock scores in contemporary productions.",
+   "costume_and_setting": "Traditional classical ballets utilize elaborate costumes and staging, including Romantic tutus and classical pancake tutus. Neoclassical and contemporary works frequently feature simple costumes, bare feet, minimal scenery, and abstract proscenium settings.",
+   "occasions_and_meaning": "Early court ballets served as royal spectacles to display political power, prestige, and aristocratic grace during weddings and celebrations. Modern theatrical ballets function as visual dramas combining dance, music, and pantomime to tell stories or express abstract aesthetic themes.",
+   "notable_figures": "Prominent historical and twentieth-century figures include George Balanchine, Marius Petipa, Rudolf Nureyev, Marie Taglioni, Anna Pavlova, Balthazar de Beaujoyeulx, Jean-Georges Noverre, and Agrippina Vaganova.",
+   "regional_variants": "Geographic training traditions include the French School, Russian ballet (Vaganova), Italian ballet, Danish ballet (Bournonville), and the English style (Royal Academy of Dance).",
+   "lineage": "Rooted in fifteenth-century Italian court dances and French ballet de cour, evolving through romanticism and classical codification into neoclassical and contemporary performance forms."
+  },
+  "teaching": {
+   "basic_steps": [
+    "first through fifth positions of the feet",
+    "plié",
+    "port de bras",
+    "épaulement"
+   ],
+   "rhythm": "Structured meter following classical orchestral accompaniment or choreographic phrasing",
+   "formation": "Proscenium stage formation, lines, circles, or geometric patterns",
+   "level_notes": "Initial instruction requires standing still and concentrating on posture rather than dancing; programs historically accepted students around age 8."
+  },
+  "claims": [
+   {
+    "text": "Ballet originated in the Italian Renaissance courts of the fifteenth and sixteenth centuries.",
+    "source": "https://en.wikipedia.org/wiki/Ballet"
+   },
+   {
+    "text": "Louis XIV founded the Académie Royale de Danse in 1661 to establish standards and certify dance instructors.",
+    "source": "https://en.wikipedia.org/wiki/Ballet"
+   },
+   {
+    "text": "Classical ballet is based on total and absolute control of the body.",
+    "source": "https://es.wikipedia.org/wiki/Ballet"
+   },
+   {
+    "text": "The Ballet comique de la reine was choreographed by Balthazar de Beaujoyeulx and presented in Paris in 1581.",
+    "source": "https://fr.wikipedia.org/wiki/Ballet"
+   },
+   {
+    "text": "In the 17th century, ballet reached its height in French courts under the reign of Louis XIV.",
+    "source": "https://pt.wikipedia.org/wiki/Balé"
+   },
+   {
+    "text": "La Sylphide is widely considered to be the first romantic ballet and Coppélia the last.",
+    "source": "https://en.wikipedia.org/wiki/Ballet"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Anna Pavlova 1912.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Anna_Pavlova_1912.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Anna_Pavlova_1912.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 900,
+    "height": 1408,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "",
+    "description": "",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAnna_Pavlova_1912.jpg",
+    "attribution": "Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Ballet de la nuit 1653.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Ballet_de_la_nuit_1653.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/06/Ballet_de_la_nuit_1653.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1020,
+    "height": 1566,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Henri de Gissey",
+    "description": "Louis XIV dans Le Ballet de la nuit. The ballet was choreographed in 1653. It was significant because Louis XIV made his debut at court. This court ballet lasted 12 hours, beginning at sundown and lasting until morning, and consisted of 45 dances. Louis XIV appeared in 5 of them. The most famous dance of Ballet de la Nuit portrays Louis XIV as Apollo the Sun King. Art by Henri de Gissey published ",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABallet_de_la_nuit_1653.jpg",
+    "attribution": "Henri de Gissey / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Ballets Russes - Apollo musagète.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Ballets_Russes_-_Apollo_musag%C3%A8te.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Ballets_Russes_-_Apollo_musag%C3%A8te.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 640,
+    "height": 474,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Unknown authorUnknown author",
+    "description": "Ballets Russes with Apollo_musagète. Dancers are Alexandrova Danilova and Serge Lifar - Apollon Musagetes 1928 (info from source)",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABallets_Russes_-_Apollo_musag%C3%A8te.jpg",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Giselle -Carlotta Grisi -1841 -2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Giselle_-Carlotta_Grisi_-1841_-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/72/Giselle_-Carlotta_Grisi_-1841_-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 700,
+    "height": 941,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "The original uploader was Mrlopez2681 at English Wikipedia.",
+    "description": "Lithograph by unknown of the ballerina Carlotta Grisi in en:Giselle. Paris, 1841.\nImage was scanned from the book The Romantic Ballet in Paris by Ivor Guest.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGiselle_-Carlotta_Grisi_-1841_-2.jpg",
+    "attribution": "The original uploader was Mrlopez2681 at English Wikipedia. / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Agrippina Vaganova -Esmeralda 1910.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Agrippina_Vaganova_-Esmeralda_1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Agrippina_Vaganova_-Esmeralda_1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 957,
+    "height": 1233,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Unknown〔The original uploader was Mrlopez2681 at English Wikipedia.〕",
+    "description": "Photo taken by an unknown photographer of Agrippina Vaganova in \"La Esmeralda\". St. Petersburg, circa 1910. Photo comes from Mrlopez2681's own collection and was scanned by Mrlopez2681. 05:40, 9 September 2006 (UTC)",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAgrippina_Vaganova_-Esmeralda_1910.jpg",
+    "attribution": "Unknown〔The original uploader was Mrlopez2681 at English Wikipedia.〕 / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Grace in winter, contemporary ballet.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Grace_in_winter%2C_contemporary_ballet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Grace_in_winter%2C_contemporary_ballet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 819,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "jeff from denver, US",
+    "description": "contemporary ballet",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGrace_in_winter%2C_contemporary_ballet.jpg",
+    "attribution": "jeff from denver, US / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:August Bournonville by E. Lange.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/August_Bournonville_by_E._Lange.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f8/August_Bournonville_by_E._Lange.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 1605,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "E. Lange",
+    "description": "August Bournonville",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAugust_Bournonville_by_E._Lange.jpg",
+    "attribution": "E. Lange / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Edgar Degas - La Classe de danse.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Edgar_Degas_-_La_Classe_de_danse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Edgar_Degas_-_La_Classe_de_danse.jpg/1280px-Edgar_Degas_-_La_Classe_de_danse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4618,
+    "height": 5300,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Edgar Degas",
+    "description": "",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEdgar_Degas_-_La_Classe_de_danse.jpg",
+    "attribution": "Edgar Degas / Wikimedia Commons / Public domain"
+   }
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "orchestral instruments",
+    "claveins",
+    "theorbes"
+   ],
+   "vocal_style": "occasional vocal accompaniment",
+   "musical_form": "succession of numbers or continuous symphonic score",
+   "mood_keywords": [
+    "stately",
+    "regal",
+    "lyrical",
+    "intense"
+   ],
+   "reference_recordings": [],
+   "sound_description": "Traditional classical ballets are performed with classical music accompaniment, ranging from orchestral suites to neoclassical scores by Stravinsky or rock scores in modern variants."
+  },
+  "movement_profile": {
+   "posture": "Upright posture, verticality, spine aligned, external rotation of the legs (en dehors).",
+   "footwork": "Codified footwork using five major positions, fast footwork, pointe work for ballerinas.",
+   "arms_and_hands": "Circular movements of the upper limbs, specific port de bras and épaulement positions.",
+   "hips_and_torso": "En dehors rotation originating from the hips, control total and absolute of the body.",
+   "formation_and_space": "Geometric mixtures of persons dancing together, proscenium stage alignment.",
+   "partnering": "Partnering where male dancers serve as support and lifters for the ballerina.",
+   "tempo_feel": "Controlled, precise, ranging from slow foundational pace to extreme speed.",
+   "signature_moves": [
+    {
+     "name": "pointe work",
+     "description": "Ballerinas standing and dancing on the tips of reinforced toes."
+    }
+   ],
+   "levels_and_jumps": "Includes ground work, elevations, and dynamic jumps.",
+   "difficulty": "advanced",
+   "what_to_avoid": "unsupervised young children starting intense ballet training without proper posture preparation."
+  },
+  "episode_brief": {
+   "title_hook": "The Royal Birth of Ballet",
+   "logline": "Trace ballet from the aristocratic courts of Renaissance Italy and Louis XIV's Paris to the rigorous codified stages of today.",
+   "beats": [
+    "Court spectacles in 15th-century Italy",
+    "Catherine de' Medici introduces court ballet to France",
+    "Louis XIV establishes the Académie Royale de Danse in 1661",
+    "The rise of pointe work in Romantic ballet",
+    "Modern neoclassical and contemporary evolutions"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "beginner",
+     "goal": "Establish posture and the five basic foot positions",
+     "drills": [
+      "Standing upright against alignment",
+      "Practicing the five codified foot positions",
+      "Basic port de bras arm movements"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Proscenium stage",
+    "White romantic tutu",
+    "Pointe shoes"
+   ],
+   "instructor_persona": "A classically trained ballet master emphasizing precision, line, and historical rigor.",
+   "music_cue": "Orchestral classical prelude or court instrumental ensemble."
+  },
+  "connections": [
+   {
+    "name": "contemporary dance",
+    "relation": "influence",
+    "note": "Modern concepts like floor work and turn-in merged into contemporary ballet."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated upper body port de bras and posture alignment exercises.",
+    "standing_version": "Barre-supported standing posture and gentle pliés without deep flexion.",
+    "tempo_and_range": "Reduced tempo, limited range of motion.",
+    "counts": "Slow 4/4 counts.",
+    "avoid": [
+     "balance challenges",
+     "deep knee flexions",
+     "jumps",
+     "pointe work"
+    ]
+   },
+   "children": {
+    "game_version": "Creative movement and non-demanding pre-ballet classes focusing on spatial awareness.",
+    "duration_minutes": "30",
+    "counts": "Simple 2/4 or 3/4 counts.",
+    "avoid": [
+     "intense technical drill",
+     "standing still for long periods",
+     "pointe shoes"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-11-30T23:15:43Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   }
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "lesson_plan": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -244,6 +639,15 @@
    }
   }
  ],
- "fingerprint": "46faa43019caa4bd",
- "updated": "2026-11-21"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/ballet.json"
+ },
+ "fingerprint": "3c2d6e86c6d79479",
+ "updated": "2026-12-01"
 }

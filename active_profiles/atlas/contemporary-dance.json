@@ -1,13 +1,86 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex floor sequences",
+          "Stenuous muscle contractions"
+        ],
+        "counts": "Simple 2/4 counts",
+        "duration_minutes": "15",
+        "game_version": "Improvisational movement games responding to spatial prompts"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep floor work",
+          "Jumps",
+          "Sudden directional shifts"
+        ],
+        "counts": "Slow 4/4 counts",
+        "seated_version": "Seated torso contractions and arm releases",
+        "standing_version": "Supported standing balance and gentle weight shifts",
+        "tempo_and_range": "Reduced tempo and controlled range of motion"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Free use of arms and torso, liberated from strict academic ballet constraints.",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "360-degree spatial movement, breaking traditional front-stage symmetry and hierarchical perspectives.",
+      "hips_and_torso": "Torso-focused movement incorporating contract-release, fall and recovery.",
+      "levels_and_jumps": "Utilizes floor work as well as upright posture, with varied levels and dynamic shifts.",
+      "partnering": "Includes contact improvisation exploring weight, gravity, and momentum between partners.",
+      "posture": "Strong but controlled legwork of ballet combined with an emphasis on the torso from modern dance.",
+      "signature_moves": [
+        {
+          "description": "A modern technique focusing on core abdominal engagement and release.",
+          "name": "contract-release"
+        },
+        {
+          "description": "Movements executed on the floor and walls utilizing gravity and momentum.",
+          "name": "floor work"
+        }
+      ],
+      "tempo_feel": "Unpredictable changes in speed, rhythm, and direction.",
+      "what_to_avoid": "Rigid adherence to classical ballet constraints or fixed stylistic rules."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "independent",
+        "background",
+        "ambient",
+        "experimental"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Music serves as an independent backdrop to the piece, featuring experimental sounds, electronic noise, or silence as established by John Cage and Merce Cunningham.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "contract-release",
+        "floor work",
+        "fall and recovery",
+        "improvisation"
+      ],
+      "formation": "flexible stage formations breaking traditional front-stage symmetry",
+      "level_notes": "Lessons span awareness, imitation, and self-initiation performance levels.",
+      "rhythm": "unpredictable changes in rhythm, speed, and direction"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "302196d2262b05a46a442d9e1d002fa7fc1bc7b9a2eb02e61dd325145190adcf",
+  "fingerprint": "98248a081293b35be69f9c6a69398fc548a02d72ec943c0a2b0ec83f573ae55e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +88,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: footwork",
+      "music_structure: meter, rhythm_pattern",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -33,7 +105,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How can digital pose-estimation capture the subtle, uncodified somatic transitions unique to contemporary floor work? Evidence needed: Computer vision pilot studies analyzing contact improvisation."
     ]
   },
   "id": "atlas:contemporary-dance",
@@ -44,8 +117,18 @@
   ],
   "music_options": [],
   "name": "Contemporary dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "d6858a22cae9f846",
+      "next_evidence": "Computer vision pilot studies analyzing contact improvisation.",
+      "question": "How can digital pose-estimation capture the subtle, uncodified somatic transitions unique to contemporary floor work?",
+      "source": "https://en.wikipedia.org/wiki/Contemporary_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Contemporary dance lacks fixed visual forms, making standard automated tracking difficult."
+    }
+  ],
+  "research_file": "research_results/contemporary-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +140,13 @@
   "slug": "contemporary-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Contemporary_dance",
-    "https://en.wikipedia.org/wiki/Modern_dance"
+    "https://www.wikidata.org/wiki/Q186035",
+    "https://es.wikipedia.org/wiki/Danza_contemporánea",
+    "https://fr.wikipedia.org/wiki/Danse_contemporaine",
+    "https://pt.wikipedia.org/wiki/Dança_contemporânea",
+    "https://de.wikipedia.org/wiki/Zeitgenössischer_Tanz",
+    "https://archive.org/details/ERIC_ED557189",
+    "https://archive.org/details/ERIC_ED291217"
   ],
   "state": "researching",
   "video_evidence": [

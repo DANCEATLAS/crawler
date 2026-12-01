@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "afro-fusion",
  "name": "Afro fusion",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ZA"
@@ -199,9 +199,6 @@
    }
   ],
   "publish_gate": "publish",
-  "is_sacred": true,
-  "needs_eyes_on": true,
-  "sacred_note": "Not applicable.",
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -210,6 +207,30 @@
    "checked_at": "2026-11-06T18:46:29Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "SpTFND6uH9E",
+    "title": "How to Dance Afro Fusion | Beginner's Dance Workshop in Gweta",
+    "channel": "Sadler's Wells",
+    "level": "beginner",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "fwwvrYnl1hk",
+    "title": "30 MIN | BEGINNER AFRO FUSION DANCE CLASS",
+    "channel": "PPGYT",
+    "level": "beginner",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "contemporary-dance",
    "dancehall",
@@ -528,28 +549,13 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
    "signature_moves": "lesson",
    "rhythm": "lesson",
    "lesson_plan": "lesson",
@@ -769,6 +775,57 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "V003vlc4Joo",
+   "url": "https://www.youtube.com/watch?v=V003vlc4Joo",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "A stage in a large room, with a seated audience watching a dance competition.",
+    "dancers": "Multiple men, performing solo in turns.",
+    "formation_and_space": "The dancers perform solo in the center of the stage, while others stand in a line on the sides.",
+    "posture": "The torso is often bent forward, with knees bent and weight shifted between feet.",
+    "footwork": "Fast, rhythmic stepping, including sliding, tapping, and quick weight changes.",
+    "arms_and_hands": "Arms are active, often moving in coordination with the torso, sometimes held out to the sides or used for gestures.",
+    "hips_and_torso": "Frequent hip isolations, torso twists, and rhythmic bounces.",
+    "partnering": "None; the dancers perform solo.",
+    "levels_jumps_turns": "Includes jumps, squats, and occasional floor work.",
+    "costume_and_props": "Casual, modern clothing, including t-shirts, jeans, shorts, and hats.",
+    "cannot_infer": "The fast pace and camera movement make it difficult to see the exact footwork and weight transfer.",
+    "music_heard": {
+     "instruments": [
+      "electronic percussion",
+      "synthesizer"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "A dancer performs a series of quick, rhythmic steps while bending their knees and moving their torso."
+     },
+     {
+      "start_s": 120,
+      "end_s": 130,
+      "what": "A dancer performs a series of quick, rhythmic steps while moving their arms and torso."
+     },
+     {
+      "start_s": 240,
+      "end_s": 250,
+      "what": "A dancer performs a series of quick, rhythmic steps while moving their arms and torso."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -778,6 +835,6 @@
   "polished": true,
   "file": "episodes/afro-fusion.json"
  },
- "fingerprint": "9b8799ab9f627bdf",
- "updated": "2026-11-27"
+ "fingerprint": "170f9a7e65c50963",
+ "updated": "2026-12-01"
 }

@@ -1,8 +1,8 @@
 # Bhume Naach of Kham people in Nepal — episode pack
 
-*Status: withheld-chapters · built 2026-11-27 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-01 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; notable figures; lineage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; lineage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A respectful, grounded cultural guide emphasizing community connection, nature veneration, and spatial harmony.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Dancing for the Living Earth
 NARRATION: This is Bhume Naach of Kham people in Nepal. Traditional / Continuous.
-ON SCREEN: Hero video, first 10 seconds (y7UsECju_Os)
+ON SCREEN: Hero video, first 10 seconds (5Uz4b8JmjSU)
 ON SCREEN: Title card: Bhume Naach of Kham people in Nepal · Nepal · Traditional / Continuous
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: During the festival, dancers assemble in concentric rings on the vill
 NARRATION: Male dancers perform within the inner circle while female dancers form the outer circle, acting symbolically as the protective barrier for the community.
 NARRATION: Performers bow to the land before beginning their steps to express reverence for nature.
 NARRATION: Watch for Earth Reverence Bow, Twenty-Two Steps.
-ON SCREEN: Hero video full screen, 30–45 s (y7UsECju_Os)
+ON SCREEN: Hero video full screen, 30–45 s (5Uz4b8JmjSU)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Concentric circle formation; men inside, women outside, moving around central musicians and fire
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -98,7 +98,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'y7UsECju_Os', 'checked_by_vision_model': False, 'title': 'Bhume Puja. Worshiping a Bhumithan by giving flower, which is bring by youths from buki(Himalayan).'}
+Hero video: {'youtube_id': '5Uz4b8JmjSU', 'checked_by_vision_model': True, 'title': 'Jaljala Bhumyaa Naach / Bal puja Of Rolpa Short Documentary || ADVENTURE NEPAL ||'}
 Images: 1 licensed — Rozinad / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Flags of red, yellow, green, and white fluttering on timber poles, Concentric circles of dancers framed by the Nepalese mountain landscape, Bamboo Nanglo trays filled with grain, ash, and colorful fabrics, Central fire surrounded by traditional wind and percussion players
@@ -108,9 +108,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 20 tutorial(s) of the ritual-sacred family studied · videos studied: 20
+Source: 26 tutorial(s) of the ritual-sacred family studied · videos studied: 26
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: uno dos; stretch one and two; lift three and four; shift your weight; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; criss-cross now; forward and back; plant the left foot
+Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors
 
 Sources (2): https://en.wikipedia.org/wiki/Bhume_Naach; https://www.wikidata.org/wiki/Q16971516

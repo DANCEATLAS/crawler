@@ -1,0 +1,179 @@
+{
+ "youtube_id": "mkzRxtFjitg",
+ "slug": "hitch-hike",
+ "dance": "Hitch hike",
+ "title": "ロックダンスの基本｜ヒッチハイクのやり方 - Basic Movement of Locking | How to Hitchhike",
+ "channel": "Locking - BS",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-01T00:15:49Z",
+ "url": "https://www.youtube.com/watch?v=mkzRxtFjitg",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher presents the steps in a clear, structured sequence starting with a verbal overview and breaking down each motion. He follows up with common tips on posture and gaze, finishing with a demonstration alongside music.",
+  "language": "Japanese",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:01",
+    "segment": "intro",
+    "note": "Introduction by the instructor BS."
+   },
+   {
+    "t": "0:35",
+    "segment": "breakdown",
+    "note": "Step-by-step breakdown of the hitchhike."
+   },
+   {
+    "t": "0:55",
+    "segment": "mistakes",
+    "note": "Key points on body posture and weight shift."
+   },
+   {
+    "t": "1:23",
+    "segment": "other",
+    "note": "Additional tip on face direction."
+   },
+   {
+    "t": "2:16",
+    "segment": "music_practice",
+    "note": "Practicing the movement to music."
+   },
+   {
+    "t": "3:00",
+    "segment": "recap",
+    "note": "Closing remarks and call to action."
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [
+   "右手でトゥエル",
+   "グットの形",
+   "右側に体重"
+  ],
+  "metaphors": [
+   "車に乗せてくれる",
+   "通り過ぎる車"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "棒立ちになってやってしまうこと"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Hitchhike",
+    "counts": "",
+    "description": "Roll the wrist and move the thumb over to the opposite side while shifting weight."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear breakdown of posture and weight distribution tips."
+   ],
+   "what_hinders": [
+    "Lack of explicit counts or rhythm cues during breakdown."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:02",
+    "text": "ヒッチハイクのやり方について解説します"
+   },
+   {
+    "t": "1:01",
+    "text": "棒立ちになってやってもカッコよくない"
+   },
+   {
+    "t": "2:16",
+    "text": "音楽をつけてやってみましょう"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 38,
+    "end_s": 54,
+    "topic": "movement",
+    "observation": "Instructor demonstrates the arm movement and thumbs-up shape while explaining step execution.",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "exact weight transfer details",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Breaking down the movement by first addressing hand placement, then layering body weight shifts and face orientation."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-01T00:25:25Z",
+  "window": {
+   "start_s": 15,
+   "end_s": 495,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:38",
+      "name": "Hitch hike",
+      "counts": "",
+      "feet": "shift weight gradually to the right side, left foot is on heel or on toe",
+      "body": "do wrist roll with right hand, bring right hand to left side with thumbs-up shape, move right hand to right side keeping rhythm with neck isolation"
+     }
+    ],
+    "pattern": "Shift weight to the right while moving right arm from left to right with a thumbs-up.",
+    "cannot_tell": "musical counts",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:38",
+      "name": "Wrist roll",
+      "counts": "",
+      "feet": "Feet are shoulder-width apart, weight is centered",
+      "body": "Right hand makes a wrist roll motion"
+     },
+     {
+      "t": "0:41",
+      "name": "Hitch hike",
+      "counts": "",
+      "feet": "Weight shifts to the right foot, left foot is placed slightly behind or to the side",
+      "body": "Right hand is extended to the left side with a thumbs-up gesture, then moves to the right side while the head performs an isolation"
+     }
+    ],
+    "pattern": "The step is a continuous movement of the right arm from left to right while shifting weight to the right side.",
+    "cannot_tell": "The video does not provide specific counts or a rhythm for the steps.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

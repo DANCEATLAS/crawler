@@ -1,6 +1,6 @@
 # Biyelgee — episode pack
 
-*Status: draft · built 2026-11-29 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
 

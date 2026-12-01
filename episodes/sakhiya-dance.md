@@ -1,8 +1,8 @@
 # Sakhiya dance — episode pack
 
-*Status: withheld-chapters · built 2026-11-27 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-01 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; signature moves; lineage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; lineage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Three Phases of Sakhiya
 NARRATION: This is Sakhiya dance. Traditional.
-ON SCREEN: Hero video, first 10 seconds (TldQMocBMNA)
+ON SCREEN: Hero video, first 10 seconds (B3OWCCKw1W8)
 ON SCREEN: Title card: Sakhiya dance · Nepal · Traditional
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 NARRATION: The dance is performed in three phases.
 NARRATION: Phase one uses pumpkin leaves; phase two uses jute fabric; phase three uses Majaira cymbals.
 NARRATION: It is led by elected leaders for both boys and girls in the village headsman's courtyard.
-ON SCREEN: Hero video full screen, 30–45 s (TldQMocBMNA)
+ON SCREEN: Hero video full screen, 30–45 s (B3OWCCKw1W8)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Performed in the courtyard of the village headsman.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -96,7 +96,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'TldQMocBMNA', 'checked_by_vision_model': False, 'title': 'Sakhiya Dance'}
+Hero video: {'youtube_id': 'B3OWCCKw1W8', 'checked_by_vision_model': True, 'title': 'NPABSON WINNER 🏆 | Sakhiya Dance | Folk Dance Competition 2079 Grand Finale….'}
 Images: 1 licensed — Less than 3 / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: MISSING
 Motifs: Pumpkin leaves, Jute fabric, Majaira cymbals, Traditional Tharu attire
@@ -106,9 +106,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 20 tutorial(s) of the ritual-sacred family studied · videos studied: 20
+Source: 26 tutorial(s) of the ritual-sacred family studied · videos studied: 26
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: uno dos; stretch one and two; lift three and four; shift your weight; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; criss-cross now; forward and back; plant the left foot
+Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors
 
 Sources (2): https://en.wikipedia.org/wiki/Sakhiya_dance; https://www.wikidata.org/wiki/Q115152426

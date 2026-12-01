@@ -1,6 +1,6 @@
 # The Chicken — episode pack
 
-*Status: draft · built 2026-11-27 · judge 9.25 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.25 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed)
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Bird that Built the Frug
 NARRATION: This is The Chicken. 1950s-1970s.
-ON SCREEN: Hero video, first 10 seconds (cA28eZCA69Q)
+ON SCREEN: Hero video, first 10 seconds (r85-f6kpyfg)
 ON SCREEN: Title card: The Chicken · United States · 1950s-1970s
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Dancers perform lateral body movements while flapping their arms to i
 NARRATION: Simultaneously, the feet are kicked back in a rhythmic fashion.
 NARRATION: It was traditionally used as a change-of-pace step during other dances like the Twist.
 NARRATION: Watch for The Wing Flap, The Scratch Kick.
-ON SCREEN: Hero video full screen, 30–45 s (cA28eZCA69Q)
+ON SCREEN: Hero video full screen, 30–45 s (r85-f6kpyfg)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Usually performed in place (stationary) or with minor lateral travel; solo social dance.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -324,7 +324,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: There is no specific traditional costume, as it is a social novelty dance. It was typically performed in dance halls, clubs, and on televised music programs like Soul Train during its 1970s peak.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'cA28eZCA69Q', 'checked_by_vision_model': False, 'title': "What Is the 'Chicken Dance' Prank?"}
+Hero video: {'youtube_id': 'r85-f6kpyfg', 'checked_by_vision_model': False, 'title': 'All the dance moves but the chicken dance is ICONIC | Will & Grace'}
 Images: 0 licensed
 Footage: 2019 Father Daughter Dance Promo — https://archive.org/details/2019_Father_Daughter_Dance_Promo; Hi-5 | S1 EP2 | Kidz’ TV Dream Team — https://archive.org/details/img-7495_202309
 Motifs: Feather-like textures in motion, Split-screen comparisons of the Chicken and the Frug, Vintage Stax Records aesthetic

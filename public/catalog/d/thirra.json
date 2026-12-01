@@ -124,8 +124,8 @@
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-02T21:14:30Z",
+   "verdict": "pass",
+   "checked_at": "2026-11-30T23:48:00Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -272,16 +272,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 6,
   "missing": [
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ]
  },
@@ -290,11 +286,11 @@
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/thirra.json"
  },
- "fingerprint": "e2cc19cdc453db49",
- "updated": "2026-11-30"
+ "fingerprint": "3fa95b24a58dcd53",
+ "updated": "2026-12-01"
 }

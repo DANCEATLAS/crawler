@@ -1,6 +1,6 @@
 # Chari Dance — episode pack
 
-*Status: draft · built 2026-11-30 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; notable figures; lineage; two or more connections
 
@@ -109,7 +109,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Balancing the chari pot on the head
 NARRATION: Step 2: Graceful limb movements
 NARRATION: Drill: Walking with a balanced object on the head
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -177,7 +177,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Balancing the chari pot on the head
 NARRATION: Step 2: Graceful limb movements
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -244,7 +244,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Graceful limb movements
 NARRATION: Step 2: Deep knee swirls
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -306,9 +306,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 130 tutorial(s) of the folk-circle family studied · videos studied: 130
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: two hands; hip and leg continuous
 
 Sources (2): https://en.wikipedia.org/wiki/Chari_Dance; https://www.wikidata.org/wiki/Q12426073

@@ -1,6 +1,6 @@
 # Canary dance — episode pack
 
-*Status: draft · built 2026-11-28 · judge 8.85 · 5/5 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 8.85 · 5/5 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed); licensed reference footage; what to avoid / common mistakes
 
@@ -27,6 +27,7 @@ MUSIC: underscore
 ### 3. When it is danced (60 s) · `occasion`
 NARRATION: Initially functioning as a lively ballroom diversion or theatrical interlude within masques, the dance was framed around the dramaturgical theme of the 'sauvage' or indigenous wooing.
 NARRATION: Spanish sources like Covarrubias noted its lineage from saltarello-style island dances, while contemporaries relished its bizarre, high-energy spectacle.
+NARRATION: Today it is a historical tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
@@ -329,9 +330,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 20 tutorial(s) of the classical-court family studied · videos studied: 20
+Source: 22 tutorial(s) of the classical-court family studied · videos studied: 22
 Counting: count the binary (early) or ternary 3/4, 6/8, 6/4 (Baroque) bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1; 2; 3; 4; 5; 6; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked; kick kick kick kick step; curtsy and bow
+Cues: 1; 2; 3; 4; 5; 6; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked; paso delante; paso detrs
 
 Sources (4): https://en.wikipedia.org/wiki/Canary_dance; https://www.wikidata.org/wiki/Q130919; https://fr.wikipedia.org/wiki/Canarie_(danse); https://de.wikipedia.org/wiki/Canarie

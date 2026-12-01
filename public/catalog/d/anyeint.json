@@ -68,12 +68,12 @@
   "publish_gate": "publish",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
-   "checked_at": "2026-10-28T06:40:38Z",
+   "checked_at": "2026-11-30T23:46:19Z",
    "soft_fail": [
-    "not_talking_head"
+    "hd"
    ]
   },
   "related_slugs": [
@@ -288,6 +288,6 @@
   "polished": false,
   "file": "episodes/anyeint.json"
  },
- "fingerprint": "53dcf65cf4d5c69d",
- "updated": "2026-11-30"
+ "fingerprint": "a1df30bc7e3d5e80",
+ "updated": "2026-12-01"
 }

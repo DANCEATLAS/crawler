@@ -2,26 +2,29 @@
  "contract": "da_dance_v1",
  "slug": "ballroom-dance",
  "name": "Ballroom dance",
- "state": "listed",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
-  "AT"
+  "GB"
  ],
  "card": {
   "slug": "ballroom-dance",
   "name": "Ballroom dance",
-  "country": "Austria",
-  "country_code": "AT",
-  "region": "Europe",
+  "country": "United Kingdom",
+  "country_code": "GB",
+  "flag_emoji": "🇬🇧",
+  "region": "Global",
+  "family": "ballroom-partner",
   "era": "Roots traced to late 16th century (Arbeau's Orchésographie, 1588); modern competitive form early 20th century",
-  "tagline": "Elegant partnered social and competitive dances, from waltz to quickstep.",
-  "profile": "Ballroom dance is a set of European partner dances enjoyed socially and competitively worldwide. Per Encyclopædia Britannica, it is a type of social dancing originally practiced in Europe and the United States, performed by couples following prescribed steps, historically distinguished from folk dance by its association with elite social classes and invitational dance events. With the rise of DanceSport the term narrowed to the dances recognized by two principal schools - the International School (Standard and Latin) and the American School (Smooth and Rhythm) (Wikipedia).",
-  "insight": "Ballroom dance democratized over the 20th century from an aristocratic pastime into a global social and competitive activity, popularized by figures such as Vernon and Irene Castle, Fred Astaire, and Arthur Murray (Encyclopædia Britannica).",
+  "tagline": "Partnered social and competitive dances enjoyed globally, from waltz to quickstep.",
+  "profile": "Ballroom dance encompasses a diverse set of partner dances enjoyed socially and competitively around the world. Historically practiced by privileged social classes in European courts, the tradition expanded through the twentieth century into standardized global formats including International Standard and Latin, as well as American Smooth and Rhythm styles. Regulated by international bodies such as the WDC and WDSF, it pairs precise physical control with musical interpretation.",
+  "insight": "Ballroom dance evolved from exclusive European court circles into a global social and competitive phenomenon standardized across international schools.",
   "aliases": [
    "Ballroom dancing",
    "Ball room dances",
    "Standard dances",
-   "DanceSport"
+   "DanceSport",
+   "Baile de salón"
   ],
   "related": [
    "Waltz",
@@ -32,13 +35,21 @@
   ],
   "sources": [
    "https://www.britannica.com/art/ballroom-dance",
-   "https://en.wikipedia.org/wiki/Ballroom_dance"
+   "https://en.wikipedia.org/wiki/Ballroom_dance",
+   "https://www.wikidata.org/wiki/Q1085001",
+   "https://es.wikipedia.org/wiki/Baile_de_salón",
+   "https://fr.wikipedia.org/wiki/Danse_de_salon",
+   "https://pt.wikipedia.org/wiki/Dança_de_salão",
+   "https://it.wikipedia.org/wiki/Ballo_da_sala",
+   "https://archive.org/details/sim_after-dark_1961-07_2_7",
+   "https://archive.org/details/sim_after-dark_1961-12_2_12",
+   "https://archive.org/details/sim_after-dark_1961-10_2_10"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ballroom_dance",
   "wikidata_qid": "Q1085001",
   "unesco": false,
   "hero_video_youtube_id": "zTciRj7UUlk",
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_albums": [
    {
@@ -52,6 +63,91 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "country_before_research": "Austria",
+  "region_before_research": "Europe",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-11-30T23:18:18Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Ballroom dance represents a broad family of partner dances with roots extending back to the late sixteenth century, when Jehan Tabourot published his seminal study of French Renaissance social dance under the pen name Thoinot-Arbeau. During the early modern period, dances such as the solemn basse danse, the branle, and later the minuet—introduced to Paris and danced by King Louis XIV—dominated elite court balls. By the late seventeenth century, the establishment of the Académie Royale de Musique et de Danse led to the codification of the five basic positions of the feet, creating a distinct boundary between theatrical ballet and court social dance. Throughout the nineteenth century, the arrival of the waltz in England in 1812 challenged social norms with its closed hold, while subsequent decades introduced the polka, mazurka, and Schottische.\n\nThe modern era of ballroom dance emerged in the early twentieth century alongside the rise of popular jazz music and independent partner movement. Pioneers such as Vernon and Irene Castle in the United States, alongside English professionals like Josephine Bradley and Victor Silvester, systematically analyzed, codified, and published standard movements to allow dancers to perform confidently with any partner. Concurrently, organizations such as the Imperial Society of Teachers of Dancing established rigorous syllabi and medal evaluations across bronze, silver, and gold levels. On screen, the cinematic pairings of Fred Astaire and Ginger Rogers during the 1930s cemented the cultural iconic status of partnered social dancing through meticulously rehearsed and choreographed performances.\n\nCompetitive ballroom dancing, widely known as Dancesport, is regulated internationally by bodies including the World Dance Council and the World DanceSport Federation. Competitions are divided into distinct stylistic schools. The International School features ten dances split equally between the Standard category—International Waltz, Tango, Viennese Waltz, Slow Foxtrot, and Quickstep—and the Latin category—Samba, Cha Cha, Rumba, Paso Doble, and Jive. The American School, prevalent in the United States, divides competitive syllabus into Smooth (American Waltz, Tango, Foxtrot, Viennese Waltz) and Rhythm (American Cha Cha, Rumba, East Coast Swing, Bolero, Mambo), while regional variations such as Australian New Vogue and sequence dances continue to thrive locally. Judges evaluate competitors on criteria such as poise, frame, posture, musicality, and foot action, utilizing the skating system during finals.\n\nBeyond competitive arenas, ballroom dancing remains a vibrant social practice maintained through collegiate clubs, local studios, and community events. Inclusive movements such as equality dancesport have actively expanded competitive formats to welcome same-sex partnerships and role-swapping configurations, ensuring the tradition adapts to contemporary social values. Whether danced informally at weekend socials or executed under the intense scrutiny of championship judges, ballroom dance endures as a sophisticated dialogue between two bodies moving in strict accordance with musical phrasing.",
+  "album_candidates": [
+   {
+    "title": "The First Releases of Official Ballroom Dance Records",
+    "artist": "Benny Louis and his Orchestra",
+    "source": "https://archive.org/details/sim_after-dark_1961-10_2_10",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Ballroom_dance_exhibition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ballroom_dance_exhibition.jpg/1280px-Ballroom_dance_exhibition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1821,
+    "height": 2838,
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "attribution": "che / Wikimedia Commons / CC BY-SA 2.5",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABallroom_dance_exhibition.jpg",
+    "description": "Classical dance exhibition on a ball in the Prague Congress Center. A ballroom tango."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/MIT_2006_Latin_Intermediate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/MIT_2006_Latin_Intermediate.jpg/1280px-MIT_2006_Latin_Intermediate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1981,
+    "height": 1169,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Nathaniel C. Sheetz / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMIT_2006_Latin_Intermediate.jpg",
+    "description": "Latin dancing (intermediate) at the 2006 MIT Ballroom Dance Competition"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Vernon_and_Irene_Castle2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Vernon_and_Irene_Castle2.jpg/1280px-Vernon_and_Irene_Castle2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2944,
+    "height": 2693,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Johnston, Frances Benjamin, 1864-1952, photographer. / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AVernon_and_Irene_Castle2.jpg",
+    "description": "Dancers Vernon and Irene Castle.  Gelatin silver print."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Cha-Cha-Cha_Valente_Cruz_9543.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Cha-Cha-Cha_Valente_Cruz_9543.JPG/1280px-Cha-Cha-Cha_Valente_Cruz_9543.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1288,
+    "height": 1932,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Ailura / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACha-Cha-Cha_Valente_Cruz_9543.JPG",
+    "description": "Austrian Open Championships Vienna, 2012 WDSF World Dancesport Championships Latin 16.-18. November 2012\n\n\n\n\n\n\nThe making of this work was supported by Wikimedia Austria.\nFor other files made with the support of Wikimedia Austria, please see the category Supported by Wikimedia Österreich.\n\n\n\n\n\n\nPersonality rights\n\nPersonality rightsPersonality rights warningAlthough this work is freely licensed or"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Michael_Foskett_%26_Nika_Vlasenko_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Michael_Foskett_%26_Nika_Vlasenko_2.JPG/1280px-Michael_Foskett_%26_Nika_Vlasenko_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1770,
+    "height": 2844,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Michaelfoskett / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMichael_Foskett_%26_Nika_Vlasenko_2.JPG",
+    "description": "WDC World Youth (Under 21) Champions 2013, Michael Foskett &amp; Nika Vlasenko"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Colligate_ballroom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Colligate_ballroom.jpg/1280px-Colligate_ballroom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4368,
+    "height": 2233,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Liza / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AColligate_ballroom.jpg",
+    "description": "A couple of people waiting to dance."
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
    "verdict": "pass",
@@ -111,6 +207,301 @@
    "tango",
    "foxtrot"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The first authoritative knowledge of early ballroom dances was recorded in 1588 by Jehan Tabourot in his Orchésographie, detailing French Renaissance social dances like the basse danse, branle, pavane, and galliarde. In 1650, the minuet was introduced to Paris, dominating European ballrooms until the late eighteenth century. King Louis XIV founded the Académie Royale de Musique et de Danse, where specific execution rules and the five basic foot positions were first formulated. The nineteenth century brought the waltz to England around 1812, followed by the polka and mazurka in the 1840s. Early twentieth-century jazz music and the instructional efforts of figures like Vernon and Irene Castle, alongside English professionals, transformed these dance crazes into codified standard systems.",
+   "how_it_is_danced": "Ballroom dances are performed in pairs, utilizing either a closed contact position with a firm frame—typical of International Standard dances—or an open and separated position found in Latin and American Smooth styles. Standard dances progress continuously around the room along a counter-clockwise line of dance, with dancers advancing the heel at each new step. Latin dances utilize toe-lead footwork and maintain slightly separated, dynamic connection without constant body contact. Basic steps are synchronized to specific meters, such as triple meter for the waltz or quadruple meter for foxtrot and cha-cha-cha, with execution governed by strict syllabi across newcomer, bronze, silver, and gold proficiency levels.",
+   "music_and_instruments": "Music for ballroom dance is tied directly to the rhythm, tempo, and phrasing of each specific genre, ranging from large studio orchestras playing arranged foxtrots and waltzes to Latin percussion ensembles driving sambas and rumbas. Official ballroom records, such as those produced by Topper Records, feature full orchestral arrangements designed specifically for steady tempo and clear rhythmic phrasing. Musical structures typically follow structured bar phrasing, such as eight-measure musical phrases in waltzes, allowing dancers to precisely time their figures and musical breaks.",
+   "costume_and_setting": "Costumes vary significantly by school and category, with International Standard events featuring formal evening wear, tailcoats for men, and flowing floor-length gowns for women that accentuate continuous movement. International Latin and American Rhythm categories utilize more expressive, fitted, and revealing attire designed to highlight hip and leg action. Settings range from grand ballrooms with polished hardwood floors and mirrored walls to collegiate gymnasiums and competitive sports arenas.",
+   "occasions_and_meaning": "Historically reserved for aristocratic court balls and privileged social classes, ballroom dancing has transitioned into a widespread recreational, educational, and competitive activity. Events range from local social teas and collegiate club gatherings to prestigious international competitions such as the Blackpool Dance Festival. Equality dancesport events further emphasize inclusivity by welcoming same-sex partnerships and role reversals, celebrating social connection and athletic expression.",
+   "notable_figures": "Key historical figures include Jehan Tabourot (Thoinot-Arbeau), who documented Renaissance dance in 1588, and King Louis XIV, who established royal dance academies. Early twentieth-century popularizers include Vernon and Irene Castle, English codifiers Josephine Bradley and Victor Silvester, and dance organizers such as Arthur Murray. Cinematic icons Fred Astaire and Ginger Rogers elevated the visibility of ballroom partnering through Hollywood film sequences.",
+   "regional_variants": "Regional adaptations include the International School, prevalent worldwide and regulated by the WDC and WDSF; the American School (Smooth and Rhythm), prominent in the United States; Australian New Vogue, featuring 15 sequence dances; and Soviet Programme dances developed in the former USSR. Sequence dancing remains particularly popular in the United Kingdom, while local Latin styles integrate distinct regional rhythms.",
+   "lineage": "Ballroom dance descends from European Renaissance court dances, French peasant dances like the minuet, and nineteenth-century partner crazes including the waltz, polka, and mazurka. It branched into standardized competitive disciplines (Dancesport) and regional social variants during the twentieth century."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Forward walk using heel leads for Standard or toe leads for Latin",
+    "Closed change step in 3/4 time for waltz",
+    "Basic side-to-side chassis for Latin rumba or cha-cha"
+   ],
+   "rhythm": "Varies by dance; 3/4 time for waltz, 4/4 time for foxtrot, quickstep, and Latin dances.",
+   "formation": "Couples arranged in pairs, moving counter-clockwise along the line of dance around the room.",
+   "level_notes": "Instruction begins at syllabus levels (Newcomer, Bronze, Silver, Gold) with restricted figures, progressing to open levels (Novice, Pre-Champ, Champ) for unconstrained choreography."
+  },
+  "claims": [
+   {
+    "text": "Ballroom dance is a set of partner dances enjoyed socially and competitively worldwide.",
+    "source": "https://en.wikipedia.org/wiki/Ballroom_dance"
+   },
+   {
+    "text": "The term ballroom dancing derives from the Latin word ballare meaning to dance.",
+    "source": "https://en.wikipedia.org/wiki/Ballroom_dance"
+   },
+   {
+    "text": "In 1650, the minuet originated as a peasant dance of Poitou and was introduced into Paris.",
+    "source": "https://es.wikipedia.org/wiki/Baile_de_salón"
+   },
+   {
+    "text": "International sport dance figures have been codified by the English.",
+    "source": "https://fr.wikipedia.org/wiki/Danse_de_salon"
+   },
+   {
+    "text": "Partner ballroom dance arrived in Brazil during the nineteenth century.",
+    "source": "https://pt.wikipedia.org/wiki/Dança_de_salão"
+   },
+   {
+    "text": "An early systematic outline of ballroom dancing was published by Alex Moore in 1936.",
+    "source": "https://it.wikipedia.org/wiki/Ballo_da_sala"
+   },
+   {
+    "text": "Official ballroom records are recorded by large orchestras playing special arrangements preferred by dancers.",
+    "source": "https://archive.org/details/sim_after-dark_1961-10_2_10"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Ballroom dance exhibition.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Ballroom_dance_exhibition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ballroom_dance_exhibition.jpg/1280px-Ballroom_dance_exhibition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1821,
+    "height": 2838,
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "artist": "che",
+    "description": "Classical dance exhibition on a ball in the Prague Congress Center. A ballroom tango.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABallroom_dance_exhibition.jpg",
+    "attribution": "che / Wikimedia Commons / CC BY-SA 2.5"
+   },
+   {
+    "title": "File:MIT 2006 Latin Intermediate.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/MIT_2006_Latin_Intermediate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/MIT_2006_Latin_Intermediate.jpg/1280px-MIT_2006_Latin_Intermediate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1981,
+    "height": 1169,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Nathaniel C. Sheetz",
+    "description": "Latin dancing (intermediate) at the 2006 MIT Ballroom Dance Competition",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMIT_2006_Latin_Intermediate.jpg",
+    "attribution": "Nathaniel C. Sheetz / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Vernon and Irene Castle2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Vernon_and_Irene_Castle2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Vernon_and_Irene_Castle2.jpg/1280px-Vernon_and_Irene_Castle2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2944,
+    "height": 2693,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Johnston, Frances Benjamin, 1864-1952, photographer.",
+    "description": "Dancers Vernon and Irene Castle.  Gelatin silver print.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AVernon_and_Irene_Castle2.jpg",
+    "attribution": "Johnston, Frances Benjamin, 1864-1952, photographer. / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Cha-Cha-Cha Valente Cruz 9543.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Cha-Cha-Cha_Valente_Cruz_9543.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Cha-Cha-Cha_Valente_Cruz_9543.JPG/1280px-Cha-Cha-Cha_Valente_Cruz_9543.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1288,
+    "height": 1932,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Ailura",
+    "description": "Austrian Open Championships Vienna, 2012 WDSF World Dancesport Championships Latin 16.-18. November 2012\n\n\n\n\n\n\nThe making of this work was supported by Wikimedia Austria.\nFor other files made with the support of Wikimedia Austria, please see the category Supported by Wikimedia Österreich.\n\n\n\n\n\n\nPersonality rights\n\nPersonality rightsPersonality rights warningAlthough this work is freely licensed or",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACha-Cha-Cha_Valente_Cruz_9543.JPG",
+    "attribution": "Ailura / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Michael Foskett & Nika Vlasenko 2.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Michael_Foskett_%26_Nika_Vlasenko_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Michael_Foskett_%26_Nika_Vlasenko_2.JPG/1280px-Michael_Foskett_%26_Nika_Vlasenko_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1770,
+    "height": 2844,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Michaelfoskett",
+    "description": "WDC World Youth (Under 21) Champions 2013, Michael Foskett &amp; Nika Vlasenko",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMichael_Foskett_%26_Nika_Vlasenko_2.JPG",
+    "attribution": "Michaelfoskett / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Colligate ballroom.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Colligate_ballroom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Colligate_ballroom.jpg/1280px-Colligate_ballroom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4368,
+    "height": 2233,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Liza",
+    "description": "A couple of people waiting to dance.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AColligate_ballroom.jpg",
+    "attribution": "Liza / Wikimedia Commons / CC BY 2.0"
+   }
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "3/4 and 4/4",
+   "rhythm_pattern": "Strict steady rhythmic pulse matching specific dance counts (e.g., slow-quick-quick for foxtrot or 1-2-3 for waltz)",
+   "instruments": [
+    "Full orchestra",
+    "Strings",
+    "Brass",
+    "Latin percussion"
+   ],
+   "vocal_style": "Instrumental arrangements preferred for practice and competition; occasional vocal recordings in popular social genres",
+   "musical_form": "Structured dance phrasing often organized in 8-measure musical phrases",
+   "mood_keywords": [
+    "elegant",
+    "steady",
+    "rhythmic",
+    "orchestral",
+    "formal"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Wonderful One",
+     "artist": "Benny Louis and his Orchestra"
+    },
+    {
+     "title": "Adios Muchachos",
+     "artist": "Benny Louis and his Orchestra"
+    }
+   ],
+   "sound_description": "Characterized by a full orchestral sound featuring lush strings and brass sections, delivering a steady, predictable tempo and crisp phrasing designed to guide partner movement effortlessly."
+  },
+  "movement_profile": {
+   "posture": "Upright, elongated spine with elevated ribcage and controlled core engagement, maintaining a firm frame between partners in Standard styles.",
+   "footwork": "Heel leads for new steps in Standard dances; toe-first action for new steps in Latin American dances.",
+   "arms_and_hands": "Maintained in a steady 'frame' with elbows lifted and relaxed hands joined in closed or semi-open holds.",
+   "hips_and_torso": "Controlled torso alignment in Standard; expressive isolated hip and pelvic action driven by leg movement in Latin styles.",
+   "formation_and_space": "Couples navigate counter-clockwise around the room along a shared line of dance, avoiding collisions through floor craft.",
+   "partnering": "Close bodily contact and frame-based mechanical leading in Standard; open or connection-based hand and arm leading in Latin.",
+   "tempo_feel": "Controlled and fluid cadence matching precise musical beat subdivisions.",
+   "signature_moves": [
+    {
+     "name": "Natural Turn",
+     "description": "A progressive turning figure moving clockwise around the floor in waltz and standard dances."
+    },
+    {
+     "name": "Chasse",
+     "description": "A triple-step side movement used to transition weight across beats."
+    }
+   ],
+   "levels_and_jumps": "Maintains low, ground-connected levels with minimal aerial jumps to preserve partner frame and floor stability.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Breaking the partner frame, slouching the spine, erratic stepping off the line of dance, and executing unapproved open figures in strict syllabus divisions."
+  },
+  "episode_brief": {
+   "title_hook": "The Secret Language of the Ballroom",
+   "logline": "Discover how centuries of European court tradition transformed into a global partnered art of precision, posture, and rhythm.",
+   "beats": [
+    "Introduction to the historical roots in Renaissance French courts and royal academies.",
+    "The evolution of the closed hold and nineteenth-century waltz opposition.",
+    "Early twentieth-century codification by Vernon and Irene Castle and English professionals.",
+    "The structural split between International Standard and Latin competitive categories.",
+    "Demonstration of basic footwork, posture, and frame by instructors."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Newcomer",
+     "goal": "Establish basic posture, frame, and weight transfer.",
+     "drills": [
+      "Spine alignment and wall posture check",
+      "Forward and backward walking with correct heel/toe leads",
+      "Basic weight shift side-to-side"
+     ]
+    },
+    {
+     "level": "Bronze",
+     "goal": "Execute basic box step and rhythm timing.",
+     "drills": [
+      "Box step breakdown in 3/4 waltz time",
+      "Partner connection and frame maintenance drill",
+      "Progressive forward change steps"
+     ]
+    },
+    {
+     "level": "Silver",
+     "goal": "Introduce turns and line-of-dance progression.",
+     "drills": [
+      "Natural turn footwork sequence",
+      "Floor craft and navigation spacing drill",
+      "Chasse timing exercises"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Polished hardwood ballroom floors reflecting crystal chandeliers",
+    "Tailcoats and sweeping floating chiffon gowns",
+    "Close-up of precise heel and toe foot articulation",
+    "Couples moving in unison along a circular line of dance"
+   ],
+   "instructor_persona": "An articulate, poised senior dance examiner with rigorous attention to posture, frame, and historical technique.",
+   "music_cue": "An orchestral waltz in 3/4 time opening with a lush string melody and a steady, resonant downbeat."
+  },
+  "connections": [
+   {
+    "name": "Waltz",
+    "relation": "variant",
+    "note": "One of the foundational dances comprising the International Standard syllabus."
+   },
+   {
+    "name": "Tango",
+    "relation": "variant",
+    "note": "Adapted into both International Standard and American Smooth ballroom styles."
+   },
+   {
+    "name": "Foxtrot",
+    "relation": "variant",
+    "note": "A core developmental standard dance originating in the early twentieth century."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated upper-body frame and arm movement exercises mimicking ballroom styling without lower-limb stress.",
+    "standing_version": "Supported standing practice utilizing a barre or sturdy partner for balance while executing simplified weight shifts.",
+    "tempo_and_range": "Reduced musical tempo and shortened step ranges to protect joints and maintain stability.",
+    "counts": "Simplified 4/4 or 3/4 counts executed at half-speed.",
+    "avoid": [
+     "Rapid turns",
+     "Sudden changes of direction",
+     "Deep knee bends",
+     "Unbalanced solo pivots"
+    ]
+   },
+   "children": {
+    "game_version": "A rhythmic matching game focusing on stepping to musical beats in pairs or circles.",
+    "duration_minutes": "15",
+    "counts": "Simplified 1-2, 1-2 counting patterns aligned with nursery or upbeat instructional music.",
+    "avoid": [
+     "Complex closed frame pressure",
+     "Extended postural holding",
+     "Strict syllabus memorization"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-11-30T23:18:18Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 15,
+  "of": 15,
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -254,6 +645,15 @@
    }
   }
  ],
- "fingerprint": "f1d2fad3d37c9c66",
- "updated": "2026-11-25"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 2,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/ballroom-dance.json"
+ },
+ "fingerprint": "7054022c509d55c4",
+ "updated": "2026-12-01"
 }

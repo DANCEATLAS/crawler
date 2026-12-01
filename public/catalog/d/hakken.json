@@ -51,8 +51,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-14",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -60,7 +60,6 @@
   "last_researched_at": "2026-11-14T16:29:23Z",
   "pipeline_version": "v3.3",
   "profile_long": "Hakken, also known as hakkûh, originated in the early 1990s within the Dutch hardcore and gabber rave scene, particularly around the cities of Rotterdam and The Hague. The dance takes its name from the Dutch verb 'hakken,' meaning to chop or hack, referring to the rapid heel-driven footwork that defines the style. The dance consists of small, quick steps that follow the rhythm of the bass drum, typically performed at tempos ranging from 170 to 190 beats per minute, sometimes reaching up to 200 BPM. The lower body, especially from the pelvis down, is the primary focus of movement, with dancers often landing their steps on the heels. While the arms and torso may move, they play a secondary role compared to the legs. \n\nThe style developed from movements seen in the stands of Rotterdam's Feyenoord football stadium, where fans danced as if mounting horses, a motion that was adapted into the hakken dance. This connection to a specific urban youth culture grounds hakken in a local social context rather than abstract rave culture. The dance is closely tied to the music genre known as hakmuziek, a subset of hardcore and gabber music characterized by fast, pounding bass drums.\n\nInternationally, hakken has evolved into various regional styles. In Australia, the dance is often pronounced 'hack' and is commonly danced to rawstyle music, a hard dance subgenre related to gabber but distinct in sound and culture. Italy's freestyle variant incorporates more improvisational movements beyond traditional hakken steps, reflecting the local Millennium hardcore subgenre's influence. Individual dancers like Hoeppi Hakken have contributed innovations such as the backstep, expanding the dance vocabulary.\n\nTypical attire includes Nike Air Max Classics shoes, favored for their support and style within the hakken community. The dance is performed in rave and festival settings, often in groups but also solo, and is associated with high-energy, repetitive footwork that matches the relentless pace of the music. Despite its fast tempo and vigorous movement, hakken is accessible to newcomers who start by mastering the basic heel-focused stepping rhythm.\n\nHakken is not a sacred or ritual dance and carries no known restrictions on participation or performance. It remains a living tradition within the global hard dance community, continually adapting to new music styles and regional influences while maintaining its core heel-driven footwork and rapid tempo.",
-  "needs_eyes_on": true,
   "movie_ready": true,
   "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
@@ -68,7 +67,23 @@
    "verdict": "pass",
    "checked_at": "2026-11-16T21:59:24Z",
    "soft_fail": []
-  }
+  },
+  "tutorials": [
+   {
+    "youtube_id": "MKdlJgA07Fg",
+    "title": "Hakken Tutorial: Frontstep ( In 1 minute! )",
+    "channel": "Mindprinter Official",
+    "level": "general",
+    "pos": 2,
+    "neg": 0,
+    "ratio": 2.0,
+    "evidence": [
+     "Thank you so much for this tutorial! The best one ive come across🙏🙏",
+     "thank you so much"
+    ],
+    "lesson_status": "in_review"
+   }
+  ]
  },
  "profile": {
   "sections": {
@@ -383,6 +398,47 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "l-cffsL7DTM",
+   "url": "https://www.youtube.com/watch?v=l-cffsL7DTM",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "outdoor festival, on a raised platform next to a crowd",
+    "dancers": "one man",
+    "formation_and_space": "solo, stationary on a small platform",
+    "posture": "torso slightly forward, knees bent, weight shifting rapidly",
+    "footwork": "rapid, small steps landing on the heels, following the bass drum rhythm",
+    "arms_and_hands": "arms move rhythmically, sometimes holding a jacket or gesturing",
+    "hips_and_torso": "minimal movement, focus on lower body",
+    "partnering": "none",
+    "levels_jumps_turns": "stays on one level, no jumps or turns",
+    "costume_and_props": "casual clothing, cap, holding a jacket",
+    "cannot_infer": "exact foot placement counts and arm movements are not fully visible due to camera angle and movement",
+    "music_heard": {
+     "instruments": [
+      "electronic synthesizer",
+      "percussion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "rapid heel-driven steps, alternating feet, keeping a steady rhythm with the bass drum"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -392,6 +448,6 @@
   "polished": false,
   "file": "episodes/hakken.json"
  },
- "fingerprint": "dac44f329c376385",
- "updated": "2026-11-24"
+ "fingerprint": "a16bb5e6d61e1a4c",
+ "updated": "2026-12-01"
 }

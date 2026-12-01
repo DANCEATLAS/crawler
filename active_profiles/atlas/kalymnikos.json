@@ -1,0 +1,138 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "lyre",
+        "laouto",
+        "violin",
+        "tsampouna",
+        "souravli"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "insular",
+        "aegean",
+        "modal"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Aegean island music characterized by microtonal inflections on the lyre and violin in modes such as Rast, Ussak, and Beyati, supported by laouto, tsampouna, or souravli.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "technique not described in sources"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "bcc810168154887120826ff5abc3b982ceb72c515292809097d3f6d90f17448c",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific step patterns, footwork counts, and arm formations of Kalymnikos as performed by dancers in Kalymnos or the Aegean diaspora? Evidence needed: Field recordings or instructional video documentation of Kalymnikos being danced."
+    ]
+  },
+  "id": "atlas:kalymnikos",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Kalymnikos",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "f6ba37b3e5582655",
+      "next_evidence": "Field recordings or instructional video documentation of Kalymnikos being danced.",
+      "question": "What are the specific step patterns, footwork counts, and arm formations of Kalymnikos as performed by dancers in Kalymnos or the Aegean diaspora?",
+      "source": "https://en.wikipedia.org/wiki/Nisiotika",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profile and basic steps cannot be documented or taught without visual or descriptive step evidence."
+    }
+  ],
+  "research_file": "research_results/kalymnikos.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "kalymnikos",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nisiotika",
+    "https://www.wikidata.org/wiki/Q12881722"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

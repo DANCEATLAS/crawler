@@ -59,5 +59,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:51:26Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Bob Fosse's stylized theatrical interpretation of The Frug from Sweet Charity.",
+    "why": "The library description explicitly cites Bob Fosse's 1969 film Sweet Charity as the source of the dance's theatrical recognition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

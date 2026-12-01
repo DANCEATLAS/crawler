@@ -1,6 +1,6 @@
 # The Freddie — episode pack
 
-*Status: draft · built 2026-11-29 · judge 9.65 · 5/5 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.65 · 5/5 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; two or more connections; what to avoid / common mistakes
 
@@ -28,6 +28,7 @@ MUSIC: underscore
 ### 3. When it is danced (60 s) · `occasion`
 NARRATION: As a novelty dance, its primary purpose was entertainment and participation in a shared media trend.
 NARRATION: It lacks deep ritual significance, serving instead as a marker of 1960s youth culture and the 'fad' economy of the music industry.
+NARRATION: Today it is a historical tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
@@ -303,9 +304,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 91 tutorial(s) of the street-urban family studied · videos studied: 91
+Source: 97 tutorial(s) of the street-urban family studied · videos studied: 97
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; step touch; one two three four; one and two; heel toe; twist your wrist; keep your arm tense; pivot your feet; turn your torso; heel step; stomp; farmer
+Cues: 5-6-7-8; step touch; one two three four; cross; one and two; let's go; lock your arms; heel toe; twist your wrist; keep your arm tense; pivot your feet; turn your torso
 
 Sources (2): https://en.wikipedia.org/wiki/Freddie_(dance); https://www.wikidata.org/wiki/Q7735184

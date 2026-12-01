@@ -54,5 +54,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:51:01Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional folk dance performance by the A.C. Tajaraste group.",
+    "why": "The video features the A.C. Tajaraste group performing a traditional Canary Islands dance, which matches the regional and cultural context of the Tajaraste.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

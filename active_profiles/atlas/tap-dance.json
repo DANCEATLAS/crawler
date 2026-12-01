@@ -1,13 +1,123 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex multi-sound combinations",
+          "heavy metal tap shoes on hard unpadded floors without supervision"
+        ],
+        "counts": "Simple 4-count beats",
+        "duration_minutes": "15",
+        "game_version": "Rhythm matching game copying the instructor's foot taps"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "balance strain",
+          "rapid jumps",
+          "full splits"
+        ],
+        "counts": "4-count or 8-count basic taps",
+        "seated_version": "Seated tap using gentle heel and toe lifts without weight bearing",
+        "standing_version": "Supported standing foot taps holding onto a barre",
+        "tempo_and_range": "Reduced tempo with limited range of foot movement"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Distinguish clean tap articulation from muffled strikes by listening to the distinct ring of the metal tap against the floor.",
+          "source": "https://en.wikipedia.org/wiki/Tap_dance"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Execute a basic flap by performing a tap followed by a step with body weight transfer.",
+          "source": "https://fr.wikipedia.org/wiki/Claquettes"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Balance on one leg and ankle mobility for percussive foot strikes.",
+          "source": "https://en.wikipedia.org/wiki/Tap_dance"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Solo improvisation, dancing in lines, or performing in comedic or class-act duets.",
+          "source": "https://en.wikipedia.org/wiki/Tap_dance"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "minimal movement in rhythm tap; classic styles incorporate broader framing",
+      "difficulty": "intermediate",
+      "footwork": "heel drops, toe drops, heel digs, toe taps, brush, scuff, chug, pull, hop, leap, step, shuffle, flap, cramp-roll",
+      "formation_and_space": "solo, duets, lines, stage performances",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "leaps acrobatic stair descents full splits",
+      "partnering": "duets, such as classic Vaudeville acts or class acts",
+      "posture": "hoofers dance closer to the floor using mostly footwork without much arm or body movement; ballroom style offers a more upright look",
+      "signature_moves": [
+        {
+          "description": "brush backward from the standing leg in a jumping strike",
+          "name": "pullback"
+        },
+        {
+          "description": "leg of earth brushes outward with a strike of the ball of the foot on the return",
+          "name": "wing"
+        },
+        {
+          "description": "turn movement combining specific steps",
+          "name": "maxi ford"
+        }
+      ],
+      "tempo_feel": "syncopated, fast or slow depending on jazz accompaniment",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "piano",
+        "drums",
+        "big bands"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "percussive",
+        "swing",
+        "improvisational"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "syncopated jazz rhythms",
+      "sound_description": "Audible percussive rhythms produced by metal taps striking the floor, often accompanied by jazz music or performed a cappella as its own music.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "heel drops",
+        "toe drops",
+        "heel digs",
+        "toe taps",
+        "brush",
+        "scuff",
+        "chug",
+        "pull",
+        "hop",
+        "leap",
+        "step",
+        "shuffle",
+        "flap",
+        "cramp-roll"
+      ],
+      "formation": "solo, duets, lines",
+      "level_notes": "Choreography typically starts on the eighth or first beat count.",
+      "rhythm": "syncopated jazz rhythms"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "58afe572e7099f15d45981f4ed671aeaa11ab3df70d9595e2f99a362c0b273b1",
+  "fingerprint": "b183067c6970c168d1457b2c8a540c5a2c7ab264713269264111ebd61f77bc58",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +125,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "music_structure: meter",
+      "Investigate: What specific regional variations exist outside the United States and Europe in contemporary contexts? Evidence needed: International tap festival documentation and archives."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,9 +153,19 @@
     "Video model observations are candidates, not motion capture or expert verification."
   ],
   "music_options": [],
-  "name": "Tap Dance",
-  "open_questions": [],
-  "research_file": null,
+  "name": "Tap dance",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "ebf3981e47f606f8",
+      "next_evidence": "International tap festival documentation and archives.",
+      "question": "What specific regional variations exist outside the United States and Europe in contemporary contexts?",
+      "source": "https://en.wikipedia.org/wiki/Tap_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To fully capture global diaspora adaptations."
+    }
+  ],
+  "research_file": "research_results/tap-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +177,12 @@
   "slug": "tap-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Tap_dance",
-    "Source: Tap dance on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Tap_dance"
+    "https://www.wikidata.org/wiki/Q244475",
+    "https://es.wikipedia.org/wiki/Claqué",
+    "https://fr.wikipedia.org/wiki/Claquettes",
+    "https://pt.wikipedia.org/wiki/Sapateado",
+    "https://de.wikipedia.org/wiki/Stepptanz",
+    "https://archive.org/details/The_New_York_Review_of_Books_February_25_2016"
   ],
   "state": "researching",
   "video_evidence": []

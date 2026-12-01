@@ -1,8 +1,8 @@
 # Baalan Dance — episode pack
 
-*Status: withheld-chapters · built 2026-11-29 · judge 9.45 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-01 · judge 9.45 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; signature moves; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Derived from concepts of divine childhood, Nepal's Baalan dance translates epics like the Ramayana into spontaneous village performances anchored by the khaijadi drum.
 NARRATION: This is Baalan Dance. Traditional.
-ON SCREEN: Hero video, first 10 seconds (JjFZNjxTwHg)
+ON SCREEN: Hero video, first 10 seconds (b2ViY5UIpKo)
 ON SCREEN: Title card: Baalan Dance · Nepal · Traditional
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 NARRATION: Danced in group formations, participants move in rhythmic alignment while singing devotional songs.
 NARRATION: Dancers enact dramatic roles from religious epics, using representative props and expressive gestures.
 NARRATION: A beginner begins by matching simple step patterns to the pulse of the khaijadi drum while joining the vocal chorus.
-ON SCREEN: Hero video full screen, 30–45 s (JjFZNjxTwHg)
+ON SCREEN: Hero video full screen, 30–45 s (b2ViY5UIpKo)
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: signature_moves
@@ -92,7 +92,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'JjFZNjxTwHg', 'checked_by_vision_model': False, 'title': 'oolaalaa oolaalaa , bade achhe lagte hain, sony t.v serial, Vidya Balan dance with Sakshi Tanwar'}
+Hero video: {'youtube_id': 'b2ViY5UIpKo', 'checked_by_vision_model': True, 'title': 'Khaijadi Bhajan | Old Nepali Balan Dance | खैजडी लोक भजन बालन नाच नारायण हरि हरि | Tasvirmanepal |'}
 Images: 0 licensed
 Footage: MISSING
 
@@ -102,7 +102,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 138 tutorial(s) of the folk-circle family studied · videos studied: 138
+Source: 145 tutorial(s) of the folk-circle family studied · videos studied: 145
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right

@@ -1,6 +1,6 @@
 # Bunny hop — episode pack
 
-*Status: draft · built 2026-11-24 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; the hero video's vision check; licensed images (3 needed); licensed reference footage; the costume & setting section
 
@@ -21,7 +21,7 @@ MUSIC: theme (30 s)
 NARRATION: The dance was created in 1952 at Balboa High School in San Francisco.
 NARRATION: It gained national attention through Ray Anthony's big band recordings in 1952 and 1953.
 ON SCREEN: Map: United States · North America
-ON SCREEN: Image 1 with attribution
+ON SCREEN: Image — MISSING
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -52,7 +52,7 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-ON SCREEN: Image gallery: 1 licensed images with attribution
+ON SCREEN: Images — MISSING
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: costume_and_setting, images
@@ -315,7 +315,7 @@ Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'EmC1KyxhEJU', 'checked_by_vision_model': False, 'title': 'The Bunny Hop from The Ray Anthony Show (1953)'}
-Images: 1 licensed — transcription: self-made; music: anonymous / Wikimedia Commons / Public domain (Public domain)
+Images: 0 licensed
 Footage: MISSING
 Motifs: Vintage 1950s school dance footage., Line of dancers moving in sync., Close-up of feet tapping and hopping.
 

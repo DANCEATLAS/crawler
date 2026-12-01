@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "solea",
  "name": "Soleá",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ES"
@@ -103,6 +103,7 @@
    }
   ],
   "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -301,19 +302,14 @@
   ],
   "movie_ready": true,
   "schema": 4,
+  "tradition_status": "living",
   "researched_at": "2026-11-01T17:16:37Z",
   "qc_score": 9.85
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "status",
-    "label": "known to be living, revived or historical"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "posture": "performance",
@@ -487,6 +483,6 @@
   "polished": false,
   "file": "episodes/solea.json"
  },
- "fingerprint": "bfcebdbb9255d598",
- "updated": "2026-11-21"
+ "fingerprint": "490248982eb44794",
+ "updated": "2026-12-01"
 }

@@ -1,0 +1,170 @@
+{
+ "youtube_id": "RGN5UJTP-0U",
+ "slug": "samba-ballroom-dance",
+ "dance": "Samba (ballroom dance)",
+ "title": "Learn Brazilian Samba in 5 minutes!",
+ "channel": "Sambaliscious",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-01T00:19:43Z",
+ "url": "https://www.youtube.com/watch?v=RGN5UJTP-0U",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher provides clear, step-by-step instructions with a focus on weight distribution and posture. She uses both front and back views to ensure the student can follow along easily.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:13",
+    "segment": "breakdown",
+    "note": "The teacher breaks down the Samba basic step from the side view."
+   },
+   {
+    "t": "0:32",
+    "segment": "breakdown",
+    "note": "The teacher breaks down the Samba basic step from the back view."
+   },
+   {
+    "t": "1:03",
+    "segment": "mistakes",
+    "note": "The teacher explains the common mistake of putting weight on the front foot."
+   },
+   {
+    "t": "1:27",
+    "segment": "context",
+    "note": "The teacher explains the importance of weight distribution and posture."
+   },
+   {
+    "t": "2:57",
+    "segment": "breakdown",
+    "note": "The teacher introduces arm movements to the basic step."
+   },
+   {
+    "t": "4:54",
+    "segment": "music_practice",
+    "note": "The teacher practices the full sequence with music."
+   }
+  ],
+  "counting_scheme": "1-2",
+  "cues": [
+   "Switch the feet",
+   "Weight is always backwards",
+   "Shoulders back",
+   "Keep bending the knees"
+  ],
+  "metaphors": [
+   "Imagine like you're doing a squat",
+   "Imagine you're sitting down on a chair"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back",
+    "side"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Putting weight on the front foot, which makes the step look like salsa."
+  ],
+  "safety": [
+   "Keep bending the knees to maintain proper posture and avoid injury."
+  ],
+  "steps_taught": [
+   {
+    "name": "Samba basic step",
+    "counts": "1-2",
+    "description": "A weight-shifting step with a double bounce action, keeping weight on the back leg."
+   },
+   {
+    "name": "Samba arms",
+    "counts": "1-2",
+    "description": "Arm movements coordinated with the basic step, bending the arm corresponding to the leg stepping back."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear verbal cues",
+    "Multiple camera angles",
+    "Repetitive practice"
+   ],
+   "what_hinders": [
+    "None identified"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:29",
+    "text": "Essentially what I'm doing here is just switching the feet."
+   },
+   {
+    "t": "1:03",
+    "text": "Just be careful when you're in this position here that you don't have your weight on that front foot."
+   },
+   {
+    "t": "1:27",
+    "text": "With Samba you always want to imagine like you're doing a squat or you're sitting down on a chair."
+   },
+   {
+    "t": "2:03",
+    "text": "See how I'm switching the feet, weight's always back."
+   },
+   {
+    "t": "3:40",
+    "text": "So remember that little tip, step back on the right leg, we're bending the right arm."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 13,
+    "end_s": 28,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the Samba basic step from the side, showing the knee bounce and weight shift.",
+    "viewpoint": "side, mirrored",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 32,
+    "end_s": 48,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the Samba basic step from the back, showing the weight transfer.",
+    "viewpoint": "back, mirrored",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 103,
+    "end_s": 126,
+    "topic": "teaching",
+    "observation": "The teacher explains the weight distribution by showing the incorrect front-weighted position versus the correct back-weighted position.",
+    "viewpoint": "side, mirrored",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 300,
+    "end_s": 324,
+    "topic": "movement",
+    "observation": "The teacher adds arm movements to the basic step, coordinating the arm bend with the leg step.",
+    "viewpoint": "back, mirrored",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a 'squat' or 'sitting on a chair' metaphor to help students maintain the correct posture and weight distribution for the Samba bounce."
+ },
+ "attempts": 1
+}

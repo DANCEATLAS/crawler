@@ -3,24 +3,21 @@
     "adaptations": {
       "children": {
         "avoid": [
-          "complex polyphonic analysis",
-          "fast running in crowded formations"
+          "not derivable yet"
         ],
-        "counts": "Simple 4-count walking rhythm.",
-        "duration_minutes": "5",
-        "game_version": "A human chain walking game (like the Basque kalejira) moving through space and stopping on cue."
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
       },
       "derived": true,
       "seniors": {
         "avoid": [
-          "rapid turns",
-          "sudden balance shifts",
-          "strenuous marching"
+          "not derivable yet"
         ],
-        "counts": "Standard 4-bar or 8-bar phrasing counts.",
-        "seated_version": "Seated rhythmic tapping and upper-body sway following the steady beat of the ostinato or march.",
-        "standing_version": "Gentle weight shifts and stepping in place matching the moderate processional tempo.",
-        "tempo_and_range": "Reduced tempo and eliminated high-impact movements."
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
       }
     },
     "interaction_profile": {
@@ -33,65 +30,55 @@
       "arms_and_hands": "not described in sources",
       "difficulty": "intermediate",
       "footwork": "not described in sources",
-      "formation_and_space": "Walking in street chains (kalejira), processional lines, or stationary court formations.",
+      "formation_and_space": "human chains moving from street to street",
       "hips_and_torso": "not described in sources",
       "levels_and_jumps": "not described in sources",
       "partnering": "not described in sources",
       "posture": "not described in sources",
       "signature_moves": [],
-      "tempo_feel": "Grave or slow in European Baroque (around 106 BPM); lively, marching, or spirited in South American and Basque street contexts.",
+      "tempo_feel": "slow and solemn in Baroque Europe; lively and animated in South America and Basque street traditions",
       "what_to_avoid": "not described in sources"
     },
     "music_profile": {
       "instruments": [
+        "guitar",
         "organ",
-        "harpsichord",
         "lute",
-        "baroque guitar",
-        "violin",
-        "viola",
-        "bombos",
-        "cajas chicas",
-        "redoblantes",
-        "quijadas",
-        "accordion",
-        "brass band"
+        "harpsichord",
+        "brass",
+        "percussion",
+        "accordion"
       ],
-      "meter": "Triple metre (3/4) for Baroque; binary (2/4) for Hispano-American march/dance variants",
+      "meter": "triple metre (3/4) or binaric march (2/4)",
       "mood_keywords": [
         "serious",
-        "melancholic",
-        "grave",
         "tender",
-        "lively"
+        "melancholic",
+        "vibrant"
       ],
-      "musical_form": "Continuous variation over ground bass, sometimes incorporating rondeau elements.",
+      "musical_form": "variation over a bass ostinato / rondeau",
       "reference_recordings": [
         {
           "artist": "Johann Sebastian Bach",
           "title": "Passacaglia and Fugue in C minor, BWV 582"
-        },
-        {
-          "artist": "Rafael Carpio Abad",
-          "title": "Chola Cuencana"
         }
       ],
-      "rhythm_pattern": "Continuous variations over a repeating bass ostinato (basso ostinato) of four, six, or eight bars.",
-      "sound_description": "A repeating, weighty four- or eight-note bassline anchors the texture, while upper voices weave continuous, solemn or animated counterpoint and melodic variations in a steady meter.",
+      "rhythm_pattern": "basso ostinato",
+      "sound_description": "A continuous variation form anchored by a repeated four-, six-, or eight-bar bass ostinato, shifting from solemn Baroque triple-meter gravity to lively South American brass-band marches.",
       "tempo_bpm": "106",
-      "vocal_style": "Instrumental predominantly, with occasional vocal settings in opera or popular South American songs (e.g., Ecuadorian pasacalles)."
+      "vocal_style": "not described in sources"
     },
     "teaching": {
       "basic_steps": [
         "not described in sources"
       ],
-      "formation": "Street processions, human chains (kalejira), or formal concert/court settings.",
+      "formation": "human chains moving from street to street",
       "level_notes": "not described in sources",
-      "rhythm": "Triple metre (3/4) in Baroque art music; binary meter (2/4) or march rhythm in Hispano-American traditions."
+      "rhythm": "triple metre (3/4) or binaric march (2/4)"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "5c5373d00bd87e4ff11d0db9e43020946a2fbbd13e031fd2b8430bf768450669",
+  "fingerprint": "cba892e31bfb00797a3744e16f2d662c6b85fa9e9a1c6509988f922c7044fc2b",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -100,7 +87,8 @@
     ],
     "research": [
       "movement: footwork, posture, what_to_avoid",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How were the step sequences of early 17th-century Spanish street passacaglias physically performed before becoming stylized in European courts? Evidence needed: Discovered dance manuals or theatrical promptbooks from 17th-century Spain."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -115,8 +103,7 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods",
-      "Investigate: What are the exact spatial formations and step footwork used by local community dancers during Andean pasacalle parades? Evidence needed: Field recordings and ethnomusicological documentation of contemporary Andean civic dance troupes."
+      "Compare independent teachers/variants; preserve unique methods"
     ]
   },
   "id": "atlas:passacaglia",
@@ -129,13 +116,13 @@
   "name": "passacaglia",
   "open_questions": [
     {
-      "domain": "video",
-      "id": "b10bbe41fc1d3473",
-      "next_evidence": "Field recordings and ethnomusicological documentation of contemporary Andean civic dance troupes.",
-      "question": "What are the exact spatial formations and step footwork used by local community dancers during Andean pasacalle parades?",
-      "source": "https://es.wikipedia.org/wiki/Pasacalle",
+      "domain": "research",
+      "id": "24d465ac4641fa8f",
+      "next_evidence": "Discovered dance manuals or theatrical promptbooks from 17th-century Spain.",
+      "question": "How were the step sequences of early 17th-century Spanish street passacaglias physically performed before becoming stylized in European courts?",
+      "source": "https://en.wikipedia.org/wiki/Passacaglia",
       "status": "candidate_unreviewed",
-      "why_needed": "Sources describe the musical structure and general processional context, but detailed physical choreography for teaching is absent."
+      "why_needed": "Historical musicology documents the musical form and street origins, but choreographic step details are absent."
     }
   ],
   "research_file": "research_results/passacaglia.json",
@@ -157,7 +144,7 @@
     "https://it.wikipedia.org/wiki/Passacaglia",
     "https://archive.org/details/31761034841437"
   ],
-  "state": "teaching_withheld",
+  "state": "researching",
   "video_evidence": [
     {
       "file": "pedagogy/videos/FbubGYlXgtM.json",

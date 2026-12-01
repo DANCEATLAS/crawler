@@ -1,6 +1,6 @@
 # cordax — episode pack
 
-*Status: withheld-chapters · built 2026-11-27 · judge 9.55 · 11/11 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-01 · judge 9.55 · 11/11 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -26,6 +26,7 @@ MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
 NARRATION: Associated with drunkenness, comic relief, and theatrical satire, the dance also held a sacred dimension, being dedicated to the goddess Artemis in Elis following a military victory.
+NARRATION: Today it is a historical tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
@@ -108,9 +109,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 20 tutorial(s) of the ritual-sacred family studied · videos studied: 20
+Source: 26 tutorial(s) of the ritual-sacred family studied · videos studied: 26
 Counting: count the trochaic bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: uno dos; stretch one and two; lift three and four; shift your weight; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; criss-cross now; forward and back; plant the left foot
+Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors
 
 Sources (5): https://en.wikipedia.org/wiki/Cordax; https://www.wikidata.org/wiki/Q730233; https://fr.wikipedia.org/wiki/Cordax; https://de.wikipedia.org/wiki/Cordax; https://it.wikipedia.org/wiki/Cordace

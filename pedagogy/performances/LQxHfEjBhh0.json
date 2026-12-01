@@ -55,5 +55,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:50:58Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "West Coast Swing partner dancing",
+    "why": "West Coast Swing is explicitly listed as a form of swing dance in the library description provided.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

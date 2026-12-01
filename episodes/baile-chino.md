@@ -1,8 +1,8 @@
 # Baile chino — episode pack
 
-*Status: withheld-chapters · built 2026-11-29 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed reference footage; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A respectful, culturally knowledgeable community elder who emphasizes endurance, focus, and reverence.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Sacred Hoppers of the Andes
 NARRATION: This is Baile chino. Pre-Columbian origin (900–1400 AD), codified 16th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (KuSzSiWV_SE)
 ON SCREEN: Title card: Baile chino · Chile · Pre-Columbian origin (900–1400 AD), codified 16th century
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: A brotherhood typically comprises 12 to 30 male dancers organized hie
 NARRATION: Dancers start in a deep squat and perform continuous leg-flexing movements and hops, alternating from one foot to the other while simultaneously playing their pifilca flutes.
 NARRATION: Choreography and tempo are governed by a central drummer, while a lead alférez sings couplets at the front.
 NARRATION: Watch for Mudanza en cuclillas.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (KuSzSiWV_SE)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Two symmetrical parallel lines advancing in procession.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -57,9 +57,10 @@ NEEDS: tempo
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Participants wear matching brotherhood attire designed for strenuous outdoor movement during extended processions.
 NARRATION: The group is preceded by a female flag bearer (abanderado) and guards who protect the sacred image and banner as the cofradía moves through town streets and church plazas.
-ON SCREEN: Image gallery: 3 licensed images with attribution
+ON SCREEN: Image gallery: 1 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
+NEEDS: images
 
 ### 7. The people (60 s) · `people`
 NARRATION: Chilean cultural inventories catalog five distinct regional styles named after their respective river valleys and basins, concentrated primarily across 67 registered cofradías in the Coquimbo and Valparaíso regions.
@@ -101,8 +102,8 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
-Images: 3 licensed — Degu del atakama / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Degu del atakama / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Milodon3 / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
+Hero video: {'youtube_id': 'KuSzSiWV_SE', 'checked_by_vision_model': True, 'title': 'Baile chino nº 8 Andacollino en la fiesta de Andacollo del 2015'}
+Images: 1 licensed — Milodon3 / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Wooden and stone pifilca flutes held to lips, Dust kicking up from repeated single-leg hops, Symmetrical dual-column procession lines, Religious banners fluttering in mountain winds
 Costume notes: Participants wear matching brotherhood attire designed for strenuous outdoor movement during extended processions. The group is preceded by a female flag bearer (abanderado) and guards who protect the sacred image and banner as the cofradía moves through town streets and church plazas.
@@ -111,9 +112,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 20 tutorial(s) of the ritual-sacred family studied · videos studied: 20
+Source: 26 tutorial(s) of the ritual-sacred family studied · videos studied: 26
 Counting: count the isometric bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: uno dos; stretch one and two; lift three and four; shift your weight; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; criss-cross now; forward and back; plant the left foot
+Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors
 
 Sources (4): https://en.wikipedia.org/wiki/Baile_chino; https://www.wikidata.org/wiki/Q18582315; https://es.wikipedia.org/wiki/Baile_chino; https://ich.unesco.org/en/RL/00988

@@ -1,8 +1,8 @@
 # Apache — episode pack
 
-*Status: draft · built 2026-11-24 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A professional dancer with a background in stage combat and historical dance.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Apache: Paris's Most Dangerous Dance
 NARRATION: This is Apache. Early 20th century.
-ON SCREEN: Hero video, first 10 seconds (3TAxfqPbl8U)
+ON SCREEN: Hero video, first 10 seconds (NPShAmfCafw)
 ON SCREEN: Title card: Apache · France · Early 20th century
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: The dance is performed as a couple.
 NARRATION: It alternates between a rhythmic waltz and violent, acrobatic sequences.
 NARRATION: The man leads the woman through throws, lifts, and mock strikes.
 NARRATION: Watch for The Throw, The Lift.
-ON SCREEN: Hero video full screen, 30–45 s (3TAxfqPbl8U)
+ON SCREEN: Hero video full screen, 30–45 s (NPShAmfCafw)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Couple-based, utilizing stage space for dramatic movement
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -330,7 +330,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Historically associated with the 'Apache' street gang aesthetic of early 20th-century Paris. Settings include seedy bars, cabarets, and Parisian street scenes.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '3TAxfqPbl8U', 'checked_by_vision_model': False, 'title': 'Just Dance 3 Apache Jump On It'}
+Hero video: {'youtube_id': 'NPShAmfCafw', 'checked_by_vision_model': True, 'title': '"L\'Apache" (French Apache Dance) by Michael and Evita'}
 Images: 1 licensed — Unknown authorUnknown author / Wikimedia Commons / Public domain (Public domain)
 Footage: File:Bowery Waltz (1897).webm — https://upload.wikimedia.org/wikipedia/commons/f/f3/Bowery_Waltz_%281897%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Black and white film clips, Cabaret stage lights, Vintage Parisian street signs

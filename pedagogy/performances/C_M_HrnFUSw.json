@@ -68,5 +68,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:47:47Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group of women performing a Bulgarian line dance.",
+    "why": "The video shows a line dance in a formation and rhythmic style consistent with Bulgarian folk dance traditions, matching the name Petrunino horo.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

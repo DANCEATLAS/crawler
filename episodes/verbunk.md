@@ -1,6 +1,6 @@
 # Verbunk — episode pack
 
-*Status: draft · built 2026-11-29 · judge 9.85 · 5/5 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.85 · 5/5 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; posture, arms and hands; signature moves; two or more connections; what to avoid / common mistakes
 
@@ -29,6 +29,7 @@ MUSIC: underscore
 NARRATION: Originally a functional military recruitment tool, it evolved into a social dance used to open dance events.
 NARRATION: It signifies masculine strength, freedom, and national pride.
 NARRATION: In some traditions, it was performed upon request.
+NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
@@ -295,7 +296,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 138 tutorial(s) of the folk-circle family studied · videos studied: 138
+Source: 145 tutorial(s) of the folk-circle family studied · videos studied: 145
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right

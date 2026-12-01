@@ -1,6 +1,6 @@
 # Dasakathia — episode pack
 
-*Status: withheld-chapters · built 2026-11-29 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-01 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed reference footage
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Clappers of Khandara
 NARRATION: This is Dasakathia. Traditional (Living).
-ON SCREEN: Hero video, first 10 seconds (PamE9dvy6FE)
+ON SCREEN: Hero video, first 10 seconds (8iJuG9n8BxE)
 ON SCREEN: Title card: Dasakathia · India · Traditional (Living)
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: The performance is a duo act involving a lead (Gayaka) and a follower
 NARRATION: While specific step-by-step choreography is not detailed in the sources, it is classified as a performing art and dance where the artists use wooden instruments—the Ramtali and Dasakathi—to create a rhythmic accompaniment to their movements and singing.
 NARRATION: The performers engage in a call-and-response format that involves physical gestures and rhythmic coordination.
 NARRATION: Watch for Kathia playing.
-ON SCREEN: Hero video full screen, 30–45 s (PamE9dvy6FE)
+ON SCREEN: Hero video full screen, 30–45 s (8iJuG9n8BxE)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Two performers (Gayaka and Palia) standing in close proximity, usually on a stage or public square.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -100,7 +100,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'PamE9dvy6FE', 'checked_by_vision_model': False, 'title': 'odia Dasakathia nurtya | Odisha sankruti'}
+Hero video: {'youtube_id': '8iJuG9n8BxE', 'checked_by_vision_model': False, 'title': 'Daskathia Odisha Loka Kala, ଦାସକାଠିଆ ଓଡ଼ିଶାର ଲୋକ କଳା'}
 Images: 3 licensed — Prateek Pattanaik / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Prachites / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Prachites / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: The blur of wooden clappers in motion, The expressive faces of the Gayaka and Palia, Dust rising from the feet of performers in a village square
@@ -110,7 +110,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 138 tutorial(s) of the folk-circle family studied · videos studied: 138
+Source: 145 tutorial(s) of the folk-circle family studied · videos studied: 145
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right

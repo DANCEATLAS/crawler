@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "furry-dance",
  "name": "Furry Dance",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GB"
@@ -36,18 +36,11 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Furry_Dance",
   "wikidata_qid": "Q5509718",
   "unesco": false,
-  "hero_video_youtube_id": "WrpbHkBQ7Z4",
+  "hero_video_youtube_id": "9tPdn1b7D38",
   "video_stack": [
    {
-    "youtube_id": "WrpbHkBQ7Z4",
-    "role": "hero",
-    "title": "Best Furry Dance Competition Moments Compilation",
-    "channel": "Neon",
-    "hd": false
-   },
-   {
     "youtube_id": "9tPdn1b7D38",
-    "role": "rendition",
+    "role": "hero",
     "title": "Helston Flora Day 2025 - Midday Dance",
     "channel": "Lucas Nott",
     "hd": true
@@ -113,11 +106,13 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-03T18:30:08Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2026-11-30T23:48:08Z",
+   "soft_fail": [
+    "hd"
+   ]
   },
   "tutorials": [
    {
@@ -322,24 +317,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
+   "posture": "performance",
+   "arms": "performance",
    "signature_moves": "lesson",
    "rhythm": "lesson",
    "lesson_plan": "lesson",
@@ -507,15 +490,75 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "9tPdn1b7D38",
+   "url": "https://www.youtube.com/watch?v=9tPdn1b7D38",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "A public street in a town, during a daytime festival with spectators lining the sidewalks.",
+    "dancers": "A large group of mixed-gender couples, all adults.",
+    "formation_and_space": "A long, single-file procession of couples moving forward along the street.",
+    "posture": "Upright, with a formal, dignified carriage.",
+    "footwork": "A rhythmic, walking-based step, with a slight skip or hop on the beat; the exact weight transfer is difficult to see due to the camera angle and distance.",
+    "arms_and_hands": "Couples hold hands, with arms often extended or held in a relaxed, slightly bent position; some dancers use their free hand to hold or adjust their hats.",
+    "hips_and_torso": "The torso remains relatively still, with minimal hip movement.",
+    "partnering": "Couples hold hands throughout the procession, moving in unison.",
+    "levels_jumps_turns": "The dance is performed at a single, standing level, with no jumps, squats, or floor work; occasional, simple turns are performed by the couples.",
+    "costume_and_props": "Men wear formal suits with top hats; women wear long, formal dresses with hats and gloves.",
+    "cannot_infer": "The exact weight transfer and the nuances of the footwork are difficult to determine due to the camera angle and distance.",
+    "music_heard": {
+     "instruments": [
+      "brass band (trumpets, trombones, tubas, drums)"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "The procession moves forward with a rhythmic, walking-based step, with couples holding hands."
+     },
+     {
+      "start_s": 52,
+      "end_s": 60,
+      "what": "Couples perform a simple, synchronized turn while continuing to move forward in the procession."
+     },
+     {
+      "start_s": 117,
+      "end_s": 125,
+      "what": "Couples perform a simple, synchronized turn while continuing to move forward in the procession."
+     },
+     {
+      "start_s": 207,
+      "end_s": 215,
+      "what": "Couples perform a simple, synchronized turn while continuing to move forward in the procession."
+     },
+     {
+      "start_s": 257,
+      "end_s": 265,
+      "what": "Couples perform a simple, synchronized turn while continuing to move forward in the procession."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/furry-dance.json"
  },
- "fingerprint": "686615bb68675dcc",
- "updated": "2026-11-30"
+ "fingerprint": "170a28c14e0c1fae",
+ "updated": "2026-12-01"
 }

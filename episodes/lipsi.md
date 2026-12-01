@@ -1,6 +1,6 @@
 # Lipsi — episode pack
 
-*Status: draft · built 2026-11-29 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The State-Patented Cure for Elvis
 NARRATION: This is Lipsi. 1950s.
-ON SCREEN: Hero video, first 10 seconds (cwXs2XLAprM)
+ON SCREEN: Hero video, first 10 seconds (z9D6kmupNms)
 ON SCREEN: Title card: Lipsi · East Germany · 1950s
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: Danced in a classical ballroom partner hold within a 6/4 time signatu
 NARRATION: The basic footwork for the lead involves stepping left, tapping right, stepping right, tapping left, stepping left, and closing with the right foot.
 NARRATION: It emphasized gender separation, with male-led directional controls and female-led stylized turns derived from folk traditions.
 NARRATION: Watch for Spinnradl-Zitat.
-ON SCREEN: Hero video full screen, 30–45 s (cwXs2XLAprM)
+ON SCREEN: Hero video full screen, 30–45 s (z9D6kmupNms)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Paartanz, Trennung der Geschlechter
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -114,7 +114,7 @@ NARRATION: Step 1: Schritt mit dem linken Fuß nach links
 NARRATION: Step 2: Tap mit dem rechten Fuß nach links
 NARRATION: Footwork from the sources: Schritt mit dem linken Fuß nach links, Tap mit dem rechten Fuß nach links, Schritt mit dem rechten Fuß nach rechts, Tap mit dem linken Fuß nach rechts, Schritt mit dem linken Fuß nach links, Schritt mit dem rechten Fuß nach rechts (Füße schließen)
 NARRATION: Drill: Left foot side step and right tap
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 6/4 bar out loud, then in pairs of bars · repetitions: 3
@@ -184,7 +184,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Schritt mit dem linken Fuß nach links
 NARRATION: Step 2: Schritt mit dem rechten Fuß nach rechts (Füße schließen)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 6/4 bar out loud, then in pairs of bars · repetitions: 3
@@ -252,7 +252,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Schritt mit dem linken Fuß nach links
 NARRATION: Step 2: Schritt mit dem rechten Fuß nach rechts (Füße schließen)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the 6/4 bar out loud, then in pairs of bars · repetitions: 3
@@ -309,7 +309,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performed primarily in formal social dance settings and ballrooms, utilizing standard mid-century European evening wear and ballroom attire suitable for competitive or instructional social dancing.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'cwXs2XLAprM', 'checked_by_vision_model': False, 'title': 'Gaby Decker tanzt im Lipsi Schritt 1998'}
+Hero video: {'youtube_id': 'z9D6kmupNms', 'checked_by_vision_model': False, 'title': 'INSTASAMKA - LIPSI HA | Choreography by Chupachenko Nastya'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: 1950s ballroom attire, Archive footage of Leipzig street protests, State patents and dance notation documents
@@ -321,7 +321,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 22 tutorial(s) of the ballroom-partner family studied · videos studied: 22
 Counting: count the 6/4 bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: walk walk; aprovechar la inercia; todo tiene que ir fluido; no se debera cortar el movimiento; step point; side by side; quick quick slow; push with the palm; use your right arm; slightly activate the arm; side with the left; bring it in
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
+Cues: walk walk; triple step; step point; side by side; quick quick slow; push with the palm; use your right arm; slightly activate the arm; side with the left; bring it in; switch weight; change weight onto the left
 
 Sources (3): https://en.wikipedia.org/wiki/Lipsi_(dance); https://www.wikidata.org/wiki/Q1411395; https://de.wikipedia.org/wiki/Lipsi_(Tanz)

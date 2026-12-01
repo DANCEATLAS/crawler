@@ -1,6 +1,6 @@
 # Ciranda — episode pack
 
-*Status: draft · built 2026-11-29 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage
 
@@ -142,6 +142,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: ficar fazendo o passo da ciranda sem sair do lugar
+NARRATION: Teachers of this dance warn against: confusing the front and back stepping sequence
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Sit in a circle holding hands or a light cloth tether, tapping the left foot forward on the beat.
 MUSIC: silence
@@ -209,6 +210,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: ficar fazendo o passo da ciranda sem sair do lugar
+NARRATION: Teachers of this dance warn against: confusing the front and back stepping sequence
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Sit in a circle holding hands or a light cloth tether, tapping the left foot forward on the beat.
 MUSIC: silence
@@ -277,6 +279,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: ficar fazendo o passo da ciranda sem sair do lugar
+NARRATION: Teachers of this dance warn against: confusing the front and back stepping sequence
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Sit in a circle holding hands or a light cloth tether, tapping the left foot forward on the beat.
 MUSIC: silence
@@ -322,10 +325,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4 / 1-8
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: pisa na frente e atrs; gira gira gira junto; balano balano balano junto
-Common mistakes the studied teachers name: ficar fazendo o passo da ciranda sem sair do lugar
+Cues: pisa na frente e atrs; gira gira gira junto; balano balano balano junto; cruza abre cruza abre; chuto cruzo abro cruzo
+Common mistakes the studied teachers name: ficar fazendo o passo da ciranda sem sair do lugar; confusing the front and back stepping sequence
 
 Sources (5): https://en.wikipedia.org/wiki/Group_dance; https://www.wikidata.org/wiki/Q504476; https://pt.wikipedia.org/wiki/Ciranda; https://es.wikipedia.org/wiki/Ciranda; https://de.wikipedia.org/wiki/Ciranda

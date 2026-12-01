@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "charleston-stroll",
  "name": "Charleston Stroll",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -74,8 +74,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-16",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -143,7 +143,6 @@
     "description": "California Dance Festival in Sacramento, California in June 2025."
    }
   ],
-  "needs_eyes_on": true,
   "movie_ready": true,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -449,16 +448,65 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ],
+  "via": {
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "psch9N4PmO4",
+   "url": "https://www.youtube.com/watch?v=psch9N4PmO4",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "indoor stage with curtains, and a lounge area with tables",
+    "dancers": "mixed group of men and women, appearing as couples and ensemble",
+    "formation_and_space": "group dancing in a stage space, shifting between couple dancing and ensemble choreography",
+    "posture": "upright torso with energetic bounce in the knees, weight shifting actively between feet",
+    "footwork": "fast taps, heel-toe swivels, syncopated weight changes, kicks forward and backward",
+    "arms_and_hands": "arms swinging naturally with steps, holding partners, or raised expressively overhead",
+    "hips_and_torso": "lively twisting of torso and hips accompanying footwork and knee rotations",
+    "partnering": "pairs alternating between closed ballroom hold and open solo/breakaway Charleston steps",
+    "levels_jumps_turns": "frequent high kicks, jumps, deep knee bends (squats), and quick turns",
+    "costume_and_props": "1920s-style flapper dresses, suits with striped or light jackets, hats including fedoras and straw boaters",
+    "cannot_infer": "exact foot placement details during fast group sections due to motion blur and cuts",
+    "music_heard": {
+     "instruments": [
+      "piano",
+      "horns",
+      "percussion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 8,
+      "end_s": 12,
+      "what": "dancers kicking legs high forward and outward while swinging arms in syncopation"
+     },
+     {
+      "start_s": 55,
+      "end_s": 60,
+      "what": "couples and soloists performing sharp kicks with twisting ankle movements"
+     },
+     {
+      "start_s": 201,
+      "end_s": 208,
+      "what": "close-up of rapid leg kicks and foot taps in low level"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -468,6 +516,6 @@
   "polished": false,
   "file": "episodes/charleston-stroll.json"
  },
- "fingerprint": "63ba4c54f86af1a6",
- "updated": "2026-11-24"
+ "fingerprint": "1f71580e78055a9c",
+ "updated": "2026-12-01"
 }

@@ -1,8 +1,8 @@
 # Hand dancing — episode pack
 
-*Status: draft · built 2026-11-29 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); the how-it-is-danced section; the music & instruments section; the costume & setting section; teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); the how-it-is-danced section; the music & instruments section; the costume & setting section; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable D.C. dancer emphasizing smooth connection, history, and community roots.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Capitol Swing: The Story of D.C. Hand Dancing
 NARRATION: This is Hand dancing. 1950s.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (75tnqcpSHy0)
 ON SCREEN: Title card: Hand dancing · United States · 1950s
 MUSIC: theme (30 s)
 
@@ -33,7 +33,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Gliding footwork.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (75tnqcpSHy0)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced
@@ -107,7 +107,7 @@ NARRATION: Step 1: Gliding footwork pattern across the floor
 NARRATION: Step 2: Continuous hand-to-hand connection with partner
 NARRATION: Footwork from the sources: Gliding footwork across the floor
 NARRATION: Drill: Maintain light, steady hand-to-hand contact while stationary
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -173,7 +173,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Gliding footwork pattern across the floor
 NARRATION: Step 2: Continuous hand-to-hand connection with partner
 NARRATION: Drill: Execute smooth glides across the floor in partner alignment
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -239,7 +239,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Gliding footwork pattern across the floor
 NARRATION: Step 2: Continuous hand-to-hand connection with partner
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -292,7 +292,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '75tnqcpSHy0', 'checked_by_vision_model': True, 'title': 'Beverley Galloway Birthday Entrance with her King Super John, DMV Senior Hand Dancers & DJ Ernie G'}
 Images: 1 licensed — Elvert Barnes / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0)
 Footage: File:DC hand dancing demonstration.webm — https://upload.wikimedia.org/wikipedia/commons/8/84/DC_hand_dancing_demonstration.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; Seniors hand dance in Bowie — https://archive.org/details/pgctvmd-Seniors_hand_dance_in_Bowie
 Motifs: Smooth gliding feet across wooden floors, Closer shots of hand-to-hand communication between partners, VFW hall social dance gatherings
@@ -304,7 +304,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 22 tutorial(s) of the ballroom-partner family studied · videos studied: 22
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: walk walk; aprovechar la inercia; todo tiene que ir fluido; no se debera cortar el movimiento; step point; side by side; quick quick slow; push with the palm; use your right arm; slightly activate the arm; side with the left; bring it in
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
+Cues: walk walk; triple step; step point; side by side; quick quick slow; push with the palm; use your right arm; slightly activate the arm; side with the left; bring it in; switch weight; change weight onto the left
 
 Sources (2): https://en.wikipedia.org/wiki/Hand_dancing; https://www.wikidata.org/wiki/Q5647143

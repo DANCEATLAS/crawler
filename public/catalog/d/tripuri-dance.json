@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "tripuri-dance",
  "name": "Tripuri dance",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -70,8 +70,8 @@
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-24T00:23:40Z",
+   "verdict": "pass",
+   "checked_at": "2026-11-30T23:54:39Z",
    "soft_fail": []
   }
  },
@@ -198,25 +198,19 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "Several Tripuri dances are sacred rituals performed during religious festivals and at places of worship, such as the Goria dance during Garia Puja, the Hai-hak dance at goddess Lakshmi's place of worship, and the Marma community's Buddhist Owa dance.",
  "episodes": {
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/tripuri-dance.json"
  },
- "fingerprint": "1f6f029e3652d51b",
- "updated": "2026-11-30"
+ "fingerprint": "32e028bffde78c38",
+ "updated": "2026-12-01"
 }

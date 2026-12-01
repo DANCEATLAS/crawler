@@ -54,5 +54,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:50:36Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "modern percussive dance choreography to electronic music",
+    "why": "The video features modern percussive choreography in a parking garage to electronic music, not the traditional Irish Sliabh Luachra group set dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ }
 }

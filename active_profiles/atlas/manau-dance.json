@@ -1,0 +1,129 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Large group circular procession moving around central decorated poles following a designated leader (naushawng).",
+          "source": "https://en.wikipedia.org/wiki/Manau_(dance)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Male dancers hold a traditional Kachin sword (n'htu); arm positions are otherwise not described in sources.",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Circular procession around sacred manau poles on a dedicated manau ground",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "None; open communal circular procession led by the naushawng",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Dancers march in expansive circles around decorated poles, guided by a leader in a hornbill-feather headdress.",
+          "name": "Naushawng-led procession"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Avoid disrespecting the sacred manau poles, the leadership of the naushawng, or carrying the n'htu sword unsafely."
+    },
+    "music_profile": {
+      "instruments": [
+        "Loud drums"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "ceremonial",
+        "communal",
+        "reverent",
+        "rhythmic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic drumbeats driving a steady walking or stepping procession",
+      "sound_description": "A booming, rhythmic soundscape dominated by loud drums that set the step for large crowds moving in procession.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Circular procession around decorated sacred manau poles led by a naushawng",
+      "level_notes": "technique not described in sources",
+      "rhythm": "Loud drumbeat guiding circular procession"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "60378333eae0029f451ecdeaeef373b126e418798d16d7a077cedfaae1991d62",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific step patterns and footwork counts do dancers execute while circling the manau poles? Evidence needed: Video recordings or ethnographical notation of a full sut manau festival performance in Myitkyina or Ruili."
+    ]
+  },
+  "id": "atlas:manau-dance",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Manau (dance)",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "54417fd2998f04ba",
+      "next_evidence": "Video recordings or ethnographical notation of a full sut manau festival performance in Myitkyina or Ruili.",
+      "question": "What specific step patterns and footwork counts do dancers execute while circling the manau poles?",
+      "source": "https://en.wikipedia.org/wiki/Manau_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The available text source only describes a general circular procession following loud drums without specifying counts, directional turns, or foot movements."
+    }
+  ],
+  "research_file": "research_results/manau-dance.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "manau-dance",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Manau_(dance)",
+    "https://www.wikidata.org/wiki/Q17009351"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

@@ -47,5 +47,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:46:08Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A Tongan Ma'ulu'ulu performance by students at a cultural competition.",
+    "why": "The video depicts a large group performing synchronized seated movements, which is the defining characteristic of the traditional Tongan Ma'ulu'ulu dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

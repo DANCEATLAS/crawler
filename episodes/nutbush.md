@@ -1,6 +1,6 @@
 # Nutbush — episode pack
 
-*Status: draft · built 2026-11-29 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage; two or more connections
 
@@ -22,7 +22,7 @@ NARRATION: The origins of the Nutbush dance trace back to the 1970s disco era in
 NARRATION: Although named after the track 'Nutbush City Limits' by Ike & Tina Turner, Tina Turner herself never performed the routine.
 NARRATION: A 2024 study by the University of South Australia and Edith Cowan University suggested that the New South Wales Department of Education developed the dance as a teaching aid in the mid-1970s, potentially based on the Madison dance or an adapted version of the sequence associated with 'Alley Cat'.
 ON SCREEN: Map: Australia · Oceania
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -54,7 +54,7 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: No specialized costume is worn for the Nutbush; participants dance in whatever attire fits the social occasion, ranging from school uniforms and sports gear to wedding attire and casual festival clothes.
 NARRATION: Settings include school halls, community centers, reception venues, and outdoor desert sites.
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 1 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
@@ -320,7 +320,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'qHqzjQty7aY', 'checked_by_vision_model': True, 'title': 'Koala Nutbush - Line Dance'}
-Images: 0 licensed
+Images: 1 licensed — "The Nutbush" by goosmurf is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/19349404@N00/2913788417 (CC BY 2.0)
 Footage: MISSING
 Motifs: Grid array of dancers seen from a high overhead angle, Dust kicking up under boots at an outback festival, Hands akimbo on hips in unified timing
 Costume notes: No specialized costume is worn for the Nutbush; participants dance in whatever attire fits the social occasion, ranging from school uniforms and sports gear to wedding attire and casual festival clothes. Settings include school halls, community centers, reception venues, and outdoor desert sites.
@@ -329,7 +329,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 138 tutorial(s) of the folk-circle family studied · videos studied: 138
+Source: 145 tutorial(s) of the folk-circle family studied · videos studied: 145
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right

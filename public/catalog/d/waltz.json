@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "waltz",
  "name": "Waltz",
- "state": "listed",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "DE"
@@ -11,7 +11,10 @@
   "slug": "waltz",
   "name": "Waltz",
   "country": "Germany",
+  "country_code": "DE",
+  "flag_emoji": "🇩🇪",
   "region": "Europe",
+  "family": "ballroom-partner",
   "era": "18th century",
   "tagline": "Vienna, 1700s — once condemned as obscene for the closed embrace, now the wedding dance of the West.",
   "profile": "The waltz (from German Walzer [ˈvaltsɐ] , meaning \"to roll or revolve\") is a ballroom and folk dance, in triple ( 34 ) time, performed primarily in closed position, originating from German-speaking regions of Europe in the 18th century. Along with the ländler and allemande, the waltz was sometimes referred to by the generic term German Dance in publications during the late 18th and early 19th centuries.",
@@ -27,7 +30,10 @@
    "Walzer (Tanz)",
    "Vals",
    "Valse",
-   "Wals"
+   "Wals",
+   "Walzer",
+   "slow waltz",
+   "english waltz"
   ],
   "related": [
    "foxtrot",
@@ -36,7 +42,14 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Waltz",
-   "Source: Waltz on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Waltz"
+   "Source: Waltz on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Waltz",
+   "https://www.wikidata.org/wiki/Q193434",
+   "https://de.wikipedia.org/wiki/Walzer_(Tanz)",
+   "https://es.wikipedia.org/wiki/Vals",
+   "https://fr.wikipedia.org/wiki/Valse",
+   "https://pt.wikipedia.org/wiki/Valsa",
+   "https://archive.org/details/danceman056",
+   "https://archive.org/details/concertinahowtop00devi"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Waltz",
   "wikidata_qid": "Q193434",
@@ -111,6 +124,49 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-11-30T23:31:20Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The waltz, derived from the German verb 'walzer' meaning to roll or revolve, stands as one of the oldest modern social dances of urban bourgeois society. Its roots trace back to sliding and rotating couple dances performed by the peasantry in regions such as Bavaria, Tyrol, and Styria around 1750, as well as the Bohemian and Austrian ländler. While upper-class society in the eighteenth century adhered to formal structured minuets, bored aristocrats frequently slipped away to witness or participate in the vigorous folk dances of their servants. Initial documentation of the waltz provoked severe moral outrage; in Sophie von La Roche's 1771 novel, a conservative character condemned the dance for its close embrace and shameless whirling. Despite such denunciations, the waltz captured the imagination of Vienna during the 1780s, expanding rapidly across Europe and reaching England by the early 19th century, where diarist Thomas Raikes famously noted that no event ever produced so great a sensation in English society. The dance's defining musical characteristic is its triple meter (3/4 time), anchored by a heavy downbeat in the bass and lighter upper-voice components on the second and third beats. This rhythmic structure gave rise to distinct regional and stylistic variants, ranging from the fast-paced Viennese waltz—standardized at high speeds in 19th-century ballrooms by composers like Johann Strauss—to the more subdued English slow waltz and French musette waltzes featuring the accordion. In traditional folk contexts, such as the bal folk of France or regional German gatherings, waltzes also appear in asymmetrical meters like 5/4, 8/4, and 11/4 time. As a cornerstone of partner dancing, the waltz established the closed embrace as a standard format for social movement, eventually inspiring numerous subsequent ballroom genres while maintaining a vibrant presence in contemporary weddings, debuts, and international dance competitions.",
+  "albums": [
+   {
+    "title": "An der schönen blauen Donau: Unvergessene Melodien von Johann Strauss (Vater und Sohn)",
+    "artist": "Johann Strauss, Johann Strauss, Deutsches Symphonie‐Orchester Berlin, Ferenc Fricsay",
+    "year": null,
+    "mbid": "c495cf87-e0e2-4a82-976b-2ea1f437d17b",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/c495cf87-e0e2-4a82-976b-2ea1f437d17b",
+    "type": "Album",
+    "source": "https://de.wikipedia.org/wiki/Walzer_(Tanz)",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Waltz1816_72.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Waltz1816_72.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1151,
+    "height": 741,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "unknown engraver / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWaltz1816_72.jpg",
+    "description": "Detail from frontispiece to Thomas Wilson's Correct Method of German and French Waltzing (1816), showing nine positions of the Waltz, clockwise from the left (the musicians are at far left).  At that time, the Waltz was a relatively new dance in England, and the fact that it was a couples dance (as opposed to the traditional group dances), and that the gentleman actually clasped his arm around the"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/La_Valse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a1/La_Valse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1181,
+    "height": 1759,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Camille Claudel / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALa_Valse.jpg",
+    "description": "La Valse (The Waltzers): Created by Camille Claudel, protégé, muse and mistress of Rodin. Conceived in 1889 and cast in 1905 with the Foundry Mark \"Eugene Blot\". This is the first of these casts and is gilded."
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -169,6 +225,247 @@
    "paso-doble",
    "jive"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The waltz evolved from rural Alpine folk dances such as the ländler and allemande, emerging among the lower classes in Bavaria, Tyrol, and Styria around 1750. It gained massive popularity in Vienna during the 1780s, shocking conservative observers with its intimate closed embrace before spreading to England, France, and the Americas during the 19th century.",
+   "how_it_is_danced": "Danced primarily in a closed couple hold, partners rotate continuously around the room in a counterclockwise direction. The footwork follows a 3/4 triple-time rhythm (lang-kurz-kurz or strong-weak-weak), where dancers take three steps per bar, rotating on their axis with alternating lead and follow turns.",
+   "music_and_instruments": "Characterized by a 3/4 time signature with a pronounced downbeat on the first count played by the bass, and lighter chords on the second and third beats. Traditional ensembles feature orchestras, accordions (in the French musette style), and concertinas, with tempos ranging from 84-90 bpm for slow waltzes up to 180 bpm for Viennese waltzes.",
+   "costume_and_setting": "Historically associated with grand ballrooms, formal tailcoats, and sweeping velvet ballgowns. In folk contexts and modern bal folk events, everyday attire or traditional regional garments are worn, performed on wooden parquet floors or village greens.",
+   "occasions_and_meaning": "Originally a peasant celebration of bodily energy and rotational momentum, it transformed into a badge of bourgeois modernity and romantic expression. Today, it remains a staple of wedding first dances, debutante balls, and competitive dancesport events.",
+   "notable_figures": "Johann Strauss I, Johann Strauss II (the 'Waltz King'), Joseph Lanner, and dance master Thomas Wilson, who published early instructional manuals in 1816.",
+   "regional_variants": "Includes the fast Viennese Waltz, the measured English Slow Waltz, the French Valse Musette, the South American and Peruvian Vals Criollo, the Ecuadorian Pasillo, and asymmetrical folk waltzes in 5/4 and 8/4 time found in France and Germany.",
+   "lineage": "Descended from the Alpine ländler and the German allemande, with ancestral ties claimed by some historians to the 16th-century volta."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Man steps backward on left foot (woman forward on right) on beat one.",
+    "Man steps side right, woman side left on beat two.",
+    "Man closes left foot to right, woman closes right to left on beat three."
+   ],
+   "rhythm": "3/4 time (strong downbeat, two lighter beats)",
+   "formation": "Closed couple embrace, progressive counterclockwise movement around the room",
+   "level_notes": "Beginners should focus on weight distribution and smooth maintenance of the 3/4 meter before attempting high-speed Viennese rotations."
+  },
+  "claims": [
+   {
+    "text": "The waltz originated as a ballroom and folk dance in Germany.",
+    "source": "https://en.wikipedia.org/wiki/Waltz"
+   },
+   {
+    "text": "Around 1750, lower classes in Alpine regions began dancing the walzer.",
+    "source": "https://en.wikipedia.org/wiki/Waltz"
+   },
+   {
+    "text": "The waltz is recognized as the oldest modern bourgeois social dance.",
+    "source": "https://de.wikipedia.org/wiki/Walzer_(Tanz)"
+   },
+   {
+    "text": "The dance became fashionable in Vienna around the 1780s and spread internationally.",
+    "source": "https://es.wikipedia.org/wiki/Vals"
+   },
+   {
+    "text": "In the 21st century, waltzes remain widely used in debutante balls and weddings.",
+    "source": "https://pt.wikipedia.org/wiki/Valsa"
+   },
+   {
+    "text": "The term comes from the German word for turning in circles.",
+    "source": "https://fr.wikipedia.org/wiki/Valse"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "An der schönen blauen Donau: Unvergessene Melodien von Johann Strauss (Vater und Sohn)",
+    "artist": "Johann Strauss, Johann Strauss, Deutsches Symphonie‐Orchester Berlin, Ferenc Fricsay",
+    "year": null,
+    "mbid": "c495cf87-e0e2-4a82-976b-2ea1f437d17b",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/c495cf87-e0e2-4a82-976b-2ea1f437d17b",
+    "type": "Album",
+    "source": "https://de.wikipedia.org/wiki/Walzer_(Tanz)",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "title": "File:Waltz1816 72.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Waltz1816_72.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Waltz1816_72.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1151,
+    "height": 741,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "unknown engraver",
+    "description": "Detail from frontispiece to Thomas Wilson's Correct Method of German and French Waltzing (1816), showing nine positions of the Waltz, clockwise from the left (the musicians are at far left).  At that time, the Waltz was a relatively new dance in England, and the fact that it was a couples dance (as opposed to the traditional group dances), and that the gentleman actually clasped his arm around the",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWaltz1816_72.jpg",
+    "attribution": "unknown engraver / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:La Valse.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/La_Valse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a1/La_Valse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1181,
+    "height": 1759,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Camille Claudel",
+    "description": "La Valse (The Waltzers): Created by Camille Claudel, protégé, muse and mistress of Rodin. Conceived in 1889 and cast in 1905 with the Foundry Mark \"Eugene Blot\". This is the first of these casts and is gilded.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALa_Valse.jpg",
+    "attribution": "Camille Claudel / Wikimedia Commons / Public domain"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "84 to 180 bpm depending on style",
+   "meter": "3/4 time",
+   "rhythm_pattern": "Heavy bass note on beat one, chord accompaniment on beats two and three",
+   "instruments": [
+    "orchestra",
+    "accordion",
+    "concertina"
+   ],
+   "vocal_style": "romantic lyrics or instrumental performance",
+   "musical_form": "binary, ternary, rondo, or da capo",
+   "mood_keywords": [
+    "whirling",
+    "elegant",
+    "nostalgic",
+    "sweeping"
+   ],
+   "reference_recordings": [
+    {
+     "title": "An der schönen blauen Donau (The Blue Danube)",
+     "artist": "Johann Strauss II"
+    }
+   ],
+   "sound_description": "A buoyant oom-pah-pah texture where a resounding downbeat anchors the measure, immediately answered by two light, airy upper-register pulses that create a continuous rolling momentum."
+  },
+  "movement_profile": {
+   "posture": "Upright closed embrace with aligned torsos; relaxed posture in country-western variants",
+   "footwork": "Sliding steps executing a 1-2-3 count with alternating rotation directions",
+   "arms_and_hands": "Man's right hand on woman's shoulder blade, left hand holding her right hand at eye level",
+   "hips_and_torso": "Close chest-to-chest contact with partners slightly offset to allow leg movement",
+   "formation_and_space": "Progressive circular path moving counterclockwise around the dance floor perimeter",
+   "partnering": "Constant physical contact in International Standard; breakaway open figures in American Smooth",
+   "tempo_feel": "Sweeping, continuous rotational momentum driven by a strong first beat",
+   "signature_moves": [
+    {
+     "name": "Natural Turn",
+     "description": "A six-step clockwise rotating figure traveling along the line of dance"
+    },
+    {
+     "name": "Hesitation Change",
+     "description": "A temporary halt on the standing foot with the moving foot suspended during a full bar"
+    }
+   ],
+   "levels_and_jumps": "Continuous ground-contact sliding steps; aerial leaps and grand-jetés appear in specific theatrical or folkloric forms",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Breaking the closed embrace in International Standard style; leaning away from the shared axis during turns"
+  },
+  "episode_brief": {
+   "title_hook": "The Scandalous Spin That Shocked Europe",
+   "logline": "Discover how an illicit peasant whirl transformed into the undisputed monarch of the ballroom.",
+   "beats": [
+    "A 1580 Augsburg scene where dancers embrace so closely their faces touch",
+    "Sophie von La Roche's 1771 novel denouncing the shameless German dance",
+    "The 1813 London sensation recorded by Thomas Raikes",
+    "Johann Strauss II and the Viennese waltz mania",
+    "Modern international standard competition and folk bal folk revivals"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic 3/4 box step and right turn",
+     "drills": [
+      "Weight shifts on 3/4 count",
+      "Side-by-side progression",
+      "Basic closed-hold right turn"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Maintain smooth rotational momentum without losing balance",
+     "drills": [
+      "Heel-toe transitions",
+      "Left turns (tour à gauche)",
+      "Hesitation steps"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Incorporate Viennese speed and dynamic rise and fall",
+     "drills": [
+      "High-tempo 180 bpm rotations",
+      "Open American-style figures",
+      "Folk irregular meter 5/4 waltzes"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Spinning velvet ballgowns",
+    "Accordion bellows expanding in a Parisian cafe",
+    "Footprints tracing a counterclockwise circle on polished parquet"
+   ],
+   "instructor_persona": "A rigorous Austrian ballroom instructor with a passion for historical context and precise musical phrasing.",
+   "music_cue": "The swelling opening chords of The Blue Danube breaking into a crisp oom-pah-pah rhythm."
+  },
+  "connections": [
+   {
+    "name": "Ländler",
+    "relation": "parent",
+    "note": "Rural predecessor in 3/4 time from the Alpine regions."
+   },
+   {
+    "name": "Allemande",
+    "relation": "parent",
+    "note": "Early German dance form that influenced waltz phrasing."
+   },
+   {
+    "name": "Pasillo",
+    "relation": "child",
+    "note": "Ecuadorian adaptation of the European waltz arriving during independence wars."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated upper-body sway and gentle foot taps following the 3/4 oom-pah-pah rhythm.",
+    "standing_version": "Supported side steps holding a stable chair back, eliminating rapid turns.",
+    "tempo_and_range": "Reduced tempo (slowed down to 60 bpm) and restricted range of motion.",
+    "counts": "1-2-3 with gentle weight transfer.",
+    "avoid": [
+     "Rapid rotations",
+     "Deep knee bends",
+     "Balance-challenging pivots"
+    ]
+   },
+   "children": {
+    "game_version": "Chasing-star circle game holding hands and stepping in 3/4 rhythm.",
+    "duration_minutes": "10",
+    "counts": "1-2-3 (step-tap-tap)",
+    "avoid": [
+     "Close ballroom embrace",
+     "High-speed spinning"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-11-30T23:31:20Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 15,
+  "of": 15,
+  "via": {
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -312,6 +609,63 @@
    }
   }
  ],
- "fingerprint": "b9dbba8b08717ce1",
- "updated": "2026-11-22"
+ "performances": [
+  {
+   "youtube_id": "tRTVoN95miM",
+   "url": "https://www.youtube.com/watch?v=tRTVoN95miM",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "A large, formal ballroom with a wooden floor, chandeliers, and an orchestra on a stage; audience seated on the sides.",
+    "dancers": "A large group of couples; men in tuxedos and women in white ballgowns.",
+    "formation_and_space": "Couples move in a large circle around the room, counterclockwise, with occasional changes to lines and smaller group formations.",
+    "posture": "Upright, elegant torso; knees slightly bent to accommodate movement.",
+    "footwork": "Three steps per bar, with a strong-weak-weak rhythm; continuous rotation on the axis; specific foot placement is obscured by the long gowns.",
+    "arms_and_hands": "Closed ballroom hold; partners hold hands, with the man's right hand on the woman's back and the woman's left hand on the man's shoulder.",
+    "hips_and_torso": "The torso remains relatively still while the couple rotates as a unit.",
+    "partnering": "Closed couple hold; lead and follow with continuous rotation.",
+    "levels_jumps_turns": "Continuous rotation; occasional dips and bows.",
+    "costume_and_props": "Men in black tuxedos; women in white, full-skirted ballgowns.",
+    "cannot_infer": "The long, full skirts of the ballgowns obscure the precise footwork and weight transfer.",
+    "music_heard": {
+     "instruments": [
+      "strings",
+      "woodwinds",
+      "brass",
+      "percussion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "triple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 116,
+      "end_s": 125,
+      "what": "Couples in a closed hold rotating continuously while traveling in a circle."
+     },
+     {
+      "start_s": 129,
+      "end_s": 135,
+      "what": "Couples perform a synchronized turn while maintaining the closed hold."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 1,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/waltz.json"
+ },
+ "fingerprint": "3ad27668553353f3",
+ "updated": "2026-12-01"
 }

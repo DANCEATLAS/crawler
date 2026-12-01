@@ -1,0 +1,164 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex partner holds"
+        ],
+        "counts": "Simplified 4-count steps.",
+        "duration_minutes": "10-15 minutes",
+        "game_version": "Charleston 'Freeze' game: dance to the music and freeze when it stops."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "High kicks",
+          "Rapid weight shifts"
+        ],
+        "counts": "Maintain 8-count structure but slow the pace.",
+        "seated_version": "Perform arm swings and foot taps while seated in a sturdy chair.",
+        "standing_version": "Use a chair for balance while practicing the basic weight shifts.",
+        "tempo_and_range": "Reduce tempo to a moderate swing; limit range of kicks."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms swing forward and back in opposition to legs; elbows often bent with hands at right angles.",
+      "difficulty": "intermediate",
+      "footwork": "Toes-in, heels-out; rapid kicking steps; weight shifts on counts 3-4 and 7-8.",
+      "formation_and_space": "Solo, partner, or loose circle.",
+      "hips_and_torso": "Active, with isolated movements of hips and torso.",
+      "levels_and_jumps": "Dancers may bend the back or go into a crouch.",
+      "partnering": "Closed position, jockey position, or tandem.",
+      "posture": "Upright but relaxed, knees slightly bent, torso active.",
+      "signature_moves": [
+        {
+          "description": "High-energy kicks integrated into the basic step.",
+          "name": "Savoy Kicks"
+        },
+        {
+          "description": "A specific variation involving a drop in body level.",
+          "name": "Johnny's Drop"
+        }
+      ],
+      "tempo_feel": "Fast, energetic, syncopated.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Piano (stride)",
+        "Brass",
+        "Drums",
+        "Clarinet"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "Energetic",
+        "Syncopated",
+        "Playful"
+      ],
+      "musical_form": "Hot jazz, Ragtime",
+      "reference_recordings": [
+        {
+          "artist": "James P. Johnson",
+          "title": "The Charleston"
+        },
+        {
+          "artist": "Golden Gate Orchestra",
+          "title": "The Charleston"
+        }
+      ],
+      "rhythm_pattern": "Syncopated, incorporating clave rhythm",
+      "sound_description": "Characterized by a driving, syncopated stride piano rhythm with a 'Spanish Tinge' or clave influence, creating a high-energy, infectious pulse.",
+      "tempo_bpm": "50-75 (sedate) to 200-300+ (hot jazz)",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step back on the left foot (counts 1-2)",
+        "Return to standing position (counts 3-4)",
+        "Step forward on the right foot (counts 5-6)",
+        "Return to standing position (counts 7-8)"
+      ],
+      "formation": "Solo, partner (closed, jockey, or tandem), or loose circle",
+      "level_notes": "Beginner: Focus on weight transfer and arm swing. Intermediate: Add kicks and syncopation. Advanced: Improvisation and high-tempo footwork.",
+      "rhythm": "4/4 time, syncopated"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "fe1c2f21fc2fb432ff0bae6124bf0eca2863add0f031cd8cf2aafd4fb235a81a",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific, non-harmful variations of the Charleston for individuals with limited mobility beyond the suggested seated version? Evidence needed: Clinical dance therapy studies on jazz-based movement."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:charleston-usa",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Charleston",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "2619f4cde555f058",
+      "next_evidence": "Clinical dance therapy studies on jazz-based movement.",
+      "question": "Are there specific, non-harmful variations of the Charleston for individuals with limited mobility beyond the suggested seated version?",
+      "source": "https://en.wikipedia.org/wiki/Charleston_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure inclusivity for senior and disabled participants."
+    }
+  ],
+  "research_file": "research_results/charleston-usa.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "charleston-usa",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Charleston_(dance)",
+    "https://www.wikidata.org/wiki/Q1066703",
+    "https://es.wikipedia.org/wiki/Charlestón",
+    "https://fr.wikipedia.org/wiki/Charleston_(danse)",
+    "https://pt.wikipedia.org/wiki/Charleston_(dança)",
+    "https://de.wikipedia.org/wiki/Charleston_(Tanz)",
+    "https://archive.org/details/TheComingFury"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

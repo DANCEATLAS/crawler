@@ -1,6 +1,6 @@
 # Courante — episode pack
 
-*Status: draft · built 2026-11-25 · judge 9.85 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.85 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -27,6 +27,7 @@ MUSIC: underscore
 ### 3. When it is danced (60 s) · `occasion`
 NARRATION: Performed during opulent court balls and theatrical ballets as an aristocratic social exercise.
 NARRATION: In the Baroque suite, it bridged the measured Germanic allemande and the meditative Spanish sarabande, embodying a psychological landscape of sweet expectation, longing, and serious reflection.
+NARRATION: Today it is a historical tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 

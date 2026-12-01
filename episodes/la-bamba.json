@@ -2,7 +2,7 @@
  "slug": "la-bamba",
  "name": "La Bamba",
  "pack_version": "e2",
- "built_at": "2026-11-30T04:51:23Z",
+ "built_at": "2026-12-01T01:16:36Z",
  "researched_at": "2026-11-14T16:49:00Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is La Bamba. Late 17th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (x0tls8Nvs3U)",
      "Title card: La Bamba · Mexico · Late 17th century to present"
     ],
     "music": "theme (30 s)"
@@ -107,7 +107,7 @@
      "Watch for Ribbon knot tying, Ribbon toss."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (x0tls8Nvs3U)",
      "Captions name each signature move as it appears",
      "Formation: Danced in couples, sometimes multiple couples; space used for footwork and ribbon tying"
     ],
@@ -719,7 +719,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "x0tls8Nvs3U",
+   "checked_by_vision_model": true,
+   "title": "La Bamba | Luz de las Naciones: Paz que ilumina"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -847,7 +851,6 @@
  },
  "gaps": [
   "tempo (bpm)",
-  "a hero video",
   "licensed images (3 needed)",
   "the how-it-is-danced section",
   "the costume & setting section"
@@ -863,6 +866,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "dd334f21986aac188dde4b5f17dffa2f645f28fa3017ad4ff8b1e5cc5f8d0210",
- "hero_checked": "fail"
+ "input_fingerprint": "fbc157c01bf6acb8457de863fe354c0e35132be138000376b52bc907763031cd",
+ "hero_checked": "pass"
 }

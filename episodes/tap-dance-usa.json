@@ -1,0 +1,964 @@
+{
+ "slug": "tap-dance-usa",
+ "name": "Tap dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-01T01:16:37Z",
+ "researched_at": "2026-11-30T23:23:08Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A precise, musical tap artist who treats footwork as spoken language and emphasizes rhythmic clarity over flashiness.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Tap dance",
+   "Tap",
+   "rhythm tap",
+   "Broadway tap",
+   "soft shoe"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Tap dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Floor is Your Drumkit",
+     "This is Tap dance. 17th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (Q4FYNF02yEM)",
+     "Title card: Tap dance · United States · 17th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Tap dance developed during the 17th to 19th centuries from the blending of the Central African djouba, the Irish jig, and the Welsh clog brought by immigrants to North America.",
+     "Enslaved Africans, restricted from using drums in 1739, utilized foot and hand percussion to maintain their rhythmic traditions.",
+     "These styles fused into jigging within Manhattan's Five Points district during the 1800s, eventually moving from minstrel shows to Vaudeville circuits where performers faced the segregationist two-color rule."
+    ],
+    "on_screen": [
+     "Map: United States · North America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Tap dance is performed in commercial theaters, film productions, competitive showcases, and annual celebrations such as National Tap Dance Day in the United States, celebrated on May 25 in honor of Bill Robinson's birthday.",
+     "Culturally, it preserves a legacy of resilience, transmuting historical restrictions on percussion into a virtuosic, percussive dialogue rooted in the African American jazz tradition.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Tap Dance Technique.webm (https://upload.wikimedia.org/wikipedia/commons/a/a1/Tap_Dance_Technique.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Tap dance is performed solo or in groups, utilizing metal taps on the heels and toes of shoes to produce percussive sounds either a cappella or accompanied by music.",
+     "Choreography typically initiates on the eighth or first beat count, relying extensively on syncopation and improvisation.",
+     "Basic movements include single-sound weight and non-weight shifts like heel drops, toe drops, brushes, scuffs, and chugs, alongside multi-sound steps like shuffles, flaps, cramp rolls, and time steps.",
+     "Watch for Shuffle, Flap, Time Step."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (Q4FYNF02yEM)",
+     "Captions name each signature move as it appears",
+     "Formation: Stage formations, lines, or individual spotlights during improvisational exchanges."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The primary instrument of tap dance is the shoe itself, outfitted with metal taps mounted to the heel and toe over a soundboard.",
+     "Tap dancing can be performed completely without musical accompaniment as a cappella tap, or it can be driven by jazz bands, piano, and show tunes that match its syncopated rhythms.",
+     "Listen for the tap shoes, piano, jazz band instruments.",
+     "Metal plates striking wooden or fiberboard surfaces to create crisp, high-pitched percussive clicks and scrapes that function either as standalone a cappella percussion or lock directly into jazz ensemble swings."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: syncopated jazz rhythms"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Costumes vary by style, ranging from casual rehearsal attire and tuxedos worn during classic class acts to high-heeled tap shoes and theatrical costumes for Broadway numbers.",
+     "Settings span from nineteenth-century basement dance halls in Manhattan's Five Points to Vaudeville stages, Hollywood soundstages, and modern international theater festivals."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historical and modern figures include Master Juba (William Henry Lane), Bill \"Bojangles\" Robinson, the Nicholas Brothers (Fayard and Harold), John \"Bubbles\" Sublett, Fred Astaire, Gene Kelly, Sammy Davis Jr., Gregory Hines, Savion Glover, Brenda Bufalino, Dianne Walker, and Michelle Dorrance.",
+     "Regional expressions include American rhythm tap, Broadway tap, soft-shoe, and international adaptations developed through global workshops and competitive circuits such as the International Dance Organization World Tap Dance Championships held in locations like Riesa and Prague.",
+     "Tap dance descends from a direct lineage uniting Central African percussive dances like the djouba with European footwork traditions including the Irish jig, reel, and Welsh clog, which later co-evolved alongside jazz music and Lindy Hop."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Tap dance is parent of Irish dance: Contributed jig and step-dancing footwork traditions to the fusion that created tap.",
+     "Tap dance is sibling of Jazz dance: Evolved out of tap dance, sharing many common movement vocabularies.",
+     "Tap dance is variant of Flamenco: Shares percussive footwork mechanics using shoes as instruments."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Heel drop",
+     "Toe drop",
+     "Count it: 5-6-7-8.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how enslaved Africans and Irish immigrants forged America's premier percussive dance in the basement halls of Manhattan.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master basic weight-shifting and single-sound foot strikes.",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master basic weight-shifting and single-sound foot strikes..",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A precise, musical tap artist who treats footwork as spoken language and emphasizes rhythmic clarity over flashiness."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright carriage for Broadway style; lower-to-the-ground, grounded posture for rhythm hoofers.",
+      "Minimal upper body movement in rhythm tap; theatrical, expressive arm placements in Broadway tap.",
+      "Relaxed torso absorbing weight shifts, allowing rapid foot articulation."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 5-6-7-8.",
+      "Rhythm pattern: syncopated jazz rhythms.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Heel drop",
+      "Step 2: Toe drop",
+      "Footwork from the sources: Precise strikes using heels and toes with metal taps, executing brushes, shuffles, flaps, and time steps.",
+      "Drill: Heel drops on count"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Ball change",
+      "Drill: Toe drops with balanced posture"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Single brush forward drills"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Teachers of this dance warn against: tensing up the ankles",
+      "Teachers of this dance warn against: swinging the leg back too far",
+      "Teachers of this dance warn against: shuffling and then stepping instead of doing a flap"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated rhythm tapping focusing on heel and toe drops using the floor or portable soundboards. · For children: Call-and-response rhythm matching games where children copy simple foot stomp patterns."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated rhythm tapping focusing on heel and toe drops using the floor or portable soundboards.",
+      "For children: Call-and-response rhythm matching games where children copy simple foot stomp patterns."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 5-6-7-8.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master basic weight-shifting and single-sound foot strikes..",
+      "Tap dance is performed in commercial theaters, film productions, competitive showcases, and annual celebrations such as National Tap Dance Day in the United States, celebrated on May 25 in honor of Bill Robinson's birthday.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Combine brushes and steps into standard two-sound combinations.",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Combine brushes and steps into standard two-sound combinations..",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A precise, musical tap artist who treats footwork as spoken language and emphasizes rhythmic clarity over flashiness."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright carriage for Broadway style; lower-to-the-ground, grounded posture for rhythm hoofers.",
+      "Minimal upper body movement in rhythm tap; theatrical, expressive arm placements in Broadway tap.",
+      "Relaxed torso absorbing weight shifts, allowing rapid foot articulation."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 5-6-7-8.",
+      "Rhythm pattern: syncopated jazz rhythms.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Heel drop",
+      "Step 2: Toe drop",
+      "Drill: Clean execution of shuffles"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Ball change",
+      "Shuffle: A brush forward followed by a brush backward using the same foot.",
+      "Flap: A brush forward followed by a step onto the ball of the foot with a weight shift.",
+      "Drill: Basic flap weight transfers"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Shuffle ball change integration"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Teachers of this dance warn against: tensing up the ankles",
+      "Teachers of this dance warn against: swinging the leg back too far",
+      "Teachers of this dance warn against: shuffling and then stepping instead of doing a flap"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated rhythm tapping focusing on heel and toe drops using the floor or portable soundboards. · For children: Call-and-response rhythm matching games where children copy simple foot stomp patterns."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated rhythm tapping focusing on heel and toe drops using the floor or portable soundboards.",
+      "For children: Call-and-response rhythm matching games where children copy simple foot stomp patterns."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Stage formations, lines, or individual spotlights during improvisational exchanges."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Combine brushes and steps into standard two-sound combinations..",
+      "Key historical and modern figures include Master Juba (William Henry Lane), Bill \"Bojangles\" Robinson, the Nicholas Brothers (Fayard and Harold), John \"Bubbles\" Sublett, Fred Astaire, Gene Kelly, Sammy Davis Jr., Gregory Hines, Savion Glover, Brenda Bufalino, Dianne Walker, and Michelle Dorrance.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute complex rhythm patterns and syncopated time steps.",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute complex rhythm patterns and syncopated time steps..",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A precise, musical tap artist who treats footwork as spoken language and emphasizes rhythmic clarity over flashiness."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright carriage for Broadway style; lower-to-the-ground, grounded posture for rhythm hoofers.",
+      "Minimal upper body movement in rhythm tap; theatrical, expressive arm placements in Broadway tap.",
+      "Relaxed torso absorbing weight shifts, allowing rapid foot articulation."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 5-6-7-8.",
+      "Rhythm pattern: syncopated jazz rhythms.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Toe drop",
+      "Step 2: Ball change",
+      "Drill: Single and double time steps"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Time Step: An umbrella term for an established combination of steps following a specific recurring jazz rhythm.",
+      "Wing: A movement where the working foot brushes outward along the floor and strikes the tap on the return.",
+      "Drill: Cramp roll sequences"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: A cappella improvisation phrasing"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Teachers of this dance warn against: tensing up the ankles",
+      "Teachers of this dance warn against: swinging the leg back too far",
+      "Teachers of this dance warn against: shuffling and then stepping instead of doing a flap"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated rhythm tapping focusing on heel and toe drops using the floor or portable soundboards. · For children: Call-and-response rhythm matching games where children copy simple foot stomp patterns."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated rhythm tapping focusing on heel and toe drops using the floor or portable soundboards.",
+      "For children: Call-and-response rhythm matching games where children copy simple foot stomp patterns."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Stage formations, lines, or individual spotlights during improvisational exchanges."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute complex rhythm patterns and syncopated time steps..",
+      "Tap dance descends from a direct lineage uniting Central African percussive dances like the djouba with European footwork traditions including the Irish jig, reel, and Welsh clog, which later co-evolved alongside jazz music and Lindy Hop.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "syncopated jazz rhythms",
+  "instruments": [
+   "tap shoes",
+   "piano",
+   "jazz band instruments"
+  ],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "syncopated",
+   "percussive",
+   "swing",
+   "improvisational"
+  ],
+  "sound_description": "Metal plates striking wooden or fiberboard surfaces to create crisp, high-pitched percussive clicks and scrapes that function either as standalone a cappella percussion or lock directly into jazz ensemble swings.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Tap dance (United States). Rhythm pattern: syncopated jazz rhythms. Instruments: tap shoes, piano, jazz band instruments. Mood: syncopated, percussive, swing, improvisational. It should sound like this: Metal plates striking wooden or fiberboard surfaces to create crisp, high-pitched percussive clicks and scrapes that function either as standalone a cappella percussion or lock directly into jazz ensemble swings. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "Q4FYNF02yEM",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Costumes vary by style, ranging from casual rehearsal attire and tuxedos worn during classic class acts to high-heeled tap shoes and theatrical costumes for Broadway numbers. Settings span from nineteenth-century basement dance halls in Manhattan's Five Points to Vaudeville stages, Hollywood soundstages, and modern international theater festivals.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ATapshoes.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AIowatapdancers.jpg",
+    "https://commons.wikimedia.org/wiki/File%3A04232012dae_jpg_semana_de_la_cultura082.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Tapshoes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Tapshoes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "The original uploader was Calliopejen1 at English Wikipedia. / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATapshoes.jpg",
+    "description": "Tap dancing shoes\n\nfrom flickr by Maria."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Iowatapdancers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Iowatapdancers.jpg/1280px-Iowatapdancers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Jack Delano / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIowatapdancers.jpg",
+    "description": "Tap dancing class in the gymnasium at Iowa State College. Ames, Iowa."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/04232012dae_jpg_semana_de_la_cultura082.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/04232012dae_jpg_semana_de_la_cultura082.JPG/1280px-04232012dae_jpg_semana_de_la_cultura082.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Talento Tec / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A04232012dae_jpg_semana_de_la_cultura082.JPG",
+    "description": "A tap dance during a Cultural Week event at the ITESM campus in Mexico City."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "William H. Johnson / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWilliam_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg",
+    "description": "Artist: William H. Johnson, born Florence, SC 1901-died Central Islip, NY 1970\nType: Graphic Arts-Print\nDate: ca. 1941-1942\nTopic: Figure group\n     Ethnic\\African-American\n     Recreation\\dancing\n     Object\\musical instrument\\drum\n     Object\\musical instrument\\horn\nObject number: 1971.136\nMedium: serigraph on paper\nCredit Line: Smithsonian American Art Museum, Gift of Mrs. Douglas E. Younger\nPe"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/TapShoeToe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/TapShoeToe.jpg/1280px-TapShoeToe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Lambtron / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATapShoeToe.jpg",
+    "description": "Metal tap on bottom of tap shoe toe."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/TapShoeHeel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/TapShoeHeel.jpg/1280px-TapShoeHeel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Lambtron / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATapShoeHeel.jpg",
+    "description": "Metal tap on bottom of tap shoe heel."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/TapShoeSide.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/TapShoeSide.jpg/1280px-TapShoeSide.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Lambtron / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATapShoeSide.jpg",
+    "description": "Side view of tap shoe, showing metal taps mounted to bottoms of heel and toe."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Teen_Tap_Dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Teen_Tap_Dancer.jpg/1280px-Teen_Tap_Dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Paul Sableman / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATeen_Tap_Dancer.jpg",
+    "description": "A teen male tap dancer is performing onstage. He is executing a tap step known as a \"toe stand.\""
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Tap Dance Technique.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Tap_Dance_Technique.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Dbuetow / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "Great Performances - 42nd Street",
+    "url": "https://archive.org/details/19lgjy-6w-gper-4410-r-mp-4-720p-3000k",
+    "year": 2019,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Great Performances: Tap Dance in America",
+    "url": "https://archive.org/details/Tap.Dance.in.America.Gregory.Hines",
+    "year": 1989,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Tap Breaks 3 Slap and Flap Combo",
+    "url": "https://archive.org/details/cogbmd-Tap_Breaks_3_Slap_and_Flap_Combo",
+    "year": 2020,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Close-up shots of metal taps striking wooden floors",
+   "Vintage archival photographs of Vaudeville stages",
+   "Dancer's feet in silhouette against warm stage lighting"
+  ],
+  "costume_notes": "Costumes vary by style, ranging from casual rehearsal attire and tuxedos worn during classic class acts to high-heeled tap shoes and theatrical costumes for Broadway numbers. Settings span from nineteenth-century basement dance halls in Manhattan's Five Points to Vaudeville stages, Hollywood soundstages, and modern international theater festivals.",
+  "setting_notes": "Tap dance is performed in commercial theaters, film productions, competitive showcases, and annual celebrations such as National Tap Dance Day in the United States, celebrated on May 25 in honor of Bill Robinson's birthday. Culturally, it preserves a legacy of resilience, transmuting historical restrictions on percussion into a virtuosic, percussive dialogue rooted in the African American jazz tradition.",
+  "map": {
+   "country": "United States",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "5-6-7-8",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "ball-heel",
+   "brush out",
+   "brush back",
+   "shuffle",
+   "ball-change",
+   "flap",
+   "stomp",
+   "stamp"
+  ],
+  "common_mistakes": [
+   "tensing up the ankles",
+   "swinging the leg back too far",
+   "shuffling and then stepping instead of doing a flap"
+  ],
+  "segment_order": [
+   "intro",
+   "breakdown",
+   "music_practice"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Ball-Heel",
+    "counts": "1-2",
+    "description": "Lift the foot, place the ball of the foot down, then drop the heel."
+   },
+   {
+    "name": "Brush",
+    "counts": "1-2",
+    "description": "Brush the ball of the foot forward and then back."
+   },
+   {
+    "name": "Shuffle",
+    "counts": "1-2",
+    "description": "A forward brush followed by a backward brush."
+   },
+   {
+    "name": "Ball-Change",
+    "counts": "1-2",
+    "description": "Step on the ball of the foot, then shift weight to the other foot."
+   },
+   {
+    "name": "Flap",
+    "counts": "1-2",
+    "description": "A brush forward followed by a step on the whole foot."
+   },
+   {
+    "name": "Flap-Heel",
+    "counts": "1-2-3",
+    "description": "A flap followed by a heel drop."
+   },
+   {
+    "name": "Stomp",
+    "counts": "1",
+    "description": "Hit the floor with the whole foot and lift it back up."
+   },
+   {
+    "name": "Stamp",
+    "counts": "1",
+    "description": "Hit the floor with the whole foot and keep the weight on it."
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tap_dance",
+  "https://www.wikidata.org/wiki/Q244475",
+  "https://es.wikipedia.org/wiki/Claqué",
+  "https://fr.wikipedia.org/wiki/Claquettes",
+  "https://pt.wikipedia.org/wiki/Sapateado",
+  "https://de.wikipedia.org/wiki/Stepptanz",
+  "https://archive.org/details/The_New_York_Review_of_Books_February_25_2016"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "e64ea153f5533a15f264deee2b652186eef175af65696fc81a5a2539bcab6e75",
+ "hero_checked": "pass"
+}

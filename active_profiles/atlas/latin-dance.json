@@ -1,13 +1,89 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex partnering",
+          "heavy physical exertion"
+        ],
+        "counts": "Basic 1-2-3-4 counts",
+        "duration_minutes": "15",
+        "game_version": "Rhythmic stepping and coordination games"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "rapid turns",
+          "deep knee flexion"
+        ],
+        "counts": "Simplified 4/4 counts",
+        "seated_version": "Seated rhythmic weight shifts and upper body isolations",
+        "standing_version": "Supported standing steps with reduced tempo and range",
+        "tempo_and_range": "Reduced tempo and smaller step ranges"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "arms and hands play an active role, moving independently from the torso and legs",
+      "difficulty": "intermediate",
+      "footwork": "steps with the whole foot instead of toes and heels",
+      "formation_and_space": "partners stand further apart compared to standard dances to allow visible body movement and turns",
+      "hips_and_torso": "prominent hip and pelvic movements combined with upper body and torso isolations",
+      "levels_and_jumps": "dynamic variations in dynamics, levels, and spatial use",
+      "partnering": "communicative partner interaction featuring alternate actions rather than unified single-body movement",
+      "posture": "downward focus grounded to the earth with bent knees rather than a straight-backed upward focus",
+      "signature_moves": [
+        {
+          "description": "A series of three steps where the second step closes on the standing foot.",
+          "name": "Chassè"
+        },
+        {
+          "description": "A characteristic rhythmic action involving knee and ankle articulation.",
+          "name": "Samba Bounce Action"
+        }
+      ],
+      "tempo_feel": "frequent shifts between driving and calm movement phases",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "maracas",
+        "marimba",
+        "claves",
+        "drums",
+        "bum bum"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "energetic",
+        "sensual",
+        "driven"
+      ],
+      "musical_form": "social dance song structures and competitive medleys",
+      "reference_recordings": [],
+      "rhythm_pattern": "syncopated beats with split half-beats for chassé actions",
+      "sound_description": "Driven by percussion and rhythmic drive, combining West African beats, European folk phrasing, and jazz elements.",
+      "tempo_bpm": "50",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Chassè consisting of three steps with the second closing on the standing foot",
+        "Lock steps executed forward and backward",
+        "Whole-foot steps lowering from the ball of the foot"
+      ],
+      "formation": "Partner dance or competitive couple formation",
+      "level_notes": "Beginners start by mastering basic chassès and hip movements before progressing to complex figures.",
+      "rhythm": "4/4 time with accent on the second beat for cha-cha-cha; varied syncopated rhythms"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "8b81a3b5770e72aa4c9a476cb3c83e8c2298cdfabb448847fb59565acb5323a4",
+  "fingerprint": "95c9486fe0f946bd6794bf5555baa7bee519d7b3e75662daf81c695174419496",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +91,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How do regional variations in social Latin dances intersect with standardized international dancesport syllabi in local pedagogical practices? Evidence needed: Local dance academy curricula across South America and Europe."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,8 +119,18 @@
   ],
   "music_options": [],
   "name": "Latin dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "a2c0b76beda0aeca",
+      "next_evidence": "Local dance academy curricula across South America and Europe.",
+      "question": "How do regional variations in social Latin dances intersect with standardized international dancesport syllabi in local pedagogical practices?",
+      "source": "https://en.wikipedia.org/wiki/Latin_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Clarifies the pedagogical bridge between vernacular street Latin and competitive ballroom training."
+    }
+  ],
+  "research_file": "research_results/latin-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +142,11 @@
   "slug": "latin-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Latin_dance",
-    "https://en.wikipedia.org/wiki/Ballroom_dance"
+    "https://www.wikidata.org/wiki/Q1457972",
+    "https://es.wikipedia.org/wiki/Baile_latino",
+    "https://de.wikipedia.org/wiki/Lateinamerikanische_Tänze",
+    "https://it.wikipedia.org/wiki/Danza_latino-americana",
+    "https://archive.org/details/ERIC_EJ1117796"
   ],
   "state": "researching",
   "video_evidence": [

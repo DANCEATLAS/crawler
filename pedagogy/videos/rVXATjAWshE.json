@@ -1,0 +1,227 @@
+{
+ "youtube_id": "rVXATjAWshE",
+ "slug": "cacak",
+ "dance": "Cacak",
+ "title": "Cacak kolo koraci za pocetnike - NAUCI KOLO",
+ "channel": "Nauči Kolo",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-01T00:19:57Z",
+ "url": "https://www.youtube.com/watch?v=rVXATjAWshE",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher provides clear, step-by-step instructions for the basic steps of the dance. He demonstrates the movements from the back to allow the viewer to follow along easily.",
+  "language": "Serbian",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:10",
+    "segment": "full_demo",
+    "note": "The teacher demonstrates the basic step of the Cacak kolo."
+   },
+   {
+    "t": "0:21",
+    "segment": "intro",
+    "note": "The teacher introduces the Cacak kolo and explains that it is one of the most popular dances in Serbia."
+   },
+   {
+    "t": "0:45",
+    "segment": "breakdown",
+    "note": "The teacher breaks down the 10-measure step, explaining the two basic steps to the right and three hops."
+   },
+   {
+    "t": "1:06",
+    "segment": "follow_along",
+    "note": "The teacher leads the viewer through the steps, counting aloud."
+   },
+   {
+    "t": "2:35",
+    "segment": "full_demo",
+    "note": "The teacher demonstrates the entire 10-measure sequence."
+   },
+   {
+    "t": "3:40",
+    "segment": "music_practice",
+    "note": "The teacher performs the dance to music."
+   }
+  ],
+  "counting_scheme": "1-2, 2-2, 3-2, 4-2, 5-2, 6-2, 7-2, 8-2, 9-2, 10-2",
+  "cues": [
+   "1-2, 2-2, 3-2, 4-2, 5-2, 6-2, 7-2, 8-2, 9-2, 10-2"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "back"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Basic step",
+    "counts": "10 measures",
+    "description": "Two basic steps to the right followed by three hops, then a step to the left."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The teacher demonstrates the steps from the back, making it easy to follow along.",
+    "The counting is clear and consistent."
+   ],
+   "what_hinders": [
+    "The video lacks a slow-motion breakdown of the steps."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:21",
+    "text": "Čačak kolo. Ovo kolo je najrasprostranjenije."
+   },
+   {
+    "t": "0:45",
+    "text": "Ona se igra u 10 taktova."
+   },
+   {
+    "t": "1:06",
+    "text": "Hajmo zajedno."
+   },
+   {
+    "t": "2:35",
+    "text": "Hajmo da probamo ceo korak."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the basic step of the Cacak kolo from the back.",
+    "viewpoint": "back",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 21,
+    "end_s": 30,
+    "topic": "teaching",
+    "observation": "The teacher introduces the dance and explains its popularity.",
+    "viewpoint": "back",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 45,
+    "end_s": 55,
+    "topic": "teaching",
+    "observation": "The teacher breaks down the 10-measure step.",
+    "viewpoint": "back",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 106,
+    "end_s": 115,
+    "topic": "teaching",
+    "observation": "The teacher leads the viewer through the steps, counting aloud.",
+    "viewpoint": "back",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 235,
+    "end_s": 245,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the entire 10-measure sequence.",
+    "viewpoint": "back",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 340,
+    "end_s": 350,
+    "topic": "movement",
+    "observation": "The teacher performs the dance to music.",
+    "viewpoint": "back",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a consistent counting scheme throughout the lesson, which helps the viewer keep track of the steps."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-01T00:26:16Z",
+  "window": {
+   "start_s": 25,
+   "end_s": 505,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-poskok / 1-2-drugi-2-poskok... / 1-2-drugi-2-treći-2",
+    "steps": [
+     {
+      "t": "0:59",
+      "name": "basic step to the right",
+      "counts": "1-2-drugi-2-poskok-poskok-poskok",
+      "feet": "right foot steps right, left foot steps behind right, then right, left, right, left, right take weight with hops",
+      "body": "hands on hips, moving to the right"
+     },
+     {
+      "t": "2:06",
+      "name": "complete step right and left",
+      "counts": "1-2-drugi-2-treći-2-četvrti-2-peti-2-šesti-2-sedmi-2-osmi-2",
+      "feet": "8 steps to the right and 2 hops, then 8 steps to the left and 2 hops",
+      "body": "hands on hips, moving right then left"
+     },
+     {
+      "t": "3:42",
+      "name": "demonstration of the full dance",
+      "counts": "",
+      "feet": "continuing the pattern of steps right and left",
+      "body": "hands on hips, moving right and left"
+     }
+    ],
+    "pattern": "8 steps right with hops, then 8 steps left with hops, repeating in a circle.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2 / 2-2 / 3-2 / 4-2 / 5-2 / 6-2 / 7-2 / 8-2 / 9-2 / 10-2",
+    "steps": [
+     {
+      "t": "0:59",
+      "name": "Basic Cacak step",
+      "counts": "1-2 / 2-2 / 3-2 / 4-2 / 5-2",
+      "feet": "Step right, step left, step right, step left, step right, then hop on right foot three times",
+      "body": "Hands on hips, facing forward"
+     }
+    ],
+    "pattern": "The basic pattern consists of two steps to the right followed by three hops, then two steps to the left followed by two hops, repeating the sequence.",
+    "cannot_tell": "The video is in Serbian, which I cannot translate. The speed of the dance is not specified.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
+}

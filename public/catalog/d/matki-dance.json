@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "matki-dance",
  "name": "Matki Dance",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -51,13 +51,6 @@
     "role": "rendition",
     "title": "Nimisha Patel & choreographer Disha Mehta in Malwa Matki dance.",
     "channel": "Ambrish Patel",
-    "hd": true
-   },
-   {
-    "youtube_id": "CO6n4J4nRc8",
-    "role": "rendition",
-    "title": "@jaychaudharybaldu Jay Choudhary ka Indra Dhawsi ke Song pr Matki Dance 6377212637  #matkidance",
-    "channel": "Jay chaudhary Official",
     "hd": true
    }
   ],
@@ -111,8 +104,8 @@
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-30T03:58:25Z",
+   "verdict": "pass",
+   "checked_at": "2026-11-30T23:55:04Z",
    "soft_fail": []
   },
   "tutorials": [
@@ -373,14 +366,8 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "rhythm": "lesson",
@@ -583,15 +570,67 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "A4tKSJjoVcQ",
+   "url": "https://www.youtube.com/watch?v=A4tKSJjoVcQ",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "indoor stage with a banner in the background, seated musicians on the left side playing live music",
+    "dancers": "six women, group performance",
+    "formation_and_space": "group dancing in a line and circular patterns across the stage",
+    "posture": "upright torso with bent knees and grounded stance",
+    "footwork": "fast rhythmic stepping and stomping to the beat; exact footwork details cannot be seen due to wide angle and long skirts",
+    "arms_and_hands": "arms raised with expressive hand gestures, holding and adjusting veils, occasionally holding hands in a circle",
+    "hips_and_torso": "gentle swaying and turning movements",
+    "partnering": "none, group synchronization",
+    "levels_jumps_turns": "frequent spinning turns, drops to a squat or kneeling position on the floor",
+    "costume_and_props": "colorful traditional lehengas or sarees with heavy ornamentation, green dupattas worn as veils over the head; no pots are balanced on the head in this excerpt",
+    "cannot_infer": "exact footwork and subtle weight transfers are obscured by long voluminous skirts and stage lighting",
+    "music_heard": {
+     "instruments": [
+      "dhol",
+      "harmonium",
+      "tabla"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 65,
+      "end_s": 75,
+      "what": "dancers spinning in circles with arms raised and veils covering their faces"
+     },
+     {
+      "start_s": 154,
+      "end_s": 164,
+      "what": "dancers holding hands in a circle while moving rhythmically to the dhol beat"
+     },
+     {
+      "start_s": 232,
+      "end_s": 240,
+      "what": "dancers dropping to a low squat or sitting position while continuing arm movements"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/matki-dance.json"
  },
- "fingerprint": "c0f5c10e4a1e35ea",
- "updated": "2026-11-30"
+ "fingerprint": "8e58e7e4b884d229",
+ "updated": "2026-12-01"
 }

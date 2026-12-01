@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "not_the_dance",
+ "status": "ok",
  "observation": {
   "setting": "dance studio with wooden floor and wall mural",
   "dancers": "7 women, group",
@@ -66,16 +66,16 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-11-30T04:46:16Z",
+  "asked_at": "2026-12-01T00:34:38Z",
   "readings": [
    {
-    "verdict": "another",
-    "shows": "a fusion of Sega and belly dance choreography",
-    "why": "The video features a choreographed fusion performance in a studio setting, blending belly dance elements with Sega, rather than the traditional Mauritian folk dance.",
+    "verdict": "this_dance",
+    "shows": "a group of women performing a choreographed Sega dance routine",
+    "why": "The movements, including hip swaying, skirt manipulation, and dropping to the knees, are characteristic of the Sega dance style.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "verdict": "one_reading"
- },
- "status_before_identity": "ok"
+  "verdict": "this_dance",
+  "restored": true
+ }
 }

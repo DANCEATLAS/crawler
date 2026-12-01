@@ -2,7 +2,7 @@
  "slug": "baile-de-la-conquista",
  "name": "Baile de la Conquista",
  "pack_version": "e2",
- "built_at": "2026-11-27T21:09:05Z",
+ "built_at": "2026-12-01T01:16:35Z",
  "researched_at": "2026-11-23T23:51:28Z",
  "qc_score": 9.55,
  "status": "withheld-chapters",
@@ -148,10 +148,13 @@
      "Indigenous characters wear brown masks with smiling expressions."
     ],
     "on_screen": [
-     "Image gallery: 4 licensed images with attribution",
+     "Image gallery: 2 licensed images with attribution",
      "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
     ],
-    "music": "underscore"
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
    },
    {
     "code": "people",
@@ -277,9 +280,8 @@
    "restricted_attire": true,
    "from_sources": "Performers wear elaborate velvet capes, trousers, and masks. Spanish characters wear pink masks with blonde hair and serious expressions. Indigenous characters wear brown masks with smiling expressions. Accessories include mirrors, feathers, crowns, and tin wheels.",
    "reference_images": [
-    "https://commons.wikimedia.org/wiki/File%3AQuetzaltenangobaileconquista.jpg",
-    "https://commons.wikimedia.org/wiki/File%3ANi%C3%B1os_danzantes_del_tradicional_Baile_de_la_Conquista%2C_Guatemala.jpg",
-    "https://commons.wikimedia.org/wiki/File%3ABaile_de_la_Conquista.jpg"
+    "https://commons.wikimedia.org/wiki/File%3ABaile_de_la_Conquista.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABaile_de_la_Conquista_3.jpg"
    ],
    "care": [
     "every element traceable to the costume notes or a licensed image; nothing added for effect",
@@ -289,22 +291,6 @@
    ]
   },
   "images": [
-   {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Quetzaltenangobaileconquista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Quetzaltenangobaileconquista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "attribution": "Unknown authorUnknown author / Wikimedia Commons / Public domain",
-    "license": "Public domain",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3AQuetzaltenangobaileconquista.jpg",
-    "description": "Familia quetzalteca en la década de 1890. El padre de familia está vestido para participar en el Baile de la Conquista."
-   },
-   {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Ni%C3%B1os_danzantes_del_tradicional_Baile_de_la_Conquista%2C_Guatemala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Ni%C3%B1os_danzantes_del_tradicional_Baile_de_la_Conquista%2C_Guatemala.jpg/1280px-Ni%C3%B1os_danzantes_del_tradicional_Baile_de_la_Conquista%2C_Guatemala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "attribution": "Bernal Rodríguez Ramírez / Wikimedia Commons / CC BY-SA 4.0",
-    "license": "CC BY-SA 4.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3ANi%C3%B1os_danzantes_del_tradicional_Baile_de_la_Conquista%2C_Guatemala.jpg",
-    "description": "The folk dances of Guatemala are an expressive means of cultural and religious syncretism. The popular representations of scenes of the Conquest or the Colony, are part of the most important festivities of the whole country."
-   },
    {
     "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Baile_de_la_Conquista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Baile_de_la_Conquista.jpg/1280px-Baile_de_la_Conquista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -358,8 +344,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "20 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 20,
+  "source": "26 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 26,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -372,24 +358,25 @@
    "stretch one and two",
    "lift three and four",
    "shift your weight",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2",
    "move your hips side to side",
    "scrape it along the floor",
    "remember to breathe",
    "1-2-3",
    "1 and 2",
-   "criss-cross now",
-   "forward and back",
-   "plant the left foot"
+   "flag",
+   "scissors"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "context",
+   "count_in",
    "follow_along",
    "breakdown",
    "full_demo",
-   "slow_practice",
-   "music_practice"
+   "music_practice",
+   "recap"
   ],
   "steps_as_taught": []
  },
@@ -397,6 +384,7 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
+  "licensed images (3 needed)",
   "signature moves",
   "two or more connections"
  ],
@@ -409,6 +397,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "a03d82a7530cef5058af080d8f352b3c7dc30c0f2f38145ca339dee6c281a5f2",
+ "input_fingerprint": "3e8b12aa9739e944816f14ea403dcc9a77e412dc17103cb3cf56e787b375929c",
  "hero_checked": "pass"
 }

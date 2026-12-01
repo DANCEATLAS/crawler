@@ -1,8 +1,8 @@
 # Bamboula — episode pack
 
-*Status: draft · built 2026-11-29 · judge 8.5 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 8.5 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Musicologist or cultural historian
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Rhythm of Congo Square
 NARRATION: This is Bamboula. 18th-19th century.
-ON SCREEN: Hero video, first 10 seconds (4rdmlhb4ifI)
+ON SCREEN: Hero video, first 10 seconds (iVQsnNzXXy0)
 ON SCREEN: Title card: Bamboula · United States, Haiti · 18th-19th century
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video full screen, 30–45 s (4rdmlhb4ifI)
+ON SCREEN: Hero video full screen, 30–45 s (iVQsnNzXXy0)
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced, signature_moves
@@ -282,7 +282,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '4rdmlhb4ifI', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'iVQsnNzXXy0', 'checked_by_vision_model': True, 'title': 'The Caribbean Ritual Dancers Dance the Bamboula - Bordeaux, St. Thomas, USVI'}
 Images: 2 licensed — Edward Winsor Kemble / Wikimedia Commons / Public domain (Public domain); Cynthia Keedy / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Rum barrel drum, Congo Square historical illustrations
@@ -292,9 +292,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 22 tutorial(s) of the african-diaspora family studied · videos studied: 22
+Source: 25 tutorial(s) of the african-diaspora family studied · videos studied: 25
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: bend your knees; short verbal cue the teacher repeats  8 words; 5-6-7-8-hold; lets build it up; now put them together; bend the knees; change the weight; turn on the heels; keep it small; one and two and; put all your weight on your right leg; and out and out and in and in
+Cues: bend your knees; short verbal cue the teacher repeats  8 words; 5-6-7-8-hold; lets build it up; now put them together; bend the knees; change the weight; turn on the heels; keep it small; 1-2-1-2; side to side; forward and backward
 
 Sources (4): https://en.wikipedia.org/wiki/Bamboula; https://www.wikidata.org/wiki/Q6658; https://es.wikipedia.org/wiki/Bamboula; https://fr.wikipedia.org/wiki/Bamboula

@@ -1,6 +1,6 @@
 # Ballos — episode pack
 
-*Status: draft · built 2026-11-30 · judge 8.4 · 7/7 claims verified · narration polished by the model and verified*
+*Status: draft · built 2026-12-01 · judge 8.4 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; the costume & setting section; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -11,24 +11,24 @@
 ## Episode 1 · Meet Ballos · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: This is the Ballos.
-NARRATION: A traditional dance of courtship.
+NARRATION: The Dance of Courtship: Unlocking the Ballos
+NARRATION: This is Ballos. Traditional.
 ON SCREEN: Hero video, first 10 seconds (YuaxA8EsFvI)
 ON SCREEN: Title card: Ballos · Greece · Traditional
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: The Ballos originates in the island culture of Greece.
-NARRATION: Its name comes from the Greek verb 'ballizo', meaning to dance or jump, evolving through Latin and Italian into 'ballo'.
-NARRATION: It developed as a way for men to flirt with women in a society where direct approach was restricted.
+NARRATION: The dance originated in the island culture of Greece.
+NARRATION: The name derives from the Greek verb 'ballizo' (to dance or jump), passing through the Latin and Italian 'ballo'.
+NARRATION: It was developed as a way for men to flirt with women in a society where direct approach was restricted.
 ON SCREEN: Map: Greece · Europe
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: The Ballos is a courtship ritual.
-NARRATION: It represents attraction, flirtation, masculine prowess, feminine virtue, pursuit, rejection, capture, and surrender.
-NARRATION: It remains a living tradition today.
+NARRATION: The dance is a courtship ritual.
+NARRATION: It represents attraction, flirtation, the display of masculine prowess and feminine virtue, pursuit, rejection, and eventual capture and surrender.
+NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
@@ -44,8 +44,8 @@ NEEDS: signature_moves
 
 ### 5. Listen (70 s) · `music`
 NARRATION: Aegean music for the Ballos is generally joyous and lyrical.
-NARRATION: In Cyprus, the music uses the Byzantine scale and features 'amane' songs, which are melancholic and require a talented singer.
-NARRATION: The music ranges from these joyous Aegean melodies to the vocal-heavy, mournful amane style.
+NARRATION: In Cyprus, the music is based on the Byzantine scale and features 'amane' type songs, which are described as sad and requiring a talented singer.
+NARRATION: The music varies from joyous and lyrical Aegean island melodies to melancholic, vocal-heavy amane songs based on the Byzantine scale.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Listen later: Ti se mellei esenane — Muammer Ketencioglu
 ON SCREEN: Waveform or rhythm-pattern graphic: 
@@ -59,15 +59,15 @@ MUSIC: underscore
 NEEDS: costume_and_setting, images
 
 ### 7. The people (60 s) · `people`
-NARRATION: Various forms of the dance exist across the Greek islands.
-NARRATION: The Ballos is a form of Sirtos and a subclass of Nisiotika.
+NARRATION: There are various forms across the Greek islands.
+NARRATION: The Ballos is a form of Sirtos and is a subclass of Nisiotika.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 NEEDS: notable_figures
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: The Ballos is a form of Sirtos and is sometimes introduced by it.
+NARRATION: Ballos is parent of Sirtos: The Ballos is a form of Sirtos and is sometimes introduced by it.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
@@ -79,8 +79,8 @@ MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 10. Until next time (25 s) · `close`
-NARRATION: Explore the storied tradition of the Ballos, a dance that turned social constraints into a performance of pursuit and surrender.
-NARRATION: 2 references are listed with the profile.
+NARRATION: Explore the flirtatious and storied tradition of the Ballos, a dance that turned island social constraints into a performance of pursuit and surrender.
+NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
@@ -118,9 +118,9 @@ MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Perform Step A and Step B without stopping, starting slowly.
-NARRATION: Move to half tempo, then full tempo.
-NARRATION: The instructor faces you and mirrors your movements.
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -138,7 +138,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You have learned the first steps of the Ballos.
+NARRATION: You can now: the first steps of Ballos.
 NARRATION: The dance is a courtship ritual.
 NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
@@ -179,9 +179,9 @@ MUSIC: lesson_slow
 NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Perform Step A and Step B without stopping, starting slowly.
-NARRATION: Move to half tempo, then full tempo.
-NARRATION: The instructor faces you and mirrors your movements.
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -199,7 +199,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You have learned to build the dance of the Ballos.
+NARRATION: You can now: the building the dance of Ballos.
 NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -239,9 +239,9 @@ MUSIC: lesson_slow
 NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Perform Step A and Step B without stopping, starting slowly.
-NARRATION: Move to half tempo, then full tempo.
-NARRATION: The instructor faces you and mirrors your movements.
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -259,9 +259,9 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You have learned to dance the Ballos fully.
-NARRATION: The Ballos is a form of Sirtos and a subclass of Nisiotika.
-NARRATION: You know the dance. Go and dance it with others.
+NARRATION: You can now: the dancing it fully of Ballos.
+NARRATION: The Ballos is a form of Sirtos and is a subclass of Nisiotika.
+NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
@@ -291,7 +291,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 130 tutorial(s) of the folk-circle family studied · videos studied: 130
+Source: 145 tutorial(s) of the folk-circle family studied · videos studied: 145
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right

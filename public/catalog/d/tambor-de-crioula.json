@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "tambor-de-crioula",
  "name": "Tambor de Crioula",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BR"
@@ -108,12 +108,9 @@
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-17T20:58:20Z",
-   "soft_fail": [
-    "hd",
-    "camera_ok"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-11-30T23:51:10Z",
+   "soft_fail": []
   }
  },
  "profile": {
@@ -259,25 +256,19 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "The dance is performed in praise of Saint Benedict and often occurs in religious contexts, though it is also a social celebration.",
  "episodes": {
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/tambor-de-crioula.json"
  },
- "fingerprint": "d3af01b9d991bbdc",
- "updated": "2026-11-30"
+ "fingerprint": "b50805e1ec1fef47",
+ "updated": "2026-12-01"
 }

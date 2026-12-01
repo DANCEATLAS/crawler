@@ -43,5 +43,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:40:41Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Ankole dance performance including Ekitaguriro movements",
+    "why": "The description of men imitating cattle with sticks and women swaying with arms overhead matches the traditional Ekitaguriro dance from the Ankole region.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

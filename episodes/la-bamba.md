@@ -1,8 +1,8 @@
 # La Bamba — episode pack
 
-*Status: draft · built 2026-11-30 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a hero video; licensed images (3 needed); the how-it-is-danced section; the costume & setting section
+**Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); the how-it-is-danced section; the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Experienced Veracruz son jarocho dancer with deep knowledge of La Bamba's history and social context
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Tying the Knot: The Dance of La Bamba
 NARRATION: This is La Bamba. Late 17th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (x0tls8Nvs3U)
 ON SCREEN: Title card: La Bamba · Mexico · Late 17th century to present
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Ribbon knot tying, Ribbon toss.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (x0tls8Nvs3U)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Danced in couples, sometimes multiple couples; space used for footwork and ribbon tying
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -320,7 +320,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'x0tls8Nvs3U', 'checked_by_vision_model': True, 'title': 'La Bamba | Luz de las Naciones: Paz que ilumina'}
 Images: 1 licensed — Maria Fernanda Lira Silva / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: File:Bailando la bamba en el museo de antropologia.webm — https://upload.wikimedia.org/wikipedia/commons/9/91/Bailando_la_bamba_en_el_museo_de_antropologia.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; File:Fandango en Xalapa, Suena y se baila la Bamba.webm — https://upload.wikimedia.org/wikipedia/commons/6/6b/Fandango_en_Xalapa%2C_Suena_y_se_baila_la_Bamba.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; File:Bailando la Bamba en el fandango en el estadio xalapeño.webm — https://upload.wikimedia.org/wikipedia/commons/0/04/Bailando_la_Bamba_en_el_fandango_en_el_estadio_xalape%C3%B1o.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Red ribbon knot, Wooden dance floor, Traditional Veracruz attire, Arpa jarocha harp, Zapateado footwork close-ups

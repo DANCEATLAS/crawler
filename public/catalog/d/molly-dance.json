@@ -46,8 +46,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-26",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -109,8 +109,6 @@
     "description": "Morris dancing is a form of English folk dancing (also performed to some extent in the border counties of Wales) in the United Kingdom. Sides can be men-only, women-only or mixed. There are several major regional styles: Cotswold (South England) dancers mainly dress in white with coloured sashes and often dance with sticks or handkerchiefs; North West (of England) originated in the mill towns and "
    }
   ],
-  "needs_eyes_on": true,
-  "sacred_note": "not described in sources",
   "movie_ready": false,
   "tradition_status": "revived",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -374,20 +372,70 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "LVELKeXEf8Q",
+   "url": "https://www.youtube.com/watch?v=LVELKeXEf8Q",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "cobbled town street flanked by shops and buildings, outdoors in daytime, with a crowd of spectators standing and sitting along the sides",
+    "dancers": "group of approximately eight adults, mixed gender appearance with colorful costumes and face paint",
+    "formation_and_space": "starts with a single solo dancer entering down the street, then expanding into a group circle and dynamic changing formations on the street",
+    "posture": "upright torso with energetic, bouncy carriage and slightly flexed knees",
+    "footwork": "heavy stepping, marching, hopping, and skipping on alternating feet in time with the music beats",
+    "arms_and_hands": "arms swing freely, hold skirts, or link with partners in circle formations",
+    "hips_and_torso": "bouncing and swaying along with the heavy stepping motion",
+    "partnering": "group circle hand-holding and passing partners in set changes",
+    "levels_jumps_turns": "upright level throughout with frequent hopping, small leaps, and circular turns",
+    "costume_and_props": "vibrant, mismatched clothing including patterned skirts, waistcoats, colourful socks, hats, face paint, and ribbons",
+    "cannot_infer": "exact foot strikes and subtle weight shifts are obscured by wide camera framing and distance",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "drum"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 30,
+      "end_s": 40,
+      "what": "dancers hop and skip in a lively circle holding hands while stepping heavily"
+     },
+     {
+      "start_s": 48,
+      "end_s": 58,
+      "what": "dancers shout in unison while performing an energetic step and turning partners"
+     },
+     {
+      "start_s": 105,
+      "end_s": 115,
+      "what": "dancers weave in and out of a ring holding hands and lifting knees high"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -397,6 +445,6 @@
   "polished": false,
   "file": "episodes/molly-dance.json"
  },
- "fingerprint": "c14e43d13ad041ba",
- "updated": "2026-11-27"
+ "fingerprint": "dc2a4c6cdf7674c7",
+ "updated": "2026-12-01"
 }

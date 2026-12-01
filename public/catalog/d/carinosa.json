@@ -292,6 +292,157 @@
  },
  "lessons": [
   {
+   "youtube_id": "9oq19rYYFGw",
+   "url": "https://www.youtube.com/watch?v=9oq19rYYFGw",
+   "title": "Cariñosa Dance Tutorial",
+   "channel": "JayRapiz",
+   "analysed_on": "2026-12-01",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title slide with general information about the dance"
+    },
+    {
+     "t": "0:20",
+     "seconds": 20,
+     "segment": "context",
+     "note": "Costume details for girl and boy"
+    },
+    {
+     "t": "0:40",
+     "seconds": 40,
+     "segment": "context",
+     "note": "Image of dancers in traditional costume"
+    },
+    {
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "context",
+     "note": "Music structure overview"
+    },
+    {
+     "t": "1:06",
+     "seconds": 66,
+     "segment": "context",
+     "note": "Count explanation"
+    },
+    {
+     "t": "1:16",
+     "seconds": 76,
+     "segment": "context",
+     "note": "Movements particular to the dance"
+    },
+    {
+     "t": "1:37",
+     "seconds": 97,
+     "segment": "context",
+     "note": "Reference information"
+    },
+    {
+     "t": "1:47",
+     "seconds": 107,
+     "segment": "full_demo",
+     "note": "Figure I Saludo - Three Steps and Point"
+    },
+    {
+     "t": "2:20",
+     "seconds": 140,
+     "segment": "full_demo",
+     "note": "Figure II Pointing"
+    },
+    {
+     "t": "2:46",
+     "seconds": 166,
+     "segment": "full_demo",
+     "note": "Figure III Back-to-Back"
+    },
+    {
+     "t": "3:12",
+     "seconds": 192,
+     "segment": "full_demo",
+     "note": "Figure IV Hide and Seek with Fan"
+    },
+    {
+     "t": "3:38",
+     "seconds": 218,
+     "segment": "full_demo",
+     "note": "Figure V Kneeling and Fanning"
+    },
+    {
+     "t": "4:03",
+     "seconds": 243,
+     "segment": "full_demo",
+     "note": "Figure VI Hide and Seek with Handkerchief"
+    },
+    {
+     "t": "4:28",
+     "seconds": 268,
+     "segment": "full_demo",
+     "note": "Figure VII Flirting with Handkerchief"
+    },
+    {
+     "t": "4:55",
+     "seconds": 295,
+     "segment": "full_demo",
+     "note": "Figure VIII Flirting - Saludo"
+    },
+    {
+     "t": "5:28",
+     "seconds": 328,
+     "segment": "full_demo",
+     "note": "Full performance in traditional costume"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Waltz Step",
+     "counts": "1-2-3",
+     "description": "Basic waltz step"
+    },
+    {
+     "name": "Three Step Turn",
+     "counts": "1-2-3",
+     "description": "Turning step using three counts"
+    },
+    {
+     "name": "Point Step",
+     "counts": "1-2-3",
+     "description": "Pointing the foot forward"
+    }
+   ],
+   "teacher_style": "The teacher presents the dance through text slides, images, and full demonstrations of each figure without speaking. Two dancers perform the steps clearly in classroom attire and later in full traditional costume.",
+   "distinctive_method": "Text-only explanations and title cards introducing each figure paired with complete demonstrations without verbal instruction.",
+   "what_works": [
+    "Clear labels for each figure",
+    "Demonstration performed by two dancers in full view"
+   ],
+   "what_hinders": [
+    "No spoken instructions or audio breakdown",
+    "No slow-motion or close-up of footwork"
+   ],
+   "evidence": [
+    {
+     "start_s": 194,
+     "end_s": 218,
+     "topic": "movement",
+     "observation": "Two dancers perform Figure I demonstrating waltz steps and point steps in practice attire",
+     "viewpoint": "front view, unknown if mirrored",
+     "cannot_infer": "exact foot placement details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "Ms2JthzixXw",
    "url": "https://www.youtube.com/watch?v=Ms2JthzixXw",
    "title": "Cariñosa Dance Tutorial (stylized)",
@@ -641,6 +792,6 @@
   "polished": false,
   "file": "episodes/carinosa.json"
  },
- "fingerprint": "7a3758c35e5a5a25",
- "updated": "2026-11-24"
+ "fingerprint": "9d13e8abd9c02780",
+ "updated": "2026-12-01"
 }

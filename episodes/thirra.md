@@ -1,8 +1,8 @@
 # Thirra — episode pack
 
-*Status: withheld-chapters · built 2026-11-28 · judge 9.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-01 · judge 9.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed reference footage; signature moves; the music & instruments section; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; signature moves; the music & instruments section; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Living Deities of Kerala
 NARRATION: This is Thirra.
-ON SCREEN: Hero video, first 10 seconds (sBf3i5JA6Ww)
+ON SCREEN: Hero video, first 10 seconds (qqnOnDTAKrg)
 ON SCREEN: Title card: Thirra · India · not described in sources
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Performers dress up with ceremonial facial paint and loud clothing, dancing in front of the deity (bhagavathi) to bring a sense of awe.
 NARRATION: Performers dance under the influence of toddy, which helps create the feeling of being possessed by the gods they represent.
-ON SCREEN: Hero video full screen, 30–45 s (sBf3i5JA6Ww)
+ON SCREEN: Hero video full screen, 30–45 s (qqnOnDTAKrg)
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: signature_moves
@@ -93,7 +93,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'sBf3i5JA6Ww', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'qqnOnDTAKrg', 'checked_by_vision_model': True, 'title': 'Poothan thira | thalappoly palakkad | poothan dance | donix clash'}
 Images: 3 licensed — Rahuldb at English Wikipedia
 
 (Original text: Rahuldb (talk)) / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Shagil Kannur / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Flag Creator / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
@@ -105,9 +105,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 20 tutorial(s) of the ritual-sacred family studied · videos studied: 20
+Source: 26 tutorial(s) of the ritual-sacred family studied · videos studied: 26
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: uno dos; stretch one and two; lift three and four; shift your weight; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; criss-cross now; forward and back; plant the left foot
+Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors
 
 Sources (3): https://en.wikipedia.org/wiki/Thirra; https://www.wikidata.org/wiki/Q7785123; https://it.wikipedia.org/wiki/Thirra

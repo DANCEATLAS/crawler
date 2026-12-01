@@ -74,9 +74,16 @@
   "safety": [],
   "steps_taught": [
    {
-    "name": "Arm Traces with Shoulder Lever",
+    "name": "Arm trace",
     "counts": "1-2-3-4",
-    "description": "Isolating movement from shoulder to elbow, wrist, and hand out."
+    "description": "Stationary, feet shoulder-width apart; Right arm extended to the side, then moves in a sequence: shoulder, elbow, wrist, hand",
+    "t": "0:41"
+   },
+   {
+    "name": "Right shoulder trace",
+    "counts": "1-2-3-4",
+    "description": "Stationary; Right shoulder leads the movement, left arm extended to the side",
+    "t": "1:18"
    }
   ],
   "absorbability": {
@@ -135,7 +142,97 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Comparing arm trace mechanics to everyday visual imagery like an alligator mouth and mechanical levers to explain joint articulation."
+  "distinctive_method": "Comparing arm trace mechanics to everyday visual imagery like an alligator mouth and mechanical levers to explain joint articulation.",
+  "steps_first_study": [
+   {
+    "name": "Arm Traces with Shoulder Lever",
+    "counts": "1-2-3-4",
+    "description": "Isolating movement from shoulder to elbow, wrist, and hand out."
+   }
+  ]
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-01T00:24:02Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "0:42",
+      "name": "arm wave",
+      "counts": "1-2-3-4",
+      "feet": "feet apart in place",
+      "body": "arms wave outward starting from shoulder"
+     },
+     {
+      "t": "1:20",
+      "name": "shoulder lever arm trace",
+      "counts": "1-2-3-4",
+      "feet": "feet apart in place",
+      "body": "right shoulder leads, then elbow, wrist, and hand outward"
+     }
+    ],
+    "pattern": "Arm traces are repeated using shoulders and arms in sequences of 4 counts.",
+    "cannot_tell": "speed of music",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4 / 5-6-7-8",
+    "steps": [
+     {
+      "t": "0:41",
+      "name": "Arm trace",
+      "counts": "1-2-3-4",
+      "feet": "Stationary, feet shoulder-width apart",
+      "body": "Right arm extended to the side, then moves in a sequence: shoulder, elbow, wrist, hand"
+     },
+     {
+      "t": "1:18",
+      "name": "Right shoulder trace",
+      "counts": "1-2-3-4",
+      "feet": "Stationary",
+      "body": "Right shoulder leads the movement, left arm extended to the side"
+     },
+     {
+      "t": "1:48",
+      "name": "Left shoulder trace",
+      "counts": "1-2-3-4",
+      "feet": "Stationary",
+      "body": "Left shoulder leads the movement, right arm extended to the side"
+     }
+    ],
+    "pattern": "The arm trace is performed by isolating the shoulder, elbow, wrist, and hand in sequence, alternating between the left and right sides.",
+    "cannot_tell": "The specific music track used is not identified.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 1.0,
+  "agree": "same_moments"
+ },
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:51:42Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Instruction on arm traces, a foundational technique within the Turfing style.",
+    "why": "Arm traces and waving are core technical elements of Turfing, and the video teaches these specific movements as part of the style.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

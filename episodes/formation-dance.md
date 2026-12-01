@@ -1,8 +1,8 @@
 # Formation dance — episode pack
 
-*Status: draft · built 2026-11-30 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): instruments; a verified recording to listen to; a hero video; licensed images (3 needed)
+**Gaps** (handed to the research queue): instruments; a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Experienced formation dance coach with competition background
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Art of Synchronized Ballroom: Formation Dance Unveiled
 NARRATION: This is Formation dance. 20th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (YUCuJZJa7Og)
 ON SCREEN: Title card: Formation dance · United Kingdom (origin) · 20th century to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Teams of 6 to 8 couples dance choreographed routines lasting up to si
 NARRATION: Couples perform synchronized steps to the beat, forming patterns such as diamonds, circles, and lines.
 NARRATION: Latin formation includes Cha Cha, Rumba, Jive, Paso Doble, and Samba, while Standard formation includes Waltz, Quickstep, Tango, Viennese Waltz, and Foxtrot.
 NARRATION: Watch for Chain Reaction, Roundabout, Velberter Rose.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (YUCuJZJa7Og)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Geometric patterns with clear spacing; transitions between shapes
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -120,7 +120,7 @@ NARRATION: Step 1: Couples line up in formation (e.g., diamond or line)
 NARRATION: Step 2: Start synchronized basic steps of chosen dance (e.g., Cha Cha basic step)
 NARRATION: Footwork from the sources: Precise steps matching dance style; synchronized with team
 NARRATION: Drill: Basic Cha Cha step
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -189,7 +189,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Walk off formation in coordinated exit
 NARRATION: Drill: Diamond formation
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -260,7 +260,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Transition smoothly to next formation pattern
 NARRATION: Step 2: Walk off formation in coordinated exit
 NARRATION: Drill: Roundabout execution
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -315,7 +315,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Men in Standard formation wear black or midnight blue tailcoats; in Latin formation, men wear uniform colored shirts, often black. Women may wear varied dresses within competition rules. The dance floor is used fully to display patterns, with clear visibility of formations prioritized. Walk-on and walk-off sections allow more freedom in costume and choreography.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'YUCuJZJa7Og', 'checked_by_vision_model': True, 'title': 'Rumba Formation Dance - Brooklyn DanceSport Club Performance at the Washington Open 2015'}
 Images: 1 licensed — Thornard 13:41, 12 June 2007 (UTC) / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: Wild Turkey Trio — https://archive.org/details/wild-turkey-trio_202102; Levi Jackson Rose — https://archive.org/details/levi-jackson-rose_202102; Zippity Sicilian Circle — https://archive.org/details/zippity-sicilian-circle_202102; F& D Sicilian Circle Dance — https://archive.org/details/f-d-sicilian-circle-dance; Scones & Tea Sicilain Circle Dance — https://archive.org/details/scones-tea-sicilain-circle-dance; ONS Mescolanza — https://archive.org/details/ons-mescolanza
 Motifs: Geometric floor patterns, Elegant ballroom attire, Gong signal, Team synchronization
@@ -325,9 +325,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 19 tutorial(s) of the ballroom-partner family studied · videos studied: 19
+Source: 22 tutorial(s) of the ballroom-partner family studied · videos studied: 22
 Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 2
-Cues: walk walk; step point; side by side; quick quick slow; push with the palm; use your right arm; slightly activate the arm; side with the left; bring it in; switch weight; change weight onto the left; side close side
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
+Cues: walk walk; triple step; step point; side by side; quick quick slow; push with the palm; use your right arm; slightly activate the arm; side with the left; bring it in; switch weight; change weight onto the left
 
 Sources (3): https://en.wikipedia.org/wiki/Formation_dance; https://www.wikidata.org/wiki/Q1416037; https://de.wikipedia.org/wiki/Formationstanzen

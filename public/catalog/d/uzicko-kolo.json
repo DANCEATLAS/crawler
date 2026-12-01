@@ -402,6 +402,93 @@
  },
  "lessons": [
   {
+   "youtube_id": "NPUky7t8yE8",
+   "url": "https://www.youtube.com/watch?v=NPUky7t8yE8",
+   "title": "Uzicko kolo koraci za pocetnike - NAUCI KOLO",
+   "channel": "Nauči Kolo",
+   "analysed_on": "2026-12-01",
+   "level": "beginner",
+   "language": "Serbian",
+   "counting_scheme": "1-2-3 / 1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title card displaying dance name and website"
+    },
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "full_demo",
+     "note": "Demonstration of the basic step from behind"
+    },
+    {
+     "t": "0:20",
+     "seconds": 20,
+     "segment": "context",
+     "note": "Teacher introduces the lesson and mentions the website"
+    },
+    {
+     "t": "0:28",
+     "seconds": 28,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the basic step and variations step by step"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Osnovni korak",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Basic steps moving to the right and left with bouncing motion"
+    },
+    {
+     "name": "Trokorak",
+     "counts": "1-2-3",
+     "description": "Three step variation with emphasis on the first count"
+    }
+   ],
+   "cues": [
+    "Hajmo zajedno",
+    "Desna je slobodna",
+    "Leva je slobodna"
+   ],
+   "teacher_style": "The teacher demonstrates the steps clearly in a studio setting, speaking calmly in Serbian while wearing headphones. He breaks down the variations step-by-step and counts along with the movements.",
+   "distinctive_method": "Progressive addition of stylistic variations onto the basic step structure",
+   "what_works": [
+    "Clear verbal counting synchronized with movements",
+    "Repetition of each variation"
+   ],
+   "what_hinders": [
+    "Only shown from the back angle"
+   ],
+   "evidence": [
+    {
+     "start_s": 10,
+     "end_s": 19,
+     "topic": "movement",
+     "observation": "Dancer demonstrates the basic step moving side to side with a bouncing motion",
+     "viewpoint": "back, unknown if mirrored",
+     "cannot_infer": "exact foot placement details due to distance",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 20,
+     "end_s": 27,
+     "topic": "teaching",
+     "observation": "Teacher stands facing the camera and talks to the viewer",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "instruction details without translation",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "zHcutlTy5EA",
    "url": "https://www.youtube.com/watch?v=zHcutlTy5EA",
    "title": "TUTORIAL: Uzicko Kolo, Western, Serbia",
@@ -564,6 +651,6 @@
   "polished": false,
   "file": "episodes/uzicko-kolo.json"
  },
- "fingerprint": "e7ae6859ccd2c25b",
- "updated": "2026-11-30"
+ "fingerprint": "4737f8f8b8346a51",
+ "updated": "2026-12-01"
 }

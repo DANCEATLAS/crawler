@@ -1,0 +1,182 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "High-impact rapid hip shaking",
+          "Complex multi-row spatial choreography"
+        ],
+        "counts": "not described in sources",
+        "duration_minutes": "3",
+        "game_version": "A rhythm-following game mimicking simple hand gestures of nature such as a butterfly."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid hip shaking",
+          "Scissor leg jumps or quick footwork",
+          "Straining knees and lower back"
+        ],
+        "counts": "not described in sources",
+        "seated_version": "Seated upper-body gesture and arm movement drill maintaining rhythm alignment.",
+        "standing_version": "Supported standing stance focusing on arm and hand gestures without rapid hip shaking or scissor footwork.",
+        "tempo_and_range": "Reduced tempo and limited range of motion focusing on upper body coordination."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Verify synchronization of arm movements across the dancer group against the percussion beat.",
+          "source": "https://fr.wikipedia.org/wiki/Otea"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Execute male pa'oti scissor leg movement in time with the to'ere percussion rhythm.",
+          "source": "https://fr.wikipedia.org/wiki/Otea"
+        },
+        {
+          "description": "Perform synchronized group arm and hand gestures corresponding to the thematic narrative.",
+          "source": "https://en.wikipedia.org/wiki/%27ote%27a"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Core stability and lower body endurance for rapid hip shaking and leg movements.",
+          "source": "https://en.wikipedia.org/wiki/%27ote%27a"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Group performance in multiple rows with gender-segregated or mixed formations.",
+          "source": "https://en.wikipedia.org/wiki/%27ote%27a"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Identical arm and hand movements across the group, executing abstract or thematic gestures",
+      "difficulty": "advanced",
+      "footwork": "Scissor leg movement for men",
+      "formation_and_space": "Standing in several rows, executing choreographed figures and spatial layouts",
+      "hips_and_torso": "Rapid hip-shaking and swaying for women",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Solo or group formation without partner holding",
+      "posture": "Standing upright with engaged core",
+      "signature_moves": [
+        {
+          "description": "Scissor leg movement executed by male dancers",
+          "name": "Pa'oti"
+        },
+        {
+          "description": "Hip movement executed by female dancers",
+          "name": "Varu"
+        },
+        {
+          "description": "Rapid hip-shaking motion",
+          "name": "Fa'arapu"
+        }
+      ],
+      "tempo_feel": "Fast and driving",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "tōʻere",
+        "pahu",
+        "faʻatētē"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "energetic",
+        "fast",
+        "percussive",
+        "rhythmic"
+      ],
+      "musical_form": "percussion ensemble arrangement",
+      "reference_recordings": [],
+      "rhythm_pattern": "fast rhythm driven by percussion",
+      "sound_description": "A rapid, driving wall of acoustic percussion featuring the sharp wooden strike of the slit-log tōʻere layered with the deep resonance of the shark-skin pahu and the brisk chatter of the faʻatētē.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "no singing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Pa'oti (scissor leg movement for men)",
+        "Varu (hip movement for women)",
+        "Tamau",
+        "Otamu",
+        "Ami",
+        "Fa'arapu"
+      ],
+      "formation": "Several rows of dancers standing together",
+      "level_notes": "Heiva competition rules limit male dancers to a lexically defined set of 23 steps.",
+      "rhythm": "Fast percussion rhythm"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "fc935ab2b662856d192cc620b34f3dc7bae848f2eaf221d31125658c15215aec",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "music_structure: meter",
+      "Investigate: What are the exact metrical counts or subdivisions associated with the 23 permitted male steps in Heiva competitions? Evidence needed: Heiva i Tahiti official competition regulation handbooks."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:otea-french-polynesia",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Otea",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "df61dc9b3b1213e3",
+      "next_evidence": "Heiva i Tahiti official competition regulation handbooks.",
+      "question": "What are the exact metrical counts or subdivisions associated with the 23 permitted male steps in Heiva competitions?",
+      "source": "https://fr.wikipedia.org/wiki/Otea",
+      "status": "candidate_unreviewed",
+      "why_needed": "Precise counts are required to structure interactive teaching units accurately."
+    }
+  ],
+  "research_file": "research_results/otea-french-polynesia.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "otea-french-polynesia",
+  "sources": [
+    "https://en.wikipedia.org/wiki/%27ote%27a",
+    "https://www.wikidata.org/wiki/Q3357584",
+    "https://fr.wikipedia.org/wiki/Otea"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

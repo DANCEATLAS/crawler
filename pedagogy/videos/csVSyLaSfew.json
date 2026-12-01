@@ -70,14 +70,15 @@
   ],
   "steps_taught": [
    {
+    "name": "Ocho atrás",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "The leader and follower alternate weight between their feet, stepping back and to the side, with the follower crossing their free leg over the supporting leg on counts 3 and 7.; The partners maintain ",
+    "t": "10:48"
+   },
+   {
     "name": "follower cross",
     "counts": "not specified",
     "description": "The free leg crosses over the supporting leg and replaces the axis."
-   },
-   {
-    "name": "ocho atrás",
-    "counts": "not specified",
-    "description": "A pivot followed by a step backwards."
    }
   ],
   "absorbability": {
@@ -117,7 +118,19 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "The teacher emphasizes the de-genderization of roles in Queer Tango, allowing both partners to lead and follow."
+  "distinctive_method": "The teacher emphasizes the de-genderization of roles in Queer Tango, allowing both partners to lead and follow.",
+  "steps_first_study": [
+   {
+    "name": "follower cross",
+    "counts": "not specified",
+    "description": "The free leg crosses over the supporting leg and replaces the axis."
+   },
+   {
+    "name": "ocho atrás",
+    "counts": "not specified",
+    "description": "A pivot followed by a step backwards."
+   }
+  ]
  },
  "attempts": 1,
  "identity": {
@@ -132,5 +145,103 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-01T00:20:34Z",
+  "window": {
+   "start_s": 223,
+   "end_s": 703,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "4:38",
+      "name": "forward step",
+      "counts": "",
+      "feet": "weight on one leg, free leg steps forward",
+      "body": "standing tall, arms relaxed"
+     },
+     {
+      "t": "4:41",
+      "name": "sideways step",
+      "counts": "",
+      "feet": "weight on one leg, free leg steps sideways",
+      "body": "standing tall, arms relaxed"
+     },
+     {
+      "t": "4:45",
+      "name": "backward step",
+      "counts": "",
+      "feet": "weight on one leg, free leg steps backward",
+      "body": "standing tall, arms relaxed"
+     },
+     {
+      "t": "5:04",
+      "name": "pivot",
+      "counts": "",
+      "feet": "support leg does a pivot, changing direction of the hips in the spot",
+      "body": "hips rotate, upper body follows"
+     },
+     {
+      "t": "6:05",
+      "name": "follower cross",
+      "counts": "",
+      "feet": "free leg crosses over the supporting leg and replaces it, becoming the new supporting leg",
+      "body": "arms relaxed, upper body twists slightly"
+     },
+     {
+      "t": "7:53",
+      "name": "ochos atrás / 8 backwards",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "pivot and step back, alternating legs on each count for 8 counts",
+      "body": "arms up in frame position, rotating on pivots"
+     },
+     {
+      "t": "10:48",
+      "name": "ochos atrás couple breakdown",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "leader and follower together doing ochos atrás",
+      "body": "in tango embrace, turning and stepping together"
+     }
+    ],
+    "pattern": "Basic tango steps and ochos (pivots and crosses) practiced solo and in couple, repeating in 8-count phrases.",
+    "cannot_tell": "none",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "10:48",
+      "name": "Ocho atrás",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "The leader and follower alternate weight between their feet, stepping back and to the side, with the follower crossing their free leg over the supporting leg on counts 3 and 7.",
+      "body": "The partners maintain a close embrace, with the leader guiding the follower's movements through subtle shifts in their own body weight and frame."
+     },
+     {
+      "t": "11:08",
+      "name": "Ocho atrás (second round)",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "The partners repeat the same sequence of steps as in the first round, with the leader and follower alternating weight between their feet and the follower crossing their free leg over the supporting le",
+      "body": "The partners maintain a close embrace, with the leader guiding the follower's movements through subtle shifts in their own body weight and frame."
+     }
+    ],
+    "pattern": "The steps form a basic pattern of the 'ocho atrás' in tango, which is repeated in two rounds.",
+    "cannot_tell": "The speed of the dance is not specified, and the video does not show the full body of the dancers at all times.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 0.5,
+  "agree": "one_step"
  }
 }

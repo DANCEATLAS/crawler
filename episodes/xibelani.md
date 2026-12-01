@@ -1,6 +1,6 @@
 # Xibelani — episode pack
 
-*Status: draft · built 2026-11-24 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; two or more connections
 
@@ -28,6 +28,7 @@ MUSIC: underscore
 ### 3. When it is danced (60 s) · `occasion`
 NARRATION: Tsonga girls learn xibelani to express pride in their cultural heritage.
 NARRATION: It is performed during specific cultural practices such as mkhinyavezo and Ku chachula, accompanies dances like makhwaya and mchongolo, and features prominently at xiseveseve parties, church services, and rituals.
+NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 

@@ -2,7 +2,7 @@
  "slug": "zydeco",
  "name": "Zydeco",
  "pack_version": "e2",
- "built_at": "2026-11-24T03:20:28Z",
+ "built_at": "2026-12-01T01:16:37Z",
  "researched_at": "2026-11-07T16:05:53Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -79,7 +79,7 @@
     ],
     "on_screen": [
      "Map: United States · North America",
-     "Image — MISSING"
+     "Image 1 with attribution"
     ],
     "music": "underscore"
    },
@@ -138,7 +138,7 @@
     "duration_s": 60,
     "narration": [],
     "on_screen": [
-     "Images — MISSING",
+     "Image gallery: 2 licensed images with attribution",
      "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
     ],
     "music": "underscore",
@@ -724,7 +724,10 @@
    "dress_the_narrator": false,
    "restricted_attire": false,
    "from_sources": null,
-   "reference_images": [],
+   "reference_images": [
+    "https://www.flickr.com/photos/46042146@N00/2532451469",
+    "https://www.flickr.com/photos/26736723@N00/5745122428"
+   ],
    "care": [
     "every element traceable to the costume notes or a licensed image; nothing added for effect",
     "no caricature, no exaggeration, no mixing of regions or eras",
@@ -732,7 +735,24 @@
     "credits name the tradition and the sources of the reconstruction"
    ]
   },
-  "images": [],
+  "images": [
+   {
+    "url": "https://live.staticflickr.com/2304/2532451469_c8b3613519_b.jpg",
+    "thumb": "https://live.staticflickr.com/2304/2532451469_c8b3613519_b.jpg",
+    "attribution": "\"Zydeco Dancing\" by Randy Son Of Robert is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/46042146@N00/2532451469",
+    "license": "CC BY 2.0",
+    "source_page": "https://www.flickr.com/photos/46042146@N00/2532451469",
+    "description": ""
+   },
+   {
+    "url": "https://live.staticflickr.com/2751/5745122428_cd0a5df7b0_b.jpg",
+    "thumb": "https://live.staticflickr.com/2751/5745122428_cd0a5df7b0_b.jpg",
+    "attribution": "\"Zydeco dancing\" by akasped is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/26736723@N00/5745122428",
+    "license": "CC BY 2.0",
+    "source_page": "https://www.flickr.com/photos/26736723@N00/5745122428",
+    "description": ""
+   }
+  ],
   "footage": [],
   "motifs": [
    "Dust kicking off polished wood floorboards under low-heeled shoes",
@@ -807,6 +827,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "01a670938763387526c9b690657275ca221d583f7cc47d77957d7403fe1955dd",
+ "input_fingerprint": "670363d7d38f90a5c9a3f65b8985fad4a7039372f23d70f1fc0afd409cf732af",
  "hero_checked": "pass"
 }

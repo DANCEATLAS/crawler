@@ -1,17 +1,20 @@
 {
  "contract": "da_dance_v1",
  "slug": "hip-hop",
- "name": "Hip Hop",
- "state": "listed",
+ "name": "Hip Hop Dance",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
  ],
  "card": {
   "slug": "hip-hop",
-  "name": "Hip Hop",
+  "name": "Hip Hop Dance",
   "country": "United States",
+  "country_code": "US",
+  "flag_emoji": "🇺🇸",
   "region": "North America",
+  "family": "street-urban",
   "era": "1970s Bronx NYC",
   "tagline": "The Bronx, 1973 — DJ Kool Herc's breakbeats turned a block party into a culture.",
   "profile": "Hip hop dance is a range of street dance styles primarily performed to hip hop music or that have evolved as part of hip hop culture. It is influenced by a wide range of styles that were created in the 1970s and made popular by dance crews in the United States. The television show Soul Train and the 1980s films Breakin', Beat Street, and Wild Style showcased these crews and dance styles in their early stages; therefore, giving hip-hop dance mainstream exposure.",
@@ -39,7 +42,15 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Hip-hop_dance",
-   "Source: Hip-hop dance on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Hip-hop_dance"
+   "Source: Hip-hop dance on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Hip-hop_dance",
+   "https://www.wikidata.org/wiki/Q2071053",
+   "https://es.wikipedia.org/wiki/Hip-hop_(baile)",
+   "https://fr.wikipedia.org/wiki/Danse_hip-hop",
+   "https://pt.wikipedia.org/wiki/Dança_hip-hop",
+   "https://it.wikipedia.org/wiki/Danza_hip_hop",
+   "https://archive.org/details/muzik019_december_1996",
+   "https://archive.org/details/muzik014_july_1996",
+   "https://archive.org/details/muzik017_october_1996"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hip-hop_dance",
   "wikidata_qid": "Q2071053",
@@ -135,6 +146,67 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-11-30T23:33:28Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Hip-hop dance is a broad category of street dance styles that emerged in the 1970s, primarily within African American and Latino communities in the United States. Its origins are inextricably linked to the birth of hip-hop culture in the South Bronx, New York, where DJs like Kool Herc began extending the rhythmic 'breaks' in funk and soul records to provide a platform for dancers to showcase their skills. This foundational style, known as breaking, evolved from upright toprock movements into complex floor-oriented acrobatics, heavily influenced by gymnastics and martial arts. Simultaneously, in California, a distinct set of 'funk styles'—including locking and popping—was developing independently. These styles, characterized by muscle contractions, geometric shapes, and playful character-driven movements, were later absorbed into the broader hip-hop dance umbrella through media exposure and the influence of television shows like Soul Train. \n\nAt the core of hip-hop dance is the concept of 'freestyle' or improvisation. Unlike many traditional dance forms that rely on fixed choreography, hip-hop dance emphasizes personal expression and the ability to react to the music in real-time. This is most visibly manifested in the 'cypher,' a circular dance space formed by spectators where dancers enter to perform or engage in 'battles.' These battles are not merely displays of skill but are rooted in social practices of survival, strategy, and illusionism. The competitive nature of the dance is further formalized through 'Apache Lines,' where crews face off to challenge one another. \n\nAs the culture matured, it expanded beyond its original regional hubs. In the 1980s and 1990s, social dances such as the Running Man, the Cabbage Patch, and the Worm became popular, reflecting the music of the era. The 2000s saw the emergence of derivative styles like Memphis Jookin', which emphasizes gliding and pointe work in sneakers; Turfing, a fusion of miming and illusion; and Krumping, a high-energy, expressive style born in South Central Los Angeles. Today, hip-hop dance exists in two primary spheres: the commercial, studio-based environment, often referred to as 'new style' or 'jazz-funk,' and the authentic street-based culture that maintains its improvisational roots. While the commercialization of the dance has led to its global popularity and inclusion in competitive sports and theater, the heart of the tradition remains the urban neighborhood, where new movements are constantly being created to accompany the evolving landscape of hip-hop music. The dance is not a static set of steps but a living, breathing language that continues to adapt to the social and cultural conditions of the communities that practice it.",
+  "album_candidates": [
+   {
+    "title": "Wildstyle Soundtrack",
+    "artist": "Various",
+    "source": "https://archive.org/details/muzik017_october_1996",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/B-boy_breakdancing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fc/B-boy_breakdancing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1240,
+    "height": 920,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "E. Başak from ankara/nicosia, turkey/kktc / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AB-boy_breakdancing.jpg",
+    "description": "Breakdance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/JabbaWockeeZ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/JabbaWockeeZ.jpg/1280px-JabbaWockeeZ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4372,
+    "height": 2906,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Mark J Sebastian / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJabbaWockeeZ.jpg",
+    "description": "The jabbawockeez: a hip-hop dance crew from California and winners of the first season of America's Best Dance Crew"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Spc_Joseph_Coine_-_US_Army_-_FMWRC_PAO_-_Flickr_-_familymwr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Spc_Joseph_Coine_-_US_Army_-_FMWRC_PAO_-_Flickr_-_familymwr.jpg/1280px-Spc_Joseph_Coine_-_US_Army_-_FMWRC_PAO_-_Flickr_-_familymwr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2400,
+    "height": 1723,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "U.S. Army / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASpc_Joseph_Coine_-_US_Army_-_FMWRC_PAO_-_Flickr_-_familymwr.jpg",
+    "description": "Hip-hop dancer Spc. Joseph Coine of Fort Campbell, Ky., exhibits great flexiblity while dancing to Mishon's \"Distant Love\" during live auditions for the 2011 U.S. Army Soldier Show at Wallace Theater on Fort Belvoir, Va. U.S. Army photo by Tim Hipps, FMWRC Public Affairs"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 974,
+    "height": 1400,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "William H. Johnson / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWilliam_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg",
+    "description": "Artist: William H. Johnson, born Florence, SC 1901-died Central Islip, NY 1970\nType: Graphic Arts-Print\nDate: ca. 1941-1942\nTopic: Figure group\n     Ethnic\\African-American\n     Recreation\\dancing\n     Object\\musical instrument\\drum\n     Object\\musical instrument\\horn\nObject number: 1971.136\nMedium: serigraph on paper\nCredit Line: Smithsonian American Art Museum, Gift of Mrs. Douglas E. Younger\nPe"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "tutorials": [
    {
     "youtube_id": "1WIA6Yvj8Yg",
@@ -189,6 +261,265 @@
    "krumping",
    "azonto"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Breaking was created in the South Bronx in the early 1970s, initially as elaborations on James Brown's 'Good Foot' dance. DJ Kool Herc popularized the breakbeat in 1973, allowing dancers to demonstrate skills during extended instrumental solos. Funk styles like locking and popping emerged in California during the same decade, later being integrated into hip-hop culture.",
+   "how_it_is_danced": "The dance is primarily improvisational. Breaking includes toprock (standing), downrock (floor), freezes (poses), and power moves (acrobatics). Locking involves sudden pauses and points, while popping uses muscle contractions to create a jerk effect. Dancers often perform in cyphers or Apache Lines.",
+   "music_and_instruments": "Music is central to the dance, originally relying on funk and soul breakbeats. Modern hip-hop dance is performed to hip-hop music, which utilizes turntables, drum machines, and synthesizers to create rhythmic loops and beats.",
+   "costume_and_setting": "Historically, dancers wore street clothes appropriate for movement. Locking dancers in the 1970s often wore striped socks and suspenders. Jerkin' dancers in the 2000s were associated with bright colors, skinny jeans, and Vans sneakers. Settings range from outdoor block parties and skating rinks to dance studios and competitive stages.",
+   "occasions_and_meaning": "Hip-hop dance serves as entertainment, a hobby, and a professional career. It is a tool for physical activity and a means of cultural expression. Battles and cyphers are used to demonstrate skill and resolve conflicts in a non-violent, competitive format.",
+   "notable_figures": "DJ Kool Herc (pioneer of breakbeats), Richard 'Crazy Legs' Colón (Rock Steady Crew), Don 'Campbellock' Campbell (creator of locking), Samuel 'Boogaloo Sam' Solomon (creator of popping), Toni Basil (The Lockers).",
+   "regional_variants": "Memphis Jookin' (Memphis, Tennessee), Turfing (Oakland, California), Jerkin' (Los Angeles, California), Krumping (South Central, Los Angeles).",
+   "lineage": "Influenced by funk, soul, gymnastics, and martial arts. It has branched into numerous sub-styles and commercial derivatives like jazz-funk."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Toprock: Standing footwork used to open a performance.",
+    "The Lock: A sudden pause or freeze in movement.",
+    "The Pop: A quick contraction and relaxation of muscles.",
+    "Downrock: Footwork performed with hands and feet on the floor."
+   ],
+   "rhythm": "4/4 time, emphasizing the breakbeat.",
+   "formation": "Cypher (circular) or Apache Line (facing crews).",
+   "level_notes": "Beginners should focus on basic toprock and rhythm before attempting floor-oriented moves."
+  },
+  "claims": [
+   {
+    "text": "Breaking was created in the South Bronx, New York, in the early 1970s.",
+    "source": "https://en.wikipedia.org/wiki/Hip-hop_dance"
+   },
+   {
+    "text": "In 1973, DJ Kool Herc popularized the break beat.",
+    "source": "https://en.wikipedia.org/wiki/Hip-hop_dance"
+   },
+   {
+    "text": "Breaking began as elaborations on James Brown's 'Good Foot' dance.",
+    "source": "https://en.wikipedia.org/wiki/Hip-hop_dance"
+   },
+   {
+    "text": "Locking was created in 1969 in Los Angeles by Don Campbell.",
+    "source": "https://en.wikipedia.org/wiki/Hip-hop_dance"
+   },
+   {
+    "text": "Popping was created in Fresno, California in the 1970s.",
+    "source": "https://en.wikipedia.org/wiki/Hip-hop_dance"
+   },
+   {
+    "text": "Hip-hop dance is often freestyle in nature.",
+    "source": "https://en.wikipedia.org/wiki/Hip-hop_dance"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:B-boy breakdancing.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/B-boy_breakdancing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fc/B-boy_breakdancing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1240,
+    "height": 920,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "E. Başak from ankara/nicosia, turkey/kktc",
+    "description": "Breakdance",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AB-boy_breakdancing.jpg",
+    "attribution": "E. Başak from ankara/nicosia, turkey/kktc / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:JabbaWockeeZ.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/JabbaWockeeZ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/JabbaWockeeZ.jpg/1280px-JabbaWockeeZ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4372,
+    "height": 2906,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Mark J Sebastian",
+    "description": "The jabbawockeez: a hip-hop dance crew from California and winners of the first season of America's Best Dance Crew",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJabbaWockeeZ.jpg",
+    "attribution": "Mark J Sebastian / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Spc Joseph Coine - US Army - FMWRC PAO - Flickr - familymwr.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Spc_Joseph_Coine_-_US_Army_-_FMWRC_PAO_-_Flickr_-_familymwr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Spc_Joseph_Coine_-_US_Army_-_FMWRC_PAO_-_Flickr_-_familymwr.jpg/1280px-Spc_Joseph_Coine_-_US_Army_-_FMWRC_PAO_-_Flickr_-_familymwr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2400,
+    "height": 1723,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "U.S. Army",
+    "description": "Hip-hop dancer Spc. Joseph Coine of Fort Campbell, Ky., exhibits great flexiblity while dancing to Mishon's \"Distant Love\" during live auditions for the 2011 U.S. Army Soldier Show at Wallace Theater on Fort Belvoir, Va. U.S. Army photo by Tim Hipps, FMWRC Public Affairs",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASpc_Joseph_Coine_-_US_Army_-_FMWRC_PAO_-_Flickr_-_familymwr.jpg",
+    "attribution": "U.S. Army / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:William H. Johnson - Jitterbugs (V) - Smithsonian American Art Museum.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 974,
+    "height": 1400,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "William H. Johnson",
+    "description": "Artist: William H. Johnson, born Florence, SC 1901-died Central Islip, NY 1970\nType: Graphic Arts-Print\nDate: ca. 1941-1942\nTopic: Figure group\n     Ethnic\\African-American\n     Recreation\\dancing\n     Object\\musical instrument\\drum\n     Object\\musical instrument\\horn\nObject number: 1971.136\nMedium: serigraph on paper\nCredit Line: Smithsonian American Art Museum, Gift of Mrs. Douglas E. Younger\nPe",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWilliam_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg",
+    "attribution": "William H. Johnson / Wikimedia Commons / Public domain"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "90-110 BPM (varies by style)",
+   "meter": "4/4",
+   "rhythm_pattern": "Looping breakbeats",
+   "instruments": [
+    "Turntables",
+    "Drum machines",
+    "Synthesizers"
+   ],
+   "vocal_style": "Rap/MCing",
+   "musical_form": "Loop-based instrumental breaks",
+   "mood_keywords": [
+    "energetic",
+    "rhythmic",
+    "improvisational"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Wildstyle Soundtrack",
+     "artist": "Various"
+    }
+   ],
+   "sound_description": "Characterized by repetitive, rhythmic breakbeats that provide a consistent pulse for dancers to improvise over."
+  },
+  "movement_profile": {
+   "posture": "Grounded, knees slightly bent, core engaged.",
+   "footwork": "Toprock (standing), gliding, and intricate floor-based steps.",
+   "arms_and_hands": "Locks, points, and geometric tutting shapes.",
+   "hips_and_torso": "Fluid movement in popping; controlled tension in locking.",
+   "formation_and_space": "Cypher (circular) or Apache Line (opposing lines).",
+   "partnering": "Not described in sources as a primary feature; mostly solo or crew-based.",
+   "tempo_feel": "Syncopated and responsive to the beat.",
+   "signature_moves": [
+    {
+     "name": "The Lock",
+     "description": "A sudden pause or freeze in movement."
+    },
+    {
+     "name": "The Pop",
+     "description": "Quick contraction and relaxation of muscles."
+    }
+   ],
+   "levels_and_jumps": "Includes floor-level downrock and standing toprock.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Bronx, 1973: When the Beat Never Ended.",
+   "logline": "Discover how a Bronx block party birthed a global dance language.",
+   "beats": [
+    "Introduction to the Bronx 1973 block party.",
+    "The invention of the breakbeat by DJ Kool Herc.",
+    "The transition from toprock to floor-oriented breaking.",
+    "The emergence of California funk styles (locking and popping).",
+    "The role of the cypher in freestyle culture.",
+    "The evolution of social dances through the decades.",
+    "The global impact and competitive nature of modern battles."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master basic toprock rhythm.",
+     "drills": [
+      "Step-touch patterns",
+      "Weight shifting",
+      "Rhythmic arm swings"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Learn the mechanics of a lock.",
+     "drills": [
+      "Muscle contraction exercises",
+      "Sudden freeze drills",
+      "Point and hold sequences"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Graffiti-covered walls",
+    "Vinyl records spinning",
+    "Circular cypher formations"
+   ],
+   "instructor_persona": "A knowledgeable street dance practitioner with a focus on history and technique.",
+   "music_cue": "Classic 1970s breakbeat."
+  },
+  "connections": [
+   {
+    "name": "Breaking",
+    "relation": "parent",
+    "note": "Considered the first hip-hop dance style."
+   },
+   {
+    "name": "Locking",
+    "relation": "sibling",
+    "note": "A funk style integrated into hip-hop culture."
+   },
+   {
+    "name": "Popping",
+    "relation": "sibling",
+    "note": "A funk style integrated into hip-hop culture."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Focus on arm locks, points, and upper body rhythm while seated.",
+    "standing_version": "Reduced range of motion, focus on weight shifts without floor work.",
+    "tempo_and_range": "Slower tempo, limited range for joints.",
+    "counts": "Simplified 4-count patterns.",
+    "avoid": [
+     "Floor work",
+     "Acrobatic moves",
+     "High-impact jumps"
+    ]
+   },
+   "children": {
+    "game_version": "Freeze dance using hip-hop music.",
+    "duration_minutes": "15-20 minutes.",
+    "counts": "Simple 1-2-3-4 counts.",
+    "avoid": [
+     "Complex acrobatics",
+     "Aggressive battle posturing"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-11-30T23:33:28Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   }
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -297,6 +628,15 @@
    }
   }
  ],
- "fingerprint": "6640c698df3b3ee5",
- "updated": "2026-11-21"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 3,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/hip-hop.json"
+ },
+ "fingerprint": "44eefe933ff74c78",
+ "updated": "2026-12-01"
 }

@@ -1,6 +1,6 @@
 # Chestnut — episode pack
 
-*Status: draft · built 2026-11-29 · judge 9.3 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.3 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; the occasions & meaning section; the how-it-is-danced section; signature moves; the music & instruments section; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Published in John Playford's 1651 The English Dancing Master, Chestnut sets three couples face-to-face in a single line under the alternative title Dove's Figary.
 NARRATION: This is Chestnut. 1651.
-ON SCREEN: Hero video, first 10 seconds (G0rxZCYTkmw)
+ON SCREEN: Hero video, first 10 seconds (ySByLPBNC1s)
 ON SCREEN: Title card: Chestnut · England · 1651
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ MUSIC: underscore
 NEEDS: occasions_and_meaning
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video full screen, 30–45 s (G0rxZCYTkmw)
+ON SCREEN: Hero video full screen, 30–45 s (ySByLPBNC1s)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Three couples in a line
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -269,7 +269,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'G0rxZCYTkmw', 'checked_by_vision_model': False, 'title': 'Chestnuts -  BeDrex Showcase 2017'}
+Hero video: {'youtube_id': 'ySByLPBNC1s', 'checked_by_vision_model': False, 'title': "Suite Mr Beveridge's Maggot  and The Hole in The Wall"}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Facsimile of John Playford's 1651 manual, Three couples aligned in a straight line set
@@ -279,7 +279,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 138 tutorial(s) of the folk-circle family studied · videos studied: 138
+Source: 145 tutorial(s) of the folk-circle family studied · videos studied: 145
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right

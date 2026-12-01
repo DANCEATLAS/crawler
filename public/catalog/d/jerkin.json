@@ -370,22 +370,19 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
    "posture": "performance",
    "arms": "performance",
    "rhythm": "performance",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
@@ -546,6 +543,133 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "zIA2HOkNySc",
+   "url": "https://www.youtube.com/watch?v=zIA2HOkNySc",
+   "title": "How To Jerk/Shuffle/Dougie/Cat Daddy Tutorial Update for 2011",
+   "channel": "The Black Ranger",
+   "analysed_on": "2026-12-01",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:02",
+     "seconds": 2,
+     "segment": "intro",
+     "note": "Title intro showing how to jerk tutorial"
+    },
+    {
+     "t": "0:17",
+     "seconds": 17,
+     "segment": "breakdown",
+     "note": "How to do a pindrop"
+    },
+    {
+     "t": "1:05",
+     "seconds": 65,
+     "segment": "breakdown",
+     "note": "How to dip"
+    },
+    {
+     "t": "1:52",
+     "seconds": 112,
+     "segment": "breakdown",
+     "note": "Tornado kick"
+    },
+    {
+     "t": "2:30",
+     "seconds": 150,
+     "segment": "breakdown",
+     "note": "The reject"
+    },
+    {
+     "t": "3:32",
+     "seconds": 212,
+     "segment": "breakdown",
+     "note": "Footwork"
+    },
+    {
+     "t": "4:53",
+     "seconds": 293,
+     "segment": "breakdown",
+     "note": "How to Dougie"
+    },
+    {
+     "t": "6:15",
+     "seconds": 375,
+     "segment": "breakdown",
+     "note": "How to Shuffle"
+    },
+    {
+     "t": "7:25",
+     "seconds": 445,
+     "segment": "breakdown",
+     "note": "How to Cat Daddy"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Pindrop",
+     "description": "Put one leg behind your knee, go down forward, land on your toe, and spin back up."
+    },
+    {
+     "name": "Dip",
+     "description": "Fold down into a full dip and come back up."
+    },
+    {
+     "name": "Tornado Kick",
+     "description": "Start with a dip, put one hand on the side, and use the other leg to kick out and around."
+    },
+    {
+     "name": "Reject",
+     "description": "Jump to an angle, put your foot down, and kick your heel out while keeping the same foot on the ground."
+    }
+   ],
+   "cues": [
+    "put your leg under your knee",
+    "come back up",
+    "spin"
+   ],
+   "common_mistakes": [
+    "Don't do that",
+    "Please don't do that"
+   ],
+   "teacher_style": "The teachers provide step-by-step breakdowns of individual moves outdoors, demonstrating both slow and fast speeds. They explain mechanical positioning and alternative variations for each step.",
+   "distinctive_method": "Breaking down multiple related street dance styles (Jerking, Dougie, Shuffling, Cat Daddy) in a single sequential tutorial.",
+   "what_works": [
+    "Slow breakdowns before fast demonstrations",
+    "Showing multiple angles and variations"
+   ],
+   "what_hinders": [
+    "Lacks counting scheme",
+    "Informal explanations can be slightly disorganized"
+   ],
+   "evidence": [
+    {
+     "start_s": 22,
+     "end_s": 46,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the pindrop movement slowly, placing one leg behind the knee and lowering to the ground.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact weight distribution on the ground",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 113,
+     "end_s": 128,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the dip movement, lowering into a crouch and rising back up.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "knee joint stress",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -613,11 +737,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/jerkin.json"
  },
- "fingerprint": "6e0c1a20f4d99a3f",
- "updated": "2026-11-30"
+ "fingerprint": "dee9c63048ae8b92",
+ "updated": "2026-12-01"
 }

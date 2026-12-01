@@ -54,8 +54,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-15",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -126,7 +126,6 @@
     "description": "Batukugruppe \"Batukaderas Delta Cultura\" bei einem Auftritt auf Santiago (Kap Verde)."
    }
   ],
-  "needs_eyes_on": true,
   "movie_ready": true,
   "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
@@ -402,24 +401,80 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "arms": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "NblcFPVqzDY",
+   "url": "https://www.youtube.com/watch?v=NblcFPVqzDY",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "Various outdoor locations including a park, a bridge, and a beach.",
+    "dancers": "A group of women.",
+    "formation_and_space": "The dancers move in lines, small groups, and circles.",
+    "posture": "Upright torso with frequent knee flexions and hip movements.",
+    "footwork": "Rhythmic stepping, often involving shifting weight from one foot to the other, and small, quick steps.",
+    "arms_and_hands": "Arms are used for expressive gestures, sometimes held at the sides, sometimes raised, and sometimes used to hold or manipulate the fabric around the hips.",
+    "hips_and_torso": "Prominent hip oscillations and torso swaying.",
+    "partnering": "Some interaction between dancers, but primarily individual movement within the group.",
+    "levels_jumps_turns": "Occasional small jumps and turns.",
+    "costume_and_props": "Dancers wear matching outfits, often with skirts and a fabric sash tied around the hips. Some hold a drum.",
+    "cannot_infer": "The video uses many quick cuts and different locations, making it difficult to follow a single, continuous dance sequence.",
+    "music_heard": {
+     "instruments": [
+      "drum"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "Dancers walking in a line, then transitioning into a group dance with rhythmic hip movements."
+     },
+     {
+      "start_s": 16,
+      "end_s": 22,
+      "what": "Dancers in a circle, swaying their torsos and moving their hips to the rhythm."
+     },
+     {
+      "start_s": 47,
+      "end_s": 50,
+      "what": "Dancers performing a sequence of rapid hip oscillations."
+     },
+     {
+      "start_s": 124,
+      "end_s": 126,
+      "what": "Dancers in a group, performing a coordinated movement with their arms and hips."
+     },
+     {
+      "start_s": 139,
+      "end_s": 142,
+      "what": "Dancers on the beach, performing a sequence of steps and hip movements."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -429,6 +484,6 @@
   "polished": false,
   "file": "episodes/batuque.json"
  },
- "fingerprint": "6725486e3362ec93",
- "updated": "2026-11-24"
+ "fingerprint": "6c1db5a45956a21a",
+ "updated": "2026-12-01"
 }

@@ -58,17 +58,17 @@
     "hd": true
    },
    {
-    "youtube_id": "m_fkux6Ha9g",
-    "role": "rendition",
-    "title": "Kenny   The Bump HQ  1975",
-    "channel": "сергей фомич",
-    "hd": false
-   },
-   {
     "youtube_id": "GRpqdX-MOf8",
     "role": "rendition",
     "title": "Kath And Kim perform Lady Bump at the Logies 2004",
     "channel": "Old Skool Oz TV",
+    "hd": true
+   },
+   {
+    "youtube_id": "Ntj2fU3duyA",
+    "role": "rendition",
+    "title": "B2K - Bump, Bump, Bump LIVE in DC during The Millennium Tour 2026",
+    "channel": "Delia's Concerts",
     "hd": true
    }
   ],
@@ -96,12 +96,28 @@
   "publish_gate": "publish",
   "movie_ready": false,
   "tradition_status": "historical",
-  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
-   "checked_at": "2026-11-30T04:03:12Z",
+   "checked_at": "2026-11-30T23:47:27Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "2i3TtsmAXCo",
+    "title": "Country Bump Line Dance Tutorial",
+    "channel": "Dirt Road Dancing",
+    "level": "general",
+    "pos": 2,
+    "neg": 0,
+    "ratio": 2.0,
+    "evidence": [
+     "I LOVE THIS VIDEO! Kayla did such an incredible job, she is such a great teacher! I actually had the opportunity to meet here a few months ago in person and she",
+     "Great tutorial!! Very easy to follow!😀"
+    ],
+    "lesson_status": "in_review"
+   }
+  ],
   "related_slugs": [
    "salsa",
    "charleston",
@@ -330,6 +346,6 @@
   "polished": false,
   "file": "episodes/bump.json"
  },
- "fingerprint": "c5212fe1846843c5",
- "updated": "2026-11-30"
+ "fingerprint": "d68f26b9b9f07218",
+ "updated": "2026-12-01"
 }

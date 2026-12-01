@@ -1,10 +1,10 @@
 {
  "slug": "serpentine-dance",
- "qc_at": "2026-11-22T19:58:49Z",
+ "qc_at": "2026-11-30T23:42:00Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
- "qc_score": 10.0,
+ "qc_score": 9.7,
  "gates": [
   {
    "gate": "has_name",
@@ -19,7 +19,7 @@
   {
    "gate": "insight_len",
    "ok": true,
-   "detail": "188"
+   "detail": "153"
   },
   {
    "gate": "insight_concrete",
@@ -29,12 +29,12 @@
   {
    "gate": "profile_len",
    "ok": true,
-   "detail": "620"
+   "detail": "511"
   },
   {
    "gate": "profile_long_len",
    "ok": true,
-   "detail": "3043"
+   "detail": "2749"
   },
   {
    "gate": "sections_filled",
@@ -59,12 +59,12 @@
   {
    "gate": "region",
    "ok": true,
-   "detail": "North America"
+   "detail": "Europe"
   },
   {
    "gate": "banned_phrasing",
    "ok": true,
-   "detail": "mesmerizing"
+   "detail": ""
   },
   {
    "gate": "ai_tells",
@@ -74,7 +74,7 @@
   {
    "gate": "no_repetition",
    "ok": true,
-   "detail": "4 paras"
+   "detail": "1 paras"
   },
   {
    "gate": "not_duplicate",
@@ -84,14 +84,14 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=[]"
+   "detail": "sacred=False cues=[] read=None"
   }
  ],
  "judge": {
   "accuracy": 10,
   "respect": 10,
   "specificity": 10,
-  "teaching_value": 10,
+  "teaching_value": 8,
   "is_a_dance": true,
   "factual_doubt": [],
   "harm_or_disrespect": [],
@@ -101,18 +101,19 @@
   "adaptations_safe": true,
   "overall": 10,
   "verdict": "publish",
-  "notes": "Exceptional historical profile on Loïe Fuller's Serpentine dance, fully backed by citations and precise stylistic breakdown."
+  "notes": "Comprehensive, highly detailed, and thoroughly documented profile of Loïe Fuller's pioneering theatrical dance work."
  },
  "judge_reused": false,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": null,
  "reasons": [
-  "judge_score=10.0"
+  "judge_score=9.7"
  ],
  "citation": {
   "claims": 6,
   "supported": 6,
   "rate": 1.0
  },
- "researched_at": "2026-11-22T19:33:00Z"
+ "researched_at": "2026-11-30T23:13:09Z"
 }

@@ -48,5 +48,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:38:39Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "the 2013 internet meme dance",
+    "why": "The description matches the 2013 viral meme characterized by chaotic, erratic movement and costumes, distinct from the 1981 hip-hop dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ }
 }

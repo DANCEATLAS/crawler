@@ -53,8 +53,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-19",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -86,7 +86,6 @@
     "description": "Gaur Maria dance \nThis dance is performed by men and women of Bison Horn Maria tribe  of Bastar in Madhya Pradesh,This is basically performed on the occasion of marriages . It appears to be a hunt-dance with only the imitation of the frisking, jerking movements of the animals."
    }
   ],
-  "needs_eyes_on": true,
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -319,24 +318,60 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "RtNwAjTY22s",
+   "url": "https://www.youtube.com/watch?v=RtNwAjTY22s",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "outdoor public space, likely a festival or fair, with stalls and onlookers",
+    "dancers": "group of men and women, mixed",
+    "formation_and_space": "two parallel lines, one of men and one of women, moving in a procession",
+    "posture": "upright torso, knees slightly bent, weight shifts with the step",
+    "footwork": "rhythmic stepping, lifting feet and placing them firmly on the ground in time with the drum beats",
+    "arms_and_hands": "men hold and play large drums; women hold each other's waists or shoulders in a line",
+    "hips_and_torso": "minimal movement, mostly upright and steady",
+    "partnering": "women are linked together in a line; men are separate but moving in coordination with the women's line",
+    "levels_jumps_turns": "mostly at one level, no jumps or complex turns visible",
+    "costume_and_props": "men wear white dhotis, vests, and elaborate head-dresses with bison horns and feathers; women wear red saris and metallic headbands",
+    "cannot_infer": "the exact footwork is partially obscured by the dancers' clothing and the camera angle; the specific rhythmic pattern of the drums is difficult to discern due to ambient noise",
+    "music_heard": {
+     "instruments": [
+      "large cylindrical drums"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "men in a line playing large drums while walking, followed by a line of women linked together by their waists"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -346,6 +381,6 @@
   "polished": false,
   "file": "episodes/gaur-maria-dance.json"
  },
- "fingerprint": "db55e89f325e2ff0",
- "updated": "2026-11-24"
+ "fingerprint": "3cf49aeb250314c5",
+ "updated": "2026-12-01"
 }

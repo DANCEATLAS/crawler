@@ -117,6 +117,7 @@
    }
   ],
   "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -394,18 +395,15 @@
   ],
   "movie_ready": true,
   "schema": 4,
+  "tradition_status": "living",
   "researched_at": "2026-11-01T16:21:10Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "status",
-    "label": "known to be living, revived or historical"
-   },
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
@@ -730,6 +728,6 @@
   "polished": false,
   "file": "episodes/contact-improvisation.json"
  },
- "fingerprint": "8998d72685c40cf8",
- "updated": "2026-11-21"
+ "fingerprint": "1533cec0a14a4704",
+ "updated": "2026-12-01"
 }

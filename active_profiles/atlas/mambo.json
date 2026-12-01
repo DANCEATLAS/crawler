@@ -1,13 +1,103 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex partner handwork",
+          "fast directional breaks"
+        ],
+        "counts": "Simplified 4-count or 8-count stepping.",
+        "duration_minutes": "3",
+        "game_version": "A rhythm-matching game responding to brass cues and percussion hits."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "rapid turns",
+          "sharp balance shifts",
+          "deep knee bends"
+        ],
+        "counts": "4/4 timing paced at a comfortable slow speed.",
+        "seated_version": "Seated upper body weight shifts and arm styling to mambo rhythm.",
+        "standing_version": "Supported standing weight shifts focusing on upper body movement without rapid directional changes.",
+        "tempo_and_range": "Reduced tempo with minimized range of motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Expressive use of arms, hands, and head during open freestyle movements and partnering.",
+      "difficulty": "intermediate",
+      "footwork": "Unstructured freedom in original Cuban style; 8-count timing with breaks on count 2 or pauses on 1 and 5 in New York style.",
+      "formation_and_space": "Couples facing each other in closed Latin position or dancing independently in social dance settings.",
+      "hips_and_torso": "Natural Latin hip motion driven by weight shifts and body fusion with sound.",
+      "levels_and_jumps": "Floor-level footwork and syncopated weight changes without acrobatic aerial jumps described in sources.",
+      "partnering": "Closed Latin position with right arm around partner's waist or open break combinations.",
+      "posture": "Upright Latin posture with engaged core and fluid upper body connection.",
+      "signature_moves": [
+        {
+          "description": "Direction change occurring on count 2 of an 8-count phrase.",
+          "name": "Mambo Break on 2"
+        },
+        {
+          "description": "Expressive leg, arm, and head movements adapted from jazz and tap steps.",
+          "name": "Palladium Freestyle"
+        }
+      ],
+      "tempo_feel": "Fast and dynamic, blending energetic rumba pulses with jazz swing pacing.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "trumpets",
+        "saxophones",
+        "contrabass",
+        "drums",
+        "maracas",
+        "cencerro",
+        "bongós",
+        "tumbadoras"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "exuberant",
+        "syncopated",
+        "energetic",
+        "swing-influenced"
+      ],
+      "musical_form": "Derived from danzón and montuno structures with an improvised or high-energy mambo closing section.",
+      "reference_recordings": [
+        {
+          "artist": "Dámaso Pérez Prado",
+          "title": "Mambo No. 5"
+        },
+        {
+          "artist": "Dámaso Pérez Prado",
+          "title": "Que Rico el Mambo"
+        }
+      ],
+      "rhythm_pattern": "Syncopated rhythm with emphasis on beats two and four, featuring breaks at the end of musical phrases.",
+      "sound_description": "A driving, brass-heavy fusion of Cuban rhythm and American big band jazz, propelled by competing counters between trumpets and saxophones, punctuated by cowbells, congas, and sharp vocal grunts.",
+      "tempo_bpm": "0",
+      "vocal_style": "Exclamatory vocal outbursts and chorus vocals, including Pérez Prado's signature guttural expressions."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Face partner in closed Latin ballroom position or individual alignment.",
+        "Execute the basic timing structure with a direction change or break on count 2.",
+        "Incorporate freestyle steps derived from jazz and tap during open movement sections."
+      ],
+      "formation": "Couples facing each other or individual solo space.",
+      "level_notes": "Original mambo requires free expression and body movement; modern New York mambo on 2 requires precise timing on count 2.",
+      "rhythm": "4/4 meter with syncopation and pauses on counts 1 and 5 or even counts."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "017ec28a05e3d6b2caa6812088ab1d80634ae21c3e4609e3eeccd8783202273a",
+  "fingerprint": "b657057a142cade7e695fba280af38ec222172532a3bafaa6497a0e5a63acda9",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +105,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific kinetic mechanics distinguished the unstandardized Cuban mambo 'feeling the music' approach from structured ballroom training in archival film? Evidence needed: Detailed choreographic notes or frame-by-frame movement analyses of Rumberas films featuring Ninon Sevilla or Tongolele."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +122,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do contemporary instructors visually verify the precise count-2 weight transfer in modern mambo on 2 without wearable motion sensors? Evidence needed: Video verification datasets comparing Eddie Torres school footwork against RazzM'Tazz baseline instructional footage."
     ]
   },
   "id": "atlas:mambo",
@@ -44,8 +134,27 @@
   ],
   "music_options": [],
   "name": "Mambo",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "782239e21cd3e61a",
+      "next_evidence": "Detailed choreographic notes or frame-by-frame movement analyses of Rumberas films featuring Ninon Sevilla or Tongolele.",
+      "question": "What specific kinetic mechanics distinguished the unstandardized Cuban mambo 'feeling the music' approach from structured ballroom training in archival film?",
+      "source": "https://en.wikipedia.org/wiki/Mambo_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources describe the Cuban style qualitatively as extreme and undisciplined without detailing specific foot mechanics."
+    },
+    {
+      "domain": "video",
+      "id": "ac7bf995743a25fe",
+      "next_evidence": "Video verification datasets comparing Eddie Torres school footwork against RazzM'Tazz baseline instructional footage.",
+      "question": "How do contemporary instructors visually verify the precise count-2 weight transfer in modern mambo on 2 without wearable motion sensors?",
+      "source": "https://en.wikipedia.org/wiki/Mambo_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Ensures accurate interactive teaching feedback for learners practicing solo or partnered on-2 steps."
+    }
+  ],
+  "research_file": "research_results/mambo.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +166,13 @@
   "slug": "mambo",
   "sources": [
     "https://en.wikipedia.org/wiki/Mambo_(dance)",
-    "https://en.wikipedia.org/wiki/Mambo_(music)"
+    "https://www.wikidata.org/wiki/Q333002",
+    "https://es.wikipedia.org/wiki/Mambo_(baile)",
+    "https://fr.wikipedia.org/wiki/Mambo",
+    "https://pt.wikipedia.org/wiki/Mambo",
+    "https://de.wikipedia.org/wiki/Mambo"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/C3t1BbE6B6g.json",

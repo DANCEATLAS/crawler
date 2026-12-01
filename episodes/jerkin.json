@@ -2,7 +2,7 @@
  "slug": "jerkin",
  "name": "Jerkin'",
  "pack_version": "e2",
- "built_at": "2026-11-28T19:18:05Z",
+ "built_at": "2026-12-01T01:16:36Z",
  "researched_at": "2026-11-27T20:08:22Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -319,16 +319,16 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: don't do that",
+      "Teachers of this dance warn against: please don't do that"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -465,16 +465,16 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: don't do that",
+      "Teachers of this dance warn against: please don't do that"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -609,16 +609,16 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: don't do that",
+      "Teachers of this dance warn against: please don't do that"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -761,8 +761,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -772,9 +772,15 @@
   "cues": [
    "twist it inwards",
    "heel toe step",
-   "remember to twist your foot"
+   "remember to twist your foot",
+   "put your leg under your knee",
+   "come back up",
+   "spin"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "don't do that",
+   "please don't do that"
+  ],
   "segment_order": [
    "intro",
    "breakdown",
@@ -810,6 +816,26 @@
     "name": "Steez Step",
     "counts": "",
     "description": "Turn to one side, then jump to the other side."
+   },
+   {
+    "name": "Pindrop",
+    "counts": "",
+    "description": "Put one leg behind your knee, go down forward, land on your toe, and spin back up."
+   },
+   {
+    "name": "Dip",
+    "counts": "",
+    "description": "Fold down into a full dip and come back up."
+   },
+   {
+    "name": "Tornado Kick",
+    "counts": "",
+    "description": "Start with a dip, put one hand on the side, and use the other leg to kick out and around."
+   },
+   {
+    "name": "Reject",
+    "counts": "",
+    "description": "Jump to an angle, put your foot down, and kick your heel out while keeping the same foot on the ground."
    }
   ]
  },
@@ -819,8 +845,7 @@
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
-  "two or more connections",
-  "what to avoid / common mistakes"
+  "two or more connections"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Jerkin%27",
@@ -833,6 +858,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "7889a56c48b270b3312912156c07d0d4a2b958f33348396e24abea5a1e150bd7",
+ "input_fingerprint": "e6f7b40b9174fc95c85b6f027cb1afd27693f624b77398011286d635e6826abb",
  "hero_checked": "pass"
 }

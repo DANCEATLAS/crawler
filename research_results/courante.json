@@ -279,7 +279,8 @@
   "gaps": [
    "Precise modern Labanotation scores for physical reconstruction beyond historical manuals.",
    "Exact regional folk variants outside of French and Italian court documentation."
-  ]
+  ],
+  "tradition_status": "historical"
  },
  "schema": 4,
  "movie_ready": true,
@@ -387,5 +388,14 @@
  "unesco_ref": null,
  "unesco_related": null,
  "coords": null,
- "llm_calls": 12
+ "llm_calls": 12,
+ "tradition_status_read": {
+  "at": "2026-11-30T23:39:23Z",
+  "by": [
+   "gemini-3.1-flash-lite",
+   "gemini-3.5-flash-lite"
+  ],
+  "quote": "Whether realized as a stately French meditation in binary form with repeats or a brisk Italian corrente, the dance relied on an upbeat (levée) and alternating simple and double steps that challenged dancers to master sophisticated temporal shifts before the form faded from general use in the late 18th century.",
+  "human_verified": false
+ }
 }

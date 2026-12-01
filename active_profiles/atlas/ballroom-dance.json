@@ -1,24 +1,112 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex closed frame pressure",
+          "Extended postural holding",
+          "Strict syllabus memorization"
+        ],
+        "counts": "Simplified 1-2, 1-2 counting patterns aligned with nursery or upbeat instructional music.",
+        "duration_minutes": "15",
+        "game_version": "A rhythmic matching game focusing on stepping to musical beats in pairs or circles."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid turns",
+          "Sudden changes of direction",
+          "Deep knee bends",
+          "Unbalanced solo pivots"
+        ],
+        "counts": "Simplified 4/4 or 3/4 counts executed at half-speed.",
+        "seated_version": "Seated upper-body frame and arm movement exercises mimicking ballroom styling without lower-limb stress.",
+        "standing_version": "Supported standing practice utilizing a barre or sturdy partner for balance while executing simplified weight shifts.",
+        "tempo_and_range": "Reduced musical tempo and shortened step ranges to protect joints and maintain stability."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Maintained in a steady 'frame' with elbows lifted and relaxed hands joined in closed or semi-open holds.",
+      "difficulty": "intermediate",
+      "footwork": "Heel leads for new steps in Standard dances; toe-first action for new steps in Latin American dances.",
+      "formation_and_space": "Couples navigate counter-clockwise around the room along a shared line of dance, avoiding collisions through floor craft.",
+      "hips_and_torso": "Controlled torso alignment in Standard; expressive isolated hip and pelvic action driven by leg movement in Latin styles.",
+      "levels_and_jumps": "Maintains low, ground-connected levels with minimal aerial jumps to preserve partner frame and floor stability.",
+      "partnering": "Close bodily contact and frame-based mechanical leading in Standard; open or connection-based hand and arm leading in Latin.",
+      "posture": "Upright, elongated spine with elevated ribcage and controlled core engagement, maintaining a firm frame between partners in Standard styles.",
+      "signature_moves": [
+        {
+          "description": "A progressive turning figure moving clockwise around the floor in waltz and standard dances.",
+          "name": "Natural Turn"
+        },
+        {
+          "description": "A triple-step side movement used to transition weight across beats.",
+          "name": "Chasse"
+        }
+      ],
+      "tempo_feel": "Controlled and fluid cadence matching precise musical beat subdivisions.",
+      "what_to_avoid": "Breaking the partner frame, slouching the spine, erratic stepping off the line of dance, and executing unapproved open figures in strict syllabus divisions."
+    },
+    "music_profile": {
+      "instruments": [
+        "Full orchestra",
+        "Strings",
+        "Brass",
+        "Latin percussion"
+      ],
+      "meter": "3/4 and 4/4",
+      "mood_keywords": [
+        "elegant",
+        "steady",
+        "rhythmic",
+        "orchestral",
+        "formal"
+      ],
+      "musical_form": "Structured dance phrasing often organized in 8-measure musical phrases",
+      "reference_recordings": [
+        {
+          "artist": "Benny Louis and his Orchestra",
+          "title": "Wonderful One"
+        },
+        {
+          "artist": "Benny Louis and his Orchestra",
+          "title": "Adios Muchachos"
+        }
+      ],
+      "rhythm_pattern": "Strict steady rhythmic pulse matching specific dance counts (e.g., slow-quick-quick for foxtrot or 1-2-3 for waltz)",
+      "sound_description": "Characterized by a full orchestral sound featuring lush strings and brass sections, delivering a steady, predictable tempo and crisp phrasing designed to guide partner movement effortlessly.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Instrumental arrangements preferred for practice and competition; occasional vocal recordings in popular social genres"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Forward walk using heel leads for Standard or toe leads for Latin",
+        "Closed change step in 3/4 time for waltz",
+        "Basic side-to-side chassis for Latin rumba or cha-cha"
+      ],
+      "formation": "Couples arranged in pairs, moving counter-clockwise along the line of dance around the room.",
+      "level_notes": "Instruction begins at syllabus levels (Newcomer, Bronze, Silver, Gold) with restricted figures, progressing to open levels (Novice, Pre-Champ, Champ) for unconstrained choreography.",
+      "rhythm": "Varies by dance; 3/4 time for waltz, 4/4 time for foxtrot, quickstep, and Latin dances."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "30c3576c8fe9b239d3ce6afe74aa71ebb1c59463069fc1d5f83f75158f1aa9c4",
+  "fingerprint": "2dae9e555277fd5ee7be160096070be51fc5d832792a7b70f78a5bfa032f9faa",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
       "Human BDF consent/matching, moderation and measured session synchronization",
-      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+      "Tested camera/split-screen delivery; AR remains an optional future adapter",
+      "Investigate: What digital motion-tracking tolerances are required to evaluate the strict closed frame and heel-lead criteria of International Standard dances? Evidence needed: Technical specifications from WDSF judging and coaching instructional manuals."
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How do regional sequence dances in Australia and the UK integrate with standard competitive syllabi at grassroots teaching levels? Evidence needed: Comparative syllabus documentation from the British Dance Council and Australian New Vogue associations."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +133,27 @@
   ],
   "music_options": [],
   "name": "Ballroom dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "e94d460c02788258",
+      "next_evidence": "Comparative syllabus documentation from the British Dance Council and Australian New Vogue associations.",
+      "question": "How do regional sequence dances in Australia and the UK integrate with standard competitive syllabi at grassroots teaching levels?",
+      "source": "https://en.wikipedia.org/wiki/Ballroom_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Clarifies the pedagogical bridge between localized social sequence forms and regulated Dancesport frameworks."
+    },
+    {
+      "domain": "platform",
+      "id": "f297139da7ef163d",
+      "next_evidence": "Technical specifications from WDSF judging and coaching instructional manuals.",
+      "question": "What digital motion-tracking tolerances are required to evaluate the strict closed frame and heel-lead criteria of International Standard dances?",
+      "source": "https://en.wikipedia.org/wiki/Ballroom_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Determines sensor and camera requirements for automated interactive feedback on posture and frame."
+    }
+  ],
+  "research_file": "research_results/ballroom-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +164,15 @@
   },
   "slug": "ballroom-dance",
   "sources": [
-    "https://www.britannica.com/art/ballroom-dance",
-    "https://en.wikipedia.org/wiki/Ballroom_dance"
+    "https://en.wikipedia.org/wiki/Ballroom_dance",
+    "https://www.wikidata.org/wiki/Q1085001",
+    "https://es.wikipedia.org/wiki/Baile_de_salón",
+    "https://fr.wikipedia.org/wiki/Danse_de_salon",
+    "https://pt.wikipedia.org/wiki/Dança_de_salão",
+    "https://it.wikipedia.org/wiki/Ballo_da_sala",
+    "https://archive.org/details/sim_after-dark_1961-07_2_7",
+    "https://archive.org/details/sim_after-dark_1961-12_2_12",
+    "https://archive.org/details/sim_after-dark_1961-10_2_10"
   ],
   "state": "researching",
   "video_evidence": [

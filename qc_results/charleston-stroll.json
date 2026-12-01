@@ -1,6 +1,6 @@
 {
  "slug": "charleston-stroll",
- "qc_at": "2026-11-16T21:52:18Z",
+ "qc_at": "2026-11-30T23:42:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ancestor', 'spirit']"
+   "ok": true,
+   "detail": "sacred=False cues=['ancestor', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,12 @@
   "verdict": "publish",
   "notes": "The profile is exceptionally well-researched, accurate, and respectful of the dance's African-American origins. It provides clear, actionable teaching instructions and adheres strictly to the provided evidence claims."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "sacred_handled",
-  "judge_score=10.0",
-  "sacred"
+  "judge_score=10.0"
  ],
  "citation": {
   "claims": 7,

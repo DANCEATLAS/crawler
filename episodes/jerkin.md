@@ -1,8 +1,8 @@
 # Jerkin' — episode pack
 
-*Status: draft · built 2026-11-28 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; licensed images (3 needed); licensed reference footage; posture, arms and hands; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; licensed images (3 needed); licensed reference footage; posture, arms and hands; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A street dance historian or experienced Jerk dancer.
@@ -135,9 +135,10 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: don't do that
+NARRATION: Teachers of this dance warn against: please don't do that
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -201,9 +202,10 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: don't do that
+NARRATION: Teachers of this dance warn against: please don't do that
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -265,9 +267,10 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: don't do that
+NARRATION: Teachers of this dance warn against: please don't do that
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -309,9 +312,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: twist it inwards; heel toe step; remember to twist your foot
+Cues: twist it inwards; heel toe step; remember to twist your foot; put your leg under your knee; come back up; spin
+Common mistakes the studied teachers name: don't do that; please don't do that
 
 Sources (6): https://en.wikipedia.org/wiki/Jerkin%27; https://www.wikidata.org/wiki/Q1687669; https://fr.wikipedia.org/wiki/Jerk_urbain; https://es.wikipedia.org/wiki/Jerk_(baile); https://de.wikipedia.org/wiki/Jerk_(Raptanz); https://it.wikipedia.org/wiki/Jerkin'

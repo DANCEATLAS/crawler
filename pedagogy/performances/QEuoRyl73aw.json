@@ -54,5 +54,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:51:34Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "General Greek folk dancing with instrumental accompaniment",
+    "why": "The video features instrumental music (violin, lute, tambourine), whereas the Tranos Choros is strictly defined by its a cappella singing without instrumental accompaniment.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ }
 }

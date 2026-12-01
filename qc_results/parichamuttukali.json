@@ -1,6 +1,6 @@
 {
  "slug": "parichamuttukali",
- "qc_at": "2026-11-21T19:18:34Z",
+ "qc_at": "2026-11-30T23:42:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ceremon', 'deities', 'god', 'religious', 'offering']"
+   "detail": "sacred=False cues=['ceremon', 'deities', 'god', 'religious', 'offering'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "The profile is highly accurate and well-researched. The mention of the 'Harijan community' in the notable_figures section is not supported by the provided evidence claims and contradicts the primary association with Syrian Christian/Latin Catholic communities; this should be removed for total accuracy."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.5",
-  "sacred"
+  "judge_score=9.5"
  ],
  "citation": {
   "claims": 7,

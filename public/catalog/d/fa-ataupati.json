@@ -80,6 +80,7 @@
   ],
   "publish_gate": "publish",
   "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -202,18 +203,15 @@
   ],
   "confidence": 0.9,
   "movie_ready": false,
+  "tradition_status": "living",
   "researched_at": "2026-10-28T06:35:19Z",
   "qc_score": 9.6
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "status",
-    "label": "known to be living, revived or historical"
-   },
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
@@ -390,6 +388,6 @@
   "polished": false,
   "file": "episodes/fa-ataupati.json"
  },
- "fingerprint": "41f25f1c7f06fd4f",
- "updated": "2026-11-24"
+ "fingerprint": "9fecb11310594644",
+ "updated": "2026-12-01"
 }

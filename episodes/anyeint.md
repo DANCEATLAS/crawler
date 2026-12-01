@@ -1,6 +1,6 @@
 # Anyeint — episode pack
 
-*Status: draft · built 2026-11-27 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Gentle Art of Burmese Comedy
 NARRATION: This is Anyeint. 20th century to present.
-ON SCREEN: Hero video, first 10 seconds (idY-P3VJoBs)
+ON SCREEN: Hero video, first 10 seconds (0CCXXbZVPzc)
 ON SCREEN: Title card: Anyeint · Myanmar · 20th century to present
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ MUSIC: underscore
 NARRATION: The performance centers on the anyeint minthami, who performs solo and group dances to instrumental music.
 NARRATION: Comedians provide slapstick routines while the actress changes costumes.
 NARRATION: The dance is characterized by the minthami's interaction with the comedians, who provide improvised jokes and insults that the dancer must rebut.
-ON SCREEN: Hero video full screen, 30–45 s (idY-P3VJoBs)
+ON SCREEN: Hero video full screen, 30–45 s (0CCXXbZVPzc)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Lead actress performs on stage with comedians who enter and exit during costume changes.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -281,7 +281,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performers wear costumes identical to those seen in traditional Burmese marionette theater. Comedians typically wear checkered-patterned Taungshay-style longyi (sarongs) and loose coats, a style innovated by U Po Sein.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'idY-P3VJoBs', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': '0CCXXbZVPzc', 'checked_by_vision_model': False, 'title': 'Monut Thuzar Anyeint performed by Zarganar and the group on Myanmar TV.'}
 Images: 1 licensed — wimcp / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: MISSING
 Motifs: Marionette-style costumes, Pattala xylophone, Checkered Taungshay-style longyi
@@ -291,9 +291,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 20 tutorial(s) of the ritual-sacred family studied · videos studied: 20
+Source: 26 tutorial(s) of the ritual-sacred family studied · videos studied: 26
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: uno dos; stretch one and two; lift three and four; shift your weight; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; criss-cross now; forward and back; plant the left foot
+Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors
 
 Sources (2): https://en.wikipedia.org/wiki/Anyeint; https://www.wikidata.org/wiki/Q4778246

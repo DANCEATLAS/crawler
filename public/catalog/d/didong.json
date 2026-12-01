@@ -143,11 +143,9 @@
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-18T21:22:51Z",
-   "soft_fail": [
-    "not_talking_head"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-11-30T23:53:24Z",
+   "soft_fail": []
   },
   "tutorials": [
    {
@@ -401,7 +399,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -413,19 +411,12 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
+   "signature_moves": "performance",
    "rhythm": "lesson",
    "study_video": "lesson"
   }
@@ -596,15 +587,71 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "GEmUbMrMbqY",
+   "url": "https://www.youtube.com/watch?v=GEmUbMrMbqY",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "A television studio stage with a large screen in the background, during a performance competition.",
+    "dancers": "A group of about 15 men, all dressed in matching traditional attire.",
+    "formation_and_space": "The dancers are seated in a large semi-circle on the stage floor, facing the audience.",
+    "posture": "The dancers are seated cross-legged on the floor, with their torsos upright.",
+    "footwork": "The dancers do not use footwork as they are seated throughout the performance.",
+    "arms_and_hands": "The dancers use their hands to clap in rhythmic patterns, sometimes raising their arms above their heads or moving them in unison.",
+    "hips_and_torso": "The dancers move their torsos and shoulders in time with the rhythm, sometimes swaying or leaning forward and backward.",
+    "partnering": "There is no physical contact between the dancers; they perform as a synchronized group.",
+    "levels_jumps_turns": "The dancers remain seated on the floor throughout the performance, so there are no jumps or turns.",
+    "costume_and_props": "The dancers wear matching traditional Gayo attire, including patterned shirts, trousers, and headgear. They do not use any props.",
+    "cannot_infer": "The video is a low-resolution recording of a television broadcast, which may obscure some of the finer details of the dancers' movements.",
+    "music_heard": {
+     "instruments": [
+      "clapping",
+      "vocal percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "varied",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 13,
+      "end_s": 22,
+      "what": "The dancers raise their arms in unison while seated, creating a rhythmic visual effect."
+     },
+     {
+      "start_s": 114,
+      "end_s": 120,
+      "what": "The dancers perform a synchronized clapping pattern while seated."
+     },
+     {
+      "start_s": 151,
+      "end_s": 155,
+      "what": "The dancers raise their arms and clap in a rhythmic sequence."
+     },
+     {
+      "start_s": 212,
+      "end_s": 216,
+      "what": "The dancers perform a synchronized hand movement while seated."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/didong.json"
  },
- "fingerprint": "d99714e484861c64",
- "updated": "2026-11-30"
+ "fingerprint": "2f09f9fcd16cbb3e",
+ "updated": "2026-12-01"
 }

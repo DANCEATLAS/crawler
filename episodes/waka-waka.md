@@ -1,8 +1,8 @@
 # Waka Waka — episode pack
 
-*Status: draft · built 2026-11-30 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; the music & instruments section
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; the music & instruments section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Experienced Andean folk dancer with knowledge of cultural history and character roles
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Waka Waka: The Andean Dance of Bulls and Skirts
 NARRATION: This is Waka Waka. colonial to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (0MA0JL1aIws)
 ON SCREEN: Title card: Waka Waka · Bolivia, Peru · colonial to present
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Waist sway, Bull charge, Kusillo jumps.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (0MA0JL1aIws)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: group formations with characters interacting dynamically
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -313,7 +313,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Women dancers wear more than 16 colorful layered skirts called polleras, an alpaca mantilla covering the head, and embroidered jubón jackets. Men wear bull costumes made from dried and shaped animal skins with bells hanging from the bulls' necks. The dance is performed in urban and rural settings, notably during festivals such as the Oruro Carnival and Gran Poder in Bolivia, and the Virgen de la Candelaria in Peru.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '0MA0JL1aIws', 'checked_by_vision_model': True, 'title': '🔸WACA WACA DANZA🔸Retablo de Candelaria 2019'}
 Images: 1 licensed — Akizia / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Layered colorful skirts, Bells on bull costumes, Jumping kusillos, Brass band instruments
@@ -323,7 +323,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 130 tutorial(s) of the folk-circle family studied · videos studied: 130
+Source: 145 tutorial(s) of the folk-circle family studied · videos studied: 145
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right

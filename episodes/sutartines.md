@@ -1,6 +1,6 @@
 # Sutartinės — episode pack
 
-*Status: draft · built 2026-11-29 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the costume & setting section; notable figures; two or more connections; what to avoid / common mistakes
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Dissonant Harmony of Lithuania
 NARRATION: This is Sutartinės. Pre-Christian to 20th century.
-ON SCREEN: Hero video, first 10 seconds (Drc-05yDomg)
+ON SCREEN: Hero video, first 10 seconds (ppG9o9jOlSc)
 ON SCREEN: Title card: Sutartinės · Lithuania · Pre-Christian to 20th century
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ MUSIC: underscore
 NARRATION: Movements are reserved and slow.
 NARRATION: Dancers form circles or star patterns, linking arms and stamping feet in rhythm with the song.
 NARRATION: Watch for Circle walk.
-ON SCREEN: Hero video full screen, 30–45 s (Drc-05yDomg)
+ON SCREEN: Hero video full screen, 30–45 s (ppG9o9jOlSc)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circle or star formation.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -312,7 +312,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'Drc-05yDomg', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'ppG9o9jOlSc', 'checked_by_vision_model': False, 'title': 'Indian classical dance and Lithuanian music (sutartine)  SODAUTO'}
 Images: 2 licensed — Gailė Paštukaitė / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Fryderyk Getkant / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: Rolling hills of Aukštaitija, Linking arms in a circle, Close-up of wooden panpipes
@@ -322,7 +322,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 138 tutorial(s) of the folk-circle family studied · videos studied: 138
+Source: 145 tutorial(s) of the folk-circle family studied · videos studied: 145
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right

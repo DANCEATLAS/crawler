@@ -56,18 +56,18 @@
     "hd": true
    },
    {
-    "youtube_id": "iU7g2t_bl4I",
-    "role": "rendition",
-    "title": "WACA WACA DANZA de PUNO 🇵🇪 / festival de danzas IEP nuestra señora de Fátima 2022",
-    "channel": "Cultura viva",
-    "hd": true
-   },
-   {
     "youtube_id": "lp3TorUaM0U",
     "role": "rendition",
     "title": "Carnaval de ORURO | Danza Waca Waca 2024",
     "channel": "Para Ver Bolivia",
     "hd": true
+   },
+   {
+    "youtube_id": "CsNfic8FOcQ",
+    "role": "rendition",
+    "title": "Danza Waka Wakas",
+    "channel": "BALLET INBOL",
+    "hd": false
    }
   ],
   "tier": "content_ready",
@@ -98,8 +98,8 @@
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-30T04:02:06Z",
+   "verdict": "pass",
+   "checked_at": "2026-11-30T23:52:00Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -338,36 +338,85 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "0MA0JL1aIws",
+   "url": "https://www.youtube.com/watch?v=0MA0JL1aIws",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "a stage with a backdrop of a colonial-style building, likely a theater performance",
+    "dancers": "a group of mixed men and women in costume",
+    "formation_and_space": "the dancers move in lines and circles, frequently changing positions and traveling across the stage",
+    "posture": "upright torso, knees slightly bent, weight shifts between feet",
+    "footwork": "lively, rhythmic stepping, often involving small jumps and hops on the beat",
+    "arms_and_hands": "arms are used for expressive gestures, holding props like capes, or swinging skirts",
+    "hips_and_torso": "rhythmic side-to-side movement of the hips, especially by the women in layered skirts",
+    "partnering": "some interaction between characters, such as the bullfighter and the bull, but no sustained contact",
+    "levels_jumps_turns": "frequent jumps, small hops, and turns, with some dancers occasionally dropping to the floor",
+    "costume_and_props": "elaborate costumes including layered skirts, bullfighter outfits, and bull-like masks or headpieces; props include capes and sticks",
+    "cannot_infer": "the fast pace and camera cuts make it difficult to discern specific footwork details or weight transfer",
+    "music_heard": {
+     "instruments": [
+      "brass",
+      "percussion",
+      "guitar"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 38,
+      "end_s": 45,
+      "what": "dancers in bull costumes perform small, agile jumps while moving in a circle"
+     },
+     {
+      "start_s": 107,
+      "end_s": 115,
+      "what": "a woman in layered skirts spins while other dancers move around her"
+     },
+     {
+      "start_s": 135,
+      "end_s": 140,
+      "what": "a bullfighter uses a cape to interact with a dancer in a bull costume"
+     },
+     {
+      "start_s": 245,
+      "end_s": 255,
+      "what": "the group performs a synchronized sequence of jumps and skirt movements"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/waka-waka.json"
  },
- "fingerprint": "b319b7db15c69aef",
- "updated": "2026-11-30"
+ "fingerprint": "eac554c8cd88b700",
+ "updated": "2026-12-01"
 }

@@ -1,8 +1,8 @@
 # Hustle — episode pack
 
-*Status: draft · built 2026-11-30 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An authentic New York social dancer carrying the living history of South Bronx street footwork and smooth nightclub elegance.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: From South Bronx Basements to the Top of the Charts
 NARRATION: This is Hustle. 1970s.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (adWb9BDGPDQ)
 ON SCREEN: Title card: Hustle · United States · 1970s
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Hustle is danced as a couple dance moving freely over the dance floor
 NARRATION: The dance uses a lead-and-follow structure where the leader initiates back-forward steps starting on the left foot without a traditional swing rocking action due to the rapid tempo.
 NARRATION: Counting patterns syncopate against 4/4 disco music; common timings include '&1 2 3 &1 2 3' (leader stepping Left-Right, Left, Right), as well as '1, 2 & 3' (Slow-Quick-Quick-Slow), '1&23', '12&3', or '123&'.
 NARRATION: Watch for The Basic, Turn, Left Turn.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (adWb9BDGPDQ)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Traveling couple dance moving fluidly across the room rather than staying in a rigid line of dance.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -334,7 +334,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Hustle was historically danced in social and urban settings including South Bronx basements, hooky gigs, house parties, church recreation centers such as St. Mary's Recreation Center, and discotheques like New York City's Adam's Apple and club '310 1/2'. Instructional vinyl releases like 'New York Hustle Incorporated' featured period disco attire and instructional photos to guide home learners. Television shows like Marty Angelo's 'Disco Step-by-Step' brought nightclub dress into living rooms, while Saturday Night Fever broadcast club-based disco styling internationally.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'adWb9BDGPDQ', 'checked_by_vision_model': True, 'title': 'Dany e Graziano Latin Hustle I.H.D.A. Italia'}
 Images: 1 licensed — Heinrich Klaffs / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0)
 Footage: MISSING
 Motifs: St. Mary's Recreation Center gymnasium filled with teenagers in 1974., The glowing dance floor and spinning mirror ball of 1970s New York discotheques., Close-up of pumping forearm grips executing 'The Wheel'., Vintage CRT television playing 1975 episodes of 'Disco Step-by-Step'.

@@ -1,6 +1,6 @@
 {
  "slug": "son-de-los-diablos",
- "qc_at": "2026-11-21T19:18:09Z",
+ "qc_at": "2026-11-30T23:42:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'religious']"
+   "detail": "sacred=False cues=['ritual', 'religious'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "An exemplary profile. It provides a clear historical trajectory, distinguishes the dance from other Diablada traditions, and correctly identifies the key revivalist figures and instruments. The teaching and adaptation sections are well-structured and physically appropriate."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.85",
-  "sacred"
+  "judge_score=9.85"
  ],
  "citation": {
   "claims": 7,

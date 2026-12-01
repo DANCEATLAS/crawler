@@ -83,13 +83,11 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
-   "checked_at": "2026-11-24T00:22:14Z",
-   "soft_fail": [
-    "not_vertical"
-   ]
+   "checked_at": "2026-11-30T23:54:27Z",
+   "soft_fail": []
   },
   "tutorials": [
    {
@@ -594,6 +592,6 @@
   "polished": false,
   "file": "episodes/the-chicken.json"
  },
- "fingerprint": "6fb3304b29336ebf",
- "updated": "2026-11-30"
+ "fingerprint": "0f3c49c0ff8e22d3",
+ "updated": "2026-12-01"
 }

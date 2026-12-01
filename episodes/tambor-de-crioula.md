@@ -1,8 +1,8 @@
 # Tambor de Crioula — episode pack
 
-*Status: withheld-chapters · built 2026-11-29 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A local practitioner from Maranhão
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Rhythm of the Punga
 NARRATION: This is Tambor de Crioula. 19th century to present.
-ON SCREEN: Hero video, first 10 seconds (mFLhyKpG4ok)
+ON SCREEN: Hero video, first 10 seconds (kCq8vGP-VaY)
 ON SCREEN: Title card: Tambor de Crioula · Brazil · 19th century to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: The dance occurs in a circle.
 NARRATION: Women dance individually in the center, moving their entire bodies in harmony with the rhythm.
 NARRATION: The 'punga' (belly bump) is used to invite a new dancer into the center.
 NARRATION: Watch for Punga (Umbigada).
-ON SCREEN: Hero video full screen, 30–45 s (mFLhyKpG4ok)
+ON SCREEN: Hero video full screen, 30–45 s (kCq8vGP-VaY)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circular formation with a central space for solo dancers
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -102,7 +102,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'mFLhyKpG4ok', 'checked_by_vision_model': False, 'title': 'Danças Brasileiras - Tambor de Crioula (2 de 3)'}
+Hero video: {'youtube_id': 'kCq8vGP-VaY', 'checked_by_vision_model': True, 'title': 'O que é tambor de crioula, tradição quilombola que afina instrumento a fogo | QUILOMBOS DO BRASIL'}
 Images: 2 licensed — Ajmcbarreto / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Ajmcbarreto / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: File:Patrimônio Cultural do Brasil, Tambor de Crioula do Maranhão envolve dança, canto e percussão.webm — https://upload.wikimedia.org/wikipedia/commons/3/3d/Patrim%C3%B4nio_Cultural_do_Brasil%2C_Tambor_de_Crioula_do_Maranh%C3%A3o_envolve_dan%C3%A7a%2C_canto_e_percuss%C3%A3o.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Colorful skirts, Handmade drums, Circular dance floor
@@ -112,9 +112,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 22 tutorial(s) of the african-diaspora family studied · videos studied: 22
+Source: 25 tutorial(s) of the african-diaspora family studied · videos studied: 25
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: bend your knees; short verbal cue the teacher repeats  8 words; 5-6-7-8-hold; lets build it up; now put them together; bend the knees; change the weight; turn on the heels; keep it small; one and two and; put all your weight on your right leg; and out and out and in and in
+Cues: bend your knees; short verbal cue the teacher repeats  8 words; 5-6-7-8-hold; lets build it up; now put them together; bend the knees; change the weight; turn on the heels; keep it small; 1-2-1-2; side to side; forward and backward
 
 Sources (5): https://en.wikipedia.org/wiki/Tambor_de_Crioula; https://www.wikidata.org/wiki/Q10378015; https://pt.wikipedia.org/wiki/Tambor_de_crioula; https://es.wikipedia.org/wiki/Tambor_de_crioula; https://fr.wikipedia.org/wiki/Tambour_de_crioula

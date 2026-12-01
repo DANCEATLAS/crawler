@@ -57,5 +57,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:52:03Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A solo performance of the Yapong dance in a studio setting.",
+    "why": "The title explicitly identifies the dance as Bagong Kussudiardja's Yapong, and the movements described align with the dynamic, fluid style of this Betawi creation.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

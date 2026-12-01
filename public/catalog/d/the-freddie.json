@@ -100,6 +100,7 @@
    }
   ],
   "movie_ready": false,
+  "tradition_status": "historical",
   "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
@@ -205,18 +206,15 @@
   ],
   "confidence": 1.0,
   "movie_ready": false,
+  "tradition_status": "historical",
   "researched_at": "2026-10-28T16:24:04Z",
   "qc_score": 9.65
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 15,
   "missing": [
-   {
-    "key": "status",
-    "label": "known to be living, revived or historical"
-   },
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
@@ -268,6 +266,6 @@
   "polished": false,
   "file": "episodes/the-freddie.json"
  },
- "fingerprint": "3105f0383808219e",
- "updated": "2026-11-24"
+ "fingerprint": "7c62997306361c59",
+ "updated": "2026-12-01"
 }

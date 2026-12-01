@@ -49,14 +49,11 @@
   "qc_score": 9.45,
   "last_researched_at": "2026-11-12T18:30:42Z",
   "pipeline_version": "v3.3",
-  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
-   "checked_at": "2026-11-15T17:59:27Z",
-   "soft_fail": [
-    "hd",
-    "camera_ok"
-   ]
+   "checked_at": "2026-12-01T00:02:47Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "salsa",
@@ -116,6 +113,6 @@
    }
   ]
  },
- "fingerprint": "d873f00934c4ce76",
- "updated": "2026-11-30"
+ "fingerprint": "d6b2c533058ff3a1",
+ "updated": "2026-12-01"
 }

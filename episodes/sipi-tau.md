@@ -1,6 +1,6 @@
 # Sipi Tau — episode pack
 
-*Status: draft · built 2026-11-27 · judge 8.95 · 13/15 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 8.95 · 13/15 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; two or more connections; what to avoid / common mistakes
 
@@ -29,6 +29,7 @@ MUSIC: underscore
 NARRATION: The Sipi Tau is performed before rugby union and league matches by Tonga's national teams as a war-cry and challenge to opponents.
 NARRATION: It symbolizes warrior spirit, unity, and national pride.
 NARRATION: It is not a sacred dance but a cultural expression meant to intimidate and inspire.
+NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
@@ -292,9 +293,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 20 tutorial(s) of the ritual-sacred family studied · videos studied: 20
+Source: 26 tutorial(s) of the ritual-sacred family studied · videos studied: 26
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: uno dos; stretch one and two; lift three and four; shift your weight; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; criss-cross now; forward and back; plant the left foot
+Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors
 
 Sources (4): https://en.wikipedia.org/wiki/Kailao; https://www.wikidata.org/wiki/Q2540967; https://es.wikipedia.org/wiki/Kailao; https://fr.wikipedia.org/wiki/Kailao

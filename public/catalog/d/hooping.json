@@ -64,8 +64,8 @@
   "pipeline_version": "v3.3",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-01T18:00:11Z",
+   "verdict": "pass",
+   "checked_at": "2026-11-30T23:58:35Z",
    "soft_fail": []
   },
   "tutorials": [
@@ -122,7 +122,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -132,30 +132,14 @@
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
+   "posture": "performance",
+   "formation": "performance",
    "signature_moves": "lesson",
+   "rhythm": "performance",
+   "sound": "performance",
    "study_video": "lesson"
   }
  },
@@ -525,6 +509,68 @@
    }
   }
  ],
- "fingerprint": "f6aee8a2b88f4cf9",
- "updated": "2026-11-30"
+ "performances": [
+  {
+   "youtube_id": "3NFWgG4_6NI",
+   "url": "https://www.youtube.com/watch?v=3NFWgG4_6NI",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "outdoor festival, in front of a stage with a live band",
+    "dancers": "one woman",
+    "formation_and_space": "solo, moving in a small area on the grass",
+    "posture": "upright torso, knees slightly bent, weight shifts between feet",
+    "footwork": "simple steps, walking, and small hops to the beat",
+    "arms_and_hands": "arms move freely, sometimes holding the hoop, sometimes extended for balance",
+    "hips_and_torso": "rhythmic hip and torso movement to keep the hoop rotating",
+    "partnering": "none",
+    "levels_jumps_turns": "mostly upright, occasional small hops",
+    "costume_and_props": "striped shirt, grey leggings, sandals; large plastic hoop",
+    "cannot_infer": "the exact weight transfer and footwork details are obscured by the camera angle and distance",
+    "music_heard": {
+     "instruments": [
+      "guitar",
+      "drums",
+      "bass"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "hoop rotating around the waist while the dancer walks"
+     },
+     {
+      "start_s": 25,
+      "end_s": 30,
+      "what": "hoop moving from waist to chest and back"
+     },
+     {
+      "start_s": 115,
+      "end_s": 120,
+      "what": "hoop rotating around the neck and shoulders"
+     },
+     {
+      "start_s": 145,
+      "end_s": 150,
+      "what": "hoop rotating around the knees"
+     },
+     {
+      "start_s": 215,
+      "end_s": 220,
+      "what": "hoop rotating around the arms and torso"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "0d4fd805f73b1759",
+ "updated": "2026-12-01"
 }

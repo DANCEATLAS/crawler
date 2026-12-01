@@ -1,6 +1,6 @@
 {
  "slug": "calabrian-tarantella",
- "qc_at": "2026-11-26T20:36:49Z",
+ "qc_at": "2026-11-30T23:41:55Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'exorcis', 'spirit', 'religious']"
+   "detail": "sacred=False cues=['ritual', 'exorcis', 'spirit', 'religious'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,13 @@
   "verdict": "publish",
   "notes": "The profile is exceptionally detailed, completely accurate to the evidence, culturally grounded, and well-structured for instruction."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "insight_concrete",
-  "judge_score=10.0",
-  "sacred"
+  "judge_score=10.0"
  ],
  "citation": {
   "claims": 6,

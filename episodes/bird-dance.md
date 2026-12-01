@@ -1,6 +1,6 @@
 # Bird Dance — episode pack
 
-*Status: withheld-chapters · built 2026-11-27 · judge 9.1 · 5/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-01 · judge 9.1 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed reference footage; signature moves; the costume & setting section; two or more connections
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Bird Dance: A Night of Yuman Song
 NARRATION: This is Bird Dance. Traditional.
-ON SCREEN: Hero video, first 10 seconds (nPhVOZiPokA)
+ON SCREEN: Hero video, first 10 seconds (kDHpok8XKRQ)
 ON SCREEN: Title card: Bird Dance · USA · Traditional
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ MUSIC: underscore
 NARRATION: Dancers, typically young women (1-5), stand in a row facing the singers.
 NARRATION: The movement consists of moving backward and forward over a distance of about 15 feet.
 NARRATION: The performance is nocturnal and follows a specific sequence of songs.
-ON SCREEN: Hero video full screen, 30–45 s (nPhVOZiPokA)
+ON SCREEN: Hero video full screen, 30–45 s (kDHpok8XKRQ)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Row of 1-5 women facing singers; 15-foot path.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -100,7 +100,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'nPhVOZiPokA', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'kDHpok8XKRQ', 'checked_by_vision_model': False, 'title': 'How To Do The "Birds For Some Reason" Dance |\xa0Step by Step Tutorial'}
 Images: 4 licensed — Joe Mabel / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Joe Mabel / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Infrogmation of New Orleans / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Villwock / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: Gourd rattles, Nocturnal desert setting, Row formation
@@ -110,9 +110,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 20 tutorial(s) of the ritual-sacred family studied · videos studied: 20
+Source: 26 tutorial(s) of the ritual-sacred family studied · videos studied: 26
 Counting: count the 5-8 time noted for some songs bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: uno dos; stretch one and two; lift three and four; shift your weight; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; criss-cross now; forward and back; plant the left foot
+Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors
 
 Sources (6): https://en.wikipedia.org/wiki/Chicken_Dance; https://www.wikidata.org/wiki/Q1344584; https://es.wikipedia.org/wiki/El_baile_de_los_pajaritos; https://fr.wikipedia.org/wiki/La_Danse_des_canards; https://pt.wikipedia.org/wiki/Baile_dos_Passarinhos; https://archive.org/details/yumanyaquimusic00dens

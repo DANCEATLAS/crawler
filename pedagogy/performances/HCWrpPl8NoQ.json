@@ -43,5 +43,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:48:20Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Women performing a traditional Reggada dance with rifles and shoulder movements.",
+    "why": "The video features the characteristic shoulder shaking, rhythmic footwork, and use of rifles, which are defining elements of the Moroccan Reggada dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

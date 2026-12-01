@@ -79,6 +79,12 @@
   "safety": [],
   "steps_taught": [
    {
+    "name": "Apache step",
+    "counts": "5-6-7-8",
+    "description": "Pick up one foot, step out to the side, transfer weight to that foot, and slide the supporting foot back; Arms swing naturally with the movement",
+    "t": "0:47"
+   },
+   {
     "name": "Apache Toprock Step",
     "counts": "5-6-7-8",
     "description": "A right-to-left stepping movement with weight transfer and sliding foot action."
@@ -127,7 +133,83 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Focusing specifically on the weight transfer nuance of a single foundational b-boy/b-girl step before adding variations."
+  "distinctive_method": "Focusing specifically on the weight transfer nuance of a single foundational b-boy/b-girl step before adding variations.",
+  "steps_first_study": [
+   {
+    "name": "Apache Toprock Step",
+    "counts": "5-6-7-8",
+    "description": "A right-to-left stepping movement with weight transfer and sliding foot action."
+   }
+  ]
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-01T00:26:00Z",
+  "window": {
+   "start_s": 12,
+   "end_s": 492,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "5-6-7 & go",
+    "steps": [
+     {
+      "t": "0:47",
+      "name": "Apache step",
+      "counts": "5-6-7-8",
+      "feet": "pick up one foot, step out and slide back, transfer weight to stepping foot",
+      "body": "arms move naturally, torso is slightly leaning forward"
+     }
+    ],
+    "pattern": "Repeating step alternating sides, can be travelled in any direction.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "5-6-7-8",
+    "steps": [
+     {
+      "t": "0:47",
+      "name": "Apache step",
+      "counts": "5-6-7-8",
+      "feet": "Pick up one foot, step out to the side, transfer weight to that foot, and slide the supporting foot back",
+      "body": "Arms swing naturally with the movement"
+     },
+     {
+      "t": "3:28",
+      "name": "Apache step with tap-tap",
+      "counts": "5-6-7-8",
+      "feet": "Step out to the side, then tap the other foot twice",
+      "body": "Arms swing naturally with the movement"
+     }
+    ],
+    "pattern": "The basic step is a right-to-left side-to-side movement, which can be varied with taps or by changing the direction of travel.",
+    "cannot_tell": "The exact tempo of the music is not specified.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 1.0,
+  "agree": "one_step"
+ },
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:53:05Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a breakdancing toprock step",
+    "why": "The video teaches a specific breakdancing footwork move, which is unrelated to the 20th-century Parisian acrobatic stage dance known as the Apache dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ }
 }

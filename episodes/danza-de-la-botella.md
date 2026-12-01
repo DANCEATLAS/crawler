@@ -1,6 +1,6 @@
 # Danza de la Botella — episode pack
 
-*Status: draft · built 2026-11-25 · judge 9.85 · 16/16 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.85 · 16/16 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; two or more connections
 
@@ -27,6 +27,7 @@ MUSIC: underscore
 ### 3. When it is danced (60 s) · `occasion`
 NARRATION: The dance is a folk tradition performed in cultural celebrations and has gained visibility through popular media such as The Amazing Race and Got Talent España.
 NARRATION: It showcases balance, grace, and Paraguayan cultural identity.
+NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 

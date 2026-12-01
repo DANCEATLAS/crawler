@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "dikir-barat",
  "name": "Dikir barat",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MY"
@@ -290,20 +290,161 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
-   "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "b_tezycsR8w",
+   "url": "https://www.youtube.com/watch?v=b_tezycsR8w",
+   "title": "Belajar Dikir Barat Kanak-kanak @ASWARA (Part 2)",
+   "channel": "JayHemSem",
+   "analysed_on": "2026-12-01",
+   "level": "beginner",
+   "language": "Malay",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the hand-clapping and rhythmic movements while seated."
+    },
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "follow_along",
+     "note": "The teacher leads the children in practicing the movements together."
+    },
+    {
+     "t": "1:02",
+     "seconds": 62,
+     "segment": "breakdown",
+     "note": "The teacher explains the specific hand movements and the importance of starting with the right hand."
+    },
+    {
+     "t": "1:16",
+     "seconds": 76,
+     "segment": "follow_along",
+     "note": "The teacher leads the children in another round of practice, focusing on the right-hand movement."
+    },
+    {
+     "t": "2:05",
+     "seconds": 125,
+     "segment": "recap",
+     "note": "The teacher concludes the lesson and encourages the children."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Clapping",
+     "counts": "1-2-3-4",
+     "description": "Not applicable, students are sitting on the floor; Clapping hands together in rhythm",
+     "t": "0:04",
+     "seconds": 4
+    },
+    {
+     "name": "Picking",
+     "counts": "1-2-3-4",
+     "description": "Not applicable, students are sitting on the floor; Moving hands as if picking fruit in rhythm",
+     "t": "0:27",
+     "seconds": 27
+    }
+   ],
+   "cues": [
+    "Tepuk dulu baru petik",
+    "Petik dalam tangan",
+    "Tepuk sebelah kanan dulu"
+   ],
+   "images": [
+    "Bayangkan kita boleh makan sekarang",
+    "Makan buah tu"
+   ],
+   "common_mistakes": [
+    "The teacher corrects the children on the timing of the hand-clapping and the sequence of the movements."
+   ],
+   "teacher_style": "The teacher is encouraging and uses a playful, interactive approach to keep the children engaged. He breaks down the movements into simple, repetitive steps and uses positive reinforcement to guide them.",
+   "distinctive_method": "The teacher uses a playful and interactive approach, incorporating imaginative elements like 'eating fruit' to make the movements more engaging for children.",
+   "what_works": [
+    "The teacher's use of simple, repetitive counts and clear verbal cues makes the movements easy to follow.",
+    "The playful and encouraging tone keeps the children engaged and motivated."
+   ],
+   "what_hinders": [
+    "The video quality is somewhat low, making it difficult to see the finer details of the hand movements.",
+    "The lack of a clear, structured progression might make it difficult for some learners to grasp the full routine."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates the hand-clapping and rhythmic movements while seated, using clear verbal cues.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 12,
+     "end_s": 22,
+     "topic": "movement",
+     "observation": "The teacher leads the children in practicing the movements together, with the children following his lead.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 102,
+     "end_s": 112,
+     "topic": "teaching",
+     "observation": "The teacher explains the specific hand movements and the importance of starting with the right hand.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 116,
+     "end_s": 126,
+     "topic": "movement",
+     "observation": "The teacher leads the children in another round of practice, focusing on the right-hand movement.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 205,
+     "end_s": 215,
+     "topic": "teaching",
+     "observation": "The teacher concludes the lesson and encourages the children.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 0,
+    "to_s": 480,
+    "asked_on": "2026-12-01",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "C5r4B7jhqMI",
@@ -373,6 +514,6 @@
   "polished": false,
   "file": "episodes/dikir-barat.json"
  },
- "fingerprint": "4b40ce3b1c4e7e56",
- "updated": "2026-11-21"
+ "fingerprint": "cef88d8aff4b46a4",
+ "updated": "2026-12-01"
 }

@@ -298,7 +298,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -308,19 +308,106 @@
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
    "posture": "performance",
-   "rhythm": "performance",
+   "rhythm": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "3kAc6dTL8co",
+   "url": "https://www.youtube.com/watch?v=3kAc6dTL8co",
+   "title": "Electric Boogaloo Tutorial Folge 1   Dance Grooves  DASDING",
+   "channel": "Melvin Dickson",
+   "analysed_on": "2026-12-01",
+   "level": "beginner",
+   "language": "German",
+   "counting_scheme": "base-snare",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "full_demo",
+     "note": "Demonstration of electric boogaloo movement"
+    },
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "breakdown",
+     "note": "Explanation of groove and the bring-up step"
+    },
+    {
+     "t": "0:45",
+     "seconds": 45,
+     "segment": "layering",
+     "note": "Adding shoulder isolation to the movement"
+    },
+    {
+     "t": "1:05",
+     "seconds": 65,
+     "segment": "layering",
+     "note": "Adding hip movement"
+    },
+    {
+     "t": "1:25",
+     "seconds": 85,
+     "segment": "other",
+     "note": "Moving and grooving across the floor"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Bring Up",
+     "counts": "base-snare",
+     "description": "Upward pulsing movement starting from the knees and feet matching the base and snare"
+    }
+   ],
+   "cues": [
+    "bring up",
+    "base und snare"
+   ],
+   "common_mistakes": [
+    "not being stiff enough with the shoulders"
+   ],
+   "teacher_style": "The instructor explains foundational groove concepts verbally while demonstrating movements from a frontal perspective. He breaks down body parts sequentially, adding shoulders and hips to the basic rhythm.",
+   "distinctive_method": "Building the dance layer by layer from the feet and knees up through the shoulders and hips while emphasizing musicality.",
+   "what_works": [
+    "sequential building from feet to shoulders to hips",
+    "clear demonstrations"
+   ],
+   "what_hinders": [
+    "lacks verbal count breakdowns"
+   ],
+   "evidence": [
+    {
+     "start_s": 16,
+     "end_s": 30,
+     "topic": "teaching",
+     "observation": "Instructor talking facing the camera and explaining groove concepts",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 38,
+     "end_s": 44,
+     "topic": "movement",
+     "observation": "Close-up on feet demonstrating the rhythm",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "exact foot pressure",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "Y5xWBwE4Hyo",
    "url": "https://www.youtube.com/watch?v=Y5xWBwE4Hyo",
@@ -456,11 +543,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/electric-boogaloo.json"
  },
- "fingerprint": "cf665811d78caec1",
- "updated": "2026-11-30"
+ "fingerprint": "ce15046efc71df6c",
+ "updated": "2026-12-01"
 }

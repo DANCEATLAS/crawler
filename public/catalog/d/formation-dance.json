@@ -28,18 +28,11 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Formation_dance",
   "wikidata_qid": "Q1416037",
   "unesco": false,
-  "hero_video_youtube_id": "DOS9thrw8dw",
+  "hero_video_youtube_id": "YUCuJZJa7Og",
   "video_stack": [
    {
-    "youtube_id": "DOS9thrw8dw",
-    "role": "hero",
-    "title": "🤺🔥GET IN FORMATION! GO! TIKTOK TREND #dance",
-    "channel": "Ebunni ᙢ",
-    "hd": true
-   },
-   {
     "youtube_id": "YUCuJZJa7Og",
-    "role": "rendition",
+    "role": "hero",
     "title": "Rumba Formation Dance - Brooklyn DanceSport Club Performance at the Washington Open 2015",
     "channel": "Washington Open DanceSport Competition",
     "hd": true
@@ -68,11 +61,14 @@
   "publish_gate": "publish",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:crowd_wisdom_weak",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-30T03:56:01Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2026-11-30T23:54:43Z",
+   "soft_fail": [
+    "named",
+    "not_vertical"
+   ]
   },
   "tutorials": [
    {
@@ -372,36 +368,79 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "YUCuJZJa7Og",
+   "url": "https://www.youtube.com/watch?v=YUCuJZJa7Og",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "A ballroom with a wooden dance floor, likely a competition, with an audience seated on the sides.",
+    "dancers": "Four couples (eight dancers total), mixed gender.",
+    "formation_and_space": "The dancers move in lines and circles, frequently changing formations and traveling across the floor.",
+    "posture": "Upright, elegant posture with engaged core and straight backs.",
+    "footwork": "Precise, rhythmic steps, including quick, intricate footwork characteristic of Latin ballroom, such as cha-cha steps, pivots, and kicks. The footwork is synchronized with the beat.",
+    "arms_and_hands": "Arms are expressive, often extended or held in specific positions, with hands gracefully shaped. They are used for balance and to enhance the lines of the body.",
+    "hips_and_torso": "Fluid hip movements and torso isolations, typical of Latin dance styles.",
+    "partnering": "Couples maintain close contact, with lead and follow techniques, and also perform synchronized movements while apart.",
+    "levels_jumps_turns": "Includes turns, spins, and synchronized floor work where dancers drop to the floor.",
+    "costume_and_props": "The women wear black dresses with fringe, and the men wear black shirts and trousers.",
+    "cannot_infer": "The exact weight transfer and speed of the footwork are difficult to determine due to the camera angle and resolution.",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "synthesizer"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "The group performs a synchronized, rhythmic step sequence while moving in a line."
+     },
+     {
+      "start_s": 120,
+      "end_s": 125,
+      "what": "A couple performs a synchronized turn and drop to the floor while the others continue moving."
+     },
+     {
+      "start_s": 255,
+      "end_s": 260,
+      "what": "A dancer performs a dramatic, low-level pose on the floor while the others dance around them."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/formation-dance.json"
  },
- "fingerprint": "4dd10695fccc0def",
- "updated": "2026-11-30"
+ "fingerprint": "6f64cebbe5700d17",
+ "updated": "2026-12-01"
 }

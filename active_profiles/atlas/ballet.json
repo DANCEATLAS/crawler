@@ -1,13 +1,88 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "intense technical drill",
+          "standing still for long periods",
+          "pointe shoes"
+        ],
+        "counts": "Simple 2/4 or 3/4 counts.",
+        "duration_minutes": "30",
+        "game_version": "Creative movement and non-demanding pre-ballet classes focusing on spatial awareness."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "balance challenges",
+          "deep knee flexions",
+          "jumps",
+          "pointe work"
+        ],
+        "counts": "Slow 4/4 counts.",
+        "seated_version": "Seated upper body port de bras and posture alignment exercises.",
+        "standing_version": "Barre-supported standing posture and gentle pliés without deep flexion.",
+        "tempo_and_range": "Reduced tempo, limited range of motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Circular movements of the upper limbs, specific port de bras and épaulement positions.",
+      "difficulty": "advanced",
+      "footwork": "Codified footwork using five major positions, fast footwork, pointe work for ballerinas.",
+      "formation_and_space": "Geometric mixtures of persons dancing together, proscenium stage alignment.",
+      "hips_and_torso": "En dehors rotation originating from the hips, control total and absolute of the body.",
+      "levels_and_jumps": "Includes ground work, elevations, and dynamic jumps.",
+      "partnering": "Partnering where male dancers serve as support and lifters for the ballerina.",
+      "posture": "Upright posture, verticality, spine aligned, external rotation of the legs (en dehors).",
+      "signature_moves": [
+        {
+          "description": "Ballerinas standing and dancing on the tips of reinforced toes.",
+          "name": "pointe work"
+        }
+      ],
+      "tempo_feel": "Controlled, precise, ranging from slow foundational pace to extreme speed.",
+      "what_to_avoid": "unsupervised young children starting intense ballet training without proper posture preparation."
+    },
+    "music_profile": {
+      "instruments": [
+        "orchestral instruments",
+        "claveins",
+        "theorbes"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "stately",
+        "regal",
+        "lyrical",
+        "intense"
+      ],
+      "musical_form": "succession of numbers or continuous symphonic score",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Traditional classical ballets are performed with classical music accompaniment, ranging from orchestral suites to neoclassical scores by Stravinsky or rock scores in modern variants.",
+      "tempo_bpm": "",
+      "vocal_style": "occasional vocal accompaniment"
+    },
+    "teaching": {
+      "basic_steps": [
+        "first through fifth positions of the feet",
+        "plié",
+        "port de bras",
+        "épaulement"
+      ],
+      "formation": "Proscenium stage formation, lines, circles, or geometric patterns",
+      "level_notes": "Initial instruction requires standing still and concentrating on posture rather than dancing; programs historically accepted students around age 8.",
+      "rhythm": "Structured meter following classical orchestral accompaniment or choreographic phrasing"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "18fa57d8328c758ca68ac6f09eeba51a2502ffa062b953c050853d8f3bbed49e",
+  "fingerprint": "4d5374567377d06429604d2fad4b104cc20d901bd409ac073dd81f383a6db660",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +90,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How do distinct international training methods (Vaganova vs. RAD) measurably alter biomechanical loads on dancers' joints? Evidence needed: Comparative motion-capture studies across regional academies."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,8 +118,18 @@
   ],
   "music_options": [],
   "name": "Ballet",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "fe12b07032509f7c",
+      "next_evidence": "Comparative motion-capture studies across regional academies.",
+      "question": "How do distinct international training methods (Vaganova vs. RAD) measurably alter biomechanical loads on dancers' joints?",
+      "source": "https://en.wikipedia.org/wiki/Ballet",
+      "status": "candidate_unreviewed",
+      "why_needed": "Optimizes injury prevention protocols across diverse institutional lineages."
+    }
+  ],
+  "research_file": "research_results/ballet.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +141,15 @@
   "slug": "ballet",
   "sources": [
     "https://en.wikipedia.org/wiki/Ballet",
-    "Source: Ballet on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Ballet"
+    "https://www.wikidata.org/wiki/Q41425",
+    "https://it.wikipedia.org/wiki/Balletto",
+    "https://es.wikipedia.org/wiki/Ballet",
+    "https://fr.wikipedia.org/wiki/Ballet",
+    "https://pt.wikipedia.org/wiki/Balé",
+    "https://ich.unesco.org/en/RL/00060",
+    "https://archive.org/details/gramaticadelale00bourgoog",
+    "https://archive.org/details/romanticballetme00bake",
+    "https://archive.org/details/gri_33125008255891"
   ],
   "state": "researching",
   "video_evidence": [

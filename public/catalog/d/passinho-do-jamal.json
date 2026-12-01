@@ -84,6 +84,7 @@
    }
   ],
   "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -168,18 +169,15 @@
   ],
   "confidence": 0.9,
   "movie_ready": false,
+  "tradition_status": "living",
   "researched_at": "2026-10-29T02:40:47Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "status",
-    "label": "known to be living, revived or historical"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
@@ -441,6 +439,6 @@
   "polished": false,
   "file": "episodes/passinho-do-jamal.json"
  },
- "fingerprint": "60972ba1efd9b520",
- "updated": "2026-11-22"
+ "fingerprint": "d7f0c510bb346a24",
+ "updated": "2026-12-01"
 }

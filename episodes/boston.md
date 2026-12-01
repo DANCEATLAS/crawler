@@ -1,6 +1,6 @@
 # Boston — episode pack
 
-*Status: draft · built 2026-11-29 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; what to avoid / common mistakes
 
@@ -118,7 +118,7 @@ NARRATION: Step 1: Closed couple hold
 NARRATION: Step 2: Long sliding step on the first beat
 NARRATION: Footwork from the sources: Long sliding steps; weight kept on the same foot through two successive beats in the original version
 NARRATION: Drill: Practice the 3/4 step rhythm
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -188,7 +188,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Closed couple hold
 NARRATION: Step 2: Long sliding step on the first beat
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -257,7 +257,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Weight transfer on subsequent beats
 NARRATION: Step 2: Optional knee bend (Dip) for accentuation
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -326,7 +326,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 22 tutorial(s) of the ballroom-partner family studied · videos studied: 22
 Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: walk walk; aprovechar la inercia; todo tiene que ir fluido; no se debera cortar el movimiento; step point; side by side; quick quick slow; push with the palm; use your right arm; slightly activate the arm; side with the left; bring it in
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
+Cues: walk walk; triple step; step point; side by side; quick quick slow; push with the palm; use your right arm; slightly activate the arm; side with the left; bring it in; switch weight; change weight onto the left
 
 Sources (7): https://en.wikipedia.org/wiki/Boston_(dance); https://www.wikidata.org/wiki/Q841788; https://fr.wikipedia.org/wiki/Boston_(danse); https://de.wikipedia.org/wiki/Boston_(Tanz); https://archive.org/details/storyoflittlebla1903bann; https://archive.org/details/serbocroatianfol00bart; https://archive.org/details/jamaicaanansisto00beck

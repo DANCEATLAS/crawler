@@ -44,8 +44,8 @@
   "hero_video_youtube_id": "m0sjkbbe7X8",
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-27",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -67,7 +67,6 @@
    }
   ],
   "ich_ref": "133",
-  "needs_eyes_on": true,
   "movie_ready": true,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -291,20 +290,69 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "m0sjkbbe7X8",
+   "url": "https://www.youtube.com/watch?v=m0sjkbbe7X8",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "outdoor sandy area under trees in a village setting in Mozambique, with a xylophone orchestra seated around wooden xylophones (timbila) and other musicians.",
+    "dancers": "mixed group of men, women, and children of various ages; group of about 10-15 dancers",
+    "formation_and_space": "dancers form a loose line or curve standing and moving in front of the seated xylophone orchestra, occasionally dropping to the ground or moving dynamically",
+    "posture": "upright torso with slight forward lean during high-energy steps; knees bent and lifting high; weight shifting actively between feet",
+    "footwork": "fast, high-stepping on the spot or traveling, lifting knees high and stamping on the beats with heavy footfalls; anklets with shells/seed pods rattle on each step",
+    "arms_and_hands": "arms hold wooden sticks/spears and circular wooden/hide shields, raising and lowering them rhythmically, striking shields, or gesturing",
+    "hips_and_torso": "torso remains upright and engaged; slight leaning and bending forward/downward during ground movements",
+    "partnering": "none; individual movements within a group setting",
+    "levels_jumps_turns": "frequent high leaps, deep knee bends, kneeling on the ground, dropping to a push-up/plank position on the sand, and returning up to standing",
+    "costume_and_props": "dancers wear various wrappers, skirts, t-shirts, and decorative ankle rattles (made of white or colored fibers/shells); holding wooden sticks (spears) and circular shields",
+    "cannot_infer": "exact tuning of the xylophones and precise foot placement under fast motion and sandy ground conditions",
+    "music_heard": {
+     "instruments": [
+      "wooden xylophones (timbila)"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 57,
+      "end_s": 65,
+      "what": "dancers simultaneously drop from standing to lie flat on the sand on their stomachs, then push up and rise back to dancing"
+     },
+     {
+      "start_s": 145,
+      "end_s": 152,
+      "what": "dancers perform high-knee bouncing jumps in place while lifting and shaking their shields and sticks"
+     },
+     {
+      "start_s": 198,
+      "end_s": 206,
+      "what": "individual dancers execute high kicks and turns while brandishing shields and sticks in front of the seated musicians"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -314,6 +362,6 @@
   "polished": false,
   "file": "episodes/chopi-timbila-mozambique.json"
  },
- "fingerprint": "5cc357bb9cfcdeb2",
- "updated": "2026-11-27"
+ "fingerprint": "c32820b9b0e09cda",
+ "updated": "2026-12-01"
 }

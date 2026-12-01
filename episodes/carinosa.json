@@ -2,7 +2,7 @@
  "slug": "carinosa",
  "name": "Cariñosa",
  "pack_version": "e2",
- "built_at": "2026-11-24T03:20:28Z",
+ "built_at": "2026-12-01T01:16:35Z",
  "researched_at": "2026-11-19T20:05:32Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -739,8 +739,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "1-2-3",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -760,11 +760,27 @@
   "common_mistakes": [],
   "segment_order": [
    "intro",
-   "full_demo",
+   "context",
    "breakdown",
+   "full_demo",
    "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Waltz Step",
+    "counts": "1-2-3",
+    "description": "Basic waltz step"
+   },
+   {
+    "name": "Three Step Turn",
+    "counts": "1-2-3",
+    "description": "Turning step using three counts"
+   },
+   {
+    "name": "Point Step",
+    "counts": "1-2-3",
+    "description": "Pointing the foot forward"
+   },
    {
     "name": "Three Steps and a Point",
     "counts": "1-2-3",
@@ -799,21 +815,6 @@
     "name": "Three-step and Point",
     "counts": "",
     "description": "Figure 1 three step and point movement"
-   },
-   {
-    "name": "Touch Step",
-    "counts": "",
-    "description": "Figure 2 touch step movement"
-   },
-   {
-    "name": "3-Step Forward and Back to Back",
-    "counts": "",
-    "description": "Figure 3 three-step forward and back to back"
-   },
-   {
-    "name": "Hide and Seek with Fan",
-    "counts": "",
-    "description": "Figure 4 hide and seek using a fan"
    }
   ]
  },
@@ -835,6 +836,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "9e829fcad6cf79ec5ccfba5f3150c8a4f06c13ef5717307eb2ae3500269c629a",
+ "input_fingerprint": "e73b367b2a7b7e42af6379de58e0a3db180e2c6fe48c4b58206867b58d629f9b",
  "hero_checked": "pass"
 }

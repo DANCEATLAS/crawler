@@ -1,42 +1,42 @@
 {
- "updated_at": "2026-11-29T17:57:22Z",
- "qc_records_considered": 1300,
+ "updated_at": "2026-11-30T22:41:51Z",
+ "qc_records_considered": 1348,
  "gate_failures": [
   [
    "sections_filled",
-   266
+   271
   ],
   [
    "citations",
-   152
+   154
   ],
   [
    "sacred_handled",
-   131
+   135
   ],
   [
    "banned_phrasing",
-   120
+   124
   ],
   [
    "profile_long_len",
-   117
+   119
   ],
   [
    "insight_concrete",
-   112
+   117
   ],
   [
    "country",
-   105
+   106
   ],
   [
    "sources",
-   66
+   68
   ],
   [
    "not_duplicate",
-   53
+   65
   ],
   [
    "profile_len",
@@ -46,43 +46,43 @@
  "reasons": [
   [
    "sacred",
-   530
+   548
   ],
   [
    "sections_filled",
-   266
+   271
   ],
   [
    "not_a_dance",
-   226
+   233
   ],
   [
    "citations",
-   152
+   154
   ],
   [
    "sacred_handled",
-   131
+   135
   ],
   [
    "banned_phrasing",
-   120
+   124
   ],
   [
    "profile_long_len",
-   117
+   119
   ],
   [
    "insight_concrete",
-   112
+   117
   ],
   [
    "country",
-   105
+   106
   ],
   [
    "doubts=1",
-   87
+   92
   ]
  ],
  "judge_notes": [
@@ -91,12 +91,12 @@
    37
   ],
   [
-   "judge notes mention 'thin'",
-   27
+   "judge notes mention 'missing'",
+   29
   ],
   [
-   "judge notes mention 'missing'",
-   27
+   "judge notes mention 'thin'",
+   28
   ],
   [
    "judge notes mention 'generic'",
@@ -130,89 +130,89 @@
  "episode_gaps_top": [
   [
    "a verified recording to listen to",
-   669
+   690
   ],
   [
    "tempo (bpm)",
-   651
+   669
   ],
   [
    "licensed reference footage",
-   550
+   565
   ],
   [
    "licensed images (3 needed)",
-   520
+   535
   ],
   [
    "meter",
-   488
+   500
   ],
   [
    "two or more connections",
-   399
+   413
   ],
   [
    "what to avoid / common mistakes",
-   255
+   262
   ],
   [
    "instruments",
+   218
+  ],
+  [
+   "notable figures",
    213
   ],
   [
    "signature moves",
-   208
-  ],
-  [
-   "notable figures",
-   207
+   211
   ],
   [
    "a hero video",
-   199
+   208
   ],
   [
    "the costume & setting section",
-   178
+   182
   ]
  ],
  "avoid": [
-  "fewer than four sections had real content — fill every section the sources allow; say 'not described in sources' only when they truly do not (266 pages in 30 days)",
-  "too few claims had an exact quote from a source — give 6 or more claims, each with its verbatim quote (152 pages in 30 days)",
-  "a sacred dance had no sacred_note — add one (131 pages in 30 days)",
-  "banned phrasing slipped in — no hype, no 'the sources say', no AI talk (120 pages in 30 days)",
-  "profile_long was too short — 600 to 1200 words of continuous prose from the sections (117 pages in 30 days)"
+  "fewer than four sections had real content — fill every section the sources allow; say 'not described in sources' only when they truly do not (271 pages in 30 days)",
+  "too few claims had an exact quote from a source — give 6 or more claims, each with its verbatim quote (154 pages in 30 days)",
+  "a sacred dance had no sacred_note — add one (135 pages in 30 days)",
+  "banned phrasing slipped in — no hype, no 'the sources say', no AI talk (124 pages in 30 days)",
+  "profile_long was too short — 600 to 1200 words of continuous prose from the sections (119 pages in 30 days)"
  ],
  "help_most": [
   {
    "gap": "a verified recording to listen to",
-   "pages": 669,
+   "pages": 690,
    "what_helps": "a recording title the composer can verify in MusicBrainz (an album or single named in a source)"
   },
   {
    "gap": "tempo (bpm)",
-   "pages": 651,
+   "pages": 669,
    "what_helps": "a source that states the tempo — a teacher's page or a music reference, added via pipeline_state/sources_extra.json"
   },
   {
    "gap": "licensed reference footage",
-   "pages": 550,
+   "pages": 565,
    "what_helps": "a Commons video or an Internet Archive film naming the dance in its title"
   },
   {
    "gap": "licensed images (3 needed)",
-   "pages": 520,
+   "pages": 535,
    "what_helps": "a Wikimedia Commons category or file link in an editor note"
   },
   {
    "gap": "meter",
-   "pages": 488,
+   "pages": 500,
    "what_helps": "a source that states the time signature"
   },
   {
    "gap": "two or more connections",
-   "pages": 399,
+   "pages": 413,
    "what_helps": "sources that relate the dance to its relatives"
   }
  ]

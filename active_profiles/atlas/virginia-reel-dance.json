@@ -1,0 +1,153 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex reel figures"
+        ],
+        "counts": "Simplified counts.",
+        "duration_minutes": "3-5 minutes.",
+        "game_version": "Simplified 'follow the leader' march and basic hand-turns."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Fast turns",
+          "Rapid footwork"
+        ],
+        "counts": "Standard counts, but at a slower pace.",
+        "seated_version": "Perform hand movements and upper body turns while seated in a line.",
+        "standing_version": "Perform with reduced tempo and simplified walking steps.",
+        "tempo_and_range": "Reduced tempo."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Joined hands for turns and arches; linked arms for the reel.",
+      "difficulty": "beginner",
+      "footwork": "Chasse (side slip and close), walking steps.",
+      "formation_and_space": "Two parallel lines of 5-8 couples.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Couples face each other; head couple interacts with all other couples in the line.",
+      "posture": "Upright.",
+      "signature_moves": [
+        {
+          "description": "Head couple links right arms and turns, then alternates with other dancers in the line.",
+          "name": "The Reel"
+        },
+        {
+          "description": "Head couple leads the lines to the foot, then returns to the head through an archway.",
+          "name": "The March"
+        }
+      ],
+      "tempo_feel": "Lively with a bounce to the step.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Fiddle",
+        "Banjo",
+        "Piano"
+      ],
+      "meter": "2/4 or 4/4",
+      "mood_keywords": [
+        "lively",
+        "energetic"
+      ],
+      "musical_form": "Reel",
+      "reference_recordings": [
+        {
+          "artist": "MacGregor #7345",
+          "title": "Virginia Reel (Haste to the Wedding)"
+        }
+      ],
+      "rhythm_pattern": "Lively, bounce-oriented reel rhythm.",
+      "sound_description": "Lively, rhythmic, and upbeat instrumental music designed to maintain a consistent tempo for dancing.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Forward and back: Advance four steps and retire four steps.",
+        "Two-hand turn: Join both hands and make one complete turn.",
+        "Do-si-do: Pass right shoulder to right shoulder, circle back-to-back, and return to place.",
+        "Chasse: Side slip and close.",
+        "Reel: Link arms and turn partners in the line."
+      ],
+      "formation": "Two lines of 5-8 couples facing each other.",
+      "level_notes": "Beginner-friendly due to repetitive figures.",
+      "rhythm": "Lively reel time."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "0b7eccf83d87cd3dc7d89c51139eff98ee70ebc1d4dc573708552f5ea35f06e7",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific regional variations of the 'reel' figure that differ significantly from the standard version? Evidence needed: Regional dance manuals from the 19th century."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:virginia-reel-dance",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Virginia reel (dance)",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "fd31ef517a0c3d96",
+      "next_evidence": "Regional dance manuals from the 19th century.",
+      "question": "Are there specific regional variations of the 'reel' figure that differ significantly from the standard version?",
+      "source": "https://en.wikipedia.org/wiki/Virginia_reel_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a more comprehensive guide for advanced learners."
+    }
+  ],
+  "research_file": "research_results/virginia-reel-dance.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "virginia-reel-dance",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Virginia_reel_(dance)",
+    "https://www.wikidata.org/wiki/Q7934709"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

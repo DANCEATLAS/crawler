@@ -1,6 +1,6 @@
 {
  "slug": "circassian-dance",
- "qc_at": "2026-11-17T20:49:42Z",
+ "qc_at": "2026-11-30T23:42:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'deities']"
+   "detail": "sacred=False cues=['ritual', 'deities'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "An exemplary profile. It maintains high cultural sensitivity, provides clear technical distinctions between dance forms, and includes safe, well-reasoned adaptations. The terminology is precise and aligns perfectly with the provided evidence."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.85",
-  "sacred"
+  "judge_score=9.85"
  ],
  "citation": {
   "claims": 6,

@@ -1,13 +1,112 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "fast ankle-twisting footwork",
+          "overexertion",
+          "complex syncopated solo combinations"
+        ],
+        "counts": "Basic 1-2 counting matched to hand claps",
+        "duration_minutes": "15",
+        "game_version": "Call-and-response circle game mimicking leader movements in a mini-roda"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "rapid pivots",
+          "deep knee bends",
+          "high impact jumps",
+          "complex balance shifts"
+        ],
+        "counts": "Simple 1-2 weight transfers matching the surdo beat",
+        "seated_version": "Seated rhythmic weight-shifting and upper body clapping to the 2/4 meter",
+        "standing_version": "Supported standing side-to-side steps holding onto a stable chair back",
+        "tempo_and_range": "Reduced tempo with minimized knee flexion and gentle arm movements"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Natural relaxed movement, often framing the body or gesturing fluidly in response to the music",
+      "difficulty": "intermediate",
+      "footwork": "Quick, agile steps shifting weight between the balls of the feet in synchronization with the 2/4 rhythm",
+      "formation_and_space": "Solo spot dancing or open community circles (roda) where participants take turns in the center",
+      "hips_and_torso": "Active independent hip articulation and gentle torso rotation driven by knee action",
+      "levels_and_jumps": "Low to medium level grounding with emphasis on foot agility rather than vertical jumps",
+      "partnering": "Generally solo improvisational dancing, though partner variants like samba de gafieira exist",
+      "posture": "Upright spine with a relaxed, flexible torso and slightly bent knees to facilitate rapid weight transfer",
+      "signature_moves": [
+        {
+          "description": "Traditional Bahian circle samba step ('cut-the-jackfruit')",
+          "name": "Corta-a-jaca"
+        },
+        {
+          "description": "Bantu-derived navel-touch movement used to invite a successor into the center of the circle",
+          "name": "Umbigada"
+        },
+        {
+          "description": "Intricate, rapid footwork variation characteristic of traditional samba",
+          "name": "Miudinho"
+        }
+      ],
+      "tempo_feel": "Fast-paced, driving, and highly energetic cadence",
+      "what_to_avoid": "Stiff locking of the knees or rigid torso posture that prevents natural rhythmic hip articulation"
+    },
+    "music_profile": {
+      "instruments": [
+        "pandeiro",
+        "cuíca",
+        "tamborim",
+        "ganzá",
+        "surdo",
+        "agogô",
+        "repinique",
+        "chocalho",
+        "violão",
+        "cavaquinho"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "festive",
+        "syncopated",
+        "energetic",
+        "drummed",
+        "vibrant"
+      ],
+      "musical_form": "Strophic song format with organized first and second parts in melody and lyrics",
+      "reference_recordings": [
+        {
+          "artist": "Baiano",
+          "title": "Pelo Telefone"
+        },
+        {
+          "artist": "Ary Barroso",
+          "title": "Aquarela do Brasil"
+        }
+      ],
+      "rhythm_pattern": "Syncopated batucada rhythm with prominent surdo bass accents on the beat and off-beat variations",
+      "sound_description": "A driving, highly syncopated percussion ensemble dominated by deep surdo drums and rattling shakers, punctuated by sparkling plucked strings from the cavaquinho and lively call-and-response vocals.",
+      "tempo_bpm": "",
+      "vocal_style": "Responsorial call-and-response between a lead singer and a chorus, featuring declaratory verses"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Weight shift on alternate feet to the 2/4 batucada pulse",
+        "Hip articulation synchronized with subtle knee flexion and extension",
+        "Circular hip and torso rotation characteristic of circle variants"
+      ],
+      "formation": "Solo freestyle or circular formation (roda) with participants clapping and singing",
+      "level_notes": "Beginners start with basic weight-shifting steps to the pulse before introducing rapid footwork and hip coordination.",
+      "rhythm": "2/4 time signature with syncopated batucada percussion"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "f092e445b27a0d6adcdc24a448a00bfe07ad4b06e21a6ec99661622b5622aefe",
+  "fingerprint": "d7c294bbc26c7aac55bad4ec5e0f81900dc85da48912fe18e1fd7b0c2a6326c1",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +114,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How do live surdo drum accents directly correlate with real-time footwork adjustments in improvisational samba no pé? Evidence needed: Motion capture analysis and ethnomusicological field recordings of expert dancers and bateria drummers."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,8 +141,18 @@
   ],
   "music_options": [],
   "name": "Samba",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "68467cb36865aace",
+      "next_evidence": "Motion capture analysis and ethnomusicological field recordings of expert dancers and bateria drummers.",
+      "question": "How do live surdo drum accents directly correlate with real-time footwork adjustments in improvisational samba no pé?",
+      "source": "https://en.wikipedia.org/wiki/Samba",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to build precise sensor feedback tolerances for interactive rhythm-tracking applications."
+    }
+  ],
+  "research_file": "research_results/samba.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +164,15 @@
   "slug": "samba",
   "sources": [
     "https://en.wikipedia.org/wiki/Samba",
-    "https://www.britannica.com/art/samba-Brazilian-dance"
+    "https://www.wikidata.org/wiki/Q11403",
+    "https://pt.wikipedia.org/wiki/Samba",
+    "https://es.wikipedia.org/wiki/Samba_(música)",
+    "https://fr.wikipedia.org/wiki/Samba_(musique)",
+    "https://de.wikipedia.org/wiki/Samba_(Musik)",
+    "https://ich.unesco.org/en/RL/00101",
+    "https://archive.org/details/potreroviewnovem10unse_2"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/rMsRzvei_AI.json",

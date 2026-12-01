@@ -1,6 +1,6 @@
 {
  "slug": "baamaaya",
- "qc_at": "2026-11-25T20:52:58Z",
+ "qc_at": "2026-11-30T23:42:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'ceremon', 'god', 'funeral']"
+   "detail": "sacred=False cues=['ritual', 'ceremon', 'god', 'funeral'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "The profile is highly accurate, well-researched, and respectful of Dagbamba cultural history. It clearly distinguishes between the historical ritual origins and contemporary social practice. The teaching section is basic but provides a solid foundation for a beginner."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.7",
-  "sacred"
+  "judge_score=9.7"
  ],
  "citation": {
   "claims": 7,

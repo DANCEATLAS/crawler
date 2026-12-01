@@ -52,5 +52,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:47:59Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "19th-century English country dance performed by a group in period attire",
+    "why": "The video features the specific formations, partner arches, and progression patterns characteristic of the traditional 19th-century English country dance described.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

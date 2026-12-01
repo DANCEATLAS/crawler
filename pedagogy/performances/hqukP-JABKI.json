@@ -45,5 +45,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:43:36Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A 1960s television performance of the Hitch hike dance.",
+    "why": "The video features the characteristic thumb-waving hitchhiking gesture and rhythmic stepping described as the core of the 1960s Motown dance craze.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

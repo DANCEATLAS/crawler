@@ -1,13 +1,92 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex turns",
+          "Tight compression"
+        ],
+        "counts": "Simplified 4-count or 6-count.",
+        "duration_minutes": "15-20",
+        "game_version": "Slot-based movement games to music."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid spins",
+          "Deep lunges",
+          "High-impact steps"
+        ],
+        "counts": "Standard 6-count.",
+        "seated_version": "Possible with focus on arm connection and upper body flow.",
+        "standing_version": "Reduced tempo and range of motion; avoid rapid spins.",
+        "tempo_and_range": "Slower tempo, smaller steps."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Firm but flexible connection; no excessive pushing or pulling.",
+      "difficulty": "intermediate",
+      "footwork": "6-count and 8-count patterns; includes the Anchor Step.",
+      "formation_and_space": "Slotted: a long, thin, rectangular area.",
+      "hips_and_torso": "Fluid movement; the center of gravity moves immediately over the foot during weight transfer.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Extension-compression connection; leader uses body-leading rather than arm-leading.",
+      "posture": "Upright and grounded, with a connection that uses the body's center of gravity.",
+      "signature_moves": [
+        {
+          "description": "A 6-count move where the follower is led from the end of the slot to a hold and back.",
+          "name": "Sugar Push"
+        },
+        {
+          "description": "An 8-count basic where the follower is led past the leader and redirected.",
+          "name": "Whip"
+        }
+      ],
+      "tempo_feel": "Smooth and grounded; no 'bounce'.",
+      "what_to_avoid": "Excessive pushing or pulling in the arms; colliding with other couples by leaving the slot."
+    },
+    "music_profile": {
+      "instruments": [
+        "Varied (Jazz, Blues, Pop, Hip-Hop instrumentation)"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "Fluid",
+        "Elastic",
+        "Improvisational"
+      ],
+      "musical_form": "4/4 time",
+      "reference_recordings": [
+        {
+          "artist": "Bill Black's Combo",
+          "title": "Comin' On"
+        }
+      ],
+      "rhythm_pattern": "Smooth, grounded, no rhythmic bounce.",
+      "sound_description": "The music is characterized by a steady 4/4 beat that allows for smooth, continuous movement. It lacks the sharp, rhythmic bounce of traditional swing, favoring a grounded, flowing quality that supports the extension-compression connection.",
+      "tempo_bpm": "70-130",
+      "vocal_style": "Varied"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Starter Step",
+        "Side Pass",
+        "Push Break (Sugar Push)",
+        "Whip"
+      ],
+      "formation": "Slotted (linear) formation.",
+      "level_notes": "Beginners start with basic 6-count patterns; advanced dancers focus on musicality and improvisation.",
+      "rhythm": "6-count and 8-count patterns in 4/4 time."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "a3cc6da8818dd93a5703fe275a059449a4948664e4de46747a88d98842cb5bcc",
+  "fingerprint": "9bec3d7b4c698d65dd4af6db373c8d2a2fa0e7b005036fb09e0b8016934e8b0d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +94,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific biomechanical differences between the 'funky' (binary) and 'classic' (ternary) styles of WCS footwork? Evidence needed: Technical manuals or advanced instructional videos."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +122,18 @@
   ],
   "music_options": [],
   "name": "West Coast Swing",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "f99f1f44d5d27614",
+      "next_evidence": "Technical manuals or advanced instructional videos.",
+      "question": "What are the specific biomechanical differences between the 'funky' (binary) and 'classic' (ternary) styles of WCS footwork?",
+      "source": "https://fr.wikipedia.org/wiki/West_Coast_Swing",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide precise technical instruction for different musical interpretations."
+    }
+  ],
+  "research_file": "research_results/west-coast-swing.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +145,11 @@
   "slug": "west-coast-swing",
   "sources": [
     "https://en.wikipedia.org/wiki/West_Coast_Swing",
-    "Source: West Coast Swing on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/West_Coast_Swing"
+    "https://www.wikidata.org/wiki/Q1738733",
+    "https://es.wikipedia.org/wiki/West_coast_swing",
+    "https://fr.wikipedia.org/wiki/West_Coast_Swing",
+    "https://pt.wikipedia.org/wiki/West_Coast_Swing",
+    "https://de.wikipedia.org/wiki/West_Coast_Swing"
   ],
   "state": "researching",
   "video_evidence": [

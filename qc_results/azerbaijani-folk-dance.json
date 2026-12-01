@@ -1,6 +1,6 @@
 {
  "slug": "azerbaijani-folk-dance",
- "qc_at": "2026-11-16T21:50:45Z",
+ "qc_at": "2026-11-30T23:41:55Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'ceremon', 'spirit']"
+   "detail": "sacred=False cues=['ritual', 'ceremon', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "The profile is exceptionally well-researched and structured. It correctly identifies the historical and cultural context of Azerbaijani folk dance. The minor discrepancy regarding the 1938 date in the evidence claims is negligible given the high quality of the surrounding historical documentation."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.5",
-  "sacred"
+  "judge_score=9.5"
  ],
  "citation": {
   "claims": 6,

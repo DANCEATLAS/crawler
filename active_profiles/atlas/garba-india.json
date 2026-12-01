@@ -1,0 +1,137 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "clapping hands in unison",
+      "difficulty": "beginner",
+      "footwork": "simple movements in counter-clockwise circles, building to a frenzied whirling",
+      "formation_and_space": "concentric circles moving counter-clockwise around a central garbo pot or goddess image",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "group circle formation, open to all ages and genders",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Walking in a ring around the central lamp while clapping in unison.",
+          "name": "Counter-clockwise circle walk"
+        }
+      ],
+      "tempo_feel": "starts slow and builds to a fast, frenzied pace",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "dhol",
+        "dholak",
+        "cymbals",
+        "shehnai"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "devotional",
+        "festive",
+        "energetic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Percussive beats from dhol and dholak drums paired with cymbals and the reedy tone of the shehnai flute, accompanying unisons of singing.",
+      "tempo_bpm": "",
+      "vocal_style": "singing in unison, tuneful songs"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Walk in a counter-clockwise circle formation",
+        "Clap hands in unison with the musical beat",
+        "Accelerate footwork gradually into a whirling motion"
+      ],
+      "formation": "Concentric circles moving around a central illuminated earthen pot (garbo) or goddess image",
+      "level_notes": "Begins with slow circular movements and simple clapping, building to a faster tempo",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "afd322801a2d2a342a2eebd562d808dcd6e066bc1194b1c3299881be88f52a9e",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the exact regional rhythm patterns and time signatures used across different districts of Gujarat? Evidence needed: Ethnomusicological field recordings and archival scores from Gujarat."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:garba-india",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Garba",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "f0551b77ad114060",
+      "next_evidence": "Ethnomusicological field recordings and archival scores from Gujarat.",
+      "question": "What are the exact regional rhythm patterns and time signatures used across different districts of Gujarat?",
+      "source": "https://en.wikipedia.org/wiki/Garba_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Music profiles require meter and rhythmic structures for precise digital reconstruction."
+    }
+  ],
+  "research_file": "research_results/garba-india.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "garba-india",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Garba_(dance)",
+    "https://www.wikidata.org/wiki/Q882985",
+    "https://fr.wikipedia.org/wiki/Garba_(danse)",
+    "https://ich.unesco.org/en/RL/01962",
+    "https://archive.org/details/celebrationoflif0000pani"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": [
+    {
+      "file": "pedagogy/videos/pbdv917Enns.json",
+      "status": "candidate_unreviewed",
+      "url": "https://www.youtube.com/watch?v=pbdv917Enns"
+    }
+  ]
+}

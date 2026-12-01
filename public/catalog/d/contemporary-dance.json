@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "contemporary-dance",
  "name": "Contemporary dance",
- "state": "listed",
+ "state": "not_published",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "card": {
   "slug": "contemporary-dance",
@@ -38,6 +38,10 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "review",
+  "qc_score": 9.6,
+  "last_researched_at": "2026-11-30T23:20:33Z",
+  "pipeline_version": "v3.3",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -96,6 +100,23 @@
    "ballet",
    "tanztheater"
   ]
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "published",
+    "label": "passed every quality gate and the independent judge"
+   }
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "rhythm": "lesson",
+   "sound": "performance",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -314,6 +335,6 @@
    }
   }
  ],
- "fingerprint": "73a6fb628b1599dc",
- "updated": "2026-11-26"
+ "fingerprint": "bb2ac19b92737003",
+ "updated": "2026-12-01"
 }

@@ -75,14 +75,11 @@
   ],
   "movie_ready": false,
   "tradition_status": "historical",
-  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
-   "checked_at": "2026-11-16T21:55:19Z",
-   "soft_fail": [
-    "hd",
-    "not_talking_head"
-   ]
+   "checked_at": "2026-11-30T23:50:07Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "laendler"
@@ -307,6 +304,6 @@
   "polished": false,
   "file": "episodes/lipsi.json"
  },
- "fingerprint": "9389e6a35d34d6a7",
- "updated": "2026-11-30"
+ "fingerprint": "ee1f0aee378860f2",
+ "updated": "2026-12-01"
 }

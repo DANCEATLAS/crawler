@@ -1,8 +1,8 @@
 # Sigalegale — episode pack
 
-*Status: withheld-chapters · built 2026-11-27 · judge 9.55 · 10/10 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-01 · judge 9.55 · 10/10 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed reference footage; the how-it-is-danced section; the music & instruments section; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; the how-it-is-danced section; the music & instruments section; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A Batak cultural expert and puppeteer familiar with funerary rites
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Sigalegale: The Puppet That Dances for the Dead
 NARRATION: This is Sigalegale. early 20th century documented.
-ON SCREEN: Hero video, first 10 seconds (tqn0eFDEca0)
+ON SCREEN: Hero video, first 10 seconds (1i3I3YcWM0M)
 ON SCREEN: Title card: Sigalegale · Indonesia · early 20th century documented
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Weeping dance.
-ON SCREEN: Hero video full screen, 30–45 s (tqn0eFDEca0)
+ON SCREEN: Hero video full screen, 30–45 s (1i3I3YcWM0M)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Puppet on wheeled platform, moved alongside dancing relatives
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -94,7 +94,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'tqn0eFDEca0', 'checked_by_vision_model': False, 'title': 'Mossak &  Tortor Sigale Gale'}
+Hero video: {'youtube_id': '1i3I3YcWM0M', 'checked_by_vision_model': True, 'title': 'Dance practice Tor-Tor Sigale-Gale'}
 Images: 7 licensed — Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Boy Lawson / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Dan Lundberg / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); Haridi123 / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Goverment of Jakarta Special Capital Region / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: Life-sized wooden puppet in traditional Batak costume, Strings manipulating puppet limbs, Weeping puppet with wet moss sponges, Funeral procession with dancing relatives, Distribution of meat at village market
@@ -104,9 +104,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 20 tutorial(s) of the ritual-sacred family studied · videos studied: 20
+Source: 26 tutorial(s) of the ritual-sacred family studied · videos studied: 26
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: uno dos; stretch one and two; lift three and four; shift your weight; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; criss-cross now; forward and back; plant the left foot
+Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors
 
 Sources (2): https://en.wikipedia.org/wiki/Sigalegale; https://www.wikidata.org/wiki/Q7511905

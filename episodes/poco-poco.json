@@ -2,7 +2,7 @@
  "slug": "poco-poco",
  "name": "Poco-poco",
  "pack_version": "e2",
- "built_at": "2026-11-21T19:39:47Z",
+ "built_at": "2026-12-01T01:16:36Z",
  "researched_at": "2026-11-12T17:47:00Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -277,7 +277,7 @@
       "Drill: Side-step rhythm practice"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -426,7 +426,7 @@
       "Step 2: Two steps to the left"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -575,7 +575,7 @@
       "Step 2: Step forward"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 2",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -803,41 +803,91 @@
   ]
  },
  "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, mirror, side",
+   "views used by most teachers: front, back, mirror",
    "tempo progression: slow → full",
-   "repetitions per step: about 2"
+   "repetitions per step: about 4"
   ],
   "cues": [
    "1-2-3",
    "tutup",
    "putar",
    "wave",
-   "satu dua tiga empat lima enam tujuh delapan"
+   "satu dua tiga empat lima enam tujuh delapan",
+   "right foot open left foot close",
+   "open close open clap"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "context",
+   "layering",
    "breakdown",
-   "music_practice",
    "slow_practice",
+   "music_practice",
    "recap"
   ],
   "steps_as_taught": [
    {
-    "name": "Poco-poco basic step",
-    "counts": "1-8",
-    "description": "Stepping and hopping movements with arm waves."
+    "name": "step 3",
+    "counts": "1-2-3-4",
+    "description": "step right foot out and in four times; right arm punches out and in, alternating with left, bend body down on 4",
+    "t": "1:28"
+   },
+   {
+    "name": "step 5",
+    "counts": "1-2-3-4",
+    "description": "put weight on right leg, lift left leg and turn; bend forward, wave body up, raise arms",
+    "t": "2:19"
+   },
+   {
+    "name": "step 7",
+    "counts": "1-2",
+    "description": "lift left leg twice; punch down twice, wave body up",
+    "t": "3:37"
+   },
+   {
+    "name": "step 9",
+    "counts": "1-2-3-4",
+    "description": "step right foot back and front; arms move back and forth, right leg kicks out",
+    "t": "5:09"
+   },
+   {
+    "name": "step 10",
+    "counts": "1-2-3-4",
+    "description": "step right then left, kick forward; arms bent at chest level, punch forward",
+    "t": "5:25"
+   },
+   {
+    "name": "step 11",
+    "counts": "1-2-3-4",
+    "description": "lift left leg, step back right; arms raised, wave body",
+    "t": "6:18"
+   },
+   {
+    "name": "step 12",
+    "counts": "1-2-3-4",
+    "description": "step right back, left back; punch forward right, then left, wave arms",
+    "t": "6:46"
    },
    {
     "name": "Poco-Poco Basic Step",
     "counts": "1-8",
     "description": "Stepping and turning through 8 counts in multiple directions."
+   },
+   {
+    "name": "Side step",
+    "counts": "1-2-3-4",
+    "description": "Two small steps to the right and two small steps to the left."
+   },
+   {
+    "name": "Front and back step",
+    "counts": "1-2-3-4",
+    "description": "Stepping forward and backward in place."
    }
   ]
  },
@@ -857,6 +907,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "f525709c9fc249490e11e7a7618e0b9b3fd13d3020485bf4daaaa6f6a443553c",
+ "input_fingerprint": "fd2c79e1c73eed4efd072cd0749472ab148212317a8f083c1e462a0fdb8706a0",
  "hero_checked": "pass"
 }

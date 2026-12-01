@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:43:24Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a solo dancer performing fast, syncopated street dance footwork",
+    "why": "The rapid footwork, sliding, and floor-based movements described are characteristic of Chicago footwork, despite the performance setting on a talent show.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

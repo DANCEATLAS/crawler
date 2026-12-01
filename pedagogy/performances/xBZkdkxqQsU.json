@@ -49,5 +49,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:48:16Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a modern stage choreography using sticks and folk-inspired movements",
+    "why": "Raibenshe is a traditional male-only martial dance; the inclusion of women and the stage-performance format indicates a modern choreographed adaptation rather than the traditional dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ }
 }

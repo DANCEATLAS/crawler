@@ -1,0 +1,137 @@
+{
+ "youtube_id": "DDXdsC52Zzc",
+ "slug": "kebyar-duduk",
+ "dance": "Kebyar duduk",
+ "title": "TUTORIAL TARI KEBYAR DUDUK, SANGAR TARI PUTRA AYU",
+ "channel": "Bali Art Channel",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-01T00:12:42Z",
+ "url": "https://www.youtube.com/watch?v=DDXdsC52Zzc",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher demonstrates the dance in a traditional setting without verbal instruction. The video serves as a visual reference for the choreography rather than a guided tutorial.",
+  "language": "none",
+  "level": "advanced",
+  "lesson_structure": [
+   {
+    "t": "0:06",
+    "segment": "full_demo",
+    "note": "The dancer performs the Kebyar duduk routine in its entirety."
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [
+    "The video provides a clear, uninterrupted view of the full choreography."
+   ],
+   "what_hinders": [
+    "There is no verbal explanation, breakdown, or slow-motion demonstration of the complex movements."
+   ]
+  },
+  "quotes": [],
+  "evidence_segments": [
+   {
+    "start_s": 14,
+    "end_s": 20,
+    "topic": "movement",
+    "observation": "The dancer performs a series of rapid, seated movements while manipulating a fan.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 155,
+    "end_s": 160,
+    "topic": "movement",
+    "observation": "The dancer executes a sharp, explosive movement while remaining in a low, seated posture.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 230,
+    "end_s": 235,
+    "topic": "movement",
+    "observation": "The dancer performs a sequence of precise, rhythmic fan movements while seated on the floor.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 325,
+    "end_s": 330,
+    "topic": "movement",
+    "observation": "The dancer maintains a low, seated position while performing intricate hand and eye movements.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 445,
+    "end_s": 450,
+    "topic": "movement",
+    "observation": "The dancer performs a rapid, spinning movement while remaining in a seated position.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The video relies entirely on visual demonstration without any verbal guidance or breakdown of the steps."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-01T00:23:41Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video is a performance of the Kebyar duduk dance with no tutorial or breakdown of steps.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The video is a continuous performance of the Kebyar Duduk dance, not a tutorial with a breakdown of steps.",
+    "cannot_tell": "The video does not contain any verbal or visual breakdown of the dance steps; it is a full performance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

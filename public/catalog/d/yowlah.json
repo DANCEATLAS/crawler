@@ -42,18 +42,11 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Yowlah",
   "wikidata_qid": "Q12213610",
   "unesco": true,
-  "hero_video_youtube_id": "zU3pAclBSzc",
+  "hero_video_youtube_id": "XP2dzjSuL6Q",
   "video_stack": [
    {
-    "youtube_id": "zU3pAclBSzc",
-    "role": "hero",
-    "title": "🔥 VIRAL: Donald Trump Reacts to Traditional 'Hair Flip' Al-Ayyala Dance in United Arab Emirates",
-    "channel": "MAGNO NEWS",
-    "hd": true
-   },
-   {
     "youtube_id": "XP2dzjSuL6Q",
-    "role": "rendition",
+    "role": "hero",
     "title": "EMIRATI STICK DANCE AT EXPO2020 | YOWLA DANCE | EXPO2020 | DUBAI",
     "channel": "AirPort Guide India",
     "hd": true
@@ -114,11 +107,11 @@
   "sacred_note": "not described in sources",
   "movie_ready": true,
   "tradition_status": "living",
-  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-10-30T18:14:47Z",
-   "soft_fail": null
+   "verdict": "pass",
+   "checked_at": "2026-11-30T23:46:45Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "dabke",
@@ -345,7 +338,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -369,10 +362,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -383,11 +372,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/yowlah.json"
  },
- "fingerprint": "659dad25b400ae74",
- "updated": "2026-11-30"
+ "fingerprint": "fbe5b8ded9024cfd",
+ "updated": "2026-12-01"
 }

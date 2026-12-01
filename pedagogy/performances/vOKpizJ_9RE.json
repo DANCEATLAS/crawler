@@ -64,5 +64,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:41:32Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a country-western themed dance routine",
+    "why": "The video shows a choreographed country-western performance to 'Cotton Eye Joe', which is distinct from the traditional English country dance social form.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ }
 }

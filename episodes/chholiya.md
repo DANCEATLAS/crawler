@@ -1,8 +1,8 @@
 # Chholiya — episode pack
 
-*Status: withheld-chapters · built 2026-11-27 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-01 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A local Kumaoni practitioner or cultural historian.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Sword-Guard of Kumaon
 NARRATION: This is Chholiya. 10th century.
-ON SCREEN: Hero video, first 10 seconds (X_qCnIl9qYw)
+ON SCREEN: Hero video, first 10 seconds (Voydy6M32Ns)
 ON SCREEN: Title card: Chholiya · India · 10th century
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 NARRATION: Eight dancers perform in a synchronized manner, engaging in mock duels with tulwar swords and brass shields.
 NARRATION: The performance includes carrying a triangular red flag called the nishana and maintaining facial expressions of warriors heading to battle.
 NARRATION: Watch for Saraanv.
-ON SCREEN: Hero video full screen, 30–45 s (X_qCnIl9qYw)
+ON SCREEN: Hero video full screen, 30–45 s (Voydy6M32Ns)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Synchronized group movement
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -96,7 +96,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'X_qCnIl9qYw', 'checked_by_vision_model': False, 'title': 'Kumauni marriage dance video||Chholiya dance in village ||Khadak_weds_ganga'}
+Hero video: {'youtube_id': 'Voydy6M32Ns', 'checked_by_vision_model': True, 'title': 'Kumauni marriage dance video || Chholiya dance || kundan_weds_radha ||part - 1'}
 Images: 2 licensed — Punya / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Amitsah8888 / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Triangular red flag, Tulwar swords, Sandalwood paste on faces, Brass horns
@@ -106,9 +106,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 20 tutorial(s) of the ritual-sacred family studied · videos studied: 20
+Source: 26 tutorial(s) of the ritual-sacred family studied · videos studied: 26
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: uno dos; stretch one and two; lift three and four; shift your weight; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; criss-cross now; forward and back; plant the left foot
+Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors
 
 Sources (3): https://en.wikipedia.org/wiki/Chholiya; https://www.wikidata.org/wiki/Q5094924; https://fr.wikipedia.org/wiki/Chholiya

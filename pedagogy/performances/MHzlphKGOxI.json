@@ -54,5 +54,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:40:54Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group performing the Poco-poco line dance in a public setting.",
+    "why": "The video features the characteristic side-to-side steps, rhythmic arm gestures, and group line formation associated with the Poco-poco dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

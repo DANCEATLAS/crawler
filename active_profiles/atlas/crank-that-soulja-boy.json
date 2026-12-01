@@ -1,0 +1,166 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Over-extending lower back during lunges"
+        ],
+        "counts": "Simple 1-2-3-4 step count",
+        "duration_minutes": "15",
+        "game_version": "'Superman Freeze': Children bounce and crank their wrists to the music, freezing into their best superhero pose when the music stops."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep forward lunges",
+          "Abrupt backward heel bounces"
+        ],
+        "counts": "4-beat rhythm sequence for upper-body gestures",
+        "seated_version": "Perform hand ripples, motorcycle wrist rotations, and one-arm forward extension (Superman pose) while seated upright in a chair.",
+        "standing_version": "Perform gentle weight shifts side-to-side instead of deep lunges, carrying out wrist cranks and arm extensions at light intensity.",
+        "tempo_and_range": "Slightly reduced tempo and moderate range of motion for shoulder extensions."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Learn the foundational heel bounce and wrist crank gesture.",
+          "source": "https://en.wikipedia.org/wiki/Crank_That_(Soulja_Boy)"
+        },
+        {
+          "description": "Master the transition into the forward Superman lunge pose.",
+          "source": "https://en.wikipedia.org/wiki/Crank_That_(Soulja_Boy)"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Rippling hand motions, twisting wrists outward like motorcycle handles, extending arm outward in Superman pose",
+      "difficulty": "beginner",
+      "footwork": "Bouncing backward on heels followed by a forward stepping lunge",
+      "formation_and_space": "Flexible; danced solo or facing outward in group settings",
+      "hips_and_torso": "Rhythmic body bounces matching hip-hop bounce aesthetic",
+      "levels_and_jumps": "Low to medium height heel bounces and forward lunges; no high aerial jumps",
+      "partnering": "None; performed individually within a group context",
+      "posture": "Upright yet loose athletic stance with weight shifting back onto heels",
+      "signature_moves": [
+        {
+          "description": "Twisting wrists downward and outward in rhythm as if revving a motorcycle throttle.",
+          "name": "Motorcycle Wrist Crank"
+        },
+        {
+          "description": "Lunging forward with weight onto the front leg while extending one arm straight forward.",
+          "name": "Superman Pose"
+        }
+      ],
+      "tempo_feel": "Upbeat, rhythmic rebound bounce",
+      "what_to_avoid": "Stiff upper body posture; ensure wrist and arm gestures remain fluid and relaxed."
+    },
+    "music_profile": {
+      "instruments": [
+        "Steel drum (steelpan)",
+        "Finger snaps",
+        "Digital hi-hats",
+        "Synthesized bass drum"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "Energetic",
+        "Playful",
+        "Hyped",
+        "Repetitive"
+      ],
+      "musical_form": "Verse-chorus structure driven by a looping synth hook",
+      "reference_recordings": [
+        {
+          "artist": "Soulja Boy Tell 'Em",
+          "title": "Crank That (Soulja Boy)"
+        }
+      ],
+      "rhythm_pattern": "Sparse snap music pulse with hi-hats and heavy bass drum",
+      "sound_description": "Recognizable by its continuous looping steelpan melody over crisp finger snaps, rapid hi-hats, a thick sub-bass drum, and Soulja Boy shouting out dance instructions.",
+      "tempo_bpm": "approx 140 BPM",
+      "vocal_style": "Commanding, multitracked rap chants and vocal barks"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Bounce back on heels",
+        "Ripple hands in a wave-like motion",
+        "Crank wrists outward like revving motorcycle handlebars",
+        "Lunge forward into a Superman pose with extended arm"
+      ],
+      "formation": "Solo, line formation, or informal group scatter",
+      "level_notes": "Accessible to beginners; focuses on rhythmic bouncing and upper-body gestures.",
+      "rhythm": "4/4 meter snap music rhythm pattern"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "1b051e063d2520b786a9fa89a5882593345e2c9cb3440357b0cd4c7c559b76e2",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What archival motion footage captures the exact frame-by-frame timing of the hand ripple transition into the motorcycle wrist crank? Evidence needed: Analysis of original 2007 instructional video upload frames."
+    ]
+  },
+  "id": "atlas:crank-that-soulja-boy",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Crank That (Soulja Boy)",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "f6820641675abb72",
+      "next_evidence": "Analysis of original 2007 instructional video upload frames.",
+      "question": "What archival motion footage captures the exact frame-by-frame timing of the hand ripple transition into the motorcycle wrist crank?",
+      "source": "https://en.wikipedia.org/wiki/Crank_That_(Soulja_Boy)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to program exact skeletal joint velocity tracking in automated dance coaching applications."
+    }
+  ],
+  "research_file": "research_results/crank-that-soulja-boy.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "crank-that-soulja-boy",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Crank_That_(Soulja_Boy)",
+    "https://www.wikidata.org/wiki/Q2329163",
+    "https://es.wikipedia.org/wiki/Crank_That_(Soulja_Boy)",
+    "https://fr.wikipedia.org/wiki/Crank_That_(Soulja_Boy)",
+    "https://it.wikipedia.org/wiki/Crank_That_(Soulja_Boy)"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

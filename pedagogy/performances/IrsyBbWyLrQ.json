@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:48:14Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional Panamanian Punto performance by a couple.",
+    "why": "The video features the specific sequence of movements, traditional attire, and the male kneeling while the female circles, matching the description of Punto.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

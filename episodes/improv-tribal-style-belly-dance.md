@@ -1,6 +1,6 @@
 # Improv Tribal Style Belly Dance — episode pack
 
-*Status: draft · built 2026-11-26 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -333,10 +333,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: the teacher does not use a formal counting scheme, instead u
 Demonstration: views used by most teachers: front, side; tempo progression: slow
-Cues: slide the ribcage forward; lift it up; engage all the core muscles; pelvis goes back to neutral; wrists are on the outside wall; bring them to the inside wall
-Common mistakes the studied teachers name: having the elbow pointing down and having sloppy arms; having the arm too low down; body wave stops and stalls out
+Cues: slide the ribcage forward; lift it up; engage all the core muscles; pelvis goes back to neutral; wrists are on the outside wall; bring them to the inside wall; feet are going to be flat; keep your knees soft; right hip goes down
+Common mistakes the studied teachers name: having the elbow pointing down and having sloppy arms; having the arm too low down; body wave stops and stalls out; locking out the knees which throws off posture
 
 Sources (2): https://en.wikipedia.org/wiki/Improvisational_Team_Synchronization; https://www.wikidata.org/wiki/Q6007801

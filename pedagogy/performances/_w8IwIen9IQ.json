@@ -48,5 +48,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:43:32Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A folk dance performance featuring human pyramids and lifts.",
+    "why": "The video features human pyramids and lifts, which are not part of the three-phase Grida dance structure described.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ }
 }

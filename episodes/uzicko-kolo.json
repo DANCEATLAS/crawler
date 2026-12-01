@@ -2,7 +2,7 @@
  "slug": "uzicko-kolo",
  "name": "Uzicko Kolo",
  "pack_version": "e2",
- "built_at": "2026-11-24T03:20:28Z",
+ "built_at": "2026-12-01T01:16:37Z",
  "researched_at": "2026-11-22T19:58:17Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -802,8 +802,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-2-2-3-3-2-3-4-2-3",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -811,20 +811,39 @@
    "tempo progression: slow → full"
   ],
   "cues": [
-   "three and one two three two two three three two three four two three"
+   "three and one two three two two three three two three four two three",
+   "hajmo zajedno",
+   "desna je slobodna",
+   "leva je slobodna"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "context",
-   "breakdown",
-   "full_demo"
+   "full_demo",
+   "breakdown"
   ],
   "steps_as_taught": [
+   {
+    "name": "Basic step",
+    "counts": "1-2-3 / 2-2-3 / 3-2-3 / 4-2-3",
+    "description": "Right foot steps to the right, left foot crosses behind, right foot steps to the right, left foot lifts in front; Hands on hips, body facing forward, traveling to the right",
+    "t": "0:44"
+   },
    {
     "name": "Uzicko Kolo basic step",
     "counts": "1-2-3-2-2-3-3-2-3-4-2-3",
     "description": "Traveling step starting on the right foot moving sideways"
+   },
+   {
+    "name": "Osnovni korak",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Basic steps moving to the right and left with bouncing motion"
+   },
+   {
+    "name": "Trokorak",
+    "counts": "1-2-3",
+    "description": "Three step variation with emphasis on the first count"
    }
   ]
  },
@@ -843,6 +862,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "ab0fae9754fc0be4e64510fde4581158b28fabf321a054a2a1f37e951a4e1812",
+ "input_fingerprint": "a290ef55195d46de379033be0f41df4b5f07afbb5962137661bc2d9d5aad3090",
  "hero_checked": "pass"
 }

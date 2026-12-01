@@ -54,5 +54,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:53:08Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a solo tutorial for dancing Argentine cumbia",
+    "why": "The video features music with accordion and keyboard, characteristic of Argentine cumbia, and the dancer demonstrates rhythmic movements typical of the social dance style.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

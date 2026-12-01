@@ -1,0 +1,374 @@
+{
+ "slug": "nayadikali",
+ "name": "Nayadikali",
+ "pack_version": "e2",
+ "built_at": "2026-12-01T01:16:36Z",
+ "researched_at": "2026-11-30T22:59:46Z",
+ "qc_score": 9.85,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A respected elder from the Panan community who emphasizes the ritual's role in community well-being",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Nayadikali",
+   "Nayadikkali"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Nayadikali",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Hunter's Blessing",
+     "This is Nayadikali. Ancient to present day."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Nayadikali · India · Ancient to present day"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Nayadikali is an ancient folk art form rooted in the Valluvanad region of Kerala.",
+     "It has been historically propagated by the Panan community, a group traditionally associated with music and ritual performance.",
+     "The dance is intrinsically linked to the agricultural and spiritual calendar of the Palakkad and Thrissur districts, specifically the Pooram festivals dedicated to Goddess (Devi) temples."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The dance is performed ahead of the Pooram festival to bring prosperity and good fortune to the region.",
+     "It is a symbolic hunt that moves from the private sphere of individual homes to the public sphere of the temple.",
+     "The ritual is completed when the performers receive offerings of rice, paddy, and money from the households they visit.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed in a circular formation around a wooden statue called Ittingalikutty, which is placed on the ground in a courtyard.",
+     "Performers move 'to and fro' while beating bamboo sticks together.",
+     "The group size is small, ranging from one to five people.",
+     "Watch for Ittingalikutty Dance, Bamboo Tapping."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Small groups (1-5 people) moving in house courtyards or temple grounds"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is provided by the dancers themselves using two bamboo sticks of unequal length.",
+     "The longer stick is tucked under the left armpit, providing a stable surface for the shorter stick to strike against.",
+     "Listen for the Long bamboo stick, Short bamboo stick.",
+     "The sound is dominated by the dry, sharp 'clack' of bamboo sticks hitting each other. This percussive pulse supports a vocal line that alternates between established folk melodies about hunting and spontaneous, spoken-word or sung improvisations."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Rhythmic tapping of a short stick against a long stick held in the armpit"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performers wear a mundu (waistcloth) and tie another mundu around their heads.",
+     "Their bodies are painted in various colors to represent hunters.",
+     "They carry a cloth bag on their shoulders and a wooden statue (Ittingalikutty) in their hands."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The Panan community as a collective are the traditional custodians and performers of this art form; individual names are not specified in the sources.",
+     "The tradition is specific to the Valluvanad region, particularly the Palakkad and Thrissur districts of Kerala.",
+     "Nayadikali is a folk tradition of the Panan community, categorized as a hunting-themed ritual dance (Nayadi means hunter, Kali means play/dance)."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Nayadikali is shares music of Pooram: Nayadikali is performed as a precursor to and during the Pooram festival."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Nayadikali is a ritual performance intended for the prosperity of the region and is performed as a precursor to temple festivals; the Ittingalikutty statue is a central ritual object."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Follow the Panan community through the villages of Kerala as they perform an ancient hunting ritual to bring prosperity to their neighbors.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Rhythmic tapping of a short stick against a long stick held in the armpit",
+  "instruments": [
+   "Long bamboo stick",
+   "Short bamboo stick"
+  ],
+  "vocal_style": "Folk singing, including hunting songs and improvised lyrics",
+  "musical_form": "Call and response or solo singing accompanied by self-percussion",
+  "mood": [
+   "rhythmic",
+   "ritualistic",
+   "traditional",
+   "prosperous"
+  ],
+  "sound_description": "The sound is dominated by the dry, sharp 'clack' of bamboo sticks hitting each other. This percussive pulse supports a vocal line that alternates between established folk melodies about hunting and spontaneous, spoken-word or sung improvisations.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Nayadikali (India). Rhythm pattern: Rhythmic tapping of a short stick against a long stick held in the armpit. Instruments: Long bamboo stick, Short bamboo stick. Vocal style: Folk singing, including hunting songs and improvised lyrics. Form: Call and response or solo singing accompanied by self-percussion. Mood: rhythmic, ritualistic, traditional, prosperous. It should sound like this: The sound is dominated by the dry, sharp 'clack' of bamboo sticks hitting each other. This percussive pulse supports a vocal line that alternates between established folk melodies about hunting and spontaneous, spoken-word or sung improvisations. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Performers wear a mundu (waistcloth) and tie another mundu around their heads. Their bodies are painted in various colors to represent hunters. They carry a cloth bag on their shoulders and a wooden statue (Ittingalikutty) in their hands. The setting is typically the outdoor courtyard of a home or the grounds of a Devi temple.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ANayadikkali_%E0%B4%A8%E0%B4%BE%E0%B4%AF%E0%B4%BE%E0%B4%9F%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%B3%E0%B4%BF.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Nayadikkali_%E0%B4%A8%E0%B4%BE%E0%B4%AF%E0%B4%BE%E0%B4%9F%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%B3%E0%B4%BF.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Nayadikkali_%E0%B4%A8%E0%B4%BE%E0%B4%AF%E0%B4%BE%E0%B4%9F%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%B3%E0%B4%BF.JPG/1280px-Nayadikkali_%E0%B4%A8%E0%B4%BE%E0%B4%AF%E0%B4%BE%E0%B4%9F%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%B3%E0%B4%BF.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Manojk / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ANayadikkali_%E0%B4%A8%E0%B4%BE%E0%B4%AF%E0%B4%BE%E0%B4%9F%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%B3%E0%B4%BF.JPG",
+    "description": "Nayadikkali. a folk art from Kerala (valluvandadu Zone). Snap taken From Uthralikkavu Poora"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Painted skin against white mundus",
+   "The weathered wooden Ittingalikutty statue",
+   "Bamboo sticks striking in the sunlight of a courtyard",
+   "The vibrant atmosphere of the Devi temple festival"
+  ],
+  "costume_notes": "Performers wear a mundu (waistcloth) and tie another mundu around their heads. Their bodies are painted in various colors to represent hunters. They carry a cloth bag on their shoulders and a wooden statue (Ittingalikutty) in their hands. The setting is typically the outdoor courtyard of a home or the grounds of a Devi temple.",
+  "setting_notes": "The dance is performed ahead of the Pooram festival to bring prosperity and good fortune to the region. It is a symbolic hunt that moves from the private sphere of individual homes to the public sphere of the temple. The ritual is completed when the performers receive offerings of rice, paddy, and money from the households they visit.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "145 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 145,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "5-6-7-8",
+   "1 2 3 4",
+   "1-2-3",
+   "step together step",
+   "up knee",
+   "hop back",
+   "1 2 3 4 5 6",
+   "opa",
+   "putar",
+   "mundur",
+   "step to the right"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "warmup",
+   "breakdown",
+   "full_demo",
+   "layering",
+   "slow_practice",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Nayadikali",
+  "https://www.wikidata.org/wiki/Q13112863"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "d80172d5ef5ff9f84c6eece13e52822c7ec9c131faf04bb5132b9b6175e84547",
+ "hero_checked": null
+}

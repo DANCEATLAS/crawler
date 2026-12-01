@@ -1,6 +1,6 @@
 # Bankhead Bounce — episode pack
 
-*Status: draft · built 2026-11-17 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; lineage; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -107,7 +107,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Bend arms toward the chest.
 NARRATION: Step 2: Move shoulders rhythmically up and down.
 NARRATION: Drill: Isolate shoulder movement
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -175,7 +175,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Bend arms toward the chest.
 NARRATION: Step 2: Move shoulders rhythmically up and down.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -242,7 +242,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Bend arms toward the chest.
 NARRATION: Step 2: Move shoulders rhythmically up and down.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -308,9 +308,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-7-8 and 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, back; tempo progression: slow → half → full
-Cues: let's get started; let's pick up the speed a little bit; let's face the back; make it your own
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 3
+Cues: let's get started; let's pick up the speed a little bit; let's face the back; make it your own; let's go; 1 2 3 and back; 5 6 7 8
 
 Sources (2): https://en.wikipedia.org/wiki/Bankhead_Bounce; https://www.wikidata.org/wiki/Q4856287

@@ -74,6 +74,7 @@
    }
   ],
   "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -147,18 +148,15 @@
   },
   "confidence": 1.0,
   "movie_ready": false,
+  "tradition_status": "living",
   "researched_at": "2026-10-29T16:38:29Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "status",
-    "label": "known to be living, revived or historical"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
@@ -390,6 +388,6 @@
   "polished": false,
   "file": "episodes/khorezm-lazgi.json"
  },
- "fingerprint": "d68419585a99b23c",
- "updated": "2026-11-26"
+ "fingerprint": "e4357e0496e566cb",
+ "updated": "2026-12-01"
 }

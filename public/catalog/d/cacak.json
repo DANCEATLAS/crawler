@@ -364,9 +364,139 @@
    "arms": "performance",
    "signature_moves": "performance",
    "sound": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "rVXATjAWshE",
+   "url": "https://www.youtube.com/watch?v=rVXATjAWshE",
+   "title": "Cacak kolo koraci za pocetnike - NAUCI KOLO",
+   "channel": "Nauči Kolo",
+   "analysed_on": "2026-12-01",
+   "level": "beginner",
+   "language": "Serbian",
+   "counting_scheme": "1-2, 2-2, 3-2, 4-2, 5-2, 6-2, 7-2, 8-2, 9-2, 10-2",
+   "parts": [
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "full_demo",
+     "note": "The teacher demonstrates the basic step of the Cacak kolo."
+    },
+    {
+     "t": "0:21",
+     "seconds": 21,
+     "segment": "intro",
+     "note": "The teacher introduces the Cacak kolo and explains that it is one of the most popular dances in Serbia."
+    },
+    {
+     "t": "0:45",
+     "seconds": 45,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the 10-measure step, explaining the two basic steps to the right and three hops."
+    },
+    {
+     "t": "1:06",
+     "seconds": 66,
+     "segment": "follow_along",
+     "note": "The teacher leads the viewer through the steps, counting aloud."
+    },
+    {
+     "t": "2:35",
+     "seconds": 155,
+     "segment": "full_demo",
+     "note": "The teacher demonstrates the entire 10-measure sequence."
+    },
+    {
+     "t": "3:40",
+     "seconds": 220,
+     "segment": "music_practice",
+     "note": "The teacher performs the dance to music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic step",
+     "counts": "10 measures",
+     "description": "Two basic steps to the right followed by three hops, then a step to the left."
+    }
+   ],
+   "cues": [
+    "1-2, 2-2, 3-2, 4-2, 5-2, 6-2, 7-2, 8-2, 9-2, 10-2"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions for the basic steps of the dance. He demonstrates the movements from the back to allow the viewer to follow along easily.",
+   "distinctive_method": "The teacher uses a consistent counting scheme throughout the lesson, which helps the viewer keep track of the steps.",
+   "what_works": [
+    "The teacher demonstrates the steps from the back, making it easy to follow along.",
+    "The counting is clear and consistent."
+   ],
+   "what_hinders": [
+    "The video lacks a slow-motion breakdown of the steps."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic step of the Cacak kolo from the back.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 21,
+     "end_s": 30,
+     "topic": "teaching",
+     "observation": "The teacher introduces the dance and explains its popularity.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 45,
+     "end_s": 55,
+     "topic": "teaching",
+     "observation": "The teacher breaks down the 10-measure step.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 106,
+     "end_s": 115,
+     "topic": "teaching",
+     "observation": "The teacher leads the viewer through the steps, counting aloud.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 235,
+     "end_s": 245,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the entire 10-measure sequence.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 340,
+     "end_s": 350,
+     "topic": "movement",
+     "observation": "The teacher performs the dance to music.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "s0AlDY5NqFI",
@@ -429,6 +559,6 @@
   "polished": false,
   "file": "episodes/cacak.json"
  },
- "fingerprint": "2279a136e2c2f83a",
- "updated": "2026-11-29"
+ "fingerprint": "861b4aff97bb4d5a",
+ "updated": "2026-12-01"
 }

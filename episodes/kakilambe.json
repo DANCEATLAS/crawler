@@ -2,7 +2,7 @@
  "slug": "kakilambe",
  "name": "Kakilambe",
  "pack_version": "e2",
- "built_at": "2026-11-29T20:12:41Z",
+ "built_at": "2026-12-01T01:16:36Z",
  "researched_at": "2026-11-29T19:21:44Z",
  "qc_score": 9.7,
  "status": "withheld-chapters",
@@ -66,7 +66,7 @@
      "This is Kakilambe. Traditional (centuries old)."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (V4hsKhrFvl4)",
      "Title card: Kakilambe · Guinea · Traditional (centuries old)"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for The Growth."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (V4hsKhrFvl4)",
      "Captions name each signature move as it appears",
      "Formation: Centred around the growing mask; elders are connected to the mask via ropes."
     ],
@@ -269,7 +269,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "V4hsKhrFvl4",
+   "checked_by_vision_model": true,
+   "title": "\"Kakilambe\". Performed by Watoto Uhuru. 2012"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -305,8 +309,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "20 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 20,
+  "source": "26 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 26,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -319,31 +323,31 @@
    "stretch one and two",
    "lift three and four",
    "shift your weight",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2",
    "move your hips side to side",
    "scrape it along the floor",
    "remember to breathe",
    "1-2-3",
    "1 and 2",
-   "criss-cross now",
-   "forward and back",
-   "plant the left foot"
+   "flag",
+   "scissors"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "context",
+   "count_in",
    "follow_along",
    "breakdown",
    "full_demo",
-   "slow_practice",
-   "music_practice"
+   "music_practice",
+   "recap"
   ],
   "steps_as_taught": []
  },
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "two or more connections"
@@ -355,6 +359,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "97f54c0838bf8a6a9d27015969990bce09fbd601f941686537eb0384073a307f",
- "hero_checked": null
+ "input_fingerprint": "a9ac220b57c7c142916c0912602c09dc6de5af6743cb599cad6d59cbd477646c",
+ "hero_checked": "pass"
 }

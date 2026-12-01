@@ -1,6 +1,6 @@
 # One-Step — episode pack
 
-*Status: draft · built 2026-11-29 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -117,7 +117,7 @@ NARRATION: Step 1: Square step: From posterior third position, step right foot t
 NARRATION: Step 2: Glide left foot to second position.
 NARRATION: Footwork from the sources: Walking steps, pivoting on one foot, gliding into first, second, third, and fourth positions
 NARRATION: Drill: Practice posture and frame in closed position
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -187,7 +187,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step right foot to anterior third position.
 NARRATION: Drill: Pivot turn drill with light knee contact
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -259,7 +259,7 @@ NEEDS: tempo
 NARRATION: Step 1: Step left foot back to posterior fourth position.
 NARRATION: Step 2: Step right foot to anterior third position.
 NARRATION: Drill: Two-beat sink and rise weight transfer drill
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -331,7 +331,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 22 tutorial(s) of the ballroom-partner family studied · videos studied: 22
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: walk walk; aprovechar la inercia; todo tiene que ir fluido; no se debera cortar el movimiento; step point; side by side; quick quick slow; push with the palm; use your right arm; slightly activate the arm; side with the left; bring it in
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
+Cues: walk walk; triple step; step point; side by side; quick quick slow; push with the palm; use your right arm; slightly activate the arm; side with the left; bring it in; switch weight; change weight onto the left
 
 Sources (7): https://en.wikipedia.org/wiki/One-Step; https://www.wikidata.org/wiki/Q1968059; https://es.wikipedia.org/wiki/One-step; https://fr.wikipedia.org/wiki/One-step; https://archive.org/details/danceman051; https://archive.org/details/EasterCelebrations; https://archive.org/details/socialdancingto00andegoog

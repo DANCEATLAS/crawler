@@ -1,0 +1,856 @@
+{
+ "slug": "bachata-dance",
+ "name": "Bachata (dance)",
+ "pack_version": "e2",
+ "built_at": "2026-12-01T01:16:35Z",
+ "researched_at": "2026-11-30T22:43:31Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "Warm, encouraging, and rhythmically precise dancer who balances deep respect for authentic Dominican roots with clear technical breakdowns.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Bachata (dance)",
+   "Bachata (dance)"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Bachata (dance)",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Rhythm of the Heart: The Global Journey of Dominican Bachata",
+     "This is Bachata (dance). 1960s to present."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Bachata (dance) · Dominican Republic · 1960s to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Bachata originated in the Dominican Republic during the early 1960s as a romantic social partner dance derived from the Caribbean bolero and influenced by Afro-Antillean traditions such as son, cha-cha-cha, and merengue.",
+     "Initially danced exclusively in a close embrace within a compact square box pattern, it evolved as musicians accelerated the music's tempo and added dynamic instrumentation."
+    ],
+    "on_screen": [
+     "Map: Dominican Republic · Caribbean",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "In the Dominican Republic, bachata plays an important role in cultural life as a popular social dance at family celebrations and community events.",
+     "Internationally, it functions as a widely taught social dance, a competitive sport governed by organizations like the International Dance Organization (IDO), and a medium for social interaction and artistic expression.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: VALERIA Bachata Dance Performance At TSR TYSONS (https://archive.org/details/youtube-LWXklkGlcys)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Bachata is performed as a couple dance in open, semi-closed, or closed positions.",
+     "The foundational pattern spans an eight-count sequence.",
+     "Counts 1 through 3 consist of three steps moving to the lead's left (starting on the left foot), followed by a toe tap or foot lift on count 4 accompanied by an exaggerated hip check or pop.",
+     "Watch for Hip Check / Pop, Box Step (Paso de Caja), Body Wave."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Partner couple dance; stays within a small spatial footprint, moving in tight circles, lateral side-to-side lines, or compact box shapes on the social floor."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Bachata dance is intrinsically linked to bachata music, a genre written in 4/4 meter ranging in tempo from 100 to 160 bpm.",
+     "Instrumentally, it is traditionally played with two acoustic or electric guitars (requinto and segunda), bongos, bass, and a metal güira scraper.",
+     "Listen for the Acoustic guitar, Electric guitar, Bongos, Bass guitar.",
+     "The pulse is 4/4 at about 130 beats a minute.",
+     "Recognizable by high-pitched, arpeggiated lead guitar melodies (requinto), paired with steady metal güira scraping and rhythmic bongo striking over a smooth 4/4 syncopated bassline."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Bachata Rosa — Juan Luis Guerra; Obsesión — Aventura; Pena — Luis Segura",
+     "Waveform or rhythm-pattern graphic: Bassline featuring dotted quarter - eighth - quarter - quarter, accentuated by bongo and metal güira rhythms"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Bachata is traditionally danced in informal social settings, including family gatherings, community celebrations, dance halls, and social clubs.",
+     "Dancers wear standard casual or social evening attire.",
+     "In formal international competitions—such as the IDO World Bachata Championships—performers wear specialized ballroom or Latin performance costumes designed for stage visibility and athletic movement."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key musical figures who shaped the dance's reach include Juan Luis Guerra, Anthony Santos, Frank Reyes, Luis Segura, Prince Royce, Romeo Santos, and the group Aventura.",
+     "In dance development, Korke Escalona and Judith Cordero created the Bachata Sensual style in Spain, Carlos Espinosa introduced Bachata Fusion, and Felipe Ramírez alongside Tiago Adegas developed the RoleRotation concept.",
+     "Regional and stylistic variations include authentic Dominican Bachata (featuring close connection, subtle hips, syncopated footwork, and box steps), Western Bachata Moderna (utilizing lateral side-to-side steps, hip pops, and ballroom dips), Bachata Sensual (incorporating Zouk-inspired body waves and torso isolations), Bachata Fusion (blending salsa turns and ballroom dynamics), Bachatango (combining Western basic steps with tango kicks), and Urban Bachata (danced to music blended with R&B, hip-hop, and reggaeton).",
+     "Bachata descended from the Cuban and Caribbean bolero, absorbing influences from merengue, son, and cha-cha-cha."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Bachata (dance) is parent of Bolero: Bachata evolved as a rhythmic adaptation of the Cuban and Caribbean bolero in the Dominican Republic.",
+     "Bachata (dance) is influence of Merengue: Influenced the knee flexing technique and hip mechanics integral to bachata footwork.",
+     "Bachata (dance) is influence of Brazilian Zouk: Provided body waves, circular head movements, and torso isolations adapted into Bachata Sensual.",
+     "Bachata (dance) is influence of Salsa: Contributed turn patterns and hand combinations adapted into Western Bachata Fusion styles."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Step left foot to the left side (count 1)",
+     "Step right foot next to left foot (count 2)",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a rustic Dominican guitar dance evolved into a captivating worldwide social sensation.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master basic side-to-side 8-count pattern and toe tap timing",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master basic side-to-side 8-count pattern and toe tap timing.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: Warm, encouraging, and rhythmically precise dancer who balances deep respect for authentic Dominican roots with clear technical breakdowns."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright yet flexible posture with knees soft and relaxed, allowing natural hip movement and torso fluidness; ranges from upright distance in open position to close embrace contact.",
+      "Lead holds follower's hands in open frame, or places right hand on follower's back/shoulder blade in closed frame, adapting hand height for turns, body waves, or styling.",
+      "Merengue-style continuous hip movement driven by alternating knee flexes. Exaggerated hip check or pop on counts 4 and 8; upper torso may execute body waves or isolations in sensual styles."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Bassline featuring dotted quarter - eighth - quarter - quarter, accentuated by bongo and metal güira rhythms.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 91 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step left foot to the left side (count 1)",
+      "Step 2: Step right foot next to left foot (count 2)",
+      "Footwork from the sources: Side-to-side chassé steps or compact box steps, stepping on counts 1, 2, 3 with a toe tap or lift on 4; repeated in opposite direction on 5, 6, 7 with a tap on 8. May include syncopated double-steps.",
+      "Drill: Practice solo lateral steps on counts 1-2-3 and 5-6-7 in front of a mirror."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step left foot to the left side (count 3)",
+      "Step 4: Tap right toe next to left foot with a hip check (count 4)",
+      "Drill: Add foot tap and hip lift specifically on counts 4 and 8."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Partner up in open position to maintain steady frame and lateral spatial rhythm."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rigid knees or stiff hips, over-straining the lower back during dips, and forcing non-consensual close body contact or unsafe partner leads."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the basic 8-count timing seated upright in a stable chair, tapping feet side to side (1-2-3-tap) and lifting the hip gently off the seat cushion on counts 4 and 8. · For children: The 'Hip-Pop Freeze' game: Children dance the side-to-side 8-count pattern in pairs or lines, emphasizing a dramatic hip pop or foot freeze together on count 4 and count 8."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the basic 8-count timing seated upright in a stable chair, tapping feet side to side (1-2-3-tap) and lifting the hip gently off the seat cushion on counts 4 and 8.",
+      "For children: The 'Hip-Pop Freeze' game: Children dance the side-to-side 8-count pattern in pairs or lines, emphasizing a dramatic hip pop or foot freeze together on count 4 and count 8."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 130 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master basic side-to-side 8-count pattern and toe tap timing.",
+      "In the Dominican Republic, bachata plays an important role in cultural life as a popular social dance at family celebrations and community events.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Incorporate soft knee bounce and simple partner turn patterns",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Incorporate soft knee bounce and simple partner turn patterns.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: Warm, encouraging, and rhythmically precise dancer who balances deep respect for authentic Dominican roots with clear technical breakdowns."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright yet flexible posture with knees soft and relaxed, allowing natural hip movement and torso fluidness; ranges from upright distance in open position to close embrace contact.",
+      "Lead holds follower's hands in open frame, or places right hand on follower's back/shoulder blade in closed frame, adapting hand height for turns, body waves, or styling.",
+      "Merengue-style continuous hip movement driven by alternating knee flexes. Exaggerated hip check or pop on counts 4 and 8; upper torso may execute body waves or isolations in sensual styles."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Bassline featuring dotted quarter - eighth - quarter - quarter, accentuated by bongo and metal güira rhythms.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 91 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step right foot to the right side (count 5)",
+      "Step 2: Step left foot next to right foot (count 6)",
+      "Drill: Execute basic steps while maintaining continuous Merengue-style knee flex."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step right foot to the right side (count 7)",
+      "Step 4: Tap left toe next to right foot with a hip check (count 8)",
+      "Hip Check / Pop: A single-sided hip lift or pop executed on counts 4 and 8 alongside a toe tap.",
+      "Box Step (Paso de Caja): Authentic Dominican basic step moving side, side, forward, tap, then side, side, back, tap.",
+      "Drill: Lead and follow single right and left underarm partner turns on counts 1-3."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Transition smoothly between open position and close embrace frame."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rigid knees or stiff hips, over-straining the lower back during dips, and forcing non-consensual close body contact or unsafe partner leads."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the basic 8-count timing seated upright in a stable chair, tapping feet side to side (1-2-3-tap) and lifting the hip gently off the seat cushion on counts 4 and 8. · For children: The 'Hip-Pop Freeze' game: Children dance the side-to-side 8-count pattern in pairs or lines, emphasizing a dramatic hip pop or foot freeze together on count 4 and count 8."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the basic 8-count timing seated upright in a stable chair, tapping feet side to side (1-2-3-tap) and lifting the hip gently off the seat cushion on counts 4 and 8.",
+      "For children: The 'Hip-Pop Freeze' game: Children dance the side-to-side 8-count pattern in pairs or lines, emphasizing a dramatic hip pop or foot freeze together on count 4 and count 8."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Partner couple dance; stays within a small spatial footprint, moving in tight circles, lateral side-to-side lines, or compact box shapes on the social floor."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 130 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Incorporate soft knee bounce and simple partner turn patterns.",
+      "Key musical figures who shaped the dance's reach include Juan Luis Guerra, Anthony Santos, Frank Reyes, Luis Segura, Prince Royce, Romeo Santos, and the group Aventura.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute footwork syncopations, body waves, and dynamic musicality",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute footwork syncopations, body waves, and dynamic musicality.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: Warm, encouraging, and rhythmically precise dancer who balances deep respect for authentic Dominican roots with clear technical breakdowns."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright yet flexible posture with knees soft and relaxed, allowing natural hip movement and torso fluidness; ranges from upright distance in open position to close embrace contact.",
+      "Lead holds follower's hands in open frame, or places right hand on follower's back/shoulder blade in closed frame, adapting hand height for turns, body waves, or styling.",
+      "Merengue-style continuous hip movement driven by alternating knee flexes. Exaggerated hip check or pop on counts 4 and 8; upper torso may execute body waves or isolations in sensual styles."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Bassline featuring dotted quarter - eighth - quarter - quarter, accentuated by bongo and metal güira rhythms.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 91 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step right foot to the right side (count 7)",
+      "Step 2: Tap left toe next to right foot with a hip check (count 8)",
+      "Drill: Practice double-step syncopated footwork on guitar arpeggio accents."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Body Wave: A fluid upper-torso oscillation moving through chest and hips, popular in Bachata Sensual.",
+      "Drill: Isolate upper torso to lead or follow continuous Sensual body waves."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Incorporate safe dips and level drops synchronized with song structural cues."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rigid knees or stiff hips, over-straining the lower back during dips, and forcing non-consensual close body contact or unsafe partner leads."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the basic 8-count timing seated upright in a stable chair, tapping feet side to side (1-2-3-tap) and lifting the hip gently off the seat cushion on counts 4 and 8. · For children: The 'Hip-Pop Freeze' game: Children dance the side-to-side 8-count pattern in pairs or lines, emphasizing a dramatic hip pop or foot freeze together on count 4 and count 8."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the basic 8-count timing seated upright in a stable chair, tapping feet side to side (1-2-3-tap) and lifting the hip gently off the seat cushion on counts 4 and 8.",
+      "For children: The 'Hip-Pop Freeze' game: Children dance the side-to-side 8-count pattern in pairs or lines, emphasizing a dramatic hip pop or foot freeze together on count 4 and count 8."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Partner couple dance; stays within a small spatial footprint, moving in tight circles, lateral side-to-side lines, or compact box shapes on the social floor."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 130 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute footwork syncopations, body waves, and dynamic musicality.",
+      "Bachata descended from the Cuban and Caribbean bolero, absorbing influences from merengue, son, and cha-cha-cha.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 130,
+  "meter": "4/4",
+  "rhythm_pattern": "Bassline featuring dotted quarter - eighth - quarter - quarter, accentuated by bongo and metal güira rhythms",
+  "instruments": [
+   "Acoustic guitar",
+   "Electric guitar",
+   "Bongos",
+   "Bass guitar",
+   "Güira"
+  ],
+  "vocal_style": "Expressive, melodic tenor or romantic lead vocals, traditionally male-led, centered on romance, heartbreak, and emotional passion",
+  "musical_form": "Strophic verse-chorus structure with prominent arpeggiated guitar introductions and instrumental bridges",
+  "mood": [
+   "Romantic",
+   "Melancholic",
+   "Rhythmic",
+   "Sensual",
+   "Lively"
+  ],
+  "sound_description": "Recognizable by high-pitched, arpeggiated lead guitar melodies (requinto), paired with steady metal güira scraping and rhythmic bongo striking over a smooth 4/4 syncopated bassline.",
+  "listen_before_composing": [
+   "Bachata Rosa — Juan Luis Guerra",
+   "Obsesión — Aventura",
+   "Pena — Luis Segura",
+   "Propuesta Indecente — Romeo Santos",
+   "Bachata rosa — Juan Luis Guerra 4.40 (1990)",
+   "Obsesión — Aventura (2002)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Bachata (dance) (Dominican Republic). Meter 4/4. Tempo about 130 bpm. Rhythm pattern: Bassline featuring dotted quarter - eighth - quarter - quarter, accentuated by bongo and metal güira rhythms. Instruments: Acoustic guitar, Electric guitar, Bongos, Bass guitar, Güira. Vocal style: Expressive, melodic tenor or romantic lead vocals, traditionally male-led, centered on romance, heartbreak, and emotional passion. Form: Strophic verse-chorus structure with prominent arpeggiated guitar introductions and instrumental bridges. Mood: Romantic, Melancholic, Rhythmic, Sensual, Lively. It should sound like this: Recognizable by high-pitched, arpeggiated lead guitar melodies (requinto), paired with steady metal güira scraping and rhythmic bongo striking over a smooth 4/4 syncopated bassline. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 91
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 130
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Bachata is traditionally danced in informal social settings, including family gatherings, community celebrations, dance halls, and social clubs. Dancers wear standard casual or social evening attire. In formal international competitions—such as the IDO World Bachata Championships—performers wear specialized ballroom or Latin performance costumes designed for stage visibility and athletic movement.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ATzoul_%26_Nohemi_at_California_Dance_Festival_2025_%28cropped%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABachata_dip.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Tzoul_%26_Nohemi_at_California_Dance_Festival_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Tzoul_%26_Nohemi_at_California_Dance_Festival_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Rosiestep / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATzoul_%26_Nohemi_at_California_Dance_Festival_2025_%28cropped%29.jpg",
+    "description": "Tzoul &amp; Nohemi, dancers &amp; instructors, at California Dance Festival 2025 in Sacramento, California at a class called Bachata Flow."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bachata_dip.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bachata_dip.jpg/1280px-Bachata_dip.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Salsauom / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABachata_dip.jpg",
+    "description": "example of a bachata dip"
+   }
+  ],
+  "footage": [
+   {
+    "title": "VALERIA Bachata Dance Performance At TSR TYSONS",
+    "url": "https://archive.org/details/youtube-LWXklkGlcys",
+    "year": 2022,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Jana\"Instrumental Waray Waray Chacha\"Bachata dance festival #DonMackieAlyasWaray",
+    "url": "https://archive.org/details/83354985-2575617039365107-1385332952476418048-n",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "claim11",
+    "url": "https://archive.org/details/claim11_202206",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Close-up shots of guitar strings being arpeggiated alongside rhythmic bongo play",
+   "Detailed footwork angles contrasting authentic box steps with lateral side-steps",
+   "Dynamic lighting capturing hip movement accents on beat 4",
+   "Wide social floor pans highlighting partner connection and effortless turns"
+  ],
+  "costume_notes": "Bachata is traditionally danced in informal social settings, including family gatherings, community celebrations, dance halls, and social clubs. Dancers wear standard casual or social evening attire. In formal international competitions—such as the IDO World Bachata Championships—performers wear specialized ballroom or Latin performance costumes designed for stage visibility and athletic movement.",
+  "setting_notes": "In the Dominican Republic, bachata plays an important role in cultural life as a popular social dance at family celebrations and community events. Internationally, it functions as a widely taught social dance, a competitive sport governed by organizations like the International Dance Organization (IDO), and a medium for social interaction and artistic expression.",
+  "map": {
+   "country": "Dominican Republic",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "10 tutorial(s) of the latin-caribbean family studied",
+  "videos_studied": 10,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "one two three five six seven",
+   "forward on one back on five",
+   "march on the spot",
+   "walk forward",
+   "do it again",
+   "to the side",
+   "turn",
+   "mujeres",
+   "exhibela",
+   "abajo",
+   "desplazate",
+   "culebra"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "breakdown",
+   "follow_along",
+   "full_demo",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a hero video",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bachata_(dance)",
+  "https://www.wikidata.org/wiki/Q12414569",
+  "https://es.wikipedia.org/wiki/Bachata_(baile)",
+  "https://fr.wikipedia.org/wiki/Bachata_(danse)",
+  "https://de.wikipedia.org/wiki/Bachata"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "2c711e40ae32b0333c82552eae5882e9e4361c031720adcbb9589aab9bfbdf69",
+ "hero_checked": null
+}

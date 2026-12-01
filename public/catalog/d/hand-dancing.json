@@ -93,6 +93,11 @@
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-11-30T23:55:25Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "lindy-hop",
    "swing"
@@ -305,60 +310,103 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 13,
   "of": 15,
   "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "75tnqcpSHy0",
+   "url": "https://www.youtube.com/watch?v=75tnqcpSHy0",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "Indoor event space, likely a birthday party, with tables and a DJ setup.",
+    "dancers": "Multiple couples, mixed gender, adults.",
+    "formation_and_space": "Couples dancing in a central open area, with others watching from the sides.",
+    "posture": "Upright, relaxed, with some slight forward lean during turns and dips.",
+    "footwork": "Smooth, gliding steps, shifting weight between feet, often in a rhythmic, shuffling pattern.",
+    "arms_and_hands": "Constant hand-to-hand contact between partners, with arms extended or held in various positions to facilitate turns and spins.",
+    "hips_and_torso": "Natural, fluid movement, with some subtle hip swaying and torso rotation.",
+    "partnering": "Continuous hand contact, lead and follow, with partners moving in sync.",
+    "levels_jumps_turns": "Turns, spins, and occasional dips.",
+    "costume_and_props": "Formal and semi-formal attire, including suits, dresses, and hats. One dancer uses an umbrella as a prop.",
+    "cannot_infer": "The video quality and camera angles make it difficult to see the precise footwork mechanics or weight transfer in detail.",
+    "music_heard": {
+     "instruments": [
+      "Electronic beat",
+      "Synthesizer",
+      "Vocals"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "A man in a pink suit enters the room with a smooth, gliding walk, setting the tone for the dance."
+     },
+     {
+      "start_s": 20,
+      "end_s": 30,
+      "what": "A woman enters the dance floor with an umbrella, incorporating it into her movements."
+     },
+     {
+      "start_s": 45,
+      "end_s": 55,
+      "what": "A couple performs a smooth, coordinated turn while maintaining constant hand contact."
+     },
+     {
+      "start_s": 105,
+      "end_s": 115,
+      "what": "A couple executes a series of gliding steps and turns, showcasing the fluid nature of the dance."
+     },
+     {
+      "start_s": 135,
+      "end_s": 145,
+      "what": "A couple performs a spin, with the lead guiding the follow through the movement."
+     },
+     {
+      "start_s": 220,
+      "end_s": 230,
+      "what": "A couple engages in a rhythmic, close-contact dance sequence with smooth footwork."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/hand-dancing.json"
  },
- "fingerprint": "372d50aa9a5d6aa6",
- "updated": "2026-11-30"
+ "fingerprint": "cd5c7620c5b2ea20",
+ "updated": "2026-12-01"
 }

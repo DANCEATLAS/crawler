@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:43:45Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional Philippine folk dance performance of Itik-Itik.",
+    "why": "The performance features characteristic duck-mimicking arm gestures, rhythmic footwork, and traditional Philippine folk dance staging consistent with the Itik-Itik dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

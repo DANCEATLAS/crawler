@@ -1,8 +1,8 @@
 # Sega — episode pack
 
-*Status: draft · built 2026-11-30 · judge 9.5 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.5 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A local Mauritian practitioner who emphasizes the cultural history and community connection.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Pulse of the Indian Ocean
 NARRATION: This is Sega. 18th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (NjvS4e7u6WY)
 ON SCREEN: Title card: Sega · Mauritius · 18th century
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance is performed with the feet remaining in constant contact wi
 NARRATION: Dancers move their hips and waist in fluid, circular motions.
 NARRATION: Partners interact in a playful game where the woman leads the movement and the man attempts to follow or anticipate her direction.
 NARRATION: Watch for Hip Rotation.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (NjvS4e7u6WY)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Couples or groups moving in circular paths.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -331,7 +331,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Women traditionally wear large, colorful circular skirts and tops that bare the midriff to accentuate hip movements. Men wear colorful shirts, shorts, and straw hats. Performances occur in private family settings, public community events, and formal festivals.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'NjvS4e7u6WY', 'checked_by_vision_model': True, 'title': 'Mauritian Sega Dance.'}
 Images: 2 licensed — Andy Carvin / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); Rachael Zylstra from East Lansing, USA / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: MISSING
 Motifs: Circular skirts in motion, Close-ups of the ravanne being heated over a fire, Sunlight on the Indian Ocean

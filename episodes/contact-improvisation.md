@@ -1,6 +1,6 @@
 # Contact Improvisation — episode pack
 
-*Status: draft · built 2026-11-24 · judge 10.0 · 12/12 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 10.0 · 12/12 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage
 
@@ -29,6 +29,7 @@ MUSIC: underscore
 NARRATION: Emerging in the counter-cultural aftermath of the late 1960s, CI was conceived as an egalitarian, anti-spectacular practice echoing Yvonne Rainer's 'No Manifesto'.
 NARRATION: Rejecting choreographic hierarchy, theatrical illusion, and gendered partnering roles, CI frames dance as real-time physical research and mutual listening.
 NARRATION: It is practised globally in weekly community jams, multi-day residential festivals (such as the Breitenbush Jam and Earthdance gatherings), educational conservatories, and performance art venues.
+NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 

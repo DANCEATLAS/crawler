@@ -1,0 +1,141 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Mastering the fundamental ak'ot stepping pose with one heel raised while maintaining balance.",
+          "source": "https://en.wikipedia.org/wiki/Maya_dance"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Processional single-file lines and large-scale public plaza group performance.",
+          "source": "https://en.wikipedia.org/wiki/Maya_dance"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms held extended toward the direction faced, positioned near the face, or held with one hand by the head and the other resting on the hip.",
+      "difficulty": "intermediate",
+      "footwork": "One foot remains flat on the ground while the opposite leg is bent with the heel raised, touching the ground only with the ball of the foot.",
+      "formation_and_space": "Single file processions, paired lines, or large stadium courtyard formations.",
+      "hips_and_torso": "Torso remains stable and poised, supporting dynamic upper body gestures.",
+      "levels_and_jumps": "Grounded work close to the earth; jumps not described in sources.",
+      "partnering": "Pairs moving in single file or complementary male-female ritual roles.",
+      "posture": "Upright spine with body turned in profile or gazing outward; weight firmly supported on one leg.",
+      "signature_moves": [
+        {
+          "description": "Standing pose in profile with one heel raised off the ground while the ball of the foot maintains contact.",
+          "name": "Stepping Pose (ak'ot)"
+        },
+        {
+          "description": "Holding a serpent prop across the body, symbolizing calm concentration and celestial connection.",
+          "name": "Serpent Hold"
+        }
+      ],
+      "tempo_feel": "Steady, unhurried, and grounded pulse.",
+      "what_to_avoid": "Avoid lifting both heels simultaneously or breaking rhythm during group procession movements."
+    },
+    "music_profile": {
+      "instruments": [
+        "Rain stick",
+        "Drums",
+        "Rattles"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "Sacred",
+        "Hypnotic",
+        "Ceremonial",
+        "Trance-like"
+      ],
+      "musical_form": "Continuous repetitive strophic structure for long-duration rituals",
+      "reference_recordings": [],
+      "rhythm_pattern": "Repetitive steady pulse punctuated by shaking rain stick textures",
+      "sound_description": "Hypnotic, steady drum beats underpinned by the continuous rustling cascade of rain sticks and rhythmic percussion, creating an atmosphere tailored for long ceremonial dances and visionary states.",
+      "tempo_bpm": "80-100",
+      "vocal_style": "Chanted ceremonial incantations"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand in profile with the right foot flat on the ground and weight centered.",
+        "Bend the left knee slightly, raising the left heel while keeping the ball of the foot touching the ground.",
+        "Position one hand near the head and place the opposite hand firmly on the hip.",
+        "Maintain a calm, steady forward gaze with an upright torso."
+      ],
+      "formation": "Single file lines, paired processions, or large massed stadium formations.",
+      "level_notes": "Focus on ground stability through the standing leg while maintaining a soft, lifted heel on the opposite foot.",
+      "rhythm": "Steady, repetitive pulse driven by traditional percussion and rain sticks."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "a8fa5f587f438b281bfde28d56a34d3d6e042d7ac5fb65d1185cebbe3b4acf94",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: feedback_rules, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What high-definition footage exists of modern highland Ixil Maya dance performances in Chajul? Evidence needed: Field video documentations from ethnographic archives in Guatemala."
+    ]
+  },
+  "id": "atlas:maya-dance",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Maya dance",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "f1fc3a3789ed4a95",
+      "next_evidence": "Field video documentations from ethnographic archives in Guatemala.",
+      "question": "What high-definition footage exists of modern highland Ixil Maya dance performances in Chajul?",
+      "source": "https://en.wikipedia.org/wiki/Maya_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately model complete contemporary movement sequences for digital instructional assets."
+    }
+  ],
+  "research_file": "research_results/maya-dance.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "maya-dance",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Maya_dance",
+    "https://www.wikidata.org/wiki/Q6796752"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

@@ -48,5 +48,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:45:07Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Red Guards performing a mass loyalty dance with revolutionary gestures and books.",
+    "why": "The movements, context of revolutionary devotion, and use of red books align with the historical practice of the Cultural Revolution loyalty dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

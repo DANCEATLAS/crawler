@@ -160,5 +160,52 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-01T00:24:36Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows children dancing and people playing drums outdoors, but there is no step-by-step breakdown or verbal instruction given by a teacher.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:23",
+      "name": "Bwola basic step",
+      "counts": "",
+      "feet": "The dancers jump with both feet together, then step forward with one foot, then the other, while keeping the knees bent.",
+      "body": "The dancers hold a small stick in one hand and move their arms in a rhythmic, swaying motion."
+     },
+     {
+      "t": "2:02",
+      "name": "Bwola drum-accompanied step",
+      "counts": "",
+      "feet": "The dancers perform a series of small, rhythmic hops and steps, keeping their knees bent and their bodies low to the ground.",
+      "body": "The dancers hold a small drum in one hand and a stick in the other, using the stick to strike the drum in time with the music."
+     }
+    ],
+    "pattern": "The dancers form a circle and move in a clockwise direction, repeating the basic steps throughout the dance.",
+    "cannot_tell": "The specific names of the steps, the exact rhythm of the music, and the full meaning of the lyrics could not be determined.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
  }
 }

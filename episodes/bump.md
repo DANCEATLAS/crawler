@@ -1,8 +1,8 @@
 # Bump — episode pack
 
-*Status: draft · built 2026-11-30 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** 1970s dance historian and instructor
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The 1970s Hip-Bumping Phenomenon
 NARRATION: This is Bump. 1970s.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (uZl0k8DFVPQ)
 ON SCREEN: Title card: Bump · United States · 1970s
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 NARRATION: Two partners, generally one male and one female, bump their hips or rear ends against each other to the beat of the song, but otherwise do not touch.
 NARRATION: Sometimes the dance can be more suggestive, with the female dancer bumping her hip against the male dancer's crotch.
 NARRATION: Watch for Hip Bump.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (uZl0k8DFVPQ)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Two partners, generally one male and one female
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -283,7 +283,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'uZl0k8DFVPQ', 'checked_by_vision_model': False, 'title': 'MC Hammer - Pumps & a Bump - MTV Spring Break 1994'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: 1970s disco setting, Two partners bumping hips
@@ -293,9 +293,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 89 tutorial(s) of the street-urban family studied · videos studied: 89
+Source: 97 tutorial(s) of the street-urban family studied · videos studied: 97
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; step touch; one two three four; one and two; heel toe; twist your wrist; keep your arm tense; pivot your feet; turn your torso; heel step; stomp; farmer
+Cues: 5-6-7-8; step touch; one two three four; cross; one and two; let's go; lock your arms; heel toe; twist your wrist; keep your arm tense; pivot your feet; turn your torso
 
 Sources (4): https://en.wikipedia.org/wiki/Bump_(dance); https://www.wikidata.org/wiki/Q1004850; https://pt.wikipedia.org/wiki/Bump; https://de.wikipedia.org/wiki/Bump

@@ -1,8 +1,8 @@
 # Grand pas — episode pack
 
-*Status: draft · built 2026-11-24 · judge 9.25 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.25 · 5/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; the hero video's vision check; the costume & setting section; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; the costume & setting section; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Professional ballet master.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Pièce de Résistance: Inside the Grand Pas
 NARRATION: This is Grand pas. 19th century.
-ON SCREEN: Hero video, first 10 seconds (Jujz3Z8EDDs)
+ON SCREEN: Hero video, first 10 seconds (dlS8dIrzgLc)
 ON SCREEN: Title card: Grand pas · France · 19th century
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ MUSIC: underscore
 NARRATION: The dance follows a specific sequence: an Entrée for the dancers to enter the stage, a Grand adage for the lead ballerina and partner, optional variations for soloists, and a final Coda.
 NARRATION: In a Grand pas classique, the focus is on classical technique without character dance or narrative progression.
 NARRATION: Watch for Grand adage.
-ON SCREEN: Hero video full screen, 30–45 s (Jujz3Z8EDDs)
+ON SCREEN: Hero video full screen, 30–45 s (dlS8dIrzgLc)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Varies from solo to ensemble patterns.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -321,7 +321,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'Jujz3Z8EDDs', 'checked_by_vision_model': False, 'title': 'Raymonda Spanish Dance by Young Gyu Choi | Performance clip | Dutch National Ballet'}
+Hero video: {'youtube_id': 'dlS8dIrzgLc', 'checked_by_vision_model': True, 'title': 'The Artists of the CCP Professional Dance Support Program in Grand Pas de Quatre'}
 Images: 3 licensed — Gabriel Saldana / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); Bert. A, photographe / Wikimedia Commons / Public domain (Public domain); Herbert Behrens / Anefo / Wikimedia Commons / CC0 (CC0)
 Footage: FAIF Clip - BHS Dance "Grand Pas Espangnol" — https://archive.org/details/scpsfl-FAIF_Clip_-_BHS_Dance_Grand_Pas_Espangnol
 Motifs: Orchestral pit, Stage lighting, Classical ballet studio

@@ -2,7 +2,7 @@
  "slug": "treble-reel",
  "name": "Treble reel",
  "pack_version": "e2",
- "built_at": "2026-11-29T20:12:42Z",
+ "built_at": "2026-12-01T01:16:37Z",
  "researched_at": "2026-11-29T17:59:04Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Treble reel. 18th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (woLSpd61sC0)",
      "Title card: Treble reel · Ireland · 18th century to present"
     ],
     "music": "theme (30 s)"
@@ -111,7 +111,7 @@
      "Watch for Treble."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (woLSpd61sC0)",
      "Captions name each signature move as it appears",
      "Formation: Solo line or stage movement along linear paths."
     ],
@@ -717,7 +717,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "woLSpd61sC0",
+   "checked_by_vision_model": true,
+   "title": "Treble Reel Irish Dance by Rince na Chroi at 2018 St. Paul Irish Fair"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -771,8 +775,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "138 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 138,
+  "source": "145 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 145,
   "counting": "count the 2/2 or 4/4 bar out loud, then in pairs of bars",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -801,6 +805,7 @@
    "warmup",
    "breakdown",
    "full_demo",
+   "layering",
    "slow_practice",
    "music_practice",
    "recap"
@@ -809,7 +814,6 @@
  },
  "gaps": [
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "notable figures"
  ],
@@ -824,6 +828,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "4217d87135d5a1b87436dbe332f48cffbe75163561b64c8f4180c4fefb4e07ac",
- "hero_checked": null
+ "input_fingerprint": "15f652048716d7b51e3590203ff252bd38c4981dc683505756e06c6cc3dfa5d7",
+ "hero_checked": "pass"
 }

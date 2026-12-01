@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:51:30Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional American square dance featuring a ninepin figure",
+    "why": "The video depicts traditional square dance figures like the ninepin, partner swings, and promenades accompanied by fiddle and guitar music.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

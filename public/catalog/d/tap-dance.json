@@ -1,17 +1,20 @@
 {
  "contract": "da_dance_v1",
  "slug": "tap-dance",
- "name": "Tap Dance",
- "state": "listed",
+ "name": "Tap dance",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
  ],
  "card": {
   "slug": "tap-dance",
-  "name": "Tap Dance",
+  "name": "Tap dance",
   "country": "United States",
+  "country_code": "US",
+  "flag_emoji": "🇺🇸",
   "region": "North America",
+  "family": "african-diaspora",
   "era": "19th century African-American / Irish-American fusion",
   "tagline": "African American vaudeville — feet that became their own percussion section.",
   "profile": "Tap dance (or tap) is a form of dance that uses the sounds of tap shoes striking the floor as a form of percussion; it is often accompanied by music. Tap dancing can also be performed with no musical accompaniment; the sound of the taps is its own music. It is an American art form that evolved alongside the advent of jazz music. Tap is a type of step dance that began with the combination of Black American and Irish dance traditions, such as the juba dance and Irish step dances.",
@@ -28,7 +31,10 @@
    "Stepptanz",
    "Claquettes",
    "Tip-tap",
-   "Tapdansen"
+   "Tapdansen",
+   "Rhythm tap",
+   "Broadway tap",
+   "jazz tap"
   ],
   "related": [
    "flamenco",
@@ -37,7 +43,13 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Tap_dance",
-   "Source: Tap dance on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Tap_dance"
+   "Source: Tap dance on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Tap_dance",
+   "https://www.wikidata.org/wiki/Q244475",
+   "https://es.wikipedia.org/wiki/Claqué",
+   "https://fr.wikipedia.org/wiki/Claquettes",
+   "https://pt.wikipedia.org/wiki/Sapateado",
+   "https://de.wikipedia.org/wiki/Stepptanz",
+   "https://archive.org/details/The_New_York_Review_of_Books_February_25_2016"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tap_dance",
   "wikidata_qid": "Q244475",
@@ -140,6 +152,103 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-11-30T23:28:55Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Tap dance originated in the United States during the 17th to 19th centuries through the blending of Central and West African percussive traditions—such as the djouba—with European step dances like the Irish jig, Welsh clog, and hornpipe. In the slums of Manhattan's Five Points district, impoverished immigrants and enslaved or free Black Americans met in damp cellar dance halls to exchange footwork techniques during competitive gatherings. Over time, these traditions fused into a distinct percussive art form where the dancer functions simultaneously as a musician.\n\nThroughout the 19th century, tap was popularized through minstrel shows, often encumbered by racial segregation and restrictive tropes such as the 'two-colored rule.' As minstrelsy declined, the dance moved to Vaudeville stages, where duos like 'Buck and Bubbles' introduced 'class acts' in tuxedos, distinguishing the art from earlier caricatures. Legendary performers like Bill 'Bojangles' Robinson broke barriers by headlining solo acts, while the Nicholas Brothers stunned audiences with acrobatic leaps and splits on film stages. During the 1930s, tap intersected with Lindy Hop, and later evolved in tandem with jazz music.\n\nThere are two primary styles of tap dance: rhythm tap and Broadway tap. Rhythm tap focuses on musicality, syncopation, and improvisation, maintaining deep ties to the jazz tradition. Hoofers in this style dance closer to the floor with minimal upper-body movement. Broadway tap, popularized by film icons like Fred Astaire and Gene Kelly, incorporates ballroom and ballet elements, making extensive use of theatrical show music and higher heels. Modern innovations include long-form 'tap operas' and global competitive circuits, cementing its status as a vibrant living tradition celebrated annually on National Tap Dance Day.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Tapshoes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Tapshoes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 615,
+    "height": 461,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "The original uploader was Calliopejen1 at English Wikipedia. / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATapshoes.jpg",
+    "description": "Tap dancing shoes\n\nfrom flickr by Maria."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Iowatapdancers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Iowatapdancers.jpg/1280px-Iowatapdancers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2812,
+    "height": 2145,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Jack Delano / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIowatapdancers.jpg",
+    "description": "Tap dancing class in the gymnasium at Iowa State College. Ames, Iowa."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/04232012dae_jpg_semana_de_la_cultura082.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/04232012dae_jpg_semana_de_la_cultura082.JPG/1280px-04232012dae_jpg_semana_de_la_cultura082.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3456,
+    "height": 2304,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Talento Tec / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A04232012dae_jpg_semana_de_la_cultura082.JPG",
+    "description": "A tap dance during a Cultural Week event at the ITESM campus in Mexico City."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 974,
+    "height": 1400,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "William H. Johnson / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWilliam_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg",
+    "description": "Artist: William H. Johnson, born Florence, SC 1901-died Central Islip, NY 1970\nType: Graphic Arts-Print\nDate: ca. 1941-1942\nTopic: Figure group\n     Ethnic\\African-American\n     Recreation\\dancing\n     Object\\musical instrument\\drum\n     Object\\musical instrument\\horn\nObject number: 1971.136\nMedium: serigraph on paper\nCredit Line: Smithsonian American Art Museum, Gift of Mrs. Douglas E. Younger\nPe"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/TapShoeToe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/TapShoeToe.jpg/1280px-TapShoeToe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3723,
+    "height": 3312,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Lambtron / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATapShoeToe.jpg",
+    "description": "Metal tap on bottom of tap shoe toe."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/TapShoeHeel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/TapShoeHeel.jpg/1280px-TapShoeHeel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2953,
+    "height": 2274,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Lambtron / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATapShoeHeel.jpg",
+    "description": "Metal tap on bottom of tap shoe heel."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/TapShoeSide.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/TapShoeSide.jpg/1280px-TapShoeSide.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5366,
+    "height": 3019,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Lambtron / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATapShoeSide.jpg",
+    "description": "Side view of tap shoe, showing metal taps mounted to bottoms of heel and toe."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Teen_Tap_Dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Teen_Tap_Dancer.jpg/1280px-Teen_Tap_Dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2138,
+    "height": 3463,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Paul Sableman / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATeen_Tap_Dancer.jpg",
+    "description": "A teen male tap dancer is performing onstage. He is executing a tap step known as a \"toe stand.\""
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
    "verdict": "pass",
@@ -199,6 +308,394 @@
    "step-dance"
   ]
  },
- "fingerprint": "df0d9f0dc2713e47",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "Tap dance developed in North America during the 17th to 19th centuries from the convergence of Central and West African percussive dances and European step dances like the Irish jig and Welsh clog. Fusing in urban working-class neighborhoods such as Five Points in Manhattan, it moved from minstrel shows to Vaudeville and Hollywood film stages, experiencing a major revival in the late 20th century.",
+   "how_it_is_danced": "Dancers make frequent use of syncopation, improvisation, and percussive foot strikes using metal taps on shoe heels and toes. Choreography typically starts on the eighth or first beat count. It can be performed with jazz music or a cappella.",
+   "music_and_instruments": "Accompanied by jazz music, piano, or big bands, or performed a cappella where the sound of the taps serves as its own music.",
+   "costume_and_setting": "Shoes feature metal taps screwed onto the heel and toe, mounted over a soundboard. Costumes range from casual practice wear to tuxedos and Broadway theatrical attire.",
+   "occasions_and_meaning": "Originally born out of survival, community gatherings, and competitive showcases among immigrants and enslaved laborers, it evolved into stage entertainment, film spectacles, and competitive global championships.",
+   "notable_figures": "Key figures include William Henry Lane (Master Juba), John 'Bubbles' Sublett, Bill 'Bojangles' Robinson, the Nicholas Brothers, Fred Astaire, Gene Kelly, Savion Glover, and Gregory Hines.",
+   "regional_variants": "Styles include rhythm tap, Broadway tap, soft-shoe, and international adaptations found across Europe, Asia, and the Americas.",
+   "lineage": "Emerged from the fusion of African step dances and European step traditions, later co-evolving with jazz music and influencing modern jazz dance."
+  },
+  "teaching": {
+   "basic_steps": [
+    "heel drops",
+    "toe drops",
+    "heel digs",
+    "toe taps",
+    "brush",
+    "scuff",
+    "chug",
+    "pull",
+    "hop",
+    "leap",
+    "step",
+    "shuffle",
+    "flap",
+    "cramp-roll"
+   ],
+   "rhythm": "syncopated jazz rhythms",
+   "formation": "solo, duets, lines",
+   "level_notes": "Choreography typically starts on the eighth or first beat count."
+  },
+  "claims": [
+   {
+    "text": "Tap dance originated from the fusion of Black American and Irish dance traditions.",
+    "source": "https://en.wikipedia.org/wiki/Tap_dance"
+   },
+   {
+    "text": "The sound is produced by shoes equipped with metal taps on the heel and toe.",
+    "source": "https://en.wikipedia.org/wiki/Tap_dance"
+   },
+   {
+    "text": "During the 17th to 19th centuries, it developed from the blending of the Central African djouba, the Irish jig, and the Welsh clog.",
+    "source": "https://en.wikipedia.org/wiki/Tap_dance"
+   },
+   {
+    "text": "There are two major versions of tap dance: rhythm jazz tap and Broadway tap.",
+    "source": "https://en.wikipedia.org/wiki/Tap_dance"
+   },
+   {
+    "text": "Tap dancing can be performed with music or without musical accompaniment as a cappella tap.",
+    "source": "https://en.wikipedia.org/wiki/Tap_dance"
+   },
+   {
+    "text": "National Tap Dance Day in the United States is celebrated on May 25.",
+    "source": "https://en.wikipedia.org/wiki/Tap_dance"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Tapshoes.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Tapshoes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Tapshoes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 615,
+    "height": 461,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "The original uploader was Calliopejen1 at English Wikipedia.",
+    "description": "Tap dancing shoes\n\nfrom flickr by Maria.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATapshoes.jpg",
+    "attribution": "The original uploader was Calliopejen1 at English Wikipedia. / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Iowatapdancers.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Iowatapdancers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Iowatapdancers.jpg/1280px-Iowatapdancers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2812,
+    "height": 2145,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Jack Delano",
+    "description": "Tap dancing class in the gymnasium at Iowa State College. Ames, Iowa.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIowatapdancers.jpg",
+    "attribution": "Jack Delano / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:04232012dae jpg semana de la cultura082.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/04232012dae_jpg_semana_de_la_cultura082.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/04232012dae_jpg_semana_de_la_cultura082.JPG/1280px-04232012dae_jpg_semana_de_la_cultura082.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3456,
+    "height": 2304,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Talento Tec",
+    "description": "A tap dance during a Cultural Week event at the ITESM campus in Mexico City.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A04232012dae_jpg_semana_de_la_cultura082.JPG",
+    "attribution": "Talento Tec / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:William H. Johnson - Jitterbugs (V) - Smithsonian American Art Museum.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 974,
+    "height": 1400,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "William H. Johnson",
+    "description": "Artist: William H. Johnson, born Florence, SC 1901-died Central Islip, NY 1970\nType: Graphic Arts-Print\nDate: ca. 1941-1942\nTopic: Figure group\n     Ethnic\\African-American\n     Recreation\\dancing\n     Object\\musical instrument\\drum\n     Object\\musical instrument\\horn\nObject number: 1971.136\nMedium: serigraph on paper\nCredit Line: Smithsonian American Art Museum, Gift of Mrs. Douglas E. Younger\nPe",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWilliam_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg",
+    "attribution": "William H. Johnson / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:TapShoeToe.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/TapShoeToe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/TapShoeToe.jpg/1280px-TapShoeToe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3723,
+    "height": 3312,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Lambtron",
+    "description": "Metal tap on bottom of tap shoe toe.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATapShoeToe.jpg",
+    "attribution": "Lambtron / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:TapShoeHeel.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/TapShoeHeel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/TapShoeHeel.jpg/1280px-TapShoeHeel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2953,
+    "height": 2274,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Lambtron",
+    "description": "Metal tap on bottom of tap shoe heel.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATapShoeHeel.jpg",
+    "attribution": "Lambtron / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:TapShoeSide.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/TapShoeSide.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/TapShoeSide.jpg/1280px-TapShoeSide.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5366,
+    "height": 3019,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Lambtron",
+    "description": "Side view of tap shoe, showing metal taps mounted to bottoms of heel and toe.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATapShoeSide.jpg",
+    "attribution": "Lambtron / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Teen Tap Dancer.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Teen_Tap_Dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Teen_Tap_Dancer.jpg/1280px-Teen_Tap_Dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2138,
+    "height": 3463,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Paul Sableman",
+    "description": "A teen male tap dancer is performing onstage. He is executing a tap step known as a \"toe stand.\"",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATeen_Tap_Dancer.jpg",
+    "attribution": "Paul Sableman / Wikimedia Commons / CC BY 2.0"
+   }
+  ],
+  "gaps": [
+   "Exact tempo markings and meter specifications are not documented in the sources.",
+   "Specific vocal styles and musical forms are not described in the sources."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "syncopated jazz rhythms",
+   "instruments": [
+    "piano",
+    "drums",
+    "big bands"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "percussive",
+    "swing",
+    "improvisational"
+   ],
+   "reference_recordings": [],
+   "sound_description": "Audible percussive rhythms produced by metal taps striking the floor, often accompanied by jazz music or performed a cappella as its own music."
+  },
+  "movement_profile": {
+   "posture": "hoofers dance closer to the floor using mostly footwork without much arm or body movement; ballroom style offers a more upright look",
+   "footwork": "heel drops, toe drops, heel digs, toe taps, brush, scuff, chug, pull, hop, leap, step, shuffle, flap, cramp-roll",
+   "arms_and_hands": "minimal movement in rhythm tap; classic styles incorporate broader framing",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "solo, duets, lines, stage performances",
+   "partnering": "duets, such as classic Vaudeville acts or class acts",
+   "tempo_feel": "syncopated, fast or slow depending on jazz accompaniment",
+   "signature_moves": [
+    {
+     "name": "pullback",
+     "description": "brush backward from the standing leg in a jumping strike"
+    },
+    {
+     "name": "wing",
+     "description": "leg of earth brushes outward with a strike of the ball of the foot on the return"
+    },
+    {
+     "name": "maxi ford",
+     "description": "turn movement combining specific steps"
+    }
+   ],
+   "levels_and_jumps": "leaps acrobatic stair descents full splits",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Sound of Feet as Drums",
+   "logline": "Discover how enslaved Africans and Irish immigrants fused their step traditions on Manhattan cobblestones to create American tap dance.",
+   "beats": [
+    "Opening on metal-tapped shoes striking a bare wooden stage",
+    "Archival imagery of Five Points, Manhattan in the 19th century",
+    "Demonstration of basic flap and shuffle steps",
+    "The golden age of Vaudeville and class acts",
+    "Film masterpieces with the Nicholas Brothers and Fred Astaire",
+    "The modern revival through documentaries and global stages"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Learn basic one-sound steps",
+     "drills": [
+      "heel drops",
+      "toe taps",
+      "brushes",
+      "steps"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Combine sounds into multi-sound steps",
+     "drills": [
+      "shuffle",
+      "flap",
+      "cramp-roll"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Execute syncopated rhythms and turns",
+     "drills": [
+      "pullbacks",
+      "wings",
+      "maxi ford"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "close-up of metal taps hitting wood",
+    "split-sole shoes",
+    "archive footage of jazz stages"
+   ],
+   "instructor_persona": "A rhythm tap artist grounded in jazz musicality and historical lineage",
+   "music_cue": "A crisp a cappella rhythm transitioning into a syncopated jazz piano swing"
+  },
+  "connections": [
+   {
+    "name": "irish-dance",
+    "relation": "parent",
+    "note": "Irish step dances and jigs contributed foundational footwork techniques."
+   },
+   {
+    "name": "flamenco",
+    "relation": "sibling",
+    "note": "Shares percussive footwork traditions."
+   },
+   {
+    "name": "step-dance",
+    "relation": "parent",
+    "note": "Tap is a type of step dance originating from Black American and Irish traditions."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated tap using gentle heel and toe lifts without weight bearing",
+    "standing_version": "Supported standing foot taps holding onto a barre",
+    "tempo_and_range": "Reduced tempo with limited range of foot movement",
+    "counts": "4-count or 8-count basic taps",
+    "avoid": [
+     "balance strain",
+     "rapid jumps",
+     "full splits"
+    ]
+   },
+   "children": {
+    "game_version": "Rhythm matching game copying the instructor's foot taps",
+    "duration_minutes": "15",
+    "counts": "Simple 4-count beats",
+    "avoid": [
+     "complex multi-sound combinations",
+     "heavy metal tap shoes on hard unpadded floors without supervision"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-11-30T23:28:55Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
+ },
+ "performances": [
+  {
+   "youtube_id": "5rCIQ1rXfuM",
+   "url": "https://www.youtube.com/watch?v=5rCIQ1rXfuM",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "A public playground with a jungle gym and a dance studio with mirrors.",
+    "dancers": "Multiple dancers, including solo male, couples, and small groups of men and women.",
+    "formation_and_space": "Solo dancers in the playground; small groups in lines or pairs in the studio.",
+    "posture": "Upright torso, knees slightly bent, weight centered over the balls of the feet.",
+    "footwork": "Frequent use of syncopated, percussive foot strikes using metal taps on heels and toes; stepping pattern is rhythmic and percussive.",
+    "arms_and_hands": "Arms move freely, sometimes held out to the sides for balance, or swinging with the rhythm.",
+    "hips_and_torso": "Torso remains relatively stable while the feet and legs perform the percussive work.",
+    "partnering": "Some instances of couples dancing together, with occasional contact or synchronized movement.",
+    "levels_jumps_turns": "Includes jumps, small hops, and turns, with the focus on percussive footwork.",
+    "costume_and_props": "Casual clothing, including t-shirts, jeans, and tap shoes; some historical footage shows tuxedos and formal wear.",
+    "cannot_infer": "The video is a montage of various clips, making it difficult to determine the exact weight transfer or the speed of footwork in some of the older, lower-resolution footage.",
+    "music_heard": {
+     "instruments": [
+      "tap shoes",
+      "piano",
+      "fiddle",
+      "banjo",
+      "trumpet",
+      "saxophone",
+      "drums"
+     ],
+     "vocals": "none",
+     "tempo_feel": "varied",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 4,
+      "what": "A solo male dancer performs a series of rapid, syncopated percussive strikes on the playground surface."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 4,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/tap-dance.json"
+ },
+ "fingerprint": "c1b1a7679dd1f46b",
+ "updated": "2026-12-01"
 }

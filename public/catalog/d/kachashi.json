@@ -53,8 +53,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-24",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -83,7 +83,6 @@
     "description": "This photo is about Kachāshī, a kind of dance often perfomed in Okinawa Islands, southern part of Japan. Taken on 4th of March, 2007 and at SHINJUKU LOFT PLUS 1, a livehouse in Shinjuku in Tokyo, Japan."
    }
   ],
-  "needs_eyes_on": true,
   "movie_ready": true,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -307,24 +306,86 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "signature_moves": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "NbCWMBJ1Kk0",
+   "url": "https://www.youtube.com/watch?v=NbCWMBJ1Kk0",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "Various indoor and outdoor locations, including homes, community centers, and a stage, during a celebratory event.",
+    "dancers": "Mixed group of men, women, and children of various ages; solo, couples, and small groups.",
+    "formation_and_space": "Informal, with dancers standing in small groups or facing the camera, often in domestic or community spaces.",
+    "posture": "Upright torso, knees slightly bent, weight shifting rhythmically from side to side.",
+    "footwork": "Simple, rhythmic stepping, lifting and lowering feet in time with the music; precise footwork is difficult to see due to camera angles and distance.",
+    "arms_and_hands": "Arms are raised above the head or at shoulder height, performing continuous, elliptical, up-and-down motions; women typically have flat palms, while men often have fists or curled fingers.",
+    "hips_and_torso": "Torso remains relatively upright, with some slight swaying or rhythmic movement in the hips.",
+    "partnering": "None; dancers perform independently or alongside others without physical contact.",
+    "levels_jumps_turns": "Mostly standing, with some slight knee bends; no complex jumps or floor work observed.",
+    "costume_and_props": "Casual clothing, some wearing traditional-style Okinawan garments (kimono-like robes), sashes, and headbands; some hold small drums or other handheld items.",
+    "cannot_infer": "Precise footwork and weight transfer are difficult to determine due to camera cuts, varying distances, and the informal nature of the dancing.",
+    "music_heard": {
+     "instruments": [
+      "sanshin",
+      "drums"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 8,
+      "end_s": 12,
+      "what": "Dancers raise their hands above their heads and perform rapid, elliptical, up-and-down hand motions."
+     },
+     {
+      "start_s": 37,
+      "end_s": 40,
+      "what": "A group of women perform the signature hand movements while a central dancer plays a small drum."
+     },
+     {
+      "start_s": 51,
+      "end_s": 55,
+      "what": "A family group dances together in a living room, with the adults and child performing the characteristic arm and hand motions."
+     },
+     {
+      "start_s": 112,
+      "end_s": 116,
+      "what": "Three women in sashes and tiaras perform the dance, emphasizing the flat-palm hand technique."
+     },
+     {
+      "start_s": 215,
+      "end_s": 219,
+      "what": "A man and an elderly woman dance together, both performing the rhythmic arm and hand movements."
+     },
+     {
+      "start_s": 244,
+      "end_s": 248,
+      "what": "An elderly woman leads a group in the dance, demonstrating the fluid, elliptical arm movements."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -334,6 +395,6 @@
   "polished": false,
   "file": "episodes/kachashi.json"
  },
- "fingerprint": "89c8b9633f3a246a",
- "updated": "2026-11-25"
+ "fingerprint": "eba38098a6a9c452",
+ "updated": "2026-12-01"
 }

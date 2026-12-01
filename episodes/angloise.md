@@ -1,6 +1,6 @@
 # Angloise — episode pack
 
-*Status: draft · built 2026-11-29 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; a hero video; licensed reference footage; posture, arms and hands
 
@@ -118,7 +118,7 @@ NARRATION: Step 1: Stand in set formation facing partners or opposite lines
 NARRATION: Step 2: Trace circular path to the left (Circle Left)
 NARRATION: Footwork from the sources: Regional and period-dependent stepping mixing English and French styling
 NARRATION: Drill: Establish longways facing lines with equal partner spacing
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -188,7 +188,7 @@ NEEDS: tempo
 NARRATION: Step 1: Stand in set formation facing partners or opposite lines
 NARRATION: Step 2: Trace circular path to the left (Circle Left)
 NARRATION: Drill: Partner pass-through and cast off to adjacent set slot
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -261,7 +261,7 @@ NEEDS: tempo
 NARRATION: Step 1: Weave through opposite lines in progressive interaction (Strip the Willow)
 NARRATION: Step 2: Progress to new position in the set on the 32-bar cycle
 NARRATION: Drill: Top couple arm-turn drill progressing down alternating lines
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -333,7 +333,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 22 tutorial(s) of the ballroom-partner family studied · videos studied: 22
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: walk walk; aprovechar la inercia; todo tiene que ir fluido; no se debera cortar el movimiento; step point; side by side; quick quick slow; push with the palm; use your right arm; slightly activate the arm; side with the left; bring it in
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
+Cues: walk walk; triple step; step point; side by side; quick quick slow; push with the palm; use your right arm; slightly activate the arm; side with the left; bring it in; switch weight; change weight onto the left
 
 Sources (2): https://en.wikipedia.org/wiki/Country_dance; https://www.wikidata.org/wiki/Q4763716

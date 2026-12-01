@@ -1,0 +1,162 @@
+{
+ "youtube_id": "wMrNcQoqHak",
+ "slug": "chari-dance",
+ "dance": "Chari Dance",
+ "title": "Folk dance |chari |tutorial - seema mishra song",
+ "channel": "vijaylaxmi ameta",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-01T00:13:57Z",
+ "url": "https://www.youtube.com/watch?v=wMrNcQoqHak",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher demonstrates the routine while facing the group and marking movements with minimal verbal explanation. Students follow along with pots balanced on their heads while the instructor occasionally calls out cues.",
+  "language": "Hindi",
+  "level": "mixed",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "follow_along",
+    "note": "Group dancing with pots on head following teacher"
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [
+   "two hands",
+   "hip and leg continuous"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Chari basic arm and foot movement",
+    "counts": "",
+    "description": "Graceful arm waves and steps while balancing pot on head"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear visual demonstration by the teacher"
+   ],
+   "what_hinders": [
+    "Minimal verbal breakdown or counting"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:19",
+    "text": "two hands"
+   },
+   {
+    "t": "1:34",
+    "text": "hip and leg continuous"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 15,
+    "topic": "movement",
+    "observation": "Instructor and students dancing in a circle with pots on heads",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "exact footwork details due to wide shot",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Continuous follow-along group practice with pots balanced on heads from the start."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-01T00:23:16Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a dance performance and practice session with no step-by-step breakdown or counting.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:18",
+      "name": "Arm and hip movement",
+      "counts": "",
+      "feet": "Feet are planted, shifting weight from side to side",
+      "body": "Arms move in a circular motion while hips sway"
+     },
+     {
+      "t": "0:30",
+      "name": "Shoulder and arm movement",
+      "counts": "",
+      "feet": "Feet are planted, shifting weight from side to side",
+      "body": "Arms move in a wave-like motion while shoulders move up and down"
+     },
+     {
+      "t": "0:41",
+      "name": "Arm extension",
+      "counts": "",
+      "feet": "Feet are planted, shifting weight from side to side",
+      "body": "Arms extend to the sides and then pull back in"
+     },
+     {
+      "t": "1:30",
+      "name": "Arm and hip movement",
+      "counts": "",
+      "feet": "Feet are planted, shifting weight from side to side",
+      "body": "Arms move in a circular motion while hips sway"
+     },
+     {
+      "t": "1:44",
+      "name": "Shoulder and arm movement",
+      "counts": "",
+      "feet": "Feet are planted, shifting weight from side to side",
+      "body": "Arms move in a wave-like motion while shoulders move up and down"
+     },
+     {
+      "t": "2:03",
+      "name": "Arm extension",
+      "counts": "",
+      "feet": "Feet are planted, shifting weight from side to side",
+      "body": "Arms extend to the sides and then pull back in"
+     }
+    ],
+    "pattern": "The dance consists of repeating sequences of arm and hip movements, with the dancers maintaining a steady, rhythmic sway.",
+    "cannot_tell": "The specific counts are not spoken or written, and the exact footwork is obscured by the dancers' clothing.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

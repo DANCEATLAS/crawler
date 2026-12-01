@@ -91,6 +91,7 @@
    }
   ],
   "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
    "verdict": "pass",
@@ -336,18 +337,15 @@
   ],
   "movie_ready": false,
   "schema": 4,
+  "tradition_status": "living",
   "researched_at": "2026-10-31T16:20:19Z",
   "qc_score": 9.85
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "status",
-    "label": "known to be living, revived or historical"
-   },
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
@@ -489,6 +487,6 @@
   "polished": false,
   "file": "episodes/danza-de-la-botella.json"
  },
- "fingerprint": "ededfb5872dde8a8",
- "updated": "2026-11-25"
+ "fingerprint": "6e091e14c0d09ab1",
+ "updated": "2026-12-01"
 }

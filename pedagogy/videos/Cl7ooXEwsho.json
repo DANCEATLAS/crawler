@@ -1,0 +1,194 @@
+{
+ "youtube_id": "Cl7ooXEwsho",
+ "slug": "alegras",
+ "dance": "Alegrías",
+ "title": "Marcaje Básico por Alegrías - Iniciación - TUTORIALES FLAMENCOS",
+ "channel": "Estudio Flamenco Sevilla",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-01T00:12:17Z",
+ "url": "https://www.youtube.com/watch?v=Cl7ooXEwsho",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher provides clear, step-by-step instructions with a focus on technical precision and body alignment. She frequently demonstrates the movements from multiple angles to ensure the student understands the nuances of the dance.",
+  "language": "Spanish",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:03",
+    "segment": "intro",
+    "note": "The teacher introduces the basic marcaje for Alegrías."
+   },
+   {
+    "t": "0:25",
+    "segment": "breakdown",
+    "note": "The teacher breaks down the basic steps of the marcaje."
+   },
+   {
+    "t": "0:46",
+    "segment": "other",
+    "note": "The teacher explains the importance of body direction and diagonal movement."
+   },
+   {
+    "t": "1:07",
+    "segment": "slow_practice",
+    "note": "The teacher repeats the sequence slowly to reinforce the steps."
+   },
+   {
+    "t": "1:22",
+    "segment": "layering",
+    "note": "The teacher adds arm movements to the basic footwork."
+   }
+  ],
+  "counting_scheme": "7-8-9-10-1-2",
+  "cues": [
+   "Paso delante",
+   "Paso detrás",
+   "Y giro"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "slow"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Marcaje básico",
+    "counts": "7-8-9-10-1-2",
+    "description": "A basic marking step involving forward and backward steps with a turn."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear verbal instructions",
+    "Repetition of steps",
+    "Use of a mirror for visual feedback"
+   ],
+   "what_hinders": [
+    "Lack of slow-motion breakdown for complex footwork"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:04",
+    "text": "Vamos a hacer el marcaje básico de alegría."
+   },
+   {
+    "t": "0:46",
+    "text": "Importante para este marcaje es la dirección del cuerpo."
+   },
+   {
+    "t": "1:06",
+    "text": "Repito."
+   },
+   {
+    "t": "1:22",
+    "text": "Bracitos aquí mismo."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "The teacher stands in front of a mirror and explains the lesson.",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 25,
+    "end_s": 35,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the basic footwork sequence.",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 46,
+    "end_s": 55,
+    "topic": "teaching",
+    "observation": "The teacher explains the importance of body direction.",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 122,
+    "end_s": 130,
+    "topic": "movement",
+    "observation": "The teacher adds arm movements to the footwork.",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher emphasizes the importance of body direction and diagonal movement in the marcaje, which is a key aspect of the Alegrías style."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-01T00:20:22Z",
+  "window": {
+   "start_s": 5,
+   "end_s": 485,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "7-8-9-10 / 1-2-3-4-5-6-7-8-9-10-2",
+    "steps": [
+     {
+      "t": "0:28",
+      "name": "marcaje básico",
+      "counts": "7-8-9-10 and 1-2",
+      "feet": "weight on left foot, step right forward, step left back, step right, left, turn",
+      "body": "arms relaxed, body turns in diagonal"
+     }
+    ],
+    "pattern": "a basic marcaje moving back and forth between two diagonals, with stepping and turning",
+    "cannot_tell": "full breakdown of each count in writing, music tempo",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "7-8-9-10-1-2",
+    "steps": [
+     {
+      "t": "0:29",
+      "name": "Marcaje básico",
+      "counts": "7-8-9-10-1-2",
+      "feet": "Step right foot, step left foot, step right foot, step left foot, step right foot, step left foot",
+      "body": "Arms move in a circular motion, body turns slightly"
+     }
+    ],
+    "pattern": "The basic marcaje is a 12-count pattern that repeats, with the dancer changing direction on the last count.",
+    "cannot_tell": "The video is clear and the language is understandable.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

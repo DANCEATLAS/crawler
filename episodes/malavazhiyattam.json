@@ -1,0 +1,364 @@
+{
+ "slug": "malavazhiyattam",
+ "name": "Malavazhiyattam",
+ "pack_version": "e2",
+ "built_at": "2026-12-01T01:16:36Z",
+ "researched_at": "2026-11-30T22:51:32Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Malavazhiyattam",
+   "Malavayiyattam",
+   "Kariniliyattam",
+   "Cheruniliyattam"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Malavazhiyattam",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Daughters of the Third Eye: Kerala's All-Night Paraya Ritual",
+     "This is Malavazhiyattam. ancient origin."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Malavazhiyattam · India · ancient origin"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Malavazhiyattam is rooted in the sacred oral traditions of the Paraya community in Kerala, India.",
+     "Mythological accounts place the origins of the deities Malavazhi (also known as Cherunili or Karineeli) and Mookan Chathan (Mani or Muthappan) at the third eye of Lord Shiva, opened during the Devasura war.",
+     "After being turned away from devaloka, the divine siblings traveled to Kalladikode Malavara, a realm known for ancient magic, where Shiva eventually accepted them as his children."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Malavazhiyattam is an annual ritual performed to please and honor the mother goddess Malavazhi and her sibling deities, who are installed in Paraya homes.",
+     "The drama lasts from night until early morning, serving both as an act of deep religious devotion and as a community gathering where comic performance offers subtle social critique.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Watch for Sword and Stick Enactment, Sacrificial Blood Ritual."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Open space ritual dance drama area where characters move dramatically in view of the community."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical accompaniment for Malavazhiyattam relies on traditional leather percussion, wind, and metal instruments.",
+     "Musicians play the chenda drum by holding it tilted and striking the left and right heads alternately.",
+     "Listen for the Chenda, Maram, Small flute, Elathalam.",
+     "A complex layered texture of tilted chenda drum hits struck on alternating heads, accompanied by the bright metallic ring of elathalam cymbals, high melodic notes of small flutes, and ancient resonance of the wooden maram drum."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Alternating strikes on the left and right sides of a tilted chenda drum"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Malavazhi's costume features a crown made of woven coconut leaves, flower garlands, and peacock feathers.",
+     "The attire consists of squeezed red, black, and white silk cloths secured by an aramani (metallic waist ornament).",
+     "Breast ornaments such as Marthali, Marvattom, and Mulakkut are worn alongside wooden ear extensions, metallic fang-like teeth, and traditional bracelets."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Malavazhiyattam shares stylistic, thematic, and iconographic similarities with other ritual dance traditions of central Kerala, specifically Karinkali and Thira."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Malavazhiyattam is sibling of Karinkali: Shares character styling and ritual dance elements in central Kerala.",
+     "Malavazhiyattam is sibling of Thira: Shares costume, facial artwork, and divine embodiment concepts in central Kerala."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Malavazhiyattam is a sacred ritual dance drama of the Paraya community performed to worship household deities. Outsiders must respect its sacred ritual context, including sensitive animal sacrifical rites such as chicken blood offering."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Enter the night-long sacred world of Malavazhiyattam, where sacred myth, chicken offerings, and satirical comedy converge in central Kerala.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Alternating strikes on the left and right sides of a tilted chenda drum",
+  "instruments": [
+   "Chenda",
+   "Maram",
+   "Small flute",
+   "Elathalam"
+  ],
+  "vocal_style": "Comic and narrative singing by the character Mookan Chathan alongside dramatic ritual chanting",
+  "musical_form": "All-night episodic performance supporting ritual dance drama movements and comedic breaks",
+  "mood": [
+   "devotional",
+   "dramatic",
+   "sacred",
+   "rhythmic"
+  ],
+  "sound_description": "A complex layered texture of tilted chenda drum hits struck on alternating heads, accompanied by the bright metallic ring of elathalam cymbals, high melodic notes of small flutes, and ancient resonance of the wooden maram drum.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Malavazhiyattam (India). Rhythm pattern: Alternating strikes on the left and right sides of a tilted chenda drum. Instruments: Chenda, Maram, Small flute, Elathalam. Vocal style: Comic and narrative singing by the character Mookan Chathan alongside dramatic ritual chanting. Form: All-night episodic performance supporting ritual dance drama movements and comedic breaks. Mood: devotional, dramatic, sacred, rhythmic. It should sound like this: A complex layered texture of tilted chenda drum hits struck on alternating heads, accompanied by the bright metallic ring of elathalam cymbals, high melodic notes of small flutes, and ancient resonance of the wooden maram drum. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Malavazhi's costume features a crown made of woven coconut leaves, flower garlands, and peacock feathers. The attire consists of squeezed red, black, and white silk cloths secured by an aramani (metallic waist ornament). Breast ornaments such as Marthali, Marvattom, and Mulakkut are worn alongside wooden ear extensions, metallic fang-like teeth, and traditional bracelets. Facial art is drawn using rice powder, turmeric powder, and charcoal powder. Mookan Chathan wears red silk, an aramani, a fiber beard (vanchis) or a mask (poymukha), a bundle on the head, and facial makeup made of rice or turmeric powder. The performance takes place outdoors at night in the Thrissur and Palakkad districts.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "Natural face art drawn in bright yellow turmeric, black charcoal, and white rice powder.",
+   "Crown made of woven coconut leaves and peacock feathers.",
+   "Striking of a tilted chenda drum on both sides alternately.",
+   "Sacred silamb metallic anklets sound during movement."
+  ],
+  "costume_notes": "Malavazhi's costume features a crown made of woven coconut leaves, flower garlands, and peacock feathers. The attire consists of squeezed red, black, and white silk cloths secured by an aramani (metallic waist ornament). Breast ornaments such as Marthali, Marvattom, and Mulakkut are worn alongside wooden ear extensions, metallic fang-like teeth, and traditional bracelets. Facial art is drawn using rice powder, turmeric powder, and charcoal powder. Mookan Chathan wears red silk, an aramani, a fiber beard (vanchis) or a mask (poymukha), a bundle on the head, and facial makeup made of rice or turmeric powder. The performance takes place outdoors at night in the Thrissur and Palakkad districts.",
+  "setting_notes": "Malavazhiyattam is an annual ritual performed to please and honor the mother goddess Malavazhi and her sibling deities, who are installed in Paraya homes. The drama lasts from night until early morning, serving both as an act of deep religious devotion and as a community gathering where comic performance offers subtle social critique.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "26 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 26,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "uno dos",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2",
+   "move your hips side to side",
+   "scrape it along the floor",
+   "remember to breathe",
+   "1-2-3",
+   "1 and 2",
+   "flag",
+   "scissors"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "count_in",
+   "follow_along",
+   "breakdown",
+   "full_demo",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "the how-it-is-danced section",
+  "notable figures"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Malavazhiyattam",
+  "https://www.wikidata.org/wiki/Q116966737"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "44b997e3f9813a4060f3d48166813157eb9e2955b4b68d9233e62ed61692ffb2",
+ "hero_checked": null
+}

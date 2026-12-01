@@ -1,8 +1,8 @@
 # Ayyalah (Al-Ayyala) — episode pack
 
-*Status: draft · built 2026-11-27 · judge 8.5 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 8.5 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed reference footage; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A community elder or a trained lead performer from the region.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Rhythm of the Desert: The Ayyalah
 NARRATION: This is Ayyalah (Al-Ayyala). Traditional.
-ON SCREEN: Hero video, first 10 seconds (k8DfMKNWBCE)
+ON SCREEN: Hero video, first 10 seconds (d7tTQ7we_H4)
 ON SCREEN: Title card: Ayyalah (Al-Ayyala) · Oman/UAE · Traditional
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: The dance involves two rows of men facing each other.
 NARRATION: Participants carry bamboo sticks, swords, or rifles.
 NARRATION: They move their heads and sticks synchronously with the drum rhythm while hopping from one foot to another.
 NARRATION: Watch for Naash, Stick movement.
-ON SCREEN: Hero video full screen, 30–45 s (k8DfMKNWBCE)
+ON SCREEN: Hero video full screen, 30–45 s (d7tTQ7we_H4)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Two rows of dancers facing each other.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -313,7 +313,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Men wear the traditional white dishdasha. Women wear traditional dresses. The dance is performed in open spaces during weddings, national celebrations, and official state visits.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'k8DfMKNWBCE', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'd7tTQ7we_H4', 'checked_by_vision_model': True, 'title': 'Ayyalah UAE National Traditional'}
 Images: 3 licensed — Elvert Barnes / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Sharon Harper / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Kalashae / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: White dishdashas in the sun, Bamboo sticks moving in unison, Large drums being played, Hair tossing (naash)
@@ -323,9 +323,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 20 tutorial(s) of the ritual-sacred family studied · videos studied: 20
+Source: 26 tutorial(s) of the ritual-sacred family studied · videos studied: 26
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: uno dos; stretch one and two; lift three and four; shift your weight; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; criss-cross now; forward and back; plant the left foot
+Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors
 
 Sources (3): https://en.wikipedia.org/wiki/Yowlah; https://www.wikidata.org/wiki/Q12213610; https://it.wikipedia.org/wiki/Yowlah

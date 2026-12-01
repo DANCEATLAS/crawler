@@ -80,11 +80,14 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
-   "checked_at": "2026-11-16T21:58:31Z",
-   "soft_fail": []
+   "checked_at": "2026-11-30T23:50:15Z",
+   "soft_fail": [
+    "hd",
+    "camera_ok"
+   ]
   },
   "tutorials": [
    {
@@ -651,6 +654,6 @@
   "polished": false,
   "file": "episodes/duranguense.json"
  },
- "fingerprint": "b1bbf37855d1d49d",
- "updated": "2026-11-30"
+ "fingerprint": "b741bbec22a8a6ea",
+ "updated": "2026-12-01"
 }

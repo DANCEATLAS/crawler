@@ -2,7 +2,7 @@
  "slug": "pambiche",
  "name": "Pambiche",
  "pack_version": "e2",
- "built_at": "2026-11-28T19:18:06Z",
+ "built_at": "2026-12-01T01:16:36Z",
  "researched_at": "2026-11-27T19:42:19Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -267,7 +267,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -411,7 +411,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -555,7 +555,7 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -739,37 +739,36 @@
   ]
  },
  "teaching_formula": {
-  "source": "4 tutorial(s) of the latin-caribbean family studied",
-  "videos_studied": 4,
+  "source": "10 tutorial(s) of the latin-caribbean family studied",
+  "videos_studied": 10,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
-   "views used by most teachers: front, overhead",
-   "tempo progression: slow → full"
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
   ],
   "cues": [
+   "one two three five six seven",
+   "forward on one back on five",
+   "march on the spot",
+   "walk forward",
+   "do it again",
+   "to the side",
+   "turn",
    "mujeres",
    "exhibela",
    "abajo",
    "desplazate",
-   "culebra",
-   "dile que no",
-   "dame una",
-   "sombrero",
-   "forward",
-   "sideways",
-   "backwards",
-   "pivot"
+   "culebra"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
-   "context",
-   "slow_practice",
    "breakdown",
-   "music_practice",
+   "follow_along",
    "full_demo",
-   "recap"
+   "music_practice"
   ],
   "steps_as_taught": []
  },
@@ -793,6 +792,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "13843a25e221e117b7cb154d1685363b357571e9b8f3b86b4445d06e124ae7ae",
+ "input_fingerprint": "86928195bdac113b5a8b02d7b14c9835a461be9fd5b66607f44ce2f17f2e7385",
  "hero_checked": "pass"
 }

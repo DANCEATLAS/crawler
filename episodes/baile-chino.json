@@ -2,7 +2,7 @@
  "slug": "baile-chino",
  "name": "Baile chino",
  "pack_version": "e2",
- "built_at": "2026-11-29T20:12:41Z",
+ "built_at": "2026-12-01T01:16:35Z",
  "researched_at": "2026-11-29T19:14:44Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -65,7 +65,7 @@
      "This is Baile chino. Pre-Columbian origin (900–1400 AD), codified 16th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (KuSzSiWV_SE)",
      "Title card: Baile chino · Chile · Pre-Columbian origin (900–1400 AD), codified 16th century"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Mudanza en cuclillas."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (KuSzSiWV_SE)",
      "Captions name each signature move as it appears",
      "Formation: Two symmetrical parallel lines advancing in procession."
     ],
@@ -146,10 +146,13 @@
      "The group is preceded by a female flag bearer (abanderado) and guards who protect the sacred image and banner as the cofradía moves through town streets and church plazas."
     ],
     "on_screen": [
-     "Image gallery: 3 licensed images with attribution",
+     "Image gallery: 1 licensed images with attribution",
      "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
     ],
-    "music": "underscore"
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
    },
    {
     "code": "people",
@@ -266,15 +269,17 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "KuSzSiWV_SE",
+   "checked_by_vision_model": true,
+   "title": "Baile chino nº 8 Andacollino en la fiesta de Andacollo del 2015"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
    "restricted_attire": true,
    "from_sources": "Participants wear matching brotherhood attire designed for strenuous outdoor movement during extended processions. The group is preceded by a female flag bearer (abanderado) and guards who protect the sacred image and banner as the cofradía moves through town streets and church plazas.",
    "reference_images": [
-    "https://commons.wikimedia.org/wiki/File%3ABailarina_de_bailes_chinos%2C_antofagasta_chile.jpg",
-    "https://commons.wikimedia.org/wiki/File%3ABailarinas_de_bailes_chinos.jpg",
     "https://commons.wikimedia.org/wiki/File%3ABaile_Chino_Cruz_de_Mayo_de_Boco.jpg"
    ],
    "care": [
@@ -285,22 +290,6 @@
    ]
   },
   "images": [
-   {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Bailarina_de_bailes_chinos%2C_antofagasta_chile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Bailarina_de_bailes_chinos%2C_antofagasta_chile.jpg/1280px-Bailarina_de_bailes_chinos%2C_antofagasta_chile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "attribution": "Degu del atakama / Wikimedia Commons / CC BY-SA 4.0",
-    "license": "CC BY-SA 4.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3ABailarina_de_bailes_chinos%2C_antofagasta_chile.jpg",
-    "description": "This media has been taken in the country: Chile"
-   },
-   {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Bailarinas_de_bailes_chinos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Bailarinas_de_bailes_chinos.jpg/1280px-Bailarinas_de_bailes_chinos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "attribution": "Degu del atakama / Wikimedia Commons / CC BY-SA 4.0",
-    "license": "CC BY-SA 4.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3ABailarinas_de_bailes_chinos.jpg",
-    "description": "This media has been taken in the country: Chile"
-   },
    {
     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Baile_Chino_Cruz_de_Mayo_de_Boco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Baile_Chino_Cruz_de_Mayo_de_Boco.jpg/1280px-Baile_Chino_Cruz_de_Mayo_de_Boco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -331,8 +320,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "20 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 20,
+  "source": "26 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 26,
   "counting": "count the isometric bar out loud, then in pairs of bars",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -345,31 +334,32 @@
    "stretch one and two",
    "lift three and four",
    "shift your weight",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2",
    "move your hips side to side",
    "scrape it along the floor",
    "remember to breathe",
    "1-2-3",
    "1 and 2",
-   "criss-cross now",
-   "forward and back",
-   "plant the left foot"
+   "flag",
+   "scissors"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "context",
+   "count_in",
    "follow_along",
    "breakdown",
    "full_demo",
-   "slow_practice",
-   "music_practice"
+   "music_practice",
+   "recap"
   ],
   "steps_as_taught": []
  },
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
+  "licensed images (3 needed)",
   "licensed reference footage",
   "notable figures",
   "two or more connections"
@@ -383,6 +373,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "311303cf098b2f5e41d9fbc4951220aaf2b879f6c39276af241236122322985c",
- "hero_checked": null
+ "input_fingerprint": "4930c06406c27708d6b246667c850020df182c71a0bf67087f280092bf79f03e",
+ "hero_checked": "pass"
 }

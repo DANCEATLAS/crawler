@@ -70,8 +70,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-22",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -122,7 +122,6 @@
     "description": "Back side of Parai with the sticks used to play the instrument"
    }
   ],
-  "needs_eyes_on": true,
   "movie_ready": true,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -409,24 +408,75 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "OiHsyMfCPPk",
+   "url": "https://www.youtube.com/watch?v=OiHsyMfCPPk",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "outdoor, nighttime, public performance space with decorative lights",
+    "dancers": "group of 8 men",
+    "formation_and_space": "circle formation, moving in a counter-clockwise direction",
+    "posture": "torso upright, knees bent, weight shifted from side to side",
+    "footwork": "rhythmic stamping of feet, stepping in time with the drum beats; exact weight transfer is difficult to see due to camera movement",
+    "arms_and_hands": "arms move in coordination with the drum, one hand holds the drum frame while the other strikes it with a stick",
+    "hips_and_torso": "swaying of the torso and hips in time with the music",
+    "partnering": "none",
+    "levels_jumps_turns": "dancers occasionally squat and rise, some turns are performed",
+    "costume_and_props": "white tank tops, bright green skirts with pink borders, yellow headbands, ankle bells; each dancer carries a frame drum slung over the shoulder",
+    "cannot_infer": "low-resolution video makes it difficult to see precise footwork and weight transfer",
+    "music_heard": {
+     "instruments": [
+      "frame drum"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 12,
+      "end_s": 20,
+      "what": "dancers move in a circle while striking their drums in unison"
+     },
+     {
+      "start_s": 114,
+      "end_s": 122,
+      "what": "dancers perform a synchronized squat while continuing to play the drums"
+     },
+     {
+      "start_s": 150,
+      "end_s": 156,
+      "what": "dancers perform a low-level squatting movement while playing"
+     },
+     {
+      "start_s": 200,
+      "end_s": 208,
+      "what": "dancers perform a series of rhythmic steps while rotating in the circle"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -436,6 +486,6 @@
   "polished": false,
   "file": "episodes/parai-attam.json"
  },
- "fingerprint": "b24a94aa75891bb4",
- "updated": "2026-11-27"
+ "fingerprint": "30b3b3a771bbe333",
+ "updated": "2026-12-01"
 }

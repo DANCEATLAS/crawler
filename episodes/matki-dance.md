@@ -1,8 +1,8 @@
 # Matki Dance — episode pack
 
-*Status: draft · built 2026-11-30 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed reference footage; notable figures; lineage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; notable figures; lineage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A respected elder woman from a Malwa village, demonstrating quiet strength and perfect posture.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: A solo dancer maintains a veil over her face while balancing a stack of earthen pots on her head, moving to the rhythmic pulse of the dhol drum.
 NARRATION: This is Matki Dance. Contemporary/Living Tradition.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (A4tKSJjoVcQ)
 ON SCREEN: Title card: Matki Dance · India · Contemporary/Living Tradition
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance is a solo performance where a woman balances an earthen pot
 NARRATION: The dancer often covers her face with a veil, requiring significant spatial awareness and balance.
 NARRATION: The movement is coordinated with the beats of the dhol.
 NARRATION: Watch for Aada Nach, Khada Nach.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (A4tKSJjoVcQ)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Solo performance in a circular area
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -322,7 +322,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'A4tKSJjoVcQ', 'checked_by_vision_model': True, 'title': 'Malwa Folk Dance | Matki Dance | Madhaya Pradesh Folk Dance | Malwa Utsav | mp folk dance'}
 Images: 3 licensed — Augustus Binu/ facebook / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Sumitsurai / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: The texture of the earthenware pot, The rhythmic striking of the dhol, The shimmering embroidery of the lehenga, The circular boundary of the crowd

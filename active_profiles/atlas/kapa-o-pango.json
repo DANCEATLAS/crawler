@@ -1,0 +1,131 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Rhythmic chest thumping, arm extension, thigh slapping, and drawing hand across chest to heart.",
+      "difficulty": "intermediate",
+      "footwork": "Heavy synchronized foot stamping and grounded stance switches.",
+      "formation_and_space": "Staggered wedge or line facing directly across the field at the opposition.",
+      "hips_and_torso": "Rigid yet dynamic torso engagements during chest thumping and stance drops.",
+      "levels_and_jumps": "Low squatting levels, deep knee bends, grounded foot stamps.",
+      "partnering": "None; group unison synchronized with leader.",
+      "posture": "Deep wide squat (tūwaewae), lowered center of gravity, chest open and forward.",
+      "signature_moves": [
+        {
+          "description": "Raking hand across the upper body toward heart and lungs to draw vital breath, ending with exhalation on 'Ha'.",
+          "name": "Draw of Hauora"
+        }
+      ],
+      "tempo_feel": "Intense, commanding, accelerating call-and-response momentum.",
+      "what_to_avoid": "Avoid frivolous or disrespectful imitation, treat the gesture of hauora with respect rather than violent caricature."
+    },
+    "music_profile": {
+      "instruments": [
+        "human voice",
+        "body percussion (clapping, thigh slapping, foot stamping)"
+      ],
+      "meter": "unmetered vocal chant with strict percussive rhythm",
+      "mood_keywords": [
+        "intense",
+        "defiant",
+        "warrior-like",
+        "focused",
+        "solemn"
+      ],
+      "musical_form": "call-and-response leader-and-chorus structure ending in a unison climax",
+      "reference_recordings": [],
+      "rhythm_pattern": "call-and-response vocal shouting punctuated by body slaps and foot thuds",
+      "sound_description": "Powerful, aggressive un-amplified vocal chant delivered in unison by a group of male athletes, punctuated by heavy unison foot stamps and rhythmic body slapping.",
+      "tempo_bpm": "technique not described in sources",
+      "vocal_style": "guttural, intense shouted chant in Māori led by a soloist (kaea)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stance: Wide, deep squat with knees bent and feet grounded.",
+        "Chest Slap: Firm rhythmic slapping of the chest with open palms.",
+        "Thigh Slap: Synchronized downward slapping of hands onto thighs.",
+        "Foot Stamp: Heavy alternating or unified foot stamping onto the turf.",
+        "Vital Breath Gesture: Raking hand toward the chest and lungs while turning the head, culminating in shouting 'Ha!'."
+      ],
+      "formation": "V-shape or staggered line formation facing the opposing team, with the kaea standing at the front.",
+      "level_notes": "Requires intense physical energy, strong vocal projection, core stability, and deep respect for Māori cultural execution.",
+      "rhythm": "Accentuating heavy call-and-response rhythm in free percussive tempo driven by voice and body contact."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "321882a3368187d84b75c799bbd06db5ef7d6adac4818b4f9887cd6c040a052b",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review",
+      "Investigate: What specific cultural protocols (tikanga) must non-Māori instruction modules adhere to when demonstrating Kapa o Pango actions? Evidence needed: Consultation with Māori tikanga experts and New Zealand Rugby cultural advisors."
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:kapa-o-pango",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Kapa o Pango",
+  "open_questions": [
+    {
+      "domain": "review",
+      "id": "488f747c4895cf9e",
+      "next_evidence": "Consultation with Māori tikanga experts and New Zealand Rugby cultural advisors.",
+      "question": "What specific cultural protocols (tikanga) must non-Māori instruction modules adhere to when demonstrating Kapa o Pango actions?",
+      "source": "https://en.wikipedia.org/wiki/Kapa_o_Pango",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure interactive teaching respects sacred cultural practices and avoids unauthorized cultural appropriation."
+    }
+  ],
+  "research_file": "research_results/kapa-o-pango.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "kapa-o-pango",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kapa_o_Pango",
+    "https://www.wikidata.org/wiki/Q786497",
+    "https://es.wikipedia.org/wiki/Haka_(deporte)",
+    "https://fr.wikipedia.org/wiki/Kapa_o_Pango",
+    "https://it.wikipedia.org/wiki/Kapa_o_Pango"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

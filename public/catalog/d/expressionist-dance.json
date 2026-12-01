@@ -55,8 +55,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-10-31",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -110,7 +110,6 @@
     "description": "Photography of Hilde Holger"
    }
   ],
-  "needs_eyes_on": true,
   "movie_ready": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
@@ -375,7 +374,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -385,14 +384,63 @@
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "37sEaUhFzpI",
+   "url": "https://www.youtube.com/watch?v=37sEaUhFzpI",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "a stage with a dark background",
+    "dancers": "one woman",
+    "formation_and_space": "solo, moving across the stage floor",
+    "posture": "the torso is flexible, often bending and twisting; the dancer frequently moves from a lying or sitting position on the floor to a kneeling or standing position",
+    "footwork": "the dancer is barefoot; the footwork is not a fixed pattern but involves shifting weight, kneeling, and stepping to support the torso's movements",
+    "arms_and_hands": "the arms are used expressively, often reaching, curving, or held in tension; hands are sometimes open and expressive",
+    "hips_and_torso": "the torso is the center of movement, with frequent bends, twists, and contractions that express emotion",
+    "partnering": "none",
+    "levels_jumps_turns": "the dance uses multiple levels, including lying on the floor, sitting, kneeling, and standing; there are no jumps, but there are slow, controlled turns",
+    "costume_and_props": "a long, light-colored, flowing dress",
+    "cannot_infer": "the video is in black and white and has a vintage quality, which may obscure some details of the dancer's facial expressions or subtle muscle movements",
+    "music_heard": {
+     "instruments": [
+      "piano"
+     ],
+     "vocals": "none",
+     "tempo_feel": "slow",
+     "meter_feel": "free"
+    },
+    "signature_moments": [
+     {
+      "start_s": 6,
+      "end_s": 10,
+      "what": "the dancer is in a kneeling position, arching her back with one arm extended upward, creating a shape of tension and release"
+     },
+     {
+      "start_s": 18,
+      "end_s": 25,
+      "what": "the dancer lies on the floor, slowly moving her arms and torso in a fluid, expressive manner"
+     },
+     {
+      "start_s": 134,
+      "end_s": 140,
+      "what": "the dancer stands and performs a slow, sweeping turn with arms extended, her dress flowing with the movement"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -402,6 +450,6 @@
   "polished": false,
   "file": "episodes/expressionist-dance.json"
  },
- "fingerprint": "24eda6e9c3e81750",
- "updated": "2026-11-21"
+ "fingerprint": "9760b4b4cf9e89d4",
+ "updated": "2026-12-01"
 }

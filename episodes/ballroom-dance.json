@@ -1,0 +1,920 @@
+{
+ "slug": "ballroom-dance",
+ "name": "Ballroom dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-01T01:16:35Z",
+ "researched_at": "2026-11-30T23:18:18Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An articulate, poised senior dance examiner with rigorous attention to posture, frame, and historical technique.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Ballroom dance",
+   "Ballroom dancing",
+   "DanceSport",
+   "Standard dances",
+   "Baile de salón"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Ballroom dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Secret Language of the Ballroom",
+     "This is Ballroom dance. 16th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (zTciRj7UUlk)",
+     "Title card: Ballroom dance · United Kingdom · 16th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The first authoritative knowledge of early ballroom dances was recorded in 1588 by Jehan Tabourot in his Orchésographie, detailing French Renaissance social dances like the basse danse, branle, pavane, and galliarde.",
+     "In 1650, the minuet was introduced to Paris, dominating European ballrooms until the late eighteenth century.",
+     "King Louis XIV founded the Académie Royale de Musique et de Danse, where specific execution rules and the five basic foot positions were first formulated."
+    ],
+    "on_screen": [
+     "Map: United Kingdom · Global",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Historically reserved for aristocratic court balls and privileged social classes, ballroom dancing has transitioned into a widespread recreational, educational, and competitive activity.",
+     "Events range from local social teas and collegiate club gatherings to prestigious international competitions such as the Blackpool Dance Festival.",
+     "Equality dancesport events further emphasize inclusivity by welcoming same-sex partnerships and role reversals, celebrating social connection and athletic expression.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: MAD HOT BALLROOM trailer (https://archive.org/details/MadHotBallroomTrailer)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Ballroom dances are performed in pairs, utilizing either a closed contact position with a firm frame—typical of International Standard dances—or an open and separated position found in Latin and American Smooth styles.",
+     "Standard dances progress continuously around the room along a counter-clockwise line of dance, with dancers advancing the heel at each new step.",
+     "Latin dances utilize toe-lead footwork and maintain slightly separated, dynamic connection without constant body contact.",
+     "Watch for Natural Turn, Chasse."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (zTciRj7UUlk)",
+     "Captions name each signature move as it appears",
+     "Formation: Couples navigate counter-clockwise around the room along a shared line of dance, avoiding collisions through floor craft."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music for ballroom dance is tied directly to the rhythm, tempo, and phrasing of each specific genre, ranging from large studio orchestras playing arranged foxtrots and waltzes to Latin percussion ensembles driving sambas and rumbas.",
+     "Official ballroom records, such as those produced by Topper Records, feature full orchestral arrangements designed specifically for steady tempo and clear rhythmic phrasing.",
+     "Listen for the Full orchestra, Strings, Brass, Latin percussion.",
+     "The pulse is 3/4 and 4/4.",
+     "Characterized by a full orchestral sound featuring lush strings and brass sections, delivering a steady, predictable tempo and crisp phrasing designed to guide partner movement effortlessly."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Wonderful One — Benny Louis and his Orchestra; Adios Muchachos — Benny Louis and his Orchestra",
+     "Waveform or rhythm-pattern graphic: Strict steady rhythmic pulse matching specific dance counts (e.g., slow-quick-quick for foxtrot or 1-2-3 for waltz)"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Costumes vary significantly by school and category, with International Standard events featuring formal evening wear, tailcoats for men, and flowing floor-length gowns for women that accentuate continuous movement.",
+     "International Latin and American Rhythm categories utilize more expressive, fitted, and revealing attire designed to highlight hip and leg action.",
+     "Settings range from grand ballrooms with polished hardwood floors and mirrored walls to collegiate gymnasiums and competitive sports arenas."
+    ],
+    "on_screen": [
+     "Image gallery: 6 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historical figures include Jehan Tabourot (Thoinot-Arbeau), who documented Renaissance dance in 1588, and King Louis XIV, who established royal dance academies.",
+     "Early twentieth-century popularizers include Vernon and Irene Castle, English codifiers Josephine Bradley and Victor Silvester, and dance organizers such as Arthur Murray.",
+     "Regional adaptations include the International School, prevalent worldwide and regulated by the WDC and WDSF; the American School (Smooth and Rhythm), prominent in the United States; Australian New Vogue, featuring 15 sequence dances; and Soviet Programme dances developed in the former USSR.",
+     "Ballroom dance descends from European Renaissance court dances, French peasant dances like the minuet, and nineteenth-century partner crazes including the waltz, polka, and mazurka."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Ballroom dance is variant of Waltz: One of the foundational dances comprising the International Standard syllabus.",
+     "Ballroom dance is variant of Tango: Adapted into both International Standard and American Smooth ballroom styles.",
+     "Ballroom dance is variant of Foxtrot: A core developmental standard dance originating in the early twentieth century."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Forward walk using heel leads for Standard or toe leads for Latin",
+     "Closed change step in 3/4 time for waltz",
+     "Count it: 1-2-3-4-5-6 / quick-quick-slow.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how centuries of European court tradition transformed into a global partnered art of precision, posture, and rhythm.",
+     "Sources: 9 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Establish basic posture, frame, and weight transfer.",
+   "level": "Newcomer",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Establish basic posture, frame, and weight transfer..",
+      "Level: Newcomer. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An articulate, poised senior dance examiner with rigorous attention to posture, frame, and historical technique."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, elongated spine with elevated ribcage and controlled core engagement, maintaining a firm frame between partners in Standard styles.",
+      "Maintained in a steady 'frame' with elbows lifted and relaxed hands joined in closed or semi-open holds.",
+      "Controlled torso alignment in Standard; expressive isolated hip and pelvic action driven by leg movement in Latin styles."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6 / quick-quick-slow. The meter is 3/4 and 4/4.",
+      "Rhythm pattern: Strict steady rhythmic pulse matching specific dance counts (e.g., slow-quick-quick for foxtrot or 1-2-3 for waltz).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Forward walk using heel leads for Standard or toe leads for Latin",
+      "Step 2: Closed change step in 3/4 time for waltz",
+      "Footwork from the sources: Heel leads for new steps in Standard dances; toe-first action for new steps in Latin American dances.",
+      "Drill: Spine alignment and wall posture check"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6 / quick-quick-slow",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Basic side-to-side chassis for Latin rumba or cha-cha",
+      "Drill: Forward and backward walking with correct heel/toe leads"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6 / quick-quick-slow",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Basic weight shift side-to-side"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Breaking the partner frame, slouching the spine, erratic stepping off the line of dance, and executing unapproved open figures in strict syllabus divisions.",
+      "Teachers of this dance warn against: not changing body weight on the together steps"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated upper-body frame and arm movement exercises mimicking ballroom styling without lower-limb stress. · For children: A rhythmic matching game focusing on stepping to musical beats in pairs or circles."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper-body frame and arm movement exercises mimicking ballroom styling without lower-limb stress.",
+      "For children: A rhythmic matching game focusing on stepping to musical beats in pairs or circles."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6 / quick-quick-slow.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Establish basic posture, frame, and weight transfer..",
+      "Historically reserved for aristocratic court balls and privileged social classes, ballroom dancing has transitioned into a widespread recreational, educational, and competitive activity.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute basic box step and rhythm timing.",
+   "level": "Bronze",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute basic box step and rhythm timing..",
+      "Level: Bronze. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An articulate, poised senior dance examiner with rigorous attention to posture, frame, and historical technique."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, elongated spine with elevated ribcage and controlled core engagement, maintaining a firm frame between partners in Standard styles.",
+      "Maintained in a steady 'frame' with elbows lifted and relaxed hands joined in closed or semi-open holds.",
+      "Controlled torso alignment in Standard; expressive isolated hip and pelvic action driven by leg movement in Latin styles."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6 / quick-quick-slow. The meter is 3/4 and 4/4.",
+      "Rhythm pattern: Strict steady rhythmic pulse matching specific dance counts (e.g., slow-quick-quick for foxtrot or 1-2-3 for waltz).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Forward walk using heel leads for Standard or toe leads for Latin",
+      "Step 2: Closed change step in 3/4 time for waltz",
+      "Drill: Box step breakdown in 3/4 waltz time"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6 / quick-quick-slow",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Basic side-to-side chassis for Latin rumba or cha-cha",
+      "Natural Turn: A progressive turning figure moving clockwise around the floor in waltz and standard dances.",
+      "Chasse: A triple-step side movement used to transition weight across beats.",
+      "Drill: Partner connection and frame maintenance drill"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6 / quick-quick-slow",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Progressive forward change steps"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Breaking the partner frame, slouching the spine, erratic stepping off the line of dance, and executing unapproved open figures in strict syllabus divisions.",
+      "Teachers of this dance warn against: not changing body weight on the together steps"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated upper-body frame and arm movement exercises mimicking ballroom styling without lower-limb stress. · For children: A rhythmic matching game focusing on stepping to musical beats in pairs or circles."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper-body frame and arm movement exercises mimicking ballroom styling without lower-limb stress.",
+      "For children: A rhythmic matching game focusing on stepping to musical beats in pairs or circles."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6 / quick-quick-slow.",
+      "Full tempo, the whole sequence, twice. Formation: Couples navigate counter-clockwise around the room along a shared line of dance, avoiding collisions through floor craft."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute basic box step and rhythm timing..",
+      "Key historical figures include Jehan Tabourot (Thoinot-Arbeau), who documented Renaissance dance in 1588, and King Louis XIV, who established royal dance academies.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Introduce turns and line-of-dance progression.",
+   "level": "Silver",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Introduce turns and line-of-dance progression..",
+      "Level: Silver. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An articulate, poised senior dance examiner with rigorous attention to posture, frame, and historical technique."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, elongated spine with elevated ribcage and controlled core engagement, maintaining a firm frame between partners in Standard styles.",
+      "Maintained in a steady 'frame' with elbows lifted and relaxed hands joined in closed or semi-open holds.",
+      "Controlled torso alignment in Standard; expressive isolated hip and pelvic action driven by leg movement in Latin styles."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6 / quick-quick-slow. The meter is 3/4 and 4/4.",
+      "Rhythm pattern: Strict steady rhythmic pulse matching specific dance counts (e.g., slow-quick-quick for foxtrot or 1-2-3 for waltz).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Closed change step in 3/4 time for waltz",
+      "Step 2: Basic side-to-side chassis for Latin rumba or cha-cha",
+      "Drill: Natural turn footwork sequence"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6 / quick-quick-slow",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Natural Turn: A progressive turning figure moving clockwise around the floor in waltz and standard dances.",
+      "Chasse: A triple-step side movement used to transition weight across beats.",
+      "Drill: Floor craft and navigation spacing drill"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6 / quick-quick-slow",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Chasse timing exercises"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Breaking the partner frame, slouching the spine, erratic stepping off the line of dance, and executing unapproved open figures in strict syllabus divisions.",
+      "Teachers of this dance warn against: not changing body weight on the together steps"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated upper-body frame and arm movement exercises mimicking ballroom styling without lower-limb stress. · For children: A rhythmic matching game focusing on stepping to musical beats in pairs or circles."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper-body frame and arm movement exercises mimicking ballroom styling without lower-limb stress.",
+      "For children: A rhythmic matching game focusing on stepping to musical beats in pairs or circles."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6 / quick-quick-slow.",
+      "Full tempo, the whole sequence, twice. Formation: Couples navigate counter-clockwise around the room along a shared line of dance, avoiding collisions through floor craft."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Introduce turns and line-of-dance progression..",
+      "Ballroom dance descends from European Renaissance court dances, French peasant dances like the minuet, and nineteenth-century partner crazes including the waltz, polka, and mazurka.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "3/4 and 4/4",
+  "rhythm_pattern": "Strict steady rhythmic pulse matching specific dance counts (e.g., slow-quick-quick for foxtrot or 1-2-3 for waltz)",
+  "instruments": [
+   "Full orchestra",
+   "Strings",
+   "Brass",
+   "Latin percussion"
+  ],
+  "vocal_style": "Instrumental arrangements preferred for practice and competition; occasional vocal recordings in popular social genres",
+  "musical_form": "Structured dance phrasing often organized in 8-measure musical phrases",
+  "mood": [
+   "elegant",
+   "steady",
+   "rhythmic",
+   "orchestral",
+   "formal"
+  ],
+  "sound_description": "Characterized by a full orchestral sound featuring lush strings and brass sections, delivering a steady, predictable tempo and crisp phrasing designed to guide partner movement effortlessly.",
+  "listen_before_composing": [
+   "Wonderful One — Benny Louis and his Orchestra",
+   "Adios Muchachos — Benny Louis and his Orchestra"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Ballroom dance (United Kingdom). Meter 3/4 and 4/4. Rhythm pattern: Strict steady rhythmic pulse matching specific dance counts (e.g., slow-quick-quick for foxtrot or 1-2-3 for waltz). Instruments: Full orchestra, Strings, Brass, Latin percussion. Vocal style: Instrumental arrangements preferred for practice and competition; occasional vocal recordings in popular social genres. Form: Structured dance phrasing often organized in 8-measure musical phrases. Mood: elegant, steady, rhythmic, orchestral, formal. It should sound like this: Characterized by a full orchestral sound featuring lush strings and brass sections, delivering a steady, predictable tempo and crisp phrasing designed to guide partner movement effortlessly. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "zTciRj7UUlk",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Costumes vary significantly by school and category, with International Standard events featuring formal evening wear, tailcoats for men, and flowing floor-length gowns for women that accentuate continuous movement. International Latin and American Rhythm categories utilize more expressive, fitted, and revealing attire designed to highlight hip and leg action. Settings range from grand ballrooms with polished hardwood floors and mirrored walls to collegiate gymnasiums and competitive sports arenas.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABallroom_dance_exhibition.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AMIT_2006_Latin_Intermediate.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AVernon_and_Irene_Castle2.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Ballroom_dance_exhibition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ballroom_dance_exhibition.jpg/1280px-Ballroom_dance_exhibition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "che / Wikimedia Commons / CC BY-SA 2.5",
+    "license": "CC BY-SA 2.5",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABallroom_dance_exhibition.jpg",
+    "description": "Classical dance exhibition on a ball in the Prague Congress Center. A ballroom tango."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/MIT_2006_Latin_Intermediate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/MIT_2006_Latin_Intermediate.jpg/1280px-MIT_2006_Latin_Intermediate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Nathaniel C. Sheetz / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMIT_2006_Latin_Intermediate.jpg",
+    "description": "Latin dancing (intermediate) at the 2006 MIT Ballroom Dance Competition"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Vernon_and_Irene_Castle2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Vernon_and_Irene_Castle2.jpg/1280px-Vernon_and_Irene_Castle2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Johnston, Frances Benjamin, 1864-1952, photographer. / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AVernon_and_Irene_Castle2.jpg",
+    "description": "Dancers Vernon and Irene Castle.  Gelatin silver print."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Cha-Cha-Cha_Valente_Cruz_9543.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Cha-Cha-Cha_Valente_Cruz_9543.JPG/1280px-Cha-Cha-Cha_Valente_Cruz_9543.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Ailura / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACha-Cha-Cha_Valente_Cruz_9543.JPG",
+    "description": "Austrian Open Championships Vienna, 2012 WDSF World Dancesport Championships Latin 16.-18. November 2012\n\n\n\n\n\n\nThe making of this work was supported by Wikimedia Austria.\nFor other files made with the support of Wikimedia Austria, please see the category Supported by Wikimedia Österreich.\n\n\n\n\n\n\nPersonality rights\n\nPersonality rightsPersonality rights warningAlthough this work is freely licensed or"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Michael_Foskett_%26_Nika_Vlasenko_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Michael_Foskett_%26_Nika_Vlasenko_2.JPG/1280px-Michael_Foskett_%26_Nika_Vlasenko_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Michaelfoskett / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMichael_Foskett_%26_Nika_Vlasenko_2.JPG",
+    "description": "WDC World Youth (Under 21) Champions 2013, Michael Foskett &amp; Nika Vlasenko"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Colligate_ballroom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Colligate_ballroom.jpg/1280px-Colligate_ballroom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Liza / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AColligate_ballroom.jpg",
+    "description": "A couple of people waiting to dance."
+   }
+  ],
+  "footage": [
+   {
+    "title": "MAD HOT BALLROOM trailer",
+    "url": "https://archive.org/details/MadHotBallroomTrailer",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "\"ARTHUR MURRAY STEPS IN THE RUMBA & MAMBO \" 1940s DANCE INSTRUCTIONAL FILM LATIN DANCING 50934",
+    "url": "https://archive.org/details/50934-the-arthur-murray-steps-in-the-rumba-mamba",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "how to ballroom dance",
+    "url": "https://archive.org/details/HowToBallroomDance",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Federal Theatre In San Francisco Circa 1936",
+    "url": "https://archive.org/details/FederalTheatreInSanFranciscoCirca1936",
+    "year": 1936,
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Polished hardwood ballroom floors reflecting crystal chandeliers",
+   "Tailcoats and sweeping floating chiffon gowns",
+   "Close-up of precise heel and toe foot articulation",
+   "Couples moving in unison along a circular line of dance"
+  ],
+  "costume_notes": "Costumes vary significantly by school and category, with International Standard events featuring formal evening wear, tailcoats for men, and flowing floor-length gowns for women that accentuate continuous movement. International Latin and American Rhythm categories utilize more expressive, fitted, and revealing attire designed to highlight hip and leg action. Settings range from grand ballrooms with polished hardwood floors and mirrored walls to collegiate gymnasiums and competitive sports arenas.",
+  "setting_notes": "Historically reserved for aristocratic court balls and privileged social classes, ballroom dancing has transitioned into a widespread recreational, educational, and competitive activity. Events range from local social teas and collegiate club gatherings to prestigious international competitions such as the Blackpool Dance Festival. Equality dancesport events further emphasize inclusivity by welcoming same-sex partnerships and role reversals, celebrating social connection and athletic expression.",
+  "map": {
+   "country": "United Kingdom",
+   "region": "Global",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4-5-6 / quick-quick-slow",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, back",
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "change body weight",
+   "left leg forward",
+   "triple step"
+  ],
+  "common_mistakes": [
+   "not changing body weight on the together steps"
+  ],
+  "segment_order": [
+   "intro",
+   "breakdown"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Box Step",
+    "counts": "6 steps",
+    "description": "Forward, side, together, back, side, together"
+   },
+   {
+    "name": "Triple Step",
+    "counts": "3 steps",
+    "description": "Three small steps with weight change at the end"
+   },
+   {
+    "name": "Rock Step",
+    "counts": "2 steps",
+    "description": "Rocking weight back and forth between feet"
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ballroom_dance",
+  "https://www.wikidata.org/wiki/Q1085001",
+  "https://es.wikipedia.org/wiki/Baile_de_salón",
+  "https://fr.wikipedia.org/wiki/Danse_de_salon",
+  "https://pt.wikipedia.org/wiki/Dança_de_salão",
+  "https://it.wikipedia.org/wiki/Ballo_da_sala",
+  "https://archive.org/details/sim_after-dark_1961-07_2_7",
+  "https://archive.org/details/sim_after-dark_1961-12_2_12",
+  "https://archive.org/details/sim_after-dark_1961-10_2_10"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "6df2dae2f571a0cb76cf3c84ca81d6489ce946d520b0144423c8fe9e17b1e98a",
+ "hero_checked": "pass"
+}

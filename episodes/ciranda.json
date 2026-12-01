@@ -2,7 +2,7 @@
  "slug": "ciranda",
  "name": "Ciranda",
  "pack_version": "e2",
- "built_at": "2026-11-29T20:12:41Z",
+ "built_at": "2026-12-01T01:16:36Z",
  "researched_at": "2026-11-28T18:45:53Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -319,7 +319,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: ficar fazendo o passo da ciranda sem sair do lugar"
+      "Teachers of this dance warn against: ficar fazendo o passo da ciranda sem sair do lugar",
+      "Teachers of this dance warn against: confusing the front and back stepping sequence"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -462,7 +463,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: ficar fazendo o passo da ciranda sem sair do lugar"
+      "Teachers of this dance warn against: ficar fazendo o passo da ciranda sem sair do lugar",
+      "Teachers of this dance warn against: confusing the front and back stepping sequence"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -606,7 +608,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: ficar fazendo o passo da ciranda sem sair do lugar"
+      "Teachers of this dance warn against: ficar fazendo o passo da ciranda sem sair do lugar",
+      "Teachers of this dance warn against: confusing the front and back stepping sequence"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -779,8 +782,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4 / 1-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -791,16 +794,21 @@
   "cues": [
    "pisa na frente e atrs",
    "gira gira gira junto",
-   "balano balano balano junto"
+   "balano balano balano junto",
+   "cruza abre cruza abre",
+   "chuto cruzo abro cruzo"
   ],
   "common_mistakes": [
-   "ficar fazendo o passo da ciranda sem sair do lugar"
+   "ficar fazendo o passo da ciranda sem sair do lugar",
+   "confusing the front and back stepping sequence"
   ],
   "segment_order": [
    "intro",
    "context",
+   "follow_along",
+   "breakdown",
    "full_demo",
-   "breakdown"
+   "music_practice"
   ],
   "steps_as_taught": [
    {
@@ -817,6 +825,11 @@
     "name": "Ciranda",
     "counts": "8",
     "description": "Passo em que se pisa na frente e atrás para se deslocar na roda."
+   },
+   {
+    "name": "Passo Tradicional de Ciranda",
+    "counts": "1-2-3-4",
+    "description": "Cross behind, open, cross in front, open"
    }
   ]
  },
@@ -835,6 +848,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "63d2a97fd4aed6bc5f12453cf32f18228e9a8cc1acfcd73c1ae6be7283db0015",
+ "input_fingerprint": "c7a10c4137490844ef08cef9a53ea651d398a038e3a0022140bb934a26caba42",
  "hero_checked": "pass"
 }

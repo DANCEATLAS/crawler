@@ -1,6 +1,6 @@
 # Urban Kiz — episode pack
 
-*Status: draft · built 2026-11-24 · judge 10.0 · 11/11 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 10.0 · 11/11 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; two or more connections
 
@@ -28,6 +28,7 @@ MUSIC: underscore
 ### 3. When it is danced (60 s) · `occasion`
 NARRATION: Urban Kiz functions as a modern social partner dance.
 NARRATION: Its development and naming reflected an intentional effort to carve out a distinct identity for dancers blending street dance dynamics with partnered connection, separating it from traditional Angolan Kizomba while maintaining historical lineage.
+NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 

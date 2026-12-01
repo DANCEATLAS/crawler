@@ -1,6 +1,6 @@
 # Country Swing — episode pack
 
-*Status: draft · built 2026-11-24 · judge 9.0 · 5/5 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.0 · 5/5 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; notable figures; two or more connections
 
@@ -28,6 +28,7 @@ MUSIC: underscore
 ### 3. When it is danced (60 s) · `occasion`
 NARRATION: It is a social, recreational dance used for entertainment and partner interaction.
 NARRATION: It serves as a high-energy alternative to the more structured Two-Step, allowing for greater individual expression through acrobatic moves.
+NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 

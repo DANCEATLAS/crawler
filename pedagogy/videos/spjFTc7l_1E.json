@@ -157,5 +157,86 @@
   ],
   "distinctive_method": "Breaking down every movement exclusively from the perspective of the leader's arm and hand pressure without covering footwork."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-01T00:25:50Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "Different leading techniques for Sokkie beginner moves.",
+    "cannot_tell": "Feet movements and counts.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:17",
+      "name": "Forward Travel",
+      "counts": "",
+      "feet": "The man pushes the lady forward, causing her to step backward.",
+      "body": "The man uses the palm of his right hand to apply pressure to the lady's back."
+     },
+     {
+      "t": "1:05",
+      "name": "Student Basic Opening Up",
+      "counts": "",
+      "feet": "The lady steps backward while the man steps forward.",
+      "body": "The man pulls with his fingers to signal the lady to open up, then uses his right palm to push her back in front of him."
+     },
+     {
+      "t": "1:44",
+      "name": "The Throw-Out",
+      "counts": "",
+      "feet": "The man pushes the lady backward with his right palm while extending his left arm.",
+      "body": "The man keeps his left arm extended with a slightly bent elbow and activated bicep."
+     },
+     {
+      "t": "2:11",
+      "name": "Basic Link",
+      "counts": "",
+      "feet": "The man pulls the lady directly toward him.",
+      "body": "The man opens his left arm to take hold of the lady's scapula, then uses his right arm to pull her back in front of him."
+     },
+     {
+      "t": "2:52",
+      "name": "Tilt / Sway at the Corner",
+      "counts": "",
+      "feet": "The couple shifts their weight to turn.",
+      "body": "The man tilts his frame slightly to the left to indicate the direction of the turn."
+     }
+    ],
+    "pattern": "The steps are variations of the basic Sokkie dance, focusing on leading the lady through different movements.",
+    "cannot_tell": "The video does not provide specific counts for the steps, and the speed of the dance is not explicitly stated.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ },
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:50:48Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Instructional video on leading techniques for the partner dance Sokkie.",
+    "why": "The video teaches specific lead mechanics for Sokkie, which is a social partner dance where leading techniques are essential components of the style.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

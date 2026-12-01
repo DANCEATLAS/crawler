@@ -1,13 +1,121 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex weight changes",
+          "High-speed tempos"
+        ],
+        "counts": "Simple 4-count steps",
+        "duration_minutes": "3",
+        "game_version": "Call-and-response freeze dance matching the Charleston rhythm"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep knee flexion",
+          "Fast pivots",
+          "High kicks",
+          "Balance loss risks"
+        ],
+        "counts": "4 counts instead of 8",
+        "seated_version": "Seated foot twists and arm swings",
+        "standing_version": "Supported standing weight shifts holding a stable chair",
+        "tempo_and_range": "Reduced tempo to 100 BPM with smaller foot range"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Check for correct weight transfer on counts 3-4 and 7-8 versus accidental full weight on touch counts",
+          "source": "https://en.wikipedia.org/wiki/Charleston_(dance)"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Basic solo Charleston weight shift and foot twist",
+          "source": "https://en.wikipedia.org/wiki/Charleston_(dance)"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Basic cardiovascular stamina and lower-limb coordination for fast tempos",
+          "source": "https://fr.wikipedia.org/wiki/Charleston_(danse)"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Solo jam circles, closed partner holds, and side-by-side group formations",
+          "source": "https://en.wikipedia.org/wiki/Charleston_(dance)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms swing forward and back opposite to stepping legs; elbows bent, hands held at right angles from wrists.",
+      "difficulty": "intermediate",
+      "footwork": "Feet turned inward and outward in alternating X and O leg positions, stepping and touching on counts.",
+      "formation_and_space": "Solo, closed partner position, side-by-side, jockey position, tandem, or jam circle lines.",
+      "hips_and_torso": "Isolated movements of hips, thighs, and buttocks; torso occasionally trembling.",
+      "levels_and_jumps": "Ranging from low foot-twists to high kicks, Savoy kicks, and stunt moves.",
+      "partnering": "Connected via closed frame, hip contact, or joined hands at hip/shoulder height.",
+      "posture": "Torso slightly inclined forward, knees slightly flexed, continuous weight shifting between legs.",
+      "signature_moves": [
+        {
+          "description": "Alternating turning knees and feet inward and outward.",
+          "name": "X-O Legs"
+        },
+        {
+          "description": "Partners open out from closed position, touching at the hips while swinging arms and legs in unison.",
+          "name": "Side-by-Side Charleston"
+        }
+      ],
+      "tempo_feel": "Rapid, urgent, and exhilarating.",
+      "what_to_avoid": "Stiff torso, locked knees, rigid non-swinging arms."
+    },
+    "music_profile": {
+      "instruments": [
+        "stride piano",
+        "drums",
+        "brass",
+        "reeds"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "energetic",
+        "exuberant",
+        "defiant",
+        "fast"
+      ],
+      "musical_form": "Ragtime-derived popular song structure and stride piano rolls",
+      "reference_recordings": [
+        {
+          "artist": "James P. Johnson",
+          "title": "The Charleston"
+        },
+        {
+          "artist": "Golden Gate Orchestra",
+          "title": "The Charleston"
+        }
+      ],
+      "rhythm_pattern": "Syncopated clave rhythm and habanera-infused hot jazz beat",
+      "sound_description": "A driving stride piano lays down a relentless syncopated pulse underscored by punchy brass and percussion, designed for high-velocity physical release.",
+      "tempo_bpm": "200-300+ BPM for solo 20s; 50-75 bars per minute",
+      "vocal_style": "Hot jazz vocal styling"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Touch left foot behind without shifting weight on counts 1-2",
+        "Return feet to standing position and shift weight on counts 3-4",
+        "Touch right foot in front without shifting weight on counts 5-6",
+        "Return feet to standing position and shift weight on counts 7-8"
+      ],
+      "formation": "Solo, facing partner in closed/side-by-side/tandem position, or in loose circle/lines",
+      "level_notes": "Begins with slow walking weight-shifts in place, scaling up to high-velocity foot twists and athletic aerials at tempos above 200 BPM.",
+      "rhythm": "Syncopated 4/4 meter incorporating the clave rhythm"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b4faa2b6d1f050cff6a65f27b97dd97b1f80b3c4df11815ed4cfdab99ae8ac6e",
+  "fingerprint": "687a2677bc63e86443a19f5749d45793030be51bc4c37aced8a6b24c23f8fcd9",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +123,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "Investigate: What specific micro-variations distinguish surviving regional European Charleston adaptations from 1920s Harlem footage? Evidence needed: Comparative oral histories and contemporaneous European instructional film analysis."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +150,18 @@
   ],
   "music_options": [],
   "name": "Charleston",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "b7ccbadfdc3399d5",
+      "next_evidence": "Comparative oral histories and contemporaneous European instructional film analysis.",
+      "question": "What specific micro-variations distinguish surviving regional European Charleston adaptations from 1920s Harlem footage?",
+      "source": "https://fr.wikipedia.org/wiki/Charleston_(danse)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Clarifies local technique divergence across international scenes."
+    }
+  ],
+  "research_file": "research_results/charleston.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +173,12 @@
   "slug": "charleston",
   "sources": [
     "https://en.wikipedia.org/wiki/Charleston_(dance)",
-    "Source: Charleston (dance) on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Charleston_(dance)"
+    "https://www.wikidata.org/wiki/Q1066703",
+    "https://es.wikipedia.org/wiki/Charlestón",
+    "https://fr.wikipedia.org/wiki/Charleston_(danse)",
+    "https://pt.wikipedia.org/wiki/Charleston_(dança)",
+    "https://de.wikipedia.org/wiki/Charleston_(Tanz)",
+    "https://archive.org/details/TheComingFury"
   ],
   "state": "researching",
   "video_evidence": [

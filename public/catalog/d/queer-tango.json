@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "queer-tango",
  "name": "Queer Tango",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AR"
@@ -291,15 +291,10 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
    "rhythm": "lesson",
@@ -387,12 +382,15 @@
    ],
    "steps": [
     {
-     "name": "follower cross",
-     "description": "The free leg crosses over the supporting leg and replaces the axis."
+     "name": "Ocho atrás",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "The leader and follower alternate weight between their feet, stepping back and to the side, with the follower crossing their free leg over the supporting leg on counts 3 and 7.; The partners maintain ",
+     "t": "10:48",
+     "seconds": 648
     },
     {
-     "name": "ocho atrás",
-     "description": "A pivot followed by a step backwards."
+     "name": "follower cross",
+     "description": "The free leg crosses over the supporting leg and replaces the axis."
     }
    ],
    "cues": [
@@ -427,6 +425,18 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.5,
+    "from_s": 223,
+    "to_s": 703,
+    "asked_on": "2026-12-01",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -500,6 +510,6 @@
   "polished": false,
   "file": "episodes/queer-tango.json"
  },
- "fingerprint": "86b9aaf4895b88b6",
- "updated": "2026-11-27"
+ "fingerprint": "2b4bef2ab3d87a10",
+ "updated": "2026-12-01"
 }

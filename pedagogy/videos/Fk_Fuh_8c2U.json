@@ -172,5 +172,37 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-01T00:21:38Z",
+  "window": {
+   "start_s": 58,
+   "end_s": 538,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "a continuous alternating cycle of hand and wrist whips and tunnels that can be transitioned in various directions",
+    "cannot_tell": "feet are out of frame throughout the video",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The steps are continuous, repeating movements that can be combined and transitioned into each other.",
+    "cannot_tell": "The video is a close-up of the teacher's upper body, so the feet are not visible. The speed of the movements is not specified, and the video is in English.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
  }
 }

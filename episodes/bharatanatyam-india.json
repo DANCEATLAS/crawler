@@ -1,0 +1,536 @@
+{
+ "slug": "bharatanatyam-india",
+ "name": "Bharatanatyam",
+ "pack_version": "e2",
+ "built_at": "2026-12-01T01:16:35Z",
+ "researched_at": "2026-11-30T23:34:52Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A rigorous, classically trained Bharatanatyam guru emphasizing precision, discipline, and cultural history.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Bharatanatyam",
+   "Sadir",
+   "Sadir Attam",
+   "Dasiattam",
+   "Bharat Natyam"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Bharatanatyam",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Fire Within: Unlocking Bharatanatyam's Ancient Geometry",
+     "This is Bharatanatyam. Roots in Natya Shastra (500 BCE-200 CE); modern revival 1930s."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (vDmv5yg-X9M)",
+     "Title card: Bharatanatyam · India · Roots in Natya Shastra (500 BCE-200 CE); modern revival 1930s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The theoretical foundations of Bharatanatyam are anchored in the Sanskrit Natya Shastra and early Tamil literary works such as the Silappatikaram.",
+     "For centuries, the dance was practiced primarily in South Indian Hindu temples by devadasis.",
+     "Under British colonial rule, the practice faced severe moral policing and was banned in 1910."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Traditionally offered as a form of worship (bhoda and bhakti) to Hindu deities, particularly Shiva in his manifestation as Nataraja, the cosmic dancer.",
+     "It represents the fire element within the human body, symbolizing spiritual transformation, devotion, and the eternal rhythm of creation and destruction.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Bharatanatyam - Learn Asamyuta Hasta (Video Lesson for Beginners).webm (https://upload.wikimedia.org/wikipedia/commons/f/fb/Bharatanatyam_-_Learn_Asamyuta_Hasta_%28Video_Lesson_for_Beginners%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance relies on distinct body positions, most notably araimandi, a semi-seated posture with open heels and bent knees.",
+     "Movement is built on adavus, which combine footwork, body level (sthana), and hand gestures (hasta).",
+     "Performances integrate three streams: nritta (pure abstract rhythm), nritya (expressive storytelling through mudras and facial expressions), and natya (drama).",
+     "Watch for Araimandi, Teermanam."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (vDmv5yg-X9M)",
+     "Captions name each signature move as it appears",
+     "Formation: Solo performer utilizing geometric lines and diagonal paths across the stage"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Bharatanatyam is inseparable from Carnatic classical music.",
+     "The musical ensemble is led by the nattuvanar—typically the dancer's guru—who acts as the conductor and plays the nattuvangam cymbals.",
+     "Listen for the Mridangam, Nattuvangam cymbals, Flute, Violin.",
+     "Vibrant Carnatic vocal melodies accompanied by the sharp metallic strike of nattuvangam cymbals, the resonant beat of the mridangam drum, and melodic lines from the flute or violin."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Carnatic tala cycles"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dancers wear a vibrant, pleated silk sari tailored specifically for freedom of movement during deep knee bends.",
+     "The costume is complemented by elaborate temple jewellery adorning the hair, ears, neck, and arms, alongside ghungroos (ankle bells) worn to accentuate the rhythmic footwork."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historical and revivalist figures include the Thanjavur Quartet, who formalized the modern performance repertoire in the 19th century, E. Krishna Iyer, who defended the art during the colonial ban, Rukmini Devi Arundale, founder of the Kalakshetra foundation who purified and standardized the aesthetic, and renowned performers like Balasaraswati and Yamini Krishnamurti.",
+     "Different lineages or banis—such as the Pandanallur, Thanjavur, and Kalakshetra styles—characterize distinct approaches to spatial lines, angularity, and the balance between pure technique and expressive abhinaya.",
+     "Directly descended from Sadir, Sadiraattam, and Dasiattam, ancient temple performance arts of Tamil Nadu."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Bharatanatyam is parent of Sadir: Historical precursor dance form from which modern Bharatanatyam was standardized."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Bharatanatyam originated as a sacred temple ritual dedicated to Hindu deities like Nataraja and must be approached with cultural reverence; outsiders should avoid treating sacred gestures and devotional themes as mere secular entertainment."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore how South India's ancient temple dance translates divine mythology into rigorous geometric movement and expressive art.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Carnatic tala cycles",
+  "instruments": [
+   "Mridangam",
+   "Nattuvangam cymbals",
+   "Flute",
+   "Violin",
+   "Veena",
+   "Tambura"
+  ],
+  "vocal_style": "Carnatic classical singing",
+  "musical_form": "Carnatic classical compositions",
+  "mood": [
+   "devotional",
+   "rhythmic",
+   "expressive",
+   "energetic"
+  ],
+  "sound_description": "Vibrant Carnatic vocal melodies accompanied by the sharp metallic strike of nattuvangam cymbals, the resonant beat of the mridangam drum, and melodic lines from the flute or violin.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Bharatanatyam (India). Rhythm pattern: Carnatic tala cycles. Instruments: Mridangam, Nattuvangam cymbals, Flute, Violin, Veena, Tambura. Vocal style: Carnatic classical singing. Form: Carnatic classical compositions. Mood: devotional, rhythmic, expressive, energetic. It should sound like this: Vibrant Carnatic vocal melodies accompanied by the sharp metallic strike of nattuvangam cymbals, the resonant beat of the mridangam drum, and melodic lines from the flute or violin. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "vDmv5yg-X9M",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Dancers wear a vibrant, pleated silk sari tailored specifically for freedom of movement during deep knee bends. The costume is complemented by elaborate temple jewellery adorning the hair, ears, neck, and arms, alongside ghungroos (ankle bells) worn to accentuate the rhythmic footwork.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABharatanatyam_danseuse.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AHasthamudra11.JPG",
+    "https://commons.wikimedia.org/wiki/File%3AHasthamudra17.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Bharatanatyam_danseuse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Bharatanatyam_danseuse.jpg/1280px-Bharatanatyam_danseuse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "https://www.flickr.com/photos/dalbera/ / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABharatanatyam_danseuse.jpg",
+    "description": "Bharatanatyam dancer Rama Vaidyanathan"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Hasthamudra11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Hasthamudra11.JPG/1280px-Hasthamudra11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Aruna at ml.wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHasthamudra11.JPG",
+    "description": "ഹംസാസ്യഹസ്തം"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Hasthamudra17.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Hasthamudra17.JPG/1280px-Hasthamudra17.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Aruna at Malayalam Wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHasthamudra17.JPG",
+    "description": "പദ്മകോശഹസ്തം"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Hasthamudra18.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Hasthamudra18.JPG/1280px-Hasthamudra18.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Aruna at ml.wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHasthamudra18.JPG",
+    "description": "തൃശൂലഹസ്തം"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Hasthamudra19.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Hasthamudra19.JPG/1280px-Hasthamudra19.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Aruna at ml.wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHasthamudra19.JPG",
+    "description": "അലപദ്മഹസ്തം"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Hasthamudra8.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Hasthamudra8.JPG/1280px-Hasthamudra8.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Aruna at ml.wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHasthamudra8.JPG",
+    "description": "അഞലി ഹസ്തം"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Hasthamudra7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Hasthamudra7.JPG/1280px-Hasthamudra7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Aruna at Malayalam Wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHasthamudra7.JPG",
+    "description": "താമ്രചൂഡഹസ്തം"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Bharathanatyam_By_Ranjitha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Bharathanatyam_By_Ranjitha.jpg/1280px-Bharathanatyam_By_Ranjitha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Kamranahmedar / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABharathanatyam_By_Ranjitha.jpg",
+    "description": "Bharatanatyam originated in southern India in the state of Tamilnadu. It started as a temple dance tradition called Dasiyattam (the dance of the maid-servants) 2000 years ago and is perhaps the most advanced and evolved dance form of all the classical Indian dance forms. \nThe name Bharatanatyam is a simple derivation from the four most important aspects of dance (in Sanskrit). These are: Bha from "
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Bharatanatyam - Learn Asamyuta Hasta (Video Lesson for Beginners).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Bharatanatyam_-_Learn_Asamyuta_Hasta_%28Video_Lesson_for_Beginners%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "Kalavenue / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:Bharatanatyam - Learn Slokas from Abhinayadarpanam (Video Lesson for Beginners).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Bharatanatyam_-_Learn_Slokas_from_Abhinayadarpanam_%28Video_Lesson_for_Beginners%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "Kalavenue / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:Bharatanatyam at Sri Raghavendra Swamy Mutt, RR Nagar (2024) 03.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Bharatanatyam_at_Sri_Raghavendra_Swamy_Mutt%2C_RR_Nagar_%282024%29_03.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Gpkp / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Wikimania 2022 - Bharatanatyam Dance Performance.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Wikimania_2022_-_Bharatanatyam_Dance_Performance.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Wikimania 2022 / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Double hand gestures lesson in Bharatanatyam dance (2019).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Double_hand_gestures_lesson_in_Bharatanatyam_dance_%282019%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "ANTARA BHADRA - SRADDHANJALI / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:Maadu Meikkum Kanne- Bharatanatyam dance by Dr. Rddhima Jilsu.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Maadu_Meikkum_Kanne-_Bharatanatyam_dance_by_Dr._Rddhima_Jilsu.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "Dr. Rddhima Jilsu / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "Bharatanatyam DVD Bharata.Natyam.Bharatnatyam.Bharathanatyam",
+    "url": "https://archive.org/details/Bharatanatyam.Bharata.Natyam.Bharatnatyam.Bharathanatyam",
+    "year": 2005,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/2.5/in/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "www.JayQ.org - Classical_Indian_Dance_DVD_trailers_Bharatanatyam_Bharatnatyam_Bharathanatyam_Bharata_natyam_video",
+    "url": "https://archive.org/details/2_Classical_Indian_Dance_DVD_trailers_Bharatanatyam_Bharatnatyam_Bharathanatyam_Bharata_natyam_video",
+    "year": 2000,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/2.5/in/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Bronze Nataraja statue",
+   "Intricate temple stone carvings",
+   "Ghungroo ankle bells",
+   "Vibrant pleated silk costume"
+  ],
+  "costume_notes": "Dancers wear a vibrant, pleated silk sari tailored specifically for freedom of movement during deep knee bends. The costume is complemented by elaborate temple jewellery adorning the hair, ears, neck, and arms, alongside ghungroos (ankle bells) worn to accentuate the rhythmic footwork.",
+  "setting_notes": "Traditionally offered as a form of worship (bhoda and bhakti) to Hindu deities, particularly Shiva in his manifestation as Nataraja, the cosmic dancer. It represents the fire element within the human body, symbolizing spiritual transformation, devotion, and the eternal rhythm of creation and destruction.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: full",
+   "repetitions per step: about 1"
+  ],
+  "cues": [
+   "flag",
+   "scissors",
+   "peacock",
+   "half moon",
+   "fist",
+   "heroism",
+   "snake's head",
+   "lotus bud"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "breakdown"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "pataaka",
+    "counts": "",
+    "description": "flag"
+   },
+   {
+    "name": "tripataaka",
+    "counts": "",
+    "description": "three parts of flag"
+   },
+   {
+    "name": "ardhapataaka",
+    "counts": "",
+    "description": "half flag"
+   },
+   {
+    "name": "kartareemukha",
+    "counts": "",
+    "description": "scissors"
+   },
+   {
+    "name": "mayura",
+    "counts": "",
+    "description": "peacock"
+   },
+   {
+    "name": "ardhachandra",
+    "counts": "",
+    "description": "half moon"
+   },
+   {
+    "name": "araala",
+    "counts": "",
+    "description": "peak of the mountain"
+   },
+   {
+    "name": "shukatunda",
+    "counts": "",
+    "description": "parrot's beak"
+   },
+   {
+    "name": "mushti",
+    "counts": "",
+    "description": "fist"
+   },
+   {
+    "name": "shikara",
+    "counts": "",
+    "description": "heroism"
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bharatanatyam",
+  "https://www.wikidata.org/wiki/Q334156",
+  "https://es.wikipedia.org/wiki/Bharatanatyam",
+  "https://fr.wikipedia.org/wiki/Bharata_natyam",
+  "https://pt.wikipedia.org/wiki/Bharatanatyam",
+  "https://de.wikipedia.org/wiki/Bharatanatyam"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "7056964e01e58e1cb9c2b7f4c5eceb07953318bc014d3e859129edf876f6cf7c",
+ "hero_checked": "pass"
+}

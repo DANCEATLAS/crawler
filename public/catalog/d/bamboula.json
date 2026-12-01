@@ -33,18 +33,11 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bamboula",
   "wikidata_qid": "Q6658",
   "unesco": false,
-  "hero_video_youtube_id": "jAaRUWWqq9o",
+  "hero_video_youtube_id": "iVQsnNzXXy0",
   "video_stack": [
    {
-    "youtube_id": "jAaRUWWqq9o",
-    "role": "hero",
-    "title": "Learn the Bamboula Rhythm: A New Orleans Tradition",
-    "channel": "Second Line Arts Collective",
-    "hd": true
-   },
-   {
     "youtube_id": "iVQsnNzXXy0",
-    "role": "rendition",
+    "role": "hero",
     "title": "The Caribbean Ritual Dancers Dance the Bamboula - Bordeaux, St. Thomas, USVI",
     "channel": "Chantel Hoheb",
     "hd": true
@@ -112,13 +105,12 @@
   "publish_gate": "publish",
   "movie_ready": false,
   "tradition_status": "historical",
-  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-01T18:01:09Z",
+   "verdict": "pass",
+   "checked_at": "2026-11-30T23:47:51Z",
    "soft_fail": [
-    "hd",
-    "camera_ok"
+    "not_talking_head"
    ]
   }
  },
@@ -283,32 +275,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -317,26 +289,81 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "iVQsnNzXXy0",
+   "url": "https://www.youtube.com/watch?v=iVQsnNzXXy0",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "outdoor covered stage, public event",
+    "dancers": "group of women",
+    "formation_and_space": "loose group, moving in place and shifting positions",
+    "posture": "upright torso, knees bent, weight shifts between legs",
+    "footwork": "rhythmic stepping, small jumps, and weight shifts; precise footwork is obscured by long skirts",
+    "arms_and_hands": "arms held high or extended, hands manipulate the large skirts to create movement",
+    "hips_and_torso": "hips sway and rotate, torso bends and twists",
+    "partnering": "none",
+    "levels_jumps_turns": "low squats, small jumps, and turns",
+    "costume_and_props": "long white skirts with gold accents, white headwraps",
+    "cannot_infer": "precise footwork is obscured by the long skirts; camera angle and movement make it difficult to see all dancers at once",
+    "music_heard": {
+     "instruments": [
+      "drums"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "dancers hold their skirts out wide and spin"
+     },
+     {
+      "start_s": 8,
+      "end_s": 12,
+      "what": "dancers squat low while keeping their arms raised"
+     },
+     {
+      "start_s": 22,
+      "end_s": 26,
+      "what": "a dancer performs a rapid turn while manipulating the skirt"
+     },
+     {
+      "start_s": 120,
+      "end_s": 125,
+      "what": "dancers perform a deep, rhythmic squat with a torso lean"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 12,
+  "gaps": 11,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/bamboula.json"
  },
- "fingerprint": "a0f3e540e7b63539",
- "updated": "2026-11-30"
+ "fingerprint": "a0460c8b694d854b",
+ "updated": "2026-12-01"
 }

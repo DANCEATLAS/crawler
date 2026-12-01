@@ -53,8 +53,12 @@
  "dutty-wine": {
   "searched_at": "2026-11-24T02:51:29Z",
   "version": 1,
-  "found": 0,
-  "kept": []
+  "found": 1,
+  "kept": [],
+  "places": 2,
+  "no": 0,
+  "unsure": 1,
+  "looked": true
  },
  "huaylarsh": {
   "searched_at": "2026-11-24T02:51:33Z",
@@ -70,7 +74,8 @@
   "found": 12,
   "no": 10,
   "unsure": 2,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "rebolation": {
   "searched_at": "2026-11-24T02:51:41Z",
@@ -135,18 +140,22 @@
  "batusi": {
   "searched_at": "2026-11-24T02:51:50Z",
   "version": 1,
-  "found": 1,
-  "no": 1,
-  "unsure": 0,
-  "kept": []
+  "found": 9,
+  "no": 3,
+  "unsure": 5,
+  "kept": [],
+  "places": 2,
+  "looked": true
  },
  "country-swing-dance": {
   "searched_at": "2026-11-24T02:51:54Z",
   "version": 1,
-  "found": 5,
-  "no": 5,
-  "unsure": 0,
-  "kept": []
+  "found": 13,
+  "no": 12,
+  "unsure": 1,
+  "kept": [],
+  "places": 2,
+  "looked": true
  },
  "dashing-white-sergeant": {
   "searched_at": "2026-11-24T02:51:58Z",
@@ -207,7 +216,8 @@
   "searched_at": "2026-11-24T02:52:08Z",
   "version": 1,
   "found": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "tanztheater": {
   "searched_at": "2026-11-24T02:52:12Z",
@@ -238,7 +248,8 @@
   "found": 7,
   "no": 7,
   "unsure": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "trojak": {
   "searched_at": "2026-11-24T02:52:21Z",
@@ -295,7 +306,8 @@
   "searched_at": "2026-11-24T02:52:23Z",
   "version": 1,
   "found": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "apatampa": {
   "searched_at": "2026-11-24T02:52:27Z",
@@ -316,7 +328,8 @@
     "description": "A traditional dance by Fante people of Ghana",
     "source_page": "https://commons.wikimedia.org/wiki/File%3AApatampa_dance.jpg",
     "attribution": "Assilidjoe / Wikimedia Commons / CC BY 4.0",
-    "found_in": "the article about it in the dga Wikipedia"
+    "found_in": "the article about it in the dga Wikipedia",
+    "looked_at": "A group of women in traditional Ghanaian attire dancing outdoors."
    },
    {
     "title": "File:Apatampa Dance.jpg",
@@ -330,15 +343,18 @@
     "description": "Apatampa is a traditional dance mostly performed by the Fante people in Ghana. The picture includes two Fante Wikimedians volunteers .",
     "source_page": "https://commons.wikimedia.org/wiki/File%3AApatampa_Dance.jpg",
     "attribution": "Assilidjoe / Wikimedia Commons / CC BY 4.0",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "a man and woman performing a traditional Ghanaian dance outdoors"
    }
-  ]
+  ],
+  "looked": true
  },
  "cajun-jitterbug": {
   "searched_at": "2026-11-24T02:52:28Z",
   "version": 1,
   "found": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "fa-ataupati": {
   "searched_at": "2026-11-24T02:52:30Z",
@@ -527,33 +543,73 @@
   "found": 2,
   "no": 2,
   "unsure": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "seann-triubhas": {
   "searched_at": "2026-11-24T02:52:45Z",
   "version": 1,
-  "found": 0,
-  "kept": []
+  "found": 2,
+  "kept": [
+   {
+    "title": "Chicago Highland Games Saturday Dance Seann Triubhas",
+    "url": "https://live.staticflickr.com/3008/2608897375_90ca29d4f4_b.jpg",
+    "thumb": "https://live.staticflickr.com/3008/2608897375_90ca29d4f4_b.jpg",
+    "width": 1024,
+    "height": 768,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "artist": "k4dordy",
+    "description": "",
+    "source_page": "https://www.flickr.com/photos/8593364@N06/2608897375",
+    "attribution": "\"Chicago Highland Games Saturday Dance Seann Triubhas\" by k4dordy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/8593364@N06/2608897375",
+    "found_in": "a search of Openverse for its name",
+    "looked_at": "three women performing a Scottish Highland dance with a bagpiper"
+   },
+   {
+    "title": "Seann Triubhas leap",
+    "url": "https://live.staticflickr.com/3353/3656040416_ccbef3bdcd_b.jpg",
+    "thumb": "https://live.staticflickr.com/3353/3656040416_ccbef3bdcd_b.jpg",
+    "width": 1024,
+    "height": 738,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "artist": "k4dordy",
+    "description": "",
+    "source_page": "https://www.flickr.com/photos/8593364@N06/3656040416",
+    "attribution": "\"Seann Triubhas leap\" by k4dordy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/8593364@N06/3656040416",
+    "found_in": "a search of Openverse for its name",
+    "looked_at": "three dancers in kilts performing a Scottish Highland dance"
+   }
+  ],
+  "places": 2,
+  "no": 0,
+  "unsure": 0,
+  "looked": true
  },
  "set-dance": {
   "searched_at": "2026-11-24T02:52:50Z",
   "version": 1,
-  "found": 5,
-  "no": 5,
+  "found": 11,
+  "no": 11,
   "unsure": 0,
-  "kept": []
+  "kept": [],
+  "places": 2,
+  "looked": true
  },
  "tipri-dance": {
   "searched_at": "2026-11-24T02:52:50Z",
   "version": 1,
   "found": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "wilt-thou-go-to-the-barracks-johnny": {
   "searched_at": "2026-11-24T02:52:51Z",
   "version": 1,
   "found": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "akdagmadeni-halay": {
   "searched_at": "2026-11-24T02:52:57Z",
@@ -561,7 +617,8 @@
   "found": 8,
   "no": 7,
   "unsure": 1,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "argentine-cumbia": {
   "searched_at": "2026-11-24T02:52:59Z",
@@ -569,72 +626,52 @@
   "found": 12,
   "no": 10,
   "unsure": 0,
-  "kept": [
-   {
-    "title": "File:Sudor Marika.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Sudor_Marika.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Sudor_Marika.jpg/1280px-Sudor_Marika.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "width": 5520,
-    "height": 3680,
-    "license": "CC BY-SA 2.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "artist": "Soledad Amarilla / Ministerio de Cultura de la Nación",
-    "description": "Argentinian cumbia music group Sudor Marika on stage. Picture by Soledad Amarilla / Ministerio de Cultura de la Nación.",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3ASudor_Marika.jpg",
-    "attribution": "Soledad Amarilla / Ministerio de Cultura de la Nación / Wikimedia Commons / CC BY-SA 2.0",
-    "found_in": "a search of Wikimedia Commons for its name"
-   },
-   {
-    "title": "File:Sudor Marika en Plaza de Mayo.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Sudor_Marika_en_Plaza_de_Mayo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Sudor_Marika_en_Plaza_de_Mayo.jpg/1280px-Sudor_Marika_en_Plaza_de_Mayo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "width": 5184,
-    "height": 3456,
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Mora Urzagasti",
-    "description": "Sudor Marika en Plaza de Mayo",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3ASudor_Marika_en_Plaza_de_Mayo.jpg",
-    "attribution": "Mora Urzagasti / Wikimedia Commons / CC BY-SA 4.0",
-    "found_in": "a search of Wikimedia Commons for its name"
-   }
-  ]
+  "kept": [],
+  "looked": true
  },
  "asyik": {
   "searched_at": "2026-11-24T02:53:06Z",
   "version": 1,
-  "found": 8,
-  "no": 8,
-  "unsure": 0,
-  "kept": []
+  "found": 16,
+  "no": 15,
+  "unsure": 1,
+  "kept": [],
+  "places": 2,
+  "looked": true
  },
  "bankhead-bounce": {
   "searched_at": "2026-11-24T02:53:06Z",
   "version": 1,
   "found": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "boria": {
   "searched_at": "2026-11-24T02:53:09Z",
   "version": 1,
-  "found": 8,
-  "no": 8,
-  "unsure": 0,
-  "kept": []
+  "found": 16,
+  "no": 15,
+  "unsure": 1,
+  "kept": [],
+  "places": 2,
+  "looked": true
  },
  "bulba": {
   "searched_at": "2026-11-24T02:53:13Z",
   "version": 1,
-  "found": 6,
-  "no": 6,
+  "found": 14,
+  "no": 14,
   "unsure": 0,
-  "kept": []
+  "kept": [],
+  "places": 2,
+  "looked": true
  },
  "crpi-voda-jano": {
   "searched_at": "2026-11-24T02:53:13Z",
   "version": 1,
   "found": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "danza-prima": {
   "searched_at": "2026-11-24T02:53:23Z",
@@ -691,7 +728,8 @@
   "searched_at": "2026-11-24T02:53:33Z",
   "version": 1,
   "found": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "letkajenkka": {
   "searched_at": "2026-11-24T02:53:35Z",
@@ -1080,7 +1118,8 @@
   "searched_at": "2026-11-24T02:56:52Z",
   "version": 1,
   "found": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "sneak-up-dance": {
   "searched_at": "2026-11-24T02:56:53Z",
@@ -1646,10 +1685,12 @@
  "jacking": {
   "searched_at": "2026-11-24T03:02:59Z",
   "version": 1,
-  "found": 12,
-  "no": 12,
+  "found": 13,
+  "no": 13,
   "unsure": 0,
-  "kept": []
+  "kept": [],
+  "places": 2,
+  "looked": true
  },
  "jumpstyle": {
   "searched_at": "2026-11-24T03:03:03Z",
@@ -1747,10 +1788,12 @@
  "pony": {
   "searched_at": "2026-11-24T03:03:25Z",
   "version": 1,
-  "found": 7,
-  "no": 7,
-  "unsure": 0,
-  "kept": []
+  "found": 15,
+  "no": 13,
+  "unsure": 1,
+  "kept": [],
+  "places": 2,
+  "looked": true
  },
  "rueda-de-casino": {
   "searched_at": "2026-11-24T03:03:27Z",
@@ -1852,7 +1895,8 @@
   "found": 10,
   "no": 10,
   "unsure": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "stiletto-dance": {
   "searched_at": "2026-11-24T03:03:39Z",
@@ -1860,7 +1904,8 @@
   "found": 1,
   "no": 1,
   "unsure": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "tecktonik": {
   "searched_at": "2026-11-24T03:03:44Z",
@@ -1877,7 +1922,8 @@
   "found": 12,
   "no": 12,
   "unsure": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "tourdion": {
   "searched_at": "2026-11-24T03:03:52Z",
@@ -1971,9 +2017,11 @@
     "description": "Happiness by Julio Romero de Torres.",
     "source_page": "https://commons.wikimedia.org/wiki/File%3AAlegr%C3%ADas_by_Julio_Romero_de_Torres.jpg",
     "attribution": "Julio Romero de Torres / Wikimedia Commons / Public domain",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "A woman dancing flamenco accompanied by a guitarist and other women"
    }
-  ]
+  ],
+  "looked": true
  },
  "bush-dance": {
   "searched_at": "2026-11-24T03:04:09Z",
@@ -2032,7 +2080,8 @@
   "found": 8,
   "no": 8,
   "unsure": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "eccentric-dance": {
   "searched_at": "2026-11-24T03:04:17Z",
@@ -2112,7 +2161,8 @@
   "searched_at": "2026-11-24T03:05:12Z",
   "version": 1,
   "found": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "gombey": {
   "searched_at": "2026-11-24T03:05:22Z",
@@ -2275,26 +2325,32 @@
  "polska": {
   "searched_at": "2026-11-24T03:05:46Z",
   "version": 1,
-  "found": 12,
-  "no": 12,
-  "unsure": 0,
-  "kept": []
+  "found": 20,
+  "no": 17,
+  "unsure": 3,
+  "kept": [],
+  "places": 2,
+  "looked": true
  },
  "slide": {
   "searched_at": "2026-11-24T03:05:50Z",
   "version": 1,
-  "found": 12,
-  "no": 11,
+  "found": 20,
+  "no": 19,
   "unsure": 1,
-  "kept": []
+  "kept": [],
+  "places": 2,
+  "looked": true
  },
  "crnogorka": {
   "searched_at": "2026-11-24T03:05:54Z",
   "version": 1,
-  "found": 7,
-  "no": 7,
-  "unsure": 0,
-  "kept": []
+  "found": 11,
+  "no": 10,
+  "unsure": 1,
+  "kept": [],
+  "places": 2,
+  "looked": true
  },
  "grand-pas": {
   "searched_at": "2026-11-24T03:05:58Z",
@@ -2350,10 +2406,12 @@
  "hakken": {
   "searched_at": "2026-11-24T03:06:07Z",
   "version": 1,
-  "found": 8,
-  "no": 8,
+  "found": 16,
+  "no": 16,
   "unsure": 0,
-  "kept": []
+  "kept": [],
+  "places": 2,
+  "looked": true
  },
  "hand-jive": {
   "searched_at": "2026-11-24T03:06:08Z",
@@ -2446,7 +2504,8 @@
   "searched_at": "2026-11-24T03:06:14Z",
   "version": 1,
   "found": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "ote-a": {
   "searched_at": "2026-11-24T03:06:17Z",
@@ -2630,22 +2689,8 @@
   "found": 9,
   "no": 8,
   "unsure": 0,
-  "kept": [
-   {
-    "title": "File:Dansul pinguinului.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Dansul_pinguinului.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Dansul_pinguinului.jpg/1280px-Dansul_pinguinului.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "width": 3596,
-    "height": 1800,
-    "license": "Public domain",
-    "license_url": null,
-    "artist": "transcription: self-made; music: anonymous",
-    "description": "Sheet music from Romanian urban folk song \"Dansul pinguinului\" (Romanian: \"Penguin dance\"). The cross-headed notes may vary in pitch.",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3ADansul_pinguinului.jpg",
-    "attribution": "transcription: self-made; music: anonymous / Wikimedia Commons / Public domain",
-    "found_in": "a search of Wikimedia Commons for its name"
-   }
-  ]
+  "kept": [],
+  "looked": true
  },
  "changa-tuki": {
   "searched_at": "2026-11-24T03:13:41Z",
@@ -2653,7 +2698,8 @@
   "found": 6,
   "no": 6,
   "unsure": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "clog-dance": {
   "searched_at": "2026-11-24T03:13:46Z",
@@ -2759,10 +2805,12 @@
  "loure": {
   "searched_at": "2026-11-24T03:13:54Z",
   "version": 1,
-  "found": 10,
-  "no": 7,
+  "found": 18,
+  "no": 15,
   "unsure": 3,
-  "kept": []
+  "kept": [],
+  "places": 2,
+  "looked": true
  },
  "passamezzo": {
   "searched_at": "2026-11-24T03:13:58Z",
@@ -3005,7 +3053,8 @@
   "found": 8,
   "no": 8,
   "unsure": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "watusi": {
   "searched_at": "2026-11-24T03:16:27Z",
@@ -3291,7 +3340,8 @@
     "description": "Scala (Berlin): Scala Girls mit Ballons",
     "source_page": "https://commons.wikimedia.org/wiki/File%3ABerlin_Scala_Girls_mit_Ballons_010174.jpg",
     "attribution": "Willy Pragher / Wikimedia Commons / CC BY 3.0",
-    "found_in": "the Commons category of its Wikidata item"
+    "found_in": "the Commons category of its Wikidata item",
+    "looked_at": "Dancers in white dresses performing on stage with large balloons"
    },
    {
     "title": "File:Inside The Bubble (49123758).jpeg",
@@ -3305,7 +3355,8 @@
     "description": "500px provided description: the dancers are performing inside the bubble [#dance ,#sexy ,#bubble]",
     "source_page": "https://commons.wikimedia.org/wiki/File%3AInside_The_Bubble_%2849123758%29.jpeg",
     "attribution": "Nicu Buculei / Wikimedia Commons / CC BY-SA 3.0",
-    "found_in": "the Commons category of its Wikidata item"
+    "found_in": "the Commons category of its Wikidata item",
+    "looked_at": "two women dancing inside a large transparent inflatable ball"
    },
    {
     "title": "File:Desha in The Bubble Dance. - Theatre Magazine 1922.jpg",
@@ -3319,7 +3370,8 @@
     "description": "Desha in The Bubble Dance.",
     "source_page": "https://commons.wikimedia.org/wiki/File%3ADesha_in_The_Bubble_Dance._-_Theatre_Magazine_1922.jpg",
     "attribution": "Maurice Goldberg / Wikimedia Commons / Public domain",
-    "found_in": "the Commons category of its Wikidata item"
+    "found_in": "the Commons category of its Wikidata item",
+    "looked_at": "A nude dancer posing with a large bubble or ball."
    },
    {
     "title": "File:Bubble dance.png",
@@ -3333,7 +3385,8 @@
     "description": "Noel Toy's famous Bubble Dance sparked the popularity of Forbidden City.",
     "source_page": "https://commons.wikimedia.org/wiki/File%3ABubble_dance.png",
     "attribution": "AnonymousUnknown author / Wikimedia Commons / Public domain",
-    "found_in": "the Commons category of its Wikidata item"
+    "found_in": "the Commons category of its Wikidata item",
+    "looked_at": "A woman performing a bubble dance with a large balloon."
    },
    {
     "title": "File:Myrio And Desha - Apr 1927 Variety.jpg",
@@ -3347,23 +3400,28 @@
     "description": "Advertisement for a dance performance by the married dancers Jean Myrio (Jean Henry Raoul Delteil) and Desha Delteil, on page 21 of the April 27, 1927 Variety. She is represented by a \"bubble dance sculpture\" by Harriet Frishmuth that she had posed for.",
     "source_page": "https://commons.wikimedia.org/wiki/File%3AMyrio_And_Desha_-_Apr_1927_Variety.jpg",
     "attribution": "William Morris Agency / Wikimedia Commons / Public domain",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "A promotional advertisement for dancers Myrio and Desha."
    }
-  ]
+  ],
+  "looked": true
  },
  "tango-liso": {
   "searched_at": "2026-11-24T22:49:45Z",
   "version": 1,
   "found": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "the-frug": {
   "searched_at": "2026-11-24T22:49:51Z",
   "version": 1,
-  "found": 8,
+  "found": 9,
   "no": 8,
   "unsure": 0,
-  "kept": []
+  "kept": [],
+  "places": 2,
+  "looked": true
  },
  "the-mule": {
   "searched_at": "2026-11-24T22:49:55Z",
@@ -3707,34 +3765,6 @@
   "unsure": 0,
   "kept": [
    {
-    "title": "File:Quetzaltenangobaileconquista.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Quetzaltenangobaileconquista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Quetzaltenangobaileconquista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "width": 1156,
-    "height": 672,
-    "license": "Public domain",
-    "license_url": null,
-    "artist": "Unknown authorUnknown author",
-    "description": "Familia quetzalteca en la década de 1890. El padre de familia está vestido para participar en el Baile de la Conquista.",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3AQuetzaltenangobaileconquista.jpg",
-    "attribution": "Unknown authorUnknown author / Wikimedia Commons / Public domain",
-    "found_in": "the article about it in the es Wikipedia"
-   },
-   {
-    "title": "File:Niños danzantes del tradicional Baile de la Conquista, Guatemala.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Ni%C3%B1os_danzantes_del_tradicional_Baile_de_la_Conquista%2C_Guatemala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Ni%C3%B1os_danzantes_del_tradicional_Baile_de_la_Conquista%2C_Guatemala.jpg/1280px-Ni%C3%B1os_danzantes_del_tradicional_Baile_de_la_Conquista%2C_Guatemala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "width": 4000,
-    "height": 3000,
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Bernal Rodríguez Ramírez",
-    "description": "The folk dances of Guatemala are an expressive means of cultural and religious syncretism. The popular representations of scenes of the Conquest or the Colony, are part of the most important festivities of the whole country.",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3ANi%C3%B1os_danzantes_del_tradicional_Baile_de_la_Conquista%2C_Guatemala.jpg",
-    "attribution": "Bernal Rodríguez Ramírez / Wikimedia Commons / CC BY-SA 4.0",
-    "found_in": "a search of Wikimedia Commons for its name"
-   },
-   {
     "title": "File:Baile de la Conquista.jpg",
     "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Baile_de_la_Conquista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Baile_de_la_Conquista.jpg/1280px-Baile_de_la_Conquista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -3746,7 +3776,8 @@
     "description": "These characters represent the Guatemalan mayans and the conquistadors that tried to conquer them. The mayans believe they won and could not be conquered and say that later they became friends with the conquistadors.",
     "source_page": "https://commons.wikimedia.org/wiki/File%3ABaile_de_la_Conquista.jpg",
     "attribution": "RosaMaria Birdfeather / Wikimedia Commons / CC BY-SA 4.0",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "Dancer in traditional red costume and mask for Baile de la Conquista"
    },
    {
     "title": "File:Baile de la Conquista 3.jpg",
@@ -3760,9 +3791,11 @@
     "description": "These characters represent the Guatemalan mayans and the conquistadors that tried to conquer them. The mayans believe they won and could not be conquered and say that later they became friends with the conquistadors.",
     "source_page": "https://commons.wikimedia.org/wiki/File%3ABaile_de_la_Conquista_3.jpg",
     "attribution": "RosaMaria Birdfeather / Wikimedia Commons / CC BY-SA 4.0",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "Dancers in elaborate traditional costumes and masks for a Guatemalan dance."
    }
-  ]
+  ],
+  "looked": true
  },
  "bhairab-naach": {
   "searched_at": "2026-11-24T22:50:48Z",
@@ -3784,22 +3817,8 @@
   "found": 3,
   "no": 2,
   "unsure": 0,
-  "kept": [
-   {
-    "title": "File:\"Booger\" Dance Mask. - NARA - 281601.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/%22Booger%22_Dance_Mask._-_NARA_-_281601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/%22Booger%22_Dance_Mask._-_NARA_-_281601.jpg/1280px-%22Booger%22_Dance_Mask._-_NARA_-_281601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "width": 2405,
-    "height": 3000,
-    "license": "Public domain",
-    "license_url": null,
-    "artist": "Unknown authorUnknown author or not provided",
-    "description": "",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3A%22Booger%22_Dance_Mask._-_NARA_-_281601.jpg",
-    "attribution": "Unknown authorUnknown author or not provided / Wikimedia Commons / Public domain",
-    "found_in": "a search of Wikimedia Commons for its name"
-   }
-  ]
+  "kept": [],
+  "looked": true
  },
  "chouval-bwa-martinique": {
   "searched_at": "2026-11-24T22:50:58Z",
@@ -3987,10 +4006,12 @@
  "hitch-hike": {
   "searched_at": "2026-11-24T22:51:23Z",
   "version": 1,
-  "found": 8,
-  "no": 8,
+  "found": 16,
+  "no": 16,
   "unsure": 0,
-  "kept": []
+  "kept": [],
+  "places": 2,
+  "looked": true
  },
  "hully-gully": {
   "searched_at": "2026-11-24T22:51:27Z",
@@ -4277,10 +4298,28 @@
  "nutbush": {
   "searched_at": "2026-11-24T22:52:18Z",
   "version": 1,
-  "found": 8,
-  "no": 8,
+  "found": 12,
+  "no": 11,
   "unsure": 0,
-  "kept": []
+  "kept": [
+   {
+    "title": "The Nutbush",
+    "url": "https://live.staticflickr.com/2052/2913788417_498c60e9a7_b.jpg",
+    "thumb": "https://live.staticflickr.com/2052/2913788417_498c60e9a7_b.jpg",
+    "width": 1024,
+    "height": 768,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "artist": "goosmurf",
+    "description": "",
+    "source_page": "https://www.flickr.com/photos/19349404@N00/2913788417",
+    "attribution": "\"The Nutbush\" by goosmurf is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/19349404@N00/2913788417",
+    "found_in": "a search of Openverse for its name",
+    "looked_at": "people in formal wear dancing in a line at a wedding"
+   }
+  ],
+  "places": 2,
+  "looked": true
  },
  "ojibwe-drum-dance": {
   "searched_at": "2026-11-24T22:52:19Z",
@@ -4522,7 +4561,8 @@
     "description": "Baamaaya",
     "source_page": "https://commons.wikimedia.org/wiki/File%3ABaamaaya.jpg",
     "attribution": "Ibn Shiraz / Wikimedia Commons / CC BY-SA 4.0",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "A young woman performing a traditional dance wearing a waist belt"
    },
    {
     "title": "File:Baamaaya dance 01.jpg",
@@ -4536,7 +4576,8 @@
     "description": "Baamaaya dance by the people of Northern Region of Ghana",
     "source_page": "https://commons.wikimedia.org/wiki/File%3ABaamaaya_dance_01.jpg",
     "attribution": "Sir Amugi / Wikimedia Commons / CC BY-SA 4.0",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "Dancers in traditional attire performing Baamaaya with musicians in a crowd"
    },
    {
     "title": "File:Baamaaya dance 02.jpg",
@@ -4550,7 +4591,8 @@
     "description": "Baamaaya dance by the people of Northern Region of Ghana",
     "source_page": "https://commons.wikimedia.org/wiki/File%3ABaamaaya_dance_02.jpg",
     "attribution": "Sir Amugi / Wikimedia Commons / CC BY-SA 4.0",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "Dancers in traditional attire performing with musicians in a village setting"
    },
    {
     "title": "File:Baamaaya dance 08.jpg",
@@ -4564,7 +4606,8 @@
     "description": "Baamaaya dance by the people of Northern Region of Ghana",
     "source_page": "https://commons.wikimedia.org/wiki/File%3ABaamaaya_dance_08.jpg",
     "attribution": "Sir Amugi / Wikimedia Commons / CC BY-SA 4.0",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "Dancers in traditional attire performing the Baamaaya dance in Ghana"
    },
    {
     "title": "File:Baamaaya dance 07.jpg",
@@ -4578,7 +4621,8 @@
     "description": "Baamaaya dance by the people of Northern Region of Ghana",
     "source_page": "https://commons.wikimedia.org/wiki/File%3ABaamaaya_dance_07.jpg",
     "attribution": "Sir Amugi / Wikimedia Commons / CC BY-SA 4.0",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "Men in traditional attire performing the Baamaaya dance in Ghana."
    },
    {
     "title": "File:Baamàaya in Northern Ghana 05.jpg",
@@ -4592,9 +4636,11 @@
     "description": "Baamàaya in Northern Ghana",
     "source_page": "https://commons.wikimedia.org/wiki/File%3ABaam%C3%A0aya_in_Northern_Ghana_05.jpg",
     "attribution": "Tahiru Rajab / Wikimedia Commons / CC BY-SA 4.0",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "A person in traditional dance attire performing for seated guests."
    }
-  ]
+  ],
+  "looked": true
  },
  "jikey": {
   "searched_at": "2026-11-25T21:43:28Z",
@@ -4710,7 +4756,8 @@
   "searched_at": "2026-11-25T21:43:37Z",
   "version": 1,
   "found": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "mangambeu": {
   "searched_at": "2026-11-25T21:43:40Z",
@@ -5083,7 +5130,8 @@
     "description": "Photo of a \"bèlè\" dancer taken in Martinique. The \"bèlè\" is a traditional dance of ours, symbol of strength because created by the slaves, it allows us to express feelings, to share, to communicate.",
     "source_page": "https://commons.wikimedia.org/wiki/File%3AFanm-b%C3%A8l%C3%A8-2.jpg",
     "attribution": "Nissou.Barst / Wikimedia Commons / CC BY-SA 4.0",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "A woman in traditional Creole dress dancing in a forest path."
    },
    {
     "title": "File:Fanm-bèlè-3.jpg",
@@ -5097,9 +5145,11 @@
     "description": "The \"bèlè\" is a music and traditional dance of Martinique, symbol of strength created by the slaves. It allows us to express feelings, to share, to communicate. It is played with a \"tambou bèlè\" (visible in the photo), \"ti-bwa\", a singer and \"lavwa dèyè\" who are those who respond to the one who sings",
     "source_page": "https://commons.wikimedia.org/wiki/File%3AFanm-b%C3%A8l%C3%A8-3.jpg",
     "attribution": "Nissou.Barst / Wikimedia Commons / CC BY-SA 4.0",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "A woman in traditional Creole dress dancing with a drum."
    }
-  ]
+  ],
+  "looked": true
  },
  "biit": {
   "searched_at": "2026-11-25T21:45:11Z",
@@ -5156,20 +5206,6 @@
   "unsure": 0,
   "kept": [
    {
-    "title": "File:Sounds of culture.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sounds_of_culture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Sounds_of_culture.jpg/1280px-Sounds_of_culture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "width": 3024,
-    "height": 4032,
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "artist": "OtengPortia",
-    "description": "With each ethnic group and their cultural dance signatures,Bakgatla dance borankana which involves wrapping “matlhoa” in the image on their legs for the “chh,chh” sound enhancing the sound and rhythm.",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3ASounds_of_culture.jpg",
-    "attribution": "OtengPortia / Wikimedia Commons / CC0",
-    "found_in": "a search of Wikimedia Commons for its name"
-   },
-   {
     "title": "File:Diphala UB Phathisi dancers.jpg",
     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Diphala_UB_Phathisi_dancers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Diphala_UB_Phathisi_dancers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -5181,7 +5217,8 @@
     "description": "Traditional dancers getting ready to ascend the stage and perform Phathisi",
     "source_page": "https://commons.wikimedia.org/wiki/File%3ADiphala_UB_Phathisi_dancers.jpg",
     "attribution": "Ms Lito / Wikimedia Commons / CC BY-SA 4.0",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "Five men in traditional Botswana dance attire posing for a performance."
    },
    {
     "title": "File:Phathisi dancers.jpg",
@@ -5195,7 +5232,8 @@
     "description": "Dancers demonstrating the Phathisi dance styles",
     "source_page": "https://commons.wikimedia.org/wiki/File%3APhathisi_dancers.jpg",
     "attribution": "Ms Lito / Wikimedia Commons / CC BY-SA 4.0",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "Five men in traditional attire performing a coordinated dance pose."
    },
    {
     "title": "File:Diphala Traditional Dance Troupe UB.jpg",
@@ -5209,23 +5247,11 @@
     "description": "Diphala Traditional Dance Troupe from the University of Botswana performing Phathisi dance at the mental health awareness day at Sbrana Psychiatric hospital in Lobatse",
     "source_page": "https://commons.wikimedia.org/wiki/File%3ADiphala_Traditional_Dance_Troupe_UB.jpg",
     "attribution": "Ms Lito / Wikimedia Commons / CC BY-SA 4.0",
-    "found_in": "a search of Wikimedia Commons for its name"
-   },
-   {
-    "title": "File:Dance and pats of culture.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Dance_and_pats_of_culture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Dance_and_pats_of_culture.jpg/1280px-Dance_and_pats_of_culture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "width": 1920,
-    "height": 2560,
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "artist": "OtengPortia",
-    "description": "The image shows a young man a traditional dancing attire of the “phathisi” dance..the skin wrapped around his legs is for patting and making a sound as he jumps and dances about.",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3ADance_and_pats_of_culture.jpg",
-    "attribution": "OtengPortia / Wikimedia Commons / CC0",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "A group of people in traditional attire performing a dance."
    }
-  ]
+  ],
+  "looked": true
  },
  "box-step": {
   "searched_at": "2026-11-25T21:45:32Z",
@@ -5254,9 +5280,11 @@
     "description": "Show da Emancipação com a Banda Calypso.",
     "source_page": "https://commons.wikimedia.org/wiki/File%3ABanda_Calypso_ao_vivo_2009_%283%29.jpg",
     "attribution": "imprensalauro decom / Wikimedia Commons / CC BY 2.0",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "Banda Calypso performing on stage with dancers in choreographed poses"
    }
-  ]
+  ],
+  "looked": true
  },
  "bufcansko-oro": {
   "searched_at": "2026-11-25T21:45:37Z",
@@ -5463,10 +5491,12 @@
  "la-raspa": {
   "searched_at": "2026-11-26T21:07:15Z",
   "version": 1,
-  "found": 6,
-  "no": 5,
+  "found": 14,
+  "no": 13,
   "unsure": 1,
-  "kept": []
+  "kept": [],
+  "places": 2,
+  "looked": true
  },
  "leventikos": {
   "searched_at": "2026-11-26T21:07:18Z",
@@ -5474,13 +5504,15 @@
   "found": 1,
   "no": 1,
   "unsure": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "loyalty-dance": {
   "searched_at": "2026-11-26T21:07:19Z",
   "version": 1,
   "found": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "m-alayah": {
   "searched_at": "2026-11-26T21:07:22Z",
@@ -5494,7 +5526,8 @@
   "found": 2,
   "no": 0,
   "unsure": 2,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "mek-mulung": {
   "searched_at": "2026-11-26T21:07:26Z",
@@ -6545,10 +6578,12 @@
  "boston": {
   "searched_at": "2026-11-27T21:05:54Z",
   "version": 1,
-  "found": 12,
-  "no": 12,
+  "found": 20,
+  "no": 20,
   "unsure": 0,
-  "kept": []
+  "kept": [],
+  "places": 2,
+  "looked": true
  },
  "bump": {
   "searched_at": "2026-11-27T21:05:58Z",
@@ -6691,10 +6726,12 @@
  "peabody": {
   "searched_at": "2026-11-27T21:06:15Z",
   "version": 1,
-  "found": 8,
-  "no": 8,
+  "found": 16,
+  "no": 16,
   "unsure": 0,
-  "kept": []
+  "kept": [],
+  "places": 2,
+  "looked": true
  },
  "povrateno": {
   "searched_at": "2026-11-27T21:06:15Z",
@@ -6779,7 +6816,8 @@
   "found": 8,
   "no": 8,
   "unsure": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "spiral-dance": {
   "searched_at": "2026-11-27T21:06:31Z",
@@ -6793,7 +6831,8 @@
   "searched_at": "2026-11-27T21:06:32Z",
   "version": 1,
   "found": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "arcan": {
   "searched_at": "2026-11-27T21:06:36Z",
@@ -7432,18 +7471,53 @@
  "chutney": {
   "searched_at": "2026-11-28T19:15:22Z",
   "version": 1,
-  "found": 9,
-  "no": 9,
+  "found": 12,
+  "no": 10,
   "unsure": 0,
-  "kept": []
+  "kept": [
+   {
+    "title": "GDIF: Chutney 02",
+    "url": "https://live.staticflickr.com/4074/4830991660_d50c486a33_b.jpg",
+    "thumb": "https://live.staticflickr.com/4074/4830991660_d50c486a33_b.jpg",
+    "width": 683,
+    "height": 1024,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "artist": "garryknight",
+    "description": "",
+    "source_page": "https://www.flickr.com/photos/8176740@N05/4830991660",
+    "attribution": "\"GDIF: Chutney 02\" by garryknight is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/8176740@N05/4830991660",
+    "found_in": "a search of Openverse for its name",
+    "looked_at": "a woman in a vibrant orange costume dancing with expressive hand gestures"
+   },
+   {
+    "title": "GDIF: Chutney 01",
+    "url": "https://live.staticflickr.com/4136/4830376149_f352160554_b.jpg",
+    "thumb": "https://live.staticflickr.com/4136/4830376149_f352160554_b.jpg",
+    "width": 683,
+    "height": 1024,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "artist": "garryknight",
+    "description": "",
+    "source_page": "https://www.flickr.com/photos/8176740@N05/4830376149",
+    "attribution": "\"GDIF: Chutney 01\" by garryknight is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/8176740@N05/4830376149",
+    "found_in": "a search of Openverse for its name",
+    "looked_at": "two women in colorful costumes performing a dance outdoors"
+   }
+  ],
+  "places": 2,
+  "looked": true
  },
  "cinta-sayang": {
   "searched_at": "2026-11-28T19:15:26Z",
   "version": 1,
-  "found": 2,
-  "no": 2,
+  "found": 5,
+  "no": 5,
   "unsure": 0,
-  "kept": []
+  "kept": [],
+  "places": 2,
+  "looked": true
  },
  "clare-lancers-set": {
   "searched_at": "2026-11-28T19:15:26Z",
@@ -7584,7 +7658,8 @@
   "searched_at": "2026-11-28T19:15:43Z",
   "version": 1,
   "found": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "litefeet": {
   "searched_at": "2026-11-28T19:15:43Z",
@@ -7623,10 +7698,12 @@
  "snoa": {
   "searched_at": "2026-11-28T19:15:55Z",
   "version": 1,
-  "found": 8,
-  "no": 8,
+  "found": 16,
+  "no": 16,
   "unsure": 0,
-  "kept": []
+  "kept": [],
+  "places": 2,
+  "looked": true
  },
  "songpasandaenori": {
   "searched_at": "2026-11-28T19:15:56Z",
@@ -7638,7 +7715,8 @@
   "searched_at": "2026-11-28T19:15:57Z",
   "version": 1,
   "found": 0,
-  "kept": []
+  "kept": [],
+  "places": 2
  },
  "tovlama": {
   "searched_at": "2026-11-28T19:15:57Z",
@@ -8266,34 +8344,6 @@
   "unsure": 5,
   "kept": [
    {
-    "title": "File:Bailarina de bailes chinos, antofagasta chile.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Bailarina_de_bailes_chinos%2C_antofagasta_chile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Bailarina_de_bailes_chinos%2C_antofagasta_chile.jpg/1280px-Bailarina_de_bailes_chinos%2C_antofagasta_chile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "width": 1347,
-    "height": 1957,
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Degu del atakama",
-    "description": "This media has been taken in the country: Chile",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3ABailarina_de_bailes_chinos%2C_antofagasta_chile.jpg",
-    "attribution": "Degu del atakama / Wikimedia Commons / CC BY-SA 4.0",
-    "found_in": "a search of Wikimedia Commons for its name"
-   },
-   {
-    "title": "File:Bailarinas de bailes chinos.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Bailarinas_de_bailes_chinos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Bailarinas_de_bailes_chinos.jpg/1280px-Bailarinas_de_bailes_chinos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "width": 4827,
-    "height": 3280,
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Degu del atakama",
-    "description": "This media has been taken in the country: Chile",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3ABailarinas_de_bailes_chinos.jpg",
-    "attribution": "Degu del atakama / Wikimedia Commons / CC BY-SA 4.0",
-    "found_in": "a search of Wikimedia Commons for its name"
-   },
-   {
     "title": "File:Baile Chino Cruz de Mayo de Boco.jpg",
     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Baile_Chino_Cruz_de_Mayo_de_Boco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Baile_Chino_Cruz_de_Mayo_de_Boco.jpg/1280px-Baile_Chino_Cruz_de_Mayo_de_Boco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -8305,17 +8355,21 @@
     "description": "Bailes Chinos de la celebración de la Cruz de Mayo de Boco.",
     "source_page": "https://commons.wikimedia.org/wiki/File%3ABaile_Chino_Cruz_de_Mayo_de_Boco.jpg",
     "attribution": "Milodon3 / Wikimedia Commons / CC BY-SA 4.0",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "Procession of Baile Chino dancers with instruments and religious banners."
    }
-  ]
+  ],
+  "looked": true
  },
  "cachimbo": {
   "searched_at": "2026-11-29T20:10:02Z",
   "version": 1,
-  "found": 8,
-  "no": 8,
+  "found": 16,
+  "no": 16,
   "unsure": 0,
-  "kept": []
+  "kept": [],
+  "places": 2,
+  "looked": true
  },
  "flexing-dance": {
   "searched_at": "2026-11-29T20:10:03Z",
@@ -8332,10 +8386,12 @@
  "itik-itik": {
   "searched_at": "2026-11-29T20:10:07Z",
   "version": 1,
-  "found": 8,
-  "no": 8,
+  "found": 9,
+  "no": 9,
   "unsure": 0,
-  "kept": []
+  "kept": [],
+  "places": 2,
+  "looked": true
  },
  "kakilambe": {
   "searched_at": "2026-11-29T20:10:07Z",

@@ -2,7 +2,7 @@
  "slug": "ahidous",
  "name": "Ahidous",
  "pack_version": "e2",
- "built_at": "2026-11-29T20:12:36Z",
+ "built_at": "2026-12-01T01:16:35Z",
  "researched_at": "2026-11-12T18:32:11Z",
  "qc_score": 9.6,
  "status": "draft",
@@ -64,11 +64,11 @@
     "title": "Cold open",
     "duration_s": 35,
     "narration": [
-     "The Pulse of the Atlas.",
+     "The Pulse of the Atlas",
      "This is Ahidous. Ancient."
     ],
     "on_screen": [
-     "Hero video, first 10 seconds (8VbcXz-o2G4)",
+     "Hero video, first 10 seconds (ncGmuP2RgoA)",
      "Title card: Ahidous · Morocco · Ancient"
     ],
     "music": "theme (30 s)"
@@ -112,7 +112,7 @@
      "Watch for Collective Undulation."
     ],
     "on_screen": [
-     "Hero video full screen, 30–45 s (8VbcXz-o2G4)",
+     "Hero video full screen, 30–45 s (ncGmuP2RgoA)",
      "Captions name each signature move as it appears",
      "Formation: Circle, semicircle, or two facing lines."
     ],
@@ -725,9 +725,9 @@
  },
  "visual_brief": {
   "hero_video": {
-   "youtube_id": "8VbcXz-o2G4",
-   "checked_by_vision_model": false,
-   "title": null
+   "youtube_id": "ncGmuP2RgoA",
+   "checked_by_vision_model": true,
+   "title": "Ahidous imazighn ihourin n wiwan"
   },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
@@ -875,8 +875,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "138 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 138,
+  "source": "145 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 145,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -905,6 +905,7 @@
    "warmup",
    "breakdown",
    "full_demo",
+   "layering",
    "slow_practice",
    "music_practice",
    "recap"
@@ -915,7 +916,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "the hero video's vision check",
   "the origins & history section",
   "notable figures",
   "two or more connections",
@@ -930,8 +930,7 @@
  ],
  "claims_verified": 6,
  "claims": 6,
- "polished": true,
- "input_fingerprint": "ef4abf47de40519e101e5ee6a8b6d863e8e617c30c77aea67c3fd3c20812ffc6",
- "hero_checked": "fail",
- "polish_kept_scenes": 27
+ "polished": false,
+ "input_fingerprint": "b053dcd45fc3d064136ebeaad4cb323bffe735de29efd8290979999a69efdc16",
+ "hero_checked": "pass"
 }

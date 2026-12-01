@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "yapong-dance",
  "name": "Yapong dance",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -425,26 +425,175 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "kSzBWjhyjiQ",
+   "url": "https://www.youtube.com/watch?v=kSzBWjhyjiQ",
+   "title": "Tari Yapong lengkap dengan Tutorial Tari Yapong oleh Lavida Phee",
+   "channel": "Lavida Phee",
+   "analysed_on": "2026-12-01",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title screen with music playing"
+    },
+    {
+     "t": "0:03",
+     "seconds": 3,
+     "segment": "full_demo",
+     "note": "Full demonstration of the dance outdoors"
+    },
+    {
+     "t": "4:53",
+     "seconds": 293,
+     "segment": "breakdown",
+     "note": "Tutorial breakdown starting with gerakan 1"
+    },
+    {
+     "t": "5:27",
+     "seconds": 327,
+     "segment": "breakdown",
+     "note": "Gerakan 2 tutorial"
+    },
+    {
+     "t": "5:47",
+     "seconds": 347,
+     "segment": "breakdown",
+     "note": "Gerakan berputan (spinning movement) tutorial"
+    },
+    {
+     "t": "6:00",
+     "seconds": 360,
+     "segment": "breakdown",
+     "note": "Gerakan 3 tutorial"
+    },
+    {
+     "t": "6:30",
+     "seconds": 390,
+     "segment": "breakdown",
+     "note": "Gerakan 4 tutorial"
+    },
+    {
+     "t": "6:43",
+     "seconds": 403,
+     "segment": "breakdown",
+     "note": "Gerakan ukel tutorial"
+    },
+    {
+     "t": "7:13",
+     "seconds": 433,
+     "segment": "breakdown",
+     "note": "Gerakan 5 tutorial"
+    },
+    {
+     "t": "7:26",
+     "seconds": 446,
+     "segment": "breakdown",
+     "note": "Gerakan 6 tutorial"
+    },
+    {
+     "t": "7:55",
+     "seconds": 475,
+     "segment": "breakdown",
+     "note": "Gerakan 7 tutorial"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Gerakan 1",
+     "counts": "5-6-7-8",
+     "description": "Basic footwork with arm positioning"
+    },
+    {
+     "name": "Gerakan 2",
+     "counts": "5-6-7-8",
+     "description": "Side-to-side movement with skirt sway"
+    },
+    {
+     "name": "Gerakan berputan",
+     "counts": "5-6-7-8",
+     "description": "Spinning movement"
+    },
+    {
+     "name": "Gerakan 3",
+     "counts": "5-6-7-8",
+     "description": "Overhead arm movement variation"
+    },
+    {
+     "name": "Gerakan 4",
+     "counts": "5-6-7-8",
+     "description": "Wide stance footwork"
+    },
+    {
+     "name": "Gerakan ukel",
+     "counts": "5-6-7-8",
+     "description": "Traditional wrist-rolling ukel movement"
+    },
+    {
+     "name": "Gerakan 5",
+     "counts": "5-6-7-8",
+     "description": "Traveling step sequence"
+    },
+    {
+     "name": "Gerakan 6",
+     "counts": "5-6-7-8",
+     "description": "Dynamic turning variation"
+    },
+    {
+     "name": "Gerakan 7",
+     "counts": "5-6-7-8",
+     "description": "Concluding movement sequence"
+    }
+   ],
+   "cues": [
+    "Lengan tetap terangkat, jangan jatuh"
+   ],
+   "common_mistakes": [
+    "Lengan jatuh (arms dropping)"
+   ],
+   "teacher_style": "The teacher demonstrates the Yapong dance in outdoor locations while using on-screen text labels to introduce numbered movements. She relies on visual demonstration rather than spoken instruction, cycling through full routines and segmented steps.",
+   "distinctive_method": "Using numbered on-screen text labels for each movement without any spoken audio instruction during the tutorial segments.",
+   "what_works": [
+    "Clear on-screen numbering for each movement segment"
+   ],
+   "what_hinders": [
+    "Lack of spoken verbal explanation or slow-motion breakdowns"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "Full body demonstration of Yapong dance outdoors on stairs",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot placement",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "9oB6110x55w",
@@ -504,11 +653,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/yapong-dance.json"
  },
- "fingerprint": "bc6749998fef796e",
- "updated": "2026-11-22"
+ "fingerprint": "82f0a1db240b9c39",
+ "updated": "2026-12-01"
 }

@@ -48,5 +48,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:44:10Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Acholi Larakaraka courtship dance performed by a group in a plaza.",
+    "why": "The description matches the traditional Acholi courtship dance, including the use of gourd drums, rhythmic footwork, and the cultural context of the Larakaraka.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

@@ -152,11 +152,14 @@
   "sacred_note": "not described in sources",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
-   "checked_at": "2026-11-05T19:19:59Z",
-   "soft_fail": []
+   "checked_at": "2026-11-30T23:48:26Z",
+   "soft_fail": [
+    "hd",
+    "camera_ok"
+   ]
   },
   "related_slugs": [
    "samba",
@@ -476,6 +479,6 @@
   "polished": false,
   "file": "episodes/wititi.json"
  },
- "fingerprint": "e218ff267f7b0c9a",
- "updated": "2026-11-30"
+ "fingerprint": "905808ca9cf6adad",
+ "updated": "2026-12-01"
 }

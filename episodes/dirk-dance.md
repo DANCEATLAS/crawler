@@ -1,8 +1,8 @@
 # Dirk dance — episode pack
 
-*Status: draft · built 2026-11-28 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A Scottish dance historian specializing in traditional step-dancing and weapon forms.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Martial Roots of Scotland's Secret Weapon Dance
 NARRATION: This is Dirk dance. 1841.
-ON SCREEN: Hero video, first 10 seconds (YRyakkySqnA)
+ON SCREEN: Hero video, first 10 seconds (-_q0t-zCX1U)
 ON SCREEN: Title card: Dirk dance · Scotland · 1841
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ MUSIC: underscore
 NARRATION: The dance is performed as a solo or by two or more people dancing in unison while brandishing a dirk.
 NARRATION: The style imitates combat, featuring knife techniques combined with wrestling-style kicks, trips, and sweeps, bearing resemblance to combative forms like Pentjak Silat.
 NARRATION: Watch for combat imitation and knife techniques.
-ON SCREEN: Hero video full screen, 30–45 s (YRyakkySqnA)
+ON SCREEN: Hero video full screen, 30–45 s (-_q0t-zCX1U)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: solo dance or two or more people dancing in unison
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -284,7 +284,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performers utilize a dirk, dagger, single-sticks, or targe shields depending on the specific regional variant or historical version.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'YRyakkySqnA', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': '-_q0t-zCX1U', 'checked_by_vision_model': True, 'title': 'Dirk Dance  Performed by The Boise Highlanders Highland Dance 2020'}
 Images: 0 licensed
 Footage: The Highland Dirk Dance From Mary Isdale MacNab — https://archive.org/details/TheHighlandDirkDanceFromMaryIsdaleMacNab
 Motifs: Traditional Scottish dirk, Targe shields and single-sticks, Archival book pages of Traditional Step-Dancing in Scotland
@@ -294,9 +294,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 20 tutorial(s) of the ritual-sacred family studied · videos studied: 20
+Source: 26 tutorial(s) of the ritual-sacred family studied · videos studied: 26
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: uno dos; stretch one and two; lift three and four; shift your weight; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; criss-cross now; forward and back; plant the left foot
+Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors
 
 Sources (2): https://en.wikipedia.org/wiki/Dirk_dance; https://www.wikidata.org/wiki/Q5280892

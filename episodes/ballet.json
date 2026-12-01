@@ -1,0 +1,928 @@
+{
+ "slug": "ballet",
+ "name": "Ballet",
+ "pack_version": "e2",
+ "built_at": "2026-12-01T01:16:35Z",
+ "researched_at": "2026-11-30T23:15:43Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A classically trained ballet master emphasizing precision, line, and historical rigor.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Ballet"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Ballet",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Royal Birth of Ballet",
+     "This is Ballet. 15th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (LKcZL8q1eBw)",
+     "Title card: Ballet · France and Italy · 15th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Ballet emerged during the Italian Renaissance in the fifteenth and sixteenth centuries before spreading to France under Catherine de' Medici.",
+     "King Louis XIV founded the Académie Royale de Danse in 1661 to establish standards and professionalize the art form, leading to the creation of the Paris Opera Ballet.",
+     "After a decline in France after 1830, the art form flourished in Denmark, Russia, and later returned to international prominence through Sergei Diaghilev's Ballets Russes."
+    ],
+    "on_screen": [
+     "Map: France and Italy · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Early court ballets served as royal spectacles to display political power, prestige, and aristocratic grace during weddings and celebrations.",
+     "Modern theatrical ballets function as visual dramas combining dance, music, and pantomime to tell stories or express abstract aesthetic themes.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Waterdrops nationaal ballet.webm (https://upload.wikimedia.org/wikipedia/commons/b/bb/Waterdrops_nationaal_ballet.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Ballet is executed with an upright posture, body verticality, and external rotation of the lower limbs known as en dehors.",
+     "Dancers utilize five codified positions of the feet, precise port de bras for the arms, and épaulement.",
+     "Advanced dancers execute rapid footwork, elevations, and pointe work, supported by a partner or performing within a corps de ballet.",
+     "Watch for pointe work."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (LKcZL8q1eBw)",
+     "Captions name each signature move as it appears",
+     "Formation: Geometric mixtures of persons dancing together, proscenium stage alignment."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Traditional classical ballets are performed with classical music accompaniment, ranging from orchestral scores by Tchaikovsky to neoclassical compositions by Stravinsky and modern rock scores in contemporary productions.",
+     "Listen for the orchestral instruments, claveins, theorbes.",
+     "Traditional classical ballets are performed with classical music accompaniment, ranging from orchestral suites to neoclassical scores by Stravinsky or rock scores in modern variants."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Traditional classical ballets utilize elaborate costumes and staging, including Romantic tutus and classical pancake tutus.",
+     "Neoclassical and contemporary works frequently feature simple costumes, bare feet, minimal scenery, and abstract proscenium settings."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Prominent historical and twentieth-century figures include George Balanchine, Marius Petipa, Rudolf Nureyev, Marie Taglioni, Anna Pavlova, Balthazar de Beaujoyeulx, Jean-Georges Noverre, and Agrippina Vaganova.",
+     "Geographic training traditions include the French School, Russian ballet (Vaganova), Italian ballet, Danish ballet (Bournonville), and the English style (Royal Academy of Dance).",
+     "Rooted in fifteenth-century Italian court dances and French ballet de cour, evolving through romanticism and classical codification into neoclassical and contemporary performance forms."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Ballet is influence of contemporary dance: Modern concepts like floor work and turn-in merged into contemporary ballet."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. first through fifth positions of the feet",
+     "port de bras",
+     "Count it: 1-2-3-4-5-6-7-8.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Trace ballet from the aristocratic courts of Renaissance Italy and Louis XIV's Paris to the rigorous codified stages of today.",
+     "Sources: 10 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Establish posture and the five basic foot positions",
+   "level": "beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Establish posture and the five basic foot positions.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: A classically trained ballet master emphasizing precision, line, and historical rigor."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright posture, verticality, spine aligned, external rotation of the legs (en dehors).",
+      "Circular movements of the upper limbs, specific port de bras and épaulement positions.",
+      "En dehors rotation originating from the hips, control total and absolute of the body."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: first through fifth positions of the feet",
+      "Step 2: port de bras",
+      "Footwork from the sources: Codified footwork using five major positions, fast footwork, pointe work for ballerinas.",
+      "Drill: Standing upright against alignment"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: épaulement",
+      "Drill: Practicing the five codified foot positions"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Basic port de bras arm movements"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "unsupervised young children starting intense ballet training without proper posture preparation.",
+      "Teachers of this dance warn against: rolling in (weight shifting forward)"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated upper body port de bras and posture alignment exercises. · For children: Creative movement and non-demanding pre-ballet classes focusing on spatial awareness."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper body port de bras and posture alignment exercises.",
+      "For children: Creative movement and non-demanding pre-ballet classes focusing on spatial awareness."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Establish posture and the five basic foot positions.",
+      "Early court ballets served as royal spectacles to display political power, prestige, and aristocratic grace during weddings and celebrations.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Ballet",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Ballet.",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: A classically trained ballet master emphasizing precision, line, and historical rigor."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright posture, verticality, spine aligned, external rotation of the legs (en dehors).",
+      "Circular movements of the upper limbs, specific port de bras and épaulement positions.",
+      "En dehors rotation originating from the hips, control total and absolute of the body."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: first through fifth positions of the feet",
+      "Step 2: port de bras"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: épaulement",
+      "pointe work: Ballerinas standing and dancing on the tips of reinforced toes."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "unsupervised young children starting intense ballet training without proper posture preparation.",
+      "Teachers of this dance warn against: rolling in (weight shifting forward)"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated upper body port de bras and posture alignment exercises. · For children: Creative movement and non-demanding pre-ballet classes focusing on spatial awareness."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper body port de bras and posture alignment exercises.",
+      "For children: Creative movement and non-demanding pre-ballet classes focusing on spatial awareness."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Geometric mixtures of persons dancing together, proscenium stage alignment."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Ballet.",
+      "Prominent historical and twentieth-century figures include George Balanchine, Marius Petipa, Rudolf Nureyev, Marie Taglioni, Anna Pavlova, Balthazar de Beaujoyeulx, Jean-Georges Noverre, and Agrippina Vaganova.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Ballet",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Ballet.",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: A classically trained ballet master emphasizing precision, line, and historical rigor."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright posture, verticality, spine aligned, external rotation of the legs (en dehors).",
+      "Circular movements of the upper limbs, specific port de bras and épaulement positions.",
+      "En dehors rotation originating from the hips, control total and absolute of the body."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: port de bras",
+      "Step 2: épaulement"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "pointe work: Ballerinas standing and dancing on the tips of reinforced toes."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "unsupervised young children starting intense ballet training without proper posture preparation.",
+      "Teachers of this dance warn against: rolling in (weight shifting forward)"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated upper body port de bras and posture alignment exercises. · For children: Creative movement and non-demanding pre-ballet classes focusing on spatial awareness."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper body port de bras and posture alignment exercises.",
+      "For children: Creative movement and non-demanding pre-ballet classes focusing on spatial awareness."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Geometric mixtures of persons dancing together, proscenium stage alignment."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Ballet.",
+      "Rooted in fifteenth-century Italian court dances and French ballet de cour, evolving through romanticism and classical codification into neoclassical and contemporary performance forms.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "orchestral instruments",
+   "claveins",
+   "theorbes"
+  ],
+  "vocal_style": "occasional vocal accompaniment",
+  "musical_form": "succession of numbers or continuous symphonic score",
+  "mood": [
+   "stately",
+   "regal",
+   "lyrical",
+   "intense"
+  ],
+  "sound_description": "Traditional classical ballets are performed with classical music accompaniment, ranging from orchestral suites to neoclassical scores by Stravinsky or rock scores in modern variants.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Ballet (France and Italy). Instruments: orchestral instruments, claveins, theorbes. Vocal style: occasional vocal accompaniment. Form: succession of numbers or continuous symphonic score. Mood: stately, regal, lyrical, intense. It should sound like this: Traditional classical ballets are performed with classical music accompaniment, ranging from orchestral suites to neoclassical scores by Stravinsky or rock scores in modern variants. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "LKcZL8q1eBw",
+   "checked_by_vision_model": false,
+   "title": "George Balanchine´s The Nutcracker - Waltz of the Flowers"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Traditional classical ballets utilize elaborate costumes and staging, including Romantic tutus and classical pancake tutus. Neoclassical and contemporary works frequently feature simple costumes, bare feet, minimal scenery, and abstract proscenium settings.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AAnna_Pavlova_1912.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABallet_de_la_nuit_1653.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABallets_Russes_-_Apollo_musag%C3%A8te.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Anna_Pavlova_1912.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Anna_Pavlova_1912.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAnna_Pavlova_1912.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Ballet_de_la_nuit_1653.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/06/Ballet_de_la_nuit_1653.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Henri de Gissey / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABallet_de_la_nuit_1653.jpg",
+    "description": "Louis XIV dans Le Ballet de la nuit. The ballet was choreographed in 1653. It was significant because Louis XIV made his debut at court. This court ballet lasted 12 hours, beginning at sundown and lasting until morning, and consisted of 45 dances. Louis XIV appeared in 5 of them. The most famous dance of Ballet de la Nuit portrays Louis XIV as Apollo the Sun King. Art by Henri de Gissey published "
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Ballets_Russes_-_Apollo_musag%C3%A8te.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Ballets_Russes_-_Apollo_musag%C3%A8te.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABallets_Russes_-_Apollo_musag%C3%A8te.jpg",
+    "description": "Ballets Russes with Apollo_musagète. Dancers are Alexandrova Danilova and Serge Lifar - Apollon Musagetes 1928 (info from source)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Giselle_-Carlotta_Grisi_-1841_-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/72/Giselle_-Carlotta_Grisi_-1841_-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "The original uploader was Mrlopez2681 at English Wikipedia. / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGiselle_-Carlotta_Grisi_-1841_-2.jpg",
+    "description": "Lithograph by unknown of the ballerina Carlotta Grisi in en:Giselle. Paris, 1841.\nImage was scanned from the book The Romantic Ballet in Paris by Ivor Guest."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Agrippina_Vaganova_-Esmeralda_1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Agrippina_Vaganova_-Esmeralda_1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Unknown〔The original uploader was Mrlopez2681 at English Wikipedia.〕 / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAgrippina_Vaganova_-Esmeralda_1910.jpg",
+    "description": "Photo taken by an unknown photographer of Agrippina Vaganova in \"La Esmeralda\". St. Petersburg, circa 1910. Photo comes from Mrlopez2681's own collection and was scanned by Mrlopez2681. 05:40, 9 September 2006 (UTC)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Grace_in_winter%2C_contemporary_ballet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Grace_in_winter%2C_contemporary_ballet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "jeff from denver, US / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGrace_in_winter%2C_contemporary_ballet.jpg",
+    "description": "contemporary ballet"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/August_Bournonville_by_E._Lange.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f8/August_Bournonville_by_E._Lange.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "E. Lange / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAugust_Bournonville_by_E._Lange.jpg",
+    "description": "August Bournonville"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Edgar_Degas_-_La_Classe_de_danse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Edgar_Degas_-_La_Classe_de_danse.jpg/1280px-Edgar_Degas_-_La_Classe_de_danse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Edgar Degas / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEdgar_Degas_-_La_Classe_de_danse.jpg",
+    "description": ""
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Waterdrops nationaal ballet.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Waterdrops_nationaal_ballet.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 3.0",
+    "attribution": "Altin Kaftira / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:1 minute trailer for 'a la russe' ballet program.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/1_minute_trailer_for_%27a_la_russe%27_ballet_program.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 3.0",
+    "attribution": "Altin Kaftira / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:The Phantom of the Opera (1925) Color Ballet.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/The_Phantom_of_the_Opera_%281925%29_Color_Ballet.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "Public domain",
+    "attribution": "Universal Pictures / Wikimedia Commons / Public domain"
+   }
+  ],
+  "motifs": [
+   "Proscenium stage",
+   "White romantic tutu",
+   "Pointe shoes"
+  ],
+  "costume_notes": "Traditional classical ballets utilize elaborate costumes and staging, including Romantic tutus and classical pancake tutus. Neoclassical and contemporary works frequently feature simple costumes, bare feet, minimal scenery, and abstract proscenium settings.",
+  "setting_notes": "Early court ballets served as royal spectacles to display political power, prestige, and aristocratic grace during weddings and celebrations. Modern theatrical ballets function as visual dramas combining dance, music, and pantomime to tell stories or express abstract aesthetic themes.",
+  "map": {
+   "country": "France and Italy",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4-5-6-7-8",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "half-toe full-toe half-toe down",
+   "suck your abs tummy in",
+   "don't roll in"
+  ],
+  "common_mistakes": [
+   "rolling in (weight shifting forward)"
+  ],
+  "segment_order": [
+   "intro",
+   "warmup",
+   "context"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "half-toe, full-toe",
+    "counts": "1-2-3-4",
+    "description": "A sequence of rising onto the balls of the feet and then the toes."
+   },
+   {
+    "name": "pedals",
+    "counts": "1-8",
+    "description": "Alternating heel lifts while keeping the toes on the floor."
+   },
+   {
+    "name": "elevés",
+    "counts": "1-8",
+    "description": "Rising onto the balls of the feet with both feet together."
+   },
+   {
+    "name": "first position",
+    "counts": "N/A",
+    "description": "Feet in a V shape with heels together."
+   },
+   {
+    "name": "second position",
+    "counts": "N/A",
+    "description": "Feet in an open V shape."
+   },
+   {
+    "name": "fifth position",
+    "counts": "N/A",
+    "description": "One heel in front of the other toe."
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ballet",
+  "https://www.wikidata.org/wiki/Q41425",
+  "https://it.wikipedia.org/wiki/Balletto",
+  "https://es.wikipedia.org/wiki/Ballet",
+  "https://fr.wikipedia.org/wiki/Ballet",
+  "https://pt.wikipedia.org/wiki/Balé",
+  "https://ich.unesco.org/en/RL/00060",
+  "https://archive.org/details/gramaticadelale00bourgoog",
+  "https://archive.org/details/romanticballetme00bake",
+  "https://archive.org/details/gri_33125008255891"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "d8e30679182ad6c545a2b9be4d29c31a1ce8b8642f1f4fc5c0f3b1f73cc3b564",
+ "hero_checked": null
+}

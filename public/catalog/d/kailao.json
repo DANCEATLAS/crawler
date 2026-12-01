@@ -104,6 +104,7 @@
   ],
   "publish_gate": "publish",
   "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -234,18 +235,15 @@
   ],
   "confidence": 1.0,
   "movie_ready": false,
+  "tradition_status": "living",
   "researched_at": "2026-10-28T06:35:09Z",
   "qc_score": 9.85
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
-   {
-    "key": "status",
-    "label": "known to be living, revived or historical"
-   },
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
@@ -324,6 +322,6 @@
   "polished": false,
   "file": "episodes/kailao.json"
  },
- "fingerprint": "d492e99a173973c1",
- "updated": "2026-11-21"
+ "fingerprint": "67fcae0622d2714c",
+ "updated": "2026-12-01"
 }

@@ -1,8 +1,8 @@
 # Jingle Dress Dance — episode pack
 
-*Status: withheld-chapters · built 2026-11-27 · judge 9.6 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-01 · judge 9.6 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed reference footage; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable powwow dancer or elder.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Healing Sound of the Jingle Dress
 NARRATION: This is Jingle Dress Dance. c. 1900.
-ON SCREEN: Hero video, first 10 seconds (vgS9veBDOhE)
+ON SCREEN: Hero video, first 10 seconds (vS9-ZlX7KE8)
 ON SCREEN: Title card: Jingle Dress Dance · USA · c. 1900
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 NARRATION: Traditional style features light, grounded footwork without crossing feet or turning circles.
 NARRATION: Contemporary style incorporates more complex footwork, including crossing feet, turning, and backward movement.
 NARRATION: Watch for Traditional Step.
-ON SCREEN: Hero video full screen, 30–45 s (vgS9veBDOhE)
+ON SCREEN: Hero video full screen, 30–45 s (vS9-ZlX7KE8)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Danced within a powwow circle.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -99,7 +99,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'vgS9veBDOhE', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'vS9-ZlX7KE8', 'checked_by_vision_model': True, 'title': 'POWWOWSWEAT:  Jingle Dress'}
 Images: 4 licensed — Montanabw / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Montanabw / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Montanabw / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Daderot / Wikimedia Commons / CC0 (CC0)
 Footage: MISSING
 Motifs: Metal cones catching the light., The drum circle., Feather fans.
@@ -109,9 +109,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 20 tutorial(s) of the ritual-sacred family studied · videos studied: 20
+Source: 26 tutorial(s) of the ritual-sacred family studied · videos studied: 26
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: uno dos; stretch one and two; lift three and four; shift your weight; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; criss-cross now; forward and back; plant the left foot
+Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors
 
 Sources (3): https://en.wikipedia.org/wiki/Jingle_dress; https://www.wikidata.org/wiki/Q6202380; https://archive.org/details/ERIC_ED451021

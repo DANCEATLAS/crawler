@@ -1,8 +1,8 @@
 # Troika — episode pack
 
-*Status: draft · built 2026-11-27 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); the music & instruments section; the costume & setting section
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); the music & instruments section; the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An ethnographic dance specialist
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Three-Horse Team
 NARRATION: This is Troika. 20th century.
-ON SCREEN: Hero video, first 10 seconds (xF20bKmf8lU)
+ON SCREEN: Hero video, first 10 seconds (WxAiMVJgBpY)
 ON SCREEN: Title card: Troika · Russia · 20th century
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 NARRATION: Dancers form groups of three, arranged in a circle.
 NARRATION: The dance consists of four phases: first, the trios trot in a circle holding hands; second, the center dancer raises their arms to allow the partners to pass under; third, the trio forms a round and rotates clockwise; fourth, the round rotates counter-clockwise, and the center dancer moves forward to join the next trio.
 NARRATION: Watch for The Ejection.
-ON SCREEN: Hero video full screen, 30–45 s (xF20bKmf8lU)
+ON SCREEN: Hero video full screen, 30–45 s (WxAiMVJgBpY)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Trios are placed one behind the other to form a circle moving counter-clockwise.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -290,7 +290,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'xF20bKmf8lU', 'checked_by_vision_model': False, 'title': 'The Deer Hunter 1978  Wedding Dance OST - Troika'}
+Hero video: {'youtube_id': 'WxAiMVJgBpY', 'checked_by_vision_model': True, 'title': 'Troika'}
 Images: 0 licensed
 Footage: 2011 Christmas Gala -- Troika — https://archive.org/details/nwsula-2011_Christmas_Gala_--_Troika; Troika dancing at Poquessing MS — https://archive.org/details/nsdpa-Troika_dancing_at_Poquessing_MS
 Motifs: Three-horse carriage imagery, Circular patterns on the floor, Interlocking hands

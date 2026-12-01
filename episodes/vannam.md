@@ -1,8 +1,8 @@
 # Vannam — episode pack
 
-*Status: draft · built 2026-11-28 · judge 8.95 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 8.95 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed reference footage; posture, arms and hands; signature moves; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; posture, arms and hands; signature moves; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A senior Kandyan dance master with deep knowledge of the traditional repertoire.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Language of the Animal: The Vannam of Kandy
 NARRATION: This is Vannam. 18th century.
-ON SCREEN: Hero video, first 10 seconds (O0yppnHxo_w)
+ON SCREEN: Hero video, first 10 seconds (wv5qKYpeqJc)
 ON SCREEN: Title card: Vannam · Sri Lanka · 18th century
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Vannam are performed as solo dances.
 NARRATION: The dancer uses movements and gestures to describe the behavior of the subject, such as animals or deities, while the accompanying song provides the narrative background.
-ON SCREEN: Hero video full screen, 30–45 s (O0yppnHxo_w)
+ON SCREEN: Hero video full screen, 30–45 s (wv5qKYpeqJc)
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: signature_moves
@@ -282,7 +282,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'O0yppnHxo_w', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'wv5qKYpeqJc', 'checked_by_vision_model': True, 'title': 'උඩරට නර්තන සම්ප්\u200dරදායය හනුමා වන්නම | Hanuma Wannama | Nirmith Dancing Academy'}
 Images: 4 licensed — Jan Benda / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); U.S. Department of State from United States / Wikimedia Commons / Public domain (Public domain); Jakub Hałun / Wikimedia Commons / CC BY 4.0 (CC BY 4.0); Sachinisithara / Wikimedia Commons / CC0 (CC0)
 Footage: MISSING
 Motifs: The Geta Bera drum, The decorated kavikara maduwa, Close-ups of hand gestures
@@ -292,9 +292,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 20 tutorial(s) of the classical-court family studied · videos studied: 20
+Source: 22 tutorial(s) of the classical-court family studied · videos studied: 22
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1; 2; 3; 4; 5; 6; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked; kick kick kick kick step; curtsy and bow
+Cues: 1; 2; 3; 4; 5; 6; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked; paso delante; paso detrs
 
 Sources (3): https://en.wikipedia.org/wiki/Dance_in_Sri_Lanka; https://www.wikidata.org/wiki/Q5215413; https://fr.wikipedia.org/wiki/Danses_au_Sri_Lanka

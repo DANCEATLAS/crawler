@@ -2,7 +2,7 @@
  "slug": "bankhead-bounce",
  "name": "Bankhead Bounce",
  "pack_version": "e2",
- "built_at": "2026-11-17T21:36:21Z",
+ "built_at": "2026-12-01T01:16:35Z",
  "researched_at": "2026-11-15T17:27:45Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -270,7 +270,7 @@
       "Drill: Isolate shoulder movement"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -419,7 +419,7 @@
       "Step 2: Move shoulders rhythmically up and down."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -565,7 +565,7 @@
       "Step 2: Move shoulders rhythmically up and down."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -744,32 +744,50 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "5-6-7-8 and 1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back",
-   "tempo progression: slow → half → full"
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 3"
   ],
   "cues": [
    "let's get started",
    "let's pick up the speed a little bit",
    "let's face the back",
-   "make it your own"
+   "make it your own",
+   "let's go",
+   "1 2 3 and back",
+   "5 6 7 8"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "context",
+   "slow_practice",
    "breakdown",
-   "music_practice"
+   "music_practice",
+   "recap"
   ],
   "steps_as_taught": [
    {
+    "name": "Shoulder bounce",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Feet apart in place, knees bouncing with the body; Shoulders lifting up and down alternately in a bouncing motion",
+    "t": "0:34"
+   },
+   {
+    "name": "Arms cross and open",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Feet apart in place, continuous bounce; Arms with fists in front, crossing and opening in rhythm with the shoulder bounce",
+    "t": "1:03"
+   },
+   {
     "name": "Bankhead Bounce",
-    "counts": "8 counts",
-    "description": "Bouncing shoulders up and down with optional arm crossings."
+    "counts": "1-2-3",
+    "description": "Rhythmic shoulder bounce up and down while moving forward and backward"
    }
   ]
  },
@@ -792,6 +810,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "72cb794605c6923bf3b197324e6224591299afc4865009e78da069b92805e4fc",
+ "input_fingerprint": "ad68e63c87860107761f4242e1e9ffd7e7870e07a0519257b9f900036cdbda12",
  "hero_checked": "pass"
 }

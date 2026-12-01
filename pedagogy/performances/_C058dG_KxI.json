@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:43:57Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a technical dance studio drill of Khevsuruli footwork and arm movements",
+    "why": "The video demonstrates specific technical steps and movements characteristic of the Khevsuruli dance, even if performed as a studio drill without the narrative elements.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

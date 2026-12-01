@@ -1,0 +1,921 @@
+{
+ "slug": "salsa",
+ "name": "Salsa",
+ "pack_version": "e2",
+ "built_at": "2026-12-01T01:16:37Z",
+ "researched_at": "2026-11-30T12:26:01Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic, precise instructor who emphasizes musicality, frame structure, and cultural context.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Salsa",
+   "salsa dancing",
+   "salsa on 2",
+   "casino",
+   "salsa cubana"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Salsa",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Inside the Slot: The Rhythm and Magic of Salsa",
+     "This is Salsa. Mid-20th century (1960s-1970s)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (iXOuzMZ8TtU)",
+     "Title card: Salsa · United States · Mid-20th century (1960s-1970s)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The term 'salsa' was popularized in New York in the 1960s and 1970s by Johnny Pacheco, Fania Records, and the Fania All-Stars as an umbrella label for a New York-based Afro-Caribbean dance music.",
+     "Salsa dance developed from a lineage of Afro-Cuban and Caribbean social dances, especially son cubano, danzón, mambo, cha-cha-chá, and rumba.",
+     "European social dance traditions contributed partner structures through Cuban danzón, which developed from European country dance, French contredanse, and Spanish contradanza."
+    ],
+    "on_screen": [
+     "Map: United States · North America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Salsa functions as both a social pairing ritual and a venue for individual expressive improvisation through shines.",
+     "Academic research highlights salsa socials as sites for emotional expression, escaping daily routines, and connecting Latino cultural identity through shared dance music practices.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Salsa Dancing Fundamentals.webm (https://upload.wikimedia.org/wikipedia/commons/e/ed/Salsa_Dancing_Fundamentals.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Salsa is danced in 4/4 time over two measures, using an 8-beat phrasing count where weight changes occur on six beats with pauses or extensions on beats 4 and 8.",
+     "The basic step involves three steps for every four beats, executing weight changes on 1-2-3 (pause 4) and 5-6-7 (pause 8).",
+     "While changing weight, the upper body remains level while the hips move through Cuban hip movement.",
+     "Watch for Cross-body lead, Shines, Repique."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (iXOuzMZ8TtU)",
+     "Captions name each signature move as it appears",
+     "Formation: Linear slot (New York / Los Angeles style) where partners swap places, or circular orbit (Cuban Casino / Salsa Caleña)"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Salsa music is written in 4/4 meter with an 8-count dance phrasing.",
+     "The music relies on a percussion section where a key musician plays the clave rhythm to synchronize polyrhythmic drumming, brass phrasing, piano montunos, and bass tumbao patterns.",
+     "Listen for the congas, bongos, timbales, clave.",
+     "The pulse is 4/4 at about 190 beats a minute.",
+     "Vibrant Afro-Caribbean dance music driven by a syncopated clave percussive metric, layered conga/bongo/timbale polyrhythms, piano montunos, driving bass tumbao, and sharp brass horn sections topped with call-and-response vocals."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Three weight-shifting steps per 4-beat measure structured over an 8-beat phrase, synchronized to the clave rhythm and bass tumbao"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Salsa social dancing takes place in nightclubs, bars, ballrooms, restaurants, outdoor festivals, and annual salsa congresses.",
+     "In urban dance halls like the historical Palladium Ballroom in New York City or mid-20th-century Casinos Deportivos in Cuba, social attire range from elegant formal wear to contemporary casual dancewear.",
+     "Performers in competitive or congress settings often wear costumes designed for spin visibility, flashy acrobatics, and rapid footwork."
+    ],
+    "on_screen": [
+     "Image gallery: 5 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Eddie Torres, known as 'the Mambo King', formalized and popularized New York 'on 2' timing based on the tumbao rhythm through studio instruction and instructional tapes.",
+     "Johnny Pacheco and the Fania All-Stars popularized the term 'salsa' through Fania Records in New York.",
+     "New York style is linear, danced in a slot 'on 2' with heavy emphasis on intricate solo shines.",
+     "Traces lineage from 17th-century European contredanse/contradanza and Cuban danzón, fused with Afro-Cuban traditions (son cubano, rumba, mambo, cha-cha-chá, Yoruba, Bantu, Santería)."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Salsa is parent of Son cubano: Salsa dance directly inherited its foundational weight changes, partner structure, and Cuban hip movement from son cubano.",
+     "Salsa is parent of Mambo: Mid-century New York Palladium-era mambo provided key turn patterns and timing foundations for salsa.",
+     "Salsa is influence of Rumba: Afro-Cuban rumba movements like guaguancó are frequently incorporated into Cuban casino and modern salsa shines.",
+     "Salsa is sibling of Cha-cha-cha: Shares Afro-Cuban percussive foundations and partner dance structures."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Step forward on left foot on count 1",
+     "Transfer weight in place to right foot on count 2",
+     "Count it: 1-2-3-5-6-7.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "From the dance halls of Havana to the clubs of New York and Los Angeles, discover how polyrhythmic Afro-Cuban roots formed global salsa.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the 8-count basic step and pause on counts 4 and 8",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the 8-count basic step and pause on counts 4 and 8.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic, precise instructor who emphasizes musicality, frame structure, and cultural context."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Level upper body posture keeping the torso stable while hips flex freely to absorb weight shifts",
+      "Closed position with leader's right hand below follower's left scapula, or open position holding one or both hands; used for tension/compression leading, frame stability, and expressive shines",
+      "Cuban hip movement generated through natural knee bending and weight transfers while keeping the upper torso steady"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-5-6-7. The meter is 4/4.",
+      "Rhythm pattern: Three weight-shifting steps per 4-beat measure structured over an 8-beat phrase, synchronized to the clave rhythm and bass tumbao.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 133 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step forward on left foot on count 1",
+      "Step 2: Transfer weight in place to right foot on count 2",
+      "Footwork from the sources: Three step weight shifts per 4-beat measure (counts 1-2-3 and 5-6-7) with a pause or foot tap on beats 4 and 8",
+      "Drill: Solo weight shifts on counts 1-2-3, pause 4, 5-6-7, pause 8"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-5-6-7",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step left foot back next to right foot on count 3",
+      "Step 4: Pause on count 4",
+      "Drill: Isolating hip motion while maintaining level shoulders"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-5-6-7",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Basic open-hand hold step with a partner"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Bouncing the upper torso up and down during steps, losing connection in the frame, or stepping through the beat 4/8 pauses",
+      "Teachers of this dance warn against: lifting up feet on counts instead of transferring weight on the ball of the foot",
+      "Teachers of this dance warn against: not shifting weight",
+      "Teachers of this dance warn against: looking down at feet"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform basic weight shifts using alternating foot taps on counts 1-2-3 and 5-6-7 from a sturdy chair, maintaining upper torso posture. · For children: Salsa Freeze Game: Dance basic steps and solo shines, freezing in place on beat 4 and beat 8 pauses when the music stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform basic weight shifts using alternating foot taps on counts 1-2-3 and 5-6-7 from a sturdy chair, maintaining upper torso posture.",
+      "For children: Salsa Freeze Game: Dance basic steps and solo shines, freezing in place on beat 4 and beat 8 pauses when the music stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-5-6-7.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 190 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the 8-count basic step and pause on counts 4 and 8.",
+      "Salsa functions as both a social pairing ritual and a venue for individual expressive improvisation through shines.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute a clean cross-body lead and simple right turn",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute a clean cross-body lead and simple right turn.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic, precise instructor who emphasizes musicality, frame structure, and cultural context."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Level upper body posture keeping the torso stable while hips flex freely to absorb weight shifts",
+      "Closed position with leader's right hand below follower's left scapula, or open position holding one or both hands; used for tension/compression leading, frame stability, and expressive shines",
+      "Cuban hip movement generated through natural knee bending and weight transfers while keeping the upper torso steady"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-5-6-7. The meter is 4/4.",
+      "Rhythm pattern: Three weight-shifting steps per 4-beat measure structured over an 8-beat phrase, synchronized to the clave rhythm and bass tumbao.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 133 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step back on right foot on count 5",
+      "Step 2: Transfer weight in place to left foot on count 6",
+      "Drill: Leader slot step-out drill on counts 1-2-3"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-5-6-7",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step right foot forward next to left foot on count 7",
+      "Step 4: Pause on count 8",
+      "Cross-body lead: The leader opens the slot by stepping aside on 1-2-3, guiding the follower straight past them on 5-6-7 to exchange positions in a 180-degree turn.",
+      "Shines: Partners break contact to perform intricate solo footwork, kicks, body isolations, and rhythmic taps.",
+      "Drill: Follower linear forward walk on counts 5-6-7"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-5-6-7",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Combining basic step into cross-body lead"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Bouncing the upper torso up and down during steps, losing connection in the frame, or stepping through the beat 4/8 pauses",
+      "Teachers of this dance warn against: lifting up feet on counts instead of transferring weight on the ball of the foot",
+      "Teachers of this dance warn against: not shifting weight",
+      "Teachers of this dance warn against: looking down at feet"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform basic weight shifts using alternating foot taps on counts 1-2-3 and 5-6-7 from a sturdy chair, maintaining upper torso posture. · For children: Salsa Freeze Game: Dance basic steps and solo shines, freezing in place on beat 4 and beat 8 pauses when the music stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform basic weight shifts using alternating foot taps on counts 1-2-3 and 5-6-7 from a sturdy chair, maintaining upper torso posture.",
+      "For children: Salsa Freeze Game: Dance basic steps and solo shines, freezing in place on beat 4 and beat 8 pauses when the music stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-5-6-7.",
+      "Full tempo, the whole sequence, twice. Formation: Linear slot (New York / Los Angeles style) where partners swap places, or circular orbit (Cuban Casino / Salsa Caleña)"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 190 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute a clean cross-body lead and simple right turn.",
+      "Eddie Torres, known as 'the Mambo King', formalized and popularized New York 'on 2' timing based on the tumbao rhythm through studio instruction and instructional tapes.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Integrate intricate solo shines and multi-turn patterns on timing",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Integrate intricate solo shines and multi-turn patterns on timing.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic, precise instructor who emphasizes musicality, frame structure, and cultural context."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Level upper body posture keeping the torso stable while hips flex freely to absorb weight shifts",
+      "Closed position with leader's right hand below follower's left scapula, or open position holding one or both hands; used for tension/compression leading, frame stability, and expressive shines",
+      "Cuban hip movement generated through natural knee bending and weight transfers while keeping the upper torso steady"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-5-6-7. The meter is 4/4.",
+      "Rhythm pattern: Three weight-shifting steps per 4-beat measure structured over an 8-beat phrase, synchronized to the clave rhythm and bass tumbao.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 133 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step right foot forward next to left foot on count 7",
+      "Step 2: Pause on count 8",
+      "Drill: Double right-turn turn patterns in open hold"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-5-6-7",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Repique: Rapid skipping and foot-tapping footwork characteristic of Colombian salsa caleña.",
+      "Drill: Syncopated shine footwork drill (pasitos)"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-5-6-7",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Switching seamlessly between partner work and shines"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Bouncing the upper torso up and down during steps, losing connection in the frame, or stepping through the beat 4/8 pauses",
+      "Teachers of this dance warn against: lifting up feet on counts instead of transferring weight on the ball of the foot",
+      "Teachers of this dance warn against: not shifting weight",
+      "Teachers of this dance warn against: looking down at feet"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform basic weight shifts using alternating foot taps on counts 1-2-3 and 5-6-7 from a sturdy chair, maintaining upper torso posture. · For children: Salsa Freeze Game: Dance basic steps and solo shines, freezing in place on beat 4 and beat 8 pauses when the music stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform basic weight shifts using alternating foot taps on counts 1-2-3 and 5-6-7 from a sturdy chair, maintaining upper torso posture.",
+      "For children: Salsa Freeze Game: Dance basic steps and solo shines, freezing in place on beat 4 and beat 8 pauses when the music stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-5-6-7.",
+      "Full tempo, the whole sequence, twice. Formation: Linear slot (New York / Los Angeles style) where partners swap places, or circular orbit (Cuban Casino / Salsa Caleña)"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 190 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Integrate intricate solo shines and multi-turn patterns on timing.",
+      "Traces lineage from 17th-century European contredanse/contradanza and Cuban danzón, fused with Afro-Cuban traditions (son cubano, rumba, mambo, cha-cha-chá, Yoruba, Bantu, Santería).",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 190,
+  "meter": "4/4",
+  "rhythm_pattern": "Three weight-shifting steps per 4-beat measure structured over an 8-beat phrase, synchronized to the clave rhythm and bass tumbao",
+  "instruments": [
+   "congas",
+   "bongos",
+   "timbales",
+   "clave",
+   "piano",
+   "bass",
+   "brass"
+  ],
+  "vocal_style": "Call-and-response lead vocals (sonero) and chorus (coro)",
+  "musical_form": "Two-measure 4/4 phrasing organized around the 2-3 or 3-2 clave metric",
+  "mood": [
+   "energetic",
+   "polyrhythmic",
+   "sensual",
+   "syncopated",
+   "vibrant"
+  ],
+  "sound_description": "Vibrant Afro-Caribbean dance music driven by a syncopated clave percussive metric, layered conga/bongo/timbale polyrhythms, piano montunos, driving bass tumbao, and sharp brass horn sections topped with call-and-response vocals.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Salsa (United States). Meter 4/4. Tempo about 190 bpm. Rhythm pattern: Three weight-shifting steps per 4-beat measure structured over an 8-beat phrase, synchronized to the clave rhythm and bass tumbao. Instruments: congas, bongos, timbales, clave, piano, bass, brass. Vocal style: Call-and-response lead vocals (sonero) and chorus (coro). Form: Two-measure 4/4 phrasing organized around the 2-3 or 3-2 clave metric. Mood: energetic, polyrhythmic, sensual, syncopated, vibrant. It should sound like this: Vibrant Afro-Caribbean dance music driven by a syncopated clave percussive metric, layered conga/bongo/timbale polyrhythms, piano montunos, driving bass tumbao, and sharp brass horn sections topped with call-and-response vocals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 133
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 190
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "iXOuzMZ8TtU",
+   "checked_by_vision_model": true,
+   "title": "Salsa tutorial"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Salsa social dancing takes place in nightclubs, bars, ballrooms, restaurants, outdoor festivals, and annual salsa congresses. In urban dance halls like the historical Palladium Ballroom in New York City or mid-20th-century Casinos Deportivos in Cuba, social attire range from elegant formal wear to contemporary casual dancewear. Performers in competitive or congress settings often wear costumes designed for spin visibility, flashy acrobatics, and rapid footwork.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ATroupe_salsa.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ASalsa_dancing.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AIndia_International_Salsa_Congress_Bangalore%2C_2004.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Troupe_salsa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/87/Troupe_salsa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATroupe_salsa.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Salsa_dancing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Salsa_dancing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASalsa_dancing.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/India_International_Salsa_Congress_Bangalore%2C_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/42/India_International_Salsa_Congress_Bangalore%2C_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Kingfisher World / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIndia_International_Salsa_Congress_Bangalore%2C_2004.jpg",
+    "description": "India International Salsa Congress Bangalore event on 2004"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/LA_SALSA_STYLE_PIONEERS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/LA_SALSA_STYLE_PIONEERS.jpg/1280px-LA_SALSA_STYLE_PIONEERS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "SALSA LA STYLE / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALA_SALSA_STYLE_PIONEERS.jpg",
+    "description": "LA SALSA STYLE PIONEERS. LEFT TO RIGHT (LUIS VAZQUEZ, ROGELIO MORENO &amp; FRANCISCO VAZQUEZ)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/John_Narvaez_%26_Liz_Rojas_at_California_Dance_Festival_2025_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/John_Narvaez_%26_Liz_Rojas_at_California_Dance_Festival_2025_01_%28cropped%29.jpg/1280px-John_Narvaez_%26_Liz_Rojas_at_California_Dance_Festival_2025_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Rosiestep / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJohn_Narvaez_%26_Liz_Rojas_at_California_Dance_Festival_2025_01_%28cropped%29.jpg",
+    "description": "John Narvaez &amp; Liz Rojas, Salsamania Dance Company dance artists &amp; world salsa champions, at California Dance Festival in Sacramento, California in June 2025"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Salsa Dancing Fundamentals.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Salsa_Dancing_Fundamentals.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Floresaj / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Budapest-homeless-salsa.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Budapest-homeless-salsa.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "SZERVÁC Attila / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "Salsa dance lessons",
+    "url": "https://archive.org/details/salsadance",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Close-ups of footwork breaking cleanly on beat 1 or beat 2",
+   "Overhead camera shots of slot lines versus circular movements",
+   "Slow-motion capture of Cuban hip movement isolations"
+  ],
+  "costume_notes": "Salsa social dancing takes place in nightclubs, bars, ballrooms, restaurants, outdoor festivals, and annual salsa congresses. In urban dance halls like the historical Palladium Ballroom in New York City or mid-20th-century Casinos Deportivos in Cuba, social attire range from elegant formal wear to contemporary casual dancewear. Performers in competitive or congress settings often wear costumes designed for spin visibility, flashy acrobatics, and rapid footwork.",
+  "setting_notes": "Salsa functions as both a social pairing ritual and a venue for individual expressive improvisation through shines. Academic research highlights salsa socials as sites for emotional expression, escaping daily routines, and connecting Latino cultural identity through shared dance music practices.",
+  "map": {
+   "country": "United States",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
+  "counting": "1-2-3-5-6-7",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: back, side, front",
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "one two three five six seven",
+   "forward on one back on five",
+   "left right left",
+   "right left right",
+   "shift your weight",
+   "hands above the waist"
+  ],
+  "common_mistakes": [
+   "lifting up feet on counts instead of transferring weight on the ball of the foot",
+   "not shifting weight",
+   "looking down at feet",
+   "feeling robotic"
+  ],
+  "segment_order": [
+   "intro",
+   "count_in",
+   "breakdown"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Basic Step on 1 Timing",
+    "counts": "1-2-3, 5-6-7",
+    "description": "Step forward on 1, replace on 2, neutral on 3; back on 5, replace on 6, neutral on 7"
+   },
+   {
+    "name": "Right Turn",
+    "counts": "1-2-3, 5-6-7",
+    "description": "Turn clockwise on count 3 using upper body momentum"
+   },
+   {
+    "name": "Cross Body Lead",
+    "counts": "1-2-3, 5-6-7",
+    "description": "Lead crosses the follower across their body to the other side"
+   },
+   {
+    "name": "Basic in place",
+    "counts": "1-2-3, 5-6-7",
+    "description": "A basic step performed in place with weight shifts."
+   },
+   {
+    "name": "Forward and back basic",
+    "counts": "1-2-3, 5-6-7",
+    "description": "A basic step moving forward and backward."
+   },
+   {
+    "name": "Side to side basic",
+    "counts": "1-2-3, 5-6-7",
+    "description": "A basic step moving side to side."
+   },
+   {
+    "name": "Open break",
+    "counts": "1-2-3, 5-6-7",
+    "description": "A basic step with an open break, performed both back and forward."
+   }
+  ]
+ },
+ "gaps": [
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Salsa_(dance)",
+  "https://www.wikidata.org/wiki/Q189825",
+  "https://es.wikipedia.org/wiki/Salsa_(baile)",
+  "https://de.wikipedia.org/wiki/Salsa_(Tanz)",
+  "https://it.wikipedia.org/wiki/Salsa_(danza)"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "eb35c7dc80102089b4e5f1668f755a77fa02497bba1cd9241f8aaafc91a2ce6d",
+ "hero_checked": "pass"
+}

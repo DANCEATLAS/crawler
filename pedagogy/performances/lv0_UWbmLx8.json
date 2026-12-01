@@ -55,5 +55,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:46:00Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a choreographed Punjabi wedding stage performance",
+    "why": "Malwai Giddha is a traditional male-only folk dance; this video features a mixed-gender group performing a modern stage routine.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ }
 }

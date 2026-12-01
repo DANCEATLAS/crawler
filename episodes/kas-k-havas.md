@@ -1,6 +1,6 @@
 # Kaşık Havası — episode pack
 
-*Status: draft · built 2026-11-30 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); the how-it-is-danced section; the costume & setting section; notable figures; two or more connections
 
@@ -313,7 +313,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 130 tutorial(s) of the folk-circle family studied · videos studied: 130
+Source: 145 tutorial(s) of the folk-circle family studied · videos studied: 145
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right

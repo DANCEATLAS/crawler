@@ -1,6 +1,6 @@
 # Ceska beseda — episode pack
 
-*Status: draft · built 2026-11-29 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed reference footage; posture, arms and hands; signature moves; what to avoid / common mistakes
 
@@ -116,7 +116,7 @@ NEEDS: tempo
 NARRATION: Step 1: Quadrille formation setup with four facing pairs in a cross
 NARRATION: Step 2: Executing 3/4 time figures with introductory overtures
 NARRATION: Drill: Forming the four-couple cross layout
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -185,7 +185,7 @@ NEEDS: tempo
 NARRATION: Step 1: Quadrille formation setup with four facing pairs in a cross
 NARRATION: Step 2: Executing 3/4 time figures with introductory overtures
 NARRATION: Drill: Identifying 3/4 furiant hemiolas
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -254,7 +254,7 @@ NEEDS: tempo
 NARRATION: Step 1: Transitioning into the 16-bar furiant ending each first section
 NARRATION: Step 2: Executing the 2/4 time second section figures
 NARRATION: Drill: Linking multiple component dances
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -321,7 +321,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 22 tutorial(s) of the ballroom-partner family studied · videos studied: 22
 Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: walk walk; aprovechar la inercia; todo tiene que ir fluido; no se debera cortar el movimiento; step point; side by side; quick quick slow; push with the palm; use your right arm; slightly activate the arm; side with the left; bring it in
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
+Cues: walk walk; triple step; step point; side by side; quick quick slow; push with the palm; use your right arm; slightly activate the arm; side with the left; bring it in; switch weight; change weight onto the left
 
 Sources (3): https://en.wikipedia.org/wiki/Furiant; https://www.wikidata.org/wiki/Q11179556; https://de.wikipedia.org/wiki/Česká_beseda

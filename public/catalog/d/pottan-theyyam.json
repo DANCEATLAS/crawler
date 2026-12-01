@@ -32,18 +32,11 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Pottan_Theyyam",
   "wikidata_qid": "Q7235201",
   "unesco": false,
-  "hero_video_youtube_id": "7Z8_TKFMeXY",
+  "hero_video_youtube_id": "NZSEu66QrpY",
   "video_stack": [
    {
-    "youtube_id": "7Z8_TKFMeXY",
-    "role": "hero",
-    "title": "'Chilambu' , A solo Bharathanatyam thematic presentation based on Pottan Theyyam by Haritha Thamban",
-    "channel": "Haritha Thamban Lasya",
-    "hd": true
-   },
-   {
     "youtube_id": "NZSEu66QrpY",
-    "role": "rendition",
+    "role": "hero",
     "title": "Pottan Theyyam Kerala India Full Video",
     "channel": "Sujith Kumar Keenkara (Happy Business India)",
     "hd": false
@@ -102,10 +95,10 @@
   "sacred_note": "Pottan Theyyam is an anti-caste ritual deity manifestation performed in sacred tharavad shrines (palliyara) and temple grounds. The performer enters an altered state to embody Shiva and communally dialogue with devotees. outsiders should maintain reverence, avoid trespassing on sacred pyres, and not mimic the ritual actions outside traditional cultural contexts.",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-28T18:51:57Z",
+   "verdict": "pass",
+   "checked_at": "2026-11-30T23:55:09Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -257,16 +250,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 6,
   "missing": [
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ]
  },
@@ -275,11 +264,11 @@
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/pottan-theyyam.json"
  },
- "fingerprint": "24dea05c3bf7edf1",
- "updated": "2026-11-30"
+ "fingerprint": "3ce25c0e43ee4e26",
+ "updated": "2026-12-01"
 }

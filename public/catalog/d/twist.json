@@ -66,8 +66,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-13",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -110,7 +110,6 @@
     "description": "For documentary purposes the German Federal Archive often retained the original image captions, which may be erroneous, biased, obsolete or politically extreme. Zentralbild/Hochneder\n17.5.1964\nSonderdienst Deutschlandtreffen\nTanz am Pfingstsonnabendabend.\n\nEifrig wurde auf den Tanzflächen von der Karl-Marx-Allee bis Unter den Linden getwistet."
    }
   ],
-  "needs_eyes_on": true,
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
@@ -368,24 +367,88 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "signature_moves": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "ofBp0Mvt3S8",
+   "url": "https://www.youtube.com/watch?v=ofBp0Mvt3S8",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "a stage at a dance festival, with an audience seated in the background",
+    "dancers": "one man and one woman, dancing as a couple",
+    "formation_and_space": "the couple moves in a small area, occasionally changing positions and rotating",
+    "posture": "upright torso, knees slightly bent, weight shifts between feet",
+    "footwork": "the feet grind back and forth on the floor, with occasional steps and kicks; the exact weight transfer is difficult to see due to the camera angle and movement",
+    "arms_and_hands": "arms are held out from the body, bent at the elbows, and move independently; the couple holds hands for some of the dance",
+    "hips_and_torso": "the hips and torso rotate as a single unit, with a twisting motion",
+    "partnering": "the couple holds hands, leads and follows, and occasionally breaks contact to perform solo movements",
+    "levels_jumps_turns": "the dancers perform turns and occasional kicks, but no floor work or jumps are visible",
+    "costume_and_props": "the woman wears a black long-sleeved top and a brown pleated skirt; the man wears a green blazer, black shirt, and black trousers",
+    "cannot_infer": "the exact weight transfer and the speed of the footwork are difficult to determine due to the camera angle and the fast-paced nature of the dance",
+    "music_heard": {
+     "instruments": [
+      "saxophone",
+      "drums",
+      "piano",
+      "bass"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 7,
+      "end_s": 12,
+      "what": "the dancers stand with feet apart and twist their hips and torso while moving their arms independently"
+     },
+     {
+      "start_s": 22,
+      "end_s": 27,
+      "what": "the dancers hold hands and twist their bodies while moving in a small circle"
+     },
+     {
+      "start_s": 37,
+      "end_s": 42,
+      "what": "the dancers perform a twisting motion while moving their arms in a rhythmic pattern"
+     },
+     {
+      "start_s": 112,
+      "end_s": 117,
+      "what": "the dancers perform a series of twists while moving their feet in a grinding motion"
+     },
+     {
+      "start_s": 124,
+      "end_s": 129,
+      "what": "the dancers perform a deep twist while leaning forward"
+     },
+     {
+      "start_s": 201,
+      "end_s": 206,
+      "what": "the woman performs a high kick while the man continues to twist"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -395,6 +458,6 @@
   "polished": false,
   "file": "episodes/twist.json"
  },
- "fingerprint": "ba063b3cc039f777",
- "updated": "2026-11-27"
+ "fingerprint": "3f89ada8116099f7",
+ "updated": "2026-12-01"
 }

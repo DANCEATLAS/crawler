@@ -1,0 +1,859 @@
+{
+ "slug": "locking",
+ "name": "Locking",
+ "pack_version": "e2",
+ "built_at": "2026-12-01T01:16:36Z",
+ "researched_at": "2026-11-30T12:24:05Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic funk veteran balancing rigorous technique with theatrical humor and direct audience connection.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Locking",
+   "Campbellocking",
+   "Locking (χορός)",
+   "ロック (ダンス)",
+   "락킹"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Locking",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Accidental Freeze that Built Funk Dance",
+     "This is Locking. Late 1960s to 1970s."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (kS_DvUlrukk)",
+     "Title card: Locking · United States · Late 1960s to 1970s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Locking was created in Los Angeles in the late 1960s by Don Campbell, who developed the movement after struggling to perform social fad dances such as the Robot Shuffle and the Funky Chicken.",
+     "When Campbell paused mid-step unable to recall the next movement, onlookers laughed, prompting him to freeze and point at the crowd.",
+     "This accidental mechanic became the basis of Campbellocking."
+    ],
+    "on_screen": [
+     "Map: United States · North America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Initially developed in Los Angeles clubs such as Maverick's Flat and community social parties, locking transitioned into a staged performance art on television shows, variety broadcasts, and commercials.",
+     "The dance is theatrical and comedic, designed to project exuberance, surprise, and playful interaction with spectators through pantomime, facial expressions, and handshakes or high-fives.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Memphis Jookin Finest Dance Moves 1 (https://archive.org/details/MemphisJookinFinestDanceMoves1)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed solo or in synchronized groups, contrasting rapid, continuous arm and wrist motion with sudden static holds called locks.",
+     "Dancers emphasize the locking effect by introducing a brief pause and rising on the second and fourth beats of the music.",
+     "Watch for Lock, Up Lock, Wrist Twirl."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (kS_DvUlrukk)",
+     "Captions name each signature move as it appears",
+     "Formation: Solo freestyle, cypher circles, or staged group choreography with coordinated routines and handshakes."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Locking is danced to traditional 1970s funk music characterized by tight, syncopated rhythms.",
+     "Pioneers originally danced to artists such as James Brown and Sly and the Family Stone.",
+     "Listen for the Electric bass, Drums, Brass section, Rhythm guitar.",
+     "The pulse is 4/4.",
+     "Classic 1970s funk driven by prominent, syncopated electric basslines, crisp snare backbeats, and punchy horn arrangements. Dancers react directly to sudden stops and accents in the track, matching rhythmic fills with wrist rolls and freezes."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: The Campbellock — Don Campbell",
+     "Waveform or rhythm-pattern graphic: Syncopated funk grooves emphasizing backbeats and strong horn or bass accents."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The original locking wardrobe originated in part from Don Campbell's school outfits and hand-me-down clothes, which required suspenders to keep oversized trousers up.",
+     "The recognized costume style consists of brightly colored satin shirts with exaggerated collars, large bow ties, pegged pants cut or rolled to the knee, bright striped socks, white gloves, and oversized Apple Boy caps or berets inspired by funk musicians such as The Bar-Kays."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Creator Don Campbell established the form.",
+     "The foundational performance group The Lockers included Campbell, Greg 'Campbellock Jr.' Pope, Fred 'Mr. Penguin' Berry (also known as Rerun), Leo 'Fluky Luke' Williamson, Tony 'Go Go' Lewis, Adolpho 'Shabba-Doo' Quiñones, Slim the Robot, and Toni Basil, who also managed the group.",
+     "Originating in California, locking spread internationally through pioneer tours and relocations.",
+     "Locking emerged from 1960s social fad dances, including the Jerk, Funky Chicken, Mashed Potato, and Sneak, drawing inspiration from Nicholas Brothers routines and James Brown stage performances."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Locking is sibling of Popping: Both originated as California funk styles and frequently share dance events under funk-style terminology.",
+     "Locking is sibling of Waacking: Another club-born style of the same era involving rapid arm and wrist dynamics.",
+     "Locking is influence of Hip-hop dance: Locking vocabulary was absorbed into early hip-hop culture, though practiced by funkstylers to funk music."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Lock: Bend slightly forward with curved arms downward as if lifting a heavy object.",
+     "Up Lock: Draw arms up above shoulders in a flexed muscle pose and freeze.",
+     "Count it: 5-6-7-8.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "How Don Campbell's forgotten steps on a Los Angeles dance floor sparked a worldwide street dance movement.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the core upper-body vocabulary and primary freeze.",
+   "level": "Foundations",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the core upper-body vocabulary and primary freeze..",
+      "Level: Foundations. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic funk veteran balancing rigorous technique with theatrical humor and direct audience connection."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright yet relaxed in the hips and knees, with forward flexion during downward locks.",
+      "Rapid wrist twirls, Uncle Sam pointing gestures, pacing jabs with loose wrists, and downward curved lock poses.",
+      "Relaxed, bouncy hips contrasted against a stabilized torso during kicks, shifting side to center during breakdowns."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 5-6-7-8. The meter is 4/4.",
+      "Rhythm pattern: Syncopated funk grooves emphasizing backbeats and strong horn or bass accents..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Lock: Bend slightly forward with curved arms downward as if lifting a heavy object.",
+      "Step 2: Up Lock: Draw arms up above shoulders in a flexed muscle pose and freeze.",
+      "Footwork from the sources: Exaggerated sliding steps, Pendulum Whichaway kicks, Scoo B Doo kick-steps, and Skeeter Rabbit shuffle sequences.",
+      "Drill: Practice inward wrist rolls starting near the hips and traveling up past the shoulders."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Wrist Twirl: Roll the wrists inward and upward close to the torso while moving the arms.",
+      "Step 4: Uncle Sam Point: Rapidly extend the arm from the opposite shoulder to point a finger at the audience.",
+      "Drill: Execute the downward Lock posture, curving arms as if lifting a heavy weight."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Drill the Uncle Sam Point across the chest, holding the freeze for one full count."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid executing unpadded knee drops and deep ground splits on hard surfaces without knee protection.",
+      "Teachers of this dance warn against: the teacher mentions that the student might try to move both legs, but only one is needed"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform wrist rolls, Uncle Sam pointing gestures, pacing jabs, and upper-body locks while seated upright in a sturdy chair. · For children: Musical Freezes: Dance with continuous wrist rolls and funky walks, snapping instantly into an Up Lock or Uncle Sam Point when music pauses."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform wrist rolls, Uncle Sam pointing gestures, pacing jabs, and upper-body locks while seated upright in a sturdy chair.",
+      "For children: Musical Freezes: Dance with continuous wrist rolls and funky walks, snapping instantly into an Up Lock or Uncle Sam Point when music pauses."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 5-6-7-8.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the core upper-body vocabulary and primary freeze..",
+      "Initially developed in Los Angeles clubs such as Maverick's Flat and community social parties, locking transitioned into a staged performance art on television shows, variety broadcasts, and commercials.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Coordinate footwork with arm gestures and dynamic beat accents.",
+   "level": "Rhythm and Locomotion",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Coordinate footwork with arm gestures and dynamic beat accents..",
+      "Level: Rhythm and Locomotion. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic funk veteran balancing rigorous technique with theatrical humor and direct audience connection."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright yet relaxed in the hips and knees, with forward flexion during downward locks.",
+      "Rapid wrist twirls, Uncle Sam pointing gestures, pacing jabs with loose wrists, and downward curved lock poses.",
+      "Relaxed, bouncy hips contrasted against a stabilized torso during kicks, shifting side to center during breakdowns."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 5-6-7-8. The meter is 4/4.",
+      "Rhythm pattern: Syncopated funk grooves emphasizing backbeats and strong horn or bass accents..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Pacing: Execute a sharp horizontal jab to the side with a loose wrist and taut arm.",
+      "Step 2: Leo Walk: Take an exaggerated directional step and slide the trailing foot smoothly across the floor to meet it.",
+      "Drill: Execute the Leo Walk, exaggerating the lead step and sliding the back foot."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Lock: Bending slightly forward with arms forming a circular downward shape as if lifting a heavy object.",
+      "Up Lock: Drawing both arms above the shoulders into a static muscle man pose.",
+      "Drill: Perform loose-wrist pacing jabs to the side on alternating counts."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Practice pausing and lifting upward on beats two and four over a continuous bounce."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid executing unpadded knee drops and deep ground splits on hard surfaces without knee protection.",
+      "Teachers of this dance warn against: the teacher mentions that the student might try to move both legs, but only one is needed"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform wrist rolls, Uncle Sam pointing gestures, pacing jabs, and upper-body locks while seated upright in a sturdy chair. · For children: Musical Freezes: Dance with continuous wrist rolls and funky walks, snapping instantly into an Up Lock or Uncle Sam Point when music pauses."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform wrist rolls, Uncle Sam pointing gestures, pacing jabs, and upper-body locks while seated upright in a sturdy chair.",
+      "For children: Musical Freezes: Dance with continuous wrist rolls and funky walks, snapping instantly into an Up Lock or Uncle Sam Point when music pauses."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Solo freestyle, cypher circles, or staged group choreography with coordinated routines and handshakes."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Coordinate footwork with arm gestures and dynamic beat accents..",
+      "Creator Don Campbell established the form.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Integrate kicks, directional changes, and signature creator sequences.",
+   "level": "Complex Sequences",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Integrate kicks, directional changes, and signature creator sequences..",
+      "Level: Complex Sequences. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic funk veteran balancing rigorous technique with theatrical humor and direct audience connection."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright yet relaxed in the hips and knees, with forward flexion during downward locks.",
+      "Rapid wrist twirls, Uncle Sam pointing gestures, pacing jabs with loose wrists, and downward curved lock poses.",
+      "Relaxed, bouncy hips contrasted against a stabilized torso during kicks, shifting side to center during breakdowns."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 5-6-7-8. The meter is 4/4.",
+      "Rhythm pattern: Syncopated funk grooves emphasizing backbeats and strong horn or bass accents..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Pacing: Execute a sharp horizontal jab to the side with a loose wrist and taut arm.",
+      "Step 2: Leo Walk: Take an exaggerated directional step and slide the trailing foot smoothly across the floor to meet it.",
+      "Drill: Execute the six-count Skeeter Rabbit kick-hop-shuffle sequence."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Wrist Twirl: Twirling the wrists while bringing the hands and arms upward close to the torso.",
+      "Point: Extending an index finger sharply across from the opposite shoulder towards an onlooker.",
+      "Leo Walk: Stepping out in an exaggerated direction and sliding the trailing foot across the floor to close.",
+      "Drill: Perform the Jimmy Scoo B Doo step-and-kick pattern returning to an Up Lock."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Transition cleanly from a standing breakdown into a controlled half-split."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid executing unpadded knee drops and deep ground splits on hard surfaces without knee protection.",
+      "Teachers of this dance warn against: the teacher mentions that the student might try to move both legs, but only one is needed"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform wrist rolls, Uncle Sam pointing gestures, pacing jabs, and upper-body locks while seated upright in a sturdy chair. · For children: Musical Freezes: Dance with continuous wrist rolls and funky walks, snapping instantly into an Up Lock or Uncle Sam Point when music pauses."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform wrist rolls, Uncle Sam pointing gestures, pacing jabs, and upper-body locks while seated upright in a sturdy chair.",
+      "For children: Musical Freezes: Dance with continuous wrist rolls and funky walks, snapping instantly into an Up Lock or Uncle Sam Point when music pauses."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Solo freestyle, cypher circles, or staged group choreography with coordinated routines and handshakes."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Integrate kicks, directional changes, and signature creator sequences..",
+      "Locking emerged from 1960s social fad dances, including the Jerk, Funky Chicken, Mashed Potato, and Sneak, drawing inspiration from Nicholas Brothers routines and James Brown stage performances.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "4/4",
+  "rhythm_pattern": "Syncopated funk grooves emphasizing backbeats and strong horn or bass accents.",
+  "instruments": [
+   "Electric bass",
+   "Drums",
+   "Brass section",
+   "Rhythm guitar"
+  ],
+  "vocal_style": "Soulful, energetic funk vocal calls and shouts.",
+  "musical_form": "Rhythmic verse-chorus funk grooves built on repeated vamps.",
+  "mood": [
+   "Exuberant",
+   "Funky",
+   "Playful",
+   "Comical",
+   "Sharp"
+  ],
+  "sound_description": "Classic 1970s funk driven by prominent, syncopated electric basslines, crisp snare backbeats, and punchy horn arrangements. Dancers react directly to sudden stops and accents in the track, matching rhythmic fills with wrist rolls and freezes.",
+  "listen_before_composing": [
+   "The Campbellock — Don Campbell"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Locking (United States). Meter 4/4. Rhythm pattern: Syncopated funk grooves emphasizing backbeats and strong horn or bass accents.. Instruments: Electric bass, Drums, Brass section, Rhythm guitar. Vocal style: Soulful, energetic funk vocal calls and shouts.. Form: Rhythmic verse-chorus funk grooves built on repeated vamps.. Mood: Exuberant, Funky, Playful, Comical, Sharp. It should sound like this: Classic 1970s funk driven by prominent, syncopated electric basslines, crisp snare backbeats, and punchy horn arrangements. Dancers react directly to sudden stops and accents in the track, matching rhythmic fills with wrist rolls and freezes. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "kS_DvUlrukk",
+   "checked_by_vision_model": false,
+   "title": "Scream - Usher / Hilty & Bosch Showcase Locking & Popping / 310XT Films / URBAN DANCE CAMP"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "The original locking wardrobe originated in part from Don Campbell's school outfits and hand-me-down clothes, which required suspenders to keep oversized trousers up. The recognized costume style consists of brightly colored satin shirts with exaggerated collars, large bow ties, pegged pants cut or rolled to the knee, bright striped socks, white gloves, and oversized Apple Boy caps or berets inspired by funk musicians such as The Bar-Kays.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AWilliam_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "William H. Johnson / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWilliam_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg",
+    "description": "Artist: William H. Johnson, born Florence, SC 1901-died Central Islip, NY 1970\nType: Graphic Arts-Print\nDate: ca. 1941-1942\nTopic: Figure group\n     Ethnic\\African-American\n     Recreation\\dancing\n     Object\\musical instrument\\drum\n     Object\\musical instrument\\horn\nObject number: 1971.136\nMedium: serigraph on paper\nCredit Line: Smithsonian American Art Museum, Gift of Mrs. Douglas E. Younger\nPe"
+   }
+  ],
+  "footage": [
+   {
+    "title": "Memphis Jookin Finest Dance Moves 1",
+    "url": "https://archive.org/details/MemphisJookinFinestDanceMoves1",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Exaggerated striped athletic socks and knee-length pegged pants.",
+   "Sudden theatrical freeze-frames juxtaposed against spinning wrist rolls.",
+   "The Uncle Sam pointing finger aimed directly into the camera lens."
+  ],
+  "costume_notes": "The original locking wardrobe originated in part from Don Campbell's school outfits and hand-me-down clothes, which required suspenders to keep oversized trousers up. The recognized costume style consists of brightly colored satin shirts with exaggerated collars, large bow ties, pegged pants cut or rolled to the knee, bright striped socks, white gloves, and oversized Apple Boy caps or berets inspired by funk musicians such as The Bar-Kays.",
+  "setting_notes": "Initially developed in Los Angeles clubs such as Maverick's Flat and community social parties, locking transitioned into a staged performance art on television shows, variety broadcasts, and commercials. The dance is theatrical and comedic, designed to project exuberance, surprise, and playful interaction with spectators through pantomime, facial expressions, and handshakes or high-fives.",
+  "map": {
+   "country": "United States",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "5-6-7-8",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, back",
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "muscle lock",
+   "point to the sky",
+   "lock your arms"
+  ],
+  "common_mistakes": [
+   "the teacher mentions that the student might try to move both legs, but only one is needed"
+  ],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "music_practice"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Muscle lock",
+    "counts": "1",
+    "description": "Cross arms in front of the upper body and bring them up."
+   },
+   {
+    "name": "Locking with the hands",
+    "counts": "2",
+    "description": "Bend the left knee and shift the hip to the right side."
+   },
+   {
+    "name": "Uncle Sam",
+    "counts": "5",
+    "description": "Left arm goes down, right hand comes to the left shoulder, and point to the sky."
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Locking_(dance)",
+  "https://www.wikidata.org/wiki/Q661609",
+  "https://es.wikipedia.org/wiki/Locking",
+  "https://fr.wikipedia.org/wiki/Locking",
+  "https://de.wikipedia.org/wiki/Locking_(Tanz)",
+  "https://it.wikipedia.org/wiki/Locking_(danza)",
+  "https://archive.org/details/ushanbornwithindependantmarseille"
+ ],
+ "claims_verified": 9,
+ "claims": 9,
+ "polished": false,
+ "input_fingerprint": "a17cd4ddc9cb8de7306badee75b35c3cdd09e42c3cb8c5078c563677d364ce42",
+ "hero_checked": null
+}

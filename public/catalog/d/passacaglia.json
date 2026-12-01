@@ -17,23 +17,23 @@
  "card": {
   "slug": "passacaglia",
   "name": "passacaglia",
-  "country": "Spain, Italy, France, Germany, Ecuador, Chile, Peru, Colombia",
+  "country": "Spain, Italy, France, Germany, Ecuador, Chile, Peru, Colombia, Basque Country",
   "country_code": "ES",
   "region": "Global",
-  "family": "classical-court",
+  "family": "folk-circle",
   "flag_emoji": "🇪🇸",
   "era": "17th century to present",
-  "tagline": "A Spanish street-guitar interlude turned Baroque variation and Andean civic anthem.",
-  "profile": "The passacaglia is a musical form and dance originating in early 17th-century Spain, derived from 'pasar' (to cross) and 'calle' (street). Initially a strummed guitar interlude for itinerant musicians, it migrated into European art music as a solemn triple-meter variation form over a bass ostinato. Simultaneously, it embedded itself in Pacific South America, evolving into a lively brass-band march that serves as a civic anthem in Ecuador, Chile, Peru, and Colombia.",
-  "insight": "In early 17th-century Spain, musicians strummed the passacaglia on guitars to cross city streets, later evolving into Bach's solemn organ masterpieces and Andean brass-band marches.",
+  "tagline": "A Spanish street-guitar interlude turned Baroque variation and Andean civic march.",
+  "profile": "The passacaglia originated in early 17th-century Spain as a strummed guitar interlude for itinerant musicians traversing city streets. In Europe, it evolved into a solemn Baroque variation form over a bass ostinato in triple meter. Simultaneously, it migrated to the Pacific coast of South America, transforming into a vibrant brass-band march and civic anthem. Today, communities continue to perform related traditions such as the Basque kalejira, forming human chains through public thoroughfares.",
+  "insight": "In early 17th-century Spain, itinerant musicians strummed passacaglias to cross streets, later evolving into Bach's organ masterworks and Andean civic anthems.",
   "aliases": [
-   "kalejira",
+   "passacaille",
    "pasacalle",
-   "passacaille"
+   "kalejira"
   ],
   "related": [
    "chaconne",
-   "paso-doble",
+   "sarabande",
    "fandango"
   ],
   "sources": [
@@ -60,37 +60,23 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
-  "updated_at": "2026-11-21",
+  "_is_sacred": false,
+  "is_sacred": false,
+  "updated_at": "2026-11-30",
   "origin": "pipeline",
   "research_gate": "publish",
-  "qc_score": 9.3,
-  "last_researched_at": "2026-11-21T18:55:57Z",
+  "qc_score": 9.0,
+  "last_researched_at": "2026-11-30T23:14:32Z",
   "pipeline_version": "v3.3",
-  "profile_long": "The passacaglia originates from the Spanish words pasar (to cross) and calle (street), reflecting its early life as a strummed guitar interlude played by itinerant musicians between dances or theatrical representations. While Spanish literature confirms its Iberian roots, the earliest written examples appear in Italian sources from 1606 as simple cadential chord sequences. In the late 1620s, Girolamo Frescobaldi transformed the form into continuous variations over a bass ostinato, a model later adopted by Baroque masters across Europe. In French and German Baroque practices, the passacaglia became associated with a serious, slow character in triple meter, closely related to the chaconne. Notable European examples include Johann Sebastian Bach's Passacaglia and Fugue in C minor, BWV 582, Heinrich Biber's Passacaglia for solo violin, and the finale of Johannes Brahms's Fourth Symphony. In the 20th century, composers such as Anton Webern, Benjamin Britten, and Dmitri Shostakovich revived the form for orchestral and operatic climaxes. Parallel to its European art-music trajectory, the passacaglia was transported during Spanish colonization to the Pacific coast of South America, taking root in the Viceroyalties of Peru and New Granada. In regions like Chile, Colombia, Ecuador, and Peru, it retained a role in public processions and civic festivals. By the 19th century, the Hispano-American passacaille broke away from European court conventions, shifting from a rigid triple meter to a livelier binary meter reminiscent of the paso-doble and military marches. In Ecuador, the pasacalle became institutionalized as a national or municipal civic anthem, exemplified by pieces like 'El Chulla Quiteño' and 'Chola Cuencana'. In the Basque Country, the related kalejira is used for street processions and forming human chains. Across its history, the passacaglia bridges the intimacy of street processions with the intellectual rigor of baroque and modern composition.",
-  "albums": [
-   {
-    "title": "Apparatus Musico-Organisticus",
-    "artist": "Georg Muffat, Jaroslav Tůma",
-    "year": "1990",
-    "mbid": "441cb1fd-69fb-4106-8e18-3a8cdba4da08",
-    "musicbrainz_url": "https://musicbrainz.org/release-group/441cb1fd-69fb-4106-8e18-3a8cdba4da08",
-    "type": "Album",
-    "source": "https://fr.wikipedia.org/wiki/Passacaille",
-    "verified": true
-   }
-  ],
+  "profile_long": "The passacaglia traces its roots to early seventeenth-century Spain, deriving its name from the Spanish words 'pasar' (to cross or pass) and 'calle' (street). Initially performed as a strummed guitar interlude by itinerant musicians between theatrical acts or religious processions, it served an itinerant function in public spaces. As it spread across Europe, it was incorporated into Baroque art music, notably redefined by Italian composer Girolamo Frescobaldi into a continuous variation form over a bass ostinato. In European art music, particularly in France and Germany, the passacaglia became associated with a solemn character, typically written in triple meter and minor keys, finding its pinnacle in works such as Johann Sebastian Bach's Passacaglia and Fugue in C minor, BWV 582, and Johannes Brahms's Fourth Symphony finale. Simultaneously, the form traveled through the Spanish Empire to the Pacific coast of South America—including Chile, Colombia, Ecuador, and Perú—where it transitioned during the nineteenth century into a vibrant, faster march or dance genre played by town bands. In the Basque Country, the related kalejira is utilized for walking from street to street, forming human chains that foster social integration through public celebration.",
   "album_candidates": [
    {
-    "title": "Passacaglia and Fugue in C minor, BWV 582",
-    "artist": "Jean-Sébastien Bach",
-    "source": "https://en.wikipedia.org/wiki/Passacaglia",
+    "title": "Friedman-Album : 16 selected pieces (Passacaglia Op. 44)",
+    "artist": "Ignaz Friedman",
+    "source": "https://archive.org/details/31761034841437",
     "verified": false
    }
   ],
-  "needs_eyes_on": true,
-  "sacred_note": "not described in sources",
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -99,54 +85,66 @@
    "checked_at": "2026-11-16T21:55:46Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "FbubGYlXgtM",
+    "title": "Aprende a bailar con 4 pasos básicos el PASACALLE",
+    "channel": "Iliana Córdova #missilianaedufis",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
-   "paso-doble",
    "fandango"
   ]
  },
  "profile": {
   "sections": {
-   "origins_and_history": "The passacaglia originated in early 17th-century Spain as a strummed guitar interlude between instrumentally accompanied dances or songs, derived from the words pasar (cross, pass) and calle (street). The first written examples appear in an Italian source dated 1606. Girolamo Frescobaldi redefined it in the late 1620s into continuous variations over a bass ostinato. It spread to France, Germany, and the wider European Baroque tradition as a serious work in triple meter. Concurrently, Spanish colonization carried the pasacalle to the Pacific coast of South America, where it evolved in the 19th century into a vibrant, binary-meter march and civic festival staple.",
-   "how_it_is_danced": "In European Baroque contexts, it was a stylized court dance in slow triple meter. In Basque tradition (kalejira), participants walk from street to street forming human chains, pausing to dance forms like fandango and arin-arin. In South America, it functions as a processional dance and march performed by bands during civic festivals, public holidays, and village celebrations. Specific footwork counts and intricate technical steps are not described in sources.",
-   "music_and_instruments": "Characterized by a bass ostinato (basso ostinato) or ground bass that repeats while upper lines vary freely. European Baroque examples are typically in triple metre (3/4) and minor keys, played on organs, harpsichords, lutes, and baroque guitars by composers like Frescobaldi, Bach, Buxtehude, and Handel. In South America, instruments include percussion (bombos, cajas chicas, redoblantes, quijadas), accordions, guitars, and brass bands. In Basque regions, it accompanies street processions.",
-   "costume_and_setting": "Performed in European courts in formal Baroque attire, in churches during religious ceremonies, and in public streets during civic parades, carnivals, and institutional celebrations in South America and the Basque Country.",
-   "occasions_and_meaning": "Originally used as a transition between theatrical numbers or religious processions. In Europe, it became a pillar of sacred and secular art music. In South America and the Basque Country, it serves a strong social and civic function, organizing public space during desfilados, patron saint festivals, anniversaries, and national holidays.",
-   "notable_figures": "Girolamo Frescobaldi, Johann Sebastian Bach, Dietrich Buxtehude, George Frideric Handel, François Couperin, Heinrich Ignaz Franz Biber, Johannes Brahms, Anton Webern, Benjamin Britten, Dmitri Shostakovich, Rafael Carpio Abad.",
-   "regional_variants": "Variants include the European Baroque passacaglia/passacaille, the Basque kalejira (used for street chains), the Chilean pasacalle (instrumental military/police and religious festival band music), the Colombian pasacalle (street band music and parades), the Ecuadorian pasacalle (vocal-instrumental civic anthems like 'El Chulla Quiteño'), and Peruvian festival estampas.",
-   "lineage": "Directly related to the chaconne (ciaccona), with which it shares historical roots and ostinato principles, and historically influenced by early Spanish guitar interludes and later connected with elements of the paso-doble in South America."
+   "origins_and_history": "The passacaglia originated in early 17th-century Spain from the words pasar and calle, initially serving as a strummed guitar interlude for itinerant musicians. The earliest written examples appeared in Italian sources in 1606. During the late 1620s, Girolamo Frescobaldi transformed it into a continuous variation form over a bass ostinato. In Europe, it became a staple of Baroque keyboard and ensemble music, later experiencing a revival in the 19th and 20th centuries through composers like Brahms and Webern. In South America, it evolved into a brass-band march and civic anthem.",
+   "how_it_is_danced": "Detailed footwork counts and specific step-by-step physical instruction for traditional regional dancing are not described in historical musicological sources. In Basque tradition, participants form human chains and walk from street to street, occasionally stopping to perform other dances.",
+   "music_and_instruments": "The musical structure centers on a bass ostinato—typically four, six, or eight bars long—repeating without change while upper lines are varied freely. Instruments include the Baroque guitar, organ, lute, harpsichord, brass instruments, accordions, and percussion such as bass drums and snare drums.",
+   "costume_and_setting": "Historical settings range from 17th-century Spanish public streets and European Baroque courts and cathedrals to modern Andean civic parades, festivals, and Basque village pathways.",
+   "occasions_and_meaning": "Historically used for street processions, theatrical interludes, and courtly entertainment. In South America, it functions as a civic anthem and holiday procession music. In the Basque Country, the kalejira serves a vital social function of community integration and public celebration.",
+   "notable_figures": "Key historical figures include Girolamo Frescobaldi, Johann Sebastian Bach, Dietrich Buxtehude, George Frideric Handel, François Couperin, and Johannes Brahms.",
+   "regional_variants": "Variants include the European Baroque passacaille and passacaglia, the Hispano-American pasacalle found in Chile, Colombia, Ecuador, and Perú, and the Basque kalejira.",
+   "lineage": "Directly linked to the Spanish street guitar tradition of the early 17th century, branching into European Baroque art music variation forms and South American brass-band march traditions."
   },
   "teaching": {
    "basic_steps": [
     "not described in sources"
    ],
-   "rhythm": "Triple metre (3/4) in Baroque art music; binary meter (2/4) or march rhythm in Hispano-American traditions.",
-   "formation": "Street processions, human chains (kalejira), or formal concert/court settings.",
+   "rhythm": "triple metre (3/4) or binaric march (2/4)",
+   "formation": "human chains moving from street to street",
    "level_notes": "not described in sources"
   },
   "claims": [
    {
-    "text": "The passacaglia is a musical form that originated in early seventeenth-century Spain and is still used today by composers.",
+    "text": "The passacaglia originated as a musical form in early 17th-century Spain.",
     "source": "https://en.wikipedia.org/wiki/Passacaglia"
    },
    {
-    "text": "It originated as a strummed guitar interlude between dances or songs, later incorporated into high art music during the Baroque period.",
+    "text": "It is typically based on a bass ostinato and written in triple meter.",
+    "source": "https://en.wikipedia.org/wiki/Passacaglia"
+   },
+   {
+    "text": "In the Basque Country, it is used to walk from street to street forming human chains.",
     "source": "https://es.wikipedia.org/wiki/Pasacalle"
    },
    {
-    "text": "In the 19th century, the Hispano-American passacaille emancipated itself from the Spanish form, moving away from a march style toward dance and resembling the paso-doble.",
+    "text": "Initially played on the guitar, it served as a musical transition in the streets between processions or plays.",
     "source": "https://fr.wikipedia.org/wiki/Passacaille"
    },
    {
-    "text": "The passacaglia was originally a Spanish folk dance, with the name stemming from Spanish 'pasar' and 'calle'.",
+    "text": "The passacaglia is a dance and variation form of the Baroque period, mostly in triple meter.",
     "source": "https://de.wikipedia.org/wiki/Passacaglia"
    },
    {
-    "text": "The passacaglia is substantially a derivation of the chaconne, with which it presents great affinities.",
+    "text": "The passacaglia is substantially a derivation of the chaconne with great affinities.",
     "source": "https://it.wikipedia.org/wiki/Passacaglia"
-   },
-   {
-    "text": "In Ecuador, pasacalles are interpreted by bands and share rhythmic similarities with the Spanish pasodoble while retaining a national character.",
-    "source": "https://es.wikipedia.org/wiki/Pasacalle"
    }
   ],
   "citation": {
@@ -154,129 +152,85 @@
    "supported": 6,
    "rate": 1.0
   },
-  "albums": [
-   {
-    "title": "Apparatus Musico-Organisticus",
-    "artist": "Georg Muffat, Jaroslav Tůma",
-    "year": "1990",
-    "mbid": "441cb1fd-69fb-4106-8e18-3a8cdba4da08",
-    "musicbrainz_url": "https://musicbrainz.org/release-group/441cb1fd-69fb-4106-8e18-3a8cdba4da08",
-    "type": "Album",
-    "source": "https://fr.wikipedia.org/wiki/Passacaille",
-    "verified": true
-   }
-  ],
   "gaps": [
    "Detailed footwork counts and specific step-by-step physical instruction for traditional regional dancing are not described in historical musicological sources."
   ],
   "confidence": 0.95,
   "music_profile": {
    "tempo_bpm": "106",
-   "meter": "Triple metre (3/4) for Baroque; binary (2/4) for Hispano-American march/dance variants",
-   "rhythm_pattern": "Continuous variations over a repeating bass ostinato (basso ostinato) of four, six, or eight bars.",
+   "meter": "triple metre (3/4) or binaric march (2/4)",
+   "rhythm_pattern": "basso ostinato",
    "instruments": [
+    "guitar",
     "organ",
-    "harpsichord",
     "lute",
-    "baroque guitar",
-    "violin",
-    "viola",
-    "bombos",
-    "cajas chicas",
-    "redoblantes",
-    "quijadas",
-    "accordion",
-    "brass band"
+    "harpsichord",
+    "brass",
+    "percussion",
+    "accordion"
    ],
-   "vocal_style": "Instrumental predominantly, with occasional vocal settings in opera or popular South American songs (e.g., Ecuadorian pasacalles).",
-   "musical_form": "Continuous variation over ground bass, sometimes incorporating rondeau elements.",
+   "vocal_style": "not described in sources",
+   "musical_form": "variation over a bass ostinato / rondeau",
    "mood_keywords": [
     "serious",
-    "melancholic",
-    "grave",
     "tender",
-    "lively"
+    "melancholic",
+    "vibrant"
    ],
    "reference_recordings": [
     {
      "title": "Passacaglia and Fugue in C minor, BWV 582",
      "artist": "Johann Sebastian Bach"
-    },
-    {
-     "title": "Chola Cuencana",
-     "artist": "Rafael Carpio Abad"
     }
    ],
-   "sound_description": "A repeating, weighty four- or eight-note bassline anchors the texture, while upper voices weave continuous, solemn or animated counterpoint and melodic variations in a steady meter."
+   "sound_description": "A continuous variation form anchored by a repeated four-, six-, or eight-bar bass ostinato, shifting from solemn Baroque triple-meter gravity to lively South American brass-band marches."
   },
   "movement_profile": {
    "posture": "not described in sources",
    "footwork": "not described in sources",
    "arms_and_hands": "not described in sources",
    "hips_and_torso": "not described in sources",
-   "formation_and_space": "Walking in street chains (kalejira), processional lines, or stationary court formations.",
+   "formation_and_space": "human chains moving from street to street",
    "partnering": "not described in sources",
-   "tempo_feel": "Grave or slow in European Baroque (around 106 BPM); lively, marching, or spirited in South American and Basque street contexts.",
+   "tempo_feel": "slow and solemn in Baroque Europe; lively and animated in South America and Basque street traditions",
    "signature_moves": [],
    "levels_and_jumps": "not described in sources",
    "difficulty": "intermediate",
    "what_to_avoid": "not described in sources"
   },
   "episode_brief": {
-   "title_hook": "From Street Guitar to Baroque Pillar and Andean Anthem",
-   "logline": "Trace how a humble 17th-century Spanish street strum transformed into Bach's towering organ fugues and Ecuador's proud civic marches.",
+   "title_hook": "From Street Guitar to Baroque Cathedral",
+   "logline": "Trace the passacaglia from 17th-century Spanish street strumming to European polyphony and Andean civic marches.",
    "beats": [
-    "Introduction to the Spanish street roots and guitar interludes of early 17th-century passacalles.",
-    "The transformation into Baroque continuous variations and ground bass by Girolamo Frescobaldi and J.S. Bach.",
-    "The divergence in South America into brass-band marches, civic anthems, and festival processions.",
-    "The Basque tradition of the kalejira for street chains and community integration.",
-    "Modern revivals and the enduring global legacy of the passacaglia form."
+    "A dusty 17th-century Spanish street where itinerant musicians strum guitars between theatrical acts.",
+    "A grand Baroque cathedral echoing with Bach's organ variations over a bass ostinato.",
+    "A Basque village street where participants link arms in a human chain during a kalejira.",
+    "A bustling Andean plaza in Ecuador or Chile where a brass band strikes up a festive civic march."
    ],
    "lesson_ladder": [
     {
      "level": "beginner",
-     "goal": "Understand the ostinato principle and historical context",
+     "goal": "Understand the concept of walking street-to-street in a human chain",
      "drills": [
-      "Listen to a 4-bar bass ostinato repeating",
-      "Identify triple vs binary meter changes across regions",
-      "Walk in time to a processional march beat"
-     ]
-    },
-    {
-     "level": "intermediate",
-     "goal": "Recognize structural variations",
-     "drills": [
-      "Track upper-voice variations over a ground bass",
-      "Compare Baroque passacaglia with South American pasacalle"
-     ]
-    },
-    {
-     "level": "advanced",
-     "goal": "Analyze polyphonic integration",
-     "drills": [
-      "Examine Bach's BWV 582 structural framework",
-      "Study modal shifts in Andean adaptations"
+      "Forming a line and walking in rhythm",
+      "Stepping in time to a 2/4 or 3/4 pulse"
      ]
     }
    ],
    "visual_motifs": [
-    "17th-century Spanish street musicians with baroque guitars",
-    "Baroque pipe organ keyboards and sheet music",
-    "Andean brass bands marching through a public square"
+    "Baroque pipe organs",
+    "Street guitars",
+    "Basque human chains",
+    "Andean brass bands"
    ],
-   "instructor_persona": "A musicologist and ethnomusicologist bridging classical European history with living Latin American street traditions.",
-   "music_cue": "Opening bars of J.S. Bach's Passacaglia and Fugue in C minor, BWV 582, transitioning into an Ecuadorian brass band pasacalle."
+   "instructor_persona": "A musicologist and dance ethnographer specializing in Baroque and Hispano-American traditions.",
+   "music_cue": "Bach's Passacaglia and Fugue in C minor, BWV 582"
   },
   "connections": [
    {
     "name": "chaconne",
     "relation": "sibling",
-    "note": "Closely related Baroque variation forms sharing ground bass principles, often used interchangeably by historical composers."
-   },
-   {
-    "name": "paso-doble",
-    "relation": "influence",
-    "note": "Influenced the lively binary rhythm adopted by the Hispano-American pasacalle in the 19th century."
+    "note": "Closely related Baroque variation forms whose definitions overlap historically."
    }
   ],
   "movie_ready": false,
@@ -284,71 +238,26 @@
   "tradition_status": "living",
   "adaptations": {
    "seniors": {
-    "seated_version": "Seated rhythmic tapping and upper-body sway following the steady beat of the ostinato or march.",
-    "standing_version": "Gentle weight shifts and stepping in place matching the moderate processional tempo.",
-    "tempo_and_range": "Reduced tempo and eliminated high-impact movements.",
-    "counts": "Standard 4-bar or 8-bar phrasing counts.",
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
     "avoid": [
-     "rapid turns",
-     "sudden balance shifts",
-     "strenuous marching"
+     "not derivable yet"
     ]
    },
    "children": {
-    "game_version": "A human chain walking game (like the Basque kalejira) moving through space and stopping on cue.",
-    "duration_minutes": "5",
-    "counts": "Simple 4-count walking rhythm.",
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
     "avoid": [
-     "complex polyphonic analysis",
-     "fast running in crowded formations"
+     "not derivable yet"
     ]
    },
    "derived": true
   },
-  "footage": [
-   {
-    "title": "File:Zalduondoko inauteria - Kalejira.webm",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Zalduondoko_inauteria_-_Kalejira.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "attribution": "Iñaki LL / Wikimedia Commons / CC BY-SA 4.0",
-    "description": "Carnivalesque rural parade along with a motley set of characters accompanying the scapegoat dummy Markitos to his final fate on the bonfire. Zalduondo, Basque Country",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3AZalduondoko_inauteria_-_Kalejira.webm",
-    "source": "commons"
-   },
-   {
-    "title": "File:Entrevista en pasacalle de San Borja.webm",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Entrevista_en_pasacalle_de_San_Borja.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "attribution": "Carmela Lock Reyna / Wikimedia Commons / CC BY-SA 4.0",
-    "description": "Una madre de familia proveniente de Japón presente en pasacalle peruano",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3AEntrevista_en_pasacalle_de_San_Borja.webm",
-    "source": "commons"
-   },
-   {
-    "title": "File:Pasacalles Navideño - Municipalidad de Maipú - 2023.webm",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Pasacalles_Navide%C3%B1o_-_Municipalidad_de_Maip%C3%BA_-_2023.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "attribution": "Jorgebarrios / Wikimedia Commons / CC BY-SA 4.0",
-    "description": "El pasacalles o caravana de Navidad organizado por la Municipalidad de Maipú transitando por avenida Portales, en el barrio Pajaritos Sur. En el primer carro alegórico va el alcalde la comuna, Tomás Vodanovic. Santiago, Chile, 20 de diciembre de 2023.",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3APasacalles_Navide%C3%B1o_-_Municipalidad_de_Maip%C3%BA_-_2023.webm",
-    "source": "commons"
-   },
-   {
-    "title": "File:Procesión (video-converter.com).webm",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Procesi%C3%B3n_%28video-converter.com%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "attribution": "Dieguiño 01 / Wikimedia Commons / CC0",
-    "description": "En el antiguo pueblo de Pariamarca, la fiesta patronal en honor a San Antonio es un evento lleno de significado y tradición. El pasacalle del andar del santo San Antonio transforma las calles en un vibrante espectáculo de fe y comunidad. Los habitantes, vestidos con trajes típicos, acompañan la imag",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3AProcesi%C3%B3n_%28video-converter.com%29.webm",
-    "source": "commons"
-   }
-  ],
-  "researched_at": "2026-11-21T18:55:57Z",
-  "qc_score": 9.3
+  "researched_at": "2026-11-30T23:14:32Z",
+  "qc_score": 9.0
  },
  "readiness": {
   "standard": "AR-1",
@@ -365,9 +274,9 @@
    "posture": "performance",
    "arms": "performance",
    "signature_moves": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
-  },
-  "ritual_context": true
+  }
  },
  "lessons": [
   {
@@ -548,11 +457,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 8,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/passacaglia.json"
  },
- "fingerprint": "085cbbd781bbd9dc",
- "updated": "2026-11-24"
+ "fingerprint": "fdd7a1d2ca188dcf",
+ "updated": "2026-12-01"
 }

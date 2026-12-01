@@ -1,6 +1,6 @@
 {
  "slug": "nisiotika",
- "qc_at": "2026-11-17T20:52:24Z",
+ "qc_at": "2026-11-30T23:42:04Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['spirit', 'religious', 'offering']"
+   "ok": true,
+   "detail": "sacred=False cues=['spirit', 'religious', 'offering'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,12 @@
   "verdict": "publish",
   "notes": "The profile is highly accurate and well-structured. It correctly identifies Nisiotika as a regional musical and dance tradition rather than a single dance, while providing clear examples of specific dances (Syrtos, Ballos, Mihanikos). The cultural context is handled with sensitivity and depth."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "sacred_handled",
-  "judge_score=9.25",
-  "sacred"
+  "judge_score=9.25"
  ],
  "citation": {
   "claims": 7,

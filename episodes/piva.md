@@ -1,6 +1,6 @@
 # Piva — episode pack
 
-*Status: draft · built 2026-11-28 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; teaching steps written out; what to avoid / common mistakes
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Fastest Dance of the Renaissance
 NARRATION: This is Piva. 15th-16th century.
-ON SCREEN: Hero video, first 10 seconds (zUpQrutawDI)
+ON SCREEN: Hero video, first 10 seconds (19Z6R2WA_cc)
 ON SCREEN: Title card: Piva · Italy · 15th-16th century
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video full screen, 30–45 s (zUpQrutawDI)
+ON SCREEN: Hero video full screen, 30–45 s (19Z6R2WA_cc)
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced, signature_moves
@@ -287,7 +287,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance was performed in both folk festival settings and the courts of the nobility during the 15th and 16th centuries.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'zUpQrutawDI', 'checked_by_vision_model': False, 'title': 'Classical performance by “Piva Dance World”'}
+Hero video: {'youtube_id': '19Z6R2WA_cc', 'checked_by_vision_model': False, 'title': 'Piva Naina Di Sharab || Dance Performance || Iqra Malik || AH Studio BK'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: 15th-century Italian court paintings, Lute tablature manuscripts, Historical bagpipe illustrations
@@ -297,9 +297,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 20 tutorial(s) of the classical-court family studied · videos studied: 20
+Source: 22 tutorial(s) of the classical-court family studied · videos studied: 22
 Counting: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1; 2; 3; 4; 5; 6; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked; kick kick kick kick step; curtsy and bow
+Cues: 1; 2; 3; 4; 5; 6; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked; paso delante; paso detrs
 
 Sources (3): https://en.wikipedia.org/wiki/Piva_(dance); https://www.wikidata.org/wiki/Q2097439; https://de.wikipedia.org/wiki/Piva_(Tanz)

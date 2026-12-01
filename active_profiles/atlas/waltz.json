@@ -1,13 +1,94 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Close ballroom embrace",
+          "High-speed spinning"
+        ],
+        "counts": "1-2-3 (step-tap-tap)",
+        "duration_minutes": "10",
+        "game_version": "Chasing-star circle game holding hands and stepping in 3/4 rhythm."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid rotations",
+          "Deep knee bends",
+          "Balance-challenging pivots"
+        ],
+        "counts": "1-2-3 with gentle weight transfer.",
+        "seated_version": "Seated upper-body sway and gentle foot taps following the 3/4 oom-pah-pah rhythm.",
+        "standing_version": "Supported side steps holding a stable chair back, eliminating rapid turns.",
+        "tempo_and_range": "Reduced tempo (slowed down to 60 bpm) and restricted range of motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Man's right hand on woman's shoulder blade, left hand holding her right hand at eye level",
+      "difficulty": "intermediate",
+      "footwork": "Sliding steps executing a 1-2-3 count with alternating rotation directions",
+      "formation_and_space": "Progressive circular path moving counterclockwise around the dance floor perimeter",
+      "hips_and_torso": "Close chest-to-chest contact with partners slightly offset to allow leg movement",
+      "levels_and_jumps": "Continuous ground-contact sliding steps; aerial leaps and grand-jetés appear in specific theatrical or folkloric forms",
+      "partnering": "Constant physical contact in International Standard; breakaway open figures in American Smooth",
+      "posture": "Upright closed embrace with aligned torsos; relaxed posture in country-western variants",
+      "signature_moves": [
+        {
+          "description": "A six-step clockwise rotating figure traveling along the line of dance",
+          "name": "Natural Turn"
+        },
+        {
+          "description": "A temporary halt on the standing foot with the moving foot suspended during a full bar",
+          "name": "Hesitation Change"
+        }
+      ],
+      "tempo_feel": "Sweeping, continuous rotational momentum driven by a strong first beat",
+      "what_to_avoid": "Breaking the closed embrace in International Standard style; leaning away from the shared axis during turns"
+    },
+    "music_profile": {
+      "instruments": [
+        "orchestra",
+        "accordion",
+        "concertina"
+      ],
+      "meter": "3/4 time",
+      "mood_keywords": [
+        "whirling",
+        "elegant",
+        "nostalgic",
+        "sweeping"
+      ],
+      "musical_form": "binary, ternary, rondo, or da capo",
+      "reference_recordings": [
+        {
+          "artist": "Johann Strauss II",
+          "title": "An der schönen blauen Donau (The Blue Danube)"
+        }
+      ],
+      "rhythm_pattern": "Heavy bass note on beat one, chord accompaniment on beats two and three",
+      "sound_description": "A buoyant oom-pah-pah texture where a resounding downbeat anchors the measure, immediately answered by two light, airy upper-register pulses that create a continuous rolling momentum.",
+      "tempo_bpm": "84 to 180 bpm depending on style",
+      "vocal_style": "romantic lyrics or instrumental performance"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Man steps backward on left foot (woman forward on right) on beat one.",
+        "Man steps side right, woman side left on beat two.",
+        "Man closes left foot to right, woman closes right to left on beat three."
+      ],
+      "formation": "Closed couple embrace, progressive counterclockwise movement around the room",
+      "level_notes": "Beginners should focus on weight distribution and smooth maintenance of the 3/4 meter before attempting high-speed Viennese rotations.",
+      "rhythm": "3/4 time (strong downbeat, two lighter beats)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "51b810de4f5dca6afec6c72cbf6fb024a2d6d5b77768f51266c1253c5c7ed3e6",
+  "fingerprint": "83d13ac81ec05fb6ee66c2112df2c846fce8cc1c7c2758d5300cd000a33f7d6a",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +96,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How did rural Alpine ländler steps specifically transition into urban Viennese ballroom technique during the 1780s? Evidence needed: Archival dance manuals from Vienna dated between 1775 and 1790."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,8 +123,18 @@
   ],
   "music_options": [],
   "name": "Waltz",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "aba4cff8b8e9cae1",
+      "next_evidence": "Archival dance manuals from Vienna dated between 1775 and 1790.",
+      "question": "How did rural Alpine ländler steps specifically transition into urban Viennese ballroom technique during the 1780s?",
+      "source": "https://en.wikipedia.org/wiki/Waltz",
+      "status": "candidate_unreviewed",
+      "why_needed": "Clarifies the exact choreographic bridge between peasant folk forms and high-society ballrooms."
+    }
+  ],
+  "research_file": "research_results/waltz.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +146,13 @@
   "slug": "waltz",
   "sources": [
     "https://en.wikipedia.org/wiki/Waltz",
-    "Source: Waltz on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Waltz"
+    "https://www.wikidata.org/wiki/Q193434",
+    "https://de.wikipedia.org/wiki/Walzer_(Tanz)",
+    "https://es.wikipedia.org/wiki/Vals",
+    "https://fr.wikipedia.org/wiki/Valse",
+    "https://pt.wikipedia.org/wiki/Valsa",
+    "https://archive.org/details/danceman056",
+    "https://archive.org/details/concertinahowtop00devi"
   ],
   "state": "researching",
   "video_evidence": [

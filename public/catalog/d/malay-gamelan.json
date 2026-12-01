@@ -50,8 +50,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-26",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -149,7 +149,6 @@
     "description": "Gamelan Instruction 1920s"
    }
   ],
-  "needs_eyes_on": true,
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
@@ -449,24 +448,66 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "QQhMEHRQLOc",
+   "url": "https://www.youtube.com/watch?v=QQhMEHRQLOc",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "a dark, minimalist stage with a single spotlight, likely a studio or theater performance",
+    "dancers": "four women",
+    "formation_and_space": "the dancers move in a line and in a staggered formation, shifting positions while maintaining a consistent distance from each other",
+    "posture": "upright torso, knees bent in a deep, controlled squat, weight shifted between legs",
+    "footwork": "slow, deliberate steps, often involving heel-toe placement or sliding, synchronized with the music's rhythm; the low resolution makes precise weight transfer difficult to see",
+    "arms_and_hands": "graceful, fluid arm movements, often with hands held in specific mudra-like gestures; dancers hold fans in some sections and scarves in others",
+    "hips_and_torso": "subtle, controlled torso sways and hip shifts that emphasize the fluidity of the movement",
+    "partnering": "none, the dancers perform in unison",
+    "levels_jumps_turns": "the dancers maintain a low level throughout, with deep knee bends and occasional slow, controlled turns",
+    "costume_and_props": "traditional ornate headpieces, dark, embroidered long-sleeved tops, and long sarongs; dancers hold fans and scarves",
+    "cannot_infer": "the low resolution and dark lighting make it difficult to see the exact footwork and subtle facial expressions",
+    "music_heard": {
+     "instruments": [
+      "metallophones",
+      "gongs"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "dancers begin in a kneeling position, slowly rising while performing intricate hand gestures with fans"
+     },
+     {
+      "start_s": 39,
+      "end_s": 45,
+      "what": "a solo dancer performs a slow, graceful turn while holding a fan, showcasing the refined arm and hand movements"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -476,6 +517,6 @@
   "polished": false,
   "file": "episodes/malay-gamelan.json"
  },
- "fingerprint": "4b63b5b89828146a",
- "updated": "2026-11-27"
+ "fingerprint": "ef584d1cbedf30bf",
+ "updated": "2026-12-01"
 }

@@ -1,6 +1,6 @@
 # Soleá — episode pack
 
-*Status: draft · built 2026-11-24 · judge 9.85 · 5/5 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.85 · 5/5 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section
 
@@ -28,6 +28,7 @@ MUSIC: underscore
 ### 3. When it is danced (60 s) · `occasion`
 NARRATION: Traditionally performed in cafés cantantes, festivals, and tablaos.
 NARRATION: It conveys intimate pain, solemnity, and sometimes irony.
+NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 

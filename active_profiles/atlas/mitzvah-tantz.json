@@ -1,0 +1,134 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "One hand holding end of gartel or sash; father and groom hold bride's hands directly at ceremony peak",
+      "difficulty": "intermediate",
+      "footwork": "technique not described in sources",
+      "formation_and_space": "Linear alignment across room with stationary bride at one end; circular formation for group dances",
+      "hips_and_torso": "Controlled, upright movement with subtle swaying during prayerful dancing",
+      "levels_and_jumps": "Low ground contact, occasional modest jumps during energetic circle dances",
+      "partnering": "Indirect partnership mediated through a gartel or cloth separator; direct hand-holding restricted to immediate father and groom",
+      "posture": "Upright, reverent posture while holding prayer belt sash",
+      "signature_moves": [
+        {
+          "description": "Solo dancing before stationary bride while both hold opposite ends of a long prayer belt.",
+          "name": "Gartel dance"
+        }
+      ],
+      "tempo_feel": "Starts slow and emotional, building to energetic circular motion",
+      "what_to_avoid": "Avoid direct physical contact between non-immediate relatives of opposite sexes."
+    },
+    "music_profile": {
+      "instruments": [
+        "Clarinet",
+        "Violin",
+        "Accordion",
+        "Brass",
+        "Drums",
+        "Vocal soloist"
+      ],
+      "meter": "2/4 or 4/4",
+      "mood_keywords": [
+        "solemn",
+        "ecstatic",
+        "emotional",
+        "reverent",
+        "joyous"
+      ],
+      "musical_form": "Chanted verse introduction followed by accelerating dance melodies",
+      "reference_recordings": [],
+      "rhythm_pattern": "Hasidic devotional wedding rhythm with accelerating tempo during circle dances",
+      "sound_description": "Vocal praising chants transitioning into traditional klezmer wind and string melodies, punctuated by rhythmic clapping from male relatives.",
+      "tempo_bpm": "60-140 BPM",
+      "vocal_style": "Devotional chanting (badchanut) praising individual virtues followed by choral singing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand at opposite end of gartel sash held by the bride",
+        "Sway and step rhythmically while keeping silent prayerful focus",
+        "Circle in place while maintaining gentle tension on the gartel",
+        "Join male relatives in a round dance around the groom after individual ritual"
+      ],
+      "formation": "Solo dancer opposite stationary bride, transitioning to male circle dance",
+      "level_notes": "Restricted ritual practice based on family relationship and gender modesty guidelines.",
+      "rhythm": "Flexible Hasidic wedding tempo, ranging from slow devotional rubato to energetic fast meter"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "4d5ad86e02c7ba19125652237c75a37cd2eb7d59c4e7a381ed07ebd28fd46628",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific choreography or step patterns are used by dancers during the Mitzvah tantz? Evidence needed: Ethnochoreological analysis of archival video documentation of Hasidic wedding dances."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:mitzvah-tantz",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Mitzvah tantz",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "4ba241e82e3412af",
+      "next_evidence": "Ethnochoreological analysis of archival video documentation of Hasidic wedding dances.",
+      "question": "What specific choreography or step patterns are used by dancers during the Mitzvah tantz?",
+      "source": "https://en.wikipedia.org/wiki/Mitzvah_tantz",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profiles require precise footwork and counts which are not detailed in the textual sources."
+    }
+  ],
+  "research_file": "research_results/mitzvah-tantz.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "mitzvah-tantz",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mitzvah_tantz",
+    "https://www.wikidata.org/wiki/Q2920724",
+    "https://fr.wikipedia.org/wiki/Mitzvah_Tantz",
+    "https://de.wikipedia.org/wiki/Mizwe-Tanz"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

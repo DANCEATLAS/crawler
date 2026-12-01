@@ -1,13 +1,94 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex acrobatics",
+          "Aggressive battle posturing"
+        ],
+        "counts": "Simple 1-2-3-4 counts.",
+        "duration_minutes": "15-20 minutes.",
+        "game_version": "Freeze dance using hip-hop music."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Floor work",
+          "Acrobatic moves",
+          "High-impact jumps"
+        ],
+        "counts": "Simplified 4-count patterns.",
+        "seated_version": "Focus on arm locks, points, and upper body rhythm while seated.",
+        "standing_version": "Reduced range of motion, focus on weight shifts without floor work.",
+        "tempo_and_range": "Slower tempo, limited range for joints."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Locks, points, and geometric tutting shapes.",
+      "difficulty": "intermediate",
+      "footwork": "Toprock (standing), gliding, and intricate floor-based steps.",
+      "formation_and_space": "Cypher (circular) or Apache Line (opposing lines).",
+      "hips_and_torso": "Fluid movement in popping; controlled tension in locking.",
+      "levels_and_jumps": "Includes floor-level downrock and standing toprock.",
+      "partnering": "Not described in sources as a primary feature; mostly solo or crew-based.",
+      "posture": "Grounded, knees slightly bent, core engaged.",
+      "signature_moves": [
+        {
+          "description": "A sudden pause or freeze in movement.",
+          "name": "The Lock"
+        },
+        {
+          "description": "Quick contraction and relaxation of muscles.",
+          "name": "The Pop"
+        }
+      ],
+      "tempo_feel": "Syncopated and responsive to the beat.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Turntables",
+        "Drum machines",
+        "Synthesizers"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "energetic",
+        "rhythmic",
+        "improvisational"
+      ],
+      "musical_form": "Loop-based instrumental breaks",
+      "reference_recordings": [
+        {
+          "artist": "Various",
+          "title": "Wildstyle Soundtrack"
+        }
+      ],
+      "rhythm_pattern": "Looping breakbeats",
+      "sound_description": "Characterized by repetitive, rhythmic breakbeats that provide a consistent pulse for dancers to improvise over.",
+      "tempo_bpm": "90-110 BPM (varies by style)",
+      "vocal_style": "Rap/MCing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Toprock: Standing footwork used to open a performance.",
+        "The Lock: A sudden pause or freeze in movement.",
+        "The Pop: A quick contraction and relaxation of muscles.",
+        "Downrock: Footwork performed with hands and feet on the floor."
+      ],
+      "formation": "Cypher (circular) or Apache Line (facing crews).",
+      "level_notes": "Beginners should focus on basic toprock and rhythm before attempting floor-oriented moves.",
+      "rhythm": "4/4 time, emphasizing the breakbeat."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "134273a030c7bb1b2afa33da720b3b47564b9ba0f4ecf70f7ff4d79cd86d81e3",
+  "fingerprint": "f5d48a51fdee47b67a8ac4904c8691e85533149fe765bef68fee06d30c4cef9a",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +96,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific safety guidelines for teaching floor-based 'downrock' to beginners? Evidence needed: Clinical or pedagogical guidelines for street dance instruction."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -43,9 +123,19 @@
     "Video model observations are candidates, not motion capture or expert verification."
   ],
   "music_options": [],
-  "name": "Hip Hop",
-  "open_questions": [],
-  "research_file": null,
+  "name": "Hip Hop Dance",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "82ac24059f14a8ee",
+      "next_evidence": "Clinical or pedagogical guidelines for street dance instruction.",
+      "question": "What are the specific safety guidelines for teaching floor-based 'downrock' to beginners?",
+      "source": "https://en.wikipedia.org/wiki/Hip-hop_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure injury prevention in a dance style that involves significant floor contact."
+    }
+  ],
+  "research_file": "research_results/hip-hop.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +147,14 @@
   "slug": "hip-hop",
   "sources": [
     "https://en.wikipedia.org/wiki/Hip-hop_dance",
-    "Source: Hip-hop dance on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Hip-hop_dance"
+    "https://www.wikidata.org/wiki/Q2071053",
+    "https://es.wikipedia.org/wiki/Hip-hop_(baile)",
+    "https://fr.wikipedia.org/wiki/Danse_hip-hop",
+    "https://pt.wikipedia.org/wiki/Dança_hip-hop",
+    "https://it.wikipedia.org/wiki/Danza_hip_hop",
+    "https://archive.org/details/muzik019_december_1996",
+    "https://archive.org/details/muzik014_july_1996",
+    "https://archive.org/details/muzik017_october_1996"
   ],
   "state": "researching",
   "video_evidence": [

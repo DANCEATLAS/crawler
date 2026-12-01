@@ -2,7 +2,7 @@
  "slug": "apache",
  "name": "Apache",
  "pack_version": "e2",
- "built_at": "2026-11-24T03:20:27Z",
+ "built_at": "2026-12-01T01:16:35Z",
  "researched_at": "2026-11-10T17:52:30Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -68,7 +68,7 @@
      "This is Apache. Early 20th century."
     ],
     "on_screen": [
-     "Hero video, first 10 seconds (3TAxfqPbl8U)",
+     "Hero video, first 10 seconds (NPShAmfCafw)",
      "Title card: Apache · France · Early 20th century"
     ],
     "music": "theme (30 s)"
@@ -113,7 +113,7 @@
      "Watch for The Throw, The Lift."
     ],
     "on_screen": [
-     "Hero video full screen, 30–45 s (3TAxfqPbl8U)",
+     "Hero video full screen, 30–45 s (NPShAmfCafw)",
      "Captions name each signature move as it appears",
      "Formation: Couple-based, utilizing stage space for dramatic movement"
     ],
@@ -732,9 +732,9 @@
  },
  "visual_brief": {
   "hero_video": {
-   "youtube_id": "3TAxfqPbl8U",
-   "checked_by_vision_model": false,
-   "title": "Just Dance 3 Apache Jump On It"
+   "youtube_id": "NPShAmfCafw",
+   "checked_by_vision_model": true,
+   "title": "\"L'Apache\" (French Apache Dance) by Michael and Evita"
   },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
@@ -820,6 +820,12 @@
   ],
   "steps_as_taught": [
    {
+    "name": "Apache step",
+    "counts": "5-6-7-8",
+    "description": "Pick up one foot, step out to the side, transfer weight to that foot, and slide the supporting foot back; Arms swing naturally with the movement",
+    "t": "0:47"
+   },
+   {
     "name": "Apache Toprock Step",
     "counts": "5-6-7-8",
     "description": "A right-to-left stepping movement with weight transfer and sliding foot action."
@@ -834,7 +840,6 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "the hero video's vision check",
   "licensed images (3 needed)"
  ],
  "sources": [
@@ -850,6 +855,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "4b3e62e7110c81bf9dc4ade0df75bfb23f5f67dee5ccf87186025e68816286d0",
- "hero_checked": "fail"
+ "input_fingerprint": "f85b128597d3dc027c608899f4af18eb0d0a6e1a711c58ad0887cda7142b6a9d",
+ "hero_checked": "pass"
 }

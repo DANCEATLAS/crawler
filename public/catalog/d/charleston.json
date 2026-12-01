@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "charleston",
  "name": "Charleston",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -11,7 +11,10 @@
   "slug": "charleston",
   "name": "Charleston",
   "country": "United States",
+  "country_code": "US",
+  "flag_emoji": "🇺🇸",
   "region": "North America",
+  "family": "african-diaspora",
   "era": "1923",
   "tagline": "New York, 1923 — knees in, knees out, the dance that defined the Roaring Twenties.",
   "profile": "The Charleston is a dance named after the harbor city of Charleston, South Carolina. The rhythm was popularized in mainstream dance music in the United States by a 1923 tune called \"The Charleston\" by composer/pianist James P. Johnson, which originated in the Broadway show Runnin' Wild and became one of the most popular hits of the decade. Runnin' Wild ran from 28 October 1923 through 28 June 1924. The Charleston dance's peak popularity occurred from mid-1926 to 1927.",
@@ -27,7 +30,8 @@
    "Charleston (Tanz)",
    "Charleston (danse)",
    "Charleston (ballo)",
-   "Charleston (dans)"
+   "Charleston (dans)",
+   "The Charleston"
   ],
   "related": [
    "lindy-hop",
@@ -36,7 +40,13 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Charleston_(dance)",
-   "Source: Charleston (dance) on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Charleston_(dance)"
+   "Source: Charleston (dance) on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Charleston_(dance)",
+   "https://www.wikidata.org/wiki/Q1066703",
+   "https://es.wikipedia.org/wiki/Charlestón",
+   "https://fr.wikipedia.org/wiki/Charleston_(danse)",
+   "https://pt.wikipedia.org/wiki/Charleston_(dança)",
+   "https://de.wikipedia.org/wiki/Charleston_(Tanz)",
+   "https://archive.org/details/TheComingFury"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Charleston_(dance)",
   "wikidata_qid": "Q1066703",
@@ -139,6 +149,84 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-11-30T23:35:47Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Charleston emerged from the rich cultural matrix of early 20th-century African-American communities, drawing deep inspiration from traditional plantation and dock dances such as the Juba. While folkloric elements had long existed in communities across the American South, the specific sequence of steps that captured the public imagination was synthesized for stage and popular appeal in the early 1920s. Composer and pianist James P. Johnson noted that he first heard the distinctive beat from dockworkers in Charleston, South Carolina, and later encountered the movement in New York City's San Juan Hill neighborhood as early as 1913. The dance first made theatrical appearances in shows like Irving C. Miller's Liza before exploding into mainstream prominence with the 1923 Broadway production Runnin' Wild, featuring the song 'The Charleston'.\n\nAs the dance spread through speakeasies, cabarets, and theater stages, it became synonymous with the cultural liberation of the Roaring Twenties. Flappers and young urbanites embraced its fast tempos, rebellious spirit, and uninhibited physical expression, defying traditional ballroom constraints by dancing alone, in groups, or facing each other without closed partner frames. In Europe, figures like Josephine Baker introduced the Charleston to Parisian audiences in 1925, where it sparked an international craze. Visually, the dance was matched by the Art Deco fashion of the era: women wore fringed dresses that emphasized every movement of the legs and hips, while sporting short 'garçonne' hairstyles. Men typically wore dark suits with thin white stripes.\n\nPhysically, the Charleston demands high stamina and articulated body isolation. Dancers maintain a slight forward inclination with flexed knees, rapidly shifting their weight from leg to leg while twisting their feet inward and outward in alternating X and O leg positions. The arms swing vigorously in opposition to the legs, with elbows bent and hands held at right angles from the wrists. Over time, the dance evolved beyond its 1920s solo and closed-partner variants. During the 1930s and 1940s, the hot jazz timing of the original Charleston was adapted to swing jazz, merging with Lindy Hop at venues like the Savoy Ballroom in Harlem. This gave rise to 'Swinging Charleston', 'Jockey Charleston', 'Side-by-Side Charleston', and 'Tandem Charleston'.\n\nAlthough the craze temporarily subsided around 1930 due to shifting fashion trends and economic depression, the Charleston experienced significant revivals. Today, it remains an essential pillar of contemporary swing dance culture, practiced in solo jam circles, partner configurations, and large group formations. Whether performed at breathtaking tempos exceeding 250 beats per minute or integrated into intricate Lindy Hop choreographies, the Charleston endures as a masterclass in musicality, improvisation, and exuberant physical joy.",
+  "album_candidates": [
+   {
+    "title": "The Charleston",
+    "artist": "James P. Johnson",
+    "source": "https://en.wikipedia.org/wiki/Charleston_(dance)",
+    "verified": false
+   },
+   {
+    "title": "The Charleston",
+    "artist": "Golden Gate Orchestra",
+    "source": "https://fr.wikipedia.org/wiki/Charleston_(danse)",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Baker_Charleston.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Baker_Charleston.jpg/1280px-Baker_Charleston.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3985,
+    "height": 5545,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Walery, Polish-British, 1863-1929 / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABaker_Charleston.jpg",
+    "description": "Josephine Baker dancing the Charleston, in the silent film La Folie du jour (1926), from  La Revue nègre, at the w:Folies Bergère, Paris"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Frank_Farnum_coaching_Pauline_Starke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Frank_Farnum_coaching_Pauline_Starke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 640,
+    "height": 472,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Unknown photographer, National Photo Company / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFrank_Farnum_coaching_Pauline_Starke.jpg",
+    "description": "Original caption: \"Frank Farnum coaching Pauline Starke. And now the Charleston is moving into the movies! Pauline Starke will introduce it to the movie public at large when in the role of a chorus girl in Metro-Goldwyn-Mayer's A Little bit of Broadway, she performs it on the screen. Frank Farnum, originator of the step, gave her first-hand (or foot) instructions.\" The film version of the story A "
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Charleston_fun_%2849204751006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Charleston_fun_%2849204751006%29.jpg/1280px-Charleston_fun_%2849204751006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4000,
+    "height": 6000,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Thomas Quine / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACharleston_fun_%2849204751006%29.jpg",
+    "description": "2018 Lindy Bout XII swing and jazz dance competition, Vancouver, Canada"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Charleston_dancers_at_the_California_Dance_Festival_2025_10_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Charleston_dancers_at_the_California_Dance_Festival_2025_10_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1101,
+    "height": 733,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Rosiestep / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACharleston_dancers_at_the_California_Dance_Festival_2025_10_%28cropped%29.jpg",
+    "description": "California Dance Festival in Sacramento, California in June 2025."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Chester-Gould-Charlston-cartoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Chester-Gould-Charlston-cartoon.jpg/1280px-Chester-Gould-Charlston-cartoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3429,
+    "height": 3519,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Chester Gould / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChester-Gould-Charlston-cartoon.jpg",
+    "description": "Cartoon by later Dick Tracy creator Chester Gould in which folks are reacting with wild contortions to a radio station blaring The Charleston."
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "tutorials": [
    {
     "youtube_id": "Q26yEnuqAj4",
@@ -191,6 +279,287 @@
    "west-coast-swing",
    "balboa"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "While the dance probably came from the 'star' or challenge dances that were all part of the African-American dance called Juba, the particular sequence of steps which appeared in Runnin' Wild were probably newly devised for popular appeal. Composer James P. Johnson stated he saw it danced as early as 1913 in New York City's San Juan Hill neighborhood. After debuting in Irving C. Miller's Liza in 1923, it achieved massive success through the Broadway show Runnin' Wild, running from October 1923 to June 1924. Josephine Baker famously introduced it to European audiences in Paris in 1925. Peak popularity occurred between mid-1926 and 1927, before subsiding around 1930.",
+   "how_it_is_danced": "The Charleston is danced to a 4/4 meter with rapid footwork, alternating arms, and intense lower-body mobility. Dancers execute natural walking movements in place, swinging arms forward and back opposite the stepping legs. Feet form a right angle with the leg at the ankle, toes unpointed. Key movements include twisting feet inward and outward, alternating X and O leg positions. Partner variants include closed position, jockey position, side-by-side, and tandem Charleston, featuring touches and weight shifts across 8-count phrases.",
+   "music_and_instruments": "The characteristic Charleston beat incorporates the clave rhythm, recognized by composers like Gunther Schuller as synonymous with the Habanera and the Spanish tinge. Played predominantly by hot jazz ensembles, stride pianos, and brass instruments, the music features driving syncopation. Solo 20s Charleston is typically performed at high tempos ranging from 200 to over 300 beats per minute, contrasting fast movements with dragging steps.",
+   "costume_and_setting": "The dance is visually paired with 1920s Art Deco fashion. Women wore dresses or skirts adorned with hanging ribbons or small fringes to accentuate leg and hip movement, paired with short 'garçonne' haircuts. Men typically wore dark suits with thin white stripes and bow ties or neckties. Settings ranged from underground speakeasies and Broadway stages to Parisian cabarets and social dance halls.",
+   "occasions_and_meaning": "During the Roaring Twenties, the Charleston functioned as a symbol of youth rebellion, carefree diversion following World War I, and a rejection of Victorian social norms. It was performed in cabarets, parties, and jam circle competitions where dancers engaged in call-and-response interaction, showing off improvisational skill and athletic stunts.",
+   "notable_figures": "Key figures include composer James P. Johnson, ragtime pioneer Willie 'The Lion' Smith, performer Josephine Baker, stage and film actress Bessie Love, dance champion Ann Pennington, and later swing innovators like Frankie Manning who integrated Charleston into Lindy Hop at the Savoy Ballroom.",
+   "regional_variants": "Variants include Solo 20s Charleston, Collegiate Charleston, Swinging Charleston (or Lindy Charleston, Savoy Charleston), and the sedate 'Crawl Charleston' introduced in the 1930s. The Black Bottom shares a similar syncopated binary rhythm and hop-step mechanics.",
+   "lineage": "The Charleston descends directly from African-American plantation and dock dances, including the Juba and cakewalk. It serves as an evolutionary parent or direct precursor to the Quickstep, Lindy Hop, and Jazz Roots within the African-American social dance continuum."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Touch left foot behind without shifting weight on counts 1-2",
+    "Return feet to standing position and shift weight on counts 3-4",
+    "Touch right foot in front without shifting weight on counts 5-6",
+    "Return feet to standing position and shift weight on counts 7-8"
+   ],
+   "rhythm": "Syncopated 4/4 meter incorporating the clave rhythm",
+   "formation": "Solo, facing partner in closed/side-by-side/tandem position, or in loose circle/lines",
+   "level_notes": "Begins with slow walking weight-shifts in place, scaling up to high-velocity foot twists and athletic aerials at tempos above 200 BPM."
+  },
+  "claims": [
+   {
+    "text": "The Charleston is a dance named after the harbor city of Charleston, South Carolina.",
+    "source": "https://en.wikipedia.org/wiki/Charleston_(dance)"
+   },
+   {
+    "text": "The rhythm was popularized in mainstream dance music in the United States by a 1923 tune called The Charleston by composer/pianist James P. Johnson.",
+    "source": "https://en.wikipedia.org/wiki/Charleston_(dance)"
+   },
+   {
+    "text": "Runnin' Wild ran from 28 October 1923 through 28 June 1924.",
+    "source": "https://en.wikipedia.org/wiki/Charleston_(dance)"
+   },
+   {
+    "text": "Der Tanz lässt sich im Wesentlichen auf den Juba-Dance zurückführen, einen Plantagentanz, den afroamerikanische, aus Westafrika stammende Sklaven tanzten.",
+    "source": "https://de.wikipedia.org/wiki/Charleston_(Tanz)"
+   },
+   {
+    "text": "Le charleston se danse en solo, en duo ou en groupe, sur des rythmes endiablés du hot jazz, avec un tempo rapide de 50 à 75 battements par minute.",
+    "source": "https://fr.wikipedia.org/wiki/Charleston_(danse)"
+   },
+   {
+    "text": "Las mujeres usaban faldas o vestidos con listones colgando como si fueran pequeños flecos, para hacer notar el movimiento de las bailarinas.",
+    "source": "https://es.wikipedia.org/wiki/Charlestón"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Baker Charleston.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Baker_Charleston.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Baker_Charleston.jpg/1280px-Baker_Charleston.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3985,
+    "height": 5545,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Walery, Polish-British, 1863-1929",
+    "description": "Josephine Baker dancing the Charleston, in the silent film La Folie du jour (1926), from  La Revue nègre, at the w:Folies Bergère, Paris",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABaker_Charleston.jpg",
+    "attribution": "Walery, Polish-British, 1863-1929 / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Frank Farnum coaching Pauline Starke.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Frank_Farnum_coaching_Pauline_Starke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Frank_Farnum_coaching_Pauline_Starke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 640,
+    "height": 472,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Unknown photographer, National Photo Company",
+    "description": "Original caption: \"Frank Farnum coaching Pauline Starke. And now the Charleston is moving into the movies! Pauline Starke will introduce it to the movie public at large when in the role of a chorus girl in Metro-Goldwyn-Mayer's A Little bit of Broadway, she performs it on the screen. Frank Farnum, originator of the step, gave her first-hand (or foot) instructions.\" The film version of the story A ",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFrank_Farnum_coaching_Pauline_Starke.jpg",
+    "attribution": "Unknown photographer, National Photo Company / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Charleston fun (49204751006).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Charleston_fun_%2849204751006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Charleston_fun_%2849204751006%29.jpg/1280px-Charleston_fun_%2849204751006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4000,
+    "height": 6000,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Thomas Quine",
+    "description": "2018 Lindy Bout XII swing and jazz dance competition, Vancouver, Canada",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACharleston_fun_%2849204751006%29.jpg",
+    "attribution": "Thomas Quine / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Charleston dancers at the California Dance Festival 2025 10 (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Charleston_dancers_at_the_California_Dance_Festival_2025_10_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Charleston_dancers_at_the_California_Dance_Festival_2025_10_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1101,
+    "height": 733,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Rosiestep",
+    "description": "California Dance Festival in Sacramento, California in June 2025.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACharleston_dancers_at_the_California_Dance_Festival_2025_10_%28cropped%29.jpg",
+    "attribution": "Rosiestep / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Chester-Gould-Charlston-cartoon.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Chester-Gould-Charlston-cartoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Chester-Gould-Charlston-cartoon.jpg/1280px-Chester-Gould-Charlston-cartoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3429,
+    "height": 3519,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Chester Gould",
+    "description": "Cartoon by later Dick Tracy creator Chester Gould in which folks are reacting with wild contortions to a radio station blaring The Charleston.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChester-Gould-Charlston-cartoon.jpg",
+    "attribution": "Chester Gould / Wikimedia Commons / Public domain"
+   }
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "200-300+ BPM for solo 20s; 50-75 bars per minute",
+   "meter": "4/4",
+   "rhythm_pattern": "Syncopated clave rhythm and habanera-infused hot jazz beat",
+   "instruments": [
+    "stride piano",
+    "drums",
+    "brass",
+    "reeds"
+   ],
+   "vocal_style": "Hot jazz vocal styling",
+   "musical_form": "Ragtime-derived popular song structure and stride piano rolls",
+   "mood_keywords": [
+    "energetic",
+    "exuberant",
+    "defiant",
+    "fast"
+   ],
+   "reference_recordings": [
+    {
+     "title": "The Charleston",
+     "artist": "James P. Johnson"
+    },
+    {
+     "title": "The Charleston",
+     "artist": "Golden Gate Orchestra"
+    }
+   ],
+   "sound_description": "A driving stride piano lays down a relentless syncopated pulse underscored by punchy brass and percussion, designed for high-velocity physical release."
+  },
+  "movement_profile": {
+   "posture": "Torso slightly inclined forward, knees slightly flexed, continuous weight shifting between legs.",
+   "footwork": "Feet turned inward and outward in alternating X and O leg positions, stepping and touching on counts.",
+   "arms_and_hands": "Arms swing forward and back opposite to stepping legs; elbows bent, hands held at right angles from wrists.",
+   "hips_and_torso": "Isolated movements of hips, thighs, and buttocks; torso occasionally trembling.",
+   "formation_and_space": "Solo, closed partner position, side-by-side, jockey position, tandem, or jam circle lines.",
+   "partnering": "Connected via closed frame, hip contact, or joined hands at hip/shoulder height.",
+   "tempo_feel": "Rapid, urgent, and exhilarating.",
+   "signature_moves": [
+    {
+     "name": "X-O Legs",
+     "description": "Alternating turning knees and feet inward and outward."
+    },
+    {
+     "name": "Side-by-Side Charleston",
+     "description": "Partners open out from closed position, touching at the hips while swinging arms and legs in unison."
+    }
+   ],
+   "levels_and_jumps": "Ranging from low foot-twists to high kicks, Savoy kicks, and stunt moves.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Stiff torso, locked knees, rigid non-swinging arms."
+  },
+  "episode_brief": {
+   "title_hook": "The Rhythm That Shocked the Twenties",
+   "logline": "Explore the explosive African-American roots and international craze of the 1920s Charleston.",
+   "beats": [
+    "Dockworkers and plantation roots in South Carolina",
+    "James P. Johnson bringing the syncopated beat to Broadway in Runnin' Wild",
+    "Parisian cabarets and Josephine Baker's global impact",
+    "Speakeasies, flappers, and cultural rebellion",
+    "Evolution into Lindy Hop and contemporary swing dance scenes"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master basic solo footwork and weight shifts",
+     "drills": [
+      "In-place walking weight shifts",
+      "Arm swing coordination opposite to legs",
+      "Basic toe-touch and step-weight drill"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Partnered Charleston connections",
+     "drills": [
+      "Closed position mirror stepping",
+      "Side-by-side transition drill",
+      "Tandem hold arm-swing unison"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "High-tempo solo improvisation",
+     "drills": [
+      "Jam circle entry and traveling steps",
+      "Speed endurance drill at 250 BPM",
+      "X-O leg isolation variations"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Fringed flapper dresses shaking under lights",
+    "Patent leather shoes twisting on wooden floors",
+    "Pianist's hands flying across stride piano keys"
+   ],
+   "instructor_persona": "A dynamic swing dance historian with precise knowledge of rhythm, posture, and social history.",
+   "music_cue": "James P. Johnson's stride piano intro on 'The Charleston'."
+  },
+  "connections": [
+   {
+    "name": "Lindy Hop",
+    "relation": "child",
+    "note": "Incorporated 1930s swinging Charleston into its core vocabulary."
+   },
+   {
+    "name": "Quickstep",
+    "relation": "child",
+    "note": "Evolved in part from the collegiate Charleston in ballroom contexts."
+   },
+   {
+    "name": "Black Bottom",
+    "relation": "sibling",
+    "note": "Shared syncopated binary rhythms and era popularity."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated foot twists and arm swings",
+    "standing_version": "Supported standing weight shifts holding a stable chair",
+    "tempo_and_range": "Reduced tempo to 100 BPM with smaller foot range",
+    "counts": "4 counts instead of 8",
+    "avoid": [
+     "Deep knee flexion",
+     "Fast pivots",
+     "High kicks",
+     "Balance loss risks"
+    ]
+   },
+   "children": {
+    "game_version": "Call-and-response freeze dance matching the Charleston rhythm",
+    "duration_minutes": "3",
+    "counts": "Simple 4-count steps",
+    "avoid": [
+     "Complex weight changes",
+     "High-speed tempos"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-11-30T23:35:47Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   }
+  ],
+  "via": {
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -335,6 +704,15 @@
    }
   }
  ],
- "fingerprint": "971afdd9a42b2b69",
- "updated": "2026-11-24"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 3,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/charleston.json"
+ },
+ "fingerprint": "1b3750d38bbd0aae",
+ "updated": "2026-12-01"
 }

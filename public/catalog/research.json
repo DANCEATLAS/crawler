@@ -3,30 +3,25 @@
  "what_this_is": "The reading list of the mentor's study. A finding is shown only when the words quoted for it were found in the source. Most studies are about learning movement in general, not dance. Read by a machine, not yet checked by a person.",
  "counts": {
   "topics": 90,
-  "read": 75,
-  "next": 4,
+  "read": 77,
+  "next": 0,
   "waiting": 0,
-  "thin": 11,
+  "thin": 13,
   "no_sources": 0,
   "unanswered": 0,
   "owner_topics": 24,
-  "owner_read": 16,
-  "papers": 29,
-  "papers_shown": 29,
-  "findings_checked": 317,
+  "owner_read": 18,
+  "papers": 30,
+  "papers_shown": 30,
+  "findings_checked": 324,
   "searches": 58,
-  "searches_asked": 19
+  "searches_asked": 20
  },
  "a_night": {
   "topics": 6,
   "papers": 4
  },
- "next": [
-  "emotion_in_the_body",
-  "somatic_practice",
-  "non_dancers_learning_to_move",
-  "conditions_shape_movement"
- ],
+ "next": [],
  "groups": [
   {
    "key": "ease",
@@ -906,38 +901,110 @@
     {
      "key": "emotion_in_the_body",
      "name": "emotion in the body",
-     "state": "next",
+     "state": "thin",
      "tags": [
       "character_and_attitude",
       "feel_and_groove"
-     ]
+     ],
+     "on": "2026-12-01"
     },
     {
      "key": "somatic_practice",
      "name": "somatic practice",
-     "state": "next",
+     "state": "read",
      "tags": [
       "checks_in",
       "feel_and_groove"
+     ],
+     "on": "2026-12-01",
+     "principle": "Somatic practices emphasize internal physical perception and personal embodied experience, helping dancers focus on energy and internal sensation rather than external shapes.",
+     "for_the_teacher": [
+      "Ask learners to focus on their internal sensations, energy, and process rather than only on mimicking the visual shapes on the screen."
+     ],
+     "findings": [
+      {
+       "finding": "Somatic techniques in dance focus primarily on the dancer's internal physical experience rather than how the movement looks to an audience.",
+       "quote": "In dance, the term refers to techniques based on the dancer's internal sensation, in contrast with 'performative techniques', such as ballet or modern dance, which emphasize the external observation of movement by an audience.",
+       "source": "https://en.wikipedia.org/wiki/Somatics"
+      },
+      {
+       "finding": "Somatic teaching practices build students' awareness of internal sensations and energy instead of just focusing on physical shapes.",
+       "quote": "Somatic teaching practices are those that build students' awareness of their external environments and internal sensations while dancing. These practices may include making corrections with touch, in addition to verbal instructions; focusing on energy and process rather than the physical shapes they produce; and delibe",
+       "source": "https://en.wikipedia.org/wiki/Somatics"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Somatics",
+       "title": "Somatics",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      }
      ]
     },
     {
      "key": "non_dancers_learning_to_move",
      "name": "non dancers learning to move",
-     "state": "next",
+     "state": "thin",
      "tags": [
       "dance_is_for_everyone",
       "body_adaptation"
-     ]
+     ],
+     "on": "2026-12-01"
     },
     {
      "key": "conditions_shape_movement",
      "name": "conditions shape movement",
-     "state": "next",
+     "state": "read",
      "tags": [
       "reason_for_the_movement",
       "from_what_you_already_do",
       "same_thing_new_situation"
+     ],
+     "on": "2026-12-01",
+     "principle": "Learning movement is shaped by the reciprocal relationship between the learner, the task, and the environment.",
+     "for_the_teacher": [
+      "Design practice tasks that encourage the learner to explore movement solutions within their specific environment rather than just copying rigid shapes."
+     ],
+     "findings": [
+      {
+       "finding": "Practice design should focus on guided exploration within a workspace defined by the individual, task, and environment.",
+       "quote": "A practice strategy that gives greater weight to the guided exploration of the practice workspace jointly defined by the properties of the individual's subsystems, the specific task and the environment is advocated.",
+       "source": "https://europepmc.org/article/MED/9486439"
+      },
+      {
+       "finding": "Ecological dynamics highlights the deeply entangled and non-linear reciprocity between the performer, task, and environment.",
+       "quote": "advocated an emerging consciousness grounded in an ecological approach, signaling the need for sports practitioners to appreciate the constraints-led, deeply entangled, and non-linear reciprocity between the organism (performer), task, and environment subsystems.",
+       "source": "https://europepmc.org/article/MED/32390904"
+      },
+      {
+       "finding": "Augmented feedback acts as instructional constraints to guide an individual's self-regulation of action.",
+       "quote": "augmented feedback is outlined as instructional constraints to guide athletes' self-regulation of action in practice.",
+       "source": "https://europepmc.org/article/MED/32760314"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/9486439",
+       "title": "Skill acquisition in sport: some applications of an evolving practice ecology",
+       "authors": "Handford C, Davids K, Bennett S, Button C.",
+       "year": "1997",
+       "journal": "Journal of sports sciences"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/32390904",
+       "title": "Sport Practitioners as Sport Ecology Designers: How Ecological Dynamics Has Progressively Changed Perceptions of Skill \"Acquisition\" in the Sporting Habitat",
+       "authors": "Woods CT, McKeown I, Rothwell M, Araújo D, Robertson S, Davids K.",
+       "year": "2020",
+       "journal": "Frontiers in psychology"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/32760314",
+       "title": "When and How to Provide Feedback and Instructions to Athletes?-How Sport Psychology and Pedagogy Insights Can Improve Coaching Interventions to Enhance Self-Regulation in Training",
+       "authors": "Otte FW, Davids K, Millar SK, Klatt S.",
+       "year": "2020",
+       "journal": "Frontiers in psychology"
+      }
      ]
     }
    ]
@@ -4257,6 +4324,45 @@
  ],
  "papers": [
   {
+   "key": "paper-med-26793147",
+   "title": "Emotion Regulation through Movement: Unique Sets of Movement Characteristics are Associated with and Enhance Basic Emotions",
+   "on": "2026-12-01",
+   "tags": [
+    "character_and_attitude",
+    "feel_and_groove"
+   ],
+   "authors": "Shafir T, Tsachor RP, Welch KB.",
+   "year": "2015",
+   "journal": "Frontiers in psychology",
+   "url": "https://europepmc.org/article/MED/26793147",
+   "cited_by": 42,
+   "principle": "Moving with specific motor elements associated with basic emotions can enhance those corresponding affective states.",
+   "for_the_teacher": [
+    "Instruct learners to incorporate specific motor elements linked to desired emotions into their movements for emotional self-regulation."
+   ],
+   "findings": [
+    {
+     "finding": "Executing specific motor elements can enhance corresponding emotional states.",
+     "quote": "motor execution, observation, and imagery of movements expressing certain emotions can enhance corresponding affective states and therefore could be used for emotion regulation.",
+     "source": "https://europepmc.org/article/MED/26793147"
+    },
+    {
+     "finding": "Each basic emotion is predicted by a unique set of motor elements.",
+     "quote": "Each emotion was predicted by a unique set of motor elements and each motor element predicted only one emotion.",
+     "source": "https://europepmc.org/article/MED/26793147"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/26793147",
+     "title": "Emotion Regulation through Movement: Unique Sets of Movement Characteristics are Associated with and Enhance Basic Emotions",
+     "authors": "Shafir T, Tsachor RP, Welch KB.",
+     "year": "2015",
+     "journal": "Frontiers in psychology"
+    }
+   ]
+  },
+  {
    "key": "paper-med-34025014",
    "title": "Virtual Sport-Based Positive Youth Development During the COVID-19 Pandemic",
    "on": "2026-11-29",
@@ -5517,6 +5623,6 @@
    ]
   }
  ],
- "fingerprint": "2caacd33b1fd9460",
- "updated": "2026-11-30"
+ "fingerprint": "d4ffe2c991ae86fe",
+ "updated": "2026-12-01"
 }

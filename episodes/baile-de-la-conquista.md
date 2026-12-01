@@ -1,8 +1,8 @@
 # Baile de la Conquista — episode pack
 
-*Status: withheld-chapters · built 2026-11-27 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-01 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; signature moves; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); signature moves; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Cultural historian or community elder
@@ -55,9 +55,10 @@ NEEDS: tempo, meter
 NARRATION: Performers wear elaborate velvet capes, trousers, and masks.
 NARRATION: Spanish characters wear pink masks with blonde hair and serious expressions.
 NARRATION: Indigenous characters wear brown masks with smiling expressions.
-ON SCREEN: Image gallery: 4 licensed images with attribution
+ON SCREEN: Image gallery: 2 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
+NEEDS: images
 
 ### 7. The people (60 s) · `people`
 NARRATION: Pedro de Alvarado (Spanish conquistador) and Tecun Uman (K'iche' leader).
@@ -100,7 +101,7 @@ Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric onl
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'TrVTkHW4q5E', 'checked_by_vision_model': True, 'title': None}
-Images: 4 licensed — Unknown authorUnknown author / Wikimedia Commons / Public domain (Public domain); Bernal Rodríguez Ramírez / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); RosaMaria Birdfeather / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); RosaMaria Birdfeather / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
+Images: 2 licensed — RosaMaria Birdfeather / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); RosaMaria Birdfeather / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: File:Danza de la conquista en Actopan Veracruz.webm — https://upload.wikimedia.org/wikipedia/commons/9/9a/Danza_de_la_conquista_en_Actopan_Veracruz.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; File:Viendo la danza de la conquista en Actopan.webm — https://upload.wikimedia.org/wikipedia/commons/9/9f/Viendo_la_danza_de_la_conquista_en_Actopan.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Elaborate masks, Velvet capes with mirrors, Chirimía players, Processional formations
 Costume notes: Performers wear elaborate velvet capes, trousers, and masks. Spanish characters wear pink masks with blonde hair and serious expressions. Indigenous characters wear brown masks with smiling expressions. Accessories include mirrors, feathers, crowns, and tin wheels.
@@ -109,9 +110,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 20 tutorial(s) of the ritual-sacred family studied · videos studied: 20
+Source: 26 tutorial(s) of the ritual-sacred family studied · videos studied: 26
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: uno dos; stretch one and two; lift three and four; shift your weight; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; criss-cross now; forward and back; plant the left foot
+Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors
 
 Sources (4): https://en.wikipedia.org/wiki/Baile_de_la_Conquista; https://www.wikidata.org/wiki/Q2385688; https://es.wikipedia.org/wiki/Baile_de_la_Conquista; https://de.wikipedia.org/wiki/Baile_de_la_Conquista

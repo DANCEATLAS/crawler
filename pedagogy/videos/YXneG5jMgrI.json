@@ -206,5 +206,151 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-01T00:21:12Z",
+  "window": {
+   "start_s": 16,
+   "end_s": 496,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:40",
+      "name": "Straddle",
+      "counts": "",
+      "feet": "lean back into hammock and bring legs up to straddle",
+      "body": "head upside down"
+     },
+     {
+      "t": "0:46",
+      "name": "Hook Left Leg",
+      "counts": "",
+      "feet": "hook left leg over both hammock fabrics",
+      "body": "arms spread out"
+     },
+     {
+      "t": "0:51",
+      "name": "Climb Up",
+      "counts": "",
+      "feet": "straighten left leg",
+      "body": "climb up grabbing fabric"
+     },
+     {
+      "t": "1:02",
+      "name": "Fankick",
+      "counts": "",
+      "feet": "fan kick with right leg, keep right leg straight and pointed",
+      "body": "lean back"
+     },
+     {
+      "t": "1:09",
+      "name": "Reverse Fankick",
+      "counts": "",
+      "feet": "left leg hooks on fabric",
+      "body": "lean back"
+     },
+     {
+      "t": "1:13",
+      "name": "Scorpion",
+      "counts": "",
+      "feet": "grab leg to stretch for a pose",
+      "body": "head upside down"
+     },
+     {
+      "t": "1:25",
+      "name": "The Drop",
+      "counts": "",
+      "feet": "left foot unhooks for the drop and quickly hooks on the fabric again",
+      "body": "upside down"
+     },
+     {
+      "t": "1:30",
+      "name": "Exit",
+      "counts": "",
+      "feet": "unhook and come down to a kneeling position on mat",
+      "body": "hands holding hammock"
+     }
+    ],
+    "pattern": "Start in a straddle, hook left leg, climb up, fankick, reverse fankick, scorpion, drop, and exit.",
+    "cannot_tell": "exact counting rhythm",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:39",
+      "name": "straddle",
+      "counts": "",
+      "feet": "both feet go up into the hammock, legs spread wide",
+      "body": "the body is upside down, hanging from the hammock"
+     },
+     {
+      "t": "0:45",
+      "name": "hook left leg",
+      "counts": "",
+      "feet": "the left leg hooks over both fabric pieces",
+      "body": "the body is upside down, hanging from the hammock"
+     },
+     {
+      "t": "0:51",
+      "name": "climb up",
+      "counts": "",
+      "feet": "the left leg straightens to climb up",
+      "body": "the body is upright, hanging from the hammock"
+     },
+     {
+      "t": "1:02",
+      "name": "fankick",
+      "counts": "",
+      "feet": "the right leg kicks back",
+      "body": "the body is upright, hanging from the hammock"
+     },
+     {
+      "t": "1:09",
+      "name": "reverse fankick",
+      "counts": "",
+      "feet": "the left leg hooks on the fabric",
+      "body": "the body leans back"
+     },
+     {
+      "t": "1:13",
+      "name": "scorpion",
+      "counts": "",
+      "feet": "the right leg is grabbed by the hand",
+      "body": "the body is in a backbend"
+     },
+     {
+      "t": "1:25",
+      "name": "the drop",
+      "counts": "",
+      "feet": "the left foot unhooks and quickly hooks again",
+      "body": "the body drops down"
+     },
+     {
+      "t": "1:30",
+      "name": "exit",
+      "counts": "",
+      "feet": "the left foot unhooks",
+      "body": "the body is upright, hanging from the hammock"
+     }
+    ],
+    "pattern": "The steps are performed in a sequence to create a drop, which can be repeated.",
+    "cannot_tell": "The speed of the movements and the exact rhythm are not specified.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
  }
 }

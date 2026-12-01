@@ -122,8 +122,8 @@
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-30T03:55:04Z",
+   "verdict": "pass",
+   "checked_at": "2026-11-30T23:53:28Z",
    "soft_fail": []
   },
   "tutorials": [
@@ -344,28 +344,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -374,26 +358,77 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "7xSOy83sJxc",
+   "url": "https://www.youtube.com/watch?v=7xSOy83sJxc",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "A large, industrial-style studio with concrete floors and large windows, filled with theatrical smoke.",
+    "dancers": "Three women, performing as a group.",
+    "formation_and_space": "The dancers move in a loose, shifting formation, often in a line or a triangle, and frequently change positions relative to one another.",
+    "posture": "Upright, with a strong, proud carriage; knees are slightly bent and flexible.",
+    "footwork": "Small, rhythmic steps, often involving weight shifts and pivots; the footwork is generally grounded and synchronized with the music's beat.",
+    "arms_and_hands": "Arms are frequently held in high, graceful positions, often framing the head or extended to the sides; hands are expressive, often holding finger cymbals (zils) which are played throughout.",
+    "hips_and_torso": "Prominent hip movements, including shimmies, undulations, and sharp accents, are central to the dance.",
+    "partnering": "The dancers move in a synchronized, improvisational style, with no physical contact between them; they appear to follow a lead dancer.",
+    "levels_jumps_turns": "The dancers move between standing and kneeling positions; there are frequent turns and spins.",
+    "costume_and_props": "The dancers wear traditional ATS-style costumes, including layered, tiered skirts, cholis (fitted tops), and heavy, ornate jewelry; they hold and play finger cymbals.",
+    "cannot_infer": "The low-resolution video and the use of theatrical smoke make it difficult to see the precise footwork and subtle weight transfers.",
+    "music_heard": {
+     "instruments": [
+      "finger cymbals",
+      "percussion",
+      "stringed instrument"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 124,
+      "end_s": 135,
+      "what": "The dancers perform a synchronized, slow, and deliberate arm movement while playing finger cymbals."
+     },
+     {
+      "start_s": 230,
+      "end_s": 235,
+      "what": "The dancers transition from a standing position to a kneeling position while maintaining their arm and cymbal movements."
+     },
+     {
+      "start_s": 257,
+      "end_s": 260,
+      "what": "The dancers perform a synchronized, rapid turn, with their skirts flaring out."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
-  "polished": true,
+  "polished": false,
   "file": "episodes/american-tribal-style-belly-dance.json"
  },
- "fingerprint": "a2edc1035484fdd3",
- "updated": "2026-11-30"
+ "fingerprint": "7f32cea698ef322b",
+ "updated": "2026-12-01"
 }

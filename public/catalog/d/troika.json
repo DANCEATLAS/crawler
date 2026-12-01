@@ -57,9 +57,11 @@
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-16T22:04:34Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2026-11-30T23:50:48Z",
+   "soft_fail": [
+    "hd"
+   ]
   },
   "tutorials": [
    {
@@ -266,32 +268,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 13,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "picture",
@@ -299,7 +281,10 @@
    }
   ],
   "via": {
+   "posture": "performance",
+   "signature_moves": "performance",
    "rhythm": "lesson",
+   "sound": "performance",
    "mistakes": "lesson",
    "study_video": "lesson"
   }
@@ -428,15 +413,65 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "WxAiMVJgBpY",
+   "url": "https://www.youtube.com/watch?v=WxAiMVJgBpY",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "stage, public performance",
+    "dancers": "multiple groups of three, each consisting of one man and two women",
+    "formation_and_space": "trios arranged in a circle, moving in a clockwise direction",
+    "posture": "upright torso, knees slightly bent",
+    "footwork": "trotting steps, with the weight shifting on the beat; exact footwork is difficult to see due to the camera angle and distance",
+    "arms_and_hands": "dancers in each trio hold hands, with the center dancer holding the hands of the two partners on either side",
+    "hips_and_torso": "minimal movement, torso remains relatively still",
+    "partnering": "dancers in each trio maintain contact by holding hands",
+    "levels_jumps_turns": "dancers maintain a consistent level, with no jumps or floor work",
+    "costume_and_props": "traditional folk costumes, including vests, skirts, and shirts",
+    "cannot_infer": "the exact footwork and weight transfer are difficult to see due to the camera angle and distance",
+    "music_heard": {
+     "instruments": [
+      "accordion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "the trios trot in a circle while holding hands, maintaining their formation"
+     },
+     {
+      "start_s": 10,
+      "end_s": 20,
+      "what": "the center dancer raises their arms to allow the partners to pass under, creating a weaving pattern"
+     },
+     {
+      "start_s": 20,
+      "end_s": 30,
+      "what": "the trio forms a round and rotates clockwise, maintaining their formation"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/troika.json"
  },
- "fingerprint": "77693f4b246155d2",
- "updated": "2026-11-30"
+ "fingerprint": "df6bd263ddef3f03",
+ "updated": "2026-12-01"
 }

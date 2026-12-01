@@ -1,0 +1,392 @@
+{
+ "slug": "jhijhiya",
+ "name": "Jhijhiya",
+ "pack_version": "e2",
+ "built_at": "2026-12-01T01:16:36Z",
+ "researched_at": "2026-11-30T22:49:02Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An elder woman from the Musahar community who speaks with authority on the spiritual weight of the ritual.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Jhijhiya"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Jhijhiya",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Dance Against the Dark",
+     "This is Jhijhiya. Ancient/Traditional (Living)."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Jhijhiya · Nepal, India · Ancient/Traditional (Living)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance originates from the oral traditions of the Mithila region, specifically linked to the myth of King Chitrasen of Janakpurdham.",
+     "According to the legend, a battle of black magic occurred between the King's queen and a powerful witch to protect the heir, Balruchi.",
+     "After the witch was defeated, the queen ordered annual tantric rituals for protection, which were eventually adopted by the public to protect their own children and society from dark magic."
+    ],
+    "on_screen": [
+     "Map: Nepal, India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Jhijhiya is performed exclusively during the Hindu month of Ashwin (September/October) during the Dusshera festival.",
+     "Its primary meaning is the protection of the community, specifically children, from the 'evil eye' and witchcraft.",
+     "It is a devotional offering to Goddess Durga Bhairavi.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Women and girls dance in groups of five to fifteen.",
+     "The primary movement involves rotating 'round and round' at a fixed place or while moving through the village.",
+     "The dancers must balance an earthen pitcher on their heads throughout the performance.",
+     "Watch for Jhijhari Balancing, Protective Rotation."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Circular group formation (5-15 people) or processional movement from house to house"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The dance is accompanied by traditional folk instruments, most notably the Dhol (drum) and Manjira (cymbals).",
+     "The music consists of specific Jhijhiya songs sung in the Maithili language.",
+     "Listen for the Dhol, Manjira.",
+     "The sound is dominated by the resonant, deep thumping of the Dhol drum and the sharp metallic clashing of Manjira cymbals. Over this, a chorus of female voices sings in Maithili, alternating between melodic prayers to Durga and rhythmic, almost incantatory verses meant to repel dark magic."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Repetitive folk beats played on the Dhol"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dancers wear traditional regional attire, but the most critical element is the 'jhijhari' or earthen pitcher.",
+     "This pot is specially prepared with multiple holes and contains a lit fire lamp (diya).",
+     "The dance is performed outdoors, starting at holy sites and moving through village streets to individual houses."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "While individual historical dancers are not recorded due to the oral nature of the tradition, the mythic figures King Chitrasen, his queen, and the successor Balruchi are central to the dance's identity.",
+     "In the modern era, the Musahar community is recognized as the primary custodian of the tradition.",
+     "The dance is native to the Mithila region of Nepal and India (North Bihar).",
+     "Jhijhiya is a subclass of Indian and Nepalese folk dance."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Jhijhiya is sibling of Sama Chakeva: Another folk tradition from the Mithila region performed around the same season.",
+     "Jhijhiya is same region of Chhath: A major Mithila festival involving ritualistic offerings."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Jhijhiya is a protective ritual against dark magic; the perforated pot and lit lamp are sacred objects. It is believed that if the holes are counted, the dancer may die."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "In the heart of Mithila, women balance fire and perforated clay in a high-stakes ritual to shield their children from ancient curses.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Repetitive folk beats played on the Dhol",
+  "instruments": [
+   "Dhol",
+   "Manjira"
+  ],
+  "vocal_style": "Call-and-response or choral singing in Maithili; dialogue-style lyrics",
+  "musical_form": "Two-part repertoire: songs of praise and songs of protection",
+  "mood": [
+   "devotional",
+   "protective",
+   "rhythmic",
+   "spiritual"
+  ],
+  "sound_description": "The sound is dominated by the resonant, deep thumping of the Dhol drum and the sharp metallic clashing of Manjira cymbals. Over this, a chorus of female voices sings in Maithili, alternating between melodic prayers to Durga and rhythmic, almost incantatory verses meant to repel dark magic.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Jhijhiya (Nepal, India). Rhythm pattern: Repetitive folk beats played on the Dhol. Instruments: Dhol, Manjira. Vocal style: Call-and-response or choral singing in Maithili; dialogue-style lyrics. Form: Two-part repertoire: songs of praise and songs of protection. Mood: devotional, protective, rhythmic, spiritual. It should sound like this: The sound is dominated by the resonant, deep thumping of the Dhol drum and the sharp metallic clashing of Manjira cymbals. Over this, a chorus of female voices sings in Maithili, alternating between melodic prayers to Durga and rhythmic, almost incantatory verses meant to repel dark magic. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Dancers wear traditional regional attire, but the most critical element is the 'jhijhari' or earthen pitcher. This pot is specially prepared with multiple holes and contains a lit fire lamp (diya). The dance is performed outdoors, starting at holy sites and moving through village streets to individual houses. It takes place during the ten nights of the Dusshera festival, from Ghatasthapana to Bijaya Dashami.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ADurga_Puja_DS.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AWomen_performing_Jhijhiya_dance.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AThe_clay_pot_used_to_perform_Jhijhiya.png"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Durga_Puja_DS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Durga_Puja_DS.jpg/1280px-Durga_Puja_DS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Augustus Binu/ facebook / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADurga_Puja_DS.jpg",
+    "description": "Durga Puja"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Women_performing_Jhijhiya_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Women_performing_Jhijhiya_dance.jpg/1280px-Women_performing_Jhijhiya_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "DEV / Wikimedia Commons / CC BY 3.0",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWomen_performing_Jhijhiya_dance.jpg",
+    "description": "Women performing Jhijhiya dance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/The_clay_pot_used_to_perform_Jhijhiya.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/The_clay_pot_used_to_perform_Jhijhiya.png/1280px-The_clay_pot_used_to_perform_Jhijhiya.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "eXploration Etoile / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AThe_clay_pot_used_to_perform_Jhijhiya.png",
+    "description": "️Jhijhiya is a folk dance of Mithila region. The dance was celebrate with great pomp in Durga Puja."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Jhijhiya_Dance_of_Mithila_region.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/12/Jhijhiya_Dance_of_Mithila_region.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Niti shah / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJhijhiya_Dance_of_Mithila_region.jpg",
+    "description": "Jhijhiya (also called Jhijhari) is a cultural folk dance of Mithila region India and Nepal."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Beams of light through pot holes",
+   "The flickering flame in the dark",
+   "The dusty village streets at twilight",
+   "The vibrant colors of Maithili dress"
+  ],
+  "costume_notes": "Dancers wear traditional regional attire, but the most critical element is the 'jhijhari' or earthen pitcher. This pot is specially prepared with multiple holes and contains a lit fire lamp (diya). The dance is performed outdoors, starting at holy sites and moving through village streets to individual houses. It takes place during the ten nights of the Dusshera festival, from Ghatasthapana to Bijaya Dashami.",
+  "setting_notes": "Jhijhiya is performed exclusively during the Hindu month of Ashwin (September/October) during the Dusshera festival. Its primary meaning is the protection of the community, specifically children, from the 'evil eye' and witchcraft. It is a devotional offering to Goddess Durga Bhairavi. On the final day, Bijaya Dashami, the grains and money collected during house-to-house performances are used to organize a communal feast.",
+  "map": {
+   "country": "Nepal, India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "26 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 26,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "uno dos",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2",
+   "move your hips side to side",
+   "scrape it along the floor",
+   "remember to breathe",
+   "1-2-3",
+   "1 and 2",
+   "flag",
+   "scissors"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "count_in",
+   "follow_along",
+   "breakdown",
+   "full_demo",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Jhijhiya",
+  "https://www.wikidata.org/wiki/Q16965077"
+ ],
+ "claims_verified": 6,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "071d841e048c76265b9ef8bf138dda0e172aed4316f7d8dc6d4c8b85e9782f8a",
+ "hero_checked": null
+}

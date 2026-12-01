@@ -1,6 +1,6 @@
 # Nagila — episode pack
 
-*Status: draft · built 2026-11-26 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); notable figures; lineage; two or more connections
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Thirty-Second Drum Surge
 NARRATION: This is Nagila. 21st century.
-ON SCREEN: Hero video, first 10 seconds (cR1kloYoPjs)
+ON SCREEN: Hero video, first 10 seconds (Vx9DTDDG8lc)
 ON SCREEN: Title card: Nagila · Ghana · 21st century
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ NARRATION: The dance is executed as a solo act where performers take the center,
 NARRATION: Elbows are held in front or behind while the dancer stamps their feet on the ground in a rhythmic pattern.
 NARRATION: Performance occurs in 30-second intervals interspersed with instrumental breaks, resumed when the drums sound louder, cycling about six times before a new dancer enters.
 NARRATION: Watch for Right-Angle Forward Lean Stamp.
-ON SCREEN: Hero video full screen, 30–45 s (cR1kloYoPjs)
+ON SCREEN: Hero video full screen, 30–45 s (Vx9DTDDG8lc)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Solo act where a dancer takes the center space.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -296,7 +296,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performed mostly at festivals and other entertainment gatherings in the Upper East region of Ghana.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'cR1kloYoPjs', 'checked_by_vision_model': False, 'title': 'HAVA NAGILA Jewish Punjabi Israel India Dance - Downtown Bhangra Vancouver'}
+Hero video: {'youtube_id': 'Vx9DTDDG8lc', 'checked_by_vision_model': False, 'title': 'Hava Nagila Medley - הבה נגילה - (Danza Hebrea)'}
 Images: 0 licensed
 Footage: File:Nagila Traditional Dance.webm — https://upload.wikimedia.org/wikipedia/commons/3/36/Nagila_Traditional_Dance.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Dancer in the center bent at a right angle, Drums signaling intensity shifts

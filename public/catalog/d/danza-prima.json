@@ -59,8 +59,6 @@
     "description": "La Danza Prima es una de las mas espectaculares del día de San Roque en Llanes"
    }
   ],
-  "is_sacred": true,
-  "needs_eyes_on": true,
   "movie_ready": true,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -285,24 +283,60 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "qVE87NPAALc",
+   "url": "https://www.youtube.com/watch?v=qVE87NPAALc",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "School playground, outdoor, daytime, likely a school event.",
+    "dancers": "A large group of young children, mixed gender, holding hands in a circle.",
+    "formation_and_space": "A large circle formation, moving slowly in a counter-clockwise direction.",
+    "posture": "Upright, relaxed, with children holding hands at waist level.",
+    "footwork": "Simple, rhythmic walking steps, moving forward in the circle, with occasional slight pauses or adjustments to maintain the circle's shape.",
+    "arms_and_hands": "Arms are held at waist level, hands joined with neighbors to form a continuous chain.",
+    "hips_and_torso": "Minimal movement, mostly upright and steady.",
+    "partnering": "The dancers are connected by holding hands in a circle, moving as a single unit.",
+    "levels_jumps_turns": "No jumps, squats, or turns; the movement is entirely on one level.",
+    "costume_and_props": "Children are wearing school uniforms (smocks) and paper hats.",
+    "cannot_infer": "The exact footwork is difficult to see due to the distance and the children's clothing.",
+    "music_heard": {
+     "instruments": [
+      "none"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 19,
+      "end_s": 30,
+      "what": "The children move in a steady, rhythmic circle, holding hands and singing in unison."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -312,6 +346,6 @@
   "polished": false,
   "file": "episodes/danza-prima.json"
  },
- "fingerprint": "1123ceec621a855a",
- "updated": "2026-11-24"
+ "fingerprint": "1d6c1625d1fa5788",
+ "updated": "2026-12-01"
 }

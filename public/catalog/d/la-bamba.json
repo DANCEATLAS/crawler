@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "la-bamba",
  "name": "La Bamba",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MX"
@@ -35,34 +35,20 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/La_Bamba_(song)",
   "wikidata_qid": "Q641677",
   "unesco": false,
-  "hero_video_youtube_id": "BWCAQ1X8ObM",
+  "hero_video_youtube_id": "x0tls8Nvs3U",
   "video_stack": [
    {
-    "youtube_id": "BWCAQ1X8ObM",
+    "youtube_id": "x0tls8Nvs3U",
     "role": "hero",
-    "title": "Mexico CONQUISTA Primer Lugar en POLONIA con LA BAMBA",
-    "channel": "Folker Dante",
+    "title": "La Bamba | Luz de las Naciones: Paz que ilumina",
+    "channel": "Iglesia de Jesucristo",
     "hd": true
    },
    {
-    "youtube_id": "Yv50SEmC97A",
+    "youtube_id": "dFt9ZXgebIc",
     "role": "rendition",
-    "title": "La Bamba como se baila en Veracruz",
-    "channel": "Héctor Méndez Mendoza",
-    "hd": true
-   },
-   {
-    "youtube_id": "Re1Bg_w-Mq0",
-    "role": "rendition",
-    "title": "LA BAMBA | RAN feat Jota Efe | Dance Workout | Zumba",
-    "channel": "MA Dance Fitness",
-    "hd": true
-   },
-   {
-    "youtube_id": "EEul7nSuos0",
-    "role": "rendition",
-    "title": "PASOS PARA BAILAR LA BAMBA | FOLKLORE MEXICANO",
-    "channel": "Folklore MEXICANO",
+    "title": "LA BAMBA SONG - Dance Kids | MK Dance",
+    "channel": "MK Dance Studio",
     "hd": true
    }
   ],
@@ -122,10 +108,10 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-30T03:57:34Z",
+   "verdict": "pass",
+   "checked_at": "2026-11-30T23:48:59Z",
    "soft_fail": []
   },
   "tutorials": [
@@ -441,24 +427,11 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
+   "arms": "performance",
    "study_video": "lesson"
   }
  },
@@ -601,15 +574,62 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "x0tls8Nvs3U",
+   "url": "https://www.youtube.com/watch?v=x0tls8Nvs3U",
+   "analysed_on": "2026-12-01",
+   "observation": {
+    "setting": "large indoor stage with a choir and orchestra in the background, likely a concert hall or auditorium",
+    "dancers": "multiple couples, mixed men and women",
+    "formation_and_space": "couples move in a large circle, then pair off to perform in smaller groups, and finally form a large circle again",
+    "posture": "upright and erect torso",
+    "footwork": "intricate zapateado footwork with rapid, rhythmic tapping of heels and toes on the floor; the exact weight transfer is difficult to see due to the camera distance",
+    "arms_and_hands": "women hold the edges of their wide skirts, moving them in rhythmic waves; men keep their hands behind their backs or at their sides",
+    "hips_and_torso": "torso remains relatively still while the hips and legs move to facilitate the footwork",
+    "partnering": "couples dance in proximity but without physical contact, except when they coordinate to tie a red ribbon into a knot with their feet",
+    "levels_jumps_turns": "dancers remain upright, with no jumps or floor work; they perform turns and spins",
+    "costume_and_props": "women wear long, white, ruffled skirts with red sashes and hair ornaments; men wear white shirts, white trousers, red neckerchiefs, and white hats; a long red ribbon is used as a prop",
+    "cannot_infer": "the exact weight transfer and intricate footwork details are obscured by the camera distance and the speed of the movement",
+    "music_heard": {
+     "instruments": [
+      "harp",
+      "jarana",
+      "requinto guitar"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 127,
+      "end_s": 135,
+      "what": "couples use their feet to tie a long red ribbon into a knot on the floor"
+     },
+     {
+      "start_s": 150,
+      "end_s": 153,
+      "what": "a couple lifts the tied red ribbon knot into the air"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/la-bamba.json"
  },
- "fingerprint": "2bb04706e512a827",
- "updated": "2026-11-30"
+ "fingerprint": "b8d696871d30be9f",
+ "updated": "2026-12-01"
 }

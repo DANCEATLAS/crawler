@@ -173,5 +173,50 @@
   ],
   "distinctive_method": "Teaching complex finger tutting entirely from a seated, upper-body car perspective with humorous analogies like puppets and crossing the street."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-01T00:25:14Z",
+  "window": {
+   "start_s": 20,
+   "end_s": 500,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "Two sets of finger tutting combos.",
+    "cannot_tell": "feet out of frame",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The steps are taught as individual finger tutting shapes and transitions that can be combined into a sequence.",
+    "cannot_tell": "The video does not use counts, and the speed of the movements is not specified.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ },
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:42:22Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a tutorial teaching finger tutting techniques, shapes, and digit movements",
+    "why": "The video teaches specific finger tutting techniques like L-shapes, digits, and interlocking patterns, which are core components of the described dance style.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

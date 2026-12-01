@@ -107,9 +107,11 @@
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-17T21:09:01Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2026-11-30T23:51:56Z",
+   "soft_fail": [
+    "camera_ok"
+   ]
   }
  },
  "profile": {
@@ -278,7 +280,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 3,
+  "have": 4,
   "of": 15,
   "missing": [
    {
@@ -322,10 +324,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -336,11 +334,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 13,
+  "gaps": 12,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/kushan-dance.json"
  },
- "fingerprint": "733532de0d186d76",
- "updated": "2026-11-30"
+ "fingerprint": "8bf93d86edc87ff8",
+ "updated": "2026-12-01"
 }

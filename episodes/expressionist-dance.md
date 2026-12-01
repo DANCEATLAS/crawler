@@ -1,6 +1,6 @@
 # expressionist dance — episode pack
 
-*Status: draft · built 2026-11-24 · judge 9.1 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.1 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; the how-it-is-danced section
 
@@ -120,7 +120,7 @@ NARRATION: Step 1: Focus on natural breathing and relaxation
 NARRATION: Step 2: Explore weight shifts and floor contact
 NARRATION: Footwork from the sources: not codified; includes barefoot dancing and floor contact
 NARRATION: Drill: Breathing exercises with slow arm lifts
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the variable bar out loud, then in pairs of bars · repetitions: 3
@@ -190,7 +190,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Practice slow, deliberate gestures emphasizing feeling
 NARRATION: Drill: Improvised movement responding to percussion rhythms
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the variable bar out loud, then in pairs of bars · repetitions: 3
@@ -262,7 +262,7 @@ NEEDS: tempo
 NARRATION: Step 1: Incorporate tension and release in movements
 NARRATION: Step 2: Practice slow, deliberate gestures emphasizing feeling
 NARRATION: Drill: Create a short solo with floor work and weight shifts
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the variable bar out loud, then in pairs of bars · repetitions: 3
@@ -328,9 +328,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 12 tutorial(s) of the stage-contemporary family studied · videos studied: 12
+Source: 14 tutorial(s) of the stage-contemporary family studied · videos studied: 14
 Counting: count the variable bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → half → full; repetitions per step: about 4
+Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → half → full; repetitions per step: about 3
 Cues: reach out; through the pli; relax the chest; push three and four; up seven down eight; roll six up seven; keep your feet pointed; use your core; lean your body back; pick up one foot; weight is going to transfer; slide back
 
 Sources (5): https://en.wikipedia.org/wiki/Expressionist_dance; https://www.wikidata.org/wiki/Q778382; https://es.wikipedia.org/wiki/Danza_expresionista; https://fr.wikipedia.org/wiki/Danse_expressionniste; https://de.wikipedia.org/wiki/Ausdruckstanz

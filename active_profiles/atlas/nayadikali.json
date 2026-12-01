@@ -1,0 +1,142 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Left arm holds a long bamboo stick in the armpit; right hand strikes it with a short stick",
+      "difficulty": "beginner",
+      "footwork": "Dancing 'to and fro' and in circles around a central statue",
+      "formation_and_space": "Small groups (1-5 people) moving in house courtyards or temple grounds",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "None; group synchronization around a central object",
+      "posture": "Active, mimicking a hunter; upright but mobile",
+      "signature_moves": [
+        {
+          "description": "Moving in a circular pattern around the wooden statue placed on the ground",
+          "name": "Ittingalikutty Dance"
+        },
+        {
+          "description": "The specific technique of holding a long stick in the armpit and striking it with a short stick",
+          "name": "Bamboo Tapping"
+        }
+      ],
+      "tempo_feel": "Rhythmic and steady",
+      "what_to_avoid": "Do not perform without the ritual wooden statue if following traditional protocol"
+    },
+    "music_profile": {
+      "instruments": [
+        "Long bamboo stick",
+        "Short bamboo stick"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "rhythmic",
+        "ritualistic",
+        "traditional",
+        "prosperous"
+      ],
+      "musical_form": "Call and response or solo singing accompanied by self-percussion",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic tapping of a short stick against a long stick held in the armpit",
+      "sound_description": "The sound is dominated by the dry, sharp 'clack' of bamboo sticks hitting each other. This percussive pulse supports a vocal line that alternates between established folk melodies about hunting and spontaneous, spoken-word or sung improvisations.",
+      "tempo_bpm": "",
+      "vocal_style": "Folk singing, including hunting songs and improvised lyrics"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Place the Ittingalikutty statue in the center of the performance space",
+        "Tuck the long bamboo stick securely under the left armpit",
+        "Hold the short bamboo stick in the right hand",
+        "Begin a circular walk or 'to and fro' movement around the statue",
+        "Strike the long stick with the short stick in a steady rhythm while singing"
+      ],
+      "formation": "Circular or 'to and fro' movement around a central object",
+      "level_notes": "Focus is on the coordination between the armpit-held stick and the striking hand while maintaining a vocal melody.",
+      "rhythm": "Steady percussive beat created by bamboo-on-bamboo striking"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "267dae86e45f9320575160128d21a5e8f8bfb8f38c3e3e245932a2f0d87cdb18",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What is the specific narrative or sequence of the puppet show performed on the day of Pooram? Evidence needed: https://en.wikipedia.org/wiki/Nayadikali"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns used when dancing 'to and fro' around the Ittingalikutty? Evidence needed: https://en.wikipedia.org/wiki/Nayadikali"
+    ]
+  },
+  "id": "atlas:nayadikali",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Nayadikali",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "5d04dee57cb56160",
+      "next_evidence": "https://en.wikipedia.org/wiki/Nayadikali",
+      "question": "What are the specific footwork patterns used when dancing 'to and fro' around the Ittingalikutty?",
+      "source": "https://en.wikipedia.org/wiki/Nayadikali",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate movement instructions beyond a general description of circular motion."
+    },
+    {
+      "domain": "research",
+      "id": "234ae862c80ff9e0",
+      "next_evidence": "https://en.wikipedia.org/wiki/Nayadikali",
+      "question": "What is the specific narrative or sequence of the puppet show performed on the day of Pooram?",
+      "source": "https://en.wikipedia.org/wiki/Nayadikali",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions a puppet show as the finale but does not describe the actions or story."
+    }
+  ],
+  "research_file": "research_results/nayadikali.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "nayadikali",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nayadikali",
+    "https://www.wikidata.org/wiki/Q13112863"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

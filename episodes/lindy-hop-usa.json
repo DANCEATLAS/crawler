@@ -1,0 +1,899 @@
+{
+ "slug": "lindy-hop-usa",
+ "name": "Lindy Hop",
+ "pack_version": "e2",
+ "built_at": "2026-12-01T01:16:36Z",
+ "researched_at": "2026-11-30T23:26:54Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A charismatic social dancer who honors the African American origins of the dance.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Lindy Hop",
+   "Lindy",
+   "jitterbug",
+   "swing dance",
+   "Savoy style"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Lindy Hop",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Birth of the Swingout",
+     "This is Lindy Hop. 1928–present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (ahoJReiCaPk)",
+     "Title card: Lindy Hop · United States · 1928–present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The Lindy Hop was born in the African-American communities of Harlem, New York City, in 1928, evolving from jazz, tap, the breakaway, and the Charleston.",
+     "During a dance marathon at the Manhattan Casino in 1928, George 'Shorty' Snowden and Mattie Purnell accidentally reinvented the breakaway pattern, giving birth to the name.",
+     "In 1935, Frankie Manning and Freida Washington pioneered the first air steps, while troupes like Whitey's Lindy Hoppers brought the dance to Hollywood films and mainstream prominence."
+    ],
+    "on_screen": [
+     "Map: United States · North America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Functioning as a social, competitive, and performance art, the Lindy Hop served as a crucial space of liberation and cultural expression for African Americans during an era of intense racial segregation and Jim Crow laws.",
+     "In 1943, it was featured on the cover of Life magazine as America's National Folk Dance and served as a recruitment tool for the military during World War II.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Lindy Groove, April 27, 2023.webm (https://upload.wikimedia.org/wikipedia/commons/4/41/Lindy_Groove%2C_April_27%2C_2023.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Lindy Hop is danced socially, competitively, and for performance to swing music ranging from 20 to 70 measures per minute.",
+     "It is characterized by an eight-count basic structure centered on the 'swingout' or 'whip', executed in open or closed partner positions.",
+     "Dancers maintain a characteristic downward bounce in the pelvis and heels while relying heavily on improvisation, musical interpretation, and physical connection.",
+     "Watch for Swingout, Air step."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (ahoJReiCaPk)",
+     "Captions name each signature move as it appears",
+     "Formation: partnered couples moving around a central axis or in a circular pattern"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical accompaniment is big band swing jazz featuring horns, piano, drums, and bass.",
+     "Iconic bandleaders like Count Basie and Duke Ellington drove the dance floors with wailing horns and rhythmic intensity.",
+     "Listen for the horns, piano, drums, bass.",
+     "The pulse is 4/4.",
+     "Driven by big band instrumentation featuring wailing horns, a heavy driving rhythm section, and syncopated swing beats that inspire an immediate downward bounce."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Lindbergh Hop — Te Roy Williams and His Orchestra; Lindberg Hop- Overseas stomp — Memphis Jug Band",
+     "Waveform or rhythm-pattern graphic: swing eighth notes and syncopated jazz rhythms"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Venues such as the Savoy Ballroom in Harlem and the Roseland-State Ballroom in Boston provided waxed wooden dance floors illuminated by multicolored spotlights.",
+     "Attire during the swing era included hipster styles such as zoot suits for men and skirts and high heels for women, with female competitors frequently changing into white sneakers before entering elimination rounds to ensure uninhibited movement."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historical figures include George 'Shorty' Snowden and Mattie Purnell (creators of the Harlem lindy hop), Frankie Manning (pioneer of aerials), Norma Miller, Al Minns, Leon James, Pepsi Bethel, Freida Washington, and Big Bea.",
+     "Savoy-style Lindy Hop is characterized by a high-energy, circular, rotating style with a relaxed open connection.",
+     "The dance descends from the Charleston, breakaway, Texas Tommy, Black Bottom, and cakewalk."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Lindy Hop is parent of Charleston: Provided foundational footwork for the early development of Lindy Hop.",
+     "Lindy Hop is child of Jive: Evolved directly from Lindy Hop standards.",
+     "Lindy Hop is variant of East Coast Swing: Simplified competition variant derived from Lindy Hop."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Rock step",
+     "Triple step",
+     "Count it: 1-2-1-2.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore the Harlem roots and explosive energy of the Lindy Hop.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic 8-count footwork and bounce",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic 8-count footwork and bounce.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A charismatic social dancer who honors the African American origins of the dance."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "slight forward inclination with a pronounced downward bounce in the pelvis and heels",
+      "hand-to-hand open connection or embraced closed position",
+      "torso movements and pelvic bounce echoing African American vernacular dance"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-1-2. The meter is 4/4.",
+      "Rhythm pattern: swing eighth notes and syncopated jazz rhythms.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Rock step",
+      "Step 2: Triple step",
+      "Footwork from the sources: 8-count basic structure incorporating rock steps and triple steps",
+      "Drill: Bounce in place to swing music"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-1-2",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Rock step practice"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-1-2",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Triple step timing"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "executing air steps on social dance floors where safety is compromised"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated upper-body bounce and hand-connection drills with a partner · For children: Snow-ball mixer game where children tag partners to music"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper-body bounce and hand-connection drills with a partner",
+      "For children: Snow-ball mixer game where children tag partners to music"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-1-2.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic 8-count footwork and bounce.",
+      "Functioning as a social, competitive, and performance art, the Lindy Hop served as a crucial space of liberation and cultural expression for African Americans during an era of intense racial segregation and Jim Crow laws.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Lindy Hop",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Lindy Hop.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A charismatic social dancer who honors the African American origins of the dance."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "slight forward inclination with a pronounced downward bounce in the pelvis and heels",
+      "hand-to-hand open connection or embraced closed position",
+      "torso movements and pelvic bounce echoing African American vernacular dance"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-1-2. The meter is 4/4.",
+      "Rhythm pattern: swing eighth notes and syncopated jazz rhythms.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Rock step",
+      "Step 2: Triple step"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-1-2",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Swingout: Defining 8-count open position move where partners rotate around a central axis",
+      "Air step: Acrobatic aerial lift executed in time with the music"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-1-2",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "executing air steps on social dance floors where safety is compromised"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated upper-body bounce and hand-connection drills with a partner · For children: Snow-ball mixer game where children tag partners to music"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper-body bounce and hand-connection drills with a partner",
+      "For children: Snow-ball mixer game where children tag partners to music"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-1-2.",
+      "Full tempo, the whole sequence, twice. Formation: partnered couples moving around a central axis or in a circular pattern"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Lindy Hop.",
+      "Key historical figures include George 'Shorty' Snowden and Mattie Purnell (creators of the Harlem lindy hop), Frankie Manning (pioneer of aerials), Norma Miller, Al Minns, Leon James, Pepsi Bethel, Freida Washington, and Big Bea.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Lindy Hop",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Lindy Hop.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A charismatic social dancer who honors the African American origins of the dance."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "slight forward inclination with a pronounced downward bounce in the pelvis and heels",
+      "hand-to-hand open connection or embraced closed position",
+      "torso movements and pelvic bounce echoing African American vernacular dance"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-1-2. The meter is 4/4.",
+      "Rhythm pattern: swing eighth notes and syncopated jazz rhythms.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Rock step",
+      "Step 2: Triple step"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-1-2",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Swingout: Defining 8-count open position move where partners rotate around a central axis",
+      "Air step: Acrobatic aerial lift executed in time with the music"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-1-2",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "executing air steps on social dance floors where safety is compromised"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated upper-body bounce and hand-connection drills with a partner · For children: Snow-ball mixer game where children tag partners to music"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper-body bounce and hand-connection drills with a partner",
+      "For children: Snow-ball mixer game where children tag partners to music"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-1-2.",
+      "Full tempo, the whole sequence, twice. Formation: partnered couples moving around a central axis or in a circular pattern"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Lindy Hop.",
+      "The dance descends from the Charleston, breakaway, Texas Tommy, Black Bottom, and cakewalk.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "4/4",
+  "rhythm_pattern": "swing eighth notes and syncopated jazz rhythms",
+  "instruments": [
+   "horns",
+   "piano",
+   "drums",
+   "bass"
+  ],
+  "vocal_style": "big band swing vocals",
+  "musical_form": null,
+  "mood": [
+   "energetic",
+   "joyful",
+   "swinging"
+  ],
+  "sound_description": "Driven by big band instrumentation featuring wailing horns, a heavy driving rhythm section, and syncopated swing beats that inspire an immediate downward bounce.",
+  "listen_before_composing": [
+   "Lindbergh Hop — Te Roy Williams and His Orchestra",
+   "Lindberg Hop- Overseas stomp — Memphis Jug Band"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Lindy Hop (United States). Meter 4/4. Rhythm pattern: swing eighth notes and syncopated jazz rhythms. Instruments: horns, piano, drums, bass. Vocal style: big band swing vocals. Mood: energetic, joyful, swinging. It should sound like this: Driven by big band instrumentation featuring wailing horns, a heavy driving rhythm section, and syncopated swing beats that inspire an immediate downward bounce. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "ahoJReiCaPk",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Venues such as the Savoy Ballroom in Harlem and the Roseland-State Ballroom in Boston provided waxed wooden dance floors illuminated by multicolored spotlights. Attire during the swing era included hipster styles such as zoot suits for men and skirts and high heels for women, with female competitors frequently changing into white sneakers before entering elimination rounds to ensure uninhibited movement.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AMasters_of_Lindy_Hop_and_Tap_2009_-_performance_finale_04.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AWilliam_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ALindy_Hop_at_Washington%2C_DC%27s_DuPont_Circle.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Masters_of_Lindy_Hop_and_Tap_2009_-_performance_finale_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Masters_of_Lindy_Hop_and_Tap_2009_-_performance_finale_04.jpg/1280px-Masters_of_Lindy_Hop_and_Tap_2009_-_performance_finale_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Joe Mabel/Century Ballroom / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMasters_of_Lindy_Hop_and_Tap_2009_-_performance_finale_04.jpg",
+    "description": "Finale of Masters' Exhibition, Masters of Lindy Hop and Tap, Century Ballroom, Oddfellows Temple, Pine Street, Capitol Hill, Seattle, Washington, USA. Norma Miller and Skip Cunningham in foreground."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "William H. Johnson / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWilliam_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg",
+    "description": "Artist: William H. Johnson, born Florence, SC 1901-died Central Islip, NY 1970\nType: Graphic Arts-Print\nDate: ca. 1941-1942\nTopic: Figure group\n     Ethnic\\African-American\n     Recreation\\dancing\n     Object\\musical instrument\\drum\n     Object\\musical instrument\\horn\nObject number: 1971.136\nMedium: serigraph on paper\nCredit Line: Smithsonian American Art Museum, Gift of Mrs. Douglas E. Younger\nPe"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Lindy_Hop_at_Washington%2C_DC%27s_DuPont_Circle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Lindy_Hop_at_Washington%2C_DC%27s_DuPont_Circle.jpg/1280px-Lindy_Hop_at_Washington%2C_DC%27s_DuPont_Circle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Elvert Barnes / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALindy_Hop_at_Washington%2C_DC%27s_DuPont_Circle.jpg",
+    "description": "DCLX 13th LINDY HOPPING FESTIVAL SWING OUT at DuPont Circle, NW, Washington DC on Saturday afternoon, 26 April 2014 by Elvert Barnes Photography"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/AJ_Howard_%26_Laura_Glaess_performance_at_California_Dance_Festival_2025_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/AJ_Howard_%26_Laura_Glaess_performance_at_California_Dance_Festival_2025_04.jpg/1280px-AJ_Howard_%26_Laura_Glaess_performance_at_California_Dance_Festival_2025_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Rosiestep / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAJ_Howard_%26_Laura_Glaess_performance_at_California_Dance_Festival_2025_04.jpg",
+    "description": "AJ Howard &amp; Laura Glaess, dancers &amp; instructors, performing the Lindy Hop at California Dance Festival 2025 in Sacramento, California.aj how"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Lindy Groove, April 27, 2023.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Lindy_Groove%2C_April_27%2C_2023.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Sdkb / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Swing dance in Toronto in November 2023 video.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Swing_dance_in_Toronto_in_November_2023_video.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Sdkb / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Instructors' routine at Lindy Focus 2023.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Instructors%27_routine_at_Lindy_Focus_2023.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Sdkb / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Lindy Hop dancing at the 2024 Flurry Festival.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Lindy_Hop_dancing_at_the_2024_Flurry_Festival.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Sdkb / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Lindy Hop dancing at Mobtown Ballroom, October 2024.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Lindy_Hop_dancing_at_Mobtown_Ballroom%2C_October_2024.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Sdkb / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "The Romance of Dance: Swing, Vol. 1 (1999)",
+    "url": "https://archive.org/details/the-romance-of-dance-swing-1999",
+    "year": 1999,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Rik and Mich dancing lindy hop",
+    "url": "https://archive.org/details/TimShayaRikandMichdancinglindyhop",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc-sa/2.5/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Arching neon lights of the Savoy Ballroom",
+   "Zoot suits and white sneakers",
+   "Circular jam formation"
+  ],
+  "costume_notes": "Venues such as the Savoy Ballroom in Harlem and the Roseland-State Ballroom in Boston provided waxed wooden dance floors illuminated by multicolored spotlights. Attire during the swing era included hipster styles such as zoot suits for men and skirts and high heels for women, with female competitors frequently changing into white sneakers before entering elimination rounds to ensure uninhibited movement.",
+  "setting_notes": "Functioning as a social, competitive, and performance art, the Lindy Hop served as a crucial space of liberation and cultural expression for African Americans during an era of intense racial segregation and Jim Crow laws. In 1943, it was featured on the cover of Life magazine as America's National Folk Dance and served as a recruitment tool for the military during World War II.",
+  "map": {
+   "country": "United States",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-1-2",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "1-2-1-2",
+   "side to side",
+   "forward and backward"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "warmup",
+   "music_practice",
+   "breakdown"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Charleston Rhythm / Basic",
+    "counts": "1-2",
+    "description": "Stepping and shifting weight to a steady 1-2 count with freedom of movement."
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "teaching steps written out"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Lindy_Hop",
+  "https://www.wikidata.org/wiki/Q1134329",
+  "https://es.wikipedia.org/wiki/Lindy_hop",
+  "https://fr.wikipedia.org/wiki/Lindy_hop",
+  "https://pt.wikipedia.org/wiki/Lindy_Hop",
+  "https://de.wikipedia.org/wiki/Lindy_Hop",
+  "https://archive.org/details/danceindexunse_7"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "da873e914efec5045176e7be5f721d6136956380487d54b4faf92440186354e6",
+ "hero_checked": "pass"
+}

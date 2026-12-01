@@ -52,5 +52,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-01T00:40:33Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A Scottish country dance class practicing the Dashing White Sergeant.",
+    "why": "The video shows the correct formation, steps, and figures of the Dashing White Sergeant, consistent with Scottish country dance practice.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

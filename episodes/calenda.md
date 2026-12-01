@@ -1,8 +1,8 @@
 # Calenda (Kalinda) — episode pack
 
-*Status: withheld-chapters · built 2026-11-29 · judge 8.95 · 4/4 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-01 · judge 8.95 · 4/4 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; signature moves; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Once a vital tool for survival and resistance among enslaved populations, the Calenda evolved from a Kongo combat tradition into a diverse array of Caribbean stick-fighting and performance arts.
 NARRATION: This is Calenda (Kalinda). 1720s.
-ON SCREEN: Hero video, first 10 seconds (ctUT-6bwOAY)
+ON SCREEN: Hero video, first 10 seconds (KLFdLG4XTjg)
 ON SCREEN: Title card: Calenda (Kalinda) · Trinidad and Tobago, Haiti, France (Caribbean territories) · 1720s
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 NARRATION: The dance involves stick-fighting and mimetic combat.
 NARRATION: In historical variations, dancers jump over water bottles while brandishing sticks, requiring precise footwork to avoid spilling water.
 NARRATION: The movement is rhythmic and often performed within a circular arena called a gayelle.
-ON SCREEN: Hero video full screen, 30–45 s (ctUT-6bwOAY)
+ON SCREEN: Hero video full screen, 30–45 s (KLFdLG4XTjg)
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: signature_moves
@@ -94,7 +94,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'ctUT-6bwOAY', 'checked_by_vision_model': False, 'title': None}
+Hero video: {'youtube_id': 'KLFdLG4XTjg', 'checked_by_vision_model': True, 'title': 'Black Martial Arts: Kalinda Trinidad and Tobago Stick fighting'}
 Images: 1 licensed — François Aimé Louis Dumoulin / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 
@@ -104,9 +104,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 22 tutorial(s) of the african-diaspora family studied · videos studied: 22
+Source: 25 tutorial(s) of the african-diaspora family studied · videos studied: 25
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: bend your knees; short verbal cue the teacher repeats  8 words; 5-6-7-8-hold; lets build it up; now put them together; bend the knees; change the weight; turn on the heels; keep it small; one and two and; put all your weight on your right leg; and out and out and in and in
+Cues: bend your knees; short verbal cue the teacher repeats  8 words; 5-6-7-8-hold; lets build it up; now put them together; bend the knees; change the weight; turn on the heels; keep it small; 1-2-1-2; side to side; forward and backward
 
 Sources (4): https://en.wikipedia.org/wiki/Calinda; https://www.wikidata.org/wiki/Q2741465; https://es.wikipedia.org/wiki/Kalenda; https://fr.wikipedia.org/wiki/Calinda

@@ -1,8 +1,8 @@
 # Rueda de Casino — episode pack
 
-*Status: draft · built 2026-11-24 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-01 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable Cuban dance instructor who emphasizes connection and listening to the caller.
@@ -22,7 +22,7 @@ NARRATION: Casino was developed in Havana, Cuba in the early 1950s, originating 
 NARRATION: Rueda dancing emerged in the late 1950s at the Club Casino Deportivo.
 NARRATION: Following the Cuban revolution and emigration, the dance spread to Miami, where Rene Gueits structured a distinct 'disco-like' Miami style in 1994, removing traditional Afro-Cuban elements.
 ON SCREEN: Map: Cuba · Caribbean
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -54,10 +54,9 @@ NEEDS: tempo, meter
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Original founders in Havana, such as older dancers at Jardines del 1830, often wear all-white clothing and carry membership cards.
 NARRATION: Dances take place in clubs, beachfront venues, and social dance spaces.
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 4 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
-NEEDS: images
 
 ### 7. The people (60 s) · `people`
 NARRATION: Rene Gueits founded 'Salsa Lovers' in 1994 and structured the Miami style.
@@ -313,7 +312,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'rsthpn_W0gE', 'checked_by_vision_model': True, 'title': 'Rueda de casino Santiago de Cuba'}
-Images: 0 licensed
+Images: 4 licensed — "53.Salsa.DupontCircle.WDC.26April2014" by Elvert Barnes is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. Source: https://www.flickr.com/photos/95413346@N00/14134879379 (CC BY-SA 2.0); "24.Salsa.DupontCircle.WDC.12April2014" by Elvert Barnes is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. Source: https://www.flickr.com/photos/95413346@N00/13897642105 (CC BY-SA 2.0); "17.Salsa.DupontCircle.WDC.12April2014" by Elvert Barnes is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. Source: https://www.flickr.com/photos/95413346@N00/13897428234 (CC BY-SA 2.0); "51a.Salsa.DupontCircle.WDC.26April2014" by Elvert Barnes is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. Source: https://www.flickr.com/photos/95413346@N00/14298353466 (CC BY-SA 2.0)
 Footage: UN Day Parade 2010 — https://archive.org/details/UN_Day_Parade_2010
 Motifs: Circular overhead shot of couples rotating, Caller gesturing with hand signals, Dancers in white clothing at Malecón
 Costume notes: Original founders in Havana, such as older dancers at Jardines del 1830, often wear all-white clothing and carry membership cards. Dances take place in clubs, beachfront venues, and social dance spaces.

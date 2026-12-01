@@ -1,0 +1,142 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "Rotating round and round at a fixed place",
+      "formation_and_space": "Circular group formation (5-15 people) or processional movement from house to house",
+      "hips_and_torso": "Controlled rotation to maintain balance",
+      "levels_and_jumps": "Primarily grounded; no jumps described",
+      "partnering": "None; individual balance within a communal group",
+      "posture": "Upright and steady to support the weight of the earthen pitcher on the head",
+      "signature_moves": [
+        {
+          "description": "The act of dancing while keeping a perforated clay pot with a lit lamp stable on the head.",
+          "name": "Jhijhari Balancing"
+        },
+        {
+          "description": "Continuous spinning or circular movement intended to prevent onlookers from counting the holes in the pot.",
+          "name": "Protective Rotation"
+        }
+      ],
+      "tempo_feel": "Steady and rhythmic",
+      "what_to_avoid": "Avoid stopping the rotation for too long; avoid tilting the head which would drop the sacred pot or extinguish the lamp."
+    },
+    "music_profile": {
+      "instruments": [
+        "Dhol",
+        "Manjira"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "devotional",
+        "protective",
+        "rhythmic",
+        "spiritual"
+      ],
+      "musical_form": "Two-part repertoire: songs of praise and songs of protection",
+      "reference_recordings": [],
+      "rhythm_pattern": "Repetitive folk beats played on the Dhol",
+      "sound_description": "The sound is dominated by the resonant, deep thumping of the Dhol drum and the sharp metallic clashing of Manjira cymbals. Over this, a chorus of female voices sings in Maithili, alternating between melodic prayers to Durga and rhythmic, almost incantatory verses meant to repel dark magic.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Call-and-response or choral singing in Maithili; dialogue-style lyrics"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Balance the jhijhari (perforated pot) firmly on the crown of the head",
+        "Begin a slow, rhythmic rotation (spinning) in a fixed spot",
+        "Step in a circular formation with the group",
+        "Maintain a steady head position to keep the lamp lit and the pot stable",
+        "Coordinate hand movements or clapping with the Dhol beats while singing"
+      ],
+      "formation": "Group of 5 to 15 women in a rotating circle or processional line",
+      "level_notes": "The difficulty lies in the balance and the endurance of dancing for ten consecutive nights.",
+      "rhythm": "Rhythmic folk patterns driven by the Dhol"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "98bb868cc9e7db58a656f3c500721e4298e2fb631f2ffa232a0cd4fe537f9265",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific hand gestures (mudras) used while balancing the pot, or are hands used solely for balance? Evidence needed: https://en.wikipedia.org/wiki/Jhijhiya"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What is the specific speed of the 'rotating manner' required to prevent the holes from being counted? Evidence needed: https://en.wikipedia.org/wiki/Jhijhiya"
+    ]
+  },
+  "id": "atlas:jhijhiya",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Jhijhiya",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "0d8cfccaa53dab98",
+      "next_evidence": "https://en.wikipedia.org/wiki/Jhijhiya",
+      "question": "What is the specific speed of the 'rotating manner' required to prevent the holes from being counted?",
+      "source": "https://en.wikipedia.org/wiki/Jhijhiya",
+      "status": "candidate_unreviewed",
+      "why_needed": "To establish the correct tempo and safety parameters for the rotation in an interactive setting."
+    },
+    {
+      "domain": "research",
+      "id": "d1c581ca4863c285",
+      "next_evidence": "https://en.wikipedia.org/wiki/Jhijhiya",
+      "question": "Are there specific hand gestures (mudras) used while balancing the pot, or are hands used solely for balance?",
+      "source": "https://en.wikipedia.org/wiki/Jhijhiya",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions 'rotating round and round' but does not specify arm carriage, which is vital for choreography."
+    }
+  ],
+  "research_file": "research_results/jhijhiya.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "jhijhiya",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jhijhiya",
+    "https://www.wikidata.org/wiki/Q16965077"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

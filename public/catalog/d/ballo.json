@@ -105,13 +105,11 @@
   "publish_gate": "publish",
   "movie_ready": true,
   "tradition_status": "historical",
-  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
-   "checked_at": "2026-10-30T18:21:07Z",
-   "soft_fail": [
-    "hd"
-   ]
+   "checked_at": "2026-11-30T23:46:53Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "ballet",
@@ -373,6 +371,6 @@
   "polished": false,
   "file": "episodes/ballo.json"
  },
- "fingerprint": "9a9aeea0d9bfa551",
- "updated": "2026-11-30"
+ "fingerprint": "0d33ced7d25b2370",
+ "updated": "2026-12-01"
 }

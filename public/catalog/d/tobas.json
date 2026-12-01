@@ -67,8 +67,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-21",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -89,8 +89,6 @@
     "description": "Dancer on Tobas in show Origenes.- Sucre,  Bolivia. Tobas, a traditional Aymara dance from Bolivia, performed during religious festivals. The Tobas dance is a special representation of energy.  The dance and music of the Tobas has been reinterpreted by subsequent people of Bolivia like the Aymara and the Mestizos."
    }
   ],
-  "needs_eyes_on": true,
-  "sacred_note": "Not described in sources as a sacred dance, though it involves shamanic characters and is performed at religious festivals.",
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -98,7 +96,31 @@
    "verdict": "pass",
    "checked_at": "2026-11-16T21:54:42Z",
    "soft_fail": []
-  }
+  },
+  "tutorials": [
+   {
+    "youtube_id": "7T4EJHETnHw",
+    "title": "LOS TOBAS, pasos básicos (Secundaria) - Recreado y adecuado para la edad.",
+    "channel": "Kherwuyn Vega Chuco",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "nSzyR6XQQ-c",
+    "title": "TEMA: DANZA TOBAS PASOS BÁSICOS 1, 2 Y 3",
+    "channel": "alex chuquivilca",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ]
  },
  "profile": {
   "sections": {
@@ -592,6 +614,6 @@
   "polished": false,
   "file": "episodes/tobas.json"
  },
- "fingerprint": "9afa08acffc4a752",
- "updated": "2026-11-24"
+ "fingerprint": "14bf2c0330529ed2",
+ "updated": "2026-12-01"
 }
