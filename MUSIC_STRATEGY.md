@@ -42,6 +42,25 @@ Door C, the tools read on 1 December:
 
 The pilot is the five dances of `PACKAGE_PILOT.md`: the galop (door A should be fully open), bachata and locking (door B and a track of our own), kalamatianos (its 7/8 is the hard test for a made track), te kaimatoa (nothing is imitated: what the archives hold under a licence, or nothing).
 
+### The same day, later: original music as a live show (the owner's third message)
+
+His words are in `PRODUCT_VISION.md`. He solves music through original music, and it has to feel like a live performance: musicians seen in the background, playing, in the dress of the tradition, people dancing with them, an authentic street party. Then, for the curious, a lesson in the music itself and the stories of its musicians. He said the answer on command of the music had not satisfied him.
+
+**What command of the music means: the score is ours.** A finished song asked of a generator gives command of nothing: no instrument can be heard alone, the player on the stage cannot be shown playing what is heard, the piece cannot be slowed cleanly, and its pattern cannot be taught. So our music is composed as a score (data: every instrument's part, bar by bar, with tempo, form and the dance's cues) and rendered as one track for every instrument. The vision asks for exactly this (V14: instrument roles; full-tempo, slow-practice, cue and loop versions; permitted stems; review by musicians of the tradition).
+
+The elements, each with its level on the board (`pipeline_state/vision_status.json`, pillar `music`):
+1. *The idiom*, from sources: the pulse, the meter, the tempo range, what each instrument does and its pattern, the form, how the dance sits on it.
+2. *The musicians and recordings that matter*, from sources, each checked to exist, with the official place to hear it: for the stories, and for listening through the official player.
+3. *The band*: which instruments, how many players, where each stands, what each wears, how each instrument is played (for the figure that plays it).
+4. *The score*: original pieces as data. Tempo, length, loops and any instrument alone all follow from it.
+5. *The sound*: a track for every instrument. By machine first (samples under free licences, or the open model track by track). The same score can later be played by musicians of the tradition, who are then named: that is the authentic level, and it costs money.
+6. *The band on stage*: each figure moves with its own track. Production (pillar `spatial`).
+7. *The street party*: dancers around the band, a crowd, the place and its sound (pillar `world`).
+8. *The lesson in the music*: "listen to the güira alone; clap it; now the bass comes in", from elements 1 and 5.
+9. *The ear*: the machine measures (tempo, meter, each pattern against element 1); the owner listens; a musician of the tradition confirms.
+
+**The order of work, amended.** The first thing made is something to hear: one original bachata piece, by hand, every instrument on its own track, for the owner's ear. It tests the method (from score to tracks); its sound is a first sketch and is to be judged as one. Then the music stage (elements 1 and 2 from sources), and the score and the rendering as stages for the pilot's dances.
+
 Sources read on 1 December 2026: [YouTube API Services, Required Minimum Functionality](https://developers.google.com/youtube/terms/required-minimum-functionality) and [the guide to its developer policies](https://developers.google.com/youtube/terms/developer-policies-guide); [Spotify Developer Policy](https://developer.spotify.com/policy/); [Duke Law, Public Domain Day 2026](https://web.law.duke.edu/cspd/publicdomainday/2026/); Google's pages on [music generation](https://ai.google.dev/gemini-api/docs/music-generation) and [Lyria RealTime](https://ai.google.dev/gemini-api/docs/realtime-music-generation) and published lists of its prices; [Music Business Worldwide on Suno's terms](https://musicbusinessworldwide.com/5-things-to-know-about-sunos-bmg-licensing-deal-download-caps-watermarks-and-more); [ACE-Step 1.5](https://github.com/ACE-Step/ACE-Step-1.5).
 
 ## The strategy of 11 November 2026 (kept as written)
