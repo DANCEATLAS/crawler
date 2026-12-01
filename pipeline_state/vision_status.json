@@ -1,150 +1,1131 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-11-21",
+  "reviewed_at": "2026-12-01",
   "review_due_days": 30,
   "evidence": "IMPLEMENTATION_LEDGER.md",
+  "board": {
+    "what_this_is": "Every pillar of the owner's vision and every element under it, each with a level from 0 to 5. Reviewed in every session; every report to the owner opens with it, in Hebrew, in the chat. Nothing is called done unless a level rose with evidence.",
+    "levels": {
+      "0": {
+        "en": "Nothing",
+        "he": "אין כלום"
+      },
+      "1": {
+        "en": "On paper only",
+        "he": "רק על הנייר"
+      },
+      "2": {
+        "en": "By hand, or partial",
+        "he": "קיים ביד, או חלקי"
+      },
+      "3": {
+        "en": "The machine makes it every night",
+        "he": "המכונה מייצרת לבד, כל לילה"
+      },
+      "4": {
+        "en": "Confirmed by a person who knows",
+        "he": "אושר בידי אדם שיודע"
+      },
+      "5": {
+        "en": "Works with learners",
+        "he": "עובד מול לומדים"
+      }
+    },
+    "families": {
+      "bdf": {
+        "en": "BDF, the mentor",
+        "he": "BDF, המנטור"
+      },
+      "library": {
+        "en": "The library",
+        "he": "הספרייה"
+      },
+      "show": {
+        "en": "The show: what is seen and heard",
+        "he": "המופע: מה שרואים ושומעים"
+      },
+      "together": {
+        "en": "Together, and creating",
+        "he": "ביחד, וליצור"
+      },
+      "ground": {
+        "en": "The ground",
+        "he": "הקרקע"
+      }
+    },
+    "moves": {
+      "machine": {
+        "en": "the machine alone",
+        "he": "המכונה לבד"
+      },
+      "session": {
+        "en": "work in a session, free",
+        "he": "עבודה שלי, בחינם"
+      },
+      "people": {
+        "en": "a person who knows, or learners",
+        "he": "אדם שיודע, או לומדים"
+      },
+      "tool": {
+        "en": "a tool to be chosen",
+        "he": "כלי שצריך לבחור"
+      },
+      "owner": {
+        "en": "the owner's decision",
+        "he": "החלטה שלך"
+      },
+      "money": {
+        "en": "money",
+        "he": "כסף"
+      }
+    },
+    "counted_on": "2026-12-01",
+    "elements": 87,
+    "by_level": {
+      "0": 7,
+      "1": 36,
+      "2": 11,
+      "3": 33,
+      "4": 0,
+      "5": 0
+    },
+    "history": [
+      {
+        "date": "2026-12-01",
+        "by_level": {
+          "0": 7,
+          "1": 36,
+          "2": 11,
+          "3": 33,
+          "4": 0,
+          "5": 0
+        },
+        "note": "first count: no element has been confirmed by a person who knows, and none has been used by a learner"
+      }
+    ]
+  },
   "owner_action": {
     "status": "resolved",
-    "verified_at": "2026-11-21",
+    "verified_at": "2026-12-01",
     "valid_days": 7,
-    "reason": "Nothing needs you. The machine runs every night at no cost."
+    "reason": "Nothing needs you now. When the first original piece of music exists, you will be asked to listen to it."
   },
   "areas": [
     {
-      "id": "atlas",
+      "id": "discovery",
+      "family": "bdf",
+      "title": "Conversation & discovery",
+      "he": "שיחה וגילוי",
       "vision_ids": [
         "V01",
         "V02"
       ],
-      "title": "Atlas & discovery",
-      "status": "Growing",
-      "text": "Regional browsing exists. Full filters for purpose, rare dances, belief and solo/pair/group learning still need work.",
-      "next": "Check identities, origins and missing discovery fields."
+      "status": "A window to browse; no conversation",
+      "text": "People can browse the library by region and tags on the website. The filters the vision asks for (purpose, alone or together, rare dances) and BDF's own conversation exist on paper only.",
+      "next": "Add the vision's filters to the nightly catalogue. The conversation waits for the agent.",
+      "moves": [
+        "machine",
+        "tool"
+      ],
+      "elements": [
+        {
+          "id": "browse",
+          "he": "עיון לפי אזור ותגיות",
+          "en": "Browsing by region and tags",
+          "level": 3,
+          "fact": "rebuilt every night; the site shows it"
+        },
+        {
+          "id": "filters",
+          "he": "סינון לפי מטרה, לבד, זוג או קבוצה",
+          "en": "Filters by purpose, alone, pair or group",
+          "level": 1
+        },
+        {
+          "id": "conversation",
+          "he": "BDF שואל ומציע בשיחה",
+          "en": "BDF asks and suggests in conversation",
+          "level": 1
+        }
+      ],
+      "levels": {
+        "lowest": 1,
+        "highest": 3
+      }
     },
     {
-      "id": "culture",
+      "id": "mentor",
+      "family": "bdf",
+      "title": "The mentor's DNA: how BDF teaches",
+      "he": "ה‑DNA של ההוראה",
       "vision_ids": [
-        "V12"
+        "V03"
       ],
-      "title": "Culture, history & spirituality",
-      "status": "Being checked",
-      "text": "Source checks and restricted-teaching holds run. Community review and stronger evidence remain essential.",
-      "next": "Resolve conflicting claims and protect cultural restrictions."
+      "status": "Grows every night; never tested with a teacher or a learner",
+      "text": "90 research topics (75 read), 29 papers, 168 lessons of 154 teachers studied for method, 43 practices (33 in the DNA). Since 30 November the movement directors are part of it. No teacher and no learner has tested any of it.",
+      "next": "Keep reading; bring the first teacher to read the DNA.",
+      "moves": [
+        "machine",
+        "people"
+      ],
+      "elements": [
+        {
+          "id": "science",
+          "he": "מחקר: איך מלמדים תנועה",
+          "en": "Research on how movement is taught",
+          "level": 3,
+          "fact": "75 of 90 topics read, 29 papers"
+        },
+        {
+          "id": "teachers",
+          "he": "לימוד מהמורים הטובים",
+          "en": "Learning from the best teachers",
+          "level": 3,
+          "fact": "168 lessons of 154 teachers"
+        },
+        {
+          "id": "practices",
+          "he": "פרקטיקות הוראה",
+          "en": "Teaching practices",
+          "level": 3,
+          "fact": "43 practices, 33 in the DNA"
+        },
+        {
+          "id": "directors",
+          "he": "במאי התנועה: למה הגוף זז",
+          "en": "The movement directors: why a body moves",
+          "level": 3,
+          "fact": "since 30 November"
+        },
+        {
+          "id": "brief",
+          "he": "דף המנטור לסוכן",
+          "en": "The mentor's brief for an agent",
+          "level": 3
+        },
+        {
+          "id": "tested",
+          "he": "נבדק מול מורה ומול לומדים",
+          "en": "Tested with a teacher and with learners",
+          "level": 0
+        }
+      ],
+      "levels": {
+        "lowest": 0,
+        "highest": 3
+      }
     },
     {
-      "id": "teaching",
+      "id": "sensing",
+      "family": "bdf",
+      "title": "Teaching that sees and hears",
+      "he": "הוראה שרואה ושומעת",
       "vision_ids": [
-        "V03",
-        "V13"
+        "V03"
       ],
-      "title": "Active Profiles & teaching",
-      "status": "Building",
-      "text": "Active-ready is the starting line: the machine has gathered and checked what a teaching service needs. Lessons and performances are studied daily to get there. Human review, music rights and platform tests come after it.",
-      "next": "Find and study more lessons: steps with counts are what most profiles still lack."
+      "status": "Lesson units every night; seeing and hearing on paper",
+      "text": "Counted steps come from 465 studied lessons. A learner cannot yet speak to BDF, and nothing watches a learner move.",
+      "next": "Recheck the dated technology notes on movement feedback (overdue since 25 November).",
+      "moves": [
+        "tool"
+      ],
+      "elements": [
+        {
+          "id": "units",
+          "he": "יחידות שיעור: צעדים עם ספירה",
+          "en": "Lesson units: steps with counts",
+          "level": 3,
+          "fact": "465 lessons studied"
+        },
+        {
+          "id": "voice",
+          "he": "הלומד מדבר ו‑BDF עונה",
+          "en": "The learner speaks and BDF answers",
+          "level": 1
+        },
+        {
+          "id": "feedback",
+          "he": "משוב על התנועה של הלומד",
+          "en": "Feedback on the learner's movement",
+          "level": 1
+        }
+      ],
+      "levels": {
+        "lowest": 1,
+        "highest": 3
+      }
     },
     {
       "id": "bdf",
+      "family": "bdf",
+      "title": "BDF: the agent, its personality and memory",
+      "he": "BDF: הסוכן, האישיות והזיכרון",
       "vision_ids": [
         "V04"
       ],
-      "title": "BDF — AI guide and human friends",
-      "status": "Planned",
-      "text": "BDF will be an agent that holds a full conversation with a person in virtual reality and draws on the whole dance library and on the research into how to teach. It is not built; the knowledge it needs grows every night.",
-      "next": "Open one documented door to the library for any future agent: a manifest, an index and one complete file per dance."
+      "status": "The knowledge and the door exist; the agent does not",
+      "text": "BDF will be an agent that holds a full conversation with a person in virtual reality and draws on the whole library and on the research into how to teach. The door for an agent (one complete file per dance) and the research on how a mentor sounds are rebuilt every night. The agent itself, its voice and the learner's memory are not built.",
+      "next": "Choose how the first agent is tried against the door, at no cost.",
+      "moves": [
+        "tool",
+        "owner"
+      ],
+      "elements": [
+        {
+          "id": "door",
+          "he": "דלת לסוכן: קובץ שלם לכל ריקוד",
+          "en": "The door for an agent: one complete file per dance",
+          "level": 3
+        },
+        {
+          "id": "persona",
+          "he": "איך מנטור נשמע, ומה אומר ברגע קשה",
+          "en": "How a mentor sounds, and what it says in a hard moment",
+          "level": 3
+        },
+        {
+          "id": "memory",
+          "he": "זיכרון של הלומד, בשליטתו",
+          "en": "The learner's memory, in the learner's hands",
+          "level": 1
+        },
+        {
+          "id": "agent",
+          "he": "הסוכן עצמו: שיחה חיה",
+          "en": "The agent itself: a live conversation",
+          "level": 1
+        }
+      ],
+      "levels": {
+        "lowest": 1,
+        "highest": 3
+      }
     },
     {
       "id": "language",
+      "family": "bdf",
+      "title": "Every language",
+      "he": "כל שפה",
       "vision_ids": [
         "V04"
       ],
-      "title": "Languages & voices",
-      "status": "Drafts",
-      "text": "Native review, pronunciation and equivalent teaching still need validation.",
-      "next": "Review current translations before producing voices."
+      "status": "Searching in every language runs; speaking does not exist",
+      "text": "Lessons are looked for in the languages of a dance's own country, and its name is kept in other languages. No native speaker has reviewed a translation. The dance's own words with how they are said, and a BDF that speaks the learner's language, are on paper.",
+      "next": "The dance's own words and their pronunciation, first in the pilot's packages.",
+      "moves": [
+        "machine",
+        "session",
+        "people"
+      ],
+      "elements": [
+        {
+          "id": "lesson_search",
+          "he": "חיפוש שיעורים בשפות של הריקוד",
+          "en": "Lessons searched in the dance's own languages",
+          "level": 3
+        },
+        {
+          "id": "names",
+          "he": "שם הריקוד בשפות",
+          "en": "The dance's name in other languages",
+          "level": 3
+        },
+        {
+          "id": "translations",
+          "he": "תרגום החומר לשפת הלומד",
+          "en": "The material translated into the learner's language",
+          "level": 3,
+          "fact": "drafts in 9 of 12 languages; none reviewed by a native speaker"
+        },
+        {
+          "id": "own_words",
+          "he": "המילים של הריקוד בשפה שלו, עם הגייה",
+          "en": "The dance's own words in its own language, with how they are said",
+          "level": 1
+        },
+        {
+          "id": "speech",
+          "he": "BDF מדבר בשפת הלומד",
+          "en": "BDF speaks the learner's language",
+          "level": 1
+        }
+      ],
+      "levels": {
+        "lowest": 1,
+        "highest": 3
+      }
     },
     {
       "id": "ages",
+      "family": "bdf",
+      "title": "Every age & ability",
+      "he": "לכל גיל",
       "vision_ids": [
         "V05"
       ],
-      "title": "Every age & ability",
-      "status": "Planned",
-      "text": "Caregiver-led infancy, later-life adaptations and age protections are specified; suitable experiences are not validated.",
-      "next": "Validate age-specific and accessible teaching before release."
+      "status": "Adaptations every night; nothing validated for an age group",
+      "text": "Adaptations for children and for older people are written with every profile. Caregiver-led infancy and the protections for children are specified and not built.",
+      "next": "Validate age-specific and accessible teaching before any release.",
+      "moves": [
+        "people"
+      ],
+      "elements": [
+        {
+          "id": "adaptations",
+          "he": "התאמות לילדים ולמבוגרים",
+          "en": "Adaptations for children and older people",
+          "level": 3
+        },
+        {
+          "id": "infants",
+          "he": "תינוקות, עם הורה",
+          "en": "Infants, led by a caregiver",
+          "level": 1
+        },
+        {
+          "id": "protection",
+          "he": "הגנות לילדים",
+          "en": "Protections for children",
+          "level": 1
+        }
+      ],
+      "levels": {
+        "lowest": 1,
+        "highest": 3
+      }
     },
     {
-      "id": "community",
+      "id": "atlas",
+      "family": "library",
+      "title": "The Atlas: every living dance",
+      "he": "האטלס: כל ריקוד חי",
       "vision_ids": [
-        "V06"
+        "V12"
       ],
-      "title": "Shared dance & belonging",
-      "status": "Planned",
-      "text": "Split-screen, on-camera and optional future AR sessions need consent, moderation, accessibility and measured synchronization.",
-      "next": "Design shared practice, continuing groups and safe fallbacks when network delay prevents live synchronization."
+      "status": "Grows every night",
+      "text": "Every claim carries a quotation checked against its source. The best-known dances that were never researched are taken first since 30 November.",
+      "next": "Research the widely taught dances that have no record yet.",
+      "moves": [
+        "machine"
+      ],
+      "elements": [
+        {
+          "id": "listed",
+          "he": "ריקודים ברשימה",
+          "en": "Dances listed",
+          "level": 3,
+          "fact": "1,451"
+        },
+        {
+          "id": "researched",
+          "he": "נחקרו, עם ציטוט שנבדק",
+          "en": "Researched, with checked quotations",
+          "level": 3,
+          "fact": "905"
+        },
+        {
+          "id": "published",
+          "he": "פרופיל מלא שפורסם",
+          "en": "Full profiles published",
+          "level": 3,
+          "fact": "757"
+        },
+        {
+          "id": "queue",
+          "he": "התור לריקודים הידועים שלא נחקרו",
+          "en": "The queue for well-known dances never researched",
+          "level": 3
+        }
+      ],
+      "levels": {
+        "lowest": 3,
+        "highest": 3
+      }
+    },
+    {
+      "id": "teaching",
+      "family": "library",
+      "title": "Active profiles: the starting line",
+      "he": "קו הזינוק: פרופיל מוכן להפעלה",
+      "vision_ids": [
+        "V13"
+      ],
+      "status": "Counted every night; no person has reviewed one",
+      "text": "Active-ready is the starting line: the machine has gathered and checked what a teaching service needs. Lessons and performances are studied daily to get there. Human review, music and the experience itself come after it.",
+      "next": "Find and study more lessons: steps with counts are what most profiles still lack.",
+      "moves": [
+        "machine",
+        "people"
+      ],
+      "elements": [
+        {
+          "id": "ready",
+          "he": "מוכנים להפעלה",
+          "en": "Active-ready",
+          "level": 3,
+          "fact": "47"
+        },
+        {
+          "id": "one_short",
+          "he": "חסר להם פריט אחד",
+          "en": "One item short",
+          "level": 3,
+          "fact": "81"
+        },
+        {
+          "id": "lessons",
+          "he": "שיעורים שנלמדו",
+          "en": "Lessons studied",
+          "level": 3,
+          "fact": "465"
+        },
+        {
+          "id": "reviewed",
+          "he": "נבדק בידי אדם",
+          "en": "Reviewed by a person",
+          "level": 0
+        }
+      ],
+      "levels": {
+        "lowest": 0,
+        "highest": 3
+      }
+    },
+    {
+      "id": "package",
+      "family": "library",
+      "title": "The package & the proof",
+      "he": "החבילה וההוכחה",
+      "vision_ids": [
+        "V12",
+        "V13"
+      ],
+      "status": "Three of five built by hand",
+      "text": "A package is the dance, the teaching, the proof, the music and the world; every statement carries its sources and a grade from 0 to 5. Three pilot packages exist (galop, bachata, locking). The machine does not build packages yet. No dancer has confirmed a statement and no learner has learned from one.",
+      "next": "The music and the world of the bachata package; then the two packages left.",
+      "moves": [
+        "session",
+        "people"
+      ],
+      "elements": [
+        {
+          "id": "pilot",
+          "he": "חבילות שנבנו ביד",
+          "en": "Packages built by hand",
+          "level": 2,
+          "fact": "3 of 5"
+        },
+        {
+          "id": "grades",
+          "he": "ציון לכל משפט",
+          "en": "A grade for every statement",
+          "level": 2
+        },
+        {
+          "id": "machine",
+          "he": "המכונה בונה חבילות לבד",
+          "en": "The machine builds packages alone",
+          "level": 1
+        },
+        {
+          "id": "dancer",
+          "he": "אישור של רקדן (ציון 4)",
+          "en": "Confirmed by a dancer (grade 4)",
+          "level": 0
+        },
+        {
+          "id": "learners",
+          "he": "לומדים אמיתיים (ציון 5)",
+          "en": "Real learners (grade 5)",
+          "level": 0
+        }
+      ],
+      "levels": {
+        "lowest": 0,
+        "highest": 2
+      }
     },
     {
       "id": "viral",
+      "family": "library",
+      "title": "Viral dance culture",
+      "he": "ויראל: אתגרים וטרנדים",
       "vision_ids": [
         "V08",
         "V09"
       ],
-      "title": "Viral dance culture",
-      "status": "Needs repair",
-      "text": "The collection exists; ranking periods and refresh reliability need repair before popularity can be trusted.",
-      "next": "Use the verified database schema to repair ranking windows, missing observations and refresh within current limits."
+      "status": "Standing still since 16 November",
+      "text": "The daily search has brought nothing new since 16 November; the reason has not been read. The website claims no popularity since 21 November. Ranking periods and refresh need repair before popularity can be trusted.",
+      "next": "Find out why the viral search brings nothing, and repair it.",
+      "moves": [
+        "machine",
+        "session"
+      ],
+      "elements": [
+        {
+          "id": "list",
+          "he": "אתגרים ברשימה",
+          "en": "Challenges listed",
+          "level": 2,
+          "fact": "154; nothing new since 16 November"
+        },
+        {
+          "id": "credit",
+          "he": "קרדיט ליוצרים והקשר",
+          "en": "Creator credit and context",
+          "level": 2
+        },
+        {
+          "id": "refresh",
+          "he": "רענון ודירוגים ישרים",
+          "en": "Refresh and honest rankings",
+          "level": 1
+        }
+      ],
+      "levels": {
+        "lowest": 1,
+        "highest": 2
+      }
+    },
+    {
+      "id": "music",
+      "family": "show",
+      "title": "Music: original, like a live show",
+      "he": "מוזיקה: מקורית, כמו הופעה חיה",
+      "vision_ids": [
+        "V14",
+        "V11"
+      ],
+      "status": "On paper: nothing can be heard",
+      "text": "The owner's pillar (1 December): original music played as by a live band that is seen, in dress, with people dancing around it, a street party; then a lesson in the music and the stories of its musicians. Today each dance has a text about its music by the writer. 581 recordings are named, none checked. No score, no sound.",
+      "next": "The first original piece that can be heard: bachata, every instrument on its own track, for the owner's ear.",
+      "moves": [
+        "session",
+        "machine",
+        "people"
+      ],
+      "elements": [
+        {
+          "id": "idiom",
+          "he": "הידע: מה כל כלי עושה, מבנה, טמפו",
+          "en": "The idiom: what each instrument does, form, tempo",
+          "level": 2,
+          "fact": "a text per dance; not data, not measured on sound"
+        },
+        {
+          "id": "canon",
+          "he": "המוזיקאים והשירים שחשובים",
+          "en": "The musicians and recordings that matter",
+          "level": 1,
+          "fact": "581 named, none checked"
+        },
+        {
+          "id": "legends",
+          "he": "האגדות: האזנה דרך נגן רשמי",
+          "en": "The legends: heard through an official player",
+          "level": 1
+        },
+        {
+          "id": "band",
+          "he": "ההרכב: מי מנגן במה",
+          "en": "The band: who plays what",
+          "level": 1
+        },
+        {
+          "id": "score",
+          "he": "הפרטיטורה שלנו: מוזיקה מקורית כנתונים",
+          "en": "Our score: original music as data",
+          "level": 1
+        },
+        {
+          "id": "stems",
+          "he": "הסאונד: ערוץ נפרד לכל כלי",
+          "en": "The sound: a track of its own for every instrument",
+          "level": 1
+        },
+        {
+          "id": "show",
+          "he": "הלהקה על הבמה: נגנים נראים, בלבוש",
+          "en": "The band on stage: seen, in dress",
+          "level": 1
+        },
+        {
+          "id": "party",
+          "he": "מסיבת רחוב: רוקדים וקהל",
+          "en": "The street party: dancers and a crowd",
+          "level": 1
+        },
+        {
+          "id": "lesson",
+          "he": "שיעור מוזיקה וסיפורי המוזיקאים",
+          "en": "A lesson in the music and its musicians' stories",
+          "level": 1
+        },
+        {
+          "id": "ear",
+          "he": "האוזן: הבעלים, ואז מוזיקאי של המסורת",
+          "en": "The ear: the owner, then a musician of the tradition",
+          "level": 0
+        }
+      ],
+      "levels": {
+        "lowest": 0,
+        "highest": 2
+      }
+    },
+    {
+      "id": "world",
+      "family": "show",
+      "title": "The world of the dance",
+      "he": "העולם של הריקוד",
+      "vision_ids": [
+        "V12"
+      ],
+      "status": "A paragraph per dance; nothing as data",
+      "text": "Place, occasion, dress, the dance's own words, the sound of the place: the journey the owner described on 1 December. Today a paragraph of the writer's per dance.",
+      "next": "The world of the bachata package by hand, then a stage.",
+      "moves": [
+        "session",
+        "machine",
+        "people"
+      ],
+      "elements": [
+        {
+          "id": "place",
+          "he": "המקום והאירוע",
+          "en": "The place and the occasion",
+          "level": 2,
+          "fact": "a paragraph per dance"
+        },
+        {
+          "id": "dress",
+          "he": "הלבוש, בשמות המקוריים",
+          "en": "The dress, by its own names",
+          "level": 1
+        },
+        {
+          "id": "words",
+          "he": "המילים של הריקוד והגייה",
+          "en": "The dance's own words and how they are said",
+          "level": 1
+        },
+        {
+          "id": "ambience",
+          "he": "הצליל של המקום",
+          "en": "The sound of the place",
+          "level": 1
+        },
+        {
+          "id": "invitations",
+          "he": "ההצעות של BDF: רוצה לשמוע עוד?",
+          "en": "BDF's invitations: do you want to hear more?",
+          "level": 1
+        }
+      ],
+      "levels": {
+        "lowest": 1,
+        "highest": 2
+      }
+    },
+    {
+      "id": "spatial",
+      "family": "show",
+      "title": "The scene: BDF as a figure, the band, stages, VR and AR",
+      "he": "הסצנה: BDF כדמות, במה, VR ו‑AR",
+      "vision_ids": [
+        "V07"
+      ],
+      "status": "On paper",
+      "text": "A figure that moves and speaks, musicians and dancers around it, sets and dress that change with the dance, stages and large formations. Nothing of it exists. The free pipeline does not make it: it needs a tool, chosen with dated evidence.",
+      "next": "A dated check of what can make a live band scene today, free, in a browser or a headset.",
+      "moves": [
+        "tool",
+        "owner",
+        "money"
+      ],
+      "elements": [
+        {
+          "id": "figure",
+          "he": "BDF כדמות שזזה ומדברת",
+          "en": "BDF as a figure that moves and speaks",
+          "level": 1
+        },
+        {
+          "id": "band_dancers",
+          "he": "נגנים ורוקדים בסצנה",
+          "en": "Musicians and dancers in the scene",
+          "level": 1
+        },
+        {
+          "id": "sets",
+          "he": "תפאורה ולבוש שמתחלפים",
+          "en": "Sets and dress that change",
+          "level": 1
+        },
+        {
+          "id": "motion",
+          "he": "נתוני תנועה של הריקודים",
+          "en": "Motion data of the dances",
+          "level": 1
+        },
+        {
+          "id": "stages",
+          "he": "במות, קהל והרכבים גדולים",
+          "en": "Stages, an audience, large formations",
+          "level": 1
+        }
+      ],
+      "levels": {
+        "lowest": 1,
+        "highest": 1
+      }
+    },
+    {
+      "id": "media",
+      "family": "show",
+      "title": "Real pictures & films",
+      "he": "תמונות וסרטים אמיתיים",
+      "vision_ids": [
+        "V13"
+      ],
+      "status": "Grows every night",
+      "text": "A chosen film of the real dance, checked by eye; a picture under a recorded licence, looked at before it is kept; performances observed.",
+      "next": "A licensed picture for the dances that lack one.",
+      "moves": [
+        "machine"
+      ],
+      "elements": [
+        {
+          "id": "hero",
+          "he": "סרטון נבחר שנבדק",
+          "en": "A chosen film, checked",
+          "level": 3,
+          "fact": "900"
+        },
+        {
+          "id": "picture",
+          "he": "תמונה ברישיון",
+          "en": "A licensed picture",
+          "level": 3,
+          "fact": "524"
+        },
+        {
+          "id": "performances",
+          "he": "הופעות שנצפו",
+          "en": "Performances observed",
+          "level": 3,
+          "fact": "544"
+        },
+        {
+          "id": "tutorials",
+          "he": "ריקודים עם שיעור שנמצא",
+          "en": "Dances with a lesson found",
+          "level": 3,
+          "fact": "312"
+        }
+      ],
+      "levels": {
+        "lowest": 3,
+        "highest": 3
+      }
+    },
+    {
+      "id": "community",
+      "family": "together",
+      "title": "Shared dance & belonging: classes, friendships, human BDFs",
+      "he": "שיעורים וחברויות",
+      "vision_ids": [
+        "V06"
+      ],
+      "status": "On paper",
+      "text": "Finding partners, a shared class from different homes, continuing groups: specified in the vision, with consent, moderation and measured synchronisation. Nothing is built.",
+      "next": "Nothing until an agent and a scene exist.",
+      "moves": [
+        "tool",
+        "owner"
+      ],
+      "elements": [
+        {
+          "id": "partners",
+          "he": "למצוא שותפים לריקוד",
+          "en": "Finding people to dance with",
+          "level": 1
+        },
+        {
+          "id": "classes",
+          "he": "שיעור משותף, כל אחד מהבית",
+          "en": "A shared class, each from home",
+          "level": 1
+        },
+        {
+          "id": "groups",
+          "he": "קבוצות קבועות",
+          "en": "Continuing groups",
+          "level": 1
+        }
+      ],
+      "levels": {
+        "lowest": 1,
+        "highest": 1
+      }
     },
     {
       "id": "creation",
+      "family": "together",
+      "title": "Create, collaborate & share",
+      "he": "ליצור ולהפיץ",
       "vision_ids": [
         "V10",
         "V11"
       ],
-      "title": "Create, collaborate & share",
-      "status": "Planned",
-      "text": "Challenge practice, original dances, outfits, backgrounds, split screens and approved social exports are not implemented.",
-      "next": "Prepare reusable creative assets with credit and permission records."
+      "status": "On paper",
+      "text": "From practice to a film of one's own, with credits, permissions and exports: specified in the vision. Nothing is built.",
+      "next": "Nothing until an agent and a scene exist.",
+      "moves": [
+        "tool",
+        "owner"
+      ],
+      "elements": [
+        {
+          "id": "make",
+          "he": "מתרגול לסרטון משלך",
+          "en": "From practice to a film of one's own",
+          "level": 1
+        },
+        {
+          "id": "credits",
+          "he": "קרדיטים והרשאות",
+          "en": "Credits and permissions",
+          "level": 1
+        },
+        {
+          "id": "export",
+          "he": "ייצוא ושיתוף",
+          "en": "Export and sharing",
+          "level": 1
+        }
+      ],
+      "levels": {
+        "lowest": 1,
+        "highest": 1
+      }
     },
     {
-      "id": "music",
+      "id": "culture",
+      "family": "ground",
+      "title": "Culture, respect & rights",
+      "he": "כבוד וזכויות",
       "vision_ids": [
-        "V14"
+        "V12"
       ],
-      "title": "Credible, reusable music",
-      "status": "Briefs",
-      "text": "Musical references and briefs exist. Original tracks still need cultural review and documented reuse rights.",
-      "next": "Build tradition-specific musical tests and permissions before production."
-    },
-    {
-      "id": "spatial",
-      "vision_ids": [
-        "V07"
+      "status": "Holds run every night; no community has reviewed",
+      "text": "Sacred or restricted dances are never taught: story only. Every picture carries its licence. The rules for music are written; no track exists to apply them to. No community has reviewed a page.",
+      "next": "Read every 'restricted' reading with its quotation.",
+      "moves": [
+        "machine",
+        "people"
       ],
-      "title": "AR teachers & shared stages",
-      "status": "Future",
-      "text": "Glasses, nearby virtual dancers, stages and audiences are the destination; no validated experience is recorded.",
-      "next": "Evaluate spatial delivery after teaching and motion are reliable."
+      "elements": [
+        {
+          "id": "sacred",
+          "he": "ריקוד מקודש לא מלמדים",
+          "en": "A sacred dance is not taught",
+          "level": 3,
+          "fact": "86 held"
+        },
+        {
+          "id": "licences",
+          "he": "רישיון רשום לכל תמונה",
+          "en": "A recorded licence for every picture",
+          "level": 3
+        },
+        {
+          "id": "music_rights",
+          "he": "זכויות מוזיקה: הכללים",
+          "en": "Music rights: the rules",
+          "level": 1
+        },
+        {
+          "id": "community",
+          "he": "אישור של הקהילה",
+          "en": "Reviewed by the community",
+          "level": 0
+        }
+      ],
+      "levels": {
+        "lowest": 0,
+        "highest": 3
+      }
     },
     {
       "id": "economy",
+      "family": "ground",
+      "title": "The machine: alone, at no cost",
+      "he": "המכונה: לבד, בחינם",
       "vision_ids": [
-        "V15",
+        "V15"
+      ],
+      "status": "Runs alone, free",
+      "text": "The writing engine runs on Google's free tier; no billing is attached to it and paid model use is off. Other services stay inside their free allowances; their balances are not measured here.",
+      "next": "Watch the nightly run and the free limits.",
+      "moves": [
+        "machine"
+      ],
+      "elements": [
+        {
+          "id": "nightly",
+          "he": "רצה כל לילה לבד",
+          "en": "Runs every night alone",
+          "level": 3
+        },
+        {
+          "id": "free",
+          "he": "בחינם: בלי חיוב",
+          "en": "Free: no billing",
+          "level": 3
+        },
+        {
+          "id": "tests",
+          "he": "בדיקות לפני כל ריצה",
+          "en": "Tests before every run",
+          "level": 3,
+          "fact": "243"
+        }
+      ],
+      "levels": {
+        "lowest": 3,
+        "highest": 3
+      }
+    },
+    {
+      "id": "watch",
+      "family": "ground",
+      "title": "Monitoring & technology readiness",
+      "he": "מעקב ומוכנות לטכנולוגיה",
+      "vision_ids": [
         "V16"
       ],
-      "title": "Low costs & better technology",
-      "status": "Free tier only",
-      "text": "The writing engine runs on Google's free tier; no billing is attached to it and paid model use is off. Other services stay inside their free allowances; their balances are not measured here.",
-      "next": "Watch the daily run and the free limits. Use the Lovable credits that expire on 28 November on the prepared website batches."
+      "status": "Reports run; the technology watch is overdue",
+      "text": "A weekly e-mail and a watchdog run. The dated technology notes (video understanding, movement feedback and others) were written between 11 and 14 November; their recheck was due on 25 November and was not made. This board was rebuilt by hand on 1 December.",
+      "next": "Recheck the technology notes, and add the live scene and music making to them.",
+      "moves": [
+        "session",
+        "machine"
+      ],
+      "elements": [
+        {
+          "id": "weekly",
+          "he": "דוח שבועי במייל",
+          "en": "The weekly e-mail",
+          "level": 3
+        },
+        {
+          "id": "watchdog",
+          "he": "שומר שמתריע על כשל",
+          "en": "A watchdog for failed runs",
+          "level": 3
+        },
+        {
+          "id": "board",
+          "he": "הלוח: כל עמוד וכל אלמנט",
+          "en": "The board: every pillar and every element",
+          "level": 2,
+          "fact": "by hand, 1 December"
+        },
+        {
+          "id": "tech",
+          "he": "מעקב טכנולוגיה: מוכנים לפריצה",
+          "en": "The technology watch: ready for the breakthrough",
+          "level": 2,
+          "fact": "recheck overdue since 25 November"
+        }
+      ],
+      "levels": {
+        "lowest": 2,
+        "highest": 3
+      }
+    },
+    {
+      "id": "window",
+      "family": "ground",
+      "title": "The window: the website",
+      "he": "החלון: האתר",
+      "vision_ids": [
+        "V13"
+      ],
+      "status": "Live",
+      "text": "The website reads the library as the machine publishes it each night, and has a Hebrew machine room. It is a window, not the product. This board is not on it yet.",
+      "next": "Show this board in the machine room.",
+      "moves": [
+        "machine",
+        "session"
+      ],
+      "elements": [
+        {
+          "id": "site",
+          "he": "האתר חי וקורא את הספרייה",
+          "en": "The site is live and reads the library",
+          "level": 3
+        },
+        {
+          "id": "machine_room",
+          "he": "חדר המכונות בעברית",
+          "en": "The Hebrew machine room",
+          "level": 3
+        },
+        {
+          "id": "board_on_site",
+          "he": "הלוח הזה באתר",
+          "en": "This board on the site",
+          "level": 0
+        }
+      ],
+      "levels": {
+        "lowest": 0,
+        "highest": 3
+      }
     },
     {
       "id": "continuity",
+      "family": "ground",
+      "title": "One ledger & control",
+      "he": "ספר אחד ושליטה",
       "vision_ids": [
         "V17",
         "V18"
       ],
-      "title": "Continuity across platforms",
-      "status": "Recorded",
-      "text": "One short ledger (LEDGER.md) now leads every AI to the current state. The full vision and research records remain in GitHub.",
-      "next": "Keep this register and the platform ledger current after verified changes."
+      "status": "Current on 1 December",
+      "text": "One short ledger (LEDGER.md) leads every AI to the current state. This register stood still from 21 November to 1 December while the work went on; since 1 December every report to the owner opens with it.",
+      "next": "Review this register in every session; nothing is called done unless a level rose with evidence.",
+      "moves": [
+        "session"
+      ],
+      "elements": [
+        {
+          "id": "ledger",
+          "he": "ספר אחד",
+          "en": "One ledger",
+          "level": 2
+        },
+        {
+          "id": "register",
+          "he": "מרשם החזון",
+          "en": "The register of the vision",
+          "level": 2,
+          "fact": "stood still 21 November to 1 December"
+        },
+        {
+          "id": "rule",
+          "he": "הלוח פותח כל דיווח",
+          "en": "The board opens every report",
+          "level": 2,
+          "fact": "from 1 December"
+        }
+      ],
+      "levels": {
+        "lowest": 2,
+        "highest": 2
+      }
     }
   ],
   "platform_observation": {
