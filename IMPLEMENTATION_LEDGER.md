@@ -674,3 +674,17 @@ Pull request 47 was merged at 07:27 UTC through the owner's browser (23 files, 2
 
 **Not done.** Nothing can be heard yet. The night of 30 November (run 81) is still unread.
 
+
+
+## 2 December 2026 — "make my vision happen, fully": the first scene; a missed night started by hand; two directions recorded
+
+**Owner.** He did not understand the board of the day before and asked that his vision be made to happen, fully; and, three minutes later, that every important picture be kept in the hidden part with a tag of importance, shown or not, and that the machine look every day for what is missing and for what he does not know yet (`PRODUCT_VISION.md`, "Owner update — 2 December 2026").
+
+**The machine.** After two nights the library stood at 1,471 dances listed, 937 researched, 787 published, 70 active-ready (47 two days before), 103 one item short. But no crawl and no night had run on 1 December: GitHub started neither. Crawl 199 and atlas_daily 82 were started by hand at about 02:50 UTC on 2 December.
+
+**Built: the first scene** (`show/index.html`, 28 KB, no outside files; `LEDGER.md`, open item 22). Sound: Karplus-Strong strings for the two guitars and the bass, tuned by playback rate; sine drums with a noise slap for the bongó; filtered, ridged noise for the güira; a reverb and a compressor; a scheduler that looks 150 ms ahead; the same code renders offline for measurement. The piece: sixteen bars in A minor, two sections, an arpeggio for the requinto with a fill, the martillo for the bongó, the bass on 1, the "and" of 2, 3 and 4 as the research record describes it. The picture: SVG built from the same data; every figure moves from the notes it plays. BDF's feet follow the count of eight of statement B2 of the bachata package, with the tap on 4 and 8.
+
+**Checked in the owner's browser** (the page loaded from the branch into a frame): it draws; a real click starts the sound (the audio context runs, the steps advance at the tempo); in the fourth stage the requinto is silent, BDF's feet and body move with the count and the tap ring shows on 4. Measured on eight rendered bars: peak 0.75, the bass about twice the guitars after the levels were set (it had been five times), the güira audible. Nobody has heard it.
+
+**Recorded, not built:** the pictures of the hidden part (open item 23), the daily search for what is missing (24), the watchdog that starts a missing night (25). The register counts the scene: ten elements moved from paper to a sketch by hand.
+
