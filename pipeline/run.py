@@ -29,7 +29,7 @@ def _env_int(k, d):
     except Exception:
         return d
 
-DAILY = ["bootstrap", "health", "audit", "discover", "research", "qc", "hero_qc", "build", "teaching", "pedagogy", "footage", "pictures", "music", "episodes", "translate", "activation", "readiness", "door", "sync", "report"]
+DAILY = ["bootstrap", "health", "audit", "discover", "research", "qc", "hero_qc", "build", "teaching", "pedagogy", "footage", "pictures", "music", "episodes", "translate", "activation", "readiness", "door", "near", "survival", "bundle", "sync", "report"]
 
 
 def stages_of(stage):
@@ -105,6 +105,12 @@ def main(argv=None):
                 from . import door; results[st] = door.run()
             elif st == "teaching":
                 from . import teaching; results[st] = teaching.run(budget=budget("TEACHING_BUDGET", _env_int("TEACHING_BUDGET", 8)) if daily else min(a.budget, 12), only=only)
+            elif st == "near":       # 2 December 2026: which dances stand near which, by rule, from the door's files; no model, no service
+                from . import near; results[st] = near.run()
+            elif st == "survival":   # how long each film, lesson, picture and recording has held; the clock starts the first night
+                from . import survival; results[st] = survival.run()
+            elif st == "bundle":     # the small file a mentor reads first, for every dance on the starting line
+                from . import bundle; results[st] = bundle.run()
             elif st == "sync":
                 from . import sync; results[st] = sync.run(only=only)
             elif st == "report":
