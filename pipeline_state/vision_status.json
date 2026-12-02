@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-01",
+  "reviewed_at": "2026-12-02",
   "review_due_days": 30,
   "evidence": "IMPLEMENTATION_LEDGER.md",
   "board": {
@@ -79,12 +79,12 @@
         "he": "כסף"
       }
     },
-    "counted_on": "2026-12-01",
+    "counted_on": "2026-12-02",
     "elements": 87,
     "by_level": {
       "0": 7,
-      "1": 36,
-      "2": 11,
+      "1": 26,
+      "2": 21,
       "3": 33,
       "4": 0,
       "5": 0
@@ -101,14 +101,26 @@
           "5": 0
         },
         "note": "first count: no element has been confirmed by a person who knows, and none has been used by a learner"
+      },
+      {
+        "date": "2026-12-02",
+        "by_level": {
+          "0": 7,
+          "1": 26,
+          "2": 21,
+          "3": 33,
+          "4": 0,
+          "5": 0
+        },
+        "note": "the first scene: ten elements of music, the scene and the world moved from paper to a sketch made by hand; nothing confirmed by a person yet"
       }
     ]
   },
   "owner_action": {
     "status": "resolved",
-    "verified_at": "2026-12-01",
+    "verified_at": "2026-12-02",
     "valid_days": 7,
-    "reason": "Nothing needs you now. When the first original piece of music exists, you will be asked to listen to it."
+    "reason": "Nothing needs you. A first scene exists for you to open and to listen to."
   },
   "areas": [
     {
@@ -414,21 +426,21 @@
           "he": "ריקודים ברשימה",
           "en": "Dances listed",
           "level": 3,
-          "fact": "1,451"
+          "fact": "1,471"
         },
         {
           "id": "researched",
           "he": "נחקרו, עם ציטוט שנבדק",
           "en": "Researched, with checked quotations",
           "level": 3,
-          "fact": "905"
+          "fact": "937"
         },
         {
           "id": "published",
           "he": "פרופיל מלא שפורסם",
           "en": "Full profiles published",
           "level": 3,
-          "fact": "757"
+          "fact": "787"
         },
         {
           "id": "queue",
@@ -463,21 +475,21 @@
           "he": "מוכנים להפעלה",
           "en": "Active-ready",
           "level": 3,
-          "fact": "47"
+          "fact": "70"
         },
         {
           "id": "one_short",
           "he": "חסר להם פריט אחד",
           "en": "One item short",
           "level": 3,
-          "fact": "81"
+          "fact": "103"
         },
         {
           "id": "lessons",
           "he": "שיעורים שנלמדו",
           "en": "Lessons studied",
           "level": 3,
-          "fact": "465"
+          "fact": "492"
         },
         {
           "id": "reviewed",
@@ -596,9 +608,9 @@
         "V14",
         "V11"
       ],
-      "status": "On paper: nothing can be heard",
-      "text": "The owner's pillar (1 December): original music played as by a live band that is seen, in dress, with people dancing around it, a street party; then a lesson in the music and the stories of its musicians. Today each dance has a text about its music by the writer. 581 recordings are named, none checked. No score, no sound.",
-      "next": "The first original piece that can be heard: bachata, every instrument on its own track, for the owner's ear.",
+      "status": "A first scene can be heard: one dance, a sketch",
+      "text": "The owner's pillar (1 December): original music played as by a live band that is seen, in dress, with people dancing around it, a street party; then a lesson in the music. Since 2 December one scene exists (show/index.html): an original bachata piece made in the browser, every instrument on its own channel, five musicians who move with their notes. It is a sketch with synthetic sound; no person has judged it. 581 recordings named in the library are still unchecked.",
+      "next": "The owner listens. Then the scene's sheet becomes data that the machine writes for every dance.",
       "moves": [
         "session",
         "machine",
@@ -629,37 +641,43 @@
           "id": "band",
           "he": "ההרכב: מי מנגן במה",
           "en": "The band: who plays what",
-          "level": 1
+          "level": 2,
+          "fact": "the bachata band from the research record"
         },
         {
           "id": "score",
           "he": "הפרטיטורה שלנו: מוזיקה מקורית כנתונים",
           "en": "Our score: original music as data",
-          "level": 1
+          "level": 2,
+          "fact": "one original piece, by hand, as data in the scene page"
         },
         {
           "id": "stems",
           "he": "הסאונד: ערוץ נפרד לכל כלי",
           "en": "The sound: a track of its own for every instrument",
-          "level": 1
+          "level": 2,
+          "fact": "made in the browser, every instrument on its own channel; a first sketch, synthetic"
         },
         {
           "id": "show",
           "he": "הלהקה על הבמה: נגנים נראים, בלבוש",
           "en": "The band on stage: seen, in dress",
-          "level": 1
+          "level": 2,
+          "fact": "five musicians drawn and moving with their own notes; a sketch"
         },
         {
           "id": "party",
           "he": "מסיבת רחוב: רוקדים וקהל",
           "en": "The street party: dancers and a crowd",
-          "level": 1
+          "level": 2,
+          "fact": "two couples and a street at dusk; a sketch"
         },
         {
           "id": "lesson",
           "he": "שיעור מוזיקה וסיפורי המוזיקאים",
           "en": "A lesson in the music and its musicians' stories",
-          "level": 1
+          "level": 2,
+          "fact": "each player can be heard alone, with a line about the instrument"
         },
         {
           "id": "ear",
@@ -707,7 +725,8 @@
           "id": "words",
           "he": "המילים של הריקוד והגייה",
           "en": "The dance's own words and how they are said",
-          "level": 1
+          "level": 2,
+          "fact": "three Spanish words, by hand"
         },
         {
           "id": "ambience",
@@ -719,7 +738,8 @@
           "id": "invitations",
           "he": "ההצעות של BDF: רוצה לשמוע עוד?",
           "en": "BDF's invitations: do you want to hear more?",
-          "level": 1
+          "level": 2,
+          "fact": "four questions a learner can put to BDF in the first scene"
         }
       ],
       "levels": {
@@ -735,9 +755,9 @@
       "vision_ids": [
         "V07"
       ],
-      "status": "On paper",
-      "text": "A figure that moves and speaks, musicians and dancers around it, sets and dress that change with the dance, stages and large formations. Nothing of it exists. The free pipeline does not make it: it needs a tool, chosen with dated evidence.",
-      "next": "A dated check of what can make a live band scene today, free, in a browser or a headset.",
+      "status": "A first drawn scene in a browser; no headset, no agent",
+      "text": "Since 2 December one scene exists as a web page (show/index.html): a street at dusk, a band, two couples and BDF as a drawn figure that teaches the side basic by count. BDF there follows a script; it does not hear, see or converse. Sets and dress that change, motion data, stages and a headset are on paper.",
+      "next": "Make the scene read a sheet per dance, so that the machine can give every ready dance its own place, band and lesson.",
       "moves": [
         "tool",
         "owner",
@@ -748,13 +768,15 @@
           "id": "figure",
           "he": "BDF כדמות שזזה ומדברת",
           "en": "BDF as a figure that moves and speaks",
-          "level": 1
+          "level": 2,
+          "fact": "a drawn figure that steps the basic in time; it does not hear or see"
         },
         {
           "id": "band_dancers",
           "he": "נגנים ורוקדים בסצנה",
           "en": "Musicians and dancers in the scene",
-          "level": 1
+          "level": 2,
+          "fact": "drawn, in the first scene"
         },
         {
           "id": "sets",
@@ -777,7 +799,7 @@
       ],
       "levels": {
         "lowest": 1,
-        "highest": 1
+        "highest": 2
       }
     },
     {
