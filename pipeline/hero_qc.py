@@ -146,6 +146,19 @@ def check_video(vid, dance, meta, llm, use_vision=True):
         verdict = "pass"
     return {"verdict": verdict, "hard_fail": hard_fail, "soft_fail": soft_fail, "checks": checks, "vision": vision, "meta": {k: m[k] for k in ("title", "channel", "duration", "hd", "views", "likes")}}
 
+def requeue_gone(hq, heroes, films):
+    """A hero the video service no longer knows goes to the front of the queue (2 December 2026). `films.py` asks about
+    every film within three weeks; before it, a hero that was taken down stayed on its page until its turn came, up to
+    120 days. One look is enough: a check made after the day the film was found gone is not undone. Returns how many."""
+    n = 0
+    for s, e in hq.items():
+        f = films.get((heroes.get(s) or {}).get("hero_video_youtube_id") or "") or {}
+        if f.get("there") is False and e.get("checked_at") and e["checked_at"][:10] <= str(f.get("gone_since") or ""):
+            e["checked_at"] = ""
+            n += 1
+    return n
+
+
 def run(budget=80, recheck_days=120, use_vision=True, only=None):
     rep = Report("hero_qc")
     llm = LLM()
@@ -170,6 +183,7 @@ def run(budget=80, recheck_days=120, use_vision=True, only=None):
         if e.get("checked_at") and e.get("hero") and now_hero and now_hero != e.get("hero"):
             e["checked_at"] = ""
             rep.inc("new_video_requeued")
+    rep.inc("gone_film_requeued", requeue_gone(hq, heroes, (load_state("films.json", {}) or {}).get("films") or {}))
     dances = {d.get("slug"): dict(d) for d in (jload("dance_list.json", []) or [])}
     from .catalog import load_app_catalog
     for d in load_app_catalog():

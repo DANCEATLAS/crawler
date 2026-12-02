@@ -137,11 +137,12 @@ class Films(unittest.TestCase):
         self.assertEqual(films.chapters("Songs:\n3:41 La Bachata\n2:58 Propuesta Indecente\n", 600), [])        # lengths of songs, not rising: not chapters
         self.assertEqual(films.chapters("See 2:30 for the turn.\nOnly one: 0:10 here", 300), [])
         self.assertEqual(films.chapters("0:00 Intro\n9:00 Late", 300), [])                                       # a chapter after the film's end
+        self.assertEqual([films.kind_of(t) for t in ("Cross Body Lead with Turn Steps", "Demo with music", "Practice with music", "First 16 Counts", "Jazz Walks")], ["other", "demo", "practice", "count", "other"])
 
     def test_comments_become_counts_and_moments_and_nothing_else(self):
-        got = films.counted(["I can't get the turn at 2:10, too fast", "Finally it clicked at 2:12!", "2:11 helped me so much", "nice video", "you work hardly at all 9:59"], 300)
-        self.assertEqual(got, {"comments": 5, "stuck": 1, "clicked": 2, "words": {"can t": 1, "clicked": 1, "finally": 1, "helped me": 1, "too fast": 1},
-                               "moments": [{"s": 130, "n": 3, "stuck": 1, "clicked": 2}]})
+        got = films.counted(["I can't get the turn at 2:10, too fast", "Finally it clicked at 2:12!", "2:11 helped me so much", "nice video", "I can't wait to try this, you work hard! 9:59"], 300)
+        self.assertEqual(got, {"comments": 5, "stuck": 1, "clicked": 2, "words": {"can t get the": 1, "helped me": 1, "i can t get": 1, "it clicked": 1, "too fast": 1},
+                               "moments": [{"s": 130, "n": 3, "stuck": 1, "clicked": 2}]})          # "can't wait" and "work hard" are praise, not a learner who is stuck
 
     def test_a_film_that_is_gone_is_marked_with_the_day_and_nothing_is_asked_twice_within_three_weeks(self):
         asked = []
@@ -158,7 +159,7 @@ class Films(unittest.TestCase):
         store, rep = {"left-the-door": {"read_on": "2026-11-30", "there": True}}, Rep()
         films.check(store, ids, ask, "2026-12-02", rep)
         self.assertEqual(asked, [("videos", "les-1,hero-gone,les-closed"), ("commentThreads", "les-1"), ("commentThreads", "les-closed")])       # a ready dance's films first
-        self.assertEqual(store["hero-gone"], {"read_on": "2026-12-02", "there": False, "gone_since": "2026-12-02"})
+        self.assertEqual(store["hero-gone"], {"read_on": "2026-12-02", "rules": films.RULES, "there": False, "gone_since": "2026-12-02"})
         self.assertEqual((store["les-1"]["published"], store["les-1"]["seconds"], store["les-1"]["embeddable"], len(store["les-1"]["chapters"])), ("2019-05-02", 300, True, 4))
         self.assertEqual((store["les-1"]["comments"], store["les-1"]["clicked"], store["les-1"]["moments"]), (2, 2, [{"s": 45, "n": 2, "stuck": 0, "clicked": 2}]))
         self.assertEqual(store["les-closed"]["comments"], "closed")
@@ -170,6 +171,17 @@ class Films(unittest.TestCase):
         films.check(store, ids, ask, "2026-12-23", Rep())
         self.assertEqual(len(asked), 6)
         self.assertEqual(store["hero-gone"]["gone_since"], "2026-12-02")
+        store["les-1"]["rules"] = store["les-1"]["comments_rules"] = films.RULES - 1                              # read under older words: read again
+        films.check(store, ids, ask, "2026-12-24", Rep())
+        self.assertEqual(asked[6:], [("videos", "les-1"), ("commentThreads", "les-1")])
+
+    def test_a_hero_that_is_gone_goes_to_the_front_of_the_hero_check_once(self):
+        from . import hero_qc
+        hq = {"gone": {"checked_at": "2026-11-20T10:00:00Z"}, "looked-since": {"checked_at": "2026-12-03T10:00:00Z"}, "fine": {"checked_at": "2026-11-20T10:00:00Z"}}
+        heroes = {s: {"hero_video_youtube_id": "v-" + s} for s in hq}
+        gone = {"there": False, "gone_since": "2026-12-02"}
+        self.assertEqual(hero_qc.requeue_gone(hq, heroes, {"v-gone": gone, "v-looked-since": gone, "v-fine": {"there": True}}), 1)
+        self.assertEqual([hq[s]["checked_at"][:10] for s in ("gone", "looked-since", "fine")], ["", "2026-12-03", "2026-11-20"])
 
     def test_when_the_days_units_are_used_up_nothing_is_marked(self):
         def ask(path, params):
@@ -183,7 +195,9 @@ class Films(unittest.TestCase):
 
 
 class Bundle(unittest.TestCase):
-    FILMS = {"les-1": {"there": True, "published": "2019-05-02", "seconds": 300, "chapters": [{"s": 39, "e": 130, "kind": "basic", "title": "Basic step"}], "comments": 40, "stuck": 3, "clicked": 9,
+    FILMS = {"les-1": {"there": True, "published": "2019-05-02", "seconds": 300, "comments": 40, "stuck": 3, "clicked": 9,
+                       "chapters": [{"s": 0, "e": 39, "kind": "intro", "title": "Intro"}, {"s": 39, "e": 130, "kind": "basic", "title": "Basic step"}, {"s": 130, "e": 200, "kind": "other", "title": "Right turn"},
+                                    {"s": 200, "e": 300, "kind": "other", "title": "Hammerlock"}],
                        "moments": [{"s": 130, "n": 3, "stuck": 1, "clicked": 2}, {"s": 20, "n": 1, "stuck": 0, "clicked": 0}]}, "hero-bachata": {"there": True, "published": "2015-01-09", "seconds": 200}}
     STUDIES = {"les-1": {"common_mistakes": ["Stepping on four"], "cues": ["Tap, do not step"], "metaphors": [], "safety": None}}
 
@@ -199,6 +213,9 @@ class Bundle(unittest.TestCase):
         self.assertEqual([(m["what"], m["start"], m["end"], m.get("part_ends"), m["from"]) for m in x["show"]],
                          [("demo", 11, 51, 95, "the lesson study"), ("basic", 39, 79, 130, "the teacher's chapters"), ("breakdown", 95, 110, None, "the lesson study"),
                           ("mistakes", 110, 150, None, "the lesson study"), ("learners_point_here", 130, 170, None, "comments, counted")])
+        self.assertEqual(x["lesson_map"], {"youtube_id": "les-1", "from": "the teacher's chapters", "parts": [{"start": 39, "end": 130, "title": "Basic step"}, {"start": 130, "end": 200, "title": "Right turn"},
+                                                                                                      {"start": 200, "end": 300, "title": "Hammerlock"}]})
+        self.assertNotIn("lesson_map", b["merengue"])
         self.assertEqual(x["core"]["counted_steps_from_lessons"], [{"name": "Side basic", "counts": "1-2-3-tap", "from_lesson": "les-1"}])
         self.assertEqual((x["teach"]["what_goes_wrong"], x["teach"]["what_teachers_say"], x["teach"]["care"]), (["Stepping on four"], ["Tap, do not step"], []))
         self.assertEqual(x["watch"]["lessons"], [{"youtube_id": "les-1", "title": "Bachata for beginners", "level": "beginner", "published": "2019-05-02", "minutes": 5, "hinders": "No spoken count.",
