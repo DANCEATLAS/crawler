@@ -1,24 +1,5 @@
 [
  {
-  "stage": "discover",
-  "started": "2026-11-04T17:20:59Z",
-  "finished": "2026-11-04T17:22:03Z",
-  "counters": {
-   "harvested": 3681,
-   "dup_qid": 112,
-   "already_known": 949,
-   "dup_name": 112,
-   "deferred": 1490,
-   "not_dance_like": 10,
-   "queued_new": 40
-  },
-  "notes": [
-   "candidate queue: 189 queued, 402 tracked"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "research",
   "started": "2026-11-04T17:22:03Z",
   "finished": "2026-11-04T18:35:12Z",
@@ -7657,6 +7638,30 @@
    "review_items": 624
   },
   "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "music",
+  "started": "2026-12-02T05:16:11Z",
+  "finished": "2026-12-02T05:46:14Z",
+  "counters": {
+   "dances_that_name_recordings": 378,
+   "recordings_named": 662,
+   "asked": 466,
+   "not_found": 132,
+   "found": 197,
+   "performer_only": 137,
+   "catalogue_did_not_answer": 1,
+   "waiting_for_another_night": 195,
+   "requests": 900,
+   "found_so_far": 197,
+   "dances_with_a_recording_to_hear_so_far": 126,
+   "withheld_dances_not_offered": 5
+  },
+  "notes": [
+   "The catalogue did not answer for a recording of bankhead-bounce (HTTP 503 https://musicbrainz.org/ws/2/recording :: {\"error\": \"The MusicBrainz web server is currently busy. Please try a). Nothing was marked; it is asked again another night."
+  ],
   "errors": [],
   "version": "v3.3"
  }
