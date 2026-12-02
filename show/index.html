@@ -41,7 +41,7 @@ button{font:inherit}
 <body>
 <div class="wrap">
  <div class="trip"><b>המסע</b><span class="chip here">הרפובליקה הדומיניקנית · בצ'אטה</span><button class="chip soon">קלמטיאנוס</button><button class="chip soon">לוקינג</button><button class="chip soon">גלופ</button></div>
- <svg id="scene" viewBox="0 0 1200 700" role="img" aria-label="רחוב בשעת שקיעה: להקה מנגנת על מרפסת, זוגות רוקדים, ו‑BDF מלמד את הצעד"></svg>
+ <svg id="scene" viewBox="0 0 1200 740" role="img" aria-label="רחוב בשעת שקיעה: להקה מנגנת על מרפסת, זוגות רוקדים, ו‑BDF מלמד את הצעד"></svg>
  <div class="bubble"><span class="who">BDF</span><span id="say"></span></div>
  <div class="counts" id="counts"></div>
  <div class="row"><button id="play" aria-label="נגן">▶</button><div id="stages" class="row" style="margin:0;flex:1"></div></div>
@@ -60,7 +60,7 @@ const SONG=['Am','Dm','E7','Am','Am','Dm','E7','E7','F','G','Am','Am','F','G','E
 const REQ_A='LHMHTHMHLHMHTHMH', REQ_B='T.HT.HMHT.HT.MHT', FILL=[76,74,72,71];
 const BAND=[['requinto','רקינטו'],['segunda','סגונדה'],['bass','בס'],['bongo','בונגו'],['guira','גווירה']];
 const WHO=['guira','bongo','bass','segunda','requinto',null];
-const MIX={requinto:[.40,.28,.26,220,0],segunda:[.26,-.3,.16,140,4500],bass:[.85,0,.02,0,520],bongo:[.5,-.12,.12,0,0],guira:[.2,.2,.08,0,0],tick:[.3,0,0,0,0]};
+const MIX={requinto:[.55,.28,.26,220,0],segunda:[.34,-.3,.16,140,4500],bass:[.46,0,.02,0,520],bongo:[.62,-.12,.12,0,0],guira:[.5,.2,.08,0,0],tick:[.3,0,0,0,0]};
 const INFO={guira:'זו הגווירה: גליל מתכת שמגרדים. היא שומרת על הזמן.',bongo:'זה הבונגו: שני תופים קטנים. תקשיב לתוף הנמוך ב‑4.',bass:'זה הבס. הוא נותן את הדופק שהרגליים הולכות עליו.',segunda:'זו הסגונדה: גיטרת הליווי.',requinto:'זה הרקינטו: הגיטרה המובילה, זו ששרה.'};
 const STAGES=[
  {id:'listen',he:'1 · מקשיבים',bpm:108,text:'רק להקשיב. אל תזוז עדיין. תרגיש את הדופק של הלהקה.'},
@@ -146,12 +146,12 @@ function buildScene(){
   bongo:{skin:sk[3],shirt:'#f2cc8f',pants:'#3d405b',hair:'#1b1410',hat:'#f4f1de',extra:'<rect x="-17" y="18" width="15" height="17" rx="3" fill="#b5651d"/><ellipse cx="-9.5" cy="18" rx="7.5" ry="3" fill="#f3e2c4"/><rect x="1" y="16" width="18" height="19" rx="3" fill="#a0522d"/><ellipse cx="10" cy="16" rx="9" ry="3.5" fill="#f3e2c4"/><circle class="hl" cx="-9.5" cy="2" r="4.6" fill="'+sk[3]+'"/><circle class="hr" cx="10" cy="0" r="4.6" fill="'+sk[3]+'"/>'},
   guira:{skin:sk[4],shirt:'#ef476f',pants:'#2b2d42',hair:'#1b1410',extra:'<rect x="-25" y="-14" width="10" height="36" rx="5" fill="#cfd3da"/>'+[-8,-2,4,10,16].map(y=>'<rect x="-25" y="'+y+'" width="10" height="1.5" fill="#8d93a1"/>').join('')+'<g class="hand"><rect x="-14" y="2" width="15" height="2.5" rx="1" fill="#9aa1ad"/><circle cx="4" cy="3" r="4.8" fill="'+sk[4]+'"/></g>'}};
  const band=BAND.map(([id,he],i)=>'<g class="mus" id="m-'+id+'" role="button" tabindex="0" aria-label="'+he+'" transform="translate('+(404+i*98)+',318)">'+person(mus[id])+'<rect class="tag" x="-36" y="70" width="72" height="24" rx="12"/><text x="0" y="87" text-anchor="middle">'+he+'</text></g>').join('');
- const couple=(id,x,a,b)=>'<g id="'+id+'" transform="translate('+x+',512)"><g transform="translate(-24,0) scale(1.3)">'+person(a)+'</g><g transform="translate(24,0) scale(1.3)">'+person(b)+'</g></g>';
+ const couple=(id,x,a,b)=>'<g id="'+id+'" transform="translate('+x+',530)"><g transform="translate(-24,0) scale(1.3)">'+person(a)+'</g><g transform="translate(24,0) scale(1.3)">'+person(b)+'</g></g>';
  return '<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#241b4b"/><stop offset=".55" stop-color="#b8456b"/><stop offset="1" stop-color="#f6a65c"/></linearGradient></defs>'
  +'<rect width="1200" height="400" fill="url(#sky)"/><circle cx="930" cy="330" r="62" fill="#ffd27a" opacity=".9"/><path d="M0,330 Q200,250 420,320 T820,300 T1200,330 V400 H0Z" fill="#2a2046"/>'
  +house(70,250,'#2bb3a6','#f2c14e',false)+house(350,500,'#ef7d6b','#2b2d42',true)+house(880,250,'#f4d35e','#2bb3a6',false)
  +palm(34,1)+palm(1168,-1)
- +'<rect y="386" width="1200" height="314" fill="#33263e"/><ellipse cx="600" cy="610" rx="520" ry="80" fill="#3f2f4b"/><rect x="340" y="380" width="520" height="16" rx="4" fill="#5a3d2e"/>'
+ +'<rect y="386" width="1200" height="354" fill="#33263e"/><ellipse cx="600" cy="640" rx="520" ry="84" fill="#3f2f4b"/><rect x="340" y="380" width="520" height="16" rx="4" fill="#5a3d2e"/>'
  +'<path d="M40,120 Q600,190 1160,120" stroke="#1c1630" stroke-width="2" fill="none"/>'+bulbs+band
  +couple('c1',190,{skin:sk[1],shirt:'#8ecae6',pants:'#22223b',hair:'#1b1410'},{skin:sk[3],shirt:'#ffd166',pants:sk[3],hair:'#3a2012',dress:true})
  +couple('c2',1010,{skin:sk[4],shirt:'#ef476f',pants:sk[4],hair:'#1b1410',dress:true},{skin:sk[0],shirt:'#f4f1de',pants:'#3d405b',hair:'#1b1410',hat:'#e9d8a6'})
@@ -193,15 +193,15 @@ function draw(now){
  const moving=S.playing&&!!st.dance;let c=0;
  if(moving){const f=Math.min(1,Math.max(0,(now-V.lastT)/V.sd));c=((V.lastStep+f)/4)%8;}
  const k=Math.floor(c)+1,nx=k===8?1:k+1,fr=c-Math.floor(c),e=fr<.5?0:ease((fr-.5)/.5),a=moving?k:0,b=moving?nx:0;
- const sl=lerp(SL[a],SL[b],e),sr=lerp(SR[a],SR[b],e),U=44,X0=600,yF=664,arc=Math.sin(Math.PI*e)*10;
+ const sl=lerp(SL[a],SL[b],e),sr=lerp(SR[a],SR[b],e),U=44,X0=600,yF=702,arc=Math.sin(Math.PI*e)*10;
  const tapL=moving&&e===0&&a===8,tapR=moving&&e===0&&a===4;
- const xL=X0-24-U*sl,xR=X0+24-U*sr,yL=yF-(SL[a]!==SL[b]?arc:0)-(tapL?7:0),yR=yF-(SR[a]!==SR[b]?arc:0)-(tapR?7:0),xB=(xL+xR)/2,hip=562-3*V.beat;
+ const xL=X0-24-U*sl,xR=X0+24-U*sr,yL=yF-(SL[a]!==SL[b]?arc:0)-(tapL?7:0),yR=yF-(SR[a]!==SR[b]?arc:0)-(tapR?7:0),xB=(xL+xR)/2,hip=600-3*V.beat;
  M.fL.setAttribute('cx',xL.toFixed(1));M.fL.setAttribute('cy',yL.toFixed(1));M.fR.setAttribute('cx',xR.toFixed(1));M.fR.setAttribute('cy',yR.toFixed(1));
  M.lL.setAttribute('x1',(xB-13).toFixed(1));M.lL.setAttribute('y1',hip);M.lL.setAttribute('x2',xL.toFixed(1));M.lL.setAttribute('y2',(yL-8).toFixed(1));
  M.lR.setAttribute('x1',(xB+13).toFixed(1));M.lR.setAttribute('y1',hip);M.lR.setAttribute('x2',xR.toFixed(1));M.lR.setAttribute('y2',(yR-8).toFixed(1));
  M.body.setAttribute('transform','translate('+xB.toFixed(1)+','+hip.toFixed(1)+') rotate('+(tapR?-3:tapL?3:0)+')');
  M.ring.setAttribute('opacity',tapL||tapR?1:0);if(tapL||tapR){M.ring.setAttribute('cx',(tapL?xL:xR).toFixed(1));M.ring.setAttribute('cy',yF);}
- const dx=-22*(sl+sr)/2,dy=-3*V.beat;M.c1.setAttribute('transform','translate('+(190+dx).toFixed(1)+','+(512+dy).toFixed(1)+')');M.c2.setAttribute('transform','translate('+(1010+dx).toFixed(1)+','+(512+dy).toFixed(1)+')');}
+ const dx=-22*(sl+sr)/2,dy=-3*V.beat;M.c1.setAttribute('transform','translate('+(190+dx).toFixed(1)+','+(530+dy).toFixed(1)+')');M.c2.setAttribute('transform','translate('+(1010+dx).toFixed(1)+','+(530+dy).toFixed(1)+')');}
 function frame(){requestAnimationFrame(frame);let now=0;if(G&&S.playing){now=G.ac.currentTime;while(Q.length&&Q[0].t<=now)handle(Q.shift());}draw(now);}
 function setStage(i){S.stage=i;S.solo=null;S.who=-1;S.bpm=STAGES[i].bpm;$$('.stage').forEach((b,j)=>b.classList.toggle('on',j===i));$$('.tempo').forEach(b=>b.classList.toggle('on',+b.dataset.bpm===S.bpm));if(!STAGES[i].count)showCount(0);mixNow();say(STAGES[i].text);}
 
