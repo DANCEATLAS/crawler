@@ -61,6 +61,17 @@ def moments(lessons, films):
     return out
 
 
+def lesson_map(lessons, films):
+    """The first lesson whose teacher marked three parts or more: its own table of contents, each part with its seconds.
+    Most parts carry the name of a step, and that is what a mentor looks for."""
+    for l in lessons:
+        f = films.get(l["youtube_id"]) or {}
+        parts = [c for c in (f.get("chapters") or []) if c.get("kind") not in ("intro", "outro")]
+        if f.get("there") is not False and len(parts) >= 3:
+            return {"youtube_id": l["youtube_id"], "parts": [{"start": c["s"], "end": c["e"], "title": c["title"]} for c in parts[:12]], "from": "the teacher's chapters"}
+    return None
+
+
 def _moment(what, film, start, ends, note, source):
     start, ends = int(start), max(int(start) + 5, int(ends))
     m = {"what": what, "youtube_id": film, "start": start, "end": min(ends, start + CLIP), "note": note, "from": source}
@@ -117,7 +128,7 @@ def make(doc, near=None, music=None, held=None, started=None, films=None, studie
                      "counted_steps_from_lessons": steps, "avoid": str(mv.get("what_to_avoid") or "")[:240]},
             "teach": {"what_goes_wrong": _few(lessons, studies, "common_mistakes", 4), "what_teachers_say": _few(lessons, studies, "cues", 4), "pictures_teachers_use": _few(lessons, studies, "metaphors", 3),
                       "care": _few(lessons, studies, "safety", 2), "from": "the lessons studied for this dance, as a machine read them"},
-            "show": moments(lessons, films),
+            "show": moments(lessons, films), **({"lesson_map": lesson_map(lessons, films)} if lesson_map(lessons, films) else {}),
             "watch": {k: v for k, v in (("film", hero), ("film_published", (films.get(hero) or {}).get("published")), ("lessons", watch)) if v is not None},
             "hear": hear,
             "next": {"entry": n.get("entry"), "near": [{"slug": r["slug"], "name": r["name"], "ready": bool(r.get("ready")), "why": r["why"][:3]} for r in (n.get("near") or [])[:5]]},
@@ -166,6 +177,7 @@ def run(root="."):
     rep.inc("with_three_ways_to_open", sum(1 for b in bundles.values() if len(b["open_with"]) >= 3))
     rep.inc("with_a_moment_to_show", sum(1 for b in bundles.values() if b["show"]))
     rep.inc("with_a_moment_from_the_teachers_chapters", sum(1 for b in bundles.values() if any(m["from"] == "the teacher's chapters" for m in b["show"])))
+    rep.inc("with_a_lesson_map", sum(1 for b in bundles.values() if b.get("lesson_map")))
     rep.inc("with_a_moment_learners_point_to", sum(1 for b in bundles.values() if any(m["what"] == "learners_point_here" for m in b["show"])))
     rep.inc("with_counted_steps", sum(1 for b in bundles.values() if b["core"]["counted_steps_from_lessons"] or b["core"]["basic_steps"]))
     rep.inc("with_what_goes_wrong", sum(1 for b in bundles.values() if b["teach"]["what_goes_wrong"]))
