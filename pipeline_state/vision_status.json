@@ -83,8 +83,8 @@
     "elements": 93,
     "by_level": {
       "0": 7,
-      "1": 24,
-      "2": 27,
+      "1": 23,
+      "2": 28,
       "3": 35,
       "4": 0,
       "5": 0
@@ -125,6 +125,18 @@
           "5": 0
         },
         "note": "evening: the music stage ran on the real catalogue (two elements made by the machine every night); six elements added for the tools built by rule that day: near, what is missing, survival, moments, what learners say, the bundle"
+      },
+      {
+        "date": "2026-12-02",
+        "by_level": {
+          "0": 7,
+          "1": 23,
+          "2": 28,
+          "3": 35,
+          "4": 0,
+          "5": 0
+        },
+        "note": "night: music rights rose to level 2 (free recordings are looked for every night; candidates until read)"
       }
     ]
   },
@@ -584,13 +596,15 @@
           "id": "machine",
           "he": "המכונה בונה חבילות לבד",
           "en": "The machine builds packages alone",
-          "level": 1
+          "level": 1,
+          "fact": "the main thing to build (owner, 2 December night): verification by cross-reference between sources that do not depend on each other; three dances done by hand"
         },
         {
           "id": "dancer",
           "he": "אישור של רקדן (ציון 4)",
           "en": "Confirmed by a dancer (grade 4)",
-          "level": 0
+          "level": 0,
+          "fact": "not sought (owner, 2 December night: no people; automation only)"
         },
         {
           "id": "learners",
@@ -1013,7 +1027,8 @@
           "id": "music_rights",
           "he": "זכויות מוזיקה: הכללים",
           "en": "Music rights: the rules",
-          "level": 1
+          "level": 2,
+          "fact": "three doors, each measured: a place to hear the real recording (152 dances); free recordings looked for every night from 2 December, candidates until read; our own practice music not now"
         },
         {
           "id": "community",

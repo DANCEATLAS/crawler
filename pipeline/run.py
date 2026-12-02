@@ -29,7 +29,7 @@ def _env_int(k, d):
     except Exception:
         return d
 
-DAILY = ["bootstrap", "health", "audit", "discover", "research", "qc", "hero_qc", "build", "teaching", "pedagogy", "footage", "pictures", "music", "episodes", "translate", "activation", "readiness", "door", "near", "survival", "films", "bundle", "sync", "report"]
+DAILY = ["bootstrap", "health", "audit", "discover", "research", "qc", "hero_qc", "build", "teaching", "pedagogy", "footage", "pictures", "music", "free_music", "episodes", "translate", "activation", "readiness", "door", "near", "survival", "films", "bundle", "sync", "report"]
 
 
 def stages_of(stage):
@@ -105,6 +105,8 @@ def main(argv=None):
                 from . import door; results[st] = door.run()
             elif st == "teaching":
                 from . import teaching; results[st] = teaching.run(budget=budget("TEACHING_BUDGET", _env_int("TEACHING_BUDGET", 8)) if daily else min(a.budget, 12), only=only)
+            elif st == "free_music": # 2 December 2026, night: recordings a mentor may play by itself (free licences on Wikimedia Commons), looked for every night; candidates until read
+                from . import free_music; results[st] = free_music.run(budget=_env_int("FREE_MUSIC_BUDGET", 40) if daily else _env_int("FREE_MUSIC_BACKLOG", 150))
             elif st == "near":       # 2 December 2026: which dances stand near which, by rule, from the door's files; no model, no service
                 from . import near; results[st] = near.run()
             elif st == "survival":   # how long each film, lesson, picture and recording has held; the clock starts the first night
