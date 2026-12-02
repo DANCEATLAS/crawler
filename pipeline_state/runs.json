@@ -1,18 +1,5 @@
 [
  {
-  "stage": "audit",
-  "started": "2026-11-06T16:50:05Z",
-  "finished": "2026-11-06T16:50:05Z",
-  "counters": {
-   "retired_or_merged_total": 110
-  },
-  "notes": [
-   "audit: 110 entries retired/merged of 1014; judged so far 929"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "discover",
   "started": "2026-11-06T16:50:05Z",
   "finished": "2026-11-06T16:51:02Z",
@@ -7765,6 +7752,25 @@
    "with_a_next_dance_that_is_ready": 76,
    "largest_bytes": 7786,
    "average_bytes": 5085
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "free_music",
+  "started": "2026-12-02T14:34:04Z",
+  "finished": "2026-12-02T14:35:32Z",
+  "counters": {
+   "asked": 150,
+   "with_a_candidate_tonight": 48,
+   "dances_that_may_be_taught": 592,
+   "asked_so_far": 150,
+   "waiting_for_another_night": 442,
+   "dances_with_a_candidate_so_far": 48,
+   "candidates_so_far": 169,
+   "candidates_read_so_far": 0,
+   "offered_to_learners": 0
   },
   "notes": [],
   "errors": [],
