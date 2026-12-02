@@ -1,0 +1,195 @@
+{
+ "contract": "da_bundle_v1",
+ "slug": "grand-pas",
+ "name": "Grand pas",
+ "state": "active_ready",
+ "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "is": {
+  "country": "France",
+  "region": "Europe",
+  "family": "classical-court",
+  "era": "19th century",
+  "tradition": "living"
+ },
+ "open_with": [
+  "A structured suite of classical ballet numbers designed to showcase technical mastery.",
+  "In 1881, Marius Petipa choreographed the Paquita Grand Pas Classique, a suite that remains a standard of technical exhibition, stripped of narrative to focus entirely on the dancer's physical prowess.",
+  "Explore the technical architecture of the Grand pas, the ultimate showcase of classical ballet virtuosity."
+ ],
+ "core": {
+  "basic_steps": [
+   "Entrée: A formal entrance sequence for the ensemble or soloists.",
+   "Grand Adage: A slow, sustained sequence of movements performed by the lead dancers.",
+   "Variations: Individual solo performances showcasing specific technical skills.",
+   "Coda: A final, high-energy concluding sequence."
+  ],
+  "rhythm": "Variable, dictated by the specific orchestral score.",
+  "meter": "not described in sources",
+  "tempo": "not described in sources",
+  "counted_steps_from_lessons": [
+   {
+    "name": "demi-plie",
+    "counts": "5-6-7-8",
+    "from_lesson": "XVJCB0wOZ1s"
+   },
+   {
+    "name": "pas de bourree",
+    "counts": "1-2-3",
+    "from_lesson": "XVJCB0wOZ1s"
+   },
+   {
+    "name": "releve",
+    "counts": "various",
+    "from_lesson": "XVJCB0wOZ1s"
+   }
+  ],
+  "avoid": "not described in sources"
+ },
+ "teach": {
+  "what_goes_wrong": [
+   "Going up and down instead of staying at the same level during transitions"
+  ],
+  "what_teachers_say": [
+   "demi-plie",
+   "pas de bourree",
+   "releve",
+   "fifth position"
+  ],
+  "pictures_teachers_use": [],
+  "care": [],
+  "from": "the lessons studied for this dance, as a machine read them"
+ },
+ "show": [
+  {
+   "what": "breakdown",
+   "youtube_id": "XVJCB0wOZ1s",
+   "start": 12,
+   "end": 52,
+   "note": "Step-by-step breakdown of posture, arms, and footwork",
+   "from": "the lesson study",
+   "part_ends": 313
+  },
+  {
+   "what": "practice",
+   "youtube_id": "XVJCB0wOZ1s",
+   "start": 313,
+   "end": 353,
+   "note": "With music",
+   "from": "the teacher's chapters",
+   "part_ends": 433
+  }
+ ],
+ "watch": {
+  "film": "dlS8dIrzgLc",
+  "film_published": "2021-10-17",
+  "lessons": [
+   {
+    "youtube_id": "XVJCB0wOZ1s",
+    "title": "Ballet Variation Tutorial | \"Grand Pas Classique\" Female Variation Beginners 2020",
+    "level": "beginner",
+    "published": "2020-11-06",
+    "minutes": 7,
+    "counting": "5-6-7-8",
+    "works": "Clear breakdown of counts and positions",
+    "hinders": "Rapid transition between complex combinations without pausing for student practice",
+    "learners": {
+     "comments_read": 10,
+     "say_they_are_stuck": 0,
+     "say_it_fell_into_place": 0
+    }
+   }
+  ]
+ },
+ "hear": [],
+ "next": {
+  "entry": {
+   "score": 50,
+   "because": [
+    "its profile says of its difficulty: advanced",
+    "a lesson was found",
+    "a lesson is made for beginners",
+    "its steps are on record with counts",
+    "its page holds everything on the starting line"
+   ],
+   "measure": "a first rule of thumb; not tested with learners"
+  },
+  "near": [
+   {
+    "slug": "pas-de-quatre",
+    "name": "pas de quatre",
+    "ready": false,
+    "why": [
+     "siblings: they grew from one root",
+     "same country",
+     "same family of dances"
+    ]
+   },
+   {
+    "slug": "classical-ballet",
+    "name": "Classical Ballet",
+    "ready": true,
+    "why": [
+     "Grand pas grew out of it",
+     "same region",
+     "same family of dances"
+    ]
+   },
+   {
+    "slug": "romantic-ballet",
+    "name": "Romantic ballet",
+    "ready": false,
+    "why": [
+     "same country",
+     "same family of dances",
+     "same meter"
+    ]
+   },
+   {
+    "slug": "pas-de-deux",
+    "name": "pas de deux",
+    "ready": false,
+    "why": [
+     "same region",
+     "same family of dances",
+     "shared instruments: orchestra"
+    ]
+   },
+   {
+    "slug": "ballet-de-cour",
+    "name": "Ballet de cour",
+    "ready": false,
+    "why": [
+     "same country",
+     "same family of dances",
+     "same meter"
+    ]
+   }
+  ]
+ },
+ "care": {
+  "taught": true,
+  "where_it_belongs": "The Grand pas serves as a 'pièce de résistance' in a full-length ballet, intended to showcase the technical prowess of the performers. It is often performed independently of the full ballet.",
+  "seated_version": "Seated port de bras exercises focusing on grace and arm lines."
+ },
+ "held": {
+  "film": {
+   "held": 2,
+   "oldest_since": "2026-12-02"
+  },
+  "lesson": {
+   "held": 1,
+   "oldest_since": "2026-12-02"
+  },
+  "picture": {
+   "held": 3,
+   "oldest_since": "2026-12-02"
+  },
+  "recording": {
+   "held": 0,
+   "oldest_since": null
+  },
+  "clock_started": "2026-12-02"
+ },
+ "more": "d/grand-pas.json",
+ "updated": "2026-12-02"
+}

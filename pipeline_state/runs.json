@@ -1,81 +1,5 @@
 [
  {
-  "stage": "pedagogy",
-  "started": "2026-11-05T19:21:50Z",
-  "finished": "2026-11-05T19:33:29Z",
-  "counters": {
-   "video_ok": 5,
-   "video_failed": 1,
-   "llm_calls": 17,
-   "llm_failures": 12,
-   "llm_requests": 6,
-   "llm_unanswered": 1
-  },
-  "notes": [
-   "lessons to study: 6 (budget 6)",
-   "playbook: 18 lessons across 11 dances"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "episodes",
-  "started": "2026-11-05T19:33:29Z",
-  "finished": "2026-11-05T19:35:32Z",
-  "counters": {
-   "built": 28,
-   "polished": 4,
-   "status_draft": 118,
-   "unchanged": 123,
-   "status_withheld-chapters": 33,
-   "llm_calls": 13,
-   "llm_failures": 9,
-   "llm_requests": 4,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "episode packs: 151 (0 complete, 16 polished); gaps for 151 packs"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "translate",
-  "started": "2026-11-05T19:35:32Z",
-  "finished": "2026-11-05T19:37:06Z",
-  "counters": {
-   "translated": 6,
-   "scenes_translated": 194,
-   "scenes_master_kept": 28,
-   "llm_calls": 11,
-   "llm_failures": 5,
-   "llm_requests": 6,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "languages: es,fr,de,pt,it,ja,zh,ko,ar,hi,ru,id · translations to make: 6 (budget 6)",
-   "translations on file for the current masters: 18 across 12 languages"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "sync",
-  "started": "2026-11-05T19:37:06Z",
-  "finished": "2026-11-05T19:37:51Z",
-  "counters": {
-   "inserted_publish": 26,
-   "inserted_review": 4,
-   "skipped_reject_new": 7
-  },
-  "notes": [
-   "dances columns known: 32; pipeline columns present: []",
-   "sync targets: 37"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "report",
   "started": "2026-11-05T19:37:51Z",
   "finished": "2026-11-05T19:37:53Z",
@@ -7720,6 +7644,102 @@
   "finished": "2026-12-02T09:37:36Z",
   "counters": {
    "review_items": 660
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "near",
+  "started": "2026-12-02T12:43:20Z",
+  "finished": "2026-12-02T12:43:20Z",
+  "counters": {
+   "dances_read": 1493,
+   "dances_with_a_page_of_links": 838,
+   "dances_with_a_near_dance": 740,
+   "dances_with_no_near_dance": 98,
+   "links": 4110,
+   "links_that_a_profile_names": 855,
+   "links_to_a_dance_on_the_starting_line": 948,
+   "dances_with_an_entry_measure": 561,
+   "names_in_profiles": 1292,
+   "names_that_meet_a_page": 730,
+   "named_and_never_researched": 168,
+   "named_and_not_on_the_list": 46,
+   "pairs_that_look_like_one_dance": 31,
+   "of_them_both_on_the_starting_line": 1,
+   "file_rewritten": 1
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "survival",
+  "started": "2026-12-02T12:43:21Z",
+  "finished": "2026-12-02T12:43:21Z",
+  "counters": {
+   "things_on_record": 4769,
+   "new_tonight": 4769,
+   "lost_tonight": 0,
+   "back_tonight": 0,
+   "dances_with_three_films": 325,
+   "dances_with_no_film": 262,
+   "dances_with_three_lessons": 74,
+   "dances_with_no_lesson": 1135,
+   "dances_with_three_pictures": 257,
+   "dances_with_no_picture": 907,
+   "dances_with_three_recordings": 7,
+   "dances_with_no_recording": 1375
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "films",
+  "started": "2026-12-02T12:43:21Z",
+  "finished": "2026-12-02T12:45:49Z",
+  "counters": {
+   "requests": 583,
+   "asked": 2659,
+   "gone": 7,
+   "comments_read_for": 529,
+   "comments_closed": 24,
+   "the_service_did_not_answer": 1,
+   "films_the_door_holds": 2666,
+   "known_so_far": 2666,
+   "waiting_for_another_night": 0,
+   "gone_and_still_in_the_door": 7,
+   "may_not_be_shown_inside_a_page": 0,
+   "three_years_old_or_more": 2310,
+   "with_chapters": 104,
+   "lessons_with_comments_read": 529,
+   "lessons_where_learners_point_to_a_moment": 196
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "bundle",
+  "started": "2026-12-02T12:45:49Z",
+  "finished": "2026-12-02T12:45:49Z",
+  "counters": {
+   "written": 97,
+   "bundles": 97,
+   "with_three_ways_to_open": 89,
+   "with_a_moment_to_show": 94,
+   "with_a_moment_from_the_teachers_chapters": 21,
+   "with_a_moment_learners_point_to": 9,
+   "with_counted_steps": 97,
+   "with_what_goes_wrong": 72,
+   "with_what_teachers_say": 93,
+   "with_a_recording_to_hear": 32,
+   "with_a_next_dance": 92,
+   "with_a_next_dance_that_is_ready": 76,
+   "largest_bytes": 7787,
+   "average_bytes": 4961
   },
   "notes": [],
   "errors": [],
