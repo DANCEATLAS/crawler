@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BDF · בצ'אטה · Dance Atlas</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#15121f;color:#f6f1e7;font-family:"Heebo","Rubik","Arial Hebrew",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+.wrap{max-width:1120px;margin:0 auto;padding:12px 14px 28px}
+.trip{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:4px 0 10px;font-size:15px}
+.trip b{font-size:17px}
+.chip{border:1px solid #4a4266;border-radius:999px;padding:5px 12px;color:#b9b2cf;background:none;font:inherit;cursor:pointer}
+.chip.here{background:#ffcf5c;color:#231a05;border-color:#ffcf5c;font-weight:700;cursor:default}
+#scene{width:100%;height:auto;display:block;border-radius:18px;background:#241b4b}
+.bubble{display:flex;gap:12px;align-items:flex-start;background:#fffaf0;color:#1c1630;border-radius:18px;padding:14px 16px;margin:12px 0;font-size:21px;line-height:1.45;min-height:74px}
+.bubble .who{flex:none;background:#19c2a9;color:#062a25;font-weight:800;border-radius:12px;padding:4px 10px;font-size:16px;direction:ltr}
+.counts{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin:10px 0;direction:ltr}
+.cnt{border-radius:14px;background:#231d36;border:1px solid #3b3357;text-align:center;padding:8px 2px}
+.cnt b{display:block;font-size:30px;line-height:1.1}
+.cnt span{font-size:13px;color:#b9b2cf}
+.cnt.tap b{color:#ffcf5c}
+.cnt.on{background:#19c2a9;border-color:#19c2a9}
+.cnt.on b,.cnt.on span{color:#062a25}
+.cnt.tap.on{background:#ffcf5c;border-color:#ffcf5c}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:10px 0}
+button{font:inherit}
+.btn{min-height:48px;padding:8px 16px;border-radius:14px;border:1px solid #4a4266;background:#231d36;color:#f6f1e7;font-size:18px;cursor:pointer}
+.btn.on{background:#f6f1e7;color:#1c1630;border-color:#f6f1e7;font-weight:700}
+#play{width:76px;height:76px;border-radius:50%;border:0;background:#ffcf5c;color:#231a05;font-size:30px;cursor:pointer;flex:none}
+.lab{font-size:15px;color:#b9b2cf}
+.note{font-size:14px;color:#9e97b5;margin-top:14px;line-height:1.6}
+.mus{cursor:pointer}
+.mus text{font-size:15px;font-weight:700;fill:#fff}
+.mus .tag{fill:#1c1630;opacity:.8}
+.mus.solo .tag{fill:#0e8f7c;opacity:1}
+.mus.off{opacity:.35}
+@media (max-width:640px){.bubble{font-size:18px}.cnt b{font-size:22px}.cnt span{font-size:11px}.btn{font-size:16px;padding:8px 12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <div class="trip"><b>המסע</b><span class="chip here">הרפובליקה הדומיניקנית · בצ'אטה</span><button class="chip soon">קלמטיאנוס</button><button class="chip soon">לוקינג</button><button class="chip soon">גלופ</button></div>
+ <svg id="scene" viewBox="0 0 1200 700" role="img" aria-label="רחוב בשעת שקיעה: להקה מנגנת על מרפסת, זוגות רוקדים, ו‑BDF מלמד את הצעד"></svg>
+ <div class="bubble"><span class="who">BDF</span><span id="say"></span></div>
+ <div class="counts" id="counts"></div>
+ <div class="row"><button id="play" aria-label="נגן">▶</button><div id="stages" class="row" style="margin:0;flex:1"></div></div>
+ <div class="row"><span class="lab">קצב</span><button class="btn tempo" data-bpm="86">לאט</button><button class="btn tempo" data-bpm="108">רגיל</button><button class="btn tempo" data-bpm="126">מסיבה</button></div>
+ <div class="row"><span class="lab">לשאול את BDF</span><button class="btn ask" data-k="where">איפה אנחנו?</button><button class="btn ask" data-k="band">מי מנגן?</button><button class="btn ask" data-k="word">מילה בספרדית</button><button class="btn ask" data-k="more">מה אחרי זה?</button><button class="btn" id="voice">קול: פועל</button></div>
+ <div class="note">סקיצה ראשונה. המוזיקה מקורית ומתנגנת כאן, עכשיו, כלי אחרי כלי: לחיצה על נגן משמיעה אותו לבד. הצעדים והעובדות מתוך החבילה המאומתת של בצ'אטה בספריית Dance Atlas.</div>
+</div>
+<script>
+'use strict';
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+const mtof=m=>440*Math.pow(2,(m-69)/12), lerp=(a,b,t)=>a+(b-a)*t, ease=t=>t*t*(3-2*t);
+
+/* ---------- the scene sheet: everything that is bachata lives here ---------- */
+const CH={Am:{L:69,M:72,H:76,T:81,strum:[57,60,64,69],bass:[45,40]},Dm:{L:69,M:74,H:77,T:81,strum:[57,62,65,69],bass:[50,45]},E7:{L:68,M:74,H:76,T:80,strum:[56,62,64,71],bass:[40,47]},F:{L:69,M:72,H:77,T:81,strum:[57,60,65,69],bass:[41,48]},G:{L:67,M:71,H:74,T:79,strum:[55,59,62,67],bass:[43,50]}};
+const SONG=['Am','Dm','E7','Am','Am','Dm','E7','E7','F','G','Am','Am','F','G','E7','E7'];
+const REQ_A='LHMHTHMHLHMHTHMH', REQ_B='T.HT.HMHT.HT.MHT', FILL=[76,74,72,71];
+const BAND=[['requinto','רקינטו'],['segunda','סגונדה'],['bass','בס'],['bongo','בונגו'],['guira','גווירה']];
+const WHO=['guira','bongo','bass','segunda','requinto',null];
+const MIX={requinto:[.40,.28,.26,220,0],segunda:[.26,-.3,.16,140,4500],bass:[.85,0,.02,0,520],bongo:[.5,-.12,.12,0,0],guira:[.2,.2,.08,0,0],tick:[.3,0,0,0,0]};
+const INFO={guira:'זו הגווירה: גליל מתכת שמגרדים. היא שומרת על הזמן.',bongo:'זה הבונגו: שני תופים קטנים. תקשיב לתוף הנמוך ב‑4.',bass:'זה הבס. הוא נותן את הדופק שהרגליים הולכות עליו.',segunda:'זו הסגונדה: גיטרת הליווי.',requinto:'זה הרקינטו: הגיטרה המובילה, זו ששרה.'};
+const STAGES=[
+ {id:'listen',he:'1 · מקשיבים',bpm:108,text:'רק להקשיב. אל תזוז עדיין. תרגיש את הדופק של הלהקה.'},
+ {id:'who',he:'2 · מי מנגן',bpm:108,text:'נשמע כל נגן לבד, אחד אחרי השני.'},
+ {id:'count',he:'3 · סופרים',bpm:104,tick:true,count:true,mix:{requinto:.5,segunda:.6},text:'עכשיו סופרים יחד עד שמונה, בקול. עדיין בלי לזוז.'},
+ {id:'step',he:'4 · הצעד, לאט',bpm:86,tick:true,count:true,dance:true,mix:{requinto:0,segunda:.5},text:'כמו מראה, יחד איתי: צעד, סגירה, צעד, נגיעה. צעדים קטנים. ב‑4 וב‑8 רק נוגעים ברצפה, בלי משקל.'},
+ {id:'band',he:'5 · עם הלהקה',bpm:108,count:true,dance:true,text:'עכשיו עם כל הלהקה. אם דרכת ב‑4, זה קורה לכולם: שם רק נוגעים.'},
+ {id:'full',he:'6 · מסיבה',bpm:126,count:true,dance:true,text:'זה הקצב של המסיבה. אתה רוקד בצ\'אטה.'}];
+const ASK={where:'אנחנו ברפובליקה הדומיניקנית. הבצ\'אטה נולדה כאן באמצע המאה העשרים, מבולרו שפגש סון, צ\'ה‑צ\'ה‑צ\'ה ומרנגה. פעם "בצ\'אטה" היה שם למסיבה עליזה. רוקדים אותה בחגיגות של משפחה ושכונה.',band:'הלהקה: שתי גיטרות, בס, בונגו וגווירה. לחץ על נגן, ותשמע אותו לבד.',word:'בספרדית סופרים: uno, dos, tres. צעד הוא paso.',more:'אחרי הצעד הזה באים אותו צעד קדימה ואחורה, במקום, ריבוע, וסיבוב פשוט.'};
+const LABELS=['צעד','סגירה','צעד','נגיעה','צעד','סגירה','צעד','נגיעה'];
+const SL=[0,1,1,2,2,2,1,1,0], SR=[0,0,1,1,2,1,1,0,0];
+
+/* ---------- sound: every instrument is made here, on its own channel ---------- */
+function noiseBuf(ac,ridge){const sr=ac.sampleRate,b=ac.createBuffer(1,sr,sr),d=b.getChannelData(0);for(let i=0;i<sr;i++){const w=Math.random()*2-1;d[i]=ridge?w*(.3+.7*(Math.sin(2*Math.PI*72*i/sr)>.15?1:0)):w;}return b;}
+function impulse(ac,dur){const sr=ac.sampleRate,n=Math.floor(sr*dur),b=ac.createBuffer(2,n,sr);for(let c=0;c<2;c++){const d=b.getChannelData(c);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/n,3.2);}return b;}
+function makeGraph(ac){
+ const g={ac,stems:{},bufs:{}};
+ const comp=ac.createDynamicsCompressor();comp.threshold.value=-16;comp.ratio.value=3;comp.attack.value=.004;comp.release.value=.2;
+ const master=ac.createGain();master.gain.value=.9;comp.connect(master);master.connect(ac.destination);
+ const rev=ac.createConvolver();rev.buffer=impulse(ac,1.6);const revOut=ac.createGain();revOut.gain.value=.5;rev.connect(revOut);revOut.connect(comp);
+ for(const id in MIX){const [vol,pan,send,hp,lp]=MIX[id];const gain=ac.createGain();gain.gain.value=vol;let tail=gain;
+  if(hp){const f=ac.createBiquadFilter();f.type='highpass';f.frequency.value=hp;tail.connect(f);tail=f;}
+  if(lp){const f=ac.createBiquadFilter();f.type='lowpass';f.frequency.value=lp;f.Q.value=.7;tail.connect(f);tail=f;}
+  if(ac.createStereoPanner){const p=ac.createStereoPanner();p.pan.value=pan;tail.connect(p);tail=p;}
+  tail.connect(comp);if(send){const s=ac.createGain();s.gain.value=send;tail.connect(s);s.connect(rev);}
+  g.stems[id]={gain,vol};}
+ g.noise=noiseBuf(ac,false);g.ridge=noiseBuf(ac,true);g.master=master;return g;}
+function ks(g,midi,kind){const key=kind+midi;if(g.bufs[key])return g.bufs[key];
+ const ac=g.ac,sr=ac.sampleRate,f=mtof(midi),N=Math.max(2,Math.round(sr/f));
+ const P={req:{b:.85,d:.9975,len:1.1},seg:{b:.55,d:.995,len:.8},bass:{b:.3,d:.9985,len:1.0}}[kind];
+ const n=Math.floor(sr*P.len),buf=ac.createBuffer(1,n,sr),d=buf.getChannelData(0),ring=new Float32Array(N);
+ let prev=0,mx=0;for(let i=0;i<N;i++){const w=Math.random()*2-1;prev+=(w-prev)*P.b;ring[i]=prev;mx=Math.max(mx,Math.abs(prev));}
+ for(let i=0;i<N;i++)ring[i]/=mx||1;
+ let idx=0;for(let i=0;i<n;i++){const a=ring[idx],b=ring[(idx+1)%N];d[i]=a;ring[idx]=(a+b)*.5*P.d;idx=(idx+1)%N;}
+ const fade=Math.floor(sr*.03);for(let i=0;i<fade;i++)d[n-1-i]*=i/fade;
+ return g.bufs[key]={buf,rate:f/(sr/N)};}
+function pluck(g,stem,midi,t,vel,kind,dur,detune){const ac=g.ac,k=ks(g,midi,kind),src=ac.createBufferSource();src.buffer=k.buf;src.playbackRate.value=k.rate*(detune||1);
+ const v=ac.createGain();v.gain.setValueAtTime(vel,t);v.gain.setTargetAtTime(0,t+dur,.04);src.connect(v);v.connect(g.stems[stem].gain);src.start(t);src.stop(t+dur+.3);}
+function sub(g,t,f,vel,dur){const ac=g.ac,o=ac.createOscillator(),v=ac.createGain();o.type='sine';o.frequency.value=f;v.gain.setValueAtTime(0,t);v.gain.linearRampToValueAtTime(vel,t+.008);v.gain.setTargetAtTime(0,t+dur*.6,.08);o.connect(v);v.connect(g.stems.bass.gain);o.start(t);o.stop(t+dur+.4);}
+function drum(g,t,f0,f1,dur,vel,slap){const ac=g.ac,o=ac.createOscillator(),v=ac.createGain();o.type='sine';o.frequency.setValueAtTime(f0,t);o.frequency.exponentialRampToValueAtTime(f1,t+.05);
+ v.gain.setValueAtTime(vel,t);v.gain.exponentialRampToValueAtTime(.001,t+dur);o.connect(v);v.connect(g.stems.bongo.gain);o.start(t);o.stop(t+dur+.02);
+ const n=ac.createBufferSource();n.buffer=g.noise;const bp=ac.createBiquadFilter();bp.type='bandpass';bp.frequency.value=slap?2600:1500;bp.Q.value=1.2;
+ const nv=ac.createGain();nv.gain.setValueAtTime(vel*(slap?.7:.25),t);nv.gain.exponentialRampToValueAtTime(.001,t+(slap?.05:.025));n.connect(bp);bp.connect(nv);nv.connect(g.stems.bongo.gain);n.start(t,Math.random()*.5);n.stop(t+.08);}
+function scrape(g,t,dur,vel){const ac=g.ac,n=ac.createBufferSource();n.buffer=g.ridge;const bp=ac.createBiquadFilter();bp.type='bandpass';bp.frequency.setValueAtTime(5200,t);bp.frequency.linearRampToValueAtTime(8200,t+dur);bp.Q.value=.9;
+ const hp=ac.createBiquadFilter();hp.type='highpass';hp.frequency.value=3200;const v=ac.createGain();v.gain.setValueAtTime(.0001,t);v.gain.linearRampToValueAtTime(vel,t+.006);v.gain.exponentialRampToValueAtTime(.001,t+dur);
+ n.connect(bp);bp.connect(hp);hp.connect(v);v.connect(g.stems.guira.gain);n.start(t,Math.random()*.5);n.stop(t+dur+.02);}
+function tick(g,t,f,vel){const ac=g.ac,o=ac.createOscillator(),v=ac.createGain();o.type='triangle';o.frequency.value=f;v.gain.setValueAtTime(vel,t);v.gain.exponentialRampToValueAtTime(.001,t+.05);o.connect(v);v.connect(g.stems.tick.gain);o.start(t);o.stop(t+.07);}
+
+/* one sixteenth of the piece: what every player does at this moment */
+function scheduleStep(g,s,t,cfg,ev){
+ const bar=Math.floor(s/16)%SONG.length,pos=s%16,ch=CH[SONG[bar]],B=bar>=8,spb=60/cfg.bpm;
+ ev('step',t,{s:s,sd:spb/4});
+ if(pos%2===0){const a=[1,.45,.8,.45,1,.45,.8,.45][pos/2];scrape(g,t,pos%4===0?.11:.065,a);ev('guira',t,a);}
+ else if(pos===3||pos===11||(B&&(pos===7||pos===15))){scrape(g,t,.04,.3);ev('guira',t,.3);}
+ if(pos%2===0){const k=pos/2;
+  if(k===6||(B&&k===7)){drum(g,t,285,212,.22,k===6?.95:.7,false);ev('bongo',t,1);}
+  else if(k%2===1){drum(g,t,405,330,.05,.26,false);ev('bongo',t,.35);}
+  else{drum(g,t,k===2?455:430,335,k===2?.1:.13,k===2?.9:(k===0?.8:.7),k===2);ev('bongo',t,.9);}}
+ const bn={0:[ch.bass[0],1.4],6:[ch.bass[1],.45],8:[ch.bass[0],.9],12:[ch.bass[1],.9]}[pos];
+ if(bn){pluck(g,'bass',bn[0],t,.9,'bass',spb*bn[1]);sub(g,t,mtof(bn[0]),.5,spb*bn[1]);ev('bass',t,1);}
+ if(pos%2===0){const k=pos/2,full=[1,0,1,0,1,0,1,1][k],vel=[.9,.4,.7,.4,.85,.4,.7,.5][k];
+  const notes=k===7?ch.strum.slice(1).reverse():(full?ch.strum:ch.strum.slice(1));
+  notes.forEach((m,i)=>pluck(g,'segunda',m,t+i*(full?.009:.005)+Math.random()*.003,vel*(full?.55:.4),'seg',full?spb*.42:.035));
+  ev('segunda',t,full?1:.4);}
+ let m=null;const c=(B?REQ_B:REQ_A)[pos];
+ if((bar===7||bar===15)&&pos>=12)m=FILL[pos-12];else if(c!=='.')m=ch[c];
+ if(m!==null){const v=pos%4===0?.95:.68;pluck(g,'requinto',m,t,v,'req',spb*1.1);pluck(g,'requinto',m,t+.011,v*.45,'req',spb*1.1,1.0045);ev('requinto',t,v);}
+ if(cfg.tick&&pos%4===0){const n=(Math.floor(s/4)%8)+1;tick(g,t,n%4===0?1320:880,n===1?.9:.6);}
+}
+
+/* ---------- the place, the band, the dancers, BDF ---------- */
+function person(o){return '<ellipse cx="0" cy="62" rx="20" ry="5" fill="#000" opacity=".22"/><g class="bob"><rect x="-10" y="20" width="8" height="42" rx="4" fill="'+o.pants+'"/><rect x="2" y="20" width="8" height="42" rx="4" fill="'+o.pants+'"/>'+(o.dress?'<path d="M-14,-4 L14,-4 L21,42 L-21,42 Z" fill="'+o.shirt+'"/>':'')+'<rect x="-14" y="-24" width="28" height="48" rx="11" fill="'+o.shirt+'"/><circle cx="0" cy="-38" r="12.5" fill="'+o.skin+'"/><path d="M-12.5,-40 a12.5,12.5 0 0 1 25,0 q-12.5,-9 -25,0z" fill="'+o.hair+'"/>'+(o.hat?'<ellipse cx="0" cy="-47" rx="17" ry="4" fill="'+o.hat+'"/><rect x="-9" y="-57" width="18" height="11" rx="4" fill="'+o.hat+'"/>':'')+(o.extra||'')+'</g>';}
+function guitar(body,neck,skin,big){return '<g transform="rotate(-12)"><ellipse cx="2" cy="6" rx="'+(big?19:16)+'" ry="'+(big?12:11)+'" fill="'+body+'"/><circle cx="2" cy="6" r="4" fill="#2a1a10"/><rect x="14" y="3" width="'+(big?44:36)+'" height="5" rx="2" fill="'+neck+'"/></g><circle cx="'+(big?46:39)+'" cy="-5" r="4.6" fill="'+skin+'"/><g class="hand"><circle cx="0" cy="4" r="4.8" fill="'+skin+'"/></g>';}
+function buildScene(){
+ const bulbs=Array.from({length:24},(_,i)=>'<circle class="bulb" cx="'+(40+i*48.7).toFixed(0)+'" cy="'+(120+Math.sin(i/23*Math.PI)*30).toFixed(0)+'" r="5" fill="'+['#ffd166','#ef476f','#06d6a0','#8ecae6'][i%4]+'"/>').join('');
+ const palm=(x,f)=>'<g transform="translate('+x+',396) scale('+f+',1)"><path d="M0,0 C-6,-90 6,-150 22,-215" stroke="#3b2a20" stroke-width="12" fill="none" stroke-linecap="round"/>'+[-70,-35,0,35,70,110].map(a=>'<ellipse cx="22" cy="-215" rx="58" ry="11" fill="#1e6b4a" transform="rotate('+a+' 22 -215) translate(46 0)"/>').join('')+'</g>';
+ const house=(x,w,c,door,sign)=>'<rect x="'+x+'" y="196" width="'+w+'" height="190" fill="'+c+'"/><rect x="'+(x-10)+'" y="180" width="'+(w+20)+'" height="20" fill="#6d6184"/><rect x="'+(x+w/2-22)+'" y="280" width="44" height="106" rx="4" fill="'+door+'"/><rect x="'+(x+24)+'" y="236" width="50" height="46" fill="#2a2140"/><rect x="'+(x+w-74)+'" y="236" width="50" height="46" fill="#2a2140"/>'+(sign?'<rect x="'+(x+w/2-92)+'" y="206" width="184" height="34" rx="6" fill="#fff3d6"/><text x="'+(x+w/2)+'" y="230" text-anchor="middle" font-size="22" font-weight="800" fill="#b23a48" style="direction:ltr">COLMADO</text>':'');
+ const sk=['#8d5a3b','#a86b45','#70452c','#c08552','#96603e'];
+ const mus={
+  requinto:{skin:sk[0],shirt:'#f4f1de',pants:'#3d405b',hair:'#1b1410',hat:'#e9d8a6',extra:guitar('#c1762b','#5b3716',sk[0])},
+  segunda:{skin:sk[1],shirt:'#e07a5f',pants:'#2b2d42',hair:'#1b1410',extra:guitar('#9c5a1f','#4a2c12',sk[1])},
+  bass:{skin:sk[2],shirt:'#81b29a',pants:'#22223b',hair:'#1b1410',extra:guitar('#3a2a55','#1d1530',sk[2],true)},
+  bongo:{skin:sk[3],shirt:'#f2cc8f',pants:'#3d405b',hair:'#1b1410',hat:'#f4f1de',extra:'<rect x="-17" y="18" width="15" height="17" rx="3" fill="#b5651d"/><ellipse cx="-9.5" cy="18" rx="7.5" ry="3" fill="#f3e2c4"/><rect x="1" y="16" width="18" height="19" rx="3" fill="#a0522d"/><ellipse cx="10" cy="16" rx="9" ry="3.5" fill="#f3e2c4"/><circle class="hl" cx="-9.5" cy="2" r="4.6" fill="'+sk[3]+'"/><circle class="hr" cx="10" cy="0" r="4.6" fill="'+sk[3]+'"/>'},
+  guira:{skin:sk[4],shirt:'#ef476f',pants:'#2b2d42',hair:'#1b1410',extra:'<rect x="-25" y="-14" width="10" height="36" rx="5" fill="#cfd3da"/>'+[-8,-2,4,10,16].map(y=>'<rect x="-25" y="'+y+'" width="10" height="1.5" fill="#8d93a1"/>').join('')+'<g class="hand"><rect x="-14" y="2" width="15" height="2.5" rx="1" fill="#9aa1ad"/><circle cx="4" cy="3" r="4.8" fill="'+sk[4]+'"/></g>'}};
+ const band=BAND.map(([id,he],i)=>'<g class="mus" id="m-'+id+'" role="button" tabindex="0" aria-label="'+he+'" transform="translate('+(404+i*98)+',318)">'+person(mus[id])+'<rect class="tag" x="-36" y="70" width="72" height="24" rx="12"/><text x="0" y="87" text-anchor="middle">'+he+'</text></g>').join('');
+ const couple=(id,x,a,b)=>'<g id="'+id+'" transform="translate('+x+',512)"><g transform="translate(-24,0) scale(1.3)">'+person(a)+'</g><g transform="translate(24,0) scale(1.3)">'+person(b)+'</g></g>';
+ return '<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#241b4b"/><stop offset=".55" stop-color="#b8456b"/><stop offset="1" stop-color="#f6a65c"/></linearGradient></defs>'
+ +'<rect width="1200" height="400" fill="url(#sky)"/><circle cx="930" cy="330" r="62" fill="#ffd27a" opacity=".9"/><path d="M0,330 Q200,250 420,320 T820,300 T1200,330 V400 H0Z" fill="#2a2046"/>'
+ +house(70,250,'#2bb3a6','#f2c14e',false)+house(350,500,'#ef7d6b','#2b2d42',true)+house(880,250,'#f4d35e','#2bb3a6',false)
+ +palm(34,1)+palm(1168,-1)
+ +'<rect y="386" width="1200" height="314" fill="#33263e"/><ellipse cx="600" cy="610" rx="520" ry="80" fill="#3f2f4b"/><rect x="340" y="380" width="520" height="16" rx="4" fill="#5a3d2e"/>'
+ +'<path d="M40,120 Q600,190 1160,120" stroke="#1c1630" stroke-width="2" fill="none"/>'+bulbs+band
+ +couple('c1',190,{skin:sk[1],shirt:'#8ecae6',pants:'#22223b',hair:'#1b1410'},{skin:sk[3],shirt:'#ffd166',pants:sk[3],hair:'#3a2012',dress:true})
+ +couple('c2',1010,{skin:sk[4],shirt:'#ef476f',pants:sk[4],hair:'#1b1410',dress:true},{skin:sk[0],shirt:'#f4f1de',pants:'#3d405b',hair:'#1b1410',hat:'#e9d8a6'})
+ +'<g id="bdf"><line id="lL" stroke="#2b2f6b" stroke-width="17" stroke-linecap="round"/><line id="lR" stroke="#2b2f6b" stroke-width="17" stroke-linecap="round"/><circle id="tapRing" r="22" fill="none" stroke="#ffcf5c" stroke-width="4" opacity="0"/><ellipse id="fL" rx="18" ry="8" fill="#fff"/><ellipse id="fR" rx="18" ry="8" fill="#fff"/>'
+ +'<g id="bdfBody"><rect x="-27" y="-38" width="54" height="36" rx="12" fill="#2b2f6b"/><rect x="-31" y="-128" width="62" height="98" rx="24" fill="#19c2a9"/><path d="M-29,-112 q-34,18 -42,52" stroke="#19c2a9" stroke-width="15" fill="none" stroke-linecap="round"/><path d="M29,-112 q34,18 42,52" stroke="#19c2a9" stroke-width="15" fill="none" stroke-linecap="round"/><circle cx="-71" cy="-58" r="9" fill="#a86b45"/><circle cx="71" cy="-58" r="9" fill="#a86b45"/><circle cx="0" cy="-152" r="24" fill="#a86b45"/><path d="M-24,-156 a24,24 0 0 1 48,0 q-24,-16 -48,0z" fill="#221a14"/><circle cx="-8" cy="-152" r="2.6" fill="#221a14"/><circle cx="8" cy="-152" r="2.6" fill="#221a14"/><path d="M-9,-142 q9,8 18,0" stroke="#221a14" stroke-width="2.6" fill="none" stroke-linecap="round"/><text x="0" y="-74" text-anchor="middle" font-size="20" font-weight="800" fill="#062a25" style="direction:ltr">BDF</text></g></g>';
+}
+
+/* ---------- running it ---------- */
+const S={playing:false,step:0,next:0,bpm:108,stage:0,solo:null,voice:true,who:-1};
+const V={lastStep:0,lastT:0,sd:.14,beat:0};
+const Q=[],M={};let G=null,timer=null,VO=[];
+function loadVoices(){try{VO=speechSynthesis.getVoices()||[];}catch(e){VO=[];}}
+function speak(text,lang,keep){if(!S.voice||!('speechSynthesis' in window))return;try{const v=VO.find(v=>v.lang&&v.lang.toLowerCase().indexOf(lang)===0);if(!v)return;const u=new SpeechSynthesisUtterance(text);u.voice=v;u.lang=v.lang;u.rate=.95;if(!keep)speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
+function say(text,quiet){$('#say').textContent=text;if(!quiet)speak(text,'he');}
+function mixNow(){const st=STAGES[S.stage];
+ BAND.forEach(([id])=>{const off=S.solo?S.solo!==id:!!(st.mix&&st.mix[id]===0);M[id].g.classList.toggle('solo',S.solo===id);M[id].g.classList.toggle('off',off);});
+ if(!G)return;const now=G.ac.currentTime;
+ for(const id in G.stems){let v=G.stems[id].vol*(st.mix&&st.mix[id]!==undefined?st.mix[id]:1);if(id!=='tick'&&S.solo)v=id===S.solo?G.stems[id].vol*1.3:0;G.stems[id].gain.gain.setTargetAtTime(v,now,.03);}}
+function pump(){const ac=G.ac,st=STAGES[S.stage];
+ while(S.next<ac.currentTime+.15){
+  if(st.id==='who'&&(S.who===-1||S.step%32===0)){S.who=(S.who+1)%WHO.length;Q.push({t:S.next,k:'who',v:S.who});}
+  scheduleStep(G,S.step,S.next,{bpm:S.bpm,tick:!!st.tick},(k,t,v)=>Q.push({t:t,k:k,v:v}));
+  S.next+=60/S.bpm/4;S.step++;}}
+function play(){if(!G){const AC=window.AudioContext||window.webkitAudioContext;if(!AC){say('הדפדפן הזה לא מנגן צליל.',true);return;}try{G=makeGraph(new AC());}catch(e){say('לא הצלחתי לפתוח את הצליל בדפדפן הזה.',true);return;}}
+ G.ac.resume();G.master.gain.setTargetAtTime(.9,G.ac.currentTime,.02);S.playing=true;S.step=0;S.who=-1;S.next=G.ac.currentTime+.15;Q.length=0;mixNow();clearInterval(timer);timer=setInterval(pump,25);pump();$('#play').textContent='❚❚';}
+function pause(){S.playing=false;clearInterval(timer);if(G)G.master.gain.setTargetAtTime(0,G.ac.currentTime,.03);$('#play').textContent='▶';try{speechSynthesis.cancel();}catch(e){}}
+function showCount(n){const on=STAGES[S.stage].count;$$('.cnt').forEach((el,i)=>el.classList.toggle('on',on&&i===n-1));}
+function handle(e){
+ if(e.k==='step'){V.lastStep=e.v.s;V.lastT=e.t;V.sd=e.v.sd;if(e.v.s%4===0){V.beat=1;showCount((Math.floor(e.v.s/4)%8)+1);}}
+ else if(e.k==='who'){if(STAGES[S.stage].id!=='who')return;S.solo=WHO[e.v];mixNow();say(S.solo?INFO[S.solo]:'ועכשיו כולם ביחד. זאת הלהקה.');}
+ else if(M[e.k]){const m=M[e.k];m.pulse=Math.max(m.pulse,e.v);m.flip=!m.flip;}}
+function draw(now){
+ V.beat*=.9;const st=STAGES[S.stage];
+ BAND.forEach(([id])=>{const m=M[id];m.pulse*=.84;const p=m.pulse;m.bob.setAttribute('transform','translate(0,'+(-2.5*V.beat).toFixed(2)+')');
+  if(id==='bongo'){m.hl.setAttribute('cy',(2+11*(m.flip?p:0)).toFixed(1));m.hr.setAttribute('cy',(0+11*(m.flip?0:p)).toFixed(1));}
+  else if(id==='guira')m.hand.setAttribute('transform','translate(0,'+((m.flip?1:-1)*9*(1-p)).toFixed(1)+')');
+  else m.hand.setAttribute('transform','translate(0,'+(-5+12*p).toFixed(1)+')');});
+ $$('.bulb').forEach((b,i)=>b.setAttribute('opacity',(i%2?.5+.5*V.beat:1-.4*V.beat).toFixed(2)));
+ const moving=S.playing&&!!st.dance;let c=0;
+ if(moving){const f=Math.min(1,Math.max(0,(now-V.lastT)/V.sd));c=((V.lastStep+f)/4)%8;}
+ const k=Math.floor(c)+1,nx=k===8?1:k+1,fr=c-Math.floor(c),e=fr<.5?0:ease((fr-.5)/.5),a=moving?k:0,b=moving?nx:0;
+ const sl=lerp(SL[a],SL[b],e),sr=lerp(SR[a],SR[b],e),U=44,X0=600,yF=664,arc=Math.sin(Math.PI*e)*10;
+ const tapL=moving&&e===0&&a===8,tapR=moving&&e===0&&a===4;
+ const xL=X0-24-U*sl,xR=X0+24-U*sr,yL=yF-(SL[a]!==SL[b]?arc:0)-(tapL?7:0),yR=yF-(SR[a]!==SR[b]?arc:0)-(tapR?7:0),xB=(xL+xR)/2,hip=562-3*V.beat;
+ M.fL.setAttribute('cx',xL.toFixed(1));M.fL.setAttribute('cy',yL.toFixed(1));M.fR.setAttribute('cx',xR.toFixed(1));M.fR.setAttribute('cy',yR.toFixed(1));
+ M.lL.setAttribute('x1',(xB-13).toFixed(1));M.lL.setAttribute('y1',hip);M.lL.setAttribute('x2',xL.toFixed(1));M.lL.setAttribute('y2',(yL-8).toFixed(1));
+ M.lR.setAttribute('x1',(xB+13).toFixed(1));M.lR.setAttribute('y1',hip);M.lR.setAttribute('x2',xR.toFixed(1));M.lR.setAttribute('y2',(yR-8).toFixed(1));
+ M.body.setAttribute('transform','translate('+xB.toFixed(1)+','+hip.toFixed(1)+') rotate('+(tapR?-3:tapL?3:0)+')');
+ M.ring.setAttribute('opacity',tapL||tapR?1:0);if(tapL||tapR){M.ring.setAttribute('cx',(tapL?xL:xR).toFixed(1));M.ring.setAttribute('cy',yF);}
+ const dx=-22*(sl+sr)/2,dy=-3*V.beat;M.c1.setAttribute('transform','translate('+(190+dx).toFixed(1)+','+(512+dy).toFixed(1)+')');M.c2.setAttribute('transform','translate('+(1010+dx).toFixed(1)+','+(512+dy).toFixed(1)+')');}
+function frame(){requestAnimationFrame(frame);let now=0;if(G&&S.playing){now=G.ac.currentTime;while(Q.length&&Q[0].t<=now)handle(Q.shift());}draw(now);}
+function setStage(i){S.stage=i;S.solo=null;S.who=-1;S.bpm=STAGES[i].bpm;$$('.stage').forEach((b,j)=>b.classList.toggle('on',j===i));$$('.tempo').forEach(b=>b.classList.toggle('on',+b.dataset.bpm===S.bpm));if(!STAGES[i].count)showCount(0);mixNow();say(STAGES[i].text);}
+
+$('#scene').innerHTML=buildScene();
+BAND.forEach(([id])=>{const g=$('#m-'+id);M[id]={g:g,bob:g.querySelector('.bob'),hand:g.querySelector('.hand'),hl:g.querySelector('.hl'),hr:g.querySelector('.hr'),pulse:0,flip:false};
+ const tog=()=>{S.solo=S.solo===id?null:id;mixNow();say(S.solo?INFO[id]:'כל הלהקה חזרה.');};
+ g.addEventListener('click',tog);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tog();}});});
+M.fL=$('#fL');M.fR=$('#fR');M.lL=$('#lL');M.lR=$('#lR');M.body=$('#bdfBody');M.ring=$('#tapRing');M.c1=$('#c1');M.c2=$('#c2');
+$('#counts').innerHTML=LABELS.map((l,i)=>'<div class="cnt'+(i%4===3?' tap':'')+'"><b>'+(i+1)+'</b><span>'+l+'</span></div>').join('');
+$('#stages').innerHTML=STAGES.map((s,i)=>'<button class="btn stage" data-i="'+i+'">'+s.he+'</button>').join('');
+$$('.stage').forEach(b=>b.addEventListener('click',()=>{setStage(+b.dataset.i);if(!S.playing)play();}));
+$$('.tempo').forEach(b=>b.addEventListener('click',()=>{S.bpm=+b.dataset.bpm;$$('.tempo').forEach(x=>x.classList.toggle('on',x===b));}));
+$$('.ask').forEach(b=>b.addEventListener('click',()=>{say(ASK[b.dataset.k]);if(b.dataset.k==='word')speak('uno, dos, tres. paso.','es',true);}));
+$$('.soon').forEach(b=>b.addEventListener('click',()=>say('בקרוב ניסע גם לשם. לכל ריקוד יהיו מקום, להקה ושיעור משלו.')));
+$('#voice').addEventListener('click',()=>{S.voice=!S.voice;$('#voice').textContent='קול: '+(S.voice?'פועל':'כבוי');if(!S.voice){try{speechSynthesis.cancel();}catch(e){}}});
+$('#play').addEventListener('click',()=>{if(S.playing)pause();else{play();if(S.playing)say(STAGES[S.stage].text);}});
+if('speechSynthesis' in window){loadVoices();try{speechSynthesis.onvoiceschanged=loadVoices;}catch(e){}}
+$$('.stage')[0].classList.add('on');$$('.tempo')[1].classList.add('on');
+say('היי, אני BDF. הגענו לרפובליקה הדומיניקנית, ויש כאן מסיבת רחוב. לחץ על הכפתור הצהוב ▶, ונתחיל להקשיב ללהקה.',true);
+requestAnimationFrame(frame);
+
+/* for checking the sound without ears: render the piece and measure it */
+window.DA={S:S,offline:async function(bars,solo){const sr=44100,bpm=108,spb=60/bpm,dur=bars*4*spb+1.5,oc=new OfflineAudioContext(2,Math.ceil(sr*dur),sr),g=makeGraph(oc);
+ if(solo)for(const id in g.stems)g.stems[id].gain.gain.value=id===solo?g.stems[id].vol:0;
+ for(let s=0;s<bars*16;s++)scheduleStep(g,s,.05+s*spb/4,{bpm:bpm,tick:false},function(){});
+ const b=await oc.startRendering(),d=b.getChannelData(0);let pk=0,sq=0,zc=0;for(let i=0;i<d.length;i++){const a=Math.abs(d[i]);if(a>pk)pk=a;sq+=d[i]*d[i];if(i&&(d[i]>0)!==(d[i-1]>0))zc++;}
+ return {peak:+pk.toFixed(3),rms:+Math.sqrt(sq/d.length).toFixed(4),zeroCrossingsPerSecond:Math.round(zc/dur)};}};
+</script>
+</body>
+</html>
