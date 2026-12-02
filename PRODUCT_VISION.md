@@ -2,6 +2,20 @@
 
 **Current direction — 16 November 2026: read `LEDGER.md` first.** The 14 November pause was lifted on the owner's direction the day it went live: the writing engine runs on Google Gemini's free tier only (`pipeline_state/spending_policy.json`), OpenAI stays off, and budgets are sized to the free limits (`.github/workflows/atlas_daily.yml`). The mission is the starting line: many thousands of active-ready profiles (`ACTIVE_READY.md`, `pipeline/readiness.py`). Where older text below disagrees about spending, budgets or models, `LEDGER.md` and the workflow file govern. All of V01–V18 remain in force. Mark a verified owner-only request **ACTION NEEDED** and necessary awareness **PLEASE NOTE**. No purchases, paid models or launch; Lovable builds only as the prepared batches of `LOVABLE_BATCHES.md` (owner, 21 November).
 
+## Owner update — 2 December 2026: "make my vision happen, fully"; every important picture; every day, what is missing
+
+Two messages, three minutes apart. The first, in English: "dont understand what you say. pls make my vision happen, fully". He had been given, the day before, a board of 21 pillars and 87 elements with levels.
+
+The second, in Hebrew (translated, a little shortened): "When I look at your code systems, I do not think pictures have to be licensed ones. What has to be done in the back part, as we said, in the chips of information: every picture that has high importance gets a tag saying so; every picture we have no right to show simply stays in the hidden part of the profile, available to admins only. I think this is critical; it is part of the chips of information. It has to be understood which chips of information have to be arranged. And every day you have to understand what is missing: not only the basic things (something misses those too), there has to be a readiness to look all the time for what is missing, and also for what I do not know yet. That is very important."
+
+What follows from it:
+
+1. **Something he can open comes before anything he has to read.** The answer to the first message was a thing, the same hour: the first scene (`show/index.html`): a street, a band that is seen and heard playing an original piece, two couples, and BDF teaching the bachata side basic by count. Reports to him are a few plain lines; the board stays in the repository for the work.
+2. **The scene is the product's unit.** One page plays any dance from a sheet of data (the band, the piece, the place, the lesson, the words). The machine is to write that sheet for every ready dance: this is how "activate all the profiles overnight" (21 November) is reached.
+3. **Every important picture is kept, shown or not.** The hidden part of a profile holds every picture that matters, each with where it is, what it shows, its rights and a tag of importance. Only pictures we may show are shown. A picture we may not show is kept as its address and description, never as a copy.
+4. **Hidden means hidden.** Today the whole library is in a public repository; nothing in it is for admins only. A hidden part needs a private store, which is one step of his.
+5. **Every day the machine asks what is missing**, in each dance and in the product, and looks outward for what nobody here knows yet; a few plain lines of it reach him.
+
 ## Owner update — 1 December 2026: music that can be heard; the world of the dance; the lesson first
 
 Two messages in Hebrew, minutes apart, while the machine's night was still running (translated, a little shortened):
