@@ -645,9 +645,16 @@ def pick_enrichment_targets(catalog, n):
             return (0, 0)
         ls = [l for l in ((lessons.get(d["slug"]) or {}).get("lessons") or []) if isinstance(l, dict)]
         return (len(ls), sum(int(l.get("pos") or 0) for l in ls))
+    # Then the dances that researched pages name (2 December 2026). Flamenco, kizomba, the polka and some 280 other
+    # pages of the list are named by the profiles of their neighbours and were never researched, so a mentor cannot
+    # lead a learner from a dance to the one it grew out of. `near.py` counts them each night; the most named first.
+    named = {r.get("slug"): int(r.get("named_by") or 0) for r in (((jload("public/catalog/near.json", {}) or {}).get("missing") or {}).get("named_and_never_researched") or []) if isinstance(r, dict)}
     def order(item):
         n_lessons, praise = taught(item[1])
-        return (0 if n_lessons >= 2 else 1, -n_lessons if n_lessons >= 2 else 0, -praise if n_lessons >= 2 else 0, item[0])
+        if n_lessons >= 2:
+            return (0, -n_lessons, -praise, item[0])
+        k = 0 if (done.get(item[1]["slug"]) or {}).get("researched_at") else named.get(item[1]["slug"], 0)
+        return (1, -k, 0, item[0]) if k else (2, 0, 0, item[0])
     scored.sort(key=order)
     picked = priority[:n]
     finish.sort(key=lambda x: x[:-1])
