@@ -1,30 +1,5 @@
 [
  {
-  "stage": "report",
-  "started": "2026-11-05T19:37:51Z",
-  "finished": "2026-11-05T19:37:53Z",
-  "counters": {
-   "review_items": 171
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "health",
-  "started": "2026-11-06T16:50:05Z",
-  "finished": "2026-11-06T16:50:05Z",
-  "counters": {
-   "scale_pct": 100
-  },
-  "notes": [
-   "tuning: models healthy (1 of 336 questions unanswered); budgets at 100%",
-   "lessons: 323 QC records in 30 days; top gate failures [('sections_filled', 63), ('citations', 58), ('insight_concrete', 58)]; top script gaps [('tempo (bpm)', 136), ('licensed images (3 needed)', 112), ('licensed reference footage', 104)]"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "audit",
   "started": "2026-11-06T16:50:05Z",
   "finished": "2026-11-06T16:50:05Z",
@@ -7740,6 +7715,56 @@
    "with_a_next_dance_that_is_ready": 76,
    "largest_bytes": 7787,
    "average_bytes": 4961
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "films",
+  "started": "2026-12-02T12:53:09Z",
+  "finished": "2026-12-02T12:55:44Z",
+  "counters": {
+   "requests": 583,
+   "asked": 2659,
+   "gone": 7,
+   "comments_read_for": 529,
+   "comments_closed": 24,
+   "the_service_did_not_answer": 1,
+   "films_the_door_holds": 2666,
+   "known_so_far": 2666,
+   "waiting_for_another_night": 0,
+   "gone_and_still_in_the_door": 7,
+   "may_not_be_shown_inside_a_page": 0,
+   "three_years_old_or_more": 2310,
+   "with_chapters": 104,
+   "lessons_with_comments_read": 529,
+   "lessons_where_learners_point_to_a_moment": 196
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "bundle",
+  "started": "2026-12-02T12:55:44Z",
+  "finished": "2026-12-02T12:55:44Z",
+  "counters": {
+   "written": 59,
+   "bundles": 97,
+   "with_three_ways_to_open": 89,
+   "with_a_moment_to_show": 94,
+   "with_a_moment_from_the_teachers_chapters": 20,
+   "with_a_lesson_map": 24,
+   "with_a_moment_learners_point_to": 9,
+   "with_counted_steps": 97,
+   "with_what_goes_wrong": 72,
+   "with_what_teachers_say": 93,
+   "with_a_recording_to_hear": 32,
+   "with_a_next_dance": 92,
+   "with_a_next_dance_that_is_ready": 76,
+   "largest_bytes": 7786,
+   "average_bytes": 5085
   },
   "notes": [],
   "errors": [],
