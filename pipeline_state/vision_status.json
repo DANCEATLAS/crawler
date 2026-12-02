@@ -80,12 +80,12 @@
       }
     },
     "counted_on": "2026-12-02",
-    "elements": 87,
+    "elements": 93,
     "by_level": {
       "0": 7,
-      "1": 26,
-      "2": 21,
-      "3": 33,
+      "1": 24,
+      "2": 27,
+      "3": 35,
       "4": 0,
       "5": 0
     },
@@ -113,6 +113,18 @@
           "5": 0
         },
         "note": "the first scene: ten elements of music, the scene and the world moved from paper to a sketch made by hand; nothing confirmed by a person yet"
+      },
+      {
+        "date": "2026-12-02",
+        "by_level": {
+          "0": 7,
+          "1": 24,
+          "2": 27,
+          "3": 35,
+          "4": 0,
+          "5": 0
+        },
+        "note": "evening: the music stage ran on the real catalogue (two elements made by the machine every night); six elements added for the tools built by rule that day: near, what is missing, survival, moments, what learners say, the bundle"
       }
     ]
   },
@@ -158,6 +170,13 @@
           "he": "BDF שואל ומציע בשיחה",
           "en": "BDF asks and suggests in conversation",
           "level": 1
+        },
+        {
+          "id": "near",
+          "he": "איזה ריקוד קרוב לאיזה, ולמה",
+          "en": "Which dance stands near which, and why",
+          "level": 2,
+          "fact": "4,110 links for 740 dances on a rehearsal, each with its reasons; in the night from 2 December, first night to be read"
         }
       ],
       "levels": {
@@ -220,6 +239,13 @@
           "he": "נבדק מול מורה ומול לומדים",
           "en": "Tested with a teacher and with learners",
           "level": 0
+        },
+        {
+          "id": "learners_words",
+          "he": "מה הלומדים אומרים: איפה נתקעים ומתי זה מסתדר",
+          "en": "What learners say: where they are stuck and when it fell into place",
+          "level": 2,
+          "fact": "counted by fixed words from a lesson's comments, in four languages; built 2 December, first night to be read"
         }
       ],
       "levels": {
@@ -260,6 +286,13 @@
           "he": "משוב על התנועה של הלומד",
           "en": "Feedback on the learner's movement",
           "level": 1
+        },
+        {
+          "id": "moments",
+          "he": "רגעים בשיעור, בשניות: מה להראות",
+          "en": "Moments of a lesson, in seconds: what to show",
+          "level": 2,
+          "fact": "94 of 97 ready dances have one from the lesson studies; the teacher's chapters and where learners point come with the films stage, first night to be read"
         }
       ],
       "levels": {
@@ -288,6 +321,13 @@
           "he": "דלת לסוכן: קובץ שלם לכל ריקוד",
           "en": "The door for an agent: one complete file per dance",
           "level": 3
+        },
+        {
+          "id": "bundle",
+          "he": "קובץ קטן למנטור, לכל ריקוד מוכן",
+          "en": "The small file a mentor reads first, for every ready dance",
+          "level": 2,
+          "fact": "97 on a rehearsal, about five kilobytes each; in the night from 2 December, first night to be read"
         },
         {
           "id": "persona",
@@ -426,31 +466,38 @@
           "he": "ריקודים ברשימה",
           "en": "Dances listed",
           "level": 3,
-          "fact": "1,471"
+          "fact": "1,493"
         },
         {
           "id": "researched",
           "he": "נחקרו, עם ציטוט שנבדק",
           "en": "Researched, with checked quotations",
           "level": 3,
-          "fact": "937"
+          "fact": "989"
         },
         {
           "id": "published",
           "he": "פרופיל מלא שפורסם",
           "en": "Full profiles published",
           "level": 3,
-          "fact": "787"
+          "fact": "838"
         },
         {
           "id": "queue",
           "he": "התור לריקודים הידועים שלא נחקרו",
           "en": "The queue for well-known dances never researched",
           "level": 3
+        },
+        {
+          "id": "missing",
+          "he": "מה חסר: ריקודים שמוזכרים ולא נחקרו, שלא ברשימה, וכפולים",
+          "en": "What is missing: dances named and never researched, not on the list, and doubles",
+          "level": 2,
+          "fact": "168 named and never researched (research takes them first), 46 not on the list, 31 pairs of pages for one dance"
         }
       ],
       "levels": {
-        "lowest": 3,
+        "lowest": 2,
         "highest": 3
       }
     },
@@ -475,21 +522,21 @@
           "he": "מוכנים להפעלה",
           "en": "Active-ready",
           "level": 3,
-          "fact": "70"
+          "fact": "97 (96 different dances: one is there twice)"
         },
         {
           "id": "one_short",
           "he": "חסר להם פריט אחד",
           "en": "One item short",
           "level": 3,
-          "fact": "103"
+          "fact": "110"
         },
         {
           "id": "lessons",
           "he": "שיעורים שנלמדו",
           "en": "Lessons studied",
           "level": 3,
-          "fact": "492"
+          "fact": "546"
         },
         {
           "id": "reviewed",
@@ -628,15 +675,15 @@
           "id": "canon",
           "he": "המוזיקאים והשירים שחשובים",
           "en": "The musicians and recordings that matter",
-          "level": 1,
-          "fact": "608 named; looked up in the open catalogue since 2 December (first run to be read)"
+          "level": 3,
+          "fact": "690 named; 233 found in the open catalogue, 161 with only the performer found, 147 not found"
         },
         {
           "id": "legends",
           "he": "האגדות: האזנה דרך נגן רשמי",
           "en": "The legends: heard through an official player",
-          "level": 1,
-          "fact": "a found recording gets a search address on five services and the performer's own pages"
+          "level": 3,
+          "fact": "152 dances have a recording to hear: search addresses on five services and the performer's own pages"
         },
         {
           "id": "band",
@@ -689,7 +736,7 @@
       ],
       "levels": {
         "lowest": 0,
-        "highest": 2
+        "highest": 3
       }
     },
     {
@@ -1061,6 +1108,13 @@
           "en": "The technology watch: ready for the breakthrough",
           "level": 2,
           "fact": "recheck overdue since 25 November"
+        },
+        {
+          "id": "survival",
+          "he": "כמה זמן כל סרטון, שיעור ותמונה מחזיקים",
+          "en": "How long each film, lesson, picture and recording has held",
+          "level": 2,
+          "fact": "the clock started on 2 December: 4,769 films, lessons, pictures and recordings on record"
         }
       ],
       "levels": {

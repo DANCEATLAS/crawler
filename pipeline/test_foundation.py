@@ -207,6 +207,17 @@ class CompletionTests(TemporaryProject):
         self.assertEqual((order[:2], order[2], set(order[3:])), (["famous", "loved"], "thin", {"one-lesson", "researched"}))
         self.assertEqual([d["slug"] for d in self.pick(items, 1)], ["famous"])
 
+    def test_then_the_dances_that_researched_pages_name_the_most_named_first(self):
+        # 2 December 2026: flamenco, kizomba and the polka are named by their neighbours' profiles and were never researched
+        full = {"profile": "x" * 900, "tagline": "t", "country": "c", "region": "Caribbean", "era": "e"}
+        items = [dict(full, slug="named-once", name="named-once"), dict(full, slug="hub", name="hub"), {"slug": "thin", "name": "thin", "region": "Europe"},
+                 dict(full, slug="taught", name="taught"), dict(full, slug="researched", name="researched")]
+        self.save("tutorial_results.json", {"taught": {"lessons": [{"youtube_id": "a", "pos": 1}, {"youtube_id": "b", "pos": 1}]}})
+        self.save("public/catalog/near.json", {"missing": {"named_and_never_researched": [{"slug": "hub", "named_by": 9}, {"slug": "named-once", "named_by": 1}, {"slug": "researched", "named_by": 30}]}})
+        self.save("pipeline_state/research_index.json", {"researched": {"status": "researched", "schema": 1, "researched_at": "2026-08-01"}})
+        # a dance with lessons first, then the named ones, then the old order; a page already researched earns nothing from being named
+        self.assertEqual([d["slug"] for d in self.pick(items, 5)], ["taught", "hub", "named-once", "thin", "researched"])
+
     def test_media_only_gaps_do_not_spend_research_budget(self):
         items = self.setup_queue()
         self.save("pipeline_state/episode_gaps.json", {s: ["a hero video"] for s in ("a", "b", "c", "d")})
