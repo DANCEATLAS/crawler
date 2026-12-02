@@ -1,8 +1,8 @@
 # Crank That (Soulja Boy) — episode pack
 
-*Status: draft · built 2026-12-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-02 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a hero video; licensed images (3 needed); two or more connections
+**Gaps** (handed to the research queue): licensed images (3 needed); two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** High-energy, charismatic hip-hop dance host breaking down viral cultural fads.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: How a Teenager's Bedroom Track Changed Internet Dance Forever
 NARRATION: This is Crank That (Soulja Boy). 2000s.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (xIz_gN8-Jv0)
 ON SCREEN: Title card: Crank That (Soulja Boy) · United States · 2000s
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Dancers execute the dance by bouncing back on their heels to the beat, rippling their hands, cranking their wrists in a motion resembling a motorcyclist revving a throttle, and lunging forward into a signature 'Superman pose' with one arm extended.
 NARRATION: Watch for Motorcycle Wrist Crank, Superman Pose.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (xIz_gN8-Jv0)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Flexible; danced solo or facing outward in group settings
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -318,7 +318,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performed in informal street and party attire typical of late 2000s hip-hop culture, including oversized shirts and casual urban wear. The dance was performed in social spaces, music videos, club settings, and on sports fields as celebratory gestures.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'xIz_gN8-Jv0', 'checked_by_vision_model': True, 'title': 'HOW TO DO THE SOULJA BOY (CRANK DAT) TUTORIAL'}
 Images: 0 licensed
 Footage: Funny or Die Video 31c80d61a8: Crank Dat Even Harder! — https://archive.org/details/funny_or_die_video_31c80d61a8; Soulja Boy Yule! — https://archive.org/details/acidplanet-audio-01061918; Funny or Die Video f2ccdc0d20: Soulja Boy Crank Dat Parody. By a white guy. — https://archive.org/details/funny_or_die_video_f2ccdc0d20
 Motifs: Classic mid-2000s computer monitors showing MySpace pages, Close-ups of wrist cranks and steelpan audio waveforms, Group ensemble lunging together into the Superman pose
@@ -328,9 +328,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 97 tutorial(s) of the street-urban family studied · videos studied: 97
+Source: 102 tutorial(s) of the street-urban family studied · videos studied: 102
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; step touch; one two three four; cross; one and two; let's go; lock your arms; heel toe; twist your wrist; keep your arm tense; pivot your feet; turn your torso
+Cues: 5-6-7-8; step touch; one two three four; side to side; cross; one and two; let's go; lock your arms; heel toe; side step; slide to close; collect your legs
 
 Sources (5): https://en.wikipedia.org/wiki/Crank_That_(Soulja_Boy); https://www.wikidata.org/wiki/Q2329163; https://es.wikipedia.org/wiki/Crank_That_(Soulja_Boy); https://fr.wikipedia.org/wiki/Crank_That_(Soulja_Boy); https://it.wikipedia.org/wiki/Crank_That_(Soulja_Boy)

@@ -121,5 +121,37 @@
   ],
   "distinctive_method": "The teacher emphasizes the emotional and liberating aspects of the dance to help students connect with their cultural heritage."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-02T04:55:19Z",
+  "window": {
+   "start_s": 53,
+   "end_s": 533,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a report on teaching Moutya in schools, but no dance teacher is breaking down the steps in a tutorial format.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video is a news report about the Moutya dance and does not contain a step-by-step tutorial.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

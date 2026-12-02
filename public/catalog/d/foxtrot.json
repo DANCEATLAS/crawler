@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "foxtrot",
  "name": "Foxtrot",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -11,7 +11,10 @@
   "slug": "foxtrot",
   "name": "Foxtrot",
   "country": "United States",
+  "country_code": "US",
+  "flag_emoji": "🇺🇸",
   "region": "North America",
+  "family": "ballroom-partner",
   "era": "1914",
   "tagline": "1914 New York — Harry Fox's smooth steps gave Big Band America its movement.",
   "profile": "The foxtrot is a smooth, progressive dance characterized by long, continuous flowing movements across the dance floor. It is danced to big band (usually vocal) music. The dance is similar in its look to waltz, although the rhythm is in a 44 time signature instead of 34. Developed in the 1910s, the foxtrot reached its height of popularity in the 1930s and remains practiced today.",
@@ -36,7 +39,13 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Foxtrot",
-   "Source: Foxtrot on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Foxtrot"
+   "Source: Foxtrot on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Foxtrot",
+   "https://www.wikidata.org/wiki/Q245418",
+   "https://es.wikipedia.org/wiki/Foxtrot_(baile)",
+   "https://fr.wikipedia.org/wiki/Slow_fox",
+   "https://pt.wikipedia.org/wiki/Foxtrote",
+   "https://de.wikipedia.org/wiki/Foxtrott",
+   "https://archive.org/details/ERIC_ED146720"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Foxtrot",
   "wikidata_qid": "Q245418",
@@ -104,6 +113,34 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-02T04:04:11Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The foxtrot emerged onto the American dance scene in 1914, establishing itself as a defining movement of the twentieth-century ballroom era. Characterized by long, continuous flowing movements, the dance quickly caught the attention of cultural icons Vernon and Irene Castle, who refined its style and introduced a signature grace. Historical accounts trace its rhythmic roots to African American social clubs, where dancers had performed similar steps for over a decade. Bandleader James Reese Europe played W.C. Handy's 'The Memphis Blues' at a slower tempo during breaks from the fast-paced Castle Walk, inspiring the creation of a slower partner dance initially dubbed the 'Bunny Hug' before being renamed the foxtrot. Over subsequent decades, masters like Arthur Murray standardized its footwork, dividing the tradition into distinct regional and technical paths.\n\nTechnically, the foxtrot is danced counter-clockwise around the floor in a 4/4 meter. It evolved into three primary styles: the American Social Style, the American Continuity Style, and the International Style (often called Slowfox). The American Social Style emphasizes closing the feet at the end of figures, making it ideal for crowded rooms. The American Continuity Style requires dancers to pass their feet, creating rapid, uninterrupted progression suitable for stage and competitive performance. The International Style mandates constant body contact between partners, incorporating complex heel turns and a precise slow-quick-quick rhythmic structure that demands exceptional technical discipline. Throughout its history, the dance demonstrated remarkable adaptability, maintaining its massive popularity through the swing era and even being used by record labels to classify early rock and release milestones like Bill Haley's 'Rock Around the Clock.' Today, whether executed in bronze-level social settings or championship international competitions, the foxtrot endures as a pinnacle of partnered floorcraft.",
+  "album_candidates": [
+   {
+    "title": "The Memphis Blues",
+    "artist": "James Reese Europe",
+    "source": "https://en.wikipedia.org/wiki/Foxtrot",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Foxtrot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Foxtrot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 600,
+    "height": 781,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "F. J. A. Forster / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFoxtrot.jpg",
+    "description": "Public domain. Created before 1923. Foxtrot.\n\n\nPublic domainPublic domainfalsefalse\n\n\n\n\n\n\nThe author died in 1915, so this work is in the public domain in its country of origin and other countries and areas where the copyright term is the author's life plus 70 years or fewer.\n\n\nThis work is in the public domain in the United States because it was published (or registered with the U.S. Copyright Of"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "tutorials": [
    {
     "youtube_id": "RYWZYILLxfI",
@@ -156,6 +193,246 @@
    "jive"
   ]
  },
- "fingerprint": "ca5b14f8f220967f",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "The foxtrot premiered in 1914 in the United States, drawing on African American social dance traditions documented by Vernon Castle and Betty Lee. W.C. Handy noted his 'The Memphis Blues,' played slowly by James Reese Europe, served as a direct musical inspiration. Originally named the 'Bunny Hug,' it was renamed mid-ocean via wireless by Vernon and Irene Castle. Arthur Murray later standardized the form, incorporating tango positions.",
+   "how_it_is_danced": "Couples progress in a counter-clockwise direction around the dance floor using a 4/4 meter. Depending on the style, dancers either close their feet at the end of figures (American Social Style) or pass their feet continuously (American Continuity and International styles). Basic rhythmic units follow a slow-slow-quick-quick or slow-quick-quick structure.",
+   "music_and_instruments": "The dance is traditionally accompanied by big band music, originating from ragtime accompaniments in the early twentieth century. It utilizes a 4/4 time signature with tempos varying by style, featuring brass, woodwinds, and rhythm sections supporting vocal or instrumental arrangements.",
+   "costume_and_setting": "Practiced primarily in ballrooms, social dance halls, and competitive arenas. Attire ranges from casual evening wear for social settings to formal evening gowns and tailored tailsuits for international standard competitions.",
+   "occasions_and_meaning": "Originally a social craze in vaudeville and cabarets, the foxtrot transitioned into a staple of American musical theater, social parties, and international ballroom sports championships.",
+   "notable_figures": "Key figures include vaudevillian Harry Fox, performers Vernon and Irene Castle, bandleader James Reese Europe, blues composer W.C. Handy, and dance educator Arthur Murray.",
+   "regional_variants": "Three main variants exist: American Social Foxtrot (bronze level, closed feet), American Continuity Style (silver level and above, passing feet), and International Style / Slowfox (constant body contact, heel turns, strict ISTD syllabus).",
+   "lineage": "Developed from ragtime-era steps, the Castle Walk, and the One-step, the foxtrot subsequently branched into the quickstep and influenced modern social partner dances."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Forward step on the left foot (slow)",
+    "Forward step on the right foot (slow)",
+    "Side-close step to the left (quick, quick)"
+   ],
+   "rhythm": "4/4 meter structured in six-count or eight-count figures using slow and quick values",
+   "formation": "Couples in closed or open ballroom frame progressing counter-clockwise",
+   "level_notes": "Divided into syllabus levels from Bronze (beginner social style) to Silver and Gold (continuity styles) up to open championship levels."
+  },
+  "claims": [
+   {
+    "text": "The foxtrot is characterized by smooth, continuous progressive movements across the dance floor.",
+    "source": "https://en.wikipedia.org/wiki/Foxtrot"
+   },
+   {
+    "text": "The dance premiered in 1914 and was popularized by Vernon and Irene Castle.",
+    "source": "https://en.wikipedia.org/wiki/Foxtrot"
+   },
+   {
+    "text": "African American dancers are credited as the true source of the foxtrot by multiple historical figures.",
+    "source": "https://en.wikipedia.org/wiki/Foxtrot"
+   },
+   {
+    "text": "W.C. Handy noted that The Memphis Blues inspired the rhythm of the foxtrot.",
+    "source": "https://en.wikipedia.org/wiki/Foxtrot"
+   },
+   {
+    "text": "Der Foxtrott gehört zu den Standardtänzen des Welttanzprogramms.",
+    "source": "https://de.wikipedia.org/wiki/Foxtrott"
+   },
+   {
+    "text": "Le slow fox est une danse de salon progressive caractérisée par de longs mouvements fluides.",
+    "source": "https://fr.wikipedia.org/wiki/Slow_fox"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Foxtrot.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Foxtrot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Foxtrot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 600,
+    "height": 781,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "F. J. A. Forster",
+    "description": "Public domain. Created before 1923. Foxtrot.\n\n\nPublic domainPublic domainfalsefalse\n\n\n\n\n\n\nThe author died in 1915, so this work is in the public domain in its country of origin and other countries and areas where the copyright term is the author's life plus 70 years or fewer.\n\n\nThis work is in the public domain in the United States because it was published (or registered with the U.S. Copyright Of",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFoxtrot.jpg",
+    "attribution": "F. J. A. Forster / Wikimedia Commons / Public domain"
+   }
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "4/4",
+   "rhythm_pattern": "slow (2 counts), slow (2 counts), quick (1 count), quick (1 count)",
+   "instruments": [
+    "big band brass",
+    "woodwinds",
+    "rhythm section"
+   ],
+   "vocal_style": "usually vocal or instrumental big band arrangement",
+   "musical_form": "standard song form",
+   "mood_keywords": [
+    "smooth",
+    "elegant",
+    "sophisticated",
+    "swinging"
+   ],
+   "reference_recordings": [
+    {
+     "title": "The Memphis Blues",
+     "artist": "James Reese Europe"
+    },
+    {
+     "title": "Rock Around the Clock",
+     "artist": "Bill Haley and His Comets"
+    }
+   ],
+   "sound_description": "Steady, sweeping big band swing arrangements featuring soaring brass melodies and a rhythmic four-four pulse designed to sustain continuous forward travel."
+  },
+  "movement_profile": {
+   "posture": "Upright, frame maintained through the arms with optional or continuous body contact depending on style",
+   "footwork": "Heel leads on forward steps and toe-heel action on backward steps, closing or passing feet depending on style variant",
+   "arms_and_hands": "Firm ballroom frame with the leader's right hand on the follower's back and left hand holding the follower's right hand at eye level",
+   "hips_and_torso": "Controlled torso alignment moving progressively across the floor without vertical bouncing",
+   "formation_and_space": "Counter-clockwise progression around the perimeter of the dance floor",
+   "partnering": "Closed or open partner connection led through frame or body contact",
+   "tempo_feel": "Sustained, gliding progression across measures",
+   "signature_moves": [
+    {
+     "name": "Feather Step",
+     "description": "An international style footwork pattern creating a gentle curving movement."
+    },
+    {
+     "name": "Three Step",
+     "description": "Three consecutive progressive steps forward maintaining frame."
+    }
+   ],
+   "levels_and_jumps": "Low level floorcraft with no jumps or aerial movements permitted",
+   "difficulty": "advanced",
+   "what_to_avoid": "Up-and-down bouncing or hopping of the head and body, especially during side steps."
+  },
+  "episode_brief": {
+   "title_hook": "The 1914 Trot That Conquered the Ballroom",
+   "logline": "Discover how a New York vaudeville craze transformed ragtime rhythms into the smoothest glide in Big Band history.",
+   "beats": [
+    "Introduction to the 1914 New York ballroom scene and Harry Fox.",
+    "The influence of African American social clubs on Vernon and Irene Castle.",
+    "James Reese Europe slowing down 'The Memphis Blues.'",
+    "The technical split between American social, continuity, and international styles.",
+    "Demonstration of the basic six-count box and side-close step."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Bronze",
+     "goal": "Master the basic American Social footwork and rhythm.",
+     "drills": [
+      "Forward and back walking steps",
+      "Side-close timing drills",
+      "Alternating quarter turns"
+     ]
+    },
+    {
+     "level": "Silver",
+     "goal": "Transition from closed steps to passing footwork.",
+     "drills": [
+      "Open box turns",
+      "Open twinkles",
+      "Position changes"
+     ]
+    },
+    {
+     "level": "Gold",
+     "goal": "Execute international style continuous body contact and heel turns.",
+     "drills": [
+      "Feather step execution",
+      "Reverse turns with heel leads",
+      "Weave patterns"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Vintage 1910s sheet music and ballroom photographs",
+    "Big band orchestra instruments in motion",
+    "Footwork diagrams on polished wooden floors"
+   ],
+   "instructor_persona": "A precise, elegant ballroom instructor emphasizing musical phrasing and floorcraft.",
+   "music_cue": "A medium-tempo big band arrangement in 4/4 time with a prominent walking bassline."
+  },
+  "connections": [
+   {
+    "name": "Quickstep",
+    "relation": "variant",
+    "note": "Developed as the faster, running counterpart to the slow foxtrot."
+   },
+   {
+    "name": "Waltz",
+    "relation": "sibling",
+    "note": "Shares progressive ballroom spatial patterns but differs in 4/4 meter versus 3/4 meter."
+   },
+   {
+    "name": "Tango",
+    "relation": "influence",
+    "note": "Adopted shared closed-position framing characteristics through Arthur Murray's standardization."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated rhythmic upper body swaying and arm framing following the 4/4 pulse.",
+    "standing_version": "Supported walking steps holding onto a stationary bar or partner, omitting deep knee flexions.",
+    "tempo_and_range": "Reduced tempo with shortened step lengths performed in place.",
+    "counts": "Simplified 4-count walking rhythm.",
+    "avoid": [
+     "heel turns",
+     "rapid pivots",
+     "unsupported balance shifts"
+    ]
+   },
+   "children": {
+    "game_version": "A follow-the-leader gliding game across marked floor squares.",
+    "duration_minutes": "5",
+    "counts": "Simple 4-beat walking counts.",
+    "avoid": [
+     "complex frame requirements",
+     "body contact mandates"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-02T04:04:11Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ]
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 3,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/foxtrot.json"
+ },
+ "fingerprint": "5edb6fd353df7f4e",
+ "updated": "2026-12-02"
 }

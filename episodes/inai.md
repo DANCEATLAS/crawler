@@ -1,6 +1,6 @@
 # Inai — episode pack
 
-*Status: draft · built 2026-12-01 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-02 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures
 
@@ -8,7 +8,7 @@
 **Instructor:** A cultural historian or traditional Malay dance practitioner.
 **Say it:** Inai, Terinai
 
-## Episode 1 · Meet Inai · 9 min
+## Episode 1 · Meet Inai · 8 min
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Royal Bend: Inside the Inai Court Dance
@@ -73,14 +73,10 @@ NARRATION: Inai is influence of Silat: Inai incorporates dance movements found i
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
-### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, one step. Continuous circular movement
-NARRATION: Intricate finger and hand gestures
-NARRATION: Count it: .
-NARRATION: Chapter 1 takes it slowly from here.
-ON SCREEN: Instructor, front view, slow
-ON SCREEN: Count on screen
-MUSIC: lesson_slow
+### 9. A respectful note (30 s) · `first_step`
+NARRATION: The dance is a restricted court tradition reserved for specific royal ceremonies; outsiders should observe with respect and refrain from attempting to perform the acrobatic bending without professional guidance.
+ON SCREEN: Calm wide shot, no demonstration
+MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Discover the rare Malay court tradition of Inai, where acrobatic flexibility meets royal ceremony.
@@ -88,211 +84,7 @@ NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
-## Chapter 1 · First steps — Understand the circular movement flow · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Understand the circular movement flow.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A cultural historian or traditional Malay dance practitioner.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Standing, with an acrobatic backward arch.
-NARRATION: Intricate finger and hand gestures.
-NARRATION: Continuous circular movement; torso arches backward.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Continuous circular movement
-NARRATION: Step 2: Intricate finger and hand gestures
-NARRATION: Drill: Slow circular walking
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Acrobatic backward bending
-NARRATION: Drill: Basic hand gesture isolation
-ON SCREEN: Instructor front and back view; slow, then half tempo
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Do not attempt the backward bending without proper physical training and supervision.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand gestures while seated in a supportive chair. · For children: A garden-based movement game focusing on the 'flower picking' aspect of the Perak variant.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand gestures while seated in a supportive chair. · For children: A garden-based movement game focusing on the 'flower picking' aspect of the Perak variant. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Understand the circular movement flow.
-NARRATION: Inai is reserved for royal events, including weddings, coronations, and circumcision ceremonies for the children of palace dignitaries.
-NARRATION: Next: Chapter 2.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 2 · Building the dance — Integrate Silat-inspired arm movements · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: Integrate Silat-inspired arm movements.
-NARRATION: Level: Intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A cultural historian or traditional Malay dance practitioner.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Standing, with an acrobatic backward arch.
-NARRATION: Intricate finger and hand gestures.
-NARRATION: Continuous circular movement; torso arches backward.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Continuous circular movement
-NARRATION: Step 2: Intricate finger and hand gestures
-NARRATION: Drill: Arm flow coordination
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3: Acrobatic backward bending
-NARRATION: Bending: The dancer arches their body backward while standing until their face looks toward the floor.
-NARRATION: Drill: Stance maintenance
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Do not attempt the backward bending without proper physical training and supervision.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand gestures while seated in a supportive chair. · For children: A garden-based movement game focusing on the 'flower picking' aspect of the Perak variant.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand gestures while seated in a supportive chair. · For children: A garden-based movement game focusing on the 'flower picking' aspect of the Perak variant. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Palace throne room or palace garden.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Integrate Silat-inspired arm movements.
-NARRATION: Next: Chapter 3.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
-
-## Chapter 3 · Dancing it fully — Controlled backward arching · 13 min
-
-### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: Controlled backward arching.
-NARRATION: Level: Advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A cultural historian or traditional Malay dance practitioner.
-ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
-MUSIC: theme (10 s) then silence
-
-### 2. Body and posture (60 s) · `body`
-NARRATION: Standing, with an acrobatic backward arch.
-NARRATION: Intricate finger and hand gestures.
-NARRATION: Continuous circular movement; torso arches backward.
-ON SCREEN: Instructor front then side view; freeze-frame on validated posture
-MUSIC: silence
-
-### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
-NARRATION: Clap it first, then step it in place.
-ON SCREEN: Counts on screen, flashing on the beat
-ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
-MUSIC: lesson_slow (clicks only until the step lands)
-NEEDS: tempo, meter
-
-### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Intricate finger and hand gestures
-NARRATION: Step 2: Acrobatic backward bending
-NARRATION: Drill: Spine flexibility exercises
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
-ON SCREEN: Counts on screen
-MUSIC: lesson_slow
-
-### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Bending: The dancer arches their body backward while standing until their face looks toward the floor.
-NARRATION: Drill: Controlled backward leaning with support
-ON SCREEN: Instructor front and back view; slow, then half tempo
-ON SCREEN: Name of the signature move on screen
-MUSIC: lesson_slow
-
-### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Slow first.
-NARRATION: Now half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
-ON SCREEN: Split screen: front view / back view
-ON SCREEN: Tempo label changes: slow → half → full
-MUSIC: lesson_slow then lesson_full
-
-### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Do not attempt the backward bending without proper physical training and supervision.
-ON SCREEN: Side-by-side: source-supported correction
-ON SCREEN: Options card: Seated or supported option: Perform hand gestures while seated in a supportive chair. · For children: A garden-based movement game focusing on the 'flower picking' aspect of the Perak variant.
-MUSIC: silence
-OPTIONS: Seated or supported option: Perform hand gestures while seated in a supportive chair. · For children: A garden-based movement game focusing on the 'flower picking' aspect of the Perak variant. (options are derived teaching suggestions, not facts from the sources)
-
-### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
-NARRATION: Full tempo, the whole sequence, twice. Formation: Palace throne room or palace garden.
-ON SCREEN: Wide shot, instructor and two students
-ON SCREEN: Track: lesson_full (tempo MISSING)
-MUSIC: lesson_full
-
-### 9. Recap (40 s) · `close`
-NARRATION: You can now: Controlled backward arching.
-NARRATION: The dance draws from Mak Yong and Silat.
-NARRATION: You know the dance. Go and dance it with people.
-ON SCREEN: Recap card with the counts
-ON SCREEN: Next chapter card
-MUSIC: theme (10 s)
+## Chapters — withheld: sacred or restricted dance — Episode 1 only
 
 ## Music brief (original, copyright-free)
 
@@ -317,9 +109,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 22 tutorial(s) of the classical-court family studied · videos studied: 22
+Source: 28 tutorial(s) of the classical-court family studied · videos studied: 28
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1; 2; 3; 4; 5; 6; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked; paso delante; paso detrs
+Cues: one two; 1; 2; 3; 4; 5; 6; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked; paso delante
 
 Sources (2): https://en.wikipedia.org/wiki/Inai_(dance); https://www.wikidata.org/wiki/Q7447155

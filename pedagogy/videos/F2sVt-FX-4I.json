@@ -106,5 +106,123 @@
   ],
   "distinctive_method": "Teaching in trios ('Troika' formation) with structured turning and wheeling patterns."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-02T04:54:33Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4 / left-right-left",
+    "steps": [
+     {
+      "t": "0:19",
+      "name": "three steps and tap",
+      "counts": "1-2-3-4",
+      "feet": "three steps starting on left, then touch",
+      "body": "hands held in threes"
+     },
+     {
+      "t": "0:21",
+      "name": "left right left right",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "alternating steps starting left",
+      "body": "walking in a circle"
+     },
+     {
+      "t": "0:27",
+      "name": "turn under",
+      "counts": "1-2-3-4",
+      "feet": "marching in place or stepping in circle",
+      "body": "women turn under raised arms, then circle"
+     }
+    ],
+    "pattern": "Groups of three dancers hold hands, step three times with a tap, walk in a circle, and the women turn under arms.",
+    "cannot_tell": "language spoken except numbers and left/right",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "0:20",
+      "name": "Left-right-left-right",
+      "counts": "1-2-3-4",
+      "feet": "Step left, right, left, right",
+      "body": "Travel in a circle"
+     },
+     {
+      "t": "0:27",
+      "name": "Turn",
+      "counts": "1-2-3-4",
+      "feet": "Step in place",
+      "body": "The man raises his left arm, the first woman goes under, then the second woman goes under"
+     },
+     {
+      "t": "0:32",
+      "name": "Circle",
+      "counts": "",
+      "feet": "Step in place",
+      "body": "The three dancers hold hands and circle"
+     },
+     {
+      "t": "1:08",
+      "name": "Mike",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Step left, right, left, right, left, right, left, right",
+      "body": "Travel in a circle"
+     },
+     {
+      "t": "1:12",
+      "name": "Turn",
+      "counts": "1-2-3-4",
+      "feet": "Step in place",
+      "body": "The man raises his left arm, the first woman goes under, then the second woman goes under"
+     },
+     {
+      "t": "1:24",
+      "name": "Hop",
+      "counts": "1-2-3-4",
+      "feet": "Hop on left, right, left, right",
+      "body": "Travel in a circle"
+     },
+     {
+      "t": "1:27",
+      "name": "Left-right-left, right-left-right",
+      "counts": "1-2-3-4-5-6",
+      "feet": "Step left, right, left, right, left, right",
+      "body": "Travel in a circle"
+     },
+     {
+      "t": "1:30",
+      "name": "Turn",
+      "counts": "1-2-3-4",
+      "feet": "Step in place",
+      "body": "The man raises his left arm, the first woman goes under, then the second woman goes under"
+     },
+     {
+      "t": "1:43",
+      "name": "Circle",
+      "counts": "",
+      "feet": "Step in place",
+      "body": "The three dancers hold hands and circle"
+     }
+    ],
+    "pattern": "The dance consists of a travel step in a circle, a turn under the man's arm, and a circle, which repeats.",
+    "cannot_tell": "The speed of the music and the language of the teacher's counting.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.64
+ }
 }

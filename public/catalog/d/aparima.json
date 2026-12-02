@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "aparima",
  "name": "Aparima",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PF"
@@ -12,15 +12,19 @@
   "name": "Aparima",
   "country": "French Polynesia",
   "country_code": "PF",
+  "flag_emoji": "🇵🇫",
   "region": "Tahiti",
+  "family": "folk-circle",
   "era": "Traditional to present",
-  "tagline": "Graceful Tahitian story-telling hand dance.",
-  "profile": "The aparima (apa 'movement/mimic' + rima 'hands') is a gesture dance from Tahiti and the Cook Islands in which the hands narrate a story, close in spirit to hula and the Tongan tauolunga. Two types exist: aparima vava (mute pantomime, often kneeling, accompanied by pahu and toere) and aparima himene (sung, with stringed instruments such as guitar/ukulele). Costuming is a pareu or cloth dress; gestures are descriptive, symbolic or ornamental (English Wikipedia; Tahiti dance online).",
-  "insight": "Unlike the oteea, the aparima is soft and narrative - the only Tahitian form always meant to pantomime an actual story (Tahiti dance online).",
+  "tagline": "A Tahitian and Cook Islands group hand-dance that tells stories through gesture.",
+  "profile": "The aparima is a traditional group dance from Tahiti and the Cook Islands characterized by expressive hand gestures that narrate daily occupations and ancient legends. Its name combines apa, meaning mimic or gesture, and rima, meaning hands. Performed in two primary styles—the sung aparima hīmene and the instrumental aparima vāvā—it integrates European stringed instruments with traditional Tahitian percussions. Unlike faster indigenous forms, it offers a slower, narrative-driven kinetic experience.",
+  "insight": "In the silent aparima vāvā, performers sit motionless on the floor like the Tongan māʻuluʻulu, letting only their hands narrate ancient myths without a single sung word.",
   "aliases": [
    "aparima",
    "kaparima (Rarotongan)",
-   "aparima himene"
+   "aparima himene",
+   "kaparima",
+   "aparima vava"
   ],
   "related": [
    "oteea",
@@ -30,7 +34,10 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/'Aparima",
-   "https://tahitidanceonline.com/aparima/"
+   "https://tahitidanceonline.com/aparima/",
+   "https://en.wikipedia.org/wiki/%CA%BBAparima",
+   "https://www.wikidata.org/wiki/Q2858132",
+   "https://fr.wikipedia.org/wiki/Aparima"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/'Aparima",
   "wikidata_qid": "Q2858132",
@@ -38,10 +45,17 @@
   "hero_video_youtube_id": "BrhPHdqzuzw",
   "lat": -17.65,
   "lng": -149.45,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.7,
+  "last_researched_at": "2026-12-02T04:02:33Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The ʻaparima, also known in Rarotonga as the kaparima, originates from Tahiti and the Cook Islands. It is closely linked to the broader tradition of 'ori tahiti and shares conceptual ties with the Hawaiian hula and the Tongan tauʻolunga. As a traditional storytelling medium, its very name defines its kinetic purpose: ʻapa denotes mimics or gestures, while rima refers to the hands. Throughout history, communities have preserved this narrative art form through generations, with modern presentations appearing at cultural gatherings such as the Heiva i Tahiti, where groups like O'Tahiti E showcase the repertoire. Early documentarians such as Patrick O'Reilly noted its distinct place in Tahitian dance history. The dance is predominantly a group performance characterized by a slower rhythm compared to other rapid Tahitian forms like the ’otea. Dancers use expressive arm and hand movements to recount stories, dividing the tradition into two primary styles: the ʻaparima hīmene and the ʻaparima vāvā. In performances, participants can stand or remain seated, particularly during the silent ʻaparima vāvā, drawing a structural parallel to the Tongan māʻuluʻulu. The spatial formation is typically collective, with groups executing synchronous gestures that translate oral traditions into visible choreography. Footwork, posture, and precise spatial patterns beyond general group positioning are not described in sources. Musical accompaniment for the ʻaparima is diverse, blending European-introduced strings with traditional Polynesian percussion. The instrumentation frequently features the ukulele and sometimes the guitar, which accompany group singing in the hīmene variant. These melodic elements are joined by traditional percussion instruments such as the toʻere and the pahu. In the silent ʻaparima vāvā, singing is absent, and the choreography relies entirely on instrumental music without vocal performance. Costuming for the ʻaparima departs from standard Tahitian practice. Unlike other dances that utilize alternative ensembles, the ʻaparima is more frequently performed with dancers dressed in pāreu and maro. The setting ranges from traditional community spaces to festival stages like the Heiva i Tahiti, where performance troupes present their interpretations under theatrical or open-air conditions. The thematic core of the ʻaparima lies in narrative representation. The stories depicted through the hand movements are drawn directly from daily traditional occupations or ancient myths. By combining vocal refrains, instrumental accompaniment, and gestural pantomime, the dance serves as a living archive of community memory, legends, and daily island life. Specific individual soloists are not detailed in the primary texts, but cultural groups and authorities are noted. The performance group O'Tahiti E is documented for presenting the aparima, and Gilles Holande performed at the Heiva i Tahiti in 1989. Patrick O'Reilly is recognized as a historical documentarian of Tahitian dance. Regional variations span Tahiti and the Cook Islands. In Rarotonga, the form is known as the kaparima. Stylistic variations also divide the tradition into the sung ʻaparima hīmene and the instrumental, silent ʻaparima vāvā, which can be performed in a seated posture. The lineage of the ʻaparima connects it to 'ori tahiti as a subclass, with stylistic affinities to the Hawaiian hula, the Tongan tauʻolunga, and the Tongan māʻuluʻulu in its seated variant.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -97,6 +111,188 @@
    "hivinau",
    "hula"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The ʻaparima originates from Tahiti and the Cook Islands, rooted in the broader tradition of 'ori tahiti. Documented historically by scholars such as Patrick O'Reilly, the dance has evolved into a staple performance genre showcased by troupes like O'Tahiti E and featured at events like the Heiva i Tahiti.",
+   "how_it_is_danced": "Performed primarily by groups, the dance relies on slower rhythms where arms and hands describe narrative stories. It manifests in two styles: the sung aparima hīmene and the instrumental aparima vāvā. Performers can stand or sit, resembling the Tongan māʻuluʻulu.",
+   "music_and_instruments": "Instrumentation combines the ukulele and sometimes the guitar with traditional Polynesian percussions including the toʻere and the pahu. The aparima hīmene includes vocal singing, whereas the aparima vāvā uses instrumental music without singing.",
+   "costume_and_setting": "Dancers are more frequently dressed in pāreu and maro compared to other Tahitian dance forms. Performances occur in community settings as well as formal festival stages.",
+   "occasions_and_meaning": "The dance functions as a visual narrative medium, depicting stories taken from daily traditional occupations or ancient myths.",
+   "notable_figures": "Cultural groups like O'Tahiti E, performers such as Gilles Holande at the Heiva i Tahiti 1989, and documentarian Patrick O'Reilly are associated with the tradition.",
+   "regional_variants": "The dance spans Tahiti and the Cook Islands, where it is known as kaparima in Rarotonga. It further divides into the sung hīmene and silent vāvā variants.",
+   "lineage": "Classified as a subclass of Tahitian dance, sharing conceptual ties with the Hawaiian hula, Tongan tauʻolunga, and Tongan māʻuluʻulu."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Group hand and arm gesture performance (apa and rima)",
+    "Seated or standing group formation movement"
+   ],
+   "rhythm": "Slower rhythm compared to oteea, accompanied by strings and percussion",
+   "formation": "Group dance, can be performed seated or standing",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "The aparima is a dance from Tahiti and the Cook Islands where hand gestures are central.",
+    "source": "https://en.wikipedia.org/wiki/%CA%BBAparima"
+   },
+   {
+    "text": "There are two distinct types: the sung aparima himene and the silent aparima vava.",
+    "source": "https://en.wikipedia.org/wiki/%CA%BBAparima"
+   },
+   {
+    "text": "Stories depicted in the dance come from daily traditional occupations or ancient myths.",
+    "source": "https://en.wikipedia.org/wiki/%CA%BBAparima"
+   },
+   {
+    "text": "The aparima vava can be performed seated like the Tongan ma'ulu'ulu.",
+    "source": "https://en.wikipedia.org/wiki/%CA%BBAparima"
+   },
+   {
+    "text": "Le aparima est une danse polynésienne liée au ori tahiti.",
+    "source": "https://fr.wikipedia.org/wiki/Aparima"
+   },
+   {
+    "text": "It is a group dance with a slower rhythm featuring ukulele, guitar, singing, to'ere, and pahu.",
+    "source": "https://fr.wikipedia.org/wiki/Aparima"
+   },
+   {
+    "text": "The dance has been presented by the group O'Tahiti E.",
+    "source": "https://fr.wikipedia.org/wiki/Aparima"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific footwork counts and posture descriptions are absent from the sources.",
+   "Detailed musical meter and tempo BPM are not documented."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "ukulele",
+    "guitar",
+    "to'ere",
+    "pahu"
+   ],
+   "vocal_style": "sung (in aparima himene)",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "narrative",
+    "slower",
+    "sung",
+    "instrumental"
+   ],
+   "reference_recordings": [],
+   "sound_description": "Characterized by a slower rhythm featuring the ukulele, sometimes the guitar, group singing, and the rhythmic beat of to'ere and pahu percussions."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "arms and hands describe narrative gestures (apa for gestures, rima for hands)",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "group dance, can be performed seated",
+   "partnering": "not described in sources",
+   "tempo_feel": "slower rhythm",
+   "signature_moves": [],
+   "levels_and_jumps": "can be performed seated or standing",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Hand Language of Tahiti",
+   "logline": "Discover the aparima, a Tahitian and Cook Islands storytelling dance where every hand movement narrates ancient myths.",
+   "beats": [
+    "Introduction to the aparima and its meaning: hand mimics.",
+    "Comparing the sung aparima hīmene with the silent aparima vāvā.",
+    "Observing group formations and seated performance styles.",
+    "Listening to the blend of ukulele, guitar, to'ere, and pahu.",
+    "Examining traditional pāreu and maro costumes."
+   ],
+   "lesson_ladder": [],
+   "visual_motifs": [
+    "Dancers' hands gesturing in unison",
+    "Ukulele and percussion instruments",
+    "Pāreu costumes",
+    "Seated performance formation"
+   ],
+   "instructor_persona": "A respectful cultural practitioner grounded in Tahitian dance traditions.",
+   "music_cue": "Ukulele strum blending into to'ere percussion beats."
+  },
+  "connections": [
+   {
+    "name": "hula",
+    "relation": "influence",
+    "note": "Close in spirit to Hawaiian hula."
+   },
+   {
+    "name": "tauolunga",
+    "relation": "sibling",
+    "note": "Close in spirit to the Tongan tauolunga."
+   },
+   {
+    "name": "oteea",
+    "relation": "variant",
+    "note": "Group dance related to 'ori tahiti, but with a slower rhythm and narrative focus."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Already documented in sources as a seated performance style (aparima vāvā)",
+    "standing_version": "Standing group formation with reduced range",
+    "tempo_and_range": "Slower tempo, reduced arm range",
+    "counts": "not described in sources",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "Hand gesture storytelling game",
+    "duration_minutes": "5",
+    "counts": "not described in sources",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-02T04:02:33Z",
+  "qc_score": 9.7
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -164,6 +360,15 @@
    }
   }
  ],
- "fingerprint": "ae4bd77fd323553a",
- "updated": "2026-11-24"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 8,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/aparima.json"
+ },
+ "fingerprint": "39fd80877c1ee36e",
+ "updated": "2026-12-02"
 }

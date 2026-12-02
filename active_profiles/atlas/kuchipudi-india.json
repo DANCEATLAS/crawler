@@ -1,0 +1,175 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "balance",
+          "knees",
+          "deep squats"
+        ],
+        "counts": "Basic 4-count rhythm patterns.",
+        "duration_minutes": "15",
+        "game_version": "A rhythm-clapping and storytelling gesture game mimicking character introductions."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "balance",
+          "knees",
+          "spine",
+          "jumps"
+        ],
+        "counts": "Simplified 4-count or 8-count slow pacing.",
+        "seated_version": "Seated upper-body mudra and facial expression practice performed in a stable chair.",
+        "standing_version": "Supported standing practice using a barre or stable surface, omitting deep squats and plate balancing.",
+        "tempo_and_range": "Reduced tempo and shortened range of motion focusing on gentle arm and hand coordination."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Intricate hand gestures (mudras) combined with expressive arm lines to convey narrative meaning.",
+      "difficulty": "advanced",
+      "footwork": "Dynamic adavus including Chaukam, Katteranatu, Kuppi Adugu, Ontaduvu, Jaraduvu, and Pakkanatu.",
+      "formation_and_space": "Expansive stage movements with dynamic spatial patterns ranging from solo positioning to large theatrical ensembles.",
+      "hips_and_torso": "Supple, flexible torso movements with fluid upper-body flexibility distinguishing it from more geometric styles.",
+      "levels_and_jumps": "Utilizes floor levels, half-squats, and upright standing postures with agile turns and footwork strikes.",
+      "partnering": "Solo, duo, or ensemble character interactions based on dramatic roles.",
+      "posture": "Ardhamandali (aramadi), a half-sitting partial squat with knees flexed outward.",
+      "signature_moves": [
+        {
+          "description": "Dancing while balancing atop the raised rim of a brass plate, often while carrying a pot of water on the head.",
+          "name": "Tarangam"
+        }
+      ],
+      "tempo_feel": "Shifts dynamically from fast, brilliant pure rhythm (nritta) to slow, lyrical expressive mime (nritya).",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Mridangam",
+        "Flute",
+        "Veena",
+        "Tambura",
+        "Violin",
+        "Cymbals"
+      ],
+      "meter": "Carnatic talas",
+      "mood_keywords": [
+        "devotional",
+        "brilliant",
+        "lyrical",
+        "energetic",
+        "sensual"
+      ],
+      "musical_form": "Song-and-dance compositions (darus, padams, tillanas, tarangams).",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic syllables (jatis) and solfa passages set to South Indian percussion.",
+      "sound_description": "Vibrant Carnatic vocal melodies in Telugu supported by resonant mridangam drumbeats, soaring flute notes, plucked strings of the veena and tambura, and crisp rhythmic cueing.",
+      "tempo_bpm": "",
+      "vocal_style": "Carnatic classical vocal performance in the Telugu language."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Ardhamandali half-sitting posture setup",
+        "Chaukam basic stepping pattern",
+        "Katteranatu footwork unit",
+        "Kuppi Adugu movement",
+        "Tarangam brass plate balance progression"
+      ],
+      "formation": "Solo performance, duos, or group theatrical formations on stage.",
+      "level_notes": "Formal training typically requires extensive rigorous practice over several years, progressing from pure rhythm drills to expressive mime and balancing feats.",
+      "rhythm": "Carnatic rhythmic cycles (talas) accompanied by mridangam and vocal solfa syllables (jatis)."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "89b40886ce49ef683dc05225845ea3120c2bbdb612abe6fad282ceea1781bd95",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter",
+      "Investigate: What specific sensor tolerances are required to accurately evaluate student adherence to the ardhamandali posture during interactive sessions? Evidence needed: Biomechanic studies or pose-estimation datasets for Indian classical dance forms."
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do contemporary digital teachers break down the complex footwork and balance mechanics of the Tarangam for remote learners? Evidence needed: Curriculum breakdowns from established Kuchipudi online academies."
+    ]
+  },
+  "id": "atlas:kuchipudi-india",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Kuchipudi",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "086dcc64b5638a0f",
+      "next_evidence": "Curriculum breakdowns from established Kuchipudi online academies.",
+      "question": "How do contemporary digital teachers break down the complex footwork and balance mechanics of the Tarangam for remote learners?",
+      "source": "https://en.wikipedia.org/wiki/Kuchipudi",
+      "status": "candidate_unreviewed",
+      "why_needed": "Crucial for designing safe digital interactive learning units without in-person supervision."
+    },
+    {
+      "domain": "platform",
+      "id": "4c45c0d96f8e3a6c",
+      "next_evidence": "Biomechanic studies or pose-estimation datasets for Indian classical dance forms.",
+      "question": "What specific sensor tolerances are required to accurately evaluate student adherence to the ardhamandali posture during interactive sessions?",
+      "source": "https://es.wikipedia.org/wiki/Kuchipudi",
+      "status": "candidate_unreviewed",
+      "why_needed": "Feedback rules require precise joint-angle parameters to distinguish visible errors from stylistic variations."
+    }
+  ],
+  "research_file": "research_results/kuchipudi-india.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "kuchipudi-india",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kuchipudi",
+    "https://www.wikidata.org/wiki/Q1145471",
+    "https://es.wikipedia.org/wiki/Kuchipudi",
+    "https://fr.wikipedia.org/wiki/Kuchipudi",
+    "https://pt.wikipedia.org/wiki/Kuchipudi",
+    "https://de.wikipedia.org/wiki/Kuchipudi",
+    "https://archive.org/details/kuchipudidance00cent"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": [
+    {
+      "file": "pedagogy/videos/ZNkSd8Q8S9o.json",
+      "status": "candidate_unreviewed",
+      "url": "https://www.youtube.com/watch?v=ZNkSd8Q8S9o"
+    }
+  ]
+}

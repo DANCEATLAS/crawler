@@ -1,6 +1,6 @@
 # Contact Improvisation — episode pack
 
-*Status: draft · built 2026-12-01 · judge 10.0 · 12/12 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-02 · judge 10.0 · 12/12 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage
 
@@ -141,6 +141,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiffening joints, clinging with gripping hands, forcing choreographic intentions, or neglecting the partner's balance and safety cues.
+NARRATION: Teachers of this dance warn against: being too perpendicular like two logs
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -209,6 +210,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiffening joints, clinging with gripping hands, forcing choreographic intentions, or neglecting the partner's balance and safety cues.
+NARRATION: Teachers of this dance warn against: being too perpendicular like two logs
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -279,6 +281,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiffening joints, clinging with gripping hands, forcing choreographic intentions, or neglecting the partner's balance and safety cues.
+NARRATION: Teachers of this dance warn against: being too perpendicular like two logs
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -320,9 +323,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: maintain the kind of pressure that we like; roll the point; replace the point; slide; be completely present; share weight; reach into the negative space
+Cues: reach with your hands; split your legs; maintain the kind of pressure that we like; roll the point; replace the point; slide; be completely present; share weight; reach into the negative space
+Common mistakes the studied teachers name: being too perpendicular like two logs
 
 Sources (5): https://en.wikipedia.org/wiki/Contact_improvisation; https://www.wikidata.org/wiki/Q1128456; https://es.wikipedia.org/wiki/Contact_improvisación; https://fr.wikipedia.org/wiki/Contact_Improvisation; https://pt.wikipedia.org/wiki/Contato_improvisação

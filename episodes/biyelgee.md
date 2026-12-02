@@ -1,6 +1,6 @@
 # Biyelgee — episode pack
 
-*Status: draft · built 2026-12-01 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-02 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
 
@@ -322,7 +322,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full
 Cues: say the count before the move; name the body part, then the direction; one correction at a time

@@ -1,0 +1,911 @@
+{
+ "slug": "welsh-dance",
+ "name": "Welsh dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-02T05:13:41Z",
+ "researched_at": "2026-12-02T03:31:45Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic Eisteddfod champion and revivalist dance leader from the Valleys, blending historical passion with exacting athletic coaching.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Welsh dance",
+   "Dawns Gymreig",
+   "Dawnsio gwerin"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Welsh dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Rescuing the Forbidden Steps of Wales",
+     "This is Welsh dance. 18th century to present."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Welsh dance · Wales · 18th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Historical documentation of Welsh dance before the eighteenth century is sparse, marked by early accounts such as Gerald of Wales's record of dancers near Brecon on St. Almedah's day in 1188.",
+     "English legal statutes, including the Penal laws and the Laws in Wales Acts 1535 and 1542, forbade public assembly by Welsh people and promoted an anglicized gentry, discouraging native folk pastimes."
+    ],
+    "on_screen": [
+     "Map: Wales · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Once integrated into everyday festive life, fairs, and seasonal outdoor taplasau, Welsh dancing became heavily stigmatized throughout the eighteenth and nineteenth centuries as Nonconformist religious fervor framed social dancing as immoral and sinful.",
+     "Revived in the twentieth century as an intentional expression of Welsh national and regional identity, it serves today as a celebratory display of linguistic and cultural survival, performed regularly at community gatherings, schools, and formal cultural festivals.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Welsh Dance 3 (https://archive.org/details/Welsh3)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Welsh dance has long possessed a reputation for athleticism, speed, and complex physical demands.",
+     "Formations vary by tradition; the Nantgarw style specifically calls for eight dancers arranged in four pairs, working with accessories such as handkerchiefs or wooden sticks.",
+     "Group dances feature sharp twists, rapid turns, and intricate directional changes.",
+     "Watch for Toby stepping, Candle snuffing leap, Nantgarw handkerchief and stick figures."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Progressive sets of four couples (eight dancers) moving in coordinated team pathways, as well as solo arena floorwork"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music for Welsh folk dance is driven by Welsh folk airs, hornpipes, jigs, and melodies preserved in historical manuscripts.",
+     "The Welsh harp holds a position of high cultural respectability, championed at Llanover House by harpers John Wood Jones, Thomas Gruffydd, and Susannah Berrington Gruffydd Richards.",
+     "Listen for the Welsh harp, Fiddle.",
+     "The pulse is Compound duple (jig) and simple duple/quadruple (hornpipe).",
+     "A melodic interplay anchored by the delicate arpeggios and rhythmic resonance of the Welsh harp or the driving, rustic bowstrokes of traditional dance fiddles playing historic Welsh tunes."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performances are often staged in traditional Welsh costume.",
+     "Social dancing historically took place at fairs, seasonal rural gatherings, outdoor taplas festivals, and balls.",
+     "During nineteenth-century revivals, private estates like Llanover House provided performance settings, while early village dancers in Caerphilly gathered in open clearings below Twyn Chapel."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historical figures include William Jones and his father William Sion Dafydd, who collected the Llangadfan dances; Edward Jones (Bardd y Brenin), who published Musical and Poetical Relicks of the Welsh Bards in 1784; Lady Llanover, patron of the Llanover estate revival; Llanover court harpists John Wood Jones, Thomas Gruffydd, and Susannah Berrington Gruffydd Richards; Catherine Margretta Thomas and her daughter Dr. Ceinwen Thomas, who preserved the Nantgarw dances; collector Lois Blake; and W.S. Gwynn Williams.",
+     "Documented traditions reflect specific geographical origins across Wales: the Llangadfan dances from Montgomeryshire; the Llanover dances from Monmouthshire in South East Wales; and the Nantgarw tradition from the village of Nantgarw in Rhondda Cynon Taf within the South Wales Valleys, known for distinct handkerchief and stick routines.",
+     "Welsh dance shares regional stylistic roots with Cornish, English, and Irish traditional dancing, while retaining unique athletic characteristics."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Welsh dance is variant of English country dance: Shared cross-border repertoire during the 17th and 18th centuries in collections by Playford and Walsh.",
+     "Welsh dance is sibling of Clog dancing: Surviving Welsh step tradition that maintained continuity through the 19th-century religious decline.",
+     "Welsh dance is sibling of Morris dance: Parallel British traditional dance form utilizing sticks and handkerchiefs that survived alongside Welsh folk dances."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "From the quiet parlor of an elderly valley villager to the roaring stages of the National Eisteddfod, rediscover the athletic dances that outlived church bans.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the spatial geometry and group pacing of an eight-dancer set.",
+   "level": "beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the spatial geometry and group pacing of an eight-dancer set..",
+      "Level: beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Eisteddfod champion and revivalist dance leader from the Valleys, blending historical passion with exacting athletic coaching."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Compound duple (jig) and simple duple/quadruple (hornpipe) bar out loud, then in pairs of bars. The meter is Compound duple (jig) and simple duple/quadruple (hornpipe).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Walk the four-pair rectangular grid maintaining equal spacing across the set."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Compound duple (jig) and simple duple/quadruple (hornpipe) bar out loud, then in pairs of bars",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Coordinate basic progression crossings with a partner."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Compound duple (jig) and simple duple/quadruple (hornpipe) bar out loud, then in pairs of bars",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Incorporate hand movements holding handkerchiefs on basic traveling steps."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid careless stick handling or unregulated landings during deep squat kicks and candle leaps to prevent knee and ankle strain."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the eight-dancer partner interactions and stick or handkerchief patterns using torso turns and arm motions from a seated chair circle. · For children: Group stick-and-handkerchief tag game where four pairs must swap set positions without dropping rhythmic prop taps."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the eight-dancer partner interactions and stick or handkerchief patterns using torso turns and arm motions from a seated chair circle.",
+      "For children: Group stick-and-handkerchief tag game where four pairs must swap set positions without dropping rhythmic prop taps."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Compound duple (jig) and simple duple/quadruple (hornpipe) bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the spatial geometry and group pacing of an eight-dancer set..",
+      "Once integrated into everyday festive life, fairs, and seasonal outdoor taplasau, Welsh dancing became heavily stigmatized throughout the eighteenth and nineteenth centuries as Nonconformist religious fervor framed social dancing as immoral and sinful.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Integrate stick rhythmic strikes and sharper turns into set choreography.",
+   "level": "intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Integrate stick rhythmic strikes and sharper turns into set choreography..",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Eisteddfod champion and revivalist dance leader from the Valleys, blending historical passion with exacting athletic coaching."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Compound duple (jig) and simple duple/quadruple (hornpipe) bar out loud, then in pairs of bars. The meter is Compound duple (jig) and simple duple/quadruple (hornpipe).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Execute synchronized overhead stick taps with partner across the set."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Compound duple (jig) and simple duple/quadruple (hornpipe) bar out loud, then in pairs of bars",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Toby stepping: Kicking the legs out from a low squat position akin to Cossack dancing.",
+      "Candle snuffing leap: An athletic trick step involving high aerial leaps to extinguish a candle flame with the shoes.",
+      "Drill: Practice rapid two-beat changes of direction without losing team alignment."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Compound duple (jig) and simple duple/quadruple (hornpipe) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Drill hornpipe traveling footwork at increasing tempos."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid careless stick handling or unregulated landings during deep squat kicks and candle leaps to prevent knee and ankle strain."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the eight-dancer partner interactions and stick or handkerchief patterns using torso turns and arm motions from a seated chair circle. · For children: Group stick-and-handkerchief tag game where four pairs must swap set positions without dropping rhythmic prop taps."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the eight-dancer partner interactions and stick or handkerchief patterns using torso turns and arm motions from a seated chair circle.",
+      "For children: Group stick-and-handkerchief tag game where four pairs must swap set positions without dropping rhythmic prop taps."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Compound duple (jig) and simple duple/quadruple (hornpipe) bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Progressive sets of four couples (eight dancers) moving in coordinated team pathways, as well as solo arena floorwork"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Integrate stick rhythmic strikes and sharper turns into set choreography..",
+      "Key historical figures include William Jones and his father William Sion Dafydd, who collected the Llangadfan dances; Edward Jones (Bardd y Brenin), who published Musical and Poetical Relicks of the Welsh Bards in 1784; Lady Llanover, patron of the Llanover estate revival; Llanover court harpists John Wood Jones, Thomas Gruffydd, and Susannah Berrington Gruffydd Richards; Catherine Margretta Thomas and her daughter Dr. Ceinwen Thomas, who preserved the Nantgarw dances; collector Lois Blake; and W.S. Gwynn Williams.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute traditional solo step tricks with control and agility.",
+   "level": "advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute traditional solo step tricks with control and agility..",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Eisteddfod champion and revivalist dance leader from the Valleys, blending historical passion with exacting athletic coaching."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Compound duple (jig) and simple duple/quadruple (hornpipe) bar out loud, then in pairs of bars. The meter is Compound duple (jig) and simple duple/quadruple (hornpipe).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Perform controlled squat balances to condition for low kicks."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Compound duple (jig) and simple duple/quadruple (hornpipe) bar out loud, then in pairs of bars",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Nantgarw handkerchief and stick figures: Team figures executed in four-pair sets utilizing rhythmic clapping of sticks or waving of handkerchiefs.",
+      "Drill: Drill toby stepping repetitions alternating kicking legs from a squat."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Compound duple (jig) and simple duple/quadruple (hornpipe) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Practice vertical elevation leaps aiming for light, precise foot placements."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid careless stick handling or unregulated landings during deep squat kicks and candle leaps to prevent knee and ankle strain."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the eight-dancer partner interactions and stick or handkerchief patterns using torso turns and arm motions from a seated chair circle. · For children: Group stick-and-handkerchief tag game where four pairs must swap set positions without dropping rhythmic prop taps."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the eight-dancer partner interactions and stick or handkerchief patterns using torso turns and arm motions from a seated chair circle.",
+      "For children: Group stick-and-handkerchief tag game where four pairs must swap set positions without dropping rhythmic prop taps."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Compound duple (jig) and simple duple/quadruple (hornpipe) bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Progressive sets of four couples (eight dancers) moving in coordinated team pathways, as well as solo arena floorwork"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute traditional solo step tricks with control and agility..",
+      "Welsh dance shares regional stylistic roots with Cornish, English, and Irish traditional dancing, while retaining unique athletic characteristics.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "Compound duple (jig) and simple duple/quadruple (hornpipe)",
+  "rhythm_pattern": null,
+  "instruments": [
+   "Welsh harp",
+   "Fiddle"
+  ],
+  "vocal_style": null,
+  "musical_form": "Traditional Welsh airs, tunes, and stanzas arranged in repeating dance phrases",
+  "mood": [
+   "spirited",
+   "athletic",
+   "rhythmic",
+   "traditional"
+  ],
+  "sound_description": "A melodic interplay anchored by the delicate arpeggios and rhythmic resonance of the Welsh harp or the driving, rustic bowstrokes of traditional dance fiddles playing historic Welsh tunes.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Welsh dance (Wales). Meter Compound duple (jig) and simple duple/quadruple (hornpipe). Instruments: Welsh harp, Fiddle. Form: Traditional Welsh airs, tunes, and stanzas arranged in repeating dance phrases. Mood: spirited, athletic, rhythmic, traditional. It should sound like this: A melodic interplay anchored by the delicate arpeggios and rhythmic resonance of the Welsh harp or the driving, rustic bowstrokes of traditional dance fiddles playing historic Welsh tunes. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Performances are often staged in traditional Welsh costume. Social dancing historically took place at fairs, seasonal rural gatherings, outdoor taplas festivals, and balls. During nineteenth-century revivals, private estates like Llanover House provided performance settings, while early village dancers in Caerphilly gathered in open clearings below Twyn Chapel. Contemporary Welsh dancing takes place primarily on concert stages, community centers, schools, and competitive festival platforms.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ADay_of_Dance%2C_Caerphilly_-_geograph.org.uk_-_1378864.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ACardiffMorrisNant.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ATraditional_Welsh_dance_and_dress%2C_Senedd%2C_St_David%27s_Day_Gwisgoedd_a_dawnsio_traddodiadol_Gymreig%2C_Senedd%2C_Dydd_G%C5%B5yl_Dewi_2009.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Day_of_Dance%2C_Caerphilly_-_geograph.org.uk_-_1378864.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Day_of_Dance%2C_Caerphilly_-_geograph.org.uk_-_1378864.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Robin Drayton / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADay_of_Dance%2C_Caerphilly_-_geograph.org.uk_-_1378864.jpg",
+    "description": "Day of Dance, Caerphilly This was an event where primary schoolchildren from around the Borough of Caerphilly met and paraded through the town before dancing together on the hornwork at Caerphilly Castle."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/CardiffMorrisNant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/CardiffMorrisNant.jpg/1280px-CardiffMorrisNant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Tabulabells / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACardiffMorrisNant.jpg",
+    "description": "Cardiff Morris, and their mascot Idris the dragon, dance a morris dance from the Nantgarw tradition."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Traditional_Welsh_dance_and_dress%2C_Senedd%2C_St_David%27s_Day_Gwisgoedd_a_dawnsio_traddodiadol_Gymreig%2C_Senedd%2C_Dydd_G%C5%B5yl_Dewi_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Traditional_Welsh_dance_and_dress%2C_Senedd%2C_St_David%27s_Day_Gwisgoedd_a_dawnsio_traddodiadol_Gymreig%2C_Senedd%2C_Dydd_G%C5%B5yl_Dewi_2009.jpg/1280px-Traditional_Welsh_dance_and_dress%2C_Senedd%2C_St_David%27s_Day_Gwisgoedd_a_dawnsio_traddodiadol_Gymreig%2C_Senedd%2C_Dydd_G%C5%B5yl_Dewi_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "National Assembly for Wales / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATraditional_Welsh_dance_and_dress%2C_Senedd%2C_St_David%27s_Day_Gwisgoedd_a_dawnsio_traddodiadol_Gymreig%2C_Senedd%2C_Dydd_G%C5%B5yl_Dewi_2009.jpg",
+    "description": "St David's Day Celebration, Cardiff Bay, March 1st 2009\n&lt;a href=\"http://www.assemblywales.org\" rel=\"nofollow\"&gt;www.assemblywales.org&lt;/a&gt;\n&lt;a href=\"http://www.exploretheassembly.org\" rel=\"nofollow\"&gt;www.exploretheassembly.org&lt;/a&gt;\n&lt;a href=\"http://www.pierhead.org\" rel=\"nofollow\"&gt;www.pierhead.org&lt;/a&gt;\n________________________________\nDathliadau Dydd Gŵyl Dewi, Bae Caer"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Traditional_Welsh_dance_and_costume%2C_Senedd%2C_St_David%27s_Day_Gwisgoedd_a_dawnsio_traddodiadol_Gymreig%2C_Senedd%2C_Dydd_G%C5%B5yl_Dewi_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Traditional_Welsh_dance_and_costume%2C_Senedd%2C_St_David%27s_Day_Gwisgoedd_a_dawnsio_traddodiadol_Gymreig%2C_Senedd%2C_Dydd_G%C5%B5yl_Dewi_2009.jpg/1280px-Traditional_Welsh_dance_and_costume%2C_Senedd%2C_St_David%27s_Day_Gwisgoedd_a_dawnsio_traddodiadol_Gymreig%2C_Senedd%2C_Dydd_G%C5%B5yl_Dewi_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "National Assembly for Wales / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATraditional_Welsh_dance_and_costume%2C_Senedd%2C_St_David%27s_Day_Gwisgoedd_a_dawnsio_traddodiadol_Gymreig%2C_Senedd%2C_Dydd_G%C5%B5yl_Dewi_2009.jpg",
+    "description": "St David's Day Celebration, Cardiff Bay, March 1st 2009\n&lt;a href=\"http://www.assemblywales.org\" rel=\"nofollow\"&gt;www.assemblywales.org&lt;/a&gt;\n&lt;a href=\"http://www.exploretheassembly.org\" rel=\"nofollow\"&gt;www.exploretheassembly.org&lt;/a&gt;\n&lt;a href=\"http://www.pierhead.org\" rel=\"nofollow\"&gt;www.pierhead.org&lt;/a&gt;\n________________________________\nDathliadau Dydd Gŵyl Dewi, Bae Caer"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Canwyll.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Canwyll.jpg/1280px-Canwyll.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "TG11TG15 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACanwyll.jpg",
+    "description": "candle"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Bardd_y_Brenin%2C_Edward_Jones_%281752%E2%80%931824%29_%28gcf10063%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/31/Bardd_y_Brenin%2C_Edward_Jones_%281752%E2%80%931824%29_%28gcf10063%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "anonymous / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABardd_y_Brenin%2C_Edward_Jones_%281752%E2%80%931824%29_%28gcf10063%29.jpg",
+    "description": "A painting from the Framed Works of Art collection at the National Library of wales."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Llanover_House%2C_Monmouthshire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Llanover_House%2C_Monmouthshire.jpg/1280px-Llanover_House%2C_Monmouthshire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Vouliagmeni / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALlanover_House%2C_Monmouthshire.jpg",
+    "description": "Etching of Llanover House, Monmouthshire from the book History of Monmouthshire, by J. H. Clark, 1869"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Traditional_Welsh_dance_and_dress%2C_Senedd%2C_St_David%27s_Day_2009_Gwisgoedd_a_dawnsio_traddodiadol_Gymreig%2C_Senedd%2C_Dydd_G%C5%B5yl_Dewi_2009_%283678719264%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Traditional_Welsh_dance_and_dress%2C_Senedd%2C_St_David%27s_Day_2009_Gwisgoedd_a_dawnsio_traddodiadol_Gymreig%2C_Senedd%2C_Dydd_G%C5%B5yl_Dewi_2009_%283678719264%29.jpg/1280px-Traditional_Welsh_dance_and_dress%2C_Senedd%2C_St_David%27s_Day_2009_Gwisgoedd_a_dawnsio_traddodiadol_Gymreig%2C_Senedd%2C_Dydd_G%C5%B5yl_Dewi_2009_%283678719264%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Senedd Cymru / Welsh Parliament from Wales / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATraditional_Welsh_dance_and_dress%2C_Senedd%2C_St_David%27s_Day_2009_Gwisgoedd_a_dawnsio_traddodiadol_Gymreig%2C_Senedd%2C_Dydd_G%C5%B5yl_Dewi_2009_%283678719264%29.jpg",
+    "description": "St David's Day Celebration, Cardiff Bay, March 1st 2009\n&lt;a href=\"http://www.assemblywales.org\" rel=\"nofollow\"&gt;www.assemblywales.org&lt;/a&gt;\n&lt;a href=\"http://www.exploretheassembly.org\" rel=\"nofollow\"&gt;www.exploretheassembly.org&lt;/a&gt;\n&lt;a href=\"http://www.pierhead.org\" rel=\"nofollow\"&gt;www.pierhead.org&lt;/a&gt;\n________________________________\nDathliadau Dydd Gŵyl Dewi, Bae Caer"
+   }
+  ],
+  "footage": [
+   {
+    "title": "Welsh Dance 3",
+    "url": "https://archive.org/details/Welsh3",
+    "year": 2015,
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Welsh Dance 6",
+    "url": "https://archive.org/details/Welsh6",
+    "year": 2015,
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Welsh Dance 1",
+    "url": "https://archive.org/details/Welsh1",
+    "year": 2015,
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Welsh Dance 5",
+    "url": "https://archive.org/details/Welsh5",
+    "year": 2015,
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Welsh Dance 2",
+    "url": "https://archive.org/details/Welsh2",
+    "year": 2015,
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "White handkerchiefs fluttering in four-pair symmetry",
+   "Carved wooden sticks clicking together in rapid cadence",
+   "The strings and pillar of a Welsh harp vibrating on stage",
+   "Traditional black beaver hats and Welsh wool skirts"
+  ],
+  "costume_notes": "Performances are often staged in traditional Welsh costume. Social dancing historically took place at fairs, seasonal rural gatherings, outdoor taplas festivals, and balls. During nineteenth-century revivals, private estates like Llanover House provided performance settings, while early village dancers in Caerphilly gathered in open clearings below Twyn Chapel. Contemporary Welsh dancing takes place primarily on concert stages, community centers, schools, and competitive festival platforms.",
+  "setting_notes": "Once integrated into everyday festive life, fairs, and seasonal outdoor taplasau, Welsh dancing became heavily stigmatized throughout the eighteenth and nineteenth centuries as Nonconformist religious fervor framed social dancing as immoral and sinful. Revived in the twentieth century as an intentional expression of Welsh national and regional identity, it serves today as a celebratory display of linguistic and cultural survival, performed regularly at community gatherings, schools, and formal cultural festivals.",
+  "map": {
+   "country": "Wales",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "161 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 161,
+  "counting": "count the Compound duple (jig) and simple duple/quadruple (hornpipe) bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "5-6-7-8",
+   "hop back",
+   "1 2 3 4",
+   "1-2-3",
+   "step together step",
+   "up knee",
+   "1 2 3 4 5 6",
+   "shoulders back",
+   "opa",
+   "putar",
+   "atrs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "slow_practice",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "a hero video",
+  "posture, arms and hands",
+  "teaching steps written out"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Welsh_dance",
+  "https://www.wikidata.org/wiki/Q6964316"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "21ecbbfce6b8a199b112d8063407dcfe76f53479568b6c065df4fab659f9773b",
+ "hero_checked": null
+}

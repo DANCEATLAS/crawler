@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "house-dance",
  "name": "House Dance",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -11,7 +11,10 @@
   "slug": "house-dance",
   "name": "House Dance",
   "country": "United States",
+  "country_code": "US",
+  "flag_emoji": "🇺🇸",
   "region": "North America",
+  "family": "street-urban",
   "era": "1980s Chicago underground",
   "tagline": "Chicago, 1977 — born inside The Warehouse club, the venue that gave house music its name.",
   "profile": "House dance is a freestyle street dance and social dance that has roots in the underground house music scene of Chicago and New York. It is typically danced to loud and bass-heavy electronic dance music provided by DJs in nightclubs or at raves.",
@@ -30,7 +33,12 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/House_dance",
-   "Source: House dance on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/House_dance"
+   "Source: House dance on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/House_dance",
+   "https://www.wikidata.org/wiki/Q4356517",
+   "https://pt.wikipedia.org/wiki/Dança_House",
+   "https://archive.org/details/GAT_1945110901",
+   "https://archive.org/details/GAT_1937103001",
+   "https://archive.org/details/GAT_1938022401"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/House_dance",
   "wikidata_qid": "Q4356517",
@@ -108,52 +116,36 @@
    }
   ],
   "_is_sacred": false,
-  "tutorials": [
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-02T04:06:46Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "House dance developed as a vibrant freestyle street and social dance within the underground club cultures of Chicago and New York during the late 1970s and early 1980s. Historically connected to the improvisational practices of the New York underground disco scene at venues such as The Loft and The Sanctuary, the dance culture actively defied fixed-partner dancing. Influenced by earlier Black social dances like the Lindy Hop, practitioners created a style where individuals could move independently while dynamically interacting with others across the dance floor, effectively making the surrounding crowd a partner. As disco commercialized, these improvisational practices survived within club cultures centered on house, techno, and garage music.\n\nThe technical foundation of house dance rests upon three core elements: jacking, footwork, and lofting. Jacking, or the jack, is the most famous movement associated with early house music. It involves an ecstatic, rippling movement of the torso and hips that engages the entire body in energetic motion. Historically tied to climactic energy peaks in music, jacking fosters a collective, unified group experience among dancers. Footwork comprises fast and complex foot-oriented steps performed mostly standing up, allowing dancers to interpret subtle rhythms, variations, and musical riffs with precise weight changes, turns, and jumps. Lofting incorporates floor movements and floor work influenced by capoeira de Angola and jazz solo traditions, tracing back to parties hosted by DJ Mancuso at venues like The Loft and Paradise Garage.\n\nUnlike competitive disciplines focused purely on individual virtuosity, house dance remains fundamentally a social dance. It prioritizes unity, shared enjoyment, and communication among dancers from diverse backgrounds over rigid performance standards. Practitioners emphasize that if a dancer ignores the music simply to execute high-difficulty physical tricks, they depart from the true essence of house dancing. The dance circle serves as a critical structural element within both liminal and spontaneous club communities, generating essential interactions and carrying shared spiritual and political meanings.\n\nThroughout its progression, hundreds of dancers contributed to the evolution of the genre, with several figures instrumental in introducing house dance culture globally. Key pioneers include Ejoe Wilson, Brian 'Footwork' Green, Tony McGregor, Marjory Smarth, Caleaf Sellers, 'Brooklyn' Terry Wright, Kim D. Holmes, Shannon Mabra, Tony 'Sekou' Williams, Shannon Selby, Voodoo Ray, Chris Sawyer, Bravo, Karate Kris, Archie Burnett, and Manny. In Los Angeles, local underground scenes were further recognized through television programming like 'Pump It Up', highlighting collectives such as The Scheme Team, Club House, L.A. Posse, Just As Hard, The Groovers, and the Soul Brothers. Today, the culture thrives globally through major festivals, conferences, and international battles such as House Dance International, Juste Debout, SDK Europe, House Dance Europe, World Dance Colosseum, and House Dance Forever.",
+  "albums": [
    {
-    "youtube_id": "ELpdOqsl0Xw",
-    "title": "House Dance Tutorial | 30 Basic Moves And Steps For Beginners: Part 1",
-    "channel": "BANRI Jackin",
-    "level": "beginner",
-    "pos": 4,
-    "neg": 0,
-    "ratio": 4.0,
-    "evidence": [
-     "you're the best teacher I've seen",
-     "Really detailed and easy to follow breakdown, thank you so much",
-     "Great teacher ❤"
-    ],
-    "lesson_status": "in_review"
-   },
-   {
-    "youtube_id": "aBybGAORjr8",
-    "title": "100 House Dance Steps And Moves With Name",
-    "channel": "BANRI Jackin",
-    "level": "general",
-    "pos": 3,
-    "neg": 0,
-    "ratio": 3.0,
-    "evidence": [
-     "Thank you for naming all the steps and showing them so clearly. I can slow it down to learn.",
-     "omg this is an amazing resource, thank you so much!!",
-     "Man, this is sich a useful video omg thank you so much for it!!😮 you dont know how happy I am ahshsjsjjs"
-    ],
-    "lesson_status": "in_review"
-   },
-   {
-    "youtube_id": "qju_uz2S67M",
-    "title": "House Dance Tutorial | 21 Step Warmup Routine",
-    "channel": "Sean Bjerke",
-    "level": "general",
-    "pos": 2,
-    "neg": 0,
-    "ratio": 2.0,
-    "evidence": [
-     "Thank you so much, you are a wonderful inspiration to so many ❤️",
-     "Thank you so much!!"
-    ],
-    "lesson_status": "in_review"
+    "title": "Jack Your Body",
+    "artist": "Steve “Silk” Hurley",
+    "year": "2009",
+    "mbid": "d6cf8bb4-4712-46d2-8c45-62e383e5201f",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/d6cf8bb4-4712-46d2-8c45-62e383e5201f",
+    "type": "EP",
+    "source": "https://en.wikipedia.org/wiki/House_dance",
+    "verified": true
    }
   ],
+  "album_candidates": [
+   {
+    "title": "Jack Trax EP",
+    "artist": "Chip E.",
+    "source": "https://en.wikipedia.org/wiki/House_dance",
+    "verified": false
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "not described in sources",
+  "movie_ready": true,
+  "tradition_status": "living",
   "related_slugs": [
    "charleston",
    "lindy-hop",
@@ -161,6 +153,252 @@
    "breaking",
    "popping"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "House dance is historically connected to the improvisational dancing practice in the New York underground disco scene during the 1970s. Venues such as the Loft and the Sanctuary played a significant role in developing a dance culture that defied fixed-partner dancing, drawing influences from Black social dances like the Lindy Hop. During the early 1980s, house music emerged from disco-related musical practices in Chicago and New York, emphasizing continuous rhythmic music, individual movement, and creative interaction.",
+   "how_it_is_danced": "The dance is primarily improvisational, featuring fast and complex foot-oriented steps combined with fluid torso movements and floor work. The main elements are jacking, footwork, and lofting. Jacking involves an ecstatic, rippling movement of the torso. Footwork is mostly performed standing up, interpreting the subtle rhythms and riffs of the music through weight shifts, turns, and jumps. Lofting incorporates floor movements influenced by capoeira de Angola and jazz solo.",
+   "music_and_instruments": "Danced to loud and bass-heavy electronic house music provided by DJs in nightclubs or raves. The music features continuous rhythmic patterns, subtle rhythms, and musical riffs that the footwork and body movements closely follow.",
+   "costume_and_setting": "Danced in underground nightclubs, raves, and social club environments where a circle forms as a central structural element for spontaneous community interaction and individual identity expression.",
+   "occasions_and_meaning": "House dance functions as a social dance before being a competitive one, emphasizing unity, connection, and collective experience. The circle creates liminal and spontaneous communities, carrying spiritual and political meanings through the shared energy of the genre.",
+   "notable_figures": "Instrumental pioneers include Ejoe Wilson, Brian 'Footwork' Green, Tony McGregor, Marjory Smarth, Caleaf Sellers, 'Brooklyn' Terry Wright, Kim D. Holmes, Shannon Mabra, Tony 'Sekou' Williams, Shannon Selby, Voodoo Ray, Chris Sawyer, Bravo, Karate Kris, Archie Burnett, and Manny. Notable crews include The Scheme Team, Club House, L.A. Posse, Just As Hard, The Groovers, and Soul Brothers.",
+   "regional_variants": "Developed across Chicago and New York underground scenes, with regional extensions and documentation appearing in Los Angeles through local television media and community dance crews.",
+   "lineage": "Rooted in 1970s underground disco scenes including The Loft, Sanctuary, Paradise Garage, and Studio 54, with direct movement influences drawn from Black social dances, salsa, tap, hip hop, afro, jazz, and capoeira de Angola."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Jacking (torso rippling and swaying)",
+    "Footwork (standing weight transfers, shuffles, and steps)",
+    "Lofting (floor work and sweeps)"
+   ],
+   "rhythm": "Continuous 4/4 electronic house beat with attention to subtle rhythms and musical riffs",
+   "formation": "Spontaneous circle formed by dancers on the club floor",
+   "level_notes": "Emphasizes improvisation, musical interpretation, and community interaction over rigid steps."
+  },
+  "claims": [
+   {
+    "text": "House dance has roots in the underground house music scene of Chicago and New York.",
+    "source": "https://en.wikipedia.org/wiki/House_dance"
+   },
+   {
+    "text": "The primary elements of the dance include jacking, footwork, and lofting.",
+    "source": "https://en.wikipedia.org/wiki/House_dance"
+   },
+   {
+    "text": "House dance is largely improvisational and incorporates fast footwork and fluid torso movements.",
+    "source": "https://en.wikipedia.org/wiki/House_dance"
+   },
+   {
+    "text": "House dance functions primarily as a social dance focused on unity rather than competition.",
+    "source": "https://pt.wikipedia.org/wiki/Dança_House"
+   },
+   {
+    "text": "The dance circle serves as a vital structural element within club communities.",
+    "source": "https://en.wikipedia.org/wiki/House_dance"
+   },
+   {
+    "text": "House music emerged during the early 1980s from disco-related musical practices.",
+    "source": "https://en.wikipedia.org/wiki/House_dance"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "Jack Your Body",
+    "artist": "Steve “Silk” Hurley",
+    "year": "2009",
+    "mbid": "d6cf8bb4-4712-46d2-8c45-62e383e5201f",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/d6cf8bb4-4712-46d2-8c45-62e383e5201f",
+    "type": "EP",
+    "source": "https://en.wikipedia.org/wiki/House_dance",
+    "verified": true
+   }
+  ],
+  "gaps": [
+   "Precise tempo in BPM and standard meter are not specified in the sources.",
+   "Detailed technical breakdown of arms and hands movement is omitted in the source texts."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "continuous rhythmic music with subtle rhythms and riffs",
+   "instruments": [
+    "electronic instruments",
+    "turntables"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "bass-heavy",
+    "ecstatic",
+    "continuous",
+    "rhythmic",
+    "charged"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Jack Trax EP",
+     "artist": "Chip E."
+    },
+    {
+     "title": "Jack'n the House",
+     "artist": "Farley 'Jackmaster' Funk"
+    },
+    {
+     "title": "Jack Your Body",
+     "artist": "Steve 'Silk' Hurley"
+    },
+    {
+     "title": "Jack to the Sound of the Underground",
+     "artist": "Fast Eddie"
+    }
+   ],
+   "sound_description": "Loud and bass-heavy electronic dance music featuring continuous rhythmic patterns, subtle rhythms, and musical riffs that drive physical response."
+  },
+  "movement_profile": {
+   "posture": "fluid movements in the torso combined with an upright upper body for standing footwork",
+   "footwork": "fast and complex foot-oriented steps performed mostly standing up, following subtle rhythms and riffs",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "ecstatic, sex-driven rippling movement of the torso and hips (jacking)",
+   "formation_and_space": "the circle that is created when dancing is one of the most important structural elements in the club",
+   "partnering": "independent movement while interacting with others across the dance floor, defying fixed-partner dancing",
+   "tempo_feel": "fast, following subtle rhythms and continuous beats of electronic house music",
+   "signature_moves": [
+    {
+     "name": "Jacking",
+     "description": "Ecstatic, sex-driven rippling movement of the torso and hips."
+    },
+    {
+     "name": "Footwork",
+     "description": "Fast and complex foot-oriented steps, weight changes, jumps, and turns performed standing."
+    },
+    {
+     "name": "Lofting",
+     "description": "Floor movements with influences from capoeira de Angola and jazz solo."
+    }
+   ],
+   "levels_and_jumps": "standing footwork and floor work (lofting)",
+   "difficulty": "intermediate",
+   "what_to_avoid": "forgetting the music to perform high difficulty moves; if a dancer forgets the music, they are not dancing house."
+  },
+  "episode_brief": {
+   "title_hook": "Into the Circle: The Underground Birth of House Dance",
+   "logline": "Discover the improvisational street dance born in the 1970s and 1980s clubs of Chicago and New York.",
+   "beats": [
+    "Introduction to the underground club scene of Chicago and New York",
+    "Exploring the core element of jacking and torso movement",
+    "Mastering standing footwork and rhythm interpretation",
+    "Transitioning to floor work with lofting techniques",
+    "The spontaneous circle as a social and community structure"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Learn the basic jacking torso movement",
+     "drills": [
+      "Isolate the torso rippling motion",
+      "Match torso waves to continuous electronic beats",
+      "Practice jacking within a stationary stance"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Execute basic standing footwork",
+     "drills": [
+      "Practice weight transfers between feet",
+      "Sync footwork with subtle musical riffs",
+      "Combine shuffle and step variations"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Integrate lofting and floor work",
+     "drills": [
+      "Transition smoothly from standing footwork to floor",
+      "Incorporate capoeira-inspired floor sweeps",
+      "Improvise freely within a dance circle"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Dimly lit underground club with colored lights",
+    "A spontaneous circle of dancers interacting",
+    "Fluid torso ripples combined with rapid footwork"
+   ],
+   "instructor_persona": "An experienced underground club dancer grounded in community history and freestyle improvisation.",
+   "music_cue": "Bass-heavy electronic house track with a continuous beat and subtle rhythmic riffs."
+  },
+  "connections": [
+   {
+    "name": "Lindy Hop",
+    "relation": "influence",
+    "note": "Black social dance that contributed to the shift towards improvisational dancing."
+   },
+   {
+    "name": "Disco",
+    "relation": "parent",
+    "note": "Underground disco scene of the 1970s laid the improvisational foundations."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform jacking torso movements from a stable seated position in a chair.",
+    "standing_version": "Practice slow weight transfers and basic foot shifts without jumps.",
+    "tempo_and_range": "Reduced tempo with limited range of motion for torso and feet.",
+    "counts": "Steady counts at a slow, manageable pace.",
+    "avoid": [
+     "Floor work / lofting",
+     "Jumps",
+     "Rapid footwork"
+    ]
+   },
+   "children": {
+    "game_version": "A call-and-response circle game where participants match the instructor's torso wave and step rhythm.",
+    "duration_minutes": "15",
+    "counts": "Basic counts synced to house music beats.",
+    "avoid": [
+     "Complex floor spins",
+     "High-impact jumps",
+     "Exhausting rapid sequences"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-02T04:06:46Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
+  },
+  "ritual_context": true
  },
  "lessons": [
   {
@@ -330,6 +568,15 @@
    }
   }
  ],
- "fingerprint": "c39f9ce84d0d0e5c",
- "updated": "2026-11-26"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/house-dance.json"
+ },
+ "fingerprint": "4cb92985f440f797",
+ "updated": "2026-12-02"
 }

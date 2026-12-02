@@ -1,0 +1,145 @@
+{
+ "youtube_id": "dhHGdBBF7Xk",
+ "slug": "bachata-dance",
+ "dance": "Bachata (dance)",
+ "title": "How to Do a Bachata Basic Side to Side | Bachata Dance",
+ "channel": "Howcast",
+ "viewer_ratio": 2.0,
+ "analysed_at": "2026-12-02T04:48:48Z",
+ "url": "https://www.youtube.com/watch?v=dhHGdBBF7Xk",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructors break down the basic side-to-side steps and hip movements clearly while facing front and back. They provide separate focus for male and female mechanics before demonstrating the steps together.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Title screen introducing Bachata Dance Steps"
+   },
+   {
+    "t": "0:05",
+    "segment": "breakdown",
+    "note": "Instructors demonstrate the basic step side to side counting aloud"
+   },
+   {
+    "t": "0:17",
+    "segment": "layering",
+    "note": "Female instructor breaks down hip movement on counts 4 and 8"
+   },
+   {
+    "t": "0:36",
+    "segment": "breakdown",
+    "note": "Demonstration repeated facing backwards"
+   },
+   {
+    "t": "0:59",
+    "segment": "music_practice",
+    "note": "Demonstration of side to side basic with music in closed position"
+   }
+  ],
+  "counting_scheme": "5-6-7-8 / 1-2-3-tap",
+  "cues": [
+   "1, 2, 3, tap",
+   "5, 6, 7, tap",
+   "figure 8 for the hips"
+  ],
+  "metaphors": [
+   "figure 8 for the hips"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back",
+    "side"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Bachata Basic Side to Side",
+    "counts": "1-2-3-tap, 5-6-7-tap",
+    "description": "Three steps to one side followed by a tap with a hip check, then repeat to the other side."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear counts",
+    "Demonstration from both front and back angles",
+    "Separate focus on hip movements"
+   ],
+   "what_hinders": [
+    "No slow-motion breakdown of footwork"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:05",
+    "text": "Here is your basic steps side to side."
+   },
+   {
+    "t": "0:18",
+    "text": "Now we're going to demonstrate the hip for the ladies."
+   },
+   {
+    "t": "0:35",
+    "text": "And let's try it now from the backside."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 5,
+    "end_s": 17,
+    "topic": "movement",
+    "observation": "Instructors perform side to side steps facing the camera while counting",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact weight distribution between feet",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 20,
+    "end_s": 33,
+    "topic": "teaching",
+    "observation": "Female instructor isolates hip movement while male instructor stands by",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "subtle muscle activation",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 38,
+    "end_s": 52,
+    "topic": "movement",
+    "observation": "Instructors turn around and demonstrate steps from the back view",
+    "viewpoint": "back, unmirrored",
+    "cannot_infer": "partner connection details",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 105,
+    "end_s": 133,
+    "topic": "movement",
+    "observation": "Instructors dance together in closed position to music, changing angles",
+    "viewpoint": "front and side, unmirrored",
+    "cannot_infer": "hand pressure and tension",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Turning around to demonstrate from the back view so students can follow along directly without reversing left and right mentally."
+ },
+ "attempts": 1
+}

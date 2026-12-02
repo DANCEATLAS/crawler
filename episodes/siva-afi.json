@@ -2,7 +2,7 @@
  "slug": "siva-afi",
  "name": "Siva Afi",
  "pack_version": "e2",
- "built_at": "2026-12-01T01:16:37Z",
+ "built_at": "2026-12-02T05:13:41Z",
  "researched_at": "2026-11-20T19:23:47Z",
  "qc_score": 8.5,
  "status": "draft",
@@ -312,7 +312,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Sharpened blades are dangerous; commercial performers often use dulled or non-bladed implements."
+      "Sharpened blades are dangerous; commercial performers often use dulled or non-bladed implements.",
+      "Teachers of this dance warn against: catching with blade facing down instead of up"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -455,7 +456,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Sharpened blades are dangerous; commercial performers often use dulled or non-bladed implements."
+      "Sharpened blades are dangerous; commercial performers often use dulled or non-bladed implements.",
+      "Teachers of this dance warn against: catching with blade facing down instead of up"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -597,7 +599,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Sharpened blades are dangerous; commercial performers often use dulled or non-bladed implements."
+      "Sharpened blades are dangerous; commercial performers often use dulled or non-bladed implements.",
+      "Teachers of this dance warn against: catching with blade facing down instead of up"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -734,8 +737,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "1-2-3-4-5",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -744,6 +747,9 @@
    "repetitions per step: about 5"
   ],
   "cues": [
+   "hold your hands out",
+   "hit the bottom and pop it up",
+   "keep your nice stance",
    "bend your knee",
    "left and right",
    "keep practice",
@@ -751,16 +757,28 @@
    "every time the blade faces down",
    "two thumbs are facing up"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "catching with blade facing down instead of up"
+  ],
   "segment_order": [
    "intro",
-   "full_demo",
    "context",
+   "full_demo",
    "breakdown",
    "recap",
    "slow_practice"
   ],
   "steps_as_taught": [
+   {
+    "name": "Vili Lima Lua (Vili Lua)",
+    "counts": "",
+    "description": "Two-handed spin starting with blade on top, hitting the bottom and popping up."
+   },
+   {
+    "name": "Vili Lima Tasi (Vili Tasi)",
+    "counts": "",
+    "description": "One-handed spin making a full rotation and grabbing."
+   },
    {
     "name": "The Two Hand",
     "counts": "",
@@ -796,6 +814,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "4765de4ab06e53589b07fbbf26f9b8f70f537d88bfcae489a69ced8cd43edc4e",
+ "input_fingerprint": "d223adba962f93e6e2e33b3a3eda7d9e9fbfea3e9973cecdf8c97e54686be49a",
  "hero_checked": "pass"
 }

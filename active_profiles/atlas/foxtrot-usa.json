@@ -1,0 +1,166 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex frame requirements",
+          "Strict footwork patterns"
+        ],
+        "counts": "Simple 1-2-3-4 walking counts.",
+        "duration_minutes": "3-5 minutes",
+        "game_version": "Follow-the-leader walking game to big band music."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid turns",
+          "Balance-challenging pivots",
+          "High-impact steps"
+        ],
+        "counts": "Simplified 4-count rhythm.",
+        "seated_version": "Seated box step variations focusing on arm movement and torso rotation.",
+        "standing_version": "Supported walking steps with a partner or chair for balance.",
+        "tempo_and_range": "Reduced tempo and smaller step range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Closed position or frame formed by arms",
+      "difficulty": "intermediate",
+      "footwork": "Passing feet (Continuity/International) or closing feet (Social)",
+      "formation_and_space": "Progressive, counter-clockwise",
+      "hips_and_torso": "Maintained in a smooth, gliding alignment",
+      "levels_and_jumps": "Smooth, gliding motion; jumps are not characteristic.",
+      "partnering": "Closed position; body contact required in International style",
+      "posture": "Upright and graceful",
+      "signature_moves": [
+        {
+          "description": "A basic movement in International style involving a specific foot pattern.",
+          "name": "Feather Step"
+        },
+        {
+          "description": "A sequence of three steps used to transition in International style.",
+          "name": "Three Step"
+        }
+      ],
+      "tempo_feel": "Smooth and continuous",
+      "what_to_avoid": "Bouncing or 'up-and-down' movement of the head."
+    },
+    "music_profile": {
+      "instruments": [
+        "Big band orchestra"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "smooth",
+        "elegant",
+        "flowing"
+      ],
+      "musical_form": "Big band jazz",
+      "reference_recordings": [
+        {
+          "artist": "James Reese Europe",
+          "title": "The Memphis Blues"
+        },
+        {
+          "artist": "Bill Haley and His Comets",
+          "title": "Rock Around the Clock"
+        }
+      ],
+      "rhythm_pattern": "Slow (2 counts), Quick (1 count), Quick (1 count)",
+      "sound_description": "A steady, flowing big band sound with a clear 4/4 pulse that supports long, gliding steps.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Usually vocal"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Forward step on left foot (slow)",
+        "Forward step on right foot (slow)",
+        "Side step on left foot (quick)",
+        "Close right foot to left (quick)"
+      ],
+      "formation": "Counter-clockwise progression around the room",
+      "level_notes": "Bronze level uses American Social style; Silver and above use Continuity or International styles.",
+      "rhythm": "4/4 time, slow-slow-quick-quick or slow-quick-quick"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "7a555d9902bc2fc0c96b1b24ce0aba5182d5ac83a92ab976d9044a351f438b24",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the exact tempo ranges (BPM) for current competitive Foxtrot categories? Evidence needed: ISTD or NDCA syllabus documentation."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:foxtrot-usa",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Foxtrot",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "114f503408963b8f",
+      "next_evidence": "ISTD or NDCA syllabus documentation.",
+      "question": "What are the exact tempo ranges (BPM) for current competitive Foxtrot categories?",
+      "source": "https://en.wikipedia.org/wiki/Foxtrot",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide precise musical guidance for learners."
+    }
+  ],
+  "research_file": "research_results/foxtrot-usa.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "foxtrot-usa",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Foxtrot",
+    "https://www.wikidata.org/wiki/Q245418",
+    "https://es.wikipedia.org/wiki/Foxtrot_(baile)",
+    "https://fr.wikipedia.org/wiki/Slow_fox",
+    "https://pt.wikipedia.org/wiki/Foxtrote",
+    "https://de.wikipedia.org/wiki/Foxtrott",
+    "https://archive.org/details/ERIC_ED146720"
+  ],
+  "state": "researching",
+  "video_evidence": [
+    {
+      "file": "pedagogy/videos/RYWZYILLxfI.json",
+      "status": "candidate_unreviewed",
+      "url": "https://www.youtube.com/watch?v=RYWZYILLxfI"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+ "slug": "dance-in-cameroon",
+ "qc_at": "2026-12-02T04:20:57Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "reject",
+ "qc_score": 9.3,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Dance in Cameroon"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "81"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "131"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "In 2000, the Southwest Province of Cameroon banned mapouka, a dance imported fro"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "569"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "3657"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "8/8 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "4"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Cameroon"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Africa"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "7 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=True cues=['ritual', 'sacred', 'ceremon', 'trance', 'possession', 'worship', 'funeral', 'spirit', 'religious'] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 9,
+  "teaching_value": 7,
+  "is_a_dance": false,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 9,
+  "verdict": "reject",
+  "notes": "The subject 'Dance in Cameroon' is an entire country's umbrella of dance traditions, not a single dance style. Therefore, is_a_dance is false, requiring rejection for this specific database schema."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": true,
+ "restriction": null,
+ "reasons": [
+  "judge_score=9.3",
+  "not_a_dance",
+  "sacred"
+ ],
+ "citation": {
+  "claims": 8,
+  "supported": 8,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-02T03:42:24Z"
+}

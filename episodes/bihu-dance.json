@@ -1,0 +1,858 @@
+{
+ "slug": "bihu-dance",
+ "name": "Bihu",
+ "pack_version": "e2",
+ "built_at": "2026-12-02T05:13:39Z",
+ "researched_at": "2026-12-02T04:04:45Z",
+ "qc_score": 9.1,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A knowledgeable Assamese cultural practitioner.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Bihu",
+   "Bihu nritya",
+   "Rongali Bihu dance",
+   "Bohag Bihu dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Bihu",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Rhythm of the Rain: Bihu",
+     "This is Bihu. 17th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (IbupI6r5SxQ)",
+     "Title card: Bihu · India · 17th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance originated in ancient fertility cults associated with agricultural cycles.",
+     "It was historically performed in fields and forests.",
+     "It was first staged in an urban setting in Guwahati in 1962."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The dance is performed during the Bohag Bihu (Rongali Bihu) festival in mid-April, celebrating the Assamese New Year, spring, and fertility.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Bihu world record.webm (https://upload.wikimedia.org/wikipedia/commons/e/e3/Bihu_world_record.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Performers enter the space slowly.",
+     "Women place hands above hips in an inverted triangle.",
+     "Movement involves swaying, bending forward from the waist, and rhythmic pelvic and breast thrusts.",
+     "Watch for Inverted Triangle Posture."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (IbupI6r5SxQ)",
+     "Captions name each signature move as it appears",
+     "Formation: Performed in groups in outdoor settings like fields or riverbanks."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is driven by the double-headed dhol, horn-pipes, and flutes.",
+     "The rhythm is intended to mimic the sounds of thunder and rain.",
+     "Listen for the dhol, pepa, flute.",
+     "The music features the rhythmic beat of the double-headed dhol drum accompanied by the high-pitched sounds of the pepa (hornpipe) and flute, intended to evoke the sound of thunder and rain."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dancers wear red-themed traditional attire.",
+     "Women typically wear the mekhela sador.",
+     "The dance is traditionally performed outdoors in fields or near rivers."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Rati Bihu is a specific variant of the dance.",
+     "The dance is a folk tradition practiced by diverse ethnic groups in Assam, including the Deoris, Sonowal Kacharis, Chutias, Boros, Misings, and Rabhas."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Bihu is related of Bagurumba: Another folk dance from Assam."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Slow walk into the performance space",
+     "Placement of hands above hips with palms facing outwards",
+     "Count it: 1-2-3-4-5-6-7-8.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the vibrant Assamese harvest dance that celebrates the arrival of spring and the fertility of the land.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Learn the basic posture and swaying movement.",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Learn the basic posture and swaying movement..",
+      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Your instructor: A knowledgeable Assamese cultural practitioner."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Women bend forward from the waist with shoulders open and legs slightly apart.",
+      "Hands placed above the hips with palms facing outwards, forming an inverted triangular shape.",
+      "Rhythmic swaying and thrusting of the pelvis and breasts."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Slow walk into the performance space",
+      "Step 2: Placement of hands above hips with palms facing outwards",
+      "Drill: Practice the inverted triangle hand placement"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Swaying while bending forward from the waist",
+      "Step 4: Pelvic and breast thrusts in time with the music",
+      "Drill: Swaying side to side with a slight forward bend"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Walking rhythmically to a drum beat"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Teachers of this dance warn against: placing hands on the sides of the waist instead of the back",
+      "Teachers of this dance warn against: moving shoulders and back instead of hips"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Learn the basic posture and swaying movement..",
+      "The dance is performed during the Bohag Bihu (Rongali Bihu) festival in mid-April, celebrating the Assamese New Year, spring, and fertility.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Bihu",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Bihu.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
+      "Your instructor: A knowledgeable Assamese cultural practitioner."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Women bend forward from the waist with shoulders open and legs slightly apart.",
+      "Hands placed above the hips with palms facing outwards, forming an inverted triangular shape.",
+      "Rhythmic swaying and thrusting of the pelvis and breasts."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Slow walk into the performance space",
+      "Step 2: Placement of hands above hips with palms facing outwards"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Swaying while bending forward from the waist",
+      "Step 4: Pelvic and breast thrusts in time with the music",
+      "Inverted Triangle Posture: Hands placed above the hips with palms facing outwards."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Teachers of this dance warn against: placing hands on the sides of the waist instead of the back",
+      "Teachers of this dance warn against: moving shoulders and back instead of hips"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Performed in groups in outdoor settings like fields or riverbanks."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Bihu.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Bihu",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Bihu.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
+      "Your instructor: A knowledgeable Assamese cultural practitioner."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Women bend forward from the waist with shoulders open and legs slightly apart.",
+      "Hands placed above the hips with palms facing outwards, forming an inverted triangular shape.",
+      "Rhythmic swaying and thrusting of the pelvis and breasts."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Swaying while bending forward from the waist",
+      "Step 2: Pelvic and breast thrusts in time with the music"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Inverted Triangle Posture: Hands placed above the hips with palms facing outwards."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Teachers of this dance warn against: placing hands on the sides of the waist instead of the back",
+      "Teachers of this dance warn against: moving shoulders and back instead of hips"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Performed in groups in outdoor settings like fields or riverbanks."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Bihu.",
+      "The dance is a folk tradition practiced by diverse ethnic groups in Assam, including the Deoris, Sonowal Kacharis, Chutias, Boros, Misings, and Rabhas.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "dhol",
+   "pepa",
+   "flute"
+  ],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "joyful",
+   "vigorous"
+  ],
+  "sound_description": "The music features the rhythmic beat of the double-headed dhol drum accompanied by the high-pitched sounds of the pepa (hornpipe) and flute, intended to evoke the sound of thunder and rain.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Bihu (India). Instruments: dhol, pepa, flute. Mood: joyful, vigorous. It should sound like this: The music features the rhythmic beat of the double-headed dhol drum accompanied by the high-pitched sounds of the pepa (hornpipe) and flute, intended to evoke the sound of thunder and rain. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "IbupI6r5SxQ",
+   "checked_by_vision_model": false,
+   "title": "dolaigaon aancholik part I"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Dancers wear red-themed traditional attire. Women typically wear the mekhela sador. The dance is traditionally performed outdoors in fields or near rivers.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AAssamese_girl_in_traditional_bihu_costume.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Assamese_girl_in_traditional_bihu_costume.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Assamese_girl_in_traditional_bihu_costume.jpg/1280px-Assamese_girl_in_traditional_bihu_costume.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Digantatalukdar / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAssamese_girl_in_traditional_bihu_costume.jpg",
+    "description": "Assamese girl in traditional bihu costume."
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Bihu world record.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Bihu_world_record.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Nskjnv / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Bihu dancers from Dhakuakhana Assam.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Bihu_dancers_from_Dhakuakhana_Assam.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Nayan jyoti Nath / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:A part of a Bihu song performed by Lilimai Sunuwal..webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/A_part_of_a_Bihu_song_performed_by_Lilimai_Sunuwal..webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Nayan Jyoti Nath / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Bagurumba, Assam's butterfly dance in motion.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Bagurumba%2C_Assam%27s_butterfly_dance_in_motion.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "JyotiPN / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Deori Bihu dance.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Deori_Bihu_dance.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 4.0",
+    "attribution": "Jyoti Chiring / Wikimedia Commons / CC BY 4.0"
+   },
+   {
+    "title": "Bihu Dance",
+    "url": "https://archive.org/details/dni.ncaa.CVI-SUR_R_1445-UMHB",
+    "year": 1994,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Red mekhela sador",
+   "Double-headed dhol drum",
+   "Fig trees in a rural landscape"
+  ],
+  "costume_notes": "Dancers wear red-themed traditional attire. Women typically wear the mekhela sador. The dance is traditionally performed outdoors in fields or near rivers.",
+  "setting_notes": "The dance is performed during the Bohag Bihu (Rongali Bihu) festival in mid-April, celebrating the Assamese New Year, spring, and fertility.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4-5-6-7-8",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "kokal bhanga",
+   "hori gita"
+  ],
+  "common_mistakes": [
+   "placing hands on the sides of the waist instead of the back",
+   "moving shoulders and back instead of hips"
+  ],
+  "segment_order": [
+   "intro",
+   "mistakes",
+   "breakdown",
+   "recap"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Kokal bhanga",
+    "counts": "1-2-3-4",
+    "description": "Basic Bihu hip movement with correct hand placement at the lower back."
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed images (3 needed)",
+  "notable figures",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bihu_dance",
+  "https://www.wikidata.org/wiki/Q3351768",
+  "https://archive.org/details/kacharis009491mbp",
+  "https://archive.org/details/celebrationoflif0000pani"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "ca22106ccd4c9f3e80c170397955b059c09b05bb6ceab2764b93babc313b2302",
+ "hero_checked": null
+}

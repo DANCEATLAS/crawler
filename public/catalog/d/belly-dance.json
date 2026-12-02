@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "belly-dance",
  "name": "Belly dance",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "EG"
@@ -12,17 +12,20 @@
   "name": "Belly dance",
   "country": "Egypt",
   "country_code": "EG",
+  "flag_emoji": "🇪🇬",
   "region": "North Africa",
+  "family": "folk-circle",
   "era": "ancient roots; term coined 1860s; Egyptian classical form 20th century",
-  "tagline": "Torso-driven dance of hip and abdomen articulations",
-  "profile": "Belly dance is the Western name (from the French danse du ventre, coined in the 1860s) for a torso-driven dance emphasising articulations of the hips and torso, with Egypt's forms the most recognised worldwide. Per Wikipedia, in Egypt it has two contexts: the social/folk raqs baladi danced by ordinary people at celebrations, and the professional raqs sharqi of cabarets and film. It isolates the torso muscles rather than moving the limbs through space, distinguishing it from many Western dance forms.",
-  "insight": "Belly dance is among the most globally widespread Middle Eastern dance forms, though it remains contested within parts of the Arab world; Egyptian cinema spread its imagery worldwide (Wikipedia).",
+  "tagline": "A torso-driven art of isolation, shimmy, and sinuous abdominal control",
+  "profile": "Belly dance is a Western exonym for a family of Middle Eastern dances, primarily rooted in Egypt, that focus on isolations of the torso and hips rather than limb movement through space. Known in Arabic as Raqs Sharqi (Oriental Dance) for professional stages and Raqs Baladi for social folk contexts, it evolved from ancient traditions into a 20th-century performance art shaped by Egyptian cinema. The dance is characterized by three movement categories: percussive accents, fluid undulations like the figure-eight, and high-frequency shimmies. While globally popular, it remains a subject of cultural debate in the Middle East, oscillating between a celebrated folk heritage and a stigmatized professional occupation.",
+  "insight": "In 1893, Sol Bloom marketed the 'danse du ventre' at the Chicago World's Fair; the public's literal translation to 'belly dance' created a scandalous 'gold mine' that shocked Victorian sensibilities.",
   "aliases": [
    "raqs sharqi",
    "danse du ventre",
    "Oriental dance",
    "Arabic dance",
-   "Middle Eastern dance"
+   "Middle Eastern dance",
+   "Oryantal Dans"
   ],
   "related": [
    "raqs sharqi",
@@ -33,7 +36,12 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Belly_dance",
-   "https://en.wikipedia.org/wiki/Raqs_sharqi"
+   "https://en.wikipedia.org/wiki/Raqs_sharqi",
+   "https://www.wikidata.org/wiki/Q182863",
+   "https://es.wikipedia.org/wiki/Danza_del_vientre",
+   "https://fr.wikipedia.org/wiki/Danse_orientale",
+   "https://pt.wikipedia.org/wiki/Dança_do_ventre",
+   "https://de.wikipedia.org/wiki/Orientalischer_Tanz"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Belly_dance",
   "wikidata_qid": "Q182863",
@@ -50,7 +58,7 @@
   ],
   "lat": 30.04,
   "lng": 31.24,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_albums": [
    {
@@ -68,6 +76,92 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.65,
+  "last_researched_at": "2026-12-02T03:53:51Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Belly dance, correctly termed Raqs Sharqi in Arabic, is a Middle Eastern dance form originating in Egypt that emphasizes complex articulations of the hips and torso. Unlike Western dance traditions that prioritize the movement of limbs through space, belly dance is fundamentally torso-driven, utilizing muscle isolations to create percussive, fluid, and vibrating textures. The history of the dance is a tapestry of ancient roots and modern adaptations. While speculative theories link its movements to ancient Egyptian fertility rites or childbirth preparation, documented history traces its lineage through the Awalim (learned female performers) and the Ghawazi (traveling dancers of Romani heritage). During the 18th and 19th centuries, European travelers like Flaubert and Edward Lane recorded the presence of these dancers, whose undulating movements and 'quivering thighs' were later romanticized by Orientalist painters.\n\nIn the early 20th century, the dance underwent a significant transformation in the cabarets of Cairo, most notably at Badia Masabni's Casino Opera. Here, traditional folk movements were fused with Western elements such as ballet-inspired arm positions and traveling steps to create the modern Raqs Sharqi. This era produced legendary figures like Samia Gamal and Taheyya Kariokka, whose appearances in Egyptian cinema exported the style globally. The iconic two-piece costume, the bedleh, also emerged during this period, featuring a beaded bra and belt designed to accentuate the dancer's hip movements. Despite its cinematic glamour, the dance maintains a dual identity: it is both a professional stage art and a ubiquitous social dance (Raqs Baladi) performed by people of all ages at weddings and celebrations.\n\nTechnically, the dance is built upon three pillars of movement. Percussive movements involve staccato hip drops, lifts, and twists used to punctuate the beat of the drum. Fluid movements, such as horizontal and vertical figures of eight, require intense abdominal control to interpret melodic lines. Shimmies provide a layer of vibration, often mimicking the fast strumming of an oud or the roll of a tablah. In the modern era, the dance has branched into numerous global variants, including the American Tribal Style (ATS), which emphasizes group improvisation, and various fusion styles that incorporate elements of flamenco, jazz, and hip-hop. Despite its global reach, the dance remains a complex cultural symbol in its home region, where it is simultaneously cherished as a national treasure and viewed with social caution due to its historical associations with public performance and the 'Islamic moral code'.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Jean-L%C3%A9on_G%C3%A9r%C3%B4me_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Jean-L%C3%A9on_G%C3%A9r%C3%B4me_011.jpg/1280px-Jean-L%C3%A9on_G%C3%A9r%C3%B4me_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3392,
+    "height": 2056,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Jean-Léon Gérôme / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJean-L%C3%A9on_G%C3%A9r%C3%B4me_011.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Randa_Kamel_Egyptian_Bellydancer_2007_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Randa_Kamel_Egyptian_Bellydancer_2007_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 1792,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Judith Scheepstra / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARanda_Kamel_Egyptian_Bellydancer_2007_1.jpg",
+    "description": "Egyptian bellydancer Randa Kamel dances in the floating restaurant Nile Maxim in Cairo (2007)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Rachel_Brice_1_DSC_0126.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Rachel_Brice_1_DSC_0126.jpeg/1280px-Rachel_Brice_1_DSC_0126.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2000,
+    "height": 3008,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Trizek / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARachel_Brice_1_DSC_0126.jpeg",
+    "description": "Rachel Brice at the Tribal Umrah festival, Rennes August 2012"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Bailarina_de_Danza_Arabe_%28Aisha_Bellydance%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Bailarina_de_Danza_Arabe_%28Aisha_Bellydance%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 960,
+    "height": 639,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Josue Hermoza / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABailarina_de_Danza_Arabe_%28Aisha_Bellydance%29.jpg",
+    "description": "Foto tomada en un teatro en Lima, Perú\nDanza con velo"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Dalilah_bailando_danza_oriental_en_la_Esfinge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/25/Dalilah_bailando_danza_oriental_en_la_Esfinge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 742,
+    "height": 968,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Peter Bristow / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADalilah_bailando_danza_oriental_en_la_Esfinge.jpg",
+    "description": "Dalilah, bailarina legendaria de la época dorada del baile en Oriente Medio, bailando delante de las pirámides, en El Cairo."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/20111110_Egypt_0421_Cairo_dinner_cruise_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/20111110_Egypt_0421_Cairo_dinner_cruise_%28cropped%29.jpg/1280px-20111110_Egypt_0421_Cairo_dinner_cruise_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1313,
+    "height": 1947,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Dan Lundberg / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A20111110_Egypt_0421_Cairo_dinner_cruise_%28cropped%29.jpg",
+    "description": "Cairo dinner cruise. Entertainment included a bellydancer.   Bellydancers are a popular entertainment but most of the performers are imported as it is not seen as an appropriate activity for proper Egyptian women."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Maq%C4%81ma_21_%28fols._58v%E2%80%9359r%2C_double-page_spread_as_a_unit%29%2C_Maqamat_al-Harari%2C_1237.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Maq%C4%81ma_21_%28fols._58v%E2%80%9359r%2C_double-page_spread_as_a_unit%29%2C_Maqamat_al-Harari%2C_1237.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 852,
+    "height": 524,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "13th century artist / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMaq%C4%81ma_21_%28fols._58v%E2%80%9359r%2C_double-page_spread_as_a_unit%29%2C_Maqamat_al-Harari%2C_1237.jpg",
+    "description": "Maqāma 21 (fols. 58v–59r, double-page spread as a unit), Maqamat al-Harari, 1237Reference: (1 January 2010). \"The Schefer Ḥarīrī: A Study in Islamic Frontispiece Design\". Arab Painting: 118, note 10. DOI:10.1163/9789004236615_011."
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "tutorials": [
    {
     "youtube_id": "zZ-LJxf3reI",
@@ -120,6 +214,299 @@
    "saidi",
    "tahtib"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "While some theories suggest origins in ancient Egyptian frescoes (c. 1300 BCE) or fertility rites, the dance's documented history involves the Awalim and Ghawazi of the 18th and 19th centuries. The modern professional form, Raqs Sharqi, was codified in Cairo's cabarets during the 1920s, blending indigenous movements with Western stage techniques.",
+   "how_it_is_danced": "The dance focuses on isolations of the torso. It features percussive hip drops and lifts, fluid figures of eight, and shimmies (vibrations). Arms frame the body or create dramatic lines, while the feet perform traveling steps or remain grounded to support hip articulations.",
+   "music_and_instruments": "Traditionally accompanied by Middle Eastern instruments including the tablah (drum), riq (tambourine), oud (lute), qanun (zither), and ney (flute). Modern classical Arabic music (al-jadid) is the standard for professional performances.",
+   "costume_and_setting": "The professional 'bedleh' costume consists of a beaded bra, a hip belt, and a skirt or harem pants. Social dancing is performed in ordinary clothing. Historical Ghawazi wore layered skirts, vests, and facial tattoos.",
+   "occasions_and_meaning": "Raqs Baladi is a social dance for celebrations like weddings. Raqs Sharqi is a professional performance art. Historically, movements were associated with childbirth preparation and religious festivals.",
+   "notable_figures": "Badia Masabni (club owner), Samia Gamal, Taheyya Kariokka, and Hekmet Fahmy (cinema stars). Modern figures include Khayreyya Maazin (Ghawazi) and global icons like Shakira.",
+   "regional_variants": "Egyptian (precise, controlled), Turkish (Oryantal, influenced by Romani styles, more energetic), Lebanese (wide shimmies), and American Cabaret (uses props like veils and audience interaction).",
+   "lineage": "Descended from Middle Eastern folk traditions; influenced by Romani (Ghawazi) and courtly (Awalim) performers; modern stage form influenced by Western ballet and jazz."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Hip Drop: Lift one hip and release it sharply downward using the oblique muscles",
+    "Figure Eight: Trace a horizontal or vertical infinity loop with the hips",
+    "Shimmy: Rapidly alternate knee movements to create a vibration in the hips",
+    "Chest Lift: Isolate and lift the ribcage without moving the shoulders",
+    "Snake Arms: Sinuous, undulating arm movements starting from the shoulder"
+   ],
+   "rhythm": "Varies; common rhythms include Maqsum, Masmoudi, and Saidi",
+   "formation": "Solo performance (Sharqi) or informal circle/group (Baladi)",
+   "level_notes": "Beginners focus on basic isolations and posture; advanced dancers layer shimmies over fluid movements."
+  },
+  "claims": [
+   {
+    "text": "The term 'belly dance' is a translation of the French 'danse du ventre' first appearing in 1864.",
+    "source": "https://en.wikipedia.org/wiki/Belly_dance"
+   },
+   {
+    "text": "Belly dance is primarily a torso-driven dance focusing on muscle isolations.",
+    "source": "https://en.wikipedia.org/wiki/Belly_dance"
+   },
+   {
+    "text": "In Egypt, the dance has two contexts: professional Raqs Sharqi and social Raqs Baladi.",
+    "source": "https://en.wikipedia.org/wiki/Belly_dance"
+   },
+   {
+    "text": "The modern Egyptian style was significantly influenced by dancers in Badia's Casinos.",
+    "source": "https://en.wikipedia.org/wiki/Belly_dance"
+   },
+   {
+    "text": "The dance was popularized in the US at the 1893 Chicago World's Fair.",
+    "source": "https://en.wikipedia.org/wiki/Belly_dance"
+   },
+   {
+    "text": "The tradition is living and practiced today across the globe.",
+    "source": "https://en.wikipedia.org/wiki/Belly_dance"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Jean-Léon Gérôme 011.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Jean-L%C3%A9on_G%C3%A9r%C3%B4me_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Jean-L%C3%A9on_G%C3%A9r%C3%B4me_011.jpg/1280px-Jean-L%C3%A9on_G%C3%A9r%C3%B4me_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3392,
+    "height": 2056,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Jean-Léon Gérôme",
+    "description": "",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJean-L%C3%A9on_G%C3%A9r%C3%B4me_011.jpg",
+    "attribution": "Jean-Léon Gérôme / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Randa Kamel Egyptian Bellydancer 2007 1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Randa_Kamel_Egyptian_Bellydancer_2007_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Randa_Kamel_Egyptian_Bellydancer_2007_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 1792,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Judith Scheepstra",
+    "description": "Egyptian bellydancer Randa Kamel dances in the floating restaurant Nile Maxim in Cairo (2007)",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARanda_Kamel_Egyptian_Bellydancer_2007_1.jpg",
+    "attribution": "Judith Scheepstra / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Rachel Brice 1 DSC 0126.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Rachel_Brice_1_DSC_0126.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Rachel_Brice_1_DSC_0126.jpeg/1280px-Rachel_Brice_1_DSC_0126.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2000,
+    "height": 3008,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Trizek",
+    "description": "Rachel Brice at the Tribal Umrah festival, Rennes August 2012",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARachel_Brice_1_DSC_0126.jpeg",
+    "attribution": "Trizek / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Bailarina de Danza Arabe (Aisha Bellydance).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Bailarina_de_Danza_Arabe_%28Aisha_Bellydance%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Bailarina_de_Danza_Arabe_%28Aisha_Bellydance%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 960,
+    "height": 639,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Josue Hermoza",
+    "description": "Foto tomada en un teatro en Lima, Perú\nDanza con velo",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABailarina_de_Danza_Arabe_%28Aisha_Bellydance%29.jpg",
+    "attribution": "Josue Hermoza / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Dalilah bailando danza oriental en la Esfinge.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Dalilah_bailando_danza_oriental_en_la_Esfinge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/25/Dalilah_bailando_danza_oriental_en_la_Esfinge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 742,
+    "height": 968,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Peter Bristow",
+    "description": "Dalilah, bailarina legendaria de la época dorada del baile en Oriente Medio, bailando delante de las pirámides, en El Cairo.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADalilah_bailando_danza_oriental_en_la_Esfinge.jpg",
+    "attribution": "Peter Bristow / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:20111110 Egypt 0421 Cairo dinner cruise (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/20111110_Egypt_0421_Cairo_dinner_cruise_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/20111110_Egypt_0421_Cairo_dinner_cruise_%28cropped%29.jpg/1280px-20111110_Egypt_0421_Cairo_dinner_cruise_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1313,
+    "height": 1947,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Dan Lundberg",
+    "description": "Cairo dinner cruise. Entertainment included a bellydancer.   Bellydancers are a popular entertainment but most of the performers are imported as it is not seen as an appropriate activity for proper Egyptian women.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A20111110_Egypt_0421_Cairo_dinner_cruise_%28cropped%29.jpg",
+    "attribution": "Dan Lundberg / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Maqāma 21 (fols. 58v–59r, double-page spread as a unit), Maqamat al-Harari, 1237.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Maq%C4%81ma_21_%28fols._58v%E2%80%9359r%2C_double-page_spread_as_a_unit%29%2C_Maqamat_al-Harari%2C_1237.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Maq%C4%81ma_21_%28fols._58v%E2%80%9359r%2C_double-page_spread_as_a_unit%29%2C_Maqamat_al-Harari%2C_1237.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 852,
+    "height": 524,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "13th century artist",
+    "description": "Maqāma 21 (fols. 58v–59r, double-page spread as a unit), Maqamat al-Harari, 1237Reference: (1 January 2010). \"The Schefer Ḥarīrī: A Study in Islamic Frontispiece Design\". Arab Painting: 118, note 10. DOI:10.1163/9789004236615_011.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMaq%C4%81ma_21_%28fols._58v%E2%80%9359r%2C_double-page_spread_as_a_unit%29%2C_Maqamat_al-Harari%2C_1237.jpg",
+    "attribution": "13th century artist / Wikimedia Commons / Public domain"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "90",
+   "meter": "4/4",
+   "rhythm_pattern": "Dum-tek-tek-dum-tek (Maqsum)",
+   "instruments": [
+    "tablah",
+    "riq",
+    "oud",
+    "qanun",
+    "ney",
+    "zills"
+   ],
+   "vocal_style": "Melismatic, emotive, often following the 'tarab' tradition",
+   "musical_form": "Taksim (improvisation) followed by structured rhythmic sections",
+   "mood_keywords": [
+    "sensual",
+    "joyful",
+    "dramatic",
+    "rhythmic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Ojos Así",
+     "artist": "Shakira"
+    }
+   ],
+   "sound_description": "A blend of intricate percussion (tablah) and melodic improvisation (taksim) on the oud or ney, characterized by sudden shifts between slow, fluid melodies and fast, rhythmic drum solos."
+  },
+  "movement_profile": {
+   "posture": "Straight spine, slightly tucked pelvis, soft knees, and lifted chest",
+   "footwork": "Flat-footed for grounding or on the balls of the feet (relevé) for traveling; small, controlled steps",
+   "arms_and_hands": "Framing the body at hip or head level; soft, undulating 'snake arms'; use of zills (finger cymbals)",
+   "hips_and_torso": "Primary focus; isolations including drops, lifts, circles, and shimmies",
+   "formation_and_space": "Professional is usually a solo center-stage performance; social is a communal space",
+   "partnering": "Primarily solo; occasionally dancers interact with musicians or audience",
+   "tempo_feel": "Varies from slow, sinuous 'taksim' to high-energy 'drum solos'",
+   "signature_moves": [
+    {
+     "name": "Shimmy",
+     "description": "Small, fast, continuous vibrations of the hips or ribcage"
+    },
+    {
+     "name": "Figure of 8",
+     "description": "Sinuous horizontal or vertical infinity loops with the hips"
+    }
+   ],
+   "levels_and_jumps": "Minimal jumps; includes 'floor work' (kneeling/backbends) in some styles",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Overextending the lower back; moving the shoulders during hip isolations"
+  },
+  "episode_brief": {
+   "title_hook": "The Pulse of the Nile",
+   "logline": "From the ancient temples of Egypt to the silver screens of Cairo, discover how a dance of the 'belly' became a global phenomenon.",
+   "beats": [
+    "The 1893 Chicago World's Fair: The moment 'belly dance' was named and scandalized America.",
+    "Cairo's Golden Age: Badia Masabni's club and the birth of the modern Raqs Sharqi.",
+    "The Anatomy of a Shimmy: A close-up on the muscle control required for high-speed vibration.",
+    "Social vs. Professional: A family wedding in Egypt showing the dance as a communal joy.",
+    "The Global Fusion: How the dance traveled to the US and evolved into Tribal Style."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Mastering Isolations",
+     "drills": [
+      "The Hip Hit: Isolating the hip without moving the upper body",
+      "Chest Slides: Moving the ribcage side-to-side",
+      "The Basic Shimmy: Knee-driven vibration"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Fluidity and Transitions",
+     "drills": [
+      "Vertical Figure 8s",
+      "Snake Arms coordination",
+      "Layering a shimmy on a walk"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Glittering beads and sequins catching the light",
+    "The rhythmic ripple of abdominal muscles",
+    "Dusty streets of Cairo vs. neon-lit cabarets"
+   ],
+   "instructor_persona": "A seasoned Cairo-trained professional who emphasizes both technical precision and cultural history.",
+   "music_cue": "A transition from a soulful ney flute solo into a driving Maqsum drum beat."
+  },
+  "connections": [
+   {
+    "name": "Flamenco",
+    "relation": "influence",
+    "note": "Theorized fusion of Al-Andalus style with Romani dances in Spain."
+   },
+   {
+    "name": "American Tribal Style",
+    "relation": "variant",
+    "note": "A modern American group improvisational form created in 1987."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Focus on upper body isolations: chest slides, shoulder rolls, and snake arms while seated.",
+    "standing_version": "Gentle hip sways and figure-eights with hand support on a chair.",
+    "tempo_and_range": "Reduced tempo; avoid deep backbends or sharp percussive hits.",
+    "counts": "Slow 4-count movements.",
+    "avoid": [
+     "balance-heavy turns",
+     "deep backbends",
+     "high-impact shimmies"
+    ]
+   },
+   "children": {
+    "game_version": "Follow-the-leader focusing on 'animal' movements (snake arms, camel walk).",
+    "duration_minutes": "15",
+    "counts": "Simple 1-2-3-4 rhythmic clapping.",
+    "avoid": [
+     "complex abdominal isolations",
+     "over-sexualized costuming",
+     "long duration"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-02T03:53:51Z",
+  "qc_score": 9.65
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   }
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -267,6 +654,18 @@
    }
   }
  ],
- "fingerprint": "b9702c433bd30177",
- "updated": "2026-11-22"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 1,
+  "runtime_min": 50,
+  "polished": false,
+  "languages": [
+   "es"
+  ],
+  "file": "episodes/belly-dance.json"
+ },
+ "fingerprint": "da52c926ffec85ee",
+ "updated": "2026-12-02"
 }

@@ -71,8 +71,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-19",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -170,7 +170,6 @@
     "description": "Tari Gandrung sendiri merupakan tarian khas Banyuwangi yang telah ditetapkan sebagai Warisan Budaya Tak Benda Indonesia. Disebut Gandrung Sewu karena dibawakan oleh seribu lebih penari Gandrung. \nEvent ini masuk dalam \"10 Best Calendar of Event Wonderful Indonesia\" Kemenpar. Artinya, Gandrung Sewu dinilai layak menjadi satu dari 10 terbaik atraksi wisata Indonesia.\nPada saat ini Gandrung Sewu suda"
    }
   ],
-  "needs_eyes_on": true,
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -481,28 +480,67 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "IWB7uMeNgxc",
+   "url": "https://www.youtube.com/watch?v=IWB7uMeNgxc",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "Indoors on a stage with a decorated archway backdrop and pink decorative umbrellas",
+    "dancers": "2 women, performing as a duet",
+    "formation_and_space": "Dancers move around the stage individually and together, sometimes side by side or facing each other",
+    "posture": "Upright torso with bent knees and wide stance, low centre of gravity",
+    "footwork": "Tiptoe/en pointe stepping and shifting weight on the beat, low to the ground steps",
+    "arms_and_hands": "Arms held out and up with elbows bent, hands and fingers in classical curved mudra gestures, holding and fluttering long fabric wings attached to wrists/waist",
+    "hips_and_torso": "Torso shifts side to side, subtle hip and shoulder isolations",
+    "partnering": "Non-contact duet, mirroring and interacting without physical touch",
+    "levels_jumps_turns": "Low floor levels, pivoting turns, crouching postures, rising onto tiptoes/en pointe",
+    "costume_and_props": "Ornate gold headpieces with feather-like plumes, pink and gold patterned bodice and skirts with large yellow wing-like fabric attachments",
+    "cannot_infer": "Exact footwork details obscured by long skirts and low camera angles",
+    "music_heard": {
+     "instruments": [
+      "gamelan percussion ensemble",
+      "flute"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 33,
+      "end_s": 38,
+      "what": "Dancer spreads arms wide to flutter the large yellow wing fabrics while walking in a circle"
+     },
+     {
+      "start_s": 151,
+      "end_s": 159,
+      "what": "Both dancers flutter wings simultaneously while moving close together in sync"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -512,6 +550,6 @@
   "polished": false,
   "file": "episodes/cendrawasih.json"
  },
- "fingerprint": "39c46907607d0e27",
- "updated": "2026-11-24"
+ "fingerprint": "dfdcfb8c9766daed",
+ "updated": "2026-12-02"
 }

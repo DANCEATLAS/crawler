@@ -613,10 +613,74 @@
    }
   ],
   "via": {
-   "study_video": "performance"
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "AaaDWM-zNJE",
+   "url": "https://www.youtube.com/watch?v=AaaDWM-zNJE",
+   "title": "The Cake Walk - Learn the dance and history",
+   "channel": "JiveSwing.Com",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to the cake walk and its historical importance."
+    },
+    {
+     "t": "0:54",
+     "seconds": 54,
+     "segment": "full_demo",
+     "note": "Full demonstration of cakewalk steps by a dancer in a studio."
+    },
+    {
+     "t": "2:03",
+     "seconds": 123,
+     "segment": "context",
+     "note": "Discussion on how the cakewalk influenced other dances globally."
+    }
+   ],
+   "steps": [
+    {
+     "name": "high-stepping kick",
+     "counts": "1-2-3-4",
+     "description": "High-stepping kick and strut with erect upper body."
+    }
+   ],
+   "teacher_style": "The instructor combines historical context with physical demonstration, discussing origins while a dancer demonstrates movements in a studio setting. The teaching format shifts between conversational commentary and solo performance footage.",
+   "distinctive_method": "Interspersing deep historical and cultural background discussion with unprompted solo demonstration footage of the steps.",
+   "what_works": [
+    "Clear demonstration by a skilled dancer",
+    "Historical context provided alongside visuals"
+   ],
+   "what_hinders": [
+    "Lack of verbal breakdown of specific footwork"
+   ],
+   "evidence": [
+    {
+     "start_s": 55,
+     "end_s": 115,
+     "topic": "movement",
+     "observation": "Dancer performing high-stepping kicks and struts facing away from the camera in a studio setting.",
+     "viewpoint": "back, unknown if mirrored",
+     "cannot_infer": "exact weight transfer details due to distant camera angle",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "LqpINmqxlsc",
@@ -682,6 +746,6 @@
   "polished": false,
   "file": "episodes/cakewalk.json"
  },
- "fingerprint": "8b2094da830bf2a6",
- "updated": "2026-12-01"
+ "fingerprint": "64f12d37bc513e0a",
+ "updated": "2026-12-02"
 }

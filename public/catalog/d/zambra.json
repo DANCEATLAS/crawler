@@ -49,8 +49,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-06",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -79,8 +79,6 @@
     "description": "Sujet : Flamenco (danse)\nAppartient à l’ensemble documentaire : PhoSpec1\nPhotographie\nLangue : sans contenu linguistique\n\nÉditeur : Roger Pic (Paris)"
    }
   ],
-  "needs_eyes_on": true,
-  "sacred_note": "not described in sources",
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -280,7 +278,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -288,20 +286,68 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "signature_moves": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "scMES7MqlcU",
+   "url": "https://www.youtube.com/watch?v=scMES7MqlcU",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "indoor stage performance with a seated audience in front and lights along the front of the stage floor",
+    "dancers": "two women",
+    "formation_and_space": "duo moving across the stage, circling, mirroring each other, and approaching/passing each other",
+    "posture": "upright torso with flexible spine, soft knees, and varied weight distribution",
+    "footwork": "footsteps cannot be clearly seen due to long skirts and lighting, but dancers move rhythmically across the floor and pivot",
+    "arms_and_hands": "arms move fluidly in curved positions overhead, sweeping outwards, and sometimes holding hands with partner or manipulating skirt",
+    "hips_and_torso": "fluid hip circles and arabesque-like torso bends reminiscent of belly dance combined with flamenco posture",
+    "partnering": "brief moments of hand holds, facing each other, and passing close",
+    "levels_jumps_turns": "frequent spinning turns on the spot and traveling turns, upright posture maintained with no jumps or floor work",
+    "costume_and_props": "one dancer in a long red dress with ruffled skirt, the other in a cream-colored two-piece skirt and top set with gold trim and bare midriff; both have hair tied back",
+    "cannot_infer": "exact footwork details are obscured by long skirts and low stage lighting",
+    "music_heard": {
+     "instruments": [
+      "guitar",
+      "percussion",
+      "finger cymbals"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 35,
+      "end_s": 42,
+      "what": "dancers enter the stage from opposite sides, spinning with flaring skirts and expressive arm movements"
+     },
+     {
+      "start_s": 126,
+      "end_s": 133,
+      "what": "dancers face each other and perform synchronized spinning turns while manipulating their long skirts"
+     },
+     {
+      "start_s": 218,
+      "end_s": 226,
+      "what": "dancers hold hands and circle around each other with fluid stepping and upper body movement"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -311,6 +357,6 @@
   "polished": false,
   "file": "episodes/zambra.json"
  },
- "fingerprint": "6325b40f40bfc46f",
- "updated": "2026-11-21"
+ "fingerprint": "220309ba2eefa745",
+ "updated": "2026-12-02"
 }

@@ -1,8 +1,8 @@
 # Nagaradhane — episode pack
 
-*Status: withheld-chapters · built 2026-12-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-02 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed reference footage; signature moves
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; signature moves
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Documentary narrator with cultural expertise.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Serpent's Dance: Inside the Nagamandala
 NARRATION: This is Nagaradhane. Ancient to contemporary.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (bGqgOAsANhM)
 ON SCREEN: Title card: Nagaradhane · India · Ancient to contemporary
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 NARRATION: The ritual involves a Patri dancer moving around a large, intricate floor mandala.
 NARRATION: The movement is characterized by a state of ritual possession and is accompanied by the rhythmic playing of the Dakke drum.
 NARRATION: The dancer's movements are guided by the Vaidya.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (bGqgOAsANhM)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Circular movement around a central mandala.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -99,7 +99,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'bGqgOAsANhM', 'checked_by_vision_model': True, 'title': 'Nagaradhana - Dakkebali Isha | Balakrishna Vaidya | Sadhguru'}
 Images: 5 licensed — Muskeeter8 / Wikimedia Commons / Public domain (Public domain); Princeofdark07 at English Wikipedia / Wikimedia Commons / Public domain (Public domain); Princeofdark07 at English Wikipedia / Wikimedia Commons / CC BY 3.0 (CC BY 3.0); Princeofdark07 at English Wikipedia / Wikimedia Commons / Public domain (Public domain); Quantumquark (talk) / Wikimedia Commons / CC BY 3.0 (CC BY 3.0)
 Footage: MISSING
 Motifs: The five-colored mandala, The hourglass-shaped Dakke drum, Areca flower heads, Oil lamps
@@ -109,7 +109,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 26 tutorial(s) of the ritual-sacred family studied · videos studied: 26
+Source: 28 tutorial(s) of the ritual-sacred family studied · videos studied: 28
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
 Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors

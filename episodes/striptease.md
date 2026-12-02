@@ -1,6 +1,6 @@
 # Striptease — episode pack
 
-*Status: draft · built 2026-12-01 · judge 9.35 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-02 · judge 9.35 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed reference footage
 
@@ -28,6 +28,7 @@ MUSIC: underscore
 ### 3. When it is danced (60 s) · `occasion`
 NARRATION: Striptease functions primarily as erotic entertainment, social spectacle, and adult nightlife, though it also appears as sexual play between partners and in private celebrations such as bachelor and bachelorette parties.
 NARRATION: In 1957, semiotician Roland Barthes analyzed Parisian striptease in Mythologies as a reassuring ritual that dramatizes and exorcises erotic tension through glitz and theatrical distance.
+NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
@@ -329,9 +330,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 14 tutorial(s) of the stage-contemporary family studied · videos studied: 14
+Source: 16 tutorial(s) of the stage-contemporary family studied · videos studied: 16
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: reach out; through the pli; relax the chest; push three and four; up seven down eight; roll six up seven; keep your feet pointed; use your core; lean your body back; pick up one foot; weight is going to transfer; slide back
+Cues: split your legs; reach out; through the pli; relax the chest; push three and four; up seven down eight; roll six up seven; keep your feet pointed; use your core; lean your body back; pick up one foot; weight is going to transfer
 
 Sources (5): https://en.wikipedia.org/wiki/Striptease; https://www.wikidata.org/wiki/Q152213; https://es.wikipedia.org/wiki/Striptease; https://fr.wikipedia.org/wiki/Striptease; https://pt.wikipedia.org/wiki/Striptease

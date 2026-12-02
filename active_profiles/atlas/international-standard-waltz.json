@@ -1,13 +1,91 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex turns",
+          "Strict closed-position posture"
+        ],
+        "counts": "1-2-3 counting aloud.",
+        "duration_minutes": "3",
+        "game_version": "Waltz follow-the-leader game in a circle."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid turns",
+          "Deep knee bends",
+          "High-impact rise and fall"
+        ],
+        "counts": "Simplified 1-2-3 count.",
+        "seated_version": "Seated waltz focusing on arm movements and torso sway.",
+        "standing_version": "Supported waltz using a barre or partner for balance, reduced tempo.",
+        "tempo_and_range": "Reduced tempo, limited range of motion for knees."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Closed position; man's right hand on woman's shoulder blade, left hand holding woman's right hand.",
+      "difficulty": "intermediate",
+      "footwork": "Foot parallelism, rise and fall through knees and ankles.",
+      "formation_and_space": "Progressive, counter-clockwise movement around the floor.",
+      "hips_and_torso": "Flexibility provided by the pelvis; upper body remains a single block.",
+      "levels_and_jumps": "Rise and fall is achieved through knee and ankle extension; no jumps.",
+      "partnering": "Closed position, man leads, woman follows.",
+      "posture": "Upright, unified upper body, shoulders low, elbows at shoulder height.",
+      "signature_moves": [
+        {
+          "description": "A right-turning figure following the line of dance.",
+          "name": "Natural Turn"
+        },
+        {
+          "description": "A figure leading into a promenade position.",
+          "name": "Whisk"
+        }
+      ],
+      "tempo_feel": "Pendulum swing that accelerates and decelerates within each measure.",
+      "what_to_avoid": "Avoid breaking the upper body block or losing the pendulum swing rhythm."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "3/4",
+      "mood_keywords": [
+        "harmonious",
+        "fluid",
+        "dynamic"
+      ],
+      "musical_form": "3/4 time signature",
+      "reference_recordings": [
+        {
+          "artist": "not described in sources",
+          "title": "Kirin - Prozorova, AUT 2018 World STD Vienna"
+        }
+      ],
+      "rhythm_pattern": "Strong accent on the first beat of each measure",
+      "sound_description": "Slow, melodic music in 3/4 time with a distinct, heavy accent on the first beat to facilitate the rise and fall of the dancers.",
+      "tempo_bpm": "84",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Closed change",
+        "Natural turn",
+        "Reverse turn",
+        "Whisk",
+        "Chassé from promenade position"
+      ],
+      "formation": "Closed position, progressive movement along the line of dance",
+      "level_notes": "Levels include Bronze (beginner), Silver (intermediate), and Gold (advanced), with higher levels allowing original choreography.",
+      "rhythm": "3/4 time"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "a409bb2bbe39f152d9f715ad99ef4e98fb287fb1271174819f6edb0f2600af26",
+  "fingerprint": "c247ca9a56a507410c2ca9444d9ac701ce91bea29bcb2a918e221a6746d62c26",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +93,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific musical instruments typically used in modern competitive Waltz recordings? Evidence needed: Musicological analysis of standard ballroom competition tracks."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,9 +120,19 @@
     "Video model observations are candidates, not motion capture or expert verification."
   ],
   "music_options": [],
-  "name": "International standard waltz",
-  "open_questions": [],
-  "research_file": null,
+  "name": "International Standard Waltz",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "051ec6f88493d4d2",
+      "next_evidence": "Musicological analysis of standard ballroom competition tracks.",
+      "question": "What are the specific musical instruments typically used in modern competitive Waltz recordings?",
+      "source": "https://en.wikipedia.org/wiki/International_standard_waltz",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources only mention the meter and tempo, not the instrumentation."
+    }
+  ],
+  "research_file": "research_results/international-standard-waltz.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +144,10 @@
   "slug": "international-standard-waltz",
   "sources": [
     "https://en.wikipedia.org/wiki/International_standard_waltz",
-    "Source: International standard waltz on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/International_standard_waltz"
+    "https://www.wikidata.org/wiki/Q1087985",
+    "https://fr.wikipedia.org/wiki/Valse_anglaise",
+    "https://de.wikipedia.org/wiki/Langsamer_Walzer",
+    "https://it.wikipedia.org/wiki/Valzer_lento"
   ],
   "state": "researching",
   "video_evidence": []

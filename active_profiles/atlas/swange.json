@@ -1,0 +1,160 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex satirical themes",
+          "Extended solo performances"
+        ],
+        "counts": "Basic 4-count rhythms.",
+        "duration_minutes": "15",
+        "game_version": "A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid tempo shifts",
+          "Deep spinal twists",
+          "Sudden solo improvisations"
+        ],
+        "counts": "Simple 1-2-3-4 walking counts.",
+        "seated_version": "Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms.",
+        "standing_version": "Perform the circle walk at a consistent slow tempo, using a chair for balance during undulations.",
+        "tempo_and_range": "Maintain a steady, moderate tempo; reduce the depth of torso bends."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Mixed-gender circle formation",
+      "hips_and_torso": "Undulating, flowing body movements",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Couple- and group-friendly social dance",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A solo dancer improvises movements in direct response to the lead drummer's patterns.",
+          "name": "Rhythmic Dialogue"
+        }
+      ],
+      "tempo_feel": "Alternately slow and fast tempos",
+      "what_to_avoid": "Avoid overly rigid posture; the dance requires fluid, water-like movement."
+    },
+    "music_profile": {
+      "instruments": [
+        "Gbande (drums)",
+        "Kwen (gong)",
+        "Gida (trumpet)",
+        "Algaita (horn)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "percussive",
+        "satirical",
+        "recreational",
+        "vibrant"
+      ],
+      "musical_form": "Traditional Tiv themes set to highlife rhythms",
+      "reference_recordings": [],
+      "rhythm_pattern": "Highlife dance rhythms",
+      "sound_description": "A heavily percussive sound built on Tiv drums and gongs, distinguished by a sustained, piercing horn line from the Hausa algaita and rhythmic patterns borrowed from highlife music.",
+      "tempo_bpm": "",
+      "vocal_style": "Satirical lyrics and oral poetic forms"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Form a circle with both men and women",
+        "Initiate undulating, flowing movements through the torso",
+        "Alternate body rhythm between slow and fast tempos",
+        "Step in time with the gbande drum pulse",
+        "Perform solo improvisation in dialogue with the lead drummer"
+      ],
+      "formation": "Circle formation (adapted from village dances)",
+      "level_notes": "Requires high core flexibility for undulating movements and rhythmic sensitivity for the drum dialogue.",
+      "rhythm": "Highlife-influenced percussive rhythms"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "5e83ec25d73ff692177fa5d900c66f5cd75e53932c9886edb71b58c12c5ffec3",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific lyrical themes of the 'Kpingi' variant compared to the 'Ngigh-Ngigh' variant? Evidence needed: https://en.wikipedia.org/wiki/Swange"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns used during the 'fast' tempo sections of Swange? Evidence needed: https://en.wikipedia.org/wiki/Swange"
+    ]
+  },
+  "id": "atlas:swange",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Swange",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "7ff893f62f948a3b",
+      "next_evidence": "https://en.wikipedia.org/wiki/Swange",
+      "question": "What are the specific footwork patterns used during the 'fast' tempo sections of Swange?",
+      "source": "https://en.wikipedia.org/wiki/Swange",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source describes 'undulating movements' but lacks specific footwork for teaching."
+    },
+    {
+      "domain": "research",
+      "id": "e66495a93fded518",
+      "next_evidence": "https://en.wikipedia.org/wiki/Swange",
+      "question": "What are the specific lyrical themes of the 'Kpingi' variant compared to the 'Ngigh-Ngigh' variant?",
+      "source": "https://en.wikipedia.org/wiki/Swange",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide authentic cultural context for the satirical nature of the dance."
+    }
+  ],
+  "research_file": "research_results/swange.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "swange",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Swange",
+    "https://www.wikidata.org/wiki/Q141684002"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

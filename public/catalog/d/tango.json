@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "tango",
  "name": "Tango",
- "state": "listed",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AR"
@@ -12,7 +12,9 @@
   "name": "Tango",
   "country": "Argentina",
   "country_code": "AR",
+  "flag_emoji": "🇦🇷",
   "region": "South America",
+  "family": "street-urban",
   "era": "1880s, Río de la Plata",
   "tagline": "Iconic Río de la Plata partner dance and global musical genre.",
   "profile": "Tango is a partner and social dance and musical genre that originated in the 1880s in the impoverished port neighborhoods along the Río de la Plata (Buenos Aires and Montevideo), born from Argentine milonga, Spanish-Cuban habanera, and Uruguayan candombe. It encompasses a family of related dances (tango, vals, milonga) and styles ranging from close-embrace milonguero to open salon and stage tango (English Wikipedia). The bandoneón is its signature instrument.",
@@ -20,7 +22,8 @@
   "aliases": [
    "Tango rioplatense",
    "Tango criollo",
-   "Tango (broad family)"
+   "Tango (broad family)",
+   "tango dance"
   ],
   "related": [
    "Argentine tango",
@@ -31,7 +34,15 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Tango",
-   "https://ich.unesco.org/en/RL/tango-00258"
+   "https://ich.unesco.org/en/RL/tango-00258",
+   "https://www.wikidata.org/wiki/Q338450",
+   "https://es.wikipedia.org/wiki/Tango_(baile)",
+   "https://fr.wikipedia.org/wiki/Tango_(danse)",
+   "https://pt.wikipedia.org/wiki/Tango",
+   "https://it.wikipedia.org/wiki/Tango",
+   "https://ich.unesco.org/en/RL/00258",
+   "https://archive.org/details/danceman051",
+   "https://archive.org/details/danceman161"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tango",
   "wikidata_qid": "Q338450",
@@ -138,64 +149,433 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-02T03:57:48Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Tango emerged in the 1880s along the natural border of the Río de la Plata, taking root in the working-class districts and port areas of Buenos Aires and Montevideo. Born from a dynamic convergence of African-derived candombe ceremonies, Spanish-Cuban habanera, and Argentine milonga, the dance was initially practiced in the bars, brothels, and port gatherings where business owners employed bands to entertain patrons. In these early spaces, formerly enslaved communities and rural migrants known as compadritos fused European couple dances like the mazurka and polka with syncopated rhythms, introducing the distinctive elements of the embrace, the walk, the cut, and the break. As street barrel organs and theaters carried the music from the suburbs into the slums, the dance absorbed hundreds of thousands of European immigrants arriving during the transatlantic economic boom.\n\nBy the early 20th century, tango crossed international borders, sparking a massive cultural craze in Paris, London, Berlin, and New York by 1913. Initially meeting conservative resistance and shock due to its perceived sexual overtones and close embrace, the dance rapidly evolved into codified salon variations and theatrical exhibition styles. The musical landscape transformed around the bandoneón—a German concertina carried in immigrant luggage around 1900—which joined violins, pianos, and double basses to form the classic orquesta típica. The golden eras of the 1920s and 1940s cemented tango as a matter of national pride, featuring legendary composers and singers such as Carlos Gardel, Aníbal Troilo, and later Astor Piazzolla, whose avant-garde tango nuevo in the 1960s fused traditional compositions with jazz and electronic elements.\n\nPolitical upheavals and military dictatorships periodically suppressed tango culture, banning public gatherings and forcing practitioners underground into domestic living rooms during the late 1970s. However, international revivals, most notably the 1983 premiere of the stage show Tango Argentino in Paris and Broadway, restored global enthusiasm. Today, tango thrives across the globe as a living tradition encompassing diverse styles—from the intimate, chest-to-chest embrace of milonguero and the elegant long steps of Villa Urquiza to athletic stage choreography and electronic tango fusions. In August 2009, UNESCO formally inscribed the tradition on the Representative List of the Intangible Cultural Heritage of Humanity, celebrating its enduring status as a pillar of Río de la Plata identity.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/TangoPostcard1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ef/TangoPostcard1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1064,
+    "height": 672,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATangoPostcard1920.jpg",
+    "description": "Tango dancers. This card postmarked March 8, 1920. Text (making reference to the popular \"Hesitation Tango\"): \nCome let's make a date\nTo Tango quite late,\nAnd when we get tired\nWe'll just Hesitate."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Tango-Show-Buenos-Aires-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Tango-Show-Buenos-Aires-01.jpg/1280px-Tango-Show-Buenos-Aires-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2304,
+    "height": 3072,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Jenny Mealing / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATango-Show-Buenos-Aires-01.jpg",
+    "description": "Tango show in Buenos Aires"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Figari-tango32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Figari-tango32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 900,
+    "height": 767,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Pedro Figari / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFigari-tango32.jpg",
+    "description": "Pedro Figari - El tango (óleo s/cartón) (oil on cardboard) - 33x40cm"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Arja_Koriseva_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Arja_Koriseva_2004.jpg/1280px-Arja_Koriseva_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1320,
+    "height": 1597,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Piimapoika at English Wikipedia / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AArja_Koriseva_2004.jpg",
+    "description": "Arja Koriseva at the 2004 Tangomarkkinat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/MundialTango2011-Escenario.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/07/MundialTango2011-Escenario.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 683,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Gobierno de la Ciudad de Buenos Aires from Ciudad Autónoma de Buenos Aires, Argentina / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMundialTango2011-Escenario.jpg",
+    "description": "Tango Dance World Championship 2011. Luna Park, Buenos Aires. Foto: Estrella Herrera)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Tango_escenario_y_tango_de_pista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Tango_escenario_y_tango_de_pista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 860,
+    "height": 502,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Gobierno de la Ciudad de Buenos Aires from Ciudad Autónoma de Buenos Aires, Argentina / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATango_escenario_y_tango_de_pista.jpg",
+    "description": "Tango Dance World Championship. The two competitive categories: left \"tango escenario\" (stage tango); right \"tango de pista\" (saloon tango)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Luciana_y_Jos%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Luciana_y_Jos%C3%A9.jpg/1280px-Luciana_y_Jos%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2484,
+    "height": 3010,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Ariel Ambrosino / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALuciana_y_Jos%C3%A9.jpg",
+    "description": "Pareja de Tango: Luciana y José"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Tango_Porte%C3%B1o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Tango_Porte%C3%B1o.jpg/1280px-Tango_Porte%C3%B1o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4559,
+    "height": 3024,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Manticora87 / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATango_Porte%C3%B1o.jpg",
+    "description": "The grace and strength of tango, in the mythical Corrientes street of Buenos Aires. The dancers are Sabrina Ramos Carrasco (left) and Horacio Herrera (right), who can be contacted on their Facebook, Instagram and Youtube."
+   }
+  ],
+  "ich_ref": "258",
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "not applicable",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-12T18:46:01Z",
    "soft_fail": []
   },
-  "tutorials": [
-   {
-    "youtube_id": "qrdE4jqXq_k",
-    "title": "Beginner Argentine Tango Basics",
-    "channel": "Helen Wang Tango",
-    "level": "beginner",
-    "pos": 7,
-    "neg": 0,
-    "ratio": 7.0,
-    "evidence": [
-     "Brilliant Lesson!.\nYou are excellent teachers AND Dancers!\nYou have great presence on stage.\nThank you so much.",
-     "Im starting argentine tango cause of my moms passion for it! I wanna thank you for creating such a easy to follow beginner routine",
-     "Excellent lesson that is clear and easy to follow. Thank you."
-    ],
-    "lesson_status": "in_review"
-   },
-   {
-    "youtube_id": "yepuyZCijKY",
-    "title": "3 Argentine Tango steps you must know",
-    "channel": "MIRIAM LEONARDO Tango",
-    "level": "general",
-    "pos": 5,
-    "neg": 0,
-    "ratio": 5.0,
-    "evidence": [
-     "Thank u so so much for creating videos showing steps that r so clear, concise & straightforward whilst also having the name of the step displayed on the screen!",
-     "Very well explained!",
-     "Awesome and easy to follow"
-    ],
-    "lesson_status": "in_review"
-   },
-   {
-    "youtube_id": "PSTPuzGhhQM",
-    "title": "Tango dance steps - Tango basic steps for beginners",
-    "channel": "Passion4dancing",
-    "level": "beginner",
-    "pos": 4,
-    "neg": 0,
-    "ratio": 4.0,
-    "evidence": [
-     "thank you so much, this really help us teachers to know the basic steps in tango..More power",
-     "BASIC AND VERY CLEAR AND EASY TO FOLLOW.",
-     "Well explained, thank you 👍😊"
-    ],
-    "lesson_status": "in_review"
-   }
-  ],
   "related_slugs": [
    "argentine-tango",
    "milonga",
    "candombe"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Tango originated in the 1880s in the impoverished port areas of Buenos Aires and Montevideo from a fusion of Argentine milonga, Spanish-Cuban habanera, and Uruguayan candombe celebrations. Early gatherings were documented by colonial authorities attempting to ban slave dances as early as 1789. By the early 20th century, dancers and orchestras traveled to Europe, sparking a major tango craze in Paris, London, and New York. Political turmoil and military dictatorships in Argentina led to temporary declines and restrictions on public gatherings, but international stage productions like Tango Argentino in 1983 revived global popularity.",
+   "how_it_is_danced": "The tango is an improvised partner dance built upon a close or open embrace, the walking step (caminata), the cut (corte), the break (quebrada), and decorative flourishes (firuletes). Dancers move together along a line of dance, sharing an axis in close embrace styles or opening the frame briefly for complex footwork.",
+   "music_and_instruments": "Traditional tango music is performed by an orquesta típica comprising a section of bandoneons, a string section of violins, and a rhythm section featuring a piano and double bass. Tempo and meter vary, typically structured in 2/4 or 4/4 time, incorporating syncopated rhythms derived from the habanera and milonga.",
+   "costume_and_setting": "Tango is traditionally danced in milongas (dance halls), social clubs, and traditional cafes, as well as international competition venues and theatrical stages. Attire ranges from relaxed practice wear to elegant evening dress designed to accommodate fluid movement and close embraces.",
+   "occasions_and_meaning": "Tango functions as a social gathering ritual, a competitive sport, and a theatrical art form. In 2009, UNESCO inscribed tango on the Intangible Cultural Heritage list, recognizing its role as a recognized embodiment of Río de la Plata identity that encourages diversity and cultural dialogue.",
+   "notable_figures": "Key historical figures include singers and composers such as Carlos Gardel, Astor Piazzolla, Aníbal Troilo, Mariano Mores, and Francisco Canaro, alongside legendary dancers like El Cachafaz, Juan Carlos Copes, María Nieves, and Carlos Gavito.",
+   "regional_variants": "Tango encompasses numerous styles and regional variants, including tango argentino, tango canyengue, tango salon, tango milonguero (apilado), tango nuevo, ballroom tango (International and American styles), Finnish tango, and Uruguayan tango.",
+   "lineage": "Tango descends from African-rioplatense candombe ceremonies, Spanish-Cuban habanera, and rural Argentine milonga, later incorporating European salon dances like the polka, waltz, and mazurka."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Four steps forward and back",
+    "Circling",
+    "The grape vine",
+    "The draw",
+    "The Corté"
+   ],
+   "rhythm": "2/4 or 4/4 time",
+   "formation": "Partner embrace",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "Tango originated in the 1880s along the Río de la Plata between Argentina and Uruguay.",
+    "source": "https://en.wikipedia.org/wiki/Tango"
+   },
+   {
+    "text": "UNESCO approved a joint proposal by Argentina and Uruguay to include tango in 2009.",
+    "source": "https://en.wikipedia.org/wiki/Tango"
+   },
+   {
+    "text": "Early tango in Buenos Aires and Montevideo was interpreted with violin, flute, and guitar.",
+    "source": "https://pt.wikipedia.org/wiki/Tango"
+   },
+   {
+    "text": "The military dictatorship limited tango dancing to domestic homes rather than public milongas.",
+    "source": "https://it.wikipedia.org/wiki/Tango"
+   },
+   {
+    "text": "Jorge Lavelli and the Festival d'Automne gave Segovia the chance to show Tango Argentino at Théâtre du Châtelet.",
+    "source": "https://it.wikipedia.org/wiki/Tango"
+   },
+   {
+    "text": "Tango choreography is built on four basic components: close embrace, walking, cut, and break.",
+    "source": "https://es.wikipedia.org/wiki/Tango_(baile)"
+   },
+   {
+    "text": "The typical tango orchestra is composed of bandoneons, strings, a piano, and a double bass.",
+    "source": "https://fr.wikipedia.org/wiki/Tango_(danse)"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:TangoPostcard1920.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/TangoPostcard1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ef/TangoPostcard1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1064,
+    "height": 672,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "",
+    "description": "Tango dancers. This card postmarked March 8, 1920. Text (making reference to the popular \"Hesitation Tango\"): \nCome let's make a date\nTo Tango quite late,\nAnd when we get tired\nWe'll just Hesitate.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATangoPostcard1920.jpg",
+    "attribution": "Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Tango-Show-Buenos-Aires-01.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Tango-Show-Buenos-Aires-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Tango-Show-Buenos-Aires-01.jpg/1280px-Tango-Show-Buenos-Aires-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2304,
+    "height": 3072,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Jenny Mealing",
+    "description": "Tango show in Buenos Aires",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATango-Show-Buenos-Aires-01.jpg",
+    "attribution": "Jenny Mealing / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Figari-tango32.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Figari-tango32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Figari-tango32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 900,
+    "height": 767,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Pedro Figari",
+    "description": "Pedro Figari - El tango (óleo s/cartón) (oil on cardboard) - 33x40cm",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFigari-tango32.jpg",
+    "attribution": "Pedro Figari / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Arja Koriseva 2004.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Arja_Koriseva_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Arja_Koriseva_2004.jpg/1280px-Arja_Koriseva_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1320,
+    "height": 1597,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Piimapoika at English Wikipedia",
+    "description": "Arja Koriseva at the 2004 Tangomarkkinat",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AArja_Koriseva_2004.jpg",
+    "attribution": "Piimapoika at English Wikipedia / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:MundialTango2011-Escenario.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/MundialTango2011-Escenario.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/07/MundialTango2011-Escenario.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 683,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Gobierno de la Ciudad de Buenos Aires from Ciudad Autónoma de Buenos Aires, Argentina",
+    "description": "Tango Dance World Championship 2011. Luna Park, Buenos Aires. Foto: Estrella Herrera)",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMundialTango2011-Escenario.jpg",
+    "attribution": "Gobierno de la Ciudad de Buenos Aires from Ciudad Autónoma de Buenos Aires, Argentina / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Tango escenario y tango de pista.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Tango_escenario_y_tango_de_pista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Tango_escenario_y_tango_de_pista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 860,
+    "height": 502,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Gobierno de la Ciudad de Buenos Aires from Ciudad Autónoma de Buenos Aires, Argentina",
+    "description": "Tango Dance World Championship. The two competitive categories: left \"tango escenario\" (stage tango); right \"tango de pista\" (saloon tango)",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATango_escenario_y_tango_de_pista.jpg",
+    "attribution": "Gobierno de la Ciudad de Buenos Aires from Ciudad Autónoma de Buenos Aires, Argentina / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Luciana y José.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Luciana_y_Jos%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Luciana_y_Jos%C3%A9.jpg/1280px-Luciana_y_Jos%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2484,
+    "height": 3010,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ariel Ambrosino",
+    "description": "Pareja de Tango: Luciana y José",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALuciana_y_Jos%C3%A9.jpg",
+    "attribution": "Ariel Ambrosino / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Tango Porteño.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Tango_Porte%C3%B1o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Tango_Porte%C3%B1o.jpg/1280px-Tango_Porte%C3%B1o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4559,
+    "height": 3024,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Manticora87",
+    "description": "The grace and strength of tango, in the mythical Corrientes street of Buenos Aires. The dancers are Sabrina Ramos Carrasco (left) and Horacio Herrera (right), who can be contacted on their Facebook, Instagram and Youtube.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATango_Porte%C3%B1o.jpg",
+    "attribution": "Manticora87 / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "2/4 or 4/4 time",
+   "rhythm_pattern": "habanera or syncopated rhythmic pattern",
+   "instruments": [
+    "bandoneón",
+    "violin",
+    "guitar",
+    "flute",
+    "piano",
+    "double bass"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "sensual",
+    "passionate",
+    "stately",
+    "incisive"
+   ],
+   "reference_recordings": [
+    {
+     "title": "La morocha",
+     "artist": "Enrique Saborido"
+    }
+   ],
+   "sound_description": "Played by an orquesta típica featuring a prominent section of bandoneons, a string section, and a rhythm section with piano and double bass, characterized by syncopated habanera rhythms."
+  },
+  "movement_profile": {
+   "posture": "Close embrace with chest-to-chest or upper thigh connection, or open elastic embrace",
+   "footwork": "Walking steps (caminata), syncopated rhythmic footwork, cuts and breaks",
+   "arms_and_hands": "Leader's right hand on follower's back, left hand holding follower's hand",
+   "hips_and_torso": "Body dissociation for leading, shared or individual axis",
+   "formation_and_space": "Couple in embrace moving along a line of dance in social venues",
+   "partnering": "Leader guides through upper body and embrace; follower walks naturally by releasing weight",
+   "tempo_feel": "Slow and stately or incisive, exciting, and playful",
+   "signature_moves": [
+    {
+     "name": "Corté",
+     "description": "A sudden pause or break in forward movement"
+    },
+    {
+     "name": "Quebrada",
+     "description": "A bending or breaking movement of the body"
+    }
+   ],
+   "levels_and_jumps": "Grounded footwork in social tango; gymnastic lifts, kicks, and drops in stage tango",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Immodest or ungraceful exaggerated gyrations when adhering to traditional salon norms"
+  },
+  "episode_brief": {
+   "title_hook": "The Secret Language of the Río de la Plata Embrace",
+   "logline": "Discover how a forbidden port dance from Buenos Aires became a global symbol of improvised connection and UNESCO-protected cultural heritage.",
+   "beats": [
+    "Introduction to the bustling 1880s port neighborhoods along the Río de la Plata.",
+    "The convergence of African candombe, habanera, and milonga in working-class slums.",
+    "The arrival of the bandoneón and the formation of the classic orquesta típica.",
+    "The 1910s international tango craze in Paris and London, and initial conservative backlash.",
+    "The golden eras of the 1920s and 1940s, and the rise of tango nuevo with Astor Piazzolla.",
+    "The 2009 UNESCO joint inscription by Argentina and Uruguay."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Bronze",
+     "goal": "Master the basic walk and embrace",
+     "drills": [
+      "Postural alignment in close embrace",
+      "Four steps forward and back",
+      "Basic weight transfer"
+     ]
+    },
+    {
+     "level": "Silver",
+     "goal": "Introduce musicality and simple figures",
+     "drills": [
+      "Walking on the beat and off-beat",
+      "Executing the Corté",
+      "Basic turning figures"
+     ]
+    },
+    {
+     "level": "Gold",
+     "goal": "Improvisation and style variation",
+     "drills": [
+      "Open embrace transitions",
+      "Body dissociation drills",
+      "Improvisational pauses and firuletes"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "A bandoneón resting on a wooden chair",
+    "Dancers connected in a close chest-to-chest embrace under dim milonga lights",
+    "Archival black-and-white photographs of early 20th-century Buenos Aires ports"
+   ],
+   "instructor_persona": "A knowledgeable Río de la Plata native instructor emphasizing listening, connection, and floorcraft.",
+   "music_cue": "A traditional orquesta típica track featuring prominent bandoneón swells and syncopated double-bass rhythms."
+  },
+  "connections": [
+   {
+    "name": "Milonga",
+    "relation": "parent",
+    "note": "Milonga is one of the foundational rhythms and dances that contributed to the emergence of tango."
+   },
+   {
+    "name": "Candombe",
+    "relation": "influence",
+    "note": "African-derived candombe ceremonies provided key rhythmic and movement influences for early tango."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated upper-body embrace and weight shift drills mirroring tango walking rhythms.",
+    "standing_version": "Supported wall-side walking steps focusing on posture without close-embrace strain.",
+    "tempo_and_range": "Reduced tempo and shortened step range.",
+    "counts": "Slow 4/4 walking counts.",
+    "avoid": [
+     "balance",
+     "knees",
+     "spine",
+     "jumps"
+    ]
+   },
+   "children": {
+    "game_version": "A rhythm-matching mirroring game in pairs focusing on walking on the beat.",
+    "duration_minutes": "15",
+    "counts": "Basic 4-beat walking count.",
+    "avoid": [
+     "close chest-to-chest embrace strain",
+     "complex body dissociation"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-02T03:57:48Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 15,
+  "of": 15,
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  },
+  "ritual_context": true
  },
  "lessons": [
   {
@@ -355,6 +735,15 @@
    }
   }
  ],
- "fingerprint": "c174e17fbb79040d",
- "updated": "2026-11-22"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 2,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/tango.json"
+ },
+ "fingerprint": "abfa5341d1b28755",
+ "updated": "2026-12-02"
 }

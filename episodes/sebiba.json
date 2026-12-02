@@ -1,0 +1,432 @@
+{
+ "slug": "sebiba",
+ "name": "Sebiba",
+ "pack_version": "e2",
+ "built_at": "2026-12-02T05:13:41Z",
+ "researched_at": "2026-12-02T03:20:50Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An elder tradition bearer from Djanet, speaking with quiet authority, deep communal pride, and rigorous focus on martial precision.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Sebiba",
+   "Sebeïba",
+   "Sebiba n'Tililin",
+   "Sebeiba ou Tillellin",
+   "Ritual and ceremonies of Sebeïba in the oasis of Djanet"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Sebiba",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Swords of Djanet: Sahara's Ritual War of Peace",
+     "This is Sebiba. Pre-Islamic origins; codified across 19th and 20th centuries."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Sebiba · Algeria · Pre-Islamic origins; codified across 19th and 20th centuries"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Sebiba is historically rooted among the artisan blacksmith caste (inaden) and freed agricultural populations (iklan) of Moorish and Tuareg society in Djanet, southern Algeria.",
+     "Oral histories link the origins of the dance to the drowning of Pharaoh in the Red Sea during the pursuit of Moses (Sidi Moussa), celebrating the victory of good over evil."
+    ],
+    "on_screen": [
+     "Map: Algeria · Africa",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Sebiba takes place annually across the first ten days of Muharram, culminating on Ashura (the tenth day) as a celebration of the Islamic new year (Sebiba n'Tililin).",
+     "It functions as a ritual sublimation of violence, replacing armed confrontation between rival quarters of Djanet with aesthetic, artistic rivalry.",
+     "The ten-day cycle represents a cosmological liminal period where the old year is dismantled and nature is regenerated.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance unfolds in the dry riverbed of Wadi Tarazit at a ceremonial site known as Tililin or loghya.",
+     "Dancers and musicians arrive in processions formed in ranks of four.",
+     "Watch for Tekamsin Wing Display, Aralei n'awatei, T-enfer."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Processional four-column entry into a massive dual-hemisphere circle, breaking into linear presentations, head-to-head pairs, and roving triads across open sand."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music for Sebiba is performed exclusively by ensembles of female musicians.",
+     "Each community fields sixteen to twenty women playing the ganga (also known as amenini or t'bol), a deep cylindrical drum carved from a hollowed section of palm trunk, covered on both sides with goatskin heads bound by cords.",
+     "Listen for the ganga (cylindrical palm-trunk drum / t'bol), amenini (small lead drum with shoulder strap), takourbat (curved drumstick), iron whistles.",
+     "A continuous, resonant thrum of low palm-trunk drums beaten with curved sticks echoes across the open stone and sand wadi. Above the dense, unvarying percussion, an ensemble of women sings sharp, piercing unison chants that steadily rise in intensity, interspersed with shrill metal whistles, shouting, and the metallic clatter of iron swords."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Monotonous, driving pulse struck on cylindrical double-headed drums with curved beaters."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The dance takes place outdoors under direct sunlight in the desert wadi of Djanet.",
+     "Male dancers wear dark, wide trousers (serouel), an undershirt, a white linen tunic (gandoura) slit at the sides, and long indigo-dyed over-robes with voluminous, wing-like sleeves (tekamsin).",
+     "Costumes include triangular silver jewelry and the tekoumba, a tall traditional headdress crafted by local artisans."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The amghar serves as the traditional community head of each faction, responsible for leading the group and ensuring competitive performance during the festival.",
+     "Ensembles are guided musically by the tames n'amenini, the female master drummer and choir leader.",
+     "In Agadez, northern Niger, Tuareg communities celebrate a parallel new-year festival known as Bianu, dividing the city into east and west moieties for comparable parades and mock battles.",
+     "Sebiba descends from ancestral traditions preserved by the inaden (blacksmiths) and iklan (descendants of former enslaved groups) in the Tuareg cultural zone."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Sebiba is sibling of Bianu: A sister Tuareg new-year festival celebrated in Agadez, Niger, involving city moiety division and competitive mock battles.",
+     "Sebiba is shares music of Imzad: Noble Tuareg musical tradition featuring the single-string bowed fiddle played by women while men listen.",
+     "Sebiba is variant of Stambali: North African spirit possession ritual and dance practiced by communities of sub-Saharan descent in Tunisia.",
+     "Sebiba is variant of Derdeba: Moroccan ritual dance tradition among Gnawa communities with historical ties to sub-Saharan diaspora ceremonies."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Sebiba is an annual ritualized tournament tied to the Islamic sacred month of Muharram, local cosmogony, and communal peace pacts. Dancers can enter trance (aghellal), and traditional roles are defined by gender, lineage, and neighborhood belonging. The ritual contains elements rejected by strict reformist sects, and ceremonial forms should not be trivialized or mimicked without community authority."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "In the desert sands of southeastern Algeria, two rival Tuareg settlements settle centuries of conflict not with blood, but through a breathtaking ten-day tournament of music, indigo robes, and dancing blades.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Monotonous, driving pulse struck on cylindrical double-headed drums with curved beaters.",
+  "instruments": [
+   "ganga (cylindrical palm-trunk drum / t'bol)",
+   "amenini (small lead drum with shoulder strap)",
+   "takourbat (curved drumstick)",
+   "iron whistles"
+  ],
+  "vocal_style": "Antiphonal women's chorus performing high-intensity praise poetry (timulawen) punctuated by shouts and ululations.",
+  "musical_form": "Continuous cyclical repetition building in volume and tempo over hours of competitive confrontation.",
+  "mood": [
+   "hypnotic",
+   "martial",
+   "driving",
+   "austere",
+   "celebratory"
+  ],
+  "sound_description": "A continuous, resonant thrum of low palm-trunk drums beaten with curved sticks echoes across the open stone and sand wadi. Above the dense, unvarying percussion, an ensemble of women sings sharp, piercing unison chants that steadily rise in intensity, interspersed with shrill metal whistles, shouting, and the metallic clatter of iron swords.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Sebiba (Algeria). Rhythm pattern: Monotonous, driving pulse struck on cylindrical double-headed drums with curved beaters.. Instruments: ganga (cylindrical palm-trunk drum / t'bol), amenini (small lead drum with shoulder strap), takourbat (curved drumstick), iron whistles. Vocal style: Antiphonal women's chorus performing high-intensity praise poetry (timulawen) punctuated by shouts and ululations.. Form: Continuous cyclical repetition building in volume and tempo over hours of competitive confrontation.. Mood: hypnotic, martial, driving, austere, celebratory. It should sound like this: A continuous, resonant thrum of low palm-trunk drums beaten with curved sticks echoes across the open stone and sand wadi. Above the dense, unvarying percussion, an ensemble of women sings sharp, piercing unison chants that steadily rise in intensity, interspersed with shrill metal whistles, shouting, and the metallic clatter of iron swords. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The dance takes place outdoors under direct sunlight in the desert wadi of Djanet. Male dancers wear dark, wide trousers (serouel), an undershirt, a white linen tunic (gandoura) slit at the sides, and long indigo-dyed over-robes with voluminous, wing-like sleeves (tekamsin). Costumes include triangular silver jewelry and the tekoumba, a tall traditional headdress crafted by local artisans. Dancers wield broad iron swords (takouba) and long wooden sticks representing spears, while scarves carried or worn serve as counterbalancing emblems of peace. Female musicians and spectators wear festive traditional garments, and noble camel riders (Kel Imnas) watch from their mounts along the perimeter.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ATassili_Desert_Algeria.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ASebiba_Touareg_Exhibition%2C_Djanet_%28Alg%C3%A9rie%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ASebiba%2C_Djanet.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Tassili_Desert_Algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Tassili_Desert_Algeria.jpg/1280px-Tassili_Desert_Algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "magharebia / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATassili_Desert_Algeria.jpg",
+    "description": "Algerian desert - Tassili National Park"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Sebiba_Touareg_Exhibition%2C_Djanet_%28Alg%C3%A9rie%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sebiba_Touareg_Exhibition%2C_Djanet_%28Alg%C3%A9rie%29.jpg/1280px-Sebiba_Touareg_Exhibition%2C_Djanet_%28Alg%C3%A9rie%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Magharebia / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASebiba_Touareg_Exhibition%2C_Djanet_%28Alg%C3%A9rie%29.jpg",
+    "description": "Algerian and foreign visitors swarm the desert town of Djanet for the Touareg celebration of Sbiba."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Sebiba%2C_Djanet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Sebiba%2C_Djanet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Akly / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASebiba%2C_Djanet.jpg",
+    "description": "This is an image of Cultural Fashion or Adornment from"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Sebiba_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/43/Sebiba_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Akly / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASebiba_2015.jpg",
+    "description": "This is an image of Cultural Fashion or Adornment from"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Sebiba_Algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Sebiba_Algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Akly / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASebiba_Algeria.jpg",
+    "description": "This is an image of Cultural Fashion or Adornment from"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Sebiba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Sebiba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Akly / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASebiba.jpg",
+    "description": "This is an image of Cultural Fashion or Adornment from"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Sebiba_2015_Algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Sebiba_2015_Algeria.jpg/1280px-Sebiba_2015_Algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Akly / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASebiba_2015_Algeria.jpg",
+    "description": "This is an image of Cultural Fashion or Adornment from"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Dance_de_sebiba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Dance_de_sebiba.jpg/1280px-Dance_de_sebiba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Abderrahmane boudjenane / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADance_de_sebiba.jpg",
+    "description": "La Sebiba puise ses racines dans l’histoire ancienne des populations touarègues. Elle remonte à la victoire de Moïse sur les troupes du Pharaon. Une victoire qui marque aussi la fin d’un conflit qui régnait entre les Oraren et les Tra 'orfitt (tribu du Tassili N’Ajjer). Ces deux tribus avaient mis fin aux litiges qui les déchiraient et scellaient un pacte de paix lorsqu’ils avaient appris la victo"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Vibrant indigo-dyed cloth billowing against yellow sand dunes and black sandstone cliffs.",
+   "Polished steel takouba swords catching brilliant Saharan sunlight.",
+   "Noble Tuareg elders observing the ritual tournament atop saddled racing camels.",
+   "Curved wooden takourbat drumsticks striking double-headed palm-log drums."
+  ],
+  "costume_notes": "The dance takes place outdoors under direct sunlight in the desert wadi of Djanet. Male dancers wear dark, wide trousers (serouel), an undershirt, a white linen tunic (gandoura) slit at the sides, and long indigo-dyed over-robes with voluminous, wing-like sleeves (tekamsin). Costumes include triangular silver jewelry and the tekoumba, a tall traditional headdress crafted by local artisans. Dancers wield broad iron swords (takouba) and long wooden sticks representing spears, while scarves carried or worn serve as counterbalancing emblems of peace. Female musicians and spectators wear festive traditional garments, and noble camel riders (Kel Imnas) watch from their mounts along the perimeter.",
+  "setting_notes": "Sebiba takes place annually across the first ten days of Muharram, culminating on Ashura (the tenth day) as a celebration of the Islamic new year (Sebiba n'Tililin). It functions as a ritual sublimation of violence, replacing armed confrontation between rival quarters of Djanet with aesthetic, artistic rivalry. The ten-day cycle represents a cosmological liminal period where the old year is dismantled and nature is regenerated. Beyond the sacred Ashura ritual, lighter variants of Sebiba dances are occasionally performed at weddings and community festivities.",
+  "map": {
+   "country": "Algeria",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "28 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 28,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "uno dos",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2",
+   "move your hips side to side",
+   "scrape it along the floor",
+   "remember to breathe",
+   "1-2-3",
+   "1 and 2",
+   "flag",
+   "scissors"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "follow_along",
+   "breakdown",
+   "full_demo",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sebiba",
+  "https://www.wikidata.org/wiki/Q2263473",
+  "https://fr.wikipedia.org/wiki/Sebeïba",
+  "https://de.wikipedia.org/wiki/Sebiba"
+ ],
+ "claims_verified": 9,
+ "claims": 9,
+ "polished": false,
+ "input_fingerprint": "b773265e164b8ef8f1280e3908932c1624585cafa1ea9d4d336bcf099c28bfc2",
+ "hero_checked": null
+}

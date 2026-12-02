@@ -1,6 +1,6 @@
 # Bachata (dance) — episode pack
 
-*Status: draft · built 2026-12-01 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-02 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a hero video; licensed images (3 needed)
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step left foot to the left side (count 1)
 NARRATION: Step right foot next to left foot (count 2)
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count it: 5-6-7-8 / 1-2-3-tap.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 5-6-7-8 / 1-2-3-tap. The meter is 4/4.
 NARRATION: Rhythm pattern: Bassline featuring dotted quarter - eighth - quarter - quarter, accentuated by bongo and metal güira rhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,10 +122,10 @@ NARRATION: Step 1: Step left foot to the left side (count 1)
 NARRATION: Step 2: Step right foot next to left foot (count 2)
 NARRATION: Footwork from the sources: Side-to-side chassé steps or compact box steps, stepping on counts 1, 2, 3 with a toe tap or lift on 4; repeated in opposite direction on 5, 6, 7 with a tap on 8. May include syncopated double-steps.
 NARRATION: Drill: Practice solo lateral steps on counts 1-2-3 and 5-6-7 in front of a mirror.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-tap · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step left foot to the left side (count 3)
@@ -133,7 +133,7 @@ NARRATION: Step 4: Tap right toe next to left foot with a hip check (count 4)
 NARRATION: Drill: Add foot tap and hip lift specifically on counts 4 and 8.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-tap · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -152,7 +152,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the basic 8-count timing seated upright in a stable chair, tapping feet side to side (1-2-3-tap) and lifting the hip gently off the seat cushion on counts 4 and 8. · For children: The 'Hip-Pop Freeze' game: Children dance the side-to-side 8-count pattern in pairs or lines, emphasizing a dramatic hip pop or foot freeze together on count 4 and count 8. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 5-6-7-8 / 1-2-3-tap.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 130 bpm
@@ -183,7 +183,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 5-6-7-8 / 1-2-3-tap. The meter is 4/4.
 NARRATION: Rhythm pattern: Bassline featuring dotted quarter - eighth - quarter - quarter, accentuated by bongo and metal güira rhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -194,10 +194,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step right foot to the right side (count 5)
 NARRATION: Step 2: Step left foot next to right foot (count 6)
 NARRATION: Drill: Execute basic steps while maintaining continuous Merengue-style knee flex.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-tap · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step right foot to the right side (count 7)
@@ -208,7 +208,7 @@ NARRATION: Drill: Lead and follow single right and left underarm partner turns o
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-tap · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -227,7 +227,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the basic 8-count timing seated upright in a stable chair, tapping feet side to side (1-2-3-tap) and lifting the hip gently off the seat cushion on counts 4 and 8. · For children: The 'Hip-Pop Freeze' game: Children dance the side-to-side 8-count pattern in pairs or lines, emphasizing a dramatic hip pop or foot freeze together on count 4 and count 8. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 5-6-7-8 / 1-2-3-tap.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Partner couple dance; stays within a small spatial footprint, moving in tight circles, lateral side-to-side lines, or compact box shapes on the social floor.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 130 bpm
@@ -258,7 +258,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 5-6-7-8 / 1-2-3-tap. The meter is 4/4.
 NARRATION: Rhythm pattern: Bassline featuring dotted quarter - eighth - quarter - quarter, accentuated by bongo and metal güira rhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -269,10 +269,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step right foot to the right side (count 7)
 NARRATION: Step 2: Tap left toe next to right foot with a hip check (count 8)
 NARRATION: Drill: Practice double-step syncopated footwork on guitar arpeggio accents.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-tap · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Body Wave: A fluid upper-torso oscillation moving through chest and hips, popular in Bachata Sensual.
@@ -280,7 +280,7 @@ NARRATION: Drill: Isolate upper torso to lead or follow continuous Sensual body 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-tap · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -299,7 +299,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the basic 8-count timing seated upright in a stable chair, tapping feet side to side (1-2-3-tap) and lifting the hip gently off the seat cushion on counts 4 and 8. · For children: The 'Hip-Pop Freeze' game: Children dance the side-to-side 8-count pattern in pairs or lines, emphasizing a dramatic hip pop or foot freeze together on count 4 and count 8. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 5-6-7-8 / 1-2-3-tap.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Partner couple dance; stays within a small spatial footprint, moving in tight circles, lateral side-to-side lines, or compact box shapes on the social floor.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 130 bpm
@@ -338,9 +338,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 10 tutorial(s) of the latin-caribbean family studied · videos studied: 10
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: one two three five six seven; forward on one back on five; march on the spot; walk forward; do it again; to the side; turn; mujeres; exhibela; abajo; desplazate; culebra
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 5-6-7-8 / 1-2-3-tap
+Demonstration: views used by most teachers: front, back, side; tempo progression: full
+Cues: 1 2 3 tap; 5 6 7 tap; figure 8 for the hips
 
 Sources (5): https://en.wikipedia.org/wiki/Bachata_(dance); https://www.wikidata.org/wiki/Q12414569; https://es.wikipedia.org/wiki/Bachata_(baile); https://fr.wikipedia.org/wiki/Bachata_(danse); https://de.wikipedia.org/wiki/Bachata

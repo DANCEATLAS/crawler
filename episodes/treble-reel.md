@@ -1,6 +1,6 @@
 # Treble reel — episode pack
 
-*Status: draft · built 2026-12-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-02 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); notable figures
 
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Upright vertical posture with arms straight down at sides.
 NARRATION: Treble strike: rapid double tap on the ball of the hard shoe toe.
-NARRATION: Count it: count the 2/2 or 4/4 bar out loud, then in pairs of bars.
+NARRATION: Count it: 2-3 and.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 2/2 or 4/4 bar out loud, then in pairs of bars. The meter is 2/2 or 4/4.
+NARRATION: Count: 2-3 and. The meter is 2/2 or 4/4.
 NARRATION: Rhythm pattern: Continuous even eighth notes with primary accents on beats 1 and 3..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -120,10 +120,10 @@ NARRATION: Step 1: Upright vertical posture with arms straight down at sides.
 NARRATION: Step 2: Treble strike: rapid double tap on the ball of the hard shoe toe.
 NARRATION: Footwork from the sources: Percussive tapping, trebles on toe tips, heel strikes, hard shoe clicks.
 NARRATION: Drill: Practice toe taps keeping arms stationary
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 2-3 and · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Stamp or heel click down on the main beat of the bar.
@@ -131,7 +131,7 @@ NARRATION: Step 4: Travelling step keeping weight centered over balls of feet.
 NARRATION: Drill: Brush forward and back on the ball of the foot in 2/2 time
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 2-3 and · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -143,13 +143,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive arm movement, torso swaying, or falling behind the steady 2/2 pulse.
+NARRATION: Teachers of this dance warn against: dropping heels and creating extra sounds that muddy the rhythm
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform toe and heel rhythm beats seated upright in a chair to the 2/2 reel pulse. · For children: 'Rhythm Mimic': Kids imitate simple 4-beat percussive patterns stamped out by the instructor.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform toe and heel rhythm beats seated upright in a chair to the 2/2 reel pulse. · For children: 'Rhythm Mimic': Kids imitate simple 4-beat percussive patterns stamped out by the instructor. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 2/2 or 4/4 bar out loud, then in pairs of bars.
+NARRATION: Count-in: 2-3 and.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 102 bpm
@@ -180,7 +181,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 2/2 or 4/4 bar out loud, then in pairs of bars. The meter is 2/2 or 4/4.
+NARRATION: Count: 2-3 and. The meter is 2/2 or 4/4.
 NARRATION: Rhythm pattern: Continuous even eighth notes with primary accents on beats 1 and 3..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -191,10 +192,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Upright vertical posture with arms straight down at sides.
 NARRATION: Step 2: Treble strike: rapid double tap on the ball of the hard shoe toe.
 NARRATION: Drill: Treble step-stamp patterns at 90 BPM
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 2-3 and · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Stamp or heel click down on the main beat of the bar.
@@ -204,7 +205,7 @@ NARRATION: Drill: Alternating foot trebles across two 4-bar phrases
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 2-3 and · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -216,13 +217,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive arm movement, torso swaying, or falling behind the steady 2/2 pulse.
+NARRATION: Teachers of this dance warn against: dropping heels and creating extra sounds that muddy the rhythm
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform toe and heel rhythm beats seated upright in a chair to the 2/2 reel pulse. · For children: 'Rhythm Mimic': Kids imitate simple 4-beat percussive patterns stamped out by the instructor.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform toe and heel rhythm beats seated upright in a chair to the 2/2 reel pulse. · For children: 'Rhythm Mimic': Kids imitate simple 4-beat percussive patterns stamped out by the instructor. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 2/2 or 4/4 bar out loud, then in pairs of bars.
+NARRATION: Count-in: 2-3 and.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo line or stage movement along linear paths.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 102 bpm
@@ -252,7 +254,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 2/2 or 4/4 bar out loud, then in pairs of bars. The meter is 2/2 or 4/4.
+NARRATION: Count: 2-3 and. The meter is 2/2 or 4/4.
 NARRATION: Rhythm pattern: Continuous even eighth notes with primary accents on beats 1 and 3..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -263,10 +265,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Stamp or heel click down on the main beat of the bar.
 NARRATION: Step 2: Travelling step keeping weight centered over balls of feet.
 NARRATION: Drill: Fast travelling treble sequences
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 2-3 and · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Treble: A swift double-striking brush of the hard shoe toe tip against the floor.
@@ -274,7 +276,7 @@ NARRATION: Drill: High-speed heel clicks and treble combinations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 2-3 and · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -286,13 +288,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive arm movement, torso swaying, or falling behind the steady 2/2 pulse.
+NARRATION: Teachers of this dance warn against: dropping heels and creating extra sounds that muddy the rhythm
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform toe and heel rhythm beats seated upright in a chair to the 2/2 reel pulse. · For children: 'Rhythm Mimic': Kids imitate simple 4-beat percussive patterns stamped out by the instructor.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform toe and heel rhythm beats seated upright in a chair to the 2/2 reel pulse. · For children: 'Rhythm Mimic': Kids imitate simple 4-beat percussive patterns stamped out by the instructor. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 2/2 or 4/4 bar out loud, then in pairs of bars.
+NARRATION: Count-in: 2-3 and.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo line or stage movement along linear paths.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 102 bpm
@@ -329,9 +332,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 145 tutorial(s) of the folk-circle family studied · videos studied: 145
-Counting: count the 2/2 or 4/4 bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 2-3 and
+Demonstration: views used by most teachers: back; tempo progression: slow → full
+Cues: bang; step; treble; hop back
+Common mistakes the studied teachers name: dropping heels and creating extra sounds that muddy the rhythm
 
 Sources (6): https://en.wikipedia.org/wiki/Reel_(dance); https://www.wikidata.org/wiki/Q118120; https://es.wikipedia.org/wiki/Reel; https://fr.wikipedia.org/wiki/Reel; https://de.wikipedia.org/wiki/Reel; https://it.wikipedia.org/wiki/Reel

@@ -1,6 +1,6 @@
 # Geommu — episode pack
 
-*Status: draft · built 2026-12-01 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-02 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage
 
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Ipchum-sawi: Form two parallel rows facing your partner, standing tall with arms extended in saektonghansam sleeves.
 NARRATION: Sleeve release and floor passage: Perform controlled sleeve waves around swords lying on the floor.
-NARRATION: Count it: count the Varied changdan meters bar out loud, then in pairs of bars.
+NARRATION: Count it: one-two-three-four.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Varied changdan meters bar out loud, then in pairs of bars. The meter is Varied changdan meters.
+NARRATION: Count: one-two-three-four. The meter is Varied changdan meters.
 NARRATION: Rhythm pattern: Changdan cycles defined by dual-pitched Janggu strokes and accentuating Buk strikes..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -120,10 +120,10 @@ NARRATION: Step 1: Ipchum-sawi: Form two parallel rows facing your partner, stan
 NARRATION: Step 2: Sleeve release and floor passage: Perform controlled sleeve waves around swords lying on the floor.
 NARRATION: Footwork from the sources: Smooth gliding step executed in thick white socks (beoseon) without outer shoes, progressing into swift circular walking and floor pivots.
 NARRATION: Drill: Practice standing posture with extended arms while wearing sleeve extensions.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Varied changdan meters bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: one-two-three-four · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Anjeon-sawi: Lower smoothly onto knees maintaining the two facing rows, keeping upper body upright.
@@ -131,7 +131,7 @@ NARRATION: Step 4: Sword lift: Lift the twin short swords (ssang dan geom) from 
 NARRATION: Drill: Execute basic forward gliding steps in beoseon socks.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the Varied changdan meters bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: one-two-three-four · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -150,7 +150,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform Ipchum-sawi upper-body arm swoops and wrist blade twirling while seated firmly in a chair. · For children: Sleeve and Ring Tag: Children practice waving sleeve extensions and sounding toy sword rings in coordinated row patterns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Varied changdan meters bar out loud, then in pairs of bars.
+NARRATION: Count-in: one-two-three-four.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -181,7 +181,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Varied changdan meters bar out loud, then in pairs of bars. The meter is Varied changdan meters.
+NARRATION: Count: one-two-three-four. The meter is Varied changdan meters.
 NARRATION: Rhythm pattern: Changdan cycles defined by dual-pitched Janggu strokes and accentuating Buk strikes..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -191,10 +191,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Yeonpungdae: Form a large group circle and rotate smoothly in spatial coordination while twirling the short blades.
 NARRATION: Drill: Practice Anjeon-sawi knee drops with vertical torso alignment.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Varied changdan meters bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: one-two-three-four · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Ipchum-sawi: Standing dance motion performed in two parallel lines facing one another.
@@ -203,7 +203,7 @@ NARRATION: Drill: Practice smooth floor pickups of twin short swords.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the Varied changdan meters bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: one-two-three-four · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -222,7 +222,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform Ipchum-sawi upper-body arm swoops and wrist blade twirling while seated firmly in a chair. · For children: Sleeve and Ring Tag: Children practice waving sleeve extensions and sounding toy sword rings in coordinated row patterns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Varied changdan meters bar out loud, then in pairs of bars.
+NARRATION: Count-in: one-two-three-four.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Transitions between two facing parallel lines (Ipchum-sawi, Anjeon-sawi) and a revolving group circle (Yeonpungdae).
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -253,7 +253,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Varied changdan meters bar out loud, then in pairs of bars. The meter is Varied changdan meters.
+NARRATION: Count: one-two-three-four. The meter is Varied changdan meters.
 NARRATION: Rhythm pattern: Changdan cycles defined by dual-pitched Janggu strokes and accentuating Buk strikes..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -264,10 +264,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Sword lift: Lift the twin short swords (ssang dan geom) from the floor while maintaining knee placement or standing up.
 NARRATION: Step 2: Yeonpungdae: Form a large group circle and rotate smoothly in spatial coordination while twirling the short blades.
 NARRATION: Drill: Practice synchronized circular rotation in group formation.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Varied changdan meters bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: one-two-three-four · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Yeonpungdae: Circular formation movement where dancers rotate and turn in unison.
@@ -275,7 +275,7 @@ NARRATION: Drill: Combine swift foot pivots with continuous blade twirling.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the Varied changdan meters bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: one-two-three-four · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -294,7 +294,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform Ipchum-sawi upper-body arm swoops and wrist blade twirling while seated firmly in a chair. · For children: Sleeve and Ring Tag: Children practice waving sleeve extensions and sounding toy sword rings in coordinated row patterns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Varied changdan meters bar out loud, then in pairs of bars.
+NARRATION: Count-in: one-two-three-four.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Transitions between two facing parallel lines (Ipchum-sawi, Anjeon-sawi) and a revolving group circle (Yeonpungdae).
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -331,9 +331,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 22 tutorial(s) of the classical-court family studied · videos studied: 22
-Counting: count the Varied changdan meters bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1; 2; 3; 4; 5; 6; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked; paso delante; paso detrs
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: one-two-three-four
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full
+Cues: one two
 
 Sources (4): https://en.wikipedia.org/wiki/Geommu; https://www.wikidata.org/wiki/Q5371834; https://fr.wikipedia.org/wiki/Geommu; https://it.wikipedia.org/wiki/Geommu

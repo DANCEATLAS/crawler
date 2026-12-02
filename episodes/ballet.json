@@ -2,7 +2,7 @@
  "slug": "ballet",
  "name": "Ballet",
  "pack_version": "e2",
- "built_at": "2026-12-01T01:16:35Z",
+ "built_at": "2026-12-02T05:13:39Z",
  "researched_at": "2026-11-30T23:15:43Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -319,6 +319,8 @@
      "duration_s": 60,
      "narration": [
       "unsupervised young children starting intense ballet training without proper posture preparation.",
+      "Teachers of this dance warn against: pulling retire to the back of the knee instead of underneath",
+      "Teachers of this dance warn against: weight not centered during plié",
       "Teachers of this dance warn against: rolling in (weight shifting forward)"
      ],
      "on_screen": [
@@ -468,6 +470,8 @@
      "duration_s": 60,
      "narration": [
       "unsupervised young children starting intense ballet training without proper posture preparation.",
+      "Teachers of this dance warn against: pulling retire to the back of the knee instead of underneath",
+      "Teachers of this dance warn against: weight not centered during plié",
       "Teachers of this dance warn against: rolling in (weight shifting forward)"
      ],
      "on_screen": [
@@ -616,6 +620,8 @@
      "duration_s": 60,
      "narration": [
       "unsupervised young children starting intense ballet training without proper posture preparation.",
+      "Teachers of this dance warn against: pulling retire to the back of the knee instead of underneath",
+      "Teachers of this dance warn against: weight not centered during plié",
       "Teachers of this dance warn against: rolling in (weight shifting forward)"
      ],
      "on_screen": [
@@ -846,29 +852,60 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
-   "tempo progression: full",
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
    "repetitions per step: about 4"
   ],
   "cues": [
+   "grab some space",
+   "start with a nice tandu devant",
+   "shoulders down",
    "half-toe full-toe half-toe down",
    "suck your abs tummy in",
    "don't roll in"
   ],
   "common_mistakes": [
+   "pulling retire to the back of the knee instead of underneath",
+   "weight not centered during plié",
    "rolling in (weight shifting forward)"
   ],
   "segment_order": [
    "intro",
    "warmup",
+   "breakdown",
    "context"
   ],
   "steps_as_taught": [
+   {
+    "name": "Chainés",
+    "counts": "",
+    "description": "Stepping out onto releve and turning over shoulders in sequence."
+   },
+   {
+    "name": "Piqué Turn",
+    "counts": "",
+    "description": "Picking up onto releve with a straight leg and retire position."
+   },
+   {
+    "name": "Step Up",
+    "counts": "",
+    "description": "Also called lame duck, stepping up on a straight leg into releve."
+   },
+   {
+    "name": "Pirouette",
+    "counts": "",
+    "description": "Turned out pirouette from a fourth position plié."
+   },
+   {
+    "name": "Fouetté",
+    "counts": "",
+    "description": "Staple ballet turn progression movement."
+   },
    {
     "name": "half-toe, full-toe",
     "counts": "1-2-3-4",
@@ -893,11 +930,6 @@
     "name": "second position",
     "counts": "N/A",
     "description": "Feet in an open V shape."
-   },
-   {
-    "name": "fifth position",
-    "counts": "N/A",
-    "description": "One heel in front of the other toe."
    }
   ]
  },
@@ -923,6 +955,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "d8e30679182ad6c545a2b9be4d29c31a1ce8b8642f1f4fc5c0f3b1f73cc3b564",
+ "input_fingerprint": "394e381479bbfa462434834d1665ec35205edf4a2df8f05a1ef101d7747491a6",
  "hero_checked": null
 }

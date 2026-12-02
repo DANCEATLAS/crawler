@@ -1,0 +1,141 @@
+{
+ "youtube_id": "IrCA8ogYDlo",
+ "slug": "mambo",
+ "dance": "Mambo",
+ "title": "MAMBO No. 8 - Dámaso Perez Prado | Paso a paso",
+ "channel": "Memo Segovia",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-02T04:41:30Z",
+ "url": "https://www.youtube.com/watch?v=IrCA8ogYDlo",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor teaches step-by-step in a studio setting, demonstrating choreography facing away from the camera while visible in a mirror. He breaks down the routine into manageable sections and practices alongside the viewer.",
+  "language": "Spanish",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Instructor introduces the tutorial"
+   },
+   {
+    "t": "0:32",
+    "segment": "breakdown",
+    "note": "Demonstrating and breaking down the first section of the dance steps"
+   },
+   {
+    "t": "1:32",
+    "segment": "slow_practice",
+    "note": "Practicing the sequence slowly"
+   },
+   {
+    "t": "2:46",
+    "segment": "breakdown",
+    "note": "Teaching the next set of movements"
+   },
+   {
+    "t": "5:00",
+    "segment": "follow_along",
+    "note": "Running through the choreography"
+   }
+  ],
+  "counting_scheme": "5-6-7-8",
+  "cues": [
+   "paso a paso",
+   "un, dos, tres"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "back",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Mambo No. 8 Basic Sequence",
+    "counts": "1-8",
+    "description": "Footwork and arm movements for Perez Prado's Mambo No. 8"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear mirror reflection showing the front view while the instructor faces away",
+    "Segmented breakdown of the routine"
+   ],
+   "what_hinders": [
+    "Lack of verbal counting during full speed demonstrations"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:06",
+    "text": "Hola a todos, bienvenidos a un nuevo tutorial."
+   },
+   {
+    "t": "0:16",
+    "text": "Hoy vamos a aprender Mambo No. 8."
+   },
+   {
+    "t": "7:13",
+    "text": "Espero que les haya gustado este tutorial."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 12,
+    "topic": "teaching",
+    "observation": "Instructor speaks directly to the camera introducing the tutorial",
+    "viewpoint": "front, not mirrored",
+    "cannot_infer": "exact footwork",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 35,
+    "end_s": 45,
+    "topic": "movement",
+    "observation": "Instructor demonstrates steps facing forward away from camera with a mirror ahead",
+    "viewpoint": "back, mirrored",
+    "cannot_infer": "exact weight transfer",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 118,
+    "end_s": 128,
+    "topic": "movement",
+    "observation": "Instructor performs turning footwork sequence",
+    "viewpoint": "back, mirrored",
+    "cannot_infer": "exact foot placement details",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 315,
+    "end_s": 325,
+    "topic": "movement",
+    "observation": "Instructor extends arms outward during sequence",
+    "viewpoint": "back, mirrored",
+    "cannot_infer": "upper body tension",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Using a dual-view setup with a large mirror in front and a picture-in-picture inset of the instructor facing front."
+ },
+ "attempts": 1
+}

@@ -1,0 +1,810 @@
+{
+ "slug": "swange",
+ "name": "Swange",
+ "pack_version": "e2",
+ "built_at": "2026-12-02T05:13:41Z",
+ "researched_at": "2026-12-02T03:45:31Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A seasoned member of the Benue State Council for Arts and Culture, emphasizing both the satirical wit and the physical fluidity of the dance.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Swange",
+   "Gbanyi",
+   "Gbangi"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Swange",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Pulse of the Benue",
+     "This is Swange. Mid-20th century to present."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Swange · Nigeria · Mid-20th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Swange developed in the urban centers of the Middle Belt, specifically Makurdi and Gboko, as Tiv migrants sought recreational outlets.",
+     "It evolved from the 19th-century satirical Ange and the 1940s Gbanyi style developed by Yamuel Yashi.",
+     "The name was adopted around 1948."
+    ],
+    "on_screen": [
+     "Map: Nigeria · Africa",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Swange is used for social commentary, funerals, marriages, and political rallies.",
+     "It has historically functioned as protest music against political domination and as a vehicle for civic engagement.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Men and women dance together in a circle formation.",
+     "The technique is characterized by undulating, flowing body movements that shift between slow and fast tempos.",
+     "Performances often culminate in a solo dancer improvising in a rhythmic dialogue with the lead drummer.",
+     "Watch for Rhythmic Dialogue."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Mixed-gender circle formation"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music features a percussive ensemble of Tiv gbande drums and kwen (gongs).",
+     "It incorporates the algaita (a Hausa horn) and gida (trumpet), setting traditional Tiv themes to highlife rhythms.",
+     "Listen for the Gbande (drums), Kwen (gong), Gida (trumpet), Algaita (horn).",
+     "A heavily percussive sound built on Tiv drums and gongs, distinguished by a sustained, piercing horn line from the Hausa algaita and rhythmic patterns borrowed from highlife music."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Highlife dance rhythms"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting",
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures include Tyô Ulaga, who popularized Mtswen Gbande in 1934, and Yamuel Yashi, who developed the Gbanyi style in the 1940s.",
+     "Named variants include Tyôlyu, Ayev, Agbuu, Apolo Pue Teratar, Ngigh-Ngigh, and the satirical Kpingi variant which emerged after the Nigerian Civil War.",
+     "Swange is a hybrid form descending from Ange (satirical song/dance) and Mtswen Gbande (solo drumming), influenced by the 'basin launching' gatherings of Tiv women."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Swange is parent of Ange: A 19th-century satirical song and dance form that influenced Swange.",
+     "Swange is shares music of Kwagh-Hir: Swange music and dance are incorporated into this UNESCO-recognized theatrical art form.",
+     "Swange is influence of Highlife: Swange music adapts traditional themes to highlife rhythms."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Form a circle with both men and women",
+     "Initiate undulating, flowing movements through the torso",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how Tiv migrants in Nigerian cities transformed village circles into a fluid, satirical dance of urban protest and celebration.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the Flow",
+   "level": "1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the Flow.",
+      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned member of the Benue State Council for Arts and Culture, emphasizing both the satirical wit and the physical fluidity of the dance."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Undulating, flowing body movements"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Highlife dance rhythms.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Form a circle with both men and women",
+      "Step 2: Initiate undulating, flowing movements through the torso",
+      "Drill: Isolate the torso for side-to-side undulations"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Alternate body rhythm between slow and fast tempos",
+      "Step 4: Step in time with the gbande drum pulse",
+      "Drill: Practice the basic circle walk to a highlife beat"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Coordinate arm movements with the flowing torso"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid overly rigid posture; the dance requires fluid, water-like movement."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms. · For children: A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms.",
+      "For children: A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the Flow.",
+      "Swange is used for social commentary, funerals, marriages, and political rallies.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Tempo Shifting",
+   "level": "2",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Tempo Shifting.",
+      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned member of the Benue State Council for Arts and Culture, emphasizing both the satirical wit and the physical fluidity of the dance."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Undulating, flowing body movements"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Highlife dance rhythms.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Perform solo improvisation in dialogue with the lead drummer",
+      "Drill: Transition from slow-motion undulation to rapid-fire steps"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Rhythmic Dialogue: A solo dancer improvises movements in direct response to the lead drummer's patterns.",
+      "Drill: Maintain the circle formation while changing speed"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Incorporate the kwen gong pulse into footwork"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid overly rigid posture; the dance requires fluid, water-like movement."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms. · For children: A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms.",
+      "For children: A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Mixed-gender circle formation"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Tempo Shifting.",
+      "Key figures include Tyô Ulaga, who popularized Mtswen Gbande in 1934, and Yamuel Yashi, who developed the Gbanyi style in the 1940s.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "The Drummer's Dialogue",
+   "level": "3",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: The Drummer's Dialogue.",
+      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned member of the Benue State Council for Arts and Culture, emphasizing both the satirical wit and the physical fluidity of the dance."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Undulating, flowing body movements"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Highlife dance rhythms.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step in time with the gbande drum pulse",
+      "Step 2: Perform solo improvisation in dialogue with the lead drummer",
+      "Drill: Listen for specific drum cues to trigger a solo"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Rhythmic Dialogue: A solo dancer improvises movements in direct response to the lead drummer's patterns.",
+      "Drill: Improvise a 4-bar movement phrase in response to a rhythm"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Execute a 'call and response' with a partner"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid overly rigid posture; the dance requires fluid, water-like movement."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms. · For children: A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms.",
+      "For children: A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Mixed-gender circle formation"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Drummer's Dialogue.",
+      "Swange is a hybrid form descending from Ange (satirical song/dance) and Mtswen Gbande (solo drumming), influenced by the 'basin launching' gatherings of Tiv women.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Highlife dance rhythms",
+  "instruments": [
+   "Gbande (drums)",
+   "Kwen (gong)",
+   "Gida (trumpet)",
+   "Algaita (horn)"
+  ],
+  "vocal_style": "Satirical lyrics and oral poetic forms",
+  "musical_form": "Traditional Tiv themes set to highlife rhythms",
+  "mood": [
+   "percussive",
+   "satirical",
+   "recreational",
+   "vibrant"
+  ],
+  "sound_description": "A heavily percussive sound built on Tiv drums and gongs, distinguished by a sustained, piercing horn line from the Hausa algaita and rhythmic patterns borrowed from highlife music.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Swange (Nigeria). Rhythm pattern: Highlife dance rhythms. Instruments: Gbande (drums), Kwen (gong), Gida (trumpet), Algaita (horn). Vocal style: Satirical lyrics and oral poetic forms. Form: Traditional Tiv themes set to highlife rhythms. Mood: percussive, satirical, recreational, vibrant. It should sound like this: A heavily percussive sound built on Tiv drums and gongs, distinguished by a sustained, piercing horn line from the Hausa algaita and rhythmic patterns borrowed from highlife music. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": null,
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "The circular formation",
+   "The shimmering surface of the Benue River",
+   "The intricate carving of the gbande drums",
+   "Sweat and fluid motion in slow motion"
+  ],
+  "costume_notes": null,
+  "setting_notes": "Swange is used for social commentary, funerals, marriages, and political rallies. It has historically functioned as protest music against political domination and as a vehicle for civic engagement.",
+  "map": {
+   "country": "Nigeria",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "161 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 161,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "5-6-7-8",
+   "hop back",
+   "1 2 3 4",
+   "1-2-3",
+   "step together step",
+   "up knee",
+   "1 2 3 4 5 6",
+   "shoulders back",
+   "opa",
+   "putar",
+   "atrs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "slow_practice",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "the costume & setting section"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Swange",
+  "https://www.wikidata.org/wiki/Q141684002"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "a4f829e23797bc8ef5f47f978a2ebc656b6704253795d1331a4ff4397c8e44db",
+ "hero_checked": null
+}

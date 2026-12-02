@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "jhijhiya",
  "name": "Jhijhiya",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "NP",
@@ -31,6 +31,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Jhijhiya",
   "wikidata_qid": "Q16965077",
   "unesco": false,
+  "hero_video_youtube_id": "CN0Hxrmq-Ho",
+  "video_stack": [
+   {
+    "youtube_id": "CN0Hxrmq-Ho",
+    "role": "hero",
+    "title": "Tohre Bharose Braham Baba|| Renuka Rai Jhijhiya Dance in Mero Dance Cup S4 E12 || Maithli Lokgeet",
+    "channel": "Loyota",
+    "hd": true
+   },
+   {
+    "youtube_id": "Vj5e3WGR3lg",
+    "role": "rendition",
+    "title": "Jhijhiya Dance | bihar | mithila song | state dance | choreography by komal | trending",
+    "channel": "Dance with Komal",
+    "hd": true
+   },
+   {
+    "youtube_id": "ewXFxg1auio",
+    "role": "rendition",
+    "title": "Performed jhijhiya dance in front of the Governor of Bihar in (A.N College) 20/07/2025",
+    "channel": "सुषमा झिझिया झंकार ( मिथिला मैथिल )",
+    "hd": true
+   },
+   {
+    "youtube_id": "_UxWEZEbYxc",
+    "role": "rendition",
+    "title": "Jhijhiya Dance Performance | Bihar culture Dance | Chhath puja song Dance folk dance performance ",
+    "channel": "BR-08 Dance Studio",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -91,7 +122,13 @@
   "needs_eyes_on": true,
   "sacred_note": "Jhijhiya is a protective ritual against dark magic; the perforated pot and lit lamp are sacred objects. It is believed that if the holes are counted, the dancer may die.",
   "movie_ready": true,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-02T04:26:30Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -254,25 +291,19 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "Jhijhiya is a protective ritual against dark magic; the perforated pot and lit lamp are sacred objects. It is believed that if the holes are counted, the dancer may die.",
  "episodes": {
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/jhijhiya.json"
  },
- "fingerprint": "09a72c0edcaddd1a",
- "updated": "2026-12-01"
+ "fingerprint": "8d6e322d26a7d00f",
+ "updated": "2026-12-02"
 }

@@ -1,0 +1,144 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Holding ritual objects such as skulls, scarves, and purbas.",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Performed by monks in festival grounds and monastery courtyards.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Upright and deliberate, embodying deities and protectors.",
+      "signature_moves": [
+        {
+          "description": "Vajrakilaya dance performed by monks holding a skull and scarf attached to a purba to destroy evil forces.",
+          "name": "Black Hat Dance sequence"
+        }
+      ],
+      "tempo_feel": "Slow, deliberate, and meditative.",
+      "what_to_avoid": "Disrespecting sacred ritual boundaries or handling ritual implements without proper monastic training."
+    },
+    "music_profile": {
+      "instruments": [
+        "cymbals (rol-mo)",
+        "stilt drums (chos-rnga)",
+        "long horns (dungchen)",
+        "dramyin"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "meditative",
+        "reverent",
+        "solemn",
+        "powerful"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Deep monastic chanting accompanied by the reverberating metallic crash of cymbals, the booming drone of long horns, and the steady rhythmic beat of stilt drums.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "chanting"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Monastic meditative stepping",
+        "Ritual turning and spatial navigation",
+        "Holding ritual implements (skull, purba)"
+      ],
+      "formation": "Monastic ritual formation in open courtyards or temple grounds.",
+      "level_notes": "Monks spend years learning specific roles and mastering the meditative visualization required for performance.",
+      "rhythm": "Maintained by percussion instruments, primarily cymbals and stilt drums, led by a musician."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "01534e5cac5f8f762ee21ec551f031b6cf6a7bfdd41237fca39b20ae96cb3eb9",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the exact step-by-step spatial floor patterns and footwork counts used by monks during the Black Hat dance? Evidence needed: Detailed monastic choreography manuals or direct instructional field recordings from Nyingma monasteries."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses",
+      "Investigate: What protocols govern the respectful digital capture and public presentation of sacred monastic Cham dances without violating religious restrictions? Evidence needed: Official guidelines from monastic authorities such as the Royal Academy of Performing Arts in Bhutan or monastery elders."
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:cham-dance-tibet-china",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Cham Dance",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "0d94e5721362d2ae",
+      "next_evidence": "Detailed monastic choreography manuals or direct instructional field recordings from Nyingma monasteries.",
+      "question": "What are the exact step-by-step spatial floor patterns and footwork counts used by monks during the Black Hat dance?",
+      "source": "https://en.wikipedia.org/wiki/Cham_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Essential for precise movement profile reconstruction and interactive teaching modules."
+    },
+    {
+      "domain": "rights",
+      "id": "769696bf6de6fc40",
+      "next_evidence": "Official guidelines from monastic authorities such as the Royal Academy of Performing Arts in Bhutan or monastery elders.",
+      "question": "What protocols govern the respectful digital capture and public presentation of sacred monastic Cham dances without violating religious restrictions?",
+      "source": "https://en.wikipedia.org/wiki/Cham_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Cham is a sacred ritual dance with strict spiritual boundaries that must be honored."
+    }
+  ],
+  "research_file": "research_results/cham-dance-tibet-china.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "cham-dance-tibet-china",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cham_dance",
+    "https://www.wikidata.org/wiki/Q138567",
+    "https://es.wikipedia.org/wiki/Cham_(baile)",
+    "https://fr.wikipedia.org/wiki/Cham_(danse)",
+    "https://pt.wikipedia.org/wiki/Cham_(dança)",
+    "https://de.wikipedia.org/wiki/Cham-Mysterien",
+    "https://ich.unesco.org/en/RL/00337"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

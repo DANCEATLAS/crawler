@@ -316,10 +316,144 @@
   ],
   "via": {
    "signature_moves": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "t0iBrkWbZHY",
+   "url": "https://www.youtube.com/watch?v=t0iBrkWbZHY",
+   "title": "［カチャーシー講座］ゆっくり 手首の返し方 沖縄手踊り",
+   "channel": "いけとっと@宮古島三線工房",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "Japanese",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to the kachashi lesson"
+    },
+    {
+     "t": "0:20",
+     "seconds": 20,
+     "segment": "breakdown",
+     "note": "Breakdown of shoulder and elbow position"
+    },
+    {
+     "t": "0:46",
+     "seconds": 46,
+     "segment": "breakdown",
+     "note": "Breakdown of wrist and finger flow"
+    },
+    {
+     "t": "1:02",
+     "seconds": 62,
+     "segment": "breakdown",
+     "note": "Explanation of men's fist vs finger variation"
+    },
+    {
+     "t": "1:29",
+     "seconds": 89,
+     "segment": "breakdown",
+     "note": "Explanation of women's flat palm variation"
+    },
+    {
+     "t": "2:04",
+     "seconds": 124,
+     "segment": "breakdown",
+     "note": "Slow demonstration of wrist rotation close up"
+    },
+    {
+     "t": "2:50",
+     "seconds": 170,
+     "segment": "breakdown",
+     "note": "Dancing with arms held high"
+    },
+    {
+     "t": "3:16",
+     "seconds": 196,
+     "segment": "breakdown",
+     "note": "Adapting the dance for sitting in a chair"
+    },
+    {
+     "t": "3:41",
+     "seconds": 221,
+     "segment": "music_practice",
+     "note": "Singing and practicing kachashi to 'Haisai Ojisan'"
+    },
+    {
+     "t": "4:28",
+     "seconds": 268,
+     "segment": "recap",
+     "note": "Closing thoughts and encouragement"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Kachashi arm and wrist movement",
+     "description": "Elliptical wrist rotation with flowing fingers starting from the wrist."
+    }
+   ],
+   "cues": [
+    "手首から先に流れ指先は後から",
+    "偉そうに威張ってください",
+    "手首は反らせた状態"
+   ],
+   "common_mistakes": [
+    "letting elbows swim or come too close to the body",
+    "men doing fists incorrectly or women using fists instead of flat palms"
+   ],
+   "safety": [
+    "adjust arm height when sitting so you do not get tired"
+   ],
+   "teacher_style": "The teacher explains and demonstrates movements slowly and clearly while facing the camera. She breaks down hand, wrist, and arm positions for different genders and seating postures.",
+   "distinctive_method": "Breaking down the wrist and arm motion from a side-angle close-up to clearly show the sequence of movement from wrist to fingertips.",
+   "what_works": [
+    "slow and detailed breakdown of wrist rotation",
+    "close-up angle showing arm movement from the side"
+   ],
+   "what_hinders": [
+    "no background music during initial breakdown"
+   ],
+   "evidence": [
+    {
+     "start_s": 22,
+     "end_s": 45,
+     "topic": "teaching",
+     "observation": "teacher holds arms out and explains elbow and shoulder positioning",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact muscle tension",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 103,
+     "end_s": 128,
+     "topic": "movement",
+     "observation": "demonstrating fist variation for men",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "footwork details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 223,
+     "end_s": 238,
+     "topic": "teaching",
+     "observation": "side angle close-up showing wrist and hand flow",
+     "viewpoint": "side, unmirrored",
+     "cannot_infer": "full body posture",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "NbCWMBJ1Kk0",
@@ -395,6 +529,6 @@
   "polished": false,
   "file": "episodes/kachashi.json"
  },
- "fingerprint": "eba38098a6a9c452",
- "updated": "2026-12-01"
+ "fingerprint": "1d311046a7a428eb",
+ "updated": "2026-12-02"
 }

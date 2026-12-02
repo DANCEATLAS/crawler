@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "zapin",
  "name": "Zapin",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MY"
@@ -531,19 +531,204 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "juQOrIFBw2w",
+   "url": "https://www.youtube.com/watch?v=juQOrIFBw2w",
+   "title": "JOM BELAJAR : ASAS TARI GERAK ZAPIN",
+   "channel": "mysenibudaya JKKN",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "Malay",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "Instructor introduces herself and the topic of Zapin dance"
+    },
+    {
+     "t": "0:17",
+     "seconds": 17,
+     "segment": "context",
+     "note": "Instructor explains the origin, instruments, and traditional attire of Zapin"
+    },
+    {
+     "t": "0:54",
+     "seconds": 54,
+     "segment": "breakdown",
+     "note": "Demonstration of basic movements for women and men"
+    },
+    {
+     "t": "1:40",
+     "seconds": 100,
+     "segment": "breakdown",
+     "note": "Demonstration of circling variations (Ragam Melingkar)"
+    },
+    {
+     "t": "2:23",
+     "seconds": 143,
+     "segment": "breakdown",
+     "note": "Demonstration of camel variations (Ragam Unta)"
+    },
+    {
+     "t": "3:04",
+     "seconds": 184,
+     "segment": "breakdown",
+     "note": "Demonstration of clap variations (Ragam Tepuk)"
+    },
+    {
+     "t": "3:44",
+     "seconds": 224,
+     "segment": "breakdown",
+     "note": "Demonstration of scrubbing and kicking variations (Ragam Gesek-Gesek Tendang-Tendang)"
+    },
+    {
+     "t": "5:09",
+     "seconds": 309,
+     "segment": "recap",
+     "note": "Instructor summarizes the number of variations covered"
+    }
+   ],
+   "steps": [
+    {
+     "name": "gerak asas perempuan",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "steps in place, alternating feet; arms bent, elbows at the sides, fists clenched, moving forearms up and down slightly",
+     "t": "0:58",
+     "seconds": 58
+    },
+    {
+     "name": "gerak asas lelaki",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "steps in place, alternating feet; arms bent at shoulder height, fists clenched, elbows moving slightly",
+     "t": "1:21",
+     "seconds": 81
+    },
+    {
+     "name": "ragam melingkar perempuan",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "steps in a circle, crossing feet; arms bent, elbows at sides, body turning in a circle",
+     "t": "1:44",
+     "seconds": 104
+    },
+    {
+     "name": "ragam melingkar lelaki",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "steps in a circle, crossing feet; arms bent at shoulder height, turning in a circle",
+     "t": "2:05",
+     "seconds": 125
+    },
+    {
+     "name": "ragam unta perempuan",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "walking steps in a circle; arms bent at sides, moving in a circle",
+     "t": "2:25",
+     "seconds": 145
+    },
+    {
+     "name": "ragam unta lelaki",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "walking steps in a circle; arms bent at shoulder height, moving in a circle",
+     "t": "2:46",
+     "seconds": 166
+    },
+    {
+     "name": "ragam tepuk perempuan",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "stepping and turning; clapping hands on specific counts while moving in a circle",
+     "t": "3:07",
+     "seconds": 187
+    },
+    {
+     "name": "ragam tepuk lelaki",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "stepping and turning; clapping hands on specific counts while moving in a circle",
+     "t": "3:26",
+     "seconds": 206
+    },
+    {
+     "name": "ragam gesek-gesek tendang-tendang perempuan",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "brushing and kicking steps; arms bent, hand positioning near shoulder and waist",
+     "t": "3:50",
+     "seconds": 230
+    },
+    {
+     "name": "ragam gesek-gesek tendang-tendang lelaki",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "brushing and kicking steps; arms bent at shoulder height, moving in a circle",
+     "t": "4:31",
+     "seconds": 271
+    }
+   ],
+   "teacher_style": "The instructor provides a structured presentation of traditional Zapin dance movements, categorizing them into separate variations for women and men. She speaks clearly while demonstrating each step sequence sequentially from start to finish.",
+   "distinctive_method": "The instructor categorizes every dance variation into distinct versions for women (perempuan) and men (lelaki), demonstrating each sequentially with spoken counts.",
+   "what_works": [
+    "Clear visual demonstration of steps from both front and back views",
+    "Consistent numerical counting matching the movement tempo"
+   ],
+   "what_hinders": [
+    "Lack of verbal instruction during the movement demonstrations",
+    "Fast progression through multiple variations without breaking down individual footwork details"
+   ],
+   "evidence": [
+    {
+     "start_s": 5,
+     "end_s": 17,
+     "topic": "teaching",
+     "observation": "Instructor stands stationary facing forward while speaking to introduce the lesson.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 58,
+     "end_s": 77,
+     "topic": "movement",
+     "observation": "Instructor demonstrates basic steps while counting aloud from 1 to 8 repeatedly.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "weight transfer specifics",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 144,
+     "end_s": 159,
+     "topic": "movement",
+     "observation": "Instructor turns around to face backward while continuing the step demonstration.",
+     "viewpoint": "back, not mirrored",
+     "cannot_infer": "precise foot placement during turns",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 34,
+    "to_s": 514,
+    "asked_on": "2026-12-02",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "GINseLXDLEI",
@@ -605,6 +790,6 @@
   "polished": false,
   "file": "episodes/zapin.json"
  },
- "fingerprint": "e3345734d3eaff45",
- "updated": "2026-12-01"
+ "fingerprint": "815dcc0374fc14ff",
+ "updated": "2026-12-02"
 }

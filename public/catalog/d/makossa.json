@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "makossa",
  "name": "makossa",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CM"
@@ -353,14 +353,8 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "posture": "performance",
@@ -368,6 +362,7 @@
    "formation": "performance",
    "signature_moves": "lesson",
    "lesson_plan": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
@@ -470,6 +465,160 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "bWLOg3cZohc",
+   "url": "https://www.youtube.com/watch?v=bWLOg3cZohc",
+   "title": "Teach Me Tuesday #1| Makossa (Beginner routine)",
+   "channel": "Uche Baby",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces herself and the Teach Me Tuesday segment"
+    },
+    {
+     "t": "0:14",
+     "seconds": 14,
+     "segment": "breakdown",
+     "note": "Teacher breaks down Part 1 of the routine"
+    },
+    {
+     "t": "0:28",
+     "seconds": 28,
+     "segment": "breakdown",
+     "note": "Teacher breaks down Part 2 focusing on waist and lower back"
+    },
+    {
+     "t": "0:52",
+     "seconds": 52,
+     "segment": "breakdown",
+     "note": "Teacher breaks down Part 3 focusing on legs"
+    },
+    {
+     "t": "1:00",
+     "seconds": 60,
+     "segment": "breakdown",
+     "note": "Teacher breaks down Part 4 (rolling/wine)"
+    },
+    {
+     "t": "1:24",
+     "seconds": 84,
+     "segment": "breakdown",
+     "note": "Teacher breaks down Part 5 (arms)"
+    },
+    {
+     "t": "1:48",
+     "seconds": 108,
+     "segment": "breakdown",
+     "note": "Teacher breaks down Part 6 (pivot)"
+    },
+    {
+     "t": "2:04",
+     "seconds": 124,
+     "segment": "breakdown",
+     "note": "Teacher breaks down Part 7 (swipes)"
+    },
+    {
+     "t": "2:16",
+     "seconds": 136,
+     "segment": "breakdown",
+     "note": "Teacher breaks down Part 8"
+    },
+    {
+     "t": "2:35",
+     "seconds": 155,
+     "segment": "breakdown",
+     "note": "Teacher breaks down Part 9"
+    },
+    {
+     "t": "2:45",
+     "seconds": 165,
+     "segment": "breakdown",
+     "note": "Teacher breaks down Part 10"
+    },
+    {
+     "t": "3:32",
+     "seconds": 212,
+     "segment": "music_practice",
+     "note": "Full routine demonstration with music"
+    },
+    {
+     "t": "3:53",
+     "seconds": 233,
+     "segment": "recap",
+     "note": "Concluding remarks and wrap up"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Part 1 steps",
+     "counts": "1-2-3-4",
+     "description": "Four basic steps moving to the left"
+    },
+    {
+     "name": "Part 2 waist isolation",
+     "counts": "1-2-3-4",
+     "description": "Pop waist up and down on lower back"
+    },
+    {
+     "name": "Part 3 leg split",
+     "counts": "1-2-3-4",
+     "description": "Popping and splitting legs to the side"
+    },
+    {
+     "name": "Part 4 roll",
+     "counts": "1-2-3-4",
+     "description": "Waist roll or wine towards the left"
+    }
+   ],
+   "cues": [
+    "That means start over",
+    "Pop it up, pop it down",
+    "Right, left, right, left"
+   ],
+   "common_mistakes": [
+    "If you can't roll, just do a variation of it or wine as some people call it"
+   ],
+   "teacher_style": "The teacher breaks down a routine into numbered parts step by step, demonstrating each movement with clear counts. She encourages learners with an upbeat and friendly tone throughout.",
+   "distinctive_method": "Breaking down a cardio-dance routine into 10 numbered micro-segments before doing a full music run-through.",
+   "what_works": [
+    "Numbered parts make it easy to follow",
+    "Showing both front and side angles"
+   ],
+   "what_hinders": [
+    "Self-correction during explanation can cause slight confusion"
+   ],
+   "evidence": [
+    {
+     "start_s": 15,
+     "end_s": 27,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates steps in profile view while counting out loud",
+     "viewpoint": "side, unknown mirror",
+     "cannot_infer": "exact foot weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 332,
+     "end_s": 352,
+     "topic": "movement",
+     "observation": "Teacher performs the full routine to music from a side angle",
+     "viewpoint": "side, unknown mirror",
+     "cannot_infer": "cadence relative to live musicians",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -528,11 +677,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/makossa.json"
  },
- "fingerprint": "41d904a90164b5ff",
- "updated": "2026-11-29"
+ "fingerprint": "dd415f54fcadae93",
+ "updated": "2026-12-02"
 }

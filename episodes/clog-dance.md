@@ -1,6 +1,6 @@
 # clog dance — episode pack
 
-*Status: draft · built 2026-12-01 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-02 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
@@ -53,7 +53,7 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The defining attire consists of clogs with rigid wooden soles.
 NARRATION: Dancing requires a hard floor surface capable of echoing the percussive strikes of the footwear.
-ON SCREEN: Image gallery: 6 licensed images with attribution
+ON SCREEN: Image gallery: 5 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 
@@ -75,7 +75,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Rigid foot strike on hard floor
 NARRATION: Rhythmic step accentuation
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: go-two-three / step-brush-toe.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -104,7 +104,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.
+NARRATION: Count: go-two-three / step-brush-toe. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Rigid in time, fast percussive pulse.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -116,17 +116,17 @@ NARRATION: Step 1: Rigid foot strike on hard floor
 NARRATION: Step 2: Rhythmic step accentuation
 NARRATION: Footwork from the sources: Definite percussive steps striking hard ground with wooden soles
 NARRATION: Drill: Single foot heel-toe taps on hard surface
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: go-two-three / step-brush-toe · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Large torso balance adjustment
 NARRATION: Drill: Maintaining steady 120 BPM rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: go-two-three / step-brush-toe · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -144,7 +144,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform rhythmic heel and toe strikes while seated in a sturdy chair to preserve percussive rhythm without balance stress. · For children: Rhythm copycat game: replicate short percussive foot patterns tapped out by the leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: go-two-three / step-brush-toe.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 126 bpm
@@ -175,7 +175,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.
+NARRATION: Count: go-two-three / step-brush-toe. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Rigid in time, fast percussive pulse.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -185,10 +185,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rigid foot strike on hard floor
 NARRATION: Step 2: Rhythmic step accentuation
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: go-two-three / step-brush-toe · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Large torso balance adjustment
@@ -196,7 +196,7 @@ NARRATION: Clog step strike: Clear percussive contact of rigid wooden sole again
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: go-two-three / step-brush-toe · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -214,7 +214,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform rhythmic heel and toe strikes while seated in a sturdy chair to preserve percussive rhythm without balance stress. · For children: Rhythm copycat game: replicate short percussive foot patterns tapped out by the leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: go-two-three / step-brush-toe.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Stationary or linear progression on hard floors
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 126 bpm
@@ -245,7 +245,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.
+NARRATION: Count: go-two-three / step-brush-toe. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Rigid in time, fast percussive pulse.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -255,17 +255,17 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rhythmic step accentuation
 NARRATION: Step 2: Large torso balance adjustment
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: go-two-three / step-brush-toe · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Clog step strike: Clear percussive contact of rigid wooden sole against a hard surface
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: go-two-three / step-brush-toe · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -283,7 +283,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform rhythmic heel and toe strikes while seated in a sturdy chair to preserve percussive rhythm without balance stress. · For children: Rhythm copycat game: replicate short percussive foot patterns tapped out by the leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: go-two-three / step-brush-toe.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Stationary or linear progression on hard floors
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 126 bpm
@@ -313,7 +313,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'BT9naCq0fdE', 'checked_by_vision_model': True, 'title': 'La Fille mal gardée - The Clog Dance from Act I (The Royal Ballet)'}
-Images: 6 licensed — Larry D. Moore / Wikimedia Commons / CC BY 4.0 (CC BY 4.0); Tina Olson Hvitfeldt / Wikimedia Commons / CC0 (CC0); dorsetbays / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Harrison Keely / Wikimedia Commons / CC BY 4.0 (CC BY 4.0); Harrison Keely / Wikimedia Commons / CC BY 4.0 (CC BY 4.0)
+Images: 5 licensed — Larry D. Moore / Wikimedia Commons / CC BY 4.0 (CC BY 4.0); dorsetbays / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Harrison Keely / Wikimedia Commons / CC BY 4.0 (CC BY 4.0); Harrison Keely / Wikimedia Commons / CC BY 4.0 (CC BY 4.0); Harrison Keely / Wikimedia Commons / CC BY 4.0 (CC BY 4.0)
 Footage: File:Charlwood Music Festival 2024 Surrey England Anocalypse Now Appalachian traditional step dance 02.webm — https://upload.wikimedia.org/wikipedia/commons/4/4a/Charlwood_Music_Festival_2024_Surrey_England_Anocalypse_Now_Appalachian_traditional_step_dance_02.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; Reading Clog & Step Dance Festival Performers' Show 1990 — https://archive.org/details/ReadingClogStepDanceFestivalPerformersShow1990; Millions Love Watching This Mountain Clog Dance. You Will Too. Take A Look At The Very Best — https://archive.org/details/youtube-cs2j8f7H2WY
 Motifs: Close-ups of wooden soles striking timber floors, Archival sheet music scores from 1890 and 1912
 Costume notes: The defining attire consists of clogs with rigid wooden soles. Dancing requires a hard floor surface capable of echoing the percussive strikes of the footwear.
@@ -322,9 +322,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 145 tutorial(s) of the folk-circle family studied · videos studied: 145
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: go-two-three / step-brush-toe
+Demonstration: views used by most teachers: back; tempo progression: slow → full
+Cues: step brush toe; go two three
 
 Sources (5): https://en.wikipedia.org/wiki/Clog_dance; https://www.wikidata.org/wiki/Q5134885; https://archive.org/details/clogdancebook00fros; https://archive.org/details/b89738585; https://archive.org/details/roommusictitbits00grai_0

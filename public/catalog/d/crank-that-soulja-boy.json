@@ -37,6 +37,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Crank_That_(Soulja_Boy)",
   "wikidata_qid": "Q2329163",
   "unesco": false,
+  "hero_video_youtube_id": "xIz_gN8-Jv0",
+  "video_stack": [
+   {
+    "youtube_id": "xIz_gN8-Jv0",
+    "role": "hero",
+    "title": "HOW TO DO THE SOULJA BOY (CRANK DAT) TUTORIAL",
+    "channel": "The Confident Dancers",
+    "hd": true
+   },
+   {
+    "youtube_id": "5-2VhEHEPuk",
+    "role": "rendition",
+    "title": "Timothée Chalamet dances to “Crank That (Soulja Boy)” at #CCXP25.",
+    "channel": "Everything Music",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -61,7 +78,32 @@
    }
   ],
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-02T04:26:18Z",
+   "soft_fail": [
+    "hd",
+    "camera_ok"
+   ]
+  },
+  "tutorials": [
+   {
+    "youtube_id": "xIz_gN8-Jv0",
+    "title": "HOW TO DO THE SOULJA BOY (CRANK DAT) TUTORIAL",
+    "channel": "The Confident Dancers",
+    "level": "general",
+    "pos": 2,
+    "neg": 0,
+    "ratio": 2.0,
+    "evidence": [
+     "I am soooooooo uncoordinated and never wanna dance because I just get frustrated and quit. BUT this made me laugh the whole time, it was fun and i actually got ",
+     "THANK YOU SO MUCH FOR THIS!! As someone with severe ADD you made this so much easier to learn.. THANK YOU!!! Do you teach any Michael moves?? I am a just absolu"
+    ],
+    "lesson_status": "in_review"
+   }
+  ]
  },
  "profile": {
   "sections": {
@@ -246,12 +288,44 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Funny or Die Video 31c80d61a8: Crank Dat Even Harder!",
+    "url": "https://archive.org/details/funny_or_die_video_31c80d61a8",
+    "year": 2008,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "My take on the goddamn'd Soulja Boy dance... I hate myself.",
+    "source": "archive"
+   },
+   {
+    "title": "Soulja Boy Yule!",
+    "url": "https://archive.org/details/acidplanet-audio-01061918",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Holiday Greeting in the form of the Soulja Boy dance.",
+    "source": "archive"
+   },
+   {
+    "title": "Funny or Die Video f2ccdc0d20: Soulja Boy Crank Dat Parody. By a white guy.",
+    "url": "https://archive.org/details/funny_or_die_video_f2ccdc0d20",
+    "year": 2007,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "HOLLYWOODPRESSTV.COM's Steve Patterson shows you how to do the REMIX version of the Soulja Boy Dance. Learn it. Teach your friends. Show girls. Score.",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-11-30T22:47:10Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -259,28 +333,73 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "xIz_gN8-Jv0",
+   "url": "https://www.youtube.com/watch?v=xIz_gN8-Jv0",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "indoor room with wooden floor, dark grey walls, posters, window with blinds, door, and glowing wall art",
+    "dancers": "one female solo dancer",
+    "formation_and_space": "solo stationary facing forward",
+    "posture": "upright torso, relaxed knees with slight bounce",
+    "footwork": "stepping cross, open, and tap with heels; hops and heel bounces",
+    "arms_and_hands": "arms moving in social hip-hop gestures, including cranking/revving motorcycle wrists, finger pointing, snapping, and extending into a Superman pose",
+    "hips_and_torso": "bouncing and shifting weight with steps, leaning into poses",
+    "partnering": "none",
+    "levels_jumps_turns": "small hops, lunges into single-arm extended pose",
+    "costume_and_props": "white baseball jersey with red lettering, dark trousers, white sneakers, red baseball cap over a head covering",
+    "cannot_infer": "exact foot weight distribution due to wide-angle static frame and baggy pants",
+    "music_heard": {
+     "instruments": [
+      "none"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 56,
+      "end_s": 59,
+      "what": "cross right leg over left, open, and tap heel"
+     },
+     {
+      "start_s": 133,
+      "end_s": 136,
+      "what": "cranking wrists while stepping right, left, right and snapping"
+     },
+     {
+      "start_s": 236,
+      "end_s": 240,
+      "what": "stepping cross, open, and tapping knee with hand"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 3,
+  "gaps": 2,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/crank-that-soulja-boy.json"
  },
- "fingerprint": "aa21b713673c5c0f",
- "updated": "2026-12-01"
+ "fingerprint": "5be120d388a55235",
+ "updated": "2026-12-02"
 }

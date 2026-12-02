@@ -1,8 +1,8 @@
 # Wititi — episode pack
 
-*Status: draft · built 2026-12-01 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-02 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; posture, arms and hands; signature moves; the music & instruments section; notable figures; lineage; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; posture, arms and hands; signature moves; the music & instruments section; notable figures; lineage; two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A local Colca Valley dancer and cultural educator.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Wititi: Love and Tradition in the Colca Valley
 NARRATION: This is Wititi. Traditional.
-ON SCREEN: Hero video, first 10 seconds (PVgim_8cb4I)
+ON SCREEN: Hero video, first 10 seconds (gUuUuVcHYaU)
 ON SCREEN: Title card: Wititi · Peru · Traditional
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 NARRATION: The dance is performed in troupes with rows of male and female couples.
 NARRATION: Dancers perform a variety of steps to the beat of a band.
 NARRATION: It is a courtship ritual.
-ON SCREEN: Hero video full screen, 30–45 s (PVgim_8cb4I)
+ON SCREEN: Hero video full screen, 30–45 s (gUuUuVcHYaU)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Troupes with rows of male and female couples.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -281,7 +281,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Female dancers wear garments finely embroidered with colorful natural motifs and distinctive hats. Male dancers wear overlapping women’s skirts, military shirts, slings, and 'strong hats'.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'PVgim_8cb4I', 'checked_by_vision_model': False, 'title': 'Wititi Danza, Arequipa, Danza del amor, wititi quena, flauta.'}
+Hero video: {'youtube_id': 'gUuUuVcHYaU', 'checked_by_vision_model': True, 'title': 'Wiñay Llacta Peru - Wititi - 15º Aniversario'}
 Images: 8 licensed — Consuelo Labra / Wikimedia Commons / Public domain (Public domain); Consuelo Labra / Wikimedia Commons / Public domain (Public domain); Elemaki / Wikimedia Commons / CC BY 3.0 (CC BY 3.0); Elemaki / Wikimedia Commons / CC BY 3.0 (CC BY 3.0); CassandraW1 / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: File:Wititi.webm — https://upload.wikimedia.org/wikipedia/commons/e/e1/Wititi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Colorful embroidery, Distinctive hats, Andean mountain backdrop
@@ -291,9 +291,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 145 tutorial(s) of the folk-circle family studied · videos studied: 145
+Source: 161 tutorial(s) of the folk-circle family studied · videos studied: 161
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right
+Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; putar; atrs
 
 Sources (7): https://en.wikipedia.org/wiki/Carnaval_de_Oruro; https://www.wikidata.org/wiki/Q1500828; https://es.wikipedia.org/wiki/Carnaval_de_Oruro; https://fr.wikipedia.org/wiki/Carnaval_d'Oruro; https://pt.wikipedia.org/wiki/Carnaval_de_Oruro; https://ich.unesco.org/en/RL/01056; https://archive.org/details/RCD45

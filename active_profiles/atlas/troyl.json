@@ -1,0 +1,167 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Public social dances that are called to assist less experienced dancers, primarily in set dance formations, rondes, or farandoles.",
+          "source": "https://en.wikipedia.org/wiki/Troyl"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Multi-couple set dance formations, open circular rondes, and weaving farandole chains.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Couples in group sets and community lines; solo dancers during step dance demonstrations.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A historic solo Cornish step dance documented in late 19th-century Newquay fish cellars.",
+          "name": "Lattapuch"
+        },
+        {
+          "description": "A traditional multi-couple quadrille set dance executed in social dance gatherings.",
+          "name": "Lancers"
+        },
+        {
+          "description": "A circular communal chain dance derived from historic round dances.",
+          "name": "Ronde"
+        },
+        {
+          "description": "A serpentine processional line dance moving through the hall.",
+          "name": "Farandole"
+        }
+      ],
+      "tempo_feel": "Energetic and social.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Fiddle"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "festive",
+        "communal",
+        "celebratory",
+        "maritime"
+      ],
+      "musical_form": "Dance tunes played for set dances and step dancing, interspersed with songs and spoken droll telling.",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Fiddle-led folk melodies accompanying group sets and rhythmic step dancing, alternating with unaccompanied vocal songs and spoken narrative interludes.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Community folk singing and solo song interludes."
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Set dances, circular rondes, and processional farandoles.",
+      "level_notes": "A caller directs the movements aloud during public sets to accommodate beginner dancers.",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "f64bec3d467e9db7ae5ecce30ce3df80e8b7a5db7156a33648a53a7bafc8662b",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What specific choreography and steps make up the core repertoire collected by Merv and Alison Davey? Evidence needed: Review the published book, tape, and videotape package documenting the Davey collection of Cornish dances."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How was the historic step dance Lattapuch executed in Newquay fish cellars? Evidence needed: Examine archival materials or demonstrations from Cornish dance group video releases."
+    ]
+  },
+  "id": "atlas:troyl",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Troyl",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "fb3eb127e484aca5",
+      "next_evidence": "Review the published book, tape, and videotape package documenting the Davey collection of Cornish dances.",
+      "question": "What specific choreography and steps make up the core repertoire collected by Merv and Alison Davey?",
+      "source": "https://en.wikipedia.org/wiki/Troyl",
+      "status": "candidate_unreviewed",
+      "why_needed": "Interactive learning requires step-by-step mechanics, counts, and footwork breakdowns which are currently missing."
+    },
+    {
+      "domain": "video",
+      "id": "ce83c4224eec3b59",
+      "next_evidence": "Examine archival materials or demonstrations from Cornish dance group video releases.",
+      "question": "How was the historic step dance Lattapuch executed in Newquay fish cellars?",
+      "source": "https://en.wikipedia.org/wiki/Troyl",
+      "status": "candidate_unreviewed",
+      "why_needed": "Visual and mechanical reconstruction of the solo step-dancing exhibition component of the troyl is needed for demonstrations."
+    }
+  ],
+  "research_file": "research_results/troyl.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "troyl",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Troyl",
+    "https://www.wikidata.org/wiki/Q7847057"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

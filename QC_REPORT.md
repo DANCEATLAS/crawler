@@ -1,5 +1,5 @@
 # QC review queue
-_Generated 2026-12-01T01:19:42Z_
+_Generated 2026-12-02T05:15:42Z_
 
 | slug | gate | score | reasons | duplicate of |
 |---|---|---|---|---|
@@ -26,6 +26,8 @@ _Generated 2026-12-01T01:19:42Z_
 | dance-and-theatre-of-laos | reject | 9.85 | not_duplicate, judge_score=9.85, not_a_dance, sacred | lam-vong-laos |
 | traditional-dances-of-himachal-pradesh | reject | 9.85 | judge_score=9.85, not_a_dance, sacred |  |
 | nicaraguan-dance | reject | 9.85 | banned_phrasing, judge_score=9.85, not_a_dance |  |
+| dance-in-zimbabwe | reject | 9.85 | judge_score=9.85, not_a_dance, sacred |  |
+| moon-water-dance | reject | 9.85 | not_duplicate, sacred_handled, judge_score=9.85, not_a_dance, sacred | moon-water |
 | partido-alto | reject | 9.7 | banned_phrasing, judge_score=9.7, not_a_dance, sacred |  |
 | vranjanka | reject | 9.7 | judge_score=9.7, not_a_dance |  |
 | tandava | reject | 9.7 | citations, country, region, sacred_handled, judge_score=9.7, not_a_dance, sacred |  |
@@ -37,6 +39,9 @@ _Generated 2026-12-01T01:19:42Z_
 | cheerleading-in-japan | reject | 9.7 | judge_score=9.7, not_a_dance |  |
 | mudra-afrique | reject | 9.7 | banned_phrasing, sacred_handled, judge_score=9.7, not_a_dance, sacred |  |
 | folk-dances-of-sindh | reject | 9.7 | judge_score=9.7, not_a_dance, sacred |  |
+| wdsf-world-formation-latin-championships | reject | 9.7 | judge_score=9.7, not_a_dance |  |
+| indra-jatra | reject | 9.7 | sections_filled, judge_score=9.7, not_a_dance, sacred |  |
+| rainmaking | reject | 9.7 | country, judge_score=9.7, not_a_dance, sacred |  |
 | right-and-left-grand | reject | 9.65 | insight_concrete, sacred_handled, judge_score=9.65, doubts=1, not_a_dance, sacred |  |
 | grapevine | reject | 9.6 | country, sections_filled, judge_score=9.6, not_a_dance |  |
 | coaster-step | reject | 9.6 | insight_concrete, banned_phrasing, judge_score=9.6, not_a_dance |  |
@@ -54,6 +59,7 @@ _Generated 2026-12-01T01:19:42Z_
 | bangsawan | reject | 9.55 | judge_score=9.55, not_a_dance |  |
 | european-tournament-for-dancing-students | reject | 9.55 | sections_filled, judge_score=9.55, not_a_dance |  |
 | karana-dance | reject | 9.55 | judge_score=9.55, not_a_dance, sacred |  |
+| nine-songs-contemporary-dance | reject | 9.55 | sacred_handled, judge_score=9.55, not_a_dance, sacred |  |
 | cheerleading | reject | 9.5 | judge_score=9.5, not_a_dance |  |
 | cheerleading-in-australia | reject | 9.5 | judge_score=9.5, not_a_dance |  |
 | anchor-step | reject | 9.45 | country, insight_concrete, sections_filled, judge_score=9.45, not_a_dance |  |
@@ -73,6 +79,7 @@ _Generated 2026-12-01T01:19:42Z_
 | indonesian-dance | reject | 9.3 | judge_score=9.3, not_a_dance, sacred |  |
 | cantes-a-palo-seco | reject | 9.3 | insight_concrete, sacred_handled, judge_score=9.3, not_a_dance, sacred |  |
 | first-dance | reject | 9.3 | country, sacred_handled, judge_score=9.3, not_a_dance, sacred |  |
+| dance-in-cameroon | reject | 9.3 | judge_score=9.3, not_a_dance, sacred |  |
 | baton-twirling | reject | 9.25 | banned_phrasing, judge_score=9.25, not_a_dance |  |
 | son-mexicano | reject | 9.25 | insight_concrete, sacred_handled, judge_score=9.25, doubts=1, not_a_dance, sacred |  |
 | duckwalk | reject | 9.1 | judge_score=9.1, doubts=1, not_a_dance |  |
@@ -96,6 +103,7 @@ _Generated 2026-12-01T01:19:42Z_
 | italian-folk-dance | reject | 8.95 | judge_score=8.95, not_a_dance |  |
 | ismay-andrews | reject | 8.95 | banned_phrasing, judge_score=8.95, not_a_dance |  |
 | powwow-north-america | reject | 8.95 | judge_score=8.95, not_a_dance, sacred |  |
+| swedish-dances-bruch | reject | 8.95 | judge_score=8.95, not_a_dance |  |
 | moresche | reject | 8.9 | judge_score=8.9, not_a_dance |  |
 | israeli-dance | reject | 8.85 | judge_score=8.85, not_a_dance |  |
 | variation | reject | 8.85 | country, insight_concrete, sections_filled, judge_score=8.85, not_a_dance |  |
@@ -144,6 +152,7 @@ _Generated 2026-12-01T01:19:42Z_
 | robin-gee | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 | vallenato | reject | 8.6 | citations, judge_score=8.6, not_a_dance |  |
 | japan-dance-delight | reject | 8.6 | judge_score=8.6, doubts=1, not_a_dance |  |
+| ballet-folklorico-de-mexico | reject | 8.6 | citations, sacred_handled, judge_score=8.6, not_a_dance, sacred |  |
 | corroboree | reject | 8.55 | judge_score=8.55, not_a_dance, sacred |  |
 | kadangot-makkam | reject | 8.55 | judge_score=8.55, not_a_dance, sacred |  |
 | lanigan-s-ball | reject | 8.5 | judge_score=8.5, doubts=1, not_a_dance |  |
@@ -175,6 +184,7 @@ _Generated 2026-12-01T01:19:42Z_
 | zandunga | reject | 8.2 | judge_score=8.2, not_a_dance |  |
 | kabir-panth | reject | 8.2 | judge_score=8.2, not_a_dance, sacred |  |
 | mohobelo | reject | 8.15 | profile_long_len, sections_filled, judge_score=8.15, not_a_dance |  |
+| calypso-tt | reject | 8.15 | judge_score=8.15, doubts=1, not_a_dance |  |
 | medieval-dance | reject | 8.1 | country, not_duplicate, judge_score=8.1, doubts=1, not_a_dance, sacred | kolo-serbia |
 | sandiwara | reject | 8.1 | sacred_handled, judge_score=8.1, not_a_dance, sacred |  |
 | jewish-dance | reject | 8.1 | banned_phrasing, judge_score=8.1, doubts=3, not_a_dance, sacred |  |
@@ -219,6 +229,7 @@ _Generated 2026-12-01T01:19:42Z_
 | long-drum-dance | reject | 7.2 | judge_score=7.2, doubts=1, not_a_dance, sacred |  |
 | soeng | reject | 7.15 | citations, profile_long_len, sections_filled, judge_score=7.15, not_a_dance |  |
 | dance-in-newfoundland-and-labrador | reject | 7.15 | profile_long_len, sections_filled, judge_score=7.15, not_a_dance |  |
+| european-dances | reject | 7.15 | country, judge_score=7.15, not_a_dance, sacred |  |
 | akiriket | reject | 7.1 | citations, profile_long_len, judge_score=7.1, not_a_dance, sacred |  |
 | dama-mali | reject | 7.05 | judge_score=7.05, not_a_dance |  |
 | weapon-dance | reject | 6.9 | country, judge_score=6.9, doubts=1, not_a_dance, sacred |  |
@@ -290,19 +301,8 @@ _Generated 2026-12-01T01:19:42Z_
 | van-papuri | reject | 3.25 | citations, sources, country, insight_concrete, profile_long_len, sections_filled, judge_score=3.25, doubts=1 |  |
 | teke-zortlatmasi | reject | 3.25 | citations, sources, country, profile_long_len, sections_filled, judge_score=3.25, doubts=2 |  |
 | makrinitsa-dance | reject | 3.25 | citations, sources, sections_filled, judge_score=3.25, doubts=2 |  |
+| australian-archives-of-the-dance | reject | 3.25 | judge_score=3.25, doubts=1, not_a_dance |  |
 | ndazola | reject | 3.1 | citations, sources, profile_long_len, sacred_handled, judge_score=3.1, doubts=5, sacred |  |
-| lanytanc | reject | 3.1 | citations, sources, profile_long_len, sections_filled, judge_score=3.1, doubts=3 |  |
-| p-aquchi | reject | 3.1 | citations, sources, sections_filled, judge_score=3.1, doubts=2, sacred |  |
-| o-nikolos | reject | 3.1 | citations, sources, sections_filled, judge_score=3.1, doubts=2 |  |
-| rateliai | reject | 2.75 | citations, ai_tells, profile_long_len, sections_filled, judge_score=2.75, doubts=1 |  |
-| sudmalinas | reject | 2.6 | citations, sections_filled, sacred_handled, judge_score=2.6, doubts=1, sacred |  |
-| umushagiriro | reject | 2.35 | citations, sources, sections_filled, judge_score=2.35, doubts=2 |  |
-| charikawi | reject | 2.35 | citations, sources, country, profile_len, profile_long_len, sections_filled, judge_score=2.35, doubts=2 |  |
-| zervodexios | reject | 2.0 | citations, sources, profile_long_len, sections_filled, judge_score=2.0, doubts=3 |  |
-| trizalis | reject | 2.0 | citations, sources, country, insight_concrete, profile_len, profile_long_len, sections_filled, judge_score=2.0 |  |
-| kothammuriyattam | reject | 2.0 | citations, sources, country, profile_long_len, sacred_handled, judge_score=2.0, doubts=2, sacred |  |
-| stamoulo | reject | 2.0 | citations, sources, profile_len, profile_long_len, sections_filled, judge_score=2.0, doubts=2 |  |
-| pavri-nach | reject | 2.0 | citations, sources, country, profile_long_len, sections_filled, judge_score=2.0, doubts=2 |  |
 
 ## Audit: possible duplicates kept live, need a human (1)
 

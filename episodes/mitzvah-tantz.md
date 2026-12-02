@@ -1,8 +1,8 @@
 # Mitzvah tantz — episode pack
 
-*Status: withheld-chapters · built 2026-12-01 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-02 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Documentary cultural scholar providing respectful contextual commentary.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Dance of the Gartel
 NARRATION: This is Mitzvah tantz. 4th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (8hN9t6xKnYs)
 ON SCREEN: Title card: Mitzvah tantz · Poland, Ukraine, Israel, United States · 4th century to present
 MUSIC: theme (30 s)
 
@@ -29,7 +29,7 @@ MUSIC: underscore
 NARRATION: The Mitzvah tantz takes place exclusively at the conclusion of a Hasidic wedding feast, often running late into the night until dawn.
 NARRATION: It signifies pure spiritual joy, the fulfillment of the commandment to gladden the bride and groom, and silent prayer for the newly married couple's future success.
 NARRATION: Today it is a living tradition.
-ON SCREEN: Footage — MISSING (use images)
+ON SCREEN: Footage: 5 Iconic Jewish Dances From Around The World (https://archive.org/details/youtube-dU3YgNln8ho)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
@@ -37,7 +37,7 @@ NARRATION: The bride remains standing or seated at one end of the floor, holding
 NARRATION: The designated male dancer holds the opposite end, maintaining tension on the cloth without direct physical touch.
 NARRATION: The dancer steps, sways, and turns before the bride, moving to the tempo of surrounding singing and hand-clapping.
 NARRATION: Watch for Gartel dance.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (8hN9t6xKnYs)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Linear alignment across room with stationary bride at one end; circular formation for group dances
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -101,9 +101,9 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '8hN9t6xKnYs', 'checked_by_vision_model': True, 'title': 'Bobov Wedding Reb Chaim Shulem Mitzvah Tantz'}
 Images: 0 licensed
-Footage: MISSING
+Footage: 5 Iconic Jewish Dances From Around The World — https://archive.org/details/youtube-dU3YgNln8ho
 Motifs: Long woven gartel stretching between two dancers, Veiled bride standing serene in white gown, Male relatives clapping in dark Hasidic attire, Grand gallery views of women watching from above
 Costume notes: The bride wears a complete traditional white wedding dress with a full veil covering her face. Male dancers wear traditional Hasidic festive dress, including black coats and prayer belts (gartels). The setting takes place in a hall where the usual mechitza partition is either shifted to seat women along one side of the room or where women view the proceedings from an upper gallery floor.
 
@@ -111,7 +111,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 26 tutorial(s) of the ritual-sacred family studied · videos studied: 26
+Source: 28 tutorial(s) of the ritual-sacred family studied · videos studied: 28
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
 Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors

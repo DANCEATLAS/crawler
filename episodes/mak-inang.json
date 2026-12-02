@@ -2,7 +2,7 @@
  "slug": "mak-inang",
  "name": "Mak Inang",
  "pack_version": "e2",
- "built_at": "2026-12-01T01:16:36Z",
+ "built_at": "2026-12-02T05:13:40Z",
  "researched_at": "2026-11-25T19:35:54Z",
  "qc_score": 8.95,
  "status": "draft",
@@ -757,8 +757,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -776,11 +776,41 @@
   "segment_order": [
    "intro",
    "context",
-   "full_demo",
    "breakdown",
+   "full_demo",
    "music_practice"
   ],
   "steps_as_taught": [
+   {
+    "name": "Gerak Pembuka",
+    "counts": "1x8",
+    "description": "Stepping backward with a slightly lowered body, hands in Kecak Pinggang for men and Jumput Kain for women."
+   },
+   {
+    "name": "Ragam Gerak 1",
+    "counts": "4x8",
+    "description": "First variation representing young people meeting and gathering flowers to interact."
+   },
+   {
+    "name": "Ragam Gerak 2",
+    "counts": "4x8",
+    "description": "Second variation representing getting to know each other."
+   },
+   {
+    "name": "Ragam Gerak 3",
+    "counts": "4x8",
+    "description": "Third variation showing affection with flower-picking and silat movements."
+   },
+   {
+    "name": "Ragam Gerak 4",
+    "counts": "4x8",
+    "description": "Fourth variation showing growing affection and asking parents for blessing."
+   },
+   {
+    "name": "Gerak Penutup",
+    "counts": "1x8",
+    "description": "Stepping forward with lowered body on count 8, returning hands to starting positions."
+   },
    {
     "name": "Gerakan Teknik Kaki",
     "counts": "1-8",
@@ -800,36 +830,6 @@
     "name": "Gerakan Maju & Undur",
     "counts": "1-8",
     "description": "Moving forward and backward steps."
-   },
-   {
-    "name": "Gerakan Pusing Kanan & Kiri",
-    "counts": "1-8",
-    "description": "Turning right and left movements."
-   },
-   {
-    "name": "Gerakan 4 Penjuru Kanan & Kiri",
-    "counts": "1-8",
-    "description": "Movements oriented towards four corners."
-   },
-   {
-    "name": "Gerakan L",
-    "counts": "1-8",
-    "description": "L-shaped spatial or footwork pattern."
-   },
-   {
-    "name": "Gerakan C & Sudi",
-    "counts": "1-8",
-    "description": "C-shaped and welcoming gestural movements."
-   },
-   {
-    "name": "Ragam 1",
-    "counts": "8 x 8",
-    "description": "Portrays the initial meeting of young people who do not yet know each other."
-   },
-   {
-    "name": "Ragam 2",
-    "counts": "8 x 8",
-    "description": "Depicts acquaintances getting to know each other and probing their feelings."
    }
   ]
  },
@@ -854,6 +854,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "b9a2a33bf7fed34f2046d8d5f154515b2e35bcc49491407e374bf67eb51fdc1a",
+ "input_fingerprint": "db4c2ec81b0f3bb144de03746af95236fab887c9c18b5d9ed4504cf67d349821",
  "hero_checked": "pass"
 }

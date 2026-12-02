@@ -49,8 +49,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-19",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -104,7 +104,6 @@
     "description": "Gair dance is a traditional folk dance from Rajasthan, India, performed by men wearing long skirts and turbans, carrying sticks, and forming a circle. They stamp their feet, twirl their sticks, and engage in mock fights while accompanied by traditional music. It is performed during festive occasions and celebrates the bravery of the Rajasthani people."
    }
   ],
-  "needs_eyes_on": true,
   "movie_ready": true,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -379,28 +378,67 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "9sn25yqqq8o",
+   "url": "https://www.youtube.com/watch?v=9sn25yqqq8o",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "outdoor stage area at night with lighting, seated audience in the background",
+    "dancers": "group of men and musicians",
+    "formation_and_space": "circular formation moving around central musicians on a circular stage",
+    "posture": "upright torso with deep knee bends and high knee lifts while stepping",
+    "footwork": "energetic high-stepping on the spot and traveling in a circle with frequent knee raises",
+    "arms_and_hands": "holding wooden sticks or swords overhead and striking them together",
+    "hips_and_torso": "upright with natural bouncing motion from stepping",
+    "partnering": "none",
+    "levels_jumps_turns": "standing and intermittent low crouches while striking sticks",
+    "costume_and_props": "white tunics and balloon trousers, red headwraps, sashes, red footwear, carrying wooden sticks and swords",
+    "cannot_infer": "exact footwork details obscured by long trousers and low lighting",
+    "music_heard": {
+     "instruments": [
+      "dhol",
+      "cymbals"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 27,
+      "end_s": 35,
+      "what": "dancers circle stage lifting knees high while holding sticks aloft"
+     },
+     {
+      "start_s": 139,
+      "end_s": 145,
+      "what": "dancers circle rapidly with high knee raises and clashing sticks"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -410,6 +448,6 @@
   "polished": false,
   "file": "episodes/gair-dance.json"
  },
- "fingerprint": "2e972013df883f63",
- "updated": "2026-11-21"
+ "fingerprint": "84863680eb75cc6a",
+ "updated": "2026-12-02"
 }

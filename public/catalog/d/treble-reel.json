@@ -334,9 +334,125 @@
   ],
   "via": {
    "signature_moves": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "2qrvnEkSFTA",
+   "url": "https://www.youtube.com/watch?v=2qrvnEkSFTA",
+   "title": "BEGINNER TREBLE REEL 〡 Tyler Teaches Irish Dance Tricks & Steps",
+   "channel": "Tyler Schwartz Dance",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "2-3 and",
+   "parts": [
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "intro",
+     "note": "Tyler introduces the beginner treble reel series."
+    },
+    {
+     "t": "3:00",
+     "seconds": 180,
+     "segment": "breakdown",
+     "note": "Tyler explains the starting third position and foot placement."
+    },
+    {
+     "t": "3:47",
+     "seconds": 227,
+     "segment": "breakdown",
+     "note": "Tyler breaks down the first step, beginning with a bang on the right foot."
+    },
+    {
+     "t": "5:38",
+     "seconds": 338,
+     "segment": "slow_practice",
+     "note": "Tyler practices the step slowly, repeating counts and movements."
+    },
+    {
+     "t": "7:40",
+     "seconds": 460,
+     "segment": "breakdown",
+     "note": "Tyler teaches the matching sequence on the left foot."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Beginner Treble Reel First Step",
+     "counts": "2-3 and",
+     "description": "A percussive combination featuring a bang, step, treble, and hop back in third position."
+    }
+   ],
+   "cues": [
+    "bang",
+    "step",
+    "treble",
+    "hop back"
+   ],
+   "images": [
+    "like a broom",
+    "thread the needle"
+   ],
+   "common_mistakes": [
+    "dropping heels and creating extra sounds that muddy the rhythm"
+   ],
+   "teacher_style": "The instructor talks directly to the camera with high enthusiasm, then switches to a close-up footwork demonstration facing away from the camera. He breaks down the rhythm slowly and adds helpful imagery to make the foot placements clear.",
+   "distinctive_method": "Breaking down a hard shoe percussive dance entirely from a rear-facing camera angle to match the viewer's feet directly.",
+   "what_works": [
+    "Clear slow-tempo demonstrations of footwork",
+    "Detailed explanations of weight transfer and heel positioning"
+   ],
+   "what_hinders": [
+    "Only showing the back angle can make intricate foot placement harder to visualize from the front"
+   ],
+   "evidence": [
+    {
+     "start_s": 3,
+     "end_s": 12,
+     "topic": "movement",
+     "observation": "Feet executing fast percussive tapping and battering steps while facing away.",
+     "viewpoint": "back, unknown mirror",
+     "cannot_infer": "exact weight distribution between toes and heels",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 300,
+     "end_s": 315,
+     "topic": "teaching",
+     "observation": "Instructor standing with back to camera, pointing out foot positions.",
+     "viewpoint": "back, unknown mirror",
+     "cannot_infer": "facial expressions of the instructor",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 347,
+     "end_s": 360,
+     "topic": "movement",
+     "observation": "Right foot striking down with a bang, transferring weight.",
+     "viewpoint": "back, unknown mirror",
+     "cannot_infer": "micro-adjustments in ankle stability",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 435,
+     "end_s": 450,
+     "topic": "movement",
+     "observation": "Demonstrating the treble brushing motion with the foot.",
+     "viewpoint": "back, unknown mirror",
+     "cannot_infer": "exact floor friction",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "woLSpd61sC0",
@@ -402,6 +518,6 @@
   "polished": false,
   "file": "episodes/treble-reel.json"
  },
- "fingerprint": "3bb0e54e0cff8f0b",
- "updated": "2026-12-01"
+ "fingerprint": "748ddea91a1ba39f",
+ "updated": "2026-12-02"
 }

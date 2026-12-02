@@ -131,5 +131,67 @@
   ],
   "distinctive_method": "The teacher explicitly differentiates the footwork technique for men and women, providing specific advice for each."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-02T04:49:15Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3",
+    "steps": [
+     {
+      "t": "0:38",
+      "name": "Basic Samba Footwork",
+      "counts": "1-2-3",
+      "feet": "Step back with one foot, small step forward on the other, bring together",
+      "body": "Hands on hips"
+     }
+    ],
+    "pattern": "Alternates feet, stepping back and forward in a 1-2-3 rhythm.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-&-2 / 1-2-3",
+    "steps": [
+     {
+      "t": "0:38",
+      "name": "Basic Samba Step",
+      "counts": "1-&-2",
+      "feet": "Step back with the right foot on 1, step forward with the left foot on &, bring the right foot to the left on 2",
+      "body": "Hands at the hips"
+     },
+     {
+      "t": "0:48",
+      "name": "Basic Samba Step (Left)",
+      "counts": "1-&-2",
+      "feet": "Step back with the left foot on 1, step forward with the right foot on &, bring the left foot to the right on 2",
+      "body": "Hands at the hips"
+     },
+     {
+      "t": "2:02",
+      "name": "Basic Samba Step (Faster)",
+      "counts": "1-2-3",
+      "feet": "Step back with the right foot on 1, step forward with the left foot on 2, bring the right foot to the left on 3",
+      "body": "Hands at the hips"
+     }
+    ],
+    "pattern": "The basic step is a three-count movement that alternates between the right and left foot, repeating the pattern continuously.",
+    "cannot_tell": "The video is clear and the steps are easy to follow.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
 }

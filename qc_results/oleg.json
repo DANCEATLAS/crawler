@@ -1,6 +1,6 @@
 {
  "slug": "oleg",
- "qc_at": "2026-11-22T19:59:20Z",
+ "qc_at": "2026-12-02T04:18:36Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ritual', 'sacred', 'temple']"
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'sacred', 'temple'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,12 @@
   "verdict": "publish",
   "notes": "The profile is exceptionally well-researched, accurate, and respectful. It correctly identifies the dance's origins as a 1952 fusion project while acknowledging its status as a modern classic. The teaching and adaptation sections are safe and well-structured."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "sacred_handled",
-  "judge_score=9.85",
-  "sacred"
+  "judge_score=9.85"
  ],
  "citation": {
   "claims": 8,

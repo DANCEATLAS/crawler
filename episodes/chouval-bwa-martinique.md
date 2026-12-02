@@ -1,6 +1,6 @@
 # Chouval Bwa — episode pack
 
-*Status: draft · built 2026-12-01 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-02 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -21,7 +21,7 @@ MUSIC: theme (30 s)
 NARRATION: Chouval bwa originated on the slave plantations of Martinique.
 NARRATION: The name refers to the wooden carousels that were manually operated to entertain children, for which this specific style of music was composed and performed.
 ON SCREEN: Map: France · Caribbean
-ON SCREEN: Image 1 with attribution
+ON SCREEN: Image — MISSING
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -52,7 +52,7 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-ON SCREEN: Image gallery: 2 licensed images with attribution
+ON SCREEN: Images — MISSING
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: costume_and_setting, images
@@ -283,7 +283,7 @@ Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: MISSING
-Images: 2 licensed — Derek Bridges / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); JLXP / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
+Images: 0 licensed
 Footage: MISSING
 Motifs: Wooden carousel, Bamboo percussion, Tanbour drum
 
@@ -292,9 +292,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 145 tutorial(s) of the folk-circle family studied · videos studied: 145
+Source: 161 tutorial(s) of the folk-circle family studied · videos studied: 161
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right
+Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; putar; atrs
 
 Sources (2): https://en.wikipedia.org/wiki/Chouval_bwa; https://www.wikidata.org/wiki/Q5105480

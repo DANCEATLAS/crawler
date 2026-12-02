@@ -1,6 +1,6 @@
 {
  "slug": "rieldans",
- "qc_at": "2026-11-22T20:01:44Z",
+ "qc_at": "2026-12-02T04:18:36Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'spirit']"
+   "detail": "sacred=False cues=['ritual', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "Exceptional profile with complete alignment to evidence claims, high cultural respect, and precise historical and technical detail."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=10.0",
-  "sacred"
+  "judge_score=10.0"
  ],
  "citation": {
   "claims": 7,

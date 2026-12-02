@@ -1,13 +1,88 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "jumps",
+          "rapid unpredictable turns"
+        ],
+        "counts": "Simple 4/4 counting up to the fast section",
+        "duration_minutes": "3",
+        "game_version": "Group line-dance game following a leader's increasing speed"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "balance",
+          "knees",
+          "spine",
+          "jumps"
+        ],
+        "counts": "4/4 steady slow count",
+        "seated_version": "Seated line-style upper body swaying and shoulder-touch simulation",
+        "standing_version": "Supported standing with gentle side-to-side weight shifts",
+        "tempo_and_range": "Reduced tempo, minimal range of motion avoiding deep bends or leaps"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "hands held on neighbors' shoulders, or arms raised horizontally on both sides during solo performance",
+      "difficulty": "beginner",
+      "footwork": "dragging-sliding steps close to the ground, transitioning to hops and leaps in the fast part",
+      "formation_and_space": "line or open circle formation",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "begins low near the ground, ending with hops and leaps in the fast section",
+      "partnering": "group formation with physical contact on shoulders",
+      "posture": "standing upright, hands on neighbors' shoulders in line or circle, or arms raised horizontally when solo",
+      "signature_moves": [
+        {
+          "description": "Foot dragged along the ground due to injury constraint during filming",
+          "name": "Dragging-sliding step"
+        }
+      ],
+      "tempo_feel": "begins slow and smooth, gradually transforming into faster, vivid actions",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Bouzouki"
+      ],
+      "meter": "4/4, often changing to 2/4 in the fastest part",
+      "mood_keywords": [
+        "vivid",
+        "accelerating",
+        "festive"
+      ],
+      "musical_form": "combination of slow hasapiko, fast hasapiko, and hasaposerviko",
+      "reference_recordings": [
+        {
+          "artist": "Mikis Theodorakis",
+          "title": "Zorba's Dance"
+        }
+      ],
+      "rhythm_pattern": "slow and syncopated, gradually accelerating",
+      "sound_description": "Led by the bouzouki, the music begins with a slow, syncopated 4/4 rhythm and progressively accelerates, transforming into a faster 2/4 tempo associated with hasaposerviko.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Drag-sliding step to the side close to the ground",
+        "Slow syncopated weight shifts in 4/4 meter",
+        "Transitioning into faster steps with hops and leaps"
+      ],
+      "formation": "Line or open circle formation with hands on neighbors' shoulders",
+      "level_notes": "Begins slow and smooth, gradually transforming into faster, vivid movements with hops.",
+      "rhythm": "4/4 meter accelerating and often shifting to 2/4 in the fast section"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "dbf26196694cdbeff662fe9003c63f11b7c55445090a02cb5ad9ec83198799f2",
+  "fingerprint": "5d82b4ddcc86772d6aa43ed9dff5cff59cf304d326e5f432c572aa107049df6d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +90,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What precise pedagogical breakdown did Giorgos Provias use when teaching the steps to the film cast? Evidence needed: Original rehearsal notes or interviews from the 1964 film production."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +119,18 @@
   ],
   "music_options": [],
   "name": "Sirtaki",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "decbff4f02bf02c9",
+      "next_evidence": "Original rehearsal notes or interviews from the 1964 film production.",
+      "question": "What precise pedagogical breakdown did Giorgos Provias use when teaching the steps to the film cast?",
+      "source": "https://en.wikipedia.org/wiki/Sirtaki",
+      "status": "candidate_unreviewed",
+      "why_needed": "To refine the exact teaching drills for beginners."
+    }
+  ],
+  "research_file": "research_results/sirtaki.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +142,11 @@
   "slug": "sirtaki",
   "sources": [
     "https://en.wikipedia.org/wiki/Sirtaki",
-    "https://sfdh.us/encyclopedia/syrtaki.html"
+    "https://www.wikidata.org/wiki/Q520894",
+    "https://es.wikipedia.org/wiki/Sirtaki",
+    "https://fr.wikipedia.org/wiki/Sirtaki",
+    "https://de.wikipedia.org/wiki/Sirtaki",
+    "https://it.wikipedia.org/wiki/Sirtaki"
   ],
   "state": "researching",
   "video_evidence": []

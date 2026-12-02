@@ -1,6 +1,6 @@
 {
  "slug": "zambra",
- "qc_at": "2026-11-06T18:38:43Z",
+ "qc_at": "2026-12-02T04:18:36Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'ceremon']"
+   "detail": "sacred=False cues=['ritual', 'ceremon'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "The profile is well-researched and aligns with historical and cultural evidence. The distinction between the historical ritual and the modern tourist-oriented performance is handled with nuance. The teaching and movement descriptions are clear and respectful of the tradition's specific aesthetic."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=8.85",
-  "sacred"
+  "judge_score=8.85"
  ],
  "citation": {
   "claims": 6,

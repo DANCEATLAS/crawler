@@ -1,0 +1,930 @@
+{
+ "slug": "kathak-india",
+ "name": "Kathak",
+ "pack_version": "e2",
+ "built_at": "2026-12-02T05:13:40Z",
+ "researched_at": "2026-12-02T03:55:16Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A disciplined Guru who emphasizes both the mathematical precision of the feet and the soulful storytelling of the eyes.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Kathak",
+   "Kathak Nritya",
+   "Katthak",
+   "Natwari Nritya"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Kathak",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Mathematics of Motion",
+     "This is Kathak. Medieval to 19th century (codified)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (R5mhNH-syXU)",
+     "Title card: Kathak · India · Medieval to 19th century (codified)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Originating from nomadic bards called Kathakas, the form is mentioned in the Mahabharata and the Natya Shastra (dated between 200 BCE and 200 CE).",
+     "It evolved through the Bhakti movement's devotional plays and later reached its 'golden age' in the 19th century under Wajid Ali Shah of Oudh."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally a temple ritual for storytelling, it became a courtly entertainment and is now a concert art.",
+     "It serves as a medium for 'Rasa' (aesthetic flavor), aiming to evoke spiritual or emotional responses in the audience through themes of divine love or abstract beauty.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Nahid- A Portrait, 7 min, 2001.webm (https://upload.wikimedia.org/wikipedia/commons/f/fb/Nahid-_A_Portrait%2C_7_min%2C_2001.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers maintain a vertical stance with straight legs.",
+     "The technique involves 'tatkar' (rhythmic footwork on flat feet), 'chakkars' (rapid spins on the heel), and 'abhinaya' (expression through eyes and eyebrows).",
+     "It begins at a slow tempo (vilambit lay) and accelerates to a fast tempo (drut lay).",
+     "Watch for Chakkar, Tatkar."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (R5mhNH-syXU)",
+     "Captions name each signature move as it appears",
+     "Formation: Soloist occupies the center stage; uses diagonals and corners for 'tukras' (short compositions)."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Accompanied by Hindustani classical music.",
+     "Key instruments include the tabla (drums), pakhawaj, sarangi (bowed lute), sitar, and harmonium.",
+     "Listen for the Tabla, Pakhawaj, Sarangi, Sitar.",
+     "The pulse is Various talas (e.g., Teental of 16 beats) at about 150 beats a minute.",
+     "A dialogue between the percussive strikes of the dancer's ankle bells and the tabla, supported by the melodic drone of the sarangi or harmonium."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Thumri in Kathak — Various Artists",
+     "Waveform or rhythm-pattern graphic: Complex subdivisions including triplets and quintuplets against a steady cycle."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Female dancers wear either a sari or a long flared dress (anarkali style) with a churidar (tight trousers) to allow for spins.",
+     "Male dancers wear a dhoti or kurta-churidar.",
+     "Both wear 'ghungroo'—100 to 150 brass bells per ankle—and heavy eye makeup to emphasize expressions."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Wajid Ali Shah (Nawab of Awadh), Kalkaprasad Maharaj (revivalist), Menaka (Leila Sokhey, who founded the Khandala school in 1938), and Puru Dadheech (who established the first university syllabus).",
+     "The four main gharanas are Jaipur (technical/fast), Lucknow (graceful/expressive), Banaras (story-focused), and Raigarh (a 20th-century synthesis).",
+     "The tradition is an oral one, passed through generations of the Kathak-Misra community and other hereditary families."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Kathak is influence of Sufi Whirling: The rapid 'chakkars' in Kathak are believed to have been influenced by the whirling dervishes of Central Asia.",
+     "Kathak is variant of Bhavai: A rural folk theatre form in Gujarat and Rajasthan that shares roots with Kathak storytelling."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Uttaptti: Standing straight with feet in a 'V' shape, heels together, arms horizontal and bent at the elbow.",
+     "Tatkar: Basic rhythmic footwork striking the floor with the flat of the foot.",
+     "Count it: 5-6-7-8 / 1-2-3-4-5-6-7-8.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how ancient storytellers transformed into courtly virtuosos, mastering the art of a hundred spins and a thousand bell-strikes.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Mastering the basic Tatkar",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Mastering the basic Tatkar.",
+      "Level: Beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: A disciplined Guru who emphasizes both the mathematical precision of the feet and the soulful storytelling of the eyes."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Vertical and straight-backed; legs are kept straight during footwork.",
+      "Fluid, circular movements starting from the wrist; use of mudras like 'arala' and 'pataka'.",
+      "The torso remains largely static or moves with subtle, graceful bends; no heavy hip movement."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 5-6-7-8 / 1-2-3-4-5-6-7-8. The meter is Various talas (e.g., Teental of 16 beats).",
+      "Rhythm pattern: Complex subdivisions including triplets and quintuplets against a steady cycle..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 105 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Uttaptti: Standing straight with feet in a 'V' shape, heels together, arms horizontal and bent at the elbow.",
+      "Step 2: Tatkar: Basic rhythmic footwork striking the floor with the flat of the foot.",
+      "Footwork from the sources: Flat-footed strikes (tatkar), heel spins (chakkars), and variations using the toe or side of the foot.",
+      "Drill: Standing in Uttaptti posture"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8 / 1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Thàth: Slow, graceful movements of the wrists, neck, and eyebrows to begin the pure dance.",
+      "Step 4: Chakkar: Rapid spins performed on the heel of the foot.",
+      "Drill: Striking the flat foot to the 4-beat cycle (Ta-Thei-Thei-Tat)"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8 / 1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Coordinating neck movements with foot strikes"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid excessive hip swaying or bending the knees deeply (unlike Bharatanatyam).",
+      "Teachers of this dance warn against: incorrect energy and pull during turns"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on 'Abhinaya' (facial expressions) and 'Mudras' (hand gestures) while seated, performing the storytelling aspect of the dance. · For children: A 'Statue' game where children perform spins and must freeze perfectly on the 'Sam' beat."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on 'Abhinaya' (facial expressions) and 'Mudras' (hand gestures) while seated, performing the storytelling aspect of the dance.",
+      "For children: A 'Statue' game where children perform spins and must freeze perfectly on the 'Sam' beat."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 150 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Mastering the basic Tatkar.",
+      "Originally a temple ritual for storytelling, it became a courtly entertainment and is now a concert art.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Introduction to Chakkars",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Introduction to Chakkars.",
+      "Level: Intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: A disciplined Guru who emphasizes both the mathematical precision of the feet and the soulful storytelling of the eyes."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Vertical and straight-backed; legs are kept straight during footwork.",
+      "Fluid, circular movements starting from the wrist; use of mudras like 'arala' and 'pataka'.",
+      "The torso remains largely static or moves with subtle, graceful bends; no heavy hip movement."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 5-6-7-8 / 1-2-3-4-5-6-7-8. The meter is Various talas (e.g., Teental of 16 beats).",
+      "Rhythm pattern: Complex subdivisions including triplets and quintuplets against a steady cycle..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 105 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Sam: The final beat of a composition where the dancer arrives at a static, statuesque pose.",
+      "Drill: Heel-based pivot drills"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8 / 1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Chakkar: A rapid spin on the heel, often performed in sets of 5, 9, or 15.",
+      "Tatkar: The foundational footwork where the dancer produces distinct sounds from the ghungroo.",
+      "Drill: Single spin ending on the 'sam'"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8 / 1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Hand-eye coordination during the turn"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid excessive hip swaying or bending the knees deeply (unlike Bharatanatyam).",
+      "Teachers of this dance warn against: incorrect energy and pull during turns"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on 'Abhinaya' (facial expressions) and 'Mudras' (hand gestures) while seated, performing the storytelling aspect of the dance. · For children: A 'Statue' game where children perform spins and must freeze perfectly on the 'Sam' beat."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on 'Abhinaya' (facial expressions) and 'Mudras' (hand gestures) while seated, performing the storytelling aspect of the dance.",
+      "For children: A 'Statue' game where children perform spins and must freeze perfectly on the 'Sam' beat."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Soloist occupies the center stage; uses diagonals and corners for 'tukras' (short compositions)."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 150 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Introduction to Chakkars.",
+      "Wajid Ali Shah (Nawab of Awadh), Kalkaprasad Maharaj (revivalist), Menaka (Leila Sokhey, who founded the Khandala school in 1938), and Puru Dadheech (who established the first university syllabus).",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Complex Abhinaya and Speed",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Complex Abhinaya and Speed.",
+      "Level: Advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: A disciplined Guru who emphasizes both the mathematical precision of the feet and the soulful storytelling of the eyes."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Vertical and straight-backed; legs are kept straight during footwork.",
+      "Fluid, circular movements starting from the wrist; use of mudras like 'arala' and 'pataka'.",
+      "The torso remains largely static or moves with subtle, graceful bends; no heavy hip movement."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 5-6-7-8 / 1-2-3-4-5-6-7-8. The meter is Various talas (e.g., Teental of 16 beats).",
+      "Rhythm pattern: Complex subdivisions including triplets and quintuplets against a steady cycle..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 105 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Chakkar: Rapid spins performed on the heel of the foot.",
+      "Step 2: Sam: The final beat of a composition where the dancer arrives at a static, statuesque pose.",
+      "Drill: Expressing a Thumri through facial gestures only"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8 / 1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Chakkar: A rapid spin on the heel, often performed in sets of 5, 9, or 15.",
+      "Tatkar: The foundational footwork where the dancer produces distinct sounds from the ghungroo.",
+      "Drill: Executing a 'chakkarwala tukra' (multiple spins)"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8 / 1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Jugalbandi (rhythmic dialogue) with the tabla"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid excessive hip swaying or bending the knees deeply (unlike Bharatanatyam).",
+      "Teachers of this dance warn against: incorrect energy and pull during turns"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on 'Abhinaya' (facial expressions) and 'Mudras' (hand gestures) while seated, performing the storytelling aspect of the dance. · For children: A 'Statue' game where children perform spins and must freeze perfectly on the 'Sam' beat."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on 'Abhinaya' (facial expressions) and 'Mudras' (hand gestures) while seated, performing the storytelling aspect of the dance.",
+      "For children: A 'Statue' game where children perform spins and must freeze perfectly on the 'Sam' beat."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Soloist occupies the center stage; uses diagonals and corners for 'tukras' (short compositions)."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 150 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Complex Abhinaya and Speed.",
+      "The tradition is an oral one, passed through generations of the Kathak-Misra community and other hereditary families.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 150,
+  "meter": "Various talas (e.g., Teental of 16 beats)",
+  "rhythm_pattern": "Complex subdivisions including triplets and quintuplets against a steady cycle.",
+  "instruments": [
+   "Tabla",
+   "Pakhawaj",
+   "Sarangi",
+   "Sitar",
+   "Harmonium",
+   "Bansuri"
+  ],
+  "vocal_style": "Hindustani classical; includes Thumri, Bhajan, and Ghazal.",
+  "musical_form": "Starts with an invocation, followed by rhythmic cycles that increase in speed.",
+  "mood": [
+   "devotional",
+   "virtuosic",
+   "rhythmic",
+   "elegant"
+  ],
+  "sound_description": "A dialogue between the percussive strikes of the dancer's ankle bells and the tabla, supported by the melodic drone of the sarangi or harmonium.",
+  "listen_before_composing": [
+   "Thumri in Kathak — Various Artists"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Kathak (India). Meter Various talas (e.g., Teental of 16 beats). Tempo about 150 bpm. Rhythm pattern: Complex subdivisions including triplets and quintuplets against a steady cycle.. Instruments: Tabla, Pakhawaj, Sarangi, Sitar, Harmonium, Bansuri. Vocal style: Hindustani classical; includes Thumri, Bhajan, and Ghazal.. Form: Starts with an invocation, followed by rhythmic cycles that increase in speed.. Mood: devotional, virtuosic, rhythmic, elegant. It should sound like this: A dialogue between the percussive strikes of the dancer's ankle bells and the tabla, supported by the melodic drone of the sarangi or harmonium. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 105
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 150
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "R5mhNH-syXU",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Female dancers wear either a sari or a long flared dress (anarkali style) with a churidar (tight trousers) to allow for spins. Male dancers wear a dhoti or kurta-churidar. Both wear 'ghungroo'—100 to 150 brass bells per ankle—and heavy eye makeup to emphasize expressions.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AKathak_3511900193_986f6440f6_b_retouched.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AFlickr_-_dalbera_-_Henri_Tournier_%28spectacle_de_danse_Kathak%2C_mus%C3%A9e_Guimet%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AKathak_dance_India_November_2011.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Kathak_3511900193_986f6440f6_b_retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kathak_3511900193_986f6440f6_b_retouched.jpg/1280px-Kathak_3511900193_986f6440f6_b_retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "https://www.flickr.com/photos/payalam/ / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathak_3511900193_986f6440f6_b_retouched.jpg",
+    "description": "Kathak"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Flickr_-_dalbera_-_Henri_Tournier_%28spectacle_de_danse_Kathak%2C_mus%C3%A9e_Guimet%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flickr_-_dalbera_-_Henri_Tournier_%28spectacle_de_danse_Kathak%2C_mus%C3%A9e_Guimet%29.jpg/1280px-Flickr_-_dalbera_-_Henri_Tournier_%28spectacle_de_danse_Kathak%2C_mus%C3%A9e_Guimet%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Jean-Pierre Dalbéra from Paris, France / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFlickr_-_dalbera_-_Henri_Tournier_%28spectacle_de_danse_Kathak%2C_mus%C3%A9e_Guimet%29.jpg",
+    "description": "Henri Tournier jouant de la flûte Bansuri lors du spectacle d'Anurekha Ghosh de danse Kathak au Musée Guimet, le samedi 28 mars 2009\nhenritournier.free.fr/\nvoir aussi :\n\nwww.flickr.com/photos/dalbera/3102837243/"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Kathak_dance_India_November_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Kathak_dance_India_November_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Adarsh Upadhyay / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathak_dance_India_November_2011.jpg",
+    "description": "Kathak (Hindi: कथक) is one of the eight forms of Indian classical dances, originated from India. This dance form traces its origins to the nomadic bards of ancient northern India, known as Kathakars or storytellers. Its form today contains traces of temple and ritual dances, and the influence of the bhakti movement.\nThe name Kathak is derived from the Sanskrit word katha meaning story, and katthak"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Manisha.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Manisha.JPG/1280px-Manisha.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Thirak India Cultural Society / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AManisha.JPG",
+    "description": "'State of Sam' performed by Manisha Gulyani in her Kathak recital"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Kathak_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/48/Kathak_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Neel Ranjan Mukherjee / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathak_dance.jpg",
+    "description": "holding garland in kathak dance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Kathak_Duet_Performance_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Kathak_Duet_Performance_%285%29.jpg/1280px-Kathak_Duet_Performance_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathak_Duet_Performance_%285%29.jpg",
+    "description": "Kathak Duet Performance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Kathak_Facial_Expressions_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Kathak_Facial_Expressions_%2814%29.jpg/1280px-Kathak_Facial_Expressions_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathak_Facial_Expressions_%2814%29.jpg",
+    "description": "Kathak Facial Expressions"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Kathak_Rounds_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Kathak_Rounds_%2813%29.jpg/1280px-Kathak_Rounds_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathak_Rounds_%2813%29.jpg",
+    "description": "Kathak Facial Expressions"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Nahid- A Portrait, 7 min, 2001.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Nahid-_A_Portrait%2C_7_min%2C_2001.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "Beena Sarwar / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:Naheed ki katha, 20 min, May 2001.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Naheed_ki_katha%2C_20_min%2C_May_2001.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "Beena Sarwar / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:Rounds in Kathak.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Rounds_in_Kathak.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Kathak dance prior to starting of Barisha Rath Yatra 2018 during 300yrs celebration V 20180714 170446.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Kathak_dance_prior_to_starting_of_Barisha_Rath_Yatra_2018_during_300yrs_celebration_V_20180714_170446.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 3.0",
+    "attribution": "Sumita Roy Dutta / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Khajuraho Dance Festival 2025 02.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Khajuraho_Dance_Festival_2025_02.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "The open draft / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Khajuraho Dance Festival 2025 01.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Khajuraho_Dance_Festival_2025_01.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "The open draft / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "motifs": [
+   "The blur of a flared skirt during a spin",
+   "Close-up of eyes and eyebrows moving in sync with music",
+   "Dust rising from the floor during intense footwork",
+   "The intricate knotting of the ghungroo strings"
+  ],
+  "costume_notes": "Female dancers wear either a sari or a long flared dress (anarkali style) with a churidar (tight trousers) to allow for spins. Male dancers wear a dhoti or kurta-churidar. Both wear 'ghungroo'—100 to 150 brass bells per ankle—and heavy eye makeup to emphasize expressions.",
+  "setting_notes": "Originally a temple ritual for storytelling, it became a courtly entertainment and is now a concert art. It serves as a medium for 'Rasa' (aesthetic flavor), aiming to evoke spiritual or emotional responses in the audience through themes of divine love or abstract beauty.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "5-6-7-8 / 1-2-3-4-5-6-7-8",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, side",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "5 6 7 go",
+   "step cross step together",
+   "1 2 3 4 5 6 7 8"
+  ],
+  "common_mistakes": [
+   "incorrect energy and pull during turns"
+  ],
+  "segment_order": [
+   "intro",
+   "breakdown",
+   "layering",
+   "mistakes"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Footwork chaal",
+    "counts": "1-8",
+    "description": "Stepping and crossing footwork pattern"
+   },
+   {
+    "name": "Hand movements chaal",
+    "counts": "1-8",
+    "description": "Arm and hand placement coordinated with chaal"
+   },
+   {
+    "name": "Diagonal chaal with spin",
+    "counts": "1-8",
+    "description": "Diagonal step, toe point, and spin"
+   }
+  ]
+ },
+ "gaps": [
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kathak",
+  "https://www.wikidata.org/wiki/Q949256",
+  "https://es.wikipedia.org/wiki/Kathak",
+  "https://fr.wikipedia.org/wiki/Kathak",
+  "https://pt.wikipedia.org/wiki/Kathak",
+  "https://de.wikipedia.org/wiki/Kathak",
+  "https://archive.org/details/kathakdance00cent"
+ ],
+ "claims_verified": 5,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "79cd3c9e6e0ee3c30a12b1f3c9c2341bfeba7f319b1ee0e41102212d373b2627",
+ "hero_checked": "pass"
+}

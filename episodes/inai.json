@@ -2,13 +2,13 @@
  "slug": "inai",
  "name": "Inai",
  "pack_version": "e2",
- "built_at": "2026-12-01T01:16:36Z",
+ "built_at": "2026-12-02T05:13:40Z",
  "researched_at": "2026-11-17T20:14:03Z",
  "qc_score": 9.85,
- "status": "draft",
+ "status": "withheld-chapters",
  "release_status": "not_validated",
- "sacred": false,
- "chapters_note": null,
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
  "formula": {
   "episode_1": [
    "hook",
@@ -184,19 +184,15 @@
    },
    {
     "code": "first_step",
-    "title": "Try one step",
-    "duration_s": 60,
+    "title": "A respectful note",
+    "duration_s": 30,
     "narration": [
-     "Before we go, one step. Continuous circular movement",
-     "Intricate finger and hand gestures",
-     "Count it: .",
-     "Chapter 1 takes it slowly from here."
+     "The dance is a restricted court tradition reserved for specific royal ceremonies; outsiders should observe with respect and refrain from attempting to perform the acrobatic bending without professional guidance."
     ],
     "on_screen": [
-     "Instructor, front view, slow",
-     "Count on screen"
+     "Calm wide shot, no demonstration"
     ],
-    "music": "lesson_slow"
+    "music": "underscore"
    },
    {
     "code": "close",
@@ -212,456 +208,9 @@
     "music": "theme (20 s)"
    }
   ],
-  "runtime_s": 555
+  "runtime_s": 525
  },
- "chapters": [
-  {
-   "chapter": 1,
-   "title": "First steps",
-   "goal": "Understand the circular movement flow",
-   "level": "Beginner",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 1 — First steps. Today: Understand the circular movement flow.",
-      "Level: Beginner. Difficulty of the dance overall: advanced.",
-      "Your instructor: A cultural historian or traditional Malay dance practitioner."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Standing, with an acrobatic backward arch.",
-      "Intricate finger and hand gestures.",
-      "Continuous circular movement; torso arches backward."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: .",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Continuous circular movement",
-      "Step 2: Intricate finger and hand gestures",
-      "Drill: Slow circular walking"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Acrobatic backward bending",
-      "Drill: Basic hand gesture isolation"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Do not attempt the backward bending without proper physical training and supervision."
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform hand gestures while seated in a supportive chair. · For children: A garden-based movement game focusing on the 'flower picking' aspect of the Perak variant."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hand gestures while seated in a supportive chair.",
-      "For children: A garden-based movement game focusing on the 'flower picking' aspect of the Perak variant."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: .",
-      "Full tempo, the whole sequence, twice."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Understand the circular movement flow.",
-      "Inai is reserved for royal events, including weddings, coronations, and circumcision ceremonies for the children of palace dignitaries.",
-      "Next: Chapter 2."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 2,
-   "title": "Building the dance",
-   "goal": "Integrate Silat-inspired arm movements",
-   "level": "Intermediate",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 2 — Building the dance. Today: Integrate Silat-inspired arm movements.",
-      "Level: Intermediate. Difficulty of the dance overall: advanced.",
-      "Your instructor: A cultural historian or traditional Malay dance practitioner."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Standing, with an acrobatic backward arch.",
-      "Intricate finger and hand gestures.",
-      "Continuous circular movement; torso arches backward."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: .",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Continuous circular movement",
-      "Step 2: Intricate finger and hand gestures",
-      "Drill: Arm flow coordination"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Step 3: Acrobatic backward bending",
-      "Bending: The dancer arches their body backward while standing until their face looks toward the floor.",
-      "Drill: Stance maintenance"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Do not attempt the backward bending without proper physical training and supervision."
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform hand gestures while seated in a supportive chair. · For children: A garden-based movement game focusing on the 'flower picking' aspect of the Perak variant."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hand gestures while seated in a supportive chair.",
-      "For children: A garden-based movement game focusing on the 'flower picking' aspect of the Perak variant."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: .",
-      "Full tempo, the whole sequence, twice. Formation: Palace throne room or palace garden."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Integrate Silat-inspired arm movements.",
-      "Next: Chapter 3."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  },
-  {
-   "chapter": 3,
-   "title": "Dancing it fully",
-   "goal": "Controlled backward arching",
-   "level": "Advanced",
-   "scenes": [
-    {
-     "code": "welcome",
-     "title": "Welcome",
-     "duration_s": 45,
-     "narration": [
-      "Chapter 3 — Dancing it fully. Today: Controlled backward arching.",
-      "Level: Advanced. Difficulty of the dance overall: advanced.",
-      "Your instructor: A cultural historian or traditional Malay dance practitioner."
-     ],
-     "on_screen": [
-      "Instructor front view, name of the chapter, the three things you will learn"
-     ],
-     "music": "theme (10 s) then silence"
-    },
-    {
-     "code": "body",
-     "title": "Body and posture",
-     "duration_s": 60,
-     "narration": [
-      "Standing, with an acrobatic backward arch.",
-      "Intricate finger and hand gestures.",
-      "Continuous circular movement; torso arches backward."
-     ],
-     "on_screen": [
-      "Instructor front then side view; freeze-frame on validated posture"
-     ],
-     "music": "silence"
-    },
-    {
-     "code": "count",
-     "title": "Count and rhythm",
-     "duration_s": 60,
-     "narration": [
-      "Count: .",
-      "Clap it first, then step it in place."
-     ],
-     "on_screen": [
-      "Counts on screen, flashing on the beat",
-      "Metronome — tempo MISSING, use a slow comfortable pulse"
-     ],
-     "music": "lesson_slow (clicks only until the step lands)",
-     "needs": [
-      "tempo",
-      "meter"
-     ]
-    },
-    {
-     "code": "step_a",
-     "title": "Step A — slowly",
-     "duration_s": 150,
-     "narration": [
-      "Step 1: Intricate finger and hand gestures",
-      "Step 2: Acrobatic backward bending",
-      "Drill: Spine flexibility exercises"
-     ],
-     "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
-      "Counts on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "step_b",
-     "title": "Step B — the next layer",
-     "duration_s": 150,
-     "narration": [
-      "Bending: The dancer arches their body backward while standing until their face looks toward the floor.",
-      "Drill: Controlled backward leaning with support"
-     ],
-     "on_screen": [
-      "Instructor front and back view; slow, then half tempo",
-      "Name of the signature move on screen"
-     ],
-     "music": "lesson_slow",
-     "counts": "",
-     "repetitions": 3
-    },
-    {
-     "code": "combine",
-     "title": "Put it together",
-     "duration_s": 120,
-     "narration": [
-      "Step A, then Step B, without stopping. Slow first.",
-      "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
-     ],
-     "on_screen": [
-      "Split screen: front view / back view",
-      "Tempo label changes: slow → half → full"
-     ],
-     "music": "lesson_slow then lesson_full"
-    },
-    {
-     "code": "mistakes",
-     "title": "Common mistakes and what to avoid",
-     "duration_s": 60,
-     "narration": [
-      "Do not attempt the backward bending without proper physical training and supervision."
-     ],
-     "on_screen": [
-      "Side-by-side: source-supported correction",
-      "Options card: Seated or supported option: Perform hand gestures while seated in a supportive chair. · For children: A garden-based movement game focusing on the 'flower picking' aspect of the Perak variant."
-     ],
-     "music": "silence",
-     "options": [
-      "Seated or supported option: Perform hand gestures while seated in a supportive chair.",
-      "For children: A garden-based movement game focusing on the 'flower picking' aspect of the Perak variant."
-     ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources"
-    },
-    {
-     "code": "music_run",
-     "title": "Dance it to the music",
-     "duration_s": 120,
-     "narration": [
-      "Count-in: .",
-      "Full tempo, the whole sequence, twice. Formation: Palace throne room or palace garden."
-     ],
-     "on_screen": [
-      "Wide shot, instructor and two students",
-      "Track: lesson_full (tempo MISSING)"
-     ],
-     "music": "lesson_full"
-    },
-    {
-     "code": "close",
-     "title": "Recap",
-     "duration_s": 40,
-     "narration": [
-      "You can now: Controlled backward arching.",
-      "The dance draws from Mak Yong and Silat.",
-      "You know the dance. Go and dance it with people."
-     ],
-     "on_screen": [
-      "Recap card with the counts",
-      "Next chapter card"
-     ],
-     "music": "theme (10 s)"
-    }
-   ]
-  }
- ],
+ "chapters": [],
  "music_brief": {
   "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
   "rights_status": "not_assessed",
@@ -766,8 +315,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "22 tutorial(s) of the classical-court family studied",
-  "videos_studied": 22,
+  "source": "28 tutorial(s) of the classical-court family studied",
+  "videos_studied": 28,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -776,6 +325,7 @@
    "repetitions per step: about 4"
   ],
   "cues": [
+   "one two",
    "1",
    "2",
    "3",
@@ -786,16 +336,15 @@
    "shoulders are dropped",
    "squeeze your abs",
    "keep your eyes locked",
-   "paso delante",
-   "paso detrs"
+   "paso delante"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "warmup",
    "context",
-   "breakdown",
    "full_demo",
+   "breakdown",
    "slow_practice",
    "music_practice"
   ],
@@ -816,6 +365,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "a059d9df27c1d96fcb19cfdecc653a6c05bc1ed0d546579f1a9a205fa390d650",
+ "input_fingerprint": "3fa2904dce915f6e4b9458fac3bd3ad1ac4b2a850320b614632c7ba50079f17b",
  "hero_checked": "pass"
 }

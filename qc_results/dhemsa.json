@@ -1,6 +1,6 @@
 {
  "slug": "dhemsa",
- "qc_at": "2026-11-22T19:59:28Z",
+ "qc_at": "2026-12-02T04:18:36Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'ceremon']"
+   "detail": "sacred=False cues=['ritual', 'ceremon'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "The profile is well-researched and adheres strictly to the provided evidence. It avoids exoticism by focusing on the communal and ritual nature of the dance. The teaching section is limited by the lack of specific technical descriptions in the source material, which is handled transparently."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=8.95",
-  "sacred"
+  "judge_score=8.95"
  ],
  "citation": {
   "claims": 7,

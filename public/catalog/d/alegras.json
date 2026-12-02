@@ -83,6 +83,17 @@
   },
   "tutorials": [
    {
+    "youtube_id": "Cl7ooXEwsho",
+    "title": "Marcaje Básico por Alegrías - Iniciación - TUTORIALES FLAMENCOS",
+    "channel": "Estudio Flamenco Sevilla",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "ooI9KQU-eTo",
     "title": "How to Dance Flamenco dancing Alegrías For Beginners Footwork and Arm movements | #Series 2",
     "channel": "ASAMI",
@@ -182,7 +193,8 @@
     "description": "Happiness by Julio Romero de Torres.",
     "source_page": "https://commons.wikimedia.org/wiki/File%3AAlegr%C3%ADas_by_Julio_Romero_de_Torres.jpg",
     "attribution": "Julio Romero de Torres / Wikimedia Commons / Public domain",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "A woman dancing flamenco accompanied by a guitarist and other women"
    }
   ],
   "gaps": [
@@ -552,6 +564,79 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "vJV8QJSLAj4",
+   "url": "https://www.youtube.com/watch?v=vJV8QJSLAj4",
+   "title": "Remate por Alegrías - Iniciación - TUTORIALES FLAMENCOS",
+   "channel": "Estudio Flamenco Sevilla",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4-5-6-7-8-9-10-1-2",
+   "parts": [
+    {
+     "t": "0:03",
+     "seconds": 3,
+     "segment": "intro",
+     "note": "Teacher introduces the remate por alegrías"
+    },
+    {
+     "t": "0:19",
+     "seconds": 19,
+     "segment": "breakdown",
+     "note": "Demonstrates the zapateado footwork section counts"
+    },
+    {
+     "t": "1:33",
+     "seconds": 93,
+     "segment": "breakdown",
+     "note": "Adds arm movements to the footwork sequence"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Remate de zapateado",
+     "counts": "12-beat cycle",
+     "description": "Footwork sequence featuring marcajes, strikes, heels, and a shoulder turn."
+    }
+   ],
+   "cues": [
+    "Y un dos",
+    "Tres, cuatro, cinco, seis",
+    "Golpe, tacón, planta"
+   ],
+   "images": [
+    "el codo hacia dentro"
+   ],
+   "common_mistakes": [
+    "El codo hacia dentro que no se nos quede aquí atrás"
+   ],
+   "teacher_style": "The instructor demonstrates combinations clearly while counting aloud to the rhythm of the 12-beat flamenco cycle. She breaks down complex footwork and body turns into sequential parts.",
+   "distinctive_method": "Integrating shoulder turns and sharp body accents directly into the counting of the 12-beat zapateado cycle.",
+   "what_works": [
+    "Clear counting paired with slow-to-full demonstration",
+    "Mirror view allows checking posture"
+   ],
+   "what_hinders": [
+    "Fast transitions in footwork"
+   ],
+   "evidence": [
+    {
+     "start_s": 20,
+     "end_s": 34,
+     "topic": "movement",
+     "observation": "Teacher demonstrates footwork combining strikes and heel clicks while counting aloud",
+     "viewpoint": "front and mirror, unmirrored",
+     "cannot_infer": "exact weight transfer details on rapid heel strikes",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -609,6 +694,6 @@
   "polished": false,
   "file": "episodes/alegras.json"
  },
- "fingerprint": "8256aeef0894b32e",
- "updated": "2026-12-01"
+ "fingerprint": "a8e9feb7cda79869",
+ "updated": "2026-12-02"
 }

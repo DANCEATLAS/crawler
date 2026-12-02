@@ -1,0 +1,158 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Check uniform spatial alignment in doubled line formations during movement",
+          "source": "https://en.wikipedia.org/wiki/Eisa_(dance)"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Basic Paarankuu drum striking while maintaining processional step",
+          "source": "https://en.wikipedia.org/wiki/Eisa_(dance)"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Ability to sustain rhythm while marching in formation holding a drum or castanets",
+          "source": "https://en.wikipedia.org/wiki/Eisa_(dance)"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Group processional performance in doubled lines or circles",
+          "source": "https://en.wikipedia.org/wiki/Eisa_(dance)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Dynamic arm swings while holding and striking drumsticks (bachi) or playing small hand drums and castanets",
+      "difficulty": "intermediate",
+      "footwork": "High knee lifts, grounded rhythmic stepping, and directional turns executed while marching",
+      "formation_and_space": "Doubled lines proceeding in parade formation or large circular rings surrounding a central musician scaffold",
+      "hips_and_torso": "Controlled torso twists driving drum strikes without collapsing the chest",
+      "levels_and_jumps": "Predominantly grounded high-knee steps with occasional dynamic leaps incorporated into modern competitive styles",
+      "partnering": "No individual physical pairing; execution relies on strict group synchronization",
+      "posture": "Grounded, athletic stance with wide leg placement and strong upright torso alignment",
+      "signature_moves": [
+        {
+          "description": "Sweeping arm arc and trunk rotation to strike a heavy shoulder-slung barrel drum on accent beats.",
+          "name": "Ōdaiko strike"
+        },
+        {
+          "description": "Rhythmic quick-strike of a small hand drum while maintaining crisp marching step alignment.",
+          "name": "Paarankuu flick"
+        }
+      ],
+      "tempo_feel": "Varies by regional style from unhurried and solemn to fast and athletic",
+      "what_to_avoid": "Avoid out-of-sync drum strikes, weak upper-body posture, or breaking uniform line spacing."
+    },
+    "music_profile": {
+      "instruments": [
+        "Sanshin",
+        "Ōdaiko",
+        "Shimedaiko",
+        "Paarankuu",
+        "Hand gongs",
+        "Yotsutake"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "Vibrant",
+        "Ancestral",
+        "Rhythmic",
+        "Exuberant",
+        "Processional"
+      ],
+      "musical_form": "Sequential suite of traditional nembutsu songs transitioning into regional folk or contemporary Ryukyuan pop songs",
+      "reference_recordings": [
+        {
+          "artist": "Hidekatsu",
+          "title": "Mirukumunari"
+        }
+      ],
+      "rhythm_pattern": "Steady driving pulse marked by deep ōdaiko rim/head strikes and crisp paarankuu hits accompanying sanshin strum patterns",
+      "sound_description": "A resonant blend of metallic sanshin melodies, rhythmic vocal exclamations, and powerful layered drumming ranging from deep ōdaiko booms to sharp paarankuu snaps.",
+      "tempo_bpm": "90-140 BPM (varies from unhurried regional parades to fast drumless circles)",
+      "vocal_style": "High-spirited call-and-response chanting, rhythmic exclamations ('Eisa Eisa Hiyargaesa'), and narrative nembutsu singing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Processional march in doubled lines or circular path maintaining unified group spacing",
+        "Rhythmic striking of shoulder-slung or hand-held drums synchronized with foot stepping",
+        "Low wide stance transfers paired with vocal call-and-response chanting"
+      ],
+      "formation": "Doubled parallel lines or circular layout around a central sanshin scaffold",
+      "level_notes": "Beginners focus on matching group footwork, maintaining spatial line alignment, and striking the paarankuu hand drum in time.",
+      "rhythm": "Duple or quad meter driving mid-tempo, unhurried, or fast regional processional rhythms"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "d0170585e0819c9e83bd2a8a4e2cc1a10408a7aeda3554e96118c2921b5e80be",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact step counts and hand motion sequences for the ōdaiko drum strike variations? Evidence needed: Video analysis or pedagogical manuals from modern Eisa youth associations."
+    ]
+  },
+  "id": "atlas:eisa-dance",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Eisa (dance)",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "db4d6ab02d88fc93",
+      "next_evidence": "Video analysis or pedagogical manuals from modern Eisa youth associations.",
+      "question": "What are the exact step counts and hand motion sequences for the ōdaiko drum strike variations?",
+      "source": "https://en.wikipedia.org/wiki/Eisa_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to build precise interactive motion-tracking feedback for teaching Eisa step-by-step."
+    }
+  ],
+  "research_file": "research_results/eisa-dance.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "eisa-dance",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Eisa_(dance)",
+    "https://www.wikidata.org/wiki/Q795532",
+    "https://fr.wikipedia.org/wiki/Eisa_(danse)"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

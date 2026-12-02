@@ -1,0 +1,125 @@
+{
+ "slug": "bomba-ecuador",
+ "qc_at": "2026-12-02T04:18:40Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "review",
+ "qc_score": 10.0,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Bomba (Ecuador)"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "81"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "187"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "Declared national cultural heritage in 2020, Ecuador's Bomba features women bala"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "513"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "4059"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": false,
+   "detail": ""
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "6/6 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Ecuador"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "South America"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": "foundational"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "8 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": false,
+   "detail": "{\"slug\": \"bomba-del-chota\", \"score\": 1.0, \"via_alias\": \"bomba del chota\"}"
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=[] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 10,
+  "teaching_value": 10,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 10,
+  "verdict": "publish",
+  "notes": "Exceptional, fully verifiable profile matching all constraints with complete factual backing and sound cultural framing."
+ },
+ "judge_reused": false,
+ "duplicate_of": {
+  "slug": "bomba-del-chota",
+  "score": 1.0,
+  "via_alias": "bomba del chota"
+ },
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "not_duplicate",
+  "sections_filled",
+  "judge_score=10.0"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 6,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-02T03:06:21Z"
+}

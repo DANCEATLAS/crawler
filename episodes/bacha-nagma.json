@@ -2,7 +2,7 @@
  "slug": "bacha-nagma",
  "name": "Bacha Nagma",
  "pack_version": "e2",
- "built_at": "2026-12-01T01:16:35Z",
+ "built_at": "2026-12-02T05:13:39Z",
  "researched_at": "2026-11-10T17:40:52Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Bacha Nagma. 20th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (LV_7H0n0j1g)",
      "Title card: Bacha Nagma · India · 20th century"
     ],
     "music": "theme (30 s)"
@@ -109,7 +109,7 @@
      "Watch for Quick spins."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (LV_7H0n0j1g)",
      "Captions name each signature move as it appears",
      "Formation: Performed on a stage or open floor in a group"
     ],
@@ -718,7 +718,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "LV_7H0n0j1g",
+   "checked_by_vision_model": true,
+   "title": "Kashmir at Night Like Never Before | Bacha Nagma Dance"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -764,8 +768,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "145 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 145,
+  "source": "161 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 161,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -776,25 +780,23 @@
   "cues": [
    "1-2-3-4",
    "5-6-7-8",
+   "hop back",
    "1 2 3 4",
    "1-2-3",
    "step together step",
    "up knee",
-   "hop back",
    "1 2 3 4 5 6",
+   "shoulders back",
    "opa",
    "putar",
-   "mundur",
-   "step to the right"
+   "atrs"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "context",
-   "warmup",
    "breakdown",
    "full_demo",
-   "layering",
    "slow_practice",
    "music_practice",
    "recap"
@@ -805,7 +807,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "notable figures",
@@ -818,6 +819,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "e4fcaf7610aabaf91da4a9910bb843ea78c57a1e6dfbb79c81f3d57b143425ad",
- "hero_checked": null
+ "input_fingerprint": "2561caba6b06d1a04cbcc6522a78b0aa1e84c4c3886c55fe607dfcff18632013",
+ "hero_checked": "pass"
 }

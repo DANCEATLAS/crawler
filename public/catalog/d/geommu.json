@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "geommu",
  "name": "Geommu",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "KR"
@@ -354,18 +354,121 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "-aj9JouH2ck",
+   "url": "https://www.youtube.com/watch?v=-aj9JouH2ck",
+   "title": "검술 배우기 (검무)기초  _무림에 살기.검술강좌",
+   "channel": "홍이예술학교",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "Korean",
+   "counting_scheme": "one-two-three-four",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "Introduction to sword dance basics"
+    },
+    {
+     "t": "0:34",
+     "seconds": 34,
+     "segment": "breakdown",
+     "note": "Breaking down sword rotation and cutting"
+    },
+    {
+     "t": "0:53",
+     "seconds": 53,
+     "segment": "count_in",
+     "note": "Counting through the first combination"
+    },
+    {
+     "t": "2:53",
+     "seconds": 173,
+     "segment": "music_practice",
+     "note": "Continuous movement demonstration"
+    },
+    {
+     "t": "3:13",
+     "seconds": 193,
+     "segment": "breakdown",
+     "note": "Teaching intro entrance routine"
+    }
+   ],
+   "steps": [
+    {
+     "name": "칼 돌리기 및 배기",
+     "counts": "1-2",
+     "description": "Rotate the sword and bring it down to the waist."
+    },
+    {
+     "name": "찌르기 및 올리기",
+     "counts": "3-4",
+     "description": "Thrust forward and lift the sword upwards."
+    }
+   ],
+   "cues": [
+    "ONE TWO 허리 손!",
+    "찌른다",
+    "다시 쳐준다",
+    "ONE TWO 둘러서 온다!"
+   ],
+   "images": [
+    "양쪽 옆에 벽이 있다고 생각하고"
+   ],
+   "teacher_style": "The instructor demonstrates sword routines step-by-step with clear counting and verbal explanations. He breaks down movements from basic sword handling to full routines.",
+   "distinctive_method": "Combining acrobatic background principles with traditional sword routine breakdowns.",
+   "what_works": [
+    "Clear counting and verbal guidance for each movement phase",
+    "Demonstrating from both front and side angles"
+   ],
+   "what_hinders": [
+    "Fast transitions during full tempo demonstrations"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 5,
+     "topic": "movement",
+     "observation": "Instructor performs a sequence with twin blades including low stances and spins",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot placement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 52,
+     "end_s": 65,
+     "topic": "teaching",
+     "observation": "Instructor counts out loud while demonstrating sword rotation and stance",
+     "viewpoint": "front",
+     "cannot_infer": "weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 216,
+     "end_s": 235,
+     "topic": "movement",
+     "observation": "Demonstrating the same combination from a side angle",
+     "viewpoint": "side",
+     "cannot_infer": "tension in the arms",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "d11H2pJc7lQ",
@@ -426,6 +529,6 @@
   "polished": false,
   "file": "episodes/geommu.json"
  },
- "fingerprint": "4341d33853957a7b",
- "updated": "2026-11-30"
+ "fingerprint": "05b29bd2ec7695d3",
+ "updated": "2026-12-02"
 }

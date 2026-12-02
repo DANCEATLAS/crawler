@@ -1,8 +1,8 @@
 # carnavalito — episode pack
 
-*Status: draft · built 2026-12-01 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-02 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); licensed reference footage; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage; two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A local community leader or traditional dancer from Jujuy or Santa Cruz.
@@ -58,9 +58,10 @@ NEEDS: tempo
 NARRATION: In eastern Bolivia, women wear a colorful tipoy and flowers in their hair.
 NARRATION: Men wear white shirts, trousers, and a 'sombrero de Sao'.
 NARRATION: In the Andes, attire varies by local indigenous tradition.
-ON SCREEN: Image gallery: 4 licensed images with attribution
+ON SCREEN: Image gallery: 1 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
+NEEDS: images
 
 ### 7. The people (60 s) · `people`
 NARRATION: Raúl Otero Reiche and Jorge Luna (composers of 'Palomita de Arrozal').
@@ -313,7 +314,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': '48XoxiM-c-g', 'checked_by_vision_model': True, 'title': 'Gran Ballet Argentino "Carnavalito" Fribourg Suiza'}
-Images: 4 licensed — Alejandro Miguel Tapia / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Rayane Mara / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Rayane Mara / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Rayane Mara / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
+Images: 1 licensed — Alejandro Miguel Tapia / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Ribbon-adorned pennants, Andean mountain landscapes, Colorful tipoy dresses
 Costume notes: In eastern Bolivia, women wear a colorful tipoy and flowers in their hair. Men wear white shirts, trousers, and a 'sombrero de Sao'. In the Andes, attire varies by local indigenous tradition.
@@ -322,7 +323,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 26 tutorial(s) of the ritual-sacred family studied · videos studied: 26
+Source: 28 tutorial(s) of the ritual-sacred family studied · videos studied: 28
 Counting: 1-2-3, 2-2-3 (three counts a bar)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
 Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors

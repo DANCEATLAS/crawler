@@ -1,6 +1,6 @@
 {
  "slug": "muchongoyo",
- "qc_at": "2026-11-07T17:30:20Z",
+ "qc_at": "2026-12-02T04:18:36Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ceremon', 'religious']"
+   "detail": "sacred=False cues=['ceremon', 'religious'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "An exceptionally well-researched and structured profile. The inclusion of specific terminology (chikopo, Mungeneso, chibhubhubhu) and historical context regarding the transition from warrior culture to modern festival performance provides high teaching value. The adaptations are physically appropriate and respect the dance's core mechanics."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.85",
-  "sacred"
+  "judge_score=9.85"
  ],
  "citation": {
   "claims": 7,

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "qaytarma",
  "name": "Qaytarma",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "UA"
@@ -98,7 +98,20 @@
    "verdict": "pass",
    "checked_at": "2026-11-14T17:39:26Z",
    "soft_fail": []
-  }
+  },
+  "tutorials": [
+   {
+    "youtube_id": "LoIAE0IgLSw",
+    "title": "Обучение крымскотатарским танцам - Урок 3 \"Введение в танец хайтарма\"",
+    "channel": "Крымскотатарский ансамбль Янардагъ",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ]
  },
  "profile": {
   "sections": {
@@ -284,14 +297,8 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "posture": "performance",
@@ -299,10 +306,133 @@
    "signature_moves": "lesson",
    "sound": "performance",
    "lesson_plan": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "BStsAenCbgE",
+   "url": "https://www.youtube.com/watch?v=BStsAenCbgE",
+   "title": "Атеш Урок 2 (Хайтарма) Atesh Мидат Халилов",
+   "channel": "Атеш Мидат Халилов Atesh",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "Russian",
+   "counting_scheme": "1-2-i / 1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title and introduction sequence"
+    },
+    {
+     "t": "0:35",
+     "seconds": 35,
+     "segment": "context",
+     "note": "Teacher introduces the second lesson of Crimean Tatar dance basics"
+    },
+    {
+     "t": "1:31",
+     "seconds": 91,
+     "segment": "breakdown",
+     "note": "Slow breakdown of the 'batman c noska' step"
+    },
+    {
+     "t": "3:14",
+     "seconds": 194,
+     "segment": "breakdown",
+     "note": "Breakdown of the combined batman step"
+    },
+    {
+     "t": "4:20",
+     "seconds": 260,
+     "segment": "music_practice",
+     "note": "Practicing the step with music"
+    },
+    {
+     "t": "4:40",
+     "seconds": 280,
+     "segment": "breakdown",
+     "note": "Breakdown of the 'motalka' / 'troyechka' step"
+    },
+    {
+     "t": "5:39",
+     "seconds": 339,
+     "segment": "slow_practice",
+     "note": "Speeding up the motalka step practice"
+    },
+    {
+     "t": "6:07",
+     "seconds": 367,
+     "segment": "music_practice",
+     "note": "Practicing motalka with music at increasing speeds"
+    },
+    {
+     "t": "6:57",
+     "seconds": 417,
+     "segment": "mistakes",
+     "note": "Demonstrating common mistakes for batman and motalka"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Батман с носка (Гасма)",
+     "counts": "1-2-i",
+     "description": "Lifting leg into the air with a pointed toe and knee, then bending and returning"
+    },
+    {
+     "name": "Моталка (Троечка)",
+     "counts": "1-2-3",
+     "description": "Alternating leg extensions to the air and heel placement on the floor"
+    }
+   ],
+   "cues": [
+    "Внимание",
+    "Раз-два-три"
+   ],
+   "common_mistakes": [
+    "Starting batman with the knee instead of the toe",
+    "Bending the supporting knee during batman",
+    "Bending knees or losing body alignment during motalka",
+    "Keeping the heel off the floor in motalka"
+   ],
+   "teacher_style": "The instructor patiently demonstrates core Crimean Tatar dance movements from multiple angles, combining verbal explanations with rhythmic counts. He progresses systematically from slow breakdowns to music-backed practice while addressing common technical mistakes.",
+   "distinctive_method": "The teacher systematically contrasts correct execution with specific named errors for each footwork combination.",
+   "what_works": [
+    "Clear step-by-step breakdowns from different angles",
+    "Gradual tempo increase with music"
+   ],
+   "what_hinders": [
+    "None noted"
+   ],
+   "evidence": [
+    {
+     "start_s": 139,
+     "end_s": 156,
+     "topic": "movement",
+     "observation": "Lower body close-up showing leg extension and retraction",
+     "viewpoint": "side, unknown mirror",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 319,
+     "end_s": 333,
+     "topic": "movement",
+     "observation": "Leg switch movement demonstrating alternating batman steps",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "upper body tension",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "LoIAE0IgLSw",
    "url": "https://www.youtube.com/watch?v=LoIAE0IgLSw",
@@ -542,11 +672,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 9,
+  "gaps": 8,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/qaytarma.json"
  },
- "fingerprint": "d3e72ea7fc9fa6a6",
- "updated": "2026-12-01"
+ "fingerprint": "0d3b8fd5ce2daf58",
+ "updated": "2026-12-02"
 }

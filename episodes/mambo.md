@@ -1,6 +1,6 @@
 # Mambo — episode pack
 
-*Status: draft · built 2026-12-01 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-02 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); what to avoid / common mistakes
 
@@ -337,9 +337,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6
-Demonstration: views used by most teachers: back; tempo progression: full
-Cues: march on the spot; walk forward; do it again; to the side; turn
+Demonstration: views used by most teachers: back, mirror; tempo progression: slow → full
+Cues: march on the spot; walk forward; do it again; to the side; turn; paso a paso; un dos tres
 
 Sources (6): https://en.wikipedia.org/wiki/Mambo_(dance); https://www.wikidata.org/wiki/Q333002; https://es.wikipedia.org/wiki/Mambo_(baile); https://fr.wikipedia.org/wiki/Mambo; https://pt.wikipedia.org/wiki/Mambo; https://de.wikipedia.org/wiki/Mambo

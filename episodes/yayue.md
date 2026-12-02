@@ -1,6 +1,6 @@
 # Yayue — episode pack
 
-*Status: withheld-chapters · built 2026-12-01 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-02 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed reference footage; signature moves
 
@@ -109,9 +109,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 22 tutorial(s) of the classical-court family studied · videos studied: 22
+Source: 28 tutorial(s) of the classical-court family studied · videos studied: 28
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1; 2; 3; 4; 5; 6; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked; paso delante; paso detrs
+Cues: one two; 1; 2; 3; 4; 5; 6; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked; paso delante
 
 Sources (5): https://en.wikipedia.org/wiki/Yayue; https://www.wikidata.org/wiki/Q15056301; https://es.wikipedia.org/wiki/Yayue; https://fr.wikipedia.org/wiki/Yayue; https://it.wikipedia.org/wiki/Yayue

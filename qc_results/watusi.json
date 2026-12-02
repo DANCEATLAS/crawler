@@ -1,6 +1,6 @@
 {
  "slug": "watusi",
- "qc_at": "2026-11-24T00:17:17Z",
+ "qc_at": "2026-12-02T04:18:36Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['sacred', 'ceremon']"
+   "ok": true,
+   "detail": "sacred=False cues=['sacred', 'ceremon'] read=open"
   }
  ],
  "judge": {
@@ -106,13 +106,12 @@
   "verdict": "publish",
   "notes": "Accurate, respectful, and well-structured profile of the 1960s craze dance. Note that while albums by Patti Smith and Exodus are referenced in popular culture connections in the text, as standalone album entries they are pop/rock/thrash albums rather than dedicated dance recordings."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "sacred_handled",
-  "judge_score=10.0",
-  "sacred"
+  "judge_score=10.0"
  ],
  "citation": {
   "claims": 6,

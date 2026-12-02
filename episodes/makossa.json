@@ -2,7 +2,7 @@
  "slug": "makossa",
  "name": "makossa",
  "pack_version": "e2",
- "built_at": "2026-11-29T20:12:41Z",
+ "built_at": "2026-12-02T05:13:40Z",
  "researched_at": "2026-11-29T19:24:29Z",
  "qc_score": 8.7,
  "status": "draft",
@@ -306,16 +306,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: if you can't roll, just do a variation of it or wine as some people call it"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -445,16 +444,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: if you can't roll, just do a variation of it or wine as some people call it"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -584,16 +582,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: if you can't roll, just do a variation of it or wine as some people call it"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -753,22 +750,28 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "5-6-7-8 / 1-2-3-4",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
+   "views used by most teachers: front, side",
    "tempo progression: slow → full",
    "repetitions per step: about 4"
   ],
   "cues": [
    "one more time",
    "five six seven go",
-   "down and up"
+   "down and up",
+   "that means start over",
+   "pop it up pop it down",
+   "right left right left"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "if you can't roll, just do a variation of it or wine as some people call it"
+  ],
   "segment_order": [
+   "intro",
    "breakdown",
    "recap",
    "music_practice"
@@ -788,14 +791,33 @@
     "name": "Leg Cross Step",
     "counts": "5-6-7-8",
     "description": "Step back and cross legs with upper and lower body coordination"
+   },
+   {
+    "name": "Part 1 steps",
+    "counts": "1-2-3-4",
+    "description": "Four basic steps moving to the left"
+   },
+   {
+    "name": "Part 2 waist isolation",
+    "counts": "1-2-3-4",
+    "description": "Pop waist up and down on lower back"
+   },
+   {
+    "name": "Part 3 leg split",
+    "counts": "1-2-3-4",
+    "description": "Popping and splitting legs to the side"
+   },
+   {
+    "name": "Part 4 roll",
+    "counts": "1-2-3-4",
+    "description": "Waist roll or wine towards the left"
    }
   ]
  },
  "gaps": [
   "licensed images (3 needed)",
   "the how-it-is-danced section",
-  "teaching steps written out",
-  "what to avoid / common mistakes"
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Makossa",
@@ -808,6 +830,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "d18d633db32e2cdb51822cadc7175a7d3ddb6c2e00d958509a580a51ec902784",
+ "input_fingerprint": "c72320efb4d9b59d292807777f854e0fc14227cc7f4088425386e54f73b6807d",
  "hero_checked": "pass"
 }

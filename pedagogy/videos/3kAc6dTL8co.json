@@ -119,5 +119,81 @@
   ],
   "distinctive_method": "Building the dance layer by layer from the feet and knees up through the shoulders and hips while emphasizing musicality."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-02T04:54:24Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:33",
+      "name": "Bring Up",
+      "counts": "",
+      "feet": "weight shifting from foot to foot as knees press upward",
+      "body": "torso moves rhythmically up and down"
+     },
+     {
+      "t": "0:46",
+      "name": "Shoulder Whips",
+      "counts": "",
+      "feet": "standing in place",
+      "body": "shoulders alternate dipping up and down with tension"
+     },
+     {
+      "t": "1:06",
+      "name": "Hip Switch",
+      "counts": "",
+      "feet": "standing in place",
+      "body": "hips move from side to side away from the upper shoulder"
+     }
+    ],
+    "pattern": "The groove starts with a basic bounce up and down, adds shoulder isolation, then hip switches, and finally integrates them into walking steps.",
+    "cannot_tell": "speed / exact counts / music tempo",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "up-up-up-up",
+    "steps": [
+     {
+      "t": "0:38",
+      "name": "bring up",
+      "counts": "",
+      "feet": "feet alternate lifting off the ground, knees bending",
+      "body": "arms move up and down with the rhythm"
+     },
+     {
+      "t": "0:46",
+      "name": "shoulder whip",
+      "counts": "",
+      "feet": "feet stay in place, knees bent",
+      "body": "shoulders alternate moving up and down, one side high and one side low"
+     },
+     {
+      "t": "1:06",
+      "name": "hip switch",
+      "counts": "",
+      "feet": "feet stay in place, knees bent",
+      "body": "hips move side to side, opposite to the shoulder movement"
+     }
+    ],
+    "pattern": "The steps are combined into a continuous movement, alternating between the bring up, shoulder whip, and hip switch while moving.",
+    "cannot_tell": "The exact tempo of the music and the specific names of the steps beyond what the teacher calls them.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

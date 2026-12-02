@@ -1,0 +1,220 @@
+{
+ "youtube_id": "-ZE59UXHeTU",
+ "slug": "nutbush",
+ "dance": "Nutbush",
+ "title": "THE NUTBUSH TUTORIAL",
+ "channel": "Cherylyn Barnes",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-02T04:49:10Z",
+ "url": "https://www.youtube.com/watch?v=-ZE59UXHeTU",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher delivers a humorous talking-head tutorial interspersed with animated diagrams and a music video performance. She explains the steps verbally with a seated, upper-body demonstration before showing the full dance routine.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Introduction and channel banner"
+   },
+   {
+    "t": "2:21",
+    "segment": "breakdown",
+    "note": "Step-by-step verbal breakdown of side taps, back taps, knee raises, and kicks"
+   },
+   {
+    "t": "3:51",
+    "segment": "music_practice",
+    "note": "Full dance performance to the Nutbush song with multi-angle cuts"
+   }
+  ],
+  "counting_scheme": "bop-bop / 1-2",
+  "cues": [
+   "bop bop",
+   "jump criss cross your legs"
+  ],
+  "metaphors": [
+   "like you're kicking a soccer ball"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side",
+    "back"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "start fights"
+  ],
+  "safety": [
+   "don't start fights"
+  ],
+  "steps_taught": [
+   {
+    "name": "side touches",
+    "counts": "1-2-3-4",
+    "description": "Two side touches with the right foot, two side touches with the left foot"
+   },
+   {
+    "name": "back touches",
+    "counts": "1-2-3-4",
+    "description": "Two back touches with the right foot, two back touches with the left foot"
+   },
+   {
+    "name": "knee raises",
+    "counts": "1-2-3-4",
+    "description": "Two right knee raises across to the left hip, two left knee raises across to the right hip"
+   },
+   {
+    "name": "leg kicks",
+    "counts": "1-2",
+    "description": "One right leg kick across, one left leg kick across, then jump and quarter-turn clap"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear visual animations accompanying the verbal explanation",
+    "Detailed step-by-step breakdown before the music video"
+   ],
+   "what_hinders": [
+    "Seated explanation means lower body movement is only shown via small animated graphics"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:04",
+    "text": "Hi chookies, Cherylyn Barnes here, and I'm back with a very brand new YouTube"
+   },
+   {
+    "t": "0:39",
+    "text": "And it's really easy to do it."
+   },
+   {
+    "t": "2:22",
+    "text": "What you do is you get this leg and you go bop bop on this side."
+   },
+   {
+    "t": "6:36",
+    "text": "Right, so now you know exactly how to do it."
+   },
+   {
+    "t": "7:34",
+    "text": "Ciao for now, my chookies."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 4,
+    "end_s": 15,
+    "topic": "teaching",
+    "observation": "Teacher speaks to the camera in a seated position explaining the tutorial.",
+    "viewpoint": "front, unknown mirror",
+    "cannot_infer": "full body stance",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 221,
+    "end_s": 242,
+    "topic": "teaching",
+    "observation": "Teacher demonstrates foot tap rhythm verbally while pointing down towards feet.",
+    "viewpoint": "front, unknown mirror",
+    "cannot_infer": "exact foot placement",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 352,
+    "end_s": 380,
+    "topic": "movement",
+    "observation": "Dance performance showing line dance steps with upper body and arm movements.",
+    "viewpoint": "front",
+    "cannot_infer": "occluded footwork",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Combining a humorous satirical persona with animated instructional graphic overlays to explain traditional schoolyard line dance steps."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-02T04:54:06Z",
+  "window": {
+   "start_s": 121,
+   "end_s": 601,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video segment only shows the teacher talking and explaining rather than breaking down steps, and dancing is only shown in performance clips rather than a tutorial breakdown.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "bop-bop",
+    "steps": [
+     {
+      "t": "2:25",
+      "name": "step touch",
+      "counts": "",
+      "feet": "step to the side with one foot, then tap the other foot next to it",
+      "body": "arms are bent at the elbows with hands near the chest"
+     },
+     {
+      "t": "2:34",
+      "name": "step touch behind",
+      "counts": "",
+      "feet": "step to the side with one foot, then tap the other foot behind it",
+      "body": "arms are bent at the elbows with hands near the chest"
+     },
+     {
+      "t": "2:43",
+      "name": "knee lift",
+      "counts": "",
+      "feet": "lift the knee towards the elbow",
+      "body": "bring the elbow down to meet the knee"
+     },
+     {
+      "t": "2:56",
+      "name": "cross kick",
+      "counts": "",
+      "feet": "kick the foot across the body",
+      "body": "arms are bent at the elbows with hands near the chest"
+     },
+     {
+      "t": "3:09",
+      "name": "jump",
+      "counts": "",
+      "feet": "jump and cross the legs",
+      "body": "turn the body to the side and clap the hands"
+     }
+    ],
+    "pattern": "The steps are performed in a sequence and then repeated, with the teacher demonstrating each step separately before putting them together.",
+    "cannot_tell": "The speed of the dance cannot be determined as the teacher is speaking and demonstrating at a slow pace.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

@@ -2,7 +2,7 @@
  "slug": "carnavalito",
  "name": "carnavalito",
  "pack_version": "e2",
- "built_at": "2026-12-01T01:16:35Z",
+ "built_at": "2026-12-02T05:13:39Z",
  "researched_at": "2026-11-03T17:59:10Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -147,10 +147,13 @@
      "In the Andes, attire varies by local indigenous tradition."
     ],
     "on_screen": [
-     "Image gallery: 4 licensed images with attribution",
+     "Image gallery: 1 licensed images with attribution",
      "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
     ],
-    "music": "underscore"
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
    },
    {
     "code": "people",
@@ -722,9 +725,7 @@
    "restricted_attire": false,
    "from_sources": "In eastern Bolivia, women wear a colorful tipoy and flowers in their hair. Men wear white shirts, trousers, and a 'sombrero de Sao'. In the Andes, attire varies by local indigenous tradition.",
    "reference_images": [
-    "https://commons.wikimedia.org/wiki/File%3AGran_Ballet_Argentino_%282018%29.jpg",
-    "https://commons.wikimedia.org/wiki/File%3ACarnavalito_2023_3.jpg",
-    "https://commons.wikimedia.org/wiki/File%3ACarnavalito_2023_2.jpg"
+    "https://commons.wikimedia.org/wiki/File%3AGran_Ballet_Argentino_%282018%29.jpg"
    ],
    "care": [
     "every element traceable to the costume notes or a licensed image; nothing added for effect",
@@ -741,30 +742,6 @@
     "license": "CC BY-SA 4.0",
     "source_page": "https://commons.wikimedia.org/wiki/File%3AGran_Ballet_Argentino_%282018%29.jpg",
     "description": "Gran Ballet Argentino - Carnavalito"
-   },
-   {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Carnavalito_2023_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Carnavalito_2023_3.jpg/1280px-Carnavalito_2023_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "attribution": "Rayane Mara / Wikimedia Commons / CC BY-SA 4.0",
-    "license": "CC BY-SA 4.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3ACarnavalito_2023_3.jpg",
-    "description": "Carnavalito 2023\nPovo chiquitano, Vila Bela da Santíssima Trindade"
-   },
-   {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Carnavalito_2023_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Carnavalito_2023_2.jpg/1280px-Carnavalito_2023_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "attribution": "Rayane Mara / Wikimedia Commons / CC BY-SA 4.0",
-    "license": "CC BY-SA 4.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3ACarnavalito_2023_2.jpg",
-    "description": "Carnavalito 2023\nPovo chiquitano, Vila Bela da Santíssima Trindade"
-   },
-   {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Carnavalito_2023_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Carnavalito_2023_6.jpg/1280px-Carnavalito_2023_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "attribution": "Rayane Mara / Wikimedia Commons / CC BY-SA 4.0",
-    "license": "CC BY-SA 4.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3ACarnavalito_2023_6.jpg",
-    "description": "Carnavalito 2023\nPovo chiquitano, Vila Bela da Santíssima Trindade"
    }
   ],
   "footage": [],
@@ -787,8 +764,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "26 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 26,
+  "source": "28 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 28,
   "counting": "1-2-3, 2-2-3 (three counts a bar)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -814,7 +791,6 @@
   "segment_order": [
    "intro",
    "context",
-   "count_in",
    "follow_along",
    "breakdown",
    "full_demo",
@@ -825,6 +801,7 @@
  },
  "gaps": [
   "tempo (bpm)",
+  "licensed images (3 needed)",
   "licensed reference footage",
   "two or more connections",
   "what to avoid / common mistakes"
@@ -839,6 +816,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "789ab5a1a4a3aac05e535c4010dd26453bae5f76a2f5c0dff8ddcddae6311e62",
+ "input_fingerprint": "28b64a214ed876c1e31eca4146be16ff4029e40735e60e45ce8bb8cee96351e9",
  "hero_checked": "pass"
 }

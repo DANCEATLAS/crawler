@@ -63,8 +63,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-22",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -85,8 +85,6 @@
     "description": "This is an image from"
    }
   ],
-  "needs_eyes_on": true,
-  "sacred_note": "not described in sources",
   "movie_ready": true,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_weak",
@@ -306,7 +304,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -314,24 +312,69 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "ceVCpPNnXvc",
+   "url": "https://www.youtube.com/watch?v=ceVCpPNnXvc",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "outdoor dusty earth area in front of buildings and low hills in Wupperthal, South Africa, accompanied by a live band of musicians seated on chairs and benches",
+    "dancers": "group of mixed teenagers and young adults, both male and female",
+    "formation_and_space": "dancers move in an open circle or curved line around the dusty performance space, occasionally turning or moving across",
+    "posture": "upright torso with flexible, bouncing knees and a loose, energetic stance",
+    "footwork": "rapid stepping, stamping, and skipping that kicks up dust, with feet lifting high on beat accents",
+    "arms_and_hands": "arms swing naturally, occasionally holding hats or gesturing outward and upward",
+    "hips_and_torso": "relaxed torso with slight bouncing and bending in time with the footwork",
+    "partnering": "informal interaction and facing each other without closed ballroom holds",
+    "levels_jumps_turns": "frequent high leaps, occasional kneeling or crouching near the ground, and spins",
+    "costume_and_props": "casual working-class clothes including t-shirts, jeans, trousers, sneakers, and hats (fedoras and caps), some dancers holding hats",
+    "cannot_infer": "fast footwork detail obscured by dust clouds and low resolution frames",
+    "music_heard": {
+     "instruments": [
+      "banjo",
+      "guitar",
+      "accordion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 10,
+      "end_s": 13,
+      "what": "dancers stamp and skip rapidly in a circle, kicking up clouds of dust"
+     },
+     {
+      "start_s": 41,
+      "end_s": 46,
+      "what": "dancer leaps into the air while waving a hat in one hand"
+     },
+     {
+      "start_s": 257,
+      "end_s": 260,
+      "what": "group dances in unison with high knee lifts and arm movements"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -341,6 +384,6 @@
   "polished": false,
   "file": "episodes/rieldans.json"
  },
- "fingerprint": "1282a4efca7c1520",
- "updated": "2026-11-24"
+ "fingerprint": "7e7ede0b9208e41f",
+ "updated": "2026-12-02"
 }

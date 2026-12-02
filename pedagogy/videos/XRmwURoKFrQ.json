@@ -65,9 +65,16 @@
   "safety": [],
   "steps_taught": [
    {
-    "name": "Charleston Rhythm / Basic",
-    "counts": "1-2",
-    "description": "Stepping and shifting weight to a steady 1-2 count with freedom of movement."
+    "name": "Charleston basic",
+    "counts": "1-2 / 1-2",
+    "description": "Step forward on one foot, then step back on the other, lifting the free foot slightly between steps; The dancers face each other and move in a jogging motion",
+    "t": "05:30"
+   },
+   {
+    "name": "Slow-slow-quick-quick",
+    "counts": "slow-slow-quick-quick",
+    "description": "Step forward on one foot, then back on the other, then two quick steps; The dancers maintain a forward and backward motion",
+    "t": "08:54"
    }
   ],
   "absorbability": {
@@ -117,7 +124,91 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Encouraging students to walk around the room in solo practice to discover different directions before introducing partner work."
+  "distinctive_method": "Encouraging students to walk around the room in solo practice to discover different directions before introducing partner work.",
+  "steps_first_study": [
+   {
+    "name": "Charleston Rhythm / Basic",
+    "counts": "1-2",
+    "description": "Stepping and shifting weight to a steady 1-2 count with freedom of movement."
+   }
+  ]
  },
- "attempts": 2
+ "attempts": 2,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-02T04:53:41Z",
+  "window": {
+   "start_s": 275,
+   "end_s": 755,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4 / 5-6-7-8 / quick-quick-slow",
+    "steps": [
+     {
+      "t": "5:30",
+      "name": "charleston jog",
+      "counts": "1-2-1-2",
+      "feet": "weight shifting from foot to foot with a small jog/lift",
+      "body": "arms loose, moving naturally"
+     },
+     {
+      "t": "8:53",
+      "name": "slows and quick-quick",
+      "counts": "slow-slow-quick-quick",
+      "feet": "slow steps forward and back, then quick-quick",
+      "body": "weight shifts matching the counts"
+     },
+     {
+      "t": "10:23",
+      "name": "four slows and quick-quick",
+      "counts": "four slows and quick-quick",
+      "feet": "four slow weight shifts followed by quick-quick",
+      "body": "arms relaxed, maintaining rhythm"
+     }
+    ],
+    "pattern": "Basic Charleston rhythm combining slow steps and quick-quick counts, repeating in a loop.",
+    "cannot_tell": "none",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2 / 5-6-7-8 / quick-quick-slow",
+    "steps": [
+     {
+      "t": "05:30",
+      "name": "Charleston basic",
+      "counts": "1-2 / 1-2",
+      "feet": "Step forward on one foot, then step back on the other, lifting the free foot slightly between steps",
+      "body": "The dancers face each other and move in a jogging motion"
+     },
+     {
+      "t": "08:54",
+      "name": "Slow-slow-quick-quick",
+      "counts": "slow-slow-quick-quick",
+      "feet": "Step forward on one foot, then back on the other, then two quick steps",
+      "body": "The dancers maintain a forward and backward motion"
+     },
+     {
+      "t": "10:23",
+      "name": "Four slows and quick-quick",
+      "counts": "1-2-3-4-quick-quick",
+      "feet": "Step forward on one foot, then back on the other, repeating this four times, then two quick steps",
+      "body": "The dancers maintain a forward and backward motion"
+     }
+    ],
+    "pattern": "The basic pattern consists of alternating between slow steps and quick-quick steps, which can be repeated in different combinations.",
+    "cannot_tell": "The specific names of the steps are not provided, so they are described by their movement and the teacher's counts.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 0.67,
+  "agree": "same_moments"
+ }
 }

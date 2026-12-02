@@ -1,0 +1,159 @@
+{
+ "youtube_id": "BStsAenCbgE",
+ "slug": "qaytarma",
+ "dance": "Qaytarma",
+ "title": "Атеш Урок 2 (Хайтарма) Atesh Мидат Халилов",
+ "channel": "Атеш Мидат Халилов Atesh",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-02T04:47:51Z",
+ "url": "https://www.youtube.com/watch?v=BStsAenCbgE",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor patiently demonstrates core Crimean Tatar dance movements from multiple angles, combining verbal explanations with rhythmic counts. He progresses systematically from slow breakdowns to music-backed practice while addressing common technical mistakes.",
+  "language": "Russian",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Title and introduction sequence"
+   },
+   {
+    "t": "0:35",
+    "segment": "context",
+    "note": "Teacher introduces the second lesson of Crimean Tatar dance basics"
+   },
+   {
+    "t": "1:31",
+    "segment": "breakdown",
+    "note": "Slow breakdown of the 'batman c noska' step"
+   },
+   {
+    "t": "3:14",
+    "segment": "breakdown",
+    "note": "Breakdown of the combined batman step"
+   },
+   {
+    "t": "4:20",
+    "segment": "music_practice",
+    "note": "Practicing the step with music"
+   },
+   {
+    "t": "4:40",
+    "segment": "breakdown",
+    "note": "Breakdown of the 'motalka' / 'troyechka' step"
+   },
+   {
+    "t": "5:39",
+    "segment": "slow_practice",
+    "note": "Speeding up the motalka step practice"
+   },
+   {
+    "t": "6:07",
+    "segment": "music_practice",
+    "note": "Practicing motalka with music at increasing speeds"
+   },
+   {
+    "t": "6:57",
+    "segment": "mistakes",
+    "note": "Demonstrating common mistakes for batman and motalka"
+   }
+  ],
+  "counting_scheme": "1-2-i / 1-2-3-4",
+  "cues": [
+   "Внимание",
+   "Раз-два-три"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "slow",
+    "half",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Starting batman with the knee instead of the toe",
+   "Bending the supporting knee during batman",
+   "Bending knees or losing body alignment during motalka",
+   "Keeping the heel off the floor in motalka"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Батман с носка (Гасма)",
+    "counts": "1-2-i",
+    "description": "Lifting leg into the air with a pointed toe and knee, then bending and returning"
+   },
+   {
+    "name": "Моталка (Троечка)",
+    "counts": "1-2-3",
+    "description": "Alternating leg extensions to the air and heel placement on the floor"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear step-by-step breakdowns from different angles",
+    "Gradual tempo increase with music"
+   ],
+   "what_hinders": [
+    "None noted"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:27",
+    "text": "Ну что, готовы продолжать?"
+   },
+   {
+    "t": "1:03",
+    "text": "Хочу напомнить, что каждая школа преподает по-своему."
+   },
+   {
+    "t": "3:53",
+    "text": "Ну что ж, попробуем немножечко ускорить."
+   },
+   {
+    "t": "6:51",
+    "text": "А теперь разберем те ошибки, которые бывают при исполнении этих движений."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 139,
+    "end_s": 156,
+    "topic": "movement",
+    "observation": "Lower body close-up showing leg extension and retraction",
+    "viewpoint": "side, unknown mirror",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 319,
+    "end_s": 333,
+    "topic": "movement",
+    "observation": "Leg switch movement demonstrating alternating batman steps",
+    "viewpoint": "front, unknown mirror",
+    "cannot_infer": "upper body tension",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher systematically contrasts correct execution with specific named errors for each footwork combination."
+ },
+ "attempts": 1
+}

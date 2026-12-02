@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "batuque",
  "name": "Batuque",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CV"
@@ -401,20 +401,110 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "arms": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "Kn1-anzDK3Q",
+   "url": "https://www.youtube.com/watch?v=Kn1-anzDK3Q",
+   "title": "Passo a passo de como dançar o batuque (cutorno)🇨🇻",
+   "channel": "Nilde Varela",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "Portuguese",
+   "counting_scheme": "dois para lá, dois para cá / um para lá, um para cá",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the batuque dance tutorial."
+    },
+    {
+     "t": "0:28",
+     "seconds": 28,
+     "segment": "breakdown",
+     "note": "She explains breathing control and keeping the upper body relaxed."
+    },
+    {
+     "t": "2:51",
+     "seconds": 171,
+     "segment": "breakdown",
+     "note": "She demonstrates hip movement steps from the back view."
+    },
+    {
+     "t": "4:30",
+     "seconds": 270,
+     "segment": "follow_along",
+     "note": "She dances along with music playing from a phone."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Cutorno hip movement two sides",
+     "counts": "2 left, 2 right",
+     "description": "Oscillating hips alternating sides"
+    },
+    {
+     "name": "Cutorno hip movement single side",
+     "counts": "1 left, 1 right",
+     "description": "Alternating single hip beats"
+    }
+   ],
+   "cues": [
+    "controla respiração",
+    "solta o corpo",
+    "dois para lá, dois para cá"
+   ],
+   "common_mistakes": [
+    "tensing the upper body",
+    "holding breath and getting tired quickly"
+   ],
+   "safety": [
+    "control your breathing so you do not get tired"
+   ],
+   "teacher_style": "The teacher gives verbal instructions on breathing and body relaxation before demonstrating hip movements from the back. She speaks calmly and offers encouragement throughout the tutorial.",
+   "distinctive_method": "Explains internal physical control like breathing and posture before showing any steps.",
+   "what_works": [
+    "clear breakdown of upper body relaxation and breathing"
+   ],
+   "what_hinders": [
+    "audio quality of music during practice is low"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher speaking directly to camera explaining the lesson.",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 252,
+     "end_s": 270,
+     "topic": "movement",
+     "observation": "Teacher turns around to show hip movement with tied cloth.",
+     "viewpoint": "back, mirror",
+     "cannot_infer": "exact weight transfer details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "NblcFPVqzDY",
@@ -484,6 +574,6 @@
   "polished": false,
   "file": "episodes/batuque.json"
  },
- "fingerprint": "6c1db5a45956a21a",
- "updated": "2026-12-01"
+ "fingerprint": "b89060bc29c53991",
+ "updated": "2026-12-02"
 }

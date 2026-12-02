@@ -55,8 +55,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-22",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -77,8 +77,6 @@
     "description": "Dancers  from the Odisha contingent dancing to the Dhemsa dance form in the national tribal festival , 2022 ."
    }
   ],
-  "needs_eyes_on": true,
-  "sacred_note": "not described in sources",
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
@@ -281,32 +279,73 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "rm2uw5nGG0M",
+   "url": "https://www.youtube.com/watch?v=rm2uw5nGG0M",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "nighttime street gathering outside residential buildings with stage lighting and spectators",
+    "dancers": "large mixed group of men, women, teenagers, and children",
+    "formation_and_space": "crowded group and line formations, linking shoulders and waists while moving along the street",
+    "posture": "upright torso with knees bending into lower squats during energetic moments",
+    "footwork": "pacing and stepping to the beat, with intermittent squatting down and rising up",
+    "arms_and_hands": "arms linked around neighbours' shoulders and waists or raised in the air",
+    "hips_and_torso": "bouncing and bending the torso forward and downward",
+    "partnering": "group interlocked hold by shoulders and waists",
+    "levels_jumps_turns": "deep knee bends and squats close to the ground, jumping and lifting dancers",
+    "costume_and_props": "casual clothing alongside traditional embroidered vests, red clown wigs, and saris",
+    "cannot_infer": "exact foot placement and individual weight shifts are obscured by darkness, camera movement, and dense crowds",
+    "music_heard": {
+     "instruments": [
+      "dhol",
+      "percussion",
+      "wind instrument"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 22,
+      "end_s": 25,
+      "what": "Dancers sink down into a deep squat while maintaining their interlocked formation."
+     },
+     {
+      "start_s": 35,
+      "end_s": 41,
+      "what": "Dancers sit down on the ground in a cluster while keeping hands raised."
+     },
+     {
+      "start_s": 229,
+      "end_s": 236,
+      "what": "Group dips and bobs low to the ground in synchronization with the drum beat."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -316,6 +355,6 @@
   "polished": false,
   "file": "episodes/dhemsa.json"
  },
- "fingerprint": "83bb6ac52c621c01",
- "updated": "2026-11-24"
+ "fingerprint": "9b253bdd3cbc0694",
+ "updated": "2026-12-02"
 }

@@ -1,8 +1,8 @@
 # Bacha Nagma — episode pack
 
-*Status: draft · built 2026-12-01 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-02 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; notable figures; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A local Kashmiri folk artist
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Boy Who Dances Like a Girl
 NARRATION: This is Bacha Nagma. 20th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (LV_7H0n0j1g)
 ON SCREEN: Title card: Bacha Nagma · India · 20th century
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ MUSIC: underscore
 NARRATION: The dance involves young boys dressed in female attire performing expressive movements.
 NARRATION: It features quick spinning movements similar to Kathak and requires the dancer to sing simultaneously.
 NARRATION: Watch for Quick spins.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (LV_7H0n0j1g)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Performed on a stage or open floor in a group
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -301,7 +301,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Dancers wear multi-colored, frock-like dresses, jewelry, and makeup to resemble women. It is performed at weddings, harvest festivals, and social gatherings.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'LV_7H0n0j1g', 'checked_by_vision_model': True, 'title': 'Kashmir at Night Like Never Before | Bacha Nagma Dance'}
 Images: 1 licensed — The Kashmiri Life / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Multi-colored dresses, Ghungroos, Rabab strings
@@ -311,9 +311,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 145 tutorial(s) of the folk-circle family studied · videos studied: 145
+Source: 161 tutorial(s) of the folk-circle family studied · videos studied: 161
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right
+Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; putar; atrs
 
 Sources (2): https://en.wikipedia.org/wiki/Bacha_Nagma; https://www.wikidata.org/wiki/Q85744741

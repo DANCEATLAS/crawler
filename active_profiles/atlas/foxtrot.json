@@ -1,13 +1,98 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex frame requirements",
+          "body contact mandates"
+        ],
+        "counts": "Simple 4-beat walking counts.",
+        "duration_minutes": "5",
+        "game_version": "A follow-the-leader gliding game across marked floor squares."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "heel turns",
+          "rapid pivots",
+          "unsupported balance shifts"
+        ],
+        "counts": "Simplified 4-count walking rhythm.",
+        "seated_version": "Seated rhythmic upper body swaying and arm framing following the 4/4 pulse.",
+        "standing_version": "Supported walking steps holding onto a stationary bar or partner, omitting deep knee flexions.",
+        "tempo_and_range": "Reduced tempo with shortened step lengths performed in place."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Firm ballroom frame with the leader's right hand on the follower's back and left hand holding the follower's right hand at eye level",
+      "difficulty": "advanced",
+      "footwork": "Heel leads on forward steps and toe-heel action on backward steps, closing or passing feet depending on style variant",
+      "formation_and_space": "Counter-clockwise progression around the perimeter of the dance floor",
+      "hips_and_torso": "Controlled torso alignment moving progressively across the floor without vertical bouncing",
+      "levels_and_jumps": "Low level floorcraft with no jumps or aerial movements permitted",
+      "partnering": "Closed or open partner connection led through frame or body contact",
+      "posture": "Upright, frame maintained through the arms with optional or continuous body contact depending on style",
+      "signature_moves": [
+        {
+          "description": "An international style footwork pattern creating a gentle curving movement.",
+          "name": "Feather Step"
+        },
+        {
+          "description": "Three consecutive progressive steps forward maintaining frame.",
+          "name": "Three Step"
+        }
+      ],
+      "tempo_feel": "Sustained, gliding progression across measures",
+      "what_to_avoid": "Up-and-down bouncing or hopping of the head and body, especially during side steps."
+    },
+    "music_profile": {
+      "instruments": [
+        "big band brass",
+        "woodwinds",
+        "rhythm section"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "smooth",
+        "elegant",
+        "sophisticated",
+        "swinging"
+      ],
+      "musical_form": "standard song form",
+      "reference_recordings": [
+        {
+          "artist": "James Reese Europe",
+          "title": "The Memphis Blues"
+        },
+        {
+          "artist": "Bill Haley and His Comets",
+          "title": "Rock Around the Clock"
+        }
+      ],
+      "rhythm_pattern": "slow (2 counts), slow (2 counts), quick (1 count), quick (1 count)",
+      "sound_description": "Steady, sweeping big band swing arrangements featuring soaring brass melodies and a rhythmic four-four pulse designed to sustain continuous forward travel.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "usually vocal or instrumental big band arrangement"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Forward step on the left foot (slow)",
+        "Forward step on the right foot (slow)",
+        "Side-close step to the left (quick, quick)"
+      ],
+      "formation": "Couples in closed or open ballroom frame progressing counter-clockwise",
+      "level_notes": "Divided into syllabus levels from Bronze (beginner social style) to Silver and Gold (continuity styles) up to open championship levels.",
+      "rhythm": "4/4 meter structured in six-count or eight-count figures using slow and quick values"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "f63ca43961201409ccbe4c17d43d10db2ee6e9a7a53534d959b399b1a6b71aed",
+  "fingerprint": "833e510160e791d1b9d97f57bad2ff5742b3550a7c2b9ccc27785429f3ce4d09",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +100,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific kinetic variations distinguished the earliest 1914 African American club versions from the subsequent Castle standardization? Evidence needed: Detailed oral histories or contemporary accounts from 1914 Harlem venues."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +117,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do contemporary international competitors execute heel turns without losing the visual impression of a gliding surface? Evidence needed: Biomechanic motion-capture analysis of ISTD syllabus demonstrators."
     ]
   },
   "id": "atlas:foxtrot",
@@ -45,8 +129,27 @@
   ],
   "music_options": [],
   "name": "Foxtrot",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "43f4fcaf5099a457",
+      "next_evidence": "Detailed oral histories or contemporary accounts from 1914 Harlem venues.",
+      "question": "What specific kinetic variations distinguished the earliest 1914 African American club versions from the subsequent Castle standardization?",
+      "source": "https://en.wikipedia.org/wiki/Foxtrot",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure accurate historical representation of source movements before formal ballroom codification."
+    },
+    {
+      "domain": "video",
+      "id": "6c2617cfb3372d95",
+      "next_evidence": "Biomechanic motion-capture analysis of ISTD syllabus demonstrators.",
+      "question": "How do contemporary international competitors execute heel turns without losing the visual impression of a gliding surface?",
+      "source": "https://fr.wikipedia.org/wiki/Slow_fox",
+      "status": "candidate_unreviewed",
+      "why_needed": "To program accurate digital skeletal tracking for high-level International Style instruction."
+    }
+  ],
+  "research_file": "research_results/foxtrot.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +161,12 @@
   "slug": "foxtrot",
   "sources": [
     "https://en.wikipedia.org/wiki/Foxtrot",
-    "Source: Foxtrot on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Foxtrot"
+    "https://www.wikidata.org/wiki/Q245418",
+    "https://es.wikipedia.org/wiki/Foxtrot_(baile)",
+    "https://fr.wikipedia.org/wiki/Slow_fox",
+    "https://pt.wikipedia.org/wiki/Foxtrote",
+    "https://de.wikipedia.org/wiki/Foxtrott",
+    "https://archive.org/details/ERIC_ED146720"
   ],
   "state": "researching",
   "video_evidence": []

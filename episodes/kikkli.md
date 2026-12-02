@@ -1,6 +1,6 @@
 # Kikkli — episode pack
 
-*Status: draft · built 2026-12-01 · judge 9.65 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-02 · judge 9.65 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
 
@@ -118,7 +118,7 @@ NARRATION: Step 1: Stand face-to-face close to a partner.
 NARRATION: Step 2: Cross arms and interlock hands firmly with the partner.
 NARRATION: Footwork from the sources: Wheeling rapidly and continuously in small circular paths while maintaining counter-balanced weight.
 NARRATION: Drill: Practice crossing arms and locking hands with a partner.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -187,7 +187,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stand face-to-face close to a partner.
 NARRATION: Step 2: Cross arms and interlock hands firmly with the partner.
 NARRATION: Drill: Take slow continuous steps in a small circle while leaning back.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -257,7 +257,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Incline body backward until arms are stretched to maximum length.
 NARRATION: Step 2: Wheel round continuously in rapid circular motions while maintaining balance.
 NARRATION: Drill: Accelerate circular twirling to match fast hand-clapping tempos.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -321,9 +321,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 145 tutorial(s) of the folk-circle family studied · videos studied: 145
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right
+Demonstration: views used by most teachers: front
+Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (3): https://en.wikipedia.org/wiki/Kikkli; https://www.wikidata.org/wiki/Q6406312; https://fr.wikipedia.org/wiki/Kikkli

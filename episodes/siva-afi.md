@@ -1,6 +1,6 @@
 # Siva Afi — episode pack
 
-*Status: draft · built 2026-12-01 · judge 8.5 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-02 · judge 8.5 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the music & instruments section; two or more connections
 
@@ -129,6 +129,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Sharpened blades are dangerous; commercial performers often use dulled or non-bladed implements.
+NARRATION: Teachers of this dance warn against: catching with blade facing down instead of up
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -195,6 +196,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Sharpened blades are dangerous; commercial performers often use dulled or non-bladed implements.
+NARRATION: Teachers of this dance warn against: catching with blade facing down instead of up
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -260,6 +262,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Sharpened blades are dangerous; commercial performers often use dulled or non-bladed implements.
+NARRATION: Teachers of this dance warn against: catching with blade facing down instead of up
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -301,9 +304,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 5
-Cues: bend your knee; left and right; keep practice; hold your knife out; every time the blade faces down; two thumbs are facing up
+Cues: hold your hands out; hit the bottom and pop it up; keep your nice stance; bend your knee; left and right; keep practice; hold your knife out; every time the blade faces down; two thumbs are facing up
+Common mistakes the studied teachers name: catching with blade facing down instead of up
 
 Sources (2): https://en.wikipedia.org/wiki/Fire_knife; https://www.wikidata.org/wiki/Q5451612

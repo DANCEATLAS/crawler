@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "nutbush",
  "name": "Nutbush",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AU"
@@ -74,6 +74,19 @@
     "type": "Album",
     "source": "https://en.wikipedia.org/wiki/Nutbush_(dance)",
     "verified": true
+   }
+  ],
+  "images": [
+   {
+    "url": "https://live.staticflickr.com/2052/2913788417_498c60e9a7_b.jpg",
+    "thumb": "https://live.staticflickr.com/2052/2913788417_498c60e9a7_b.jpg",
+    "width": 1024,
+    "height": 768,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "attribution": "\"The Nutbush\" by goosmurf is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/19349404@N00/2913788417",
+    "source_page": "https://www.flickr.com/photos/19349404@N00/2913788417",
+    "description": ""
    }
   ],
   "movie_ready": true,
@@ -156,6 +169,23 @@
     "type": "Album",
     "source": "https://en.wikipedia.org/wiki/Nutbush_(dance)",
     "verified": true
+   }
+  ],
+  "images": [
+   {
+    "title": "The Nutbush",
+    "url": "https://live.staticflickr.com/2052/2913788417_498c60e9a7_b.jpg",
+    "thumb": "https://live.staticflickr.com/2052/2913788417_498c60e9a7_b.jpg",
+    "width": 1024,
+    "height": 768,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "artist": "goosmurf",
+    "description": "",
+    "source_page": "https://www.flickr.com/photos/19349404@N00/2913788417",
+    "attribution": "\"The Nutbush\" by goosmurf is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/19349404@N00/2913788417",
+    "found_in": "a search of Openverse for its name",
+    "looked_at": "people in formal wear dancing in a line at a wedding"
    }
   ],
   "confidence": 0.95,
@@ -287,20 +317,124 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "-ZE59UXHeTU",
+   "url": "https://www.youtube.com/watch?v=-ZE59UXHeTU",
+   "title": "THE NUTBUSH TUTORIAL",
+   "channel": "Cherylyn Barnes",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "bop-bop / 1-2",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction and channel banner"
+    },
+    {
+     "t": "2:21",
+     "seconds": 141,
+     "segment": "breakdown",
+     "note": "Step-by-step verbal breakdown of side taps, back taps, knee raises, and kicks"
+    },
+    {
+     "t": "3:51",
+     "seconds": 231,
+     "segment": "music_practice",
+     "note": "Full dance performance to the Nutbush song with multi-angle cuts"
+    }
+   ],
+   "steps": [
+    {
+     "name": "side touches",
+     "counts": "1-2-3-4",
+     "description": "Two side touches with the right foot, two side touches with the left foot"
+    },
+    {
+     "name": "back touches",
+     "counts": "1-2-3-4",
+     "description": "Two back touches with the right foot, two back touches with the left foot"
+    },
+    {
+     "name": "knee raises",
+     "counts": "1-2-3-4",
+     "description": "Two right knee raises across to the left hip, two left knee raises across to the right hip"
+    },
+    {
+     "name": "leg kicks",
+     "counts": "1-2",
+     "description": "One right leg kick across, one left leg kick across, then jump and quarter-turn clap"
+    }
+   ],
+   "cues": [
+    "bop bop",
+    "jump criss cross your legs"
+   ],
+   "images": [
+    "like you're kicking a soccer ball"
+   ],
+   "common_mistakes": [
+    "start fights"
+   ],
+   "safety": [
+    "don't start fights"
+   ],
+   "teacher_style": "The teacher delivers a humorous talking-head tutorial interspersed with animated diagrams and a music video performance. She explains the steps verbally with a seated, upper-body demonstration before showing the full dance routine.",
+   "distinctive_method": "Combining a humorous satirical persona with animated instructional graphic overlays to explain traditional schoolyard line dance steps.",
+   "what_works": [
+    "Clear visual animations accompanying the verbal explanation",
+    "Detailed step-by-step breakdown before the music video"
+   ],
+   "what_hinders": [
+    "Seated explanation means lower body movement is only shown via small animated graphics"
+   ],
+   "evidence": [
+    {
+     "start_s": 4,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher speaks to the camera in a seated position explaining the tutorial.",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "full body stance",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 221,
+     "end_s": 242,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates foot tap rhythm verbally while pointing down towards feet.",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "exact foot placement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 352,
+     "end_s": 380,
+     "topic": "movement",
+     "observation": "Dance performance showing line dance steps with upper body and arm movements.",
+     "viewpoint": "front",
+     "cannot_infer": "occluded footwork",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -310,6 +444,6 @@
   "polished": false,
   "file": "episodes/nutbush.json"
  },
- "fingerprint": "736657a863dd6816",
- "updated": "2026-12-01"
+ "fingerprint": "70e805a3ec61c402",
+ "updated": "2026-12-02"
 }

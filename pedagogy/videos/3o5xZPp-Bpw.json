@@ -1,0 +1,105 @@
+{
+ "youtube_id": "3o5xZPp-Bpw",
+ "slug": "panyembrama",
+ "dance": "Panyembrama",
+ "title": "Tari Panyembrama - belajar tari(solo)",
+ "channel": "Hana Syankhara",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-02T04:45:50Z",
+ "url": "https://www.youtube.com/watch?v=3o5xZPp-Bpw",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "",
+  "language": "",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "full_demo",
+    "note": "A dancer demonstrates the Tari Panyembrama solo performance outdoors on grass."
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side"
+   ],
+   "tempo_progression": [],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [],
+   "what_hinders": []
+  },
+  "quotes": [],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 7,
+    "topic": "teaching",
+    "observation": "Title card displaying Tari Panyembrama information.",
+    "viewpoint": "front",
+    "cannot_infer": "No movement shown",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 12,
+    "end_s": 25,
+    "topic": "movement",
+    "observation": "Dancer performs traditional Balinese welcoming dance poses with low stance and hand gestures holding a plate.",
+    "viewpoint": "front",
+    "cannot_infer": "Weight transfer details obscured by traditional skirt",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": ""
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-02T04:53:19Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a full dance performance without any step breakdown or instruction.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video is a performance of the Panyembrama dance, not a tutorial. The dancer performs the entire dance from start to finish without any breakdown of steps or verbal instruction.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

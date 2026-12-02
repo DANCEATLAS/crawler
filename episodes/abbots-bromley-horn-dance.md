@@ -1,6 +1,6 @@
 # Abbots Bromley Horn Dance — episode pack
 
-*Status: draft · built 2026-12-01 · judge 9.85 · 8/8 claims verified · narration polished by the model and verified*
+*Status: draft · built 2026-12-02 · judge 9.85 · 8/8 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; two or more connections
 
@@ -11,44 +11,44 @@
 ## Episode 1 · Meet Abbots Bromley Horn Dance · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: These are the eleventh-century antlers of Abbots Bromley.
-NARRATION: This is the Abbots Bromley Horn Dance, a tradition dating from the medieval period and the 17th century.
+NARRATION: The eleventh-century antlers of Abbots Bromley.
+NARRATION: This is the Abbots Bromley Horn Dance, dating from medieval and seventeenth-century traditions.
 ON SCREEN: Hero video, first 10 seconds (q5qCfQlipqE)
 ON SCREEN: Title card: Abbots Bromley Horn Dance · United Kingdom · Medieval / 17th century
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: Robert Plot's 1686 Natural History of Staffordshire contains the earliest written mention of the dance, though a 1532 record notes a hobby-horse performance at Abbots Bromley as an ancient custom.
+NARRATION: The earliest written mention of the Abbots Bromley Horn Dance appears in Robert Plot's 1686 Natural History of Staffordshire, though a 1532 record notes a hobby-horse performance at Abbots Bromley as an ancient custom.
 NARRATION: In 1976, radiocarbon dating of one of the reindeer horns revealed a date of 1065.
-NARRATION: Explanations for the dance's origin include pagan rituals, winter solstice fertility rites, and hunting customs, but concrete evidence is lacking.
+NARRATION: Various explanations for the dance's origin have been proposed—including pagan rituals, winter solstice fertility rites, and hunting customs—but concrete evidence is lacking.
 ON SCREEN: Map: United Kingdom · Europe
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
 NARRATION: The dance takes place annually on Wakes Monday, the day following the first Sunday after September 4.
-NARRATION: Historically, it occurred during the Christmas and New Year period to raise money for church repairs and the parish poor.
-NARRATION: It is often associated with folk interpretations of fertility and hunting rights, though historians note a lack of direct documentary evidence for these meanings.
-NARRATION: Today, it is a living tradition.
+NARRATION: Historically, it occurred during the Christmas and New Year period and served to raise money for church repairs and the parish poor.
+NARRATION: It is frequently associated with folk interpretations of fertility and hunting rights, though historians note a lack of direct documentary evidence for these meanings.
+NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: The dance consists of two main figures.
-NARRATION: In the first figure, the dancers process in a circle before turning and circling back.
-NARRATION: In the second figure, the dancers face off in two rows, dancing together and apart before crossing over, turning, and returning to their original places.
-NARRATION: Watch for the Horn Circle and the Row Cross-Over.
+NARRATION: The dance is composed of two main figures.
+NARRATION: In the first figure, the dancers process around in a circle before turning and circling back.
+NARRATION: In the second figure, the dancers face off in two rows, dancing together and apart before crossing over, turning around, and returning to their original places.
+NARRATION: Watch for the horn circle and the row cross-over.
 ON SCREEN: Hero video full screen, 30–45 s (q5qCfQlipqE)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circular procession followed by two opposing rows that face off, dance together, and cross over
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: A musician plays an accordion, historically a violin, accompanied by a youth with a triangle.
-NARRATION: Dancers holding the hobby horse's jaw and the bow and arrow use them as percussion instruments to keep time.
-NARRATION: Listen for the accordion, triangle, the jaw of the hobby horse, and the bow and arrow percussion.
-NARRATION: The pulse is 4/4.
-NARRATION: A steady country-dance air plays on the accordion, accompanied by the sharp strike of a triangle and percussion from the hobby horse's jaw, maintaining a measured, plodding pulse.
+NARRATION: The dance is accompanied by a musician playing an accordion, historically a violin, and a youth with a triangle.
+NARRATION: Dancers holding the hobby horse's jaw and the bow and arrow also use them as percussion instruments to keep time.
+NARRATION: Listen for the accordion, triangle, jaw of the hobby horse, and bow and arrow percussion.
+NARRATION: The pulse is four-four.
+NARRATION: A steady country-dance air plays on an accordion, accompanied by the sharp strike of a triangle and percussion from the hobby horse's jaw, maintaining a measured, plodding pulse.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 
@@ -64,24 +64,23 @@ ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 
 MUSIC: underscore
 
 ### 7. The people (60 s) · `people`
-NARRATION: Key figures include Robert Plot, who provided the first detailed description in 1686; Cecil Sharp, who recorded the dance figures and music in 1911; and local families such as the Bentleys and Fowells, who have historically led the tradition.
-NARRATION: While tradition dictates the authentic horn dance must remain within the parish of Abbots Bromley, adapted versions have been performed outside the village by the English Folk Dance and Song Society, the Thaxted Morris Men, and international groups in America using separate replica horns.
-NARRATION: The dance connects to broader English morris and ritual animal disguise traditions, sharing historical performance contexts with winter guising customs across the Midlands.
+NARRATION: Key figures documented in the history of the dance include Robert Plot, who provided the first detailed description in 1686; Cecil Sharp, who recorded the dance figures and music in 1911; and local families such as the Bentleys and Fowells, who have historically led the tradition.
+NARRATION: While the authentic horn dance must remain within the parish of Abbots Bromley according to tradition, adapted versions have been performed outside the village by the English Folk Dance and Song Society, the Thaxted Morris Men, and international groups in America using separate replica horns.
+NARRATION: The dance is connected to broader English morris and ritual animal disguise traditions, sharing historical performance contexts with winter guising customs across the Midlands.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: The Abbots Bromley Horn Dance is an influence of Morris Dance, sharing festival contexts, historical linkages, and performance traditions in England.
+NARRATION: The Abbots Bromley Horn Dance is influenced by morris dance through shared festival contexts, historical linkages, and performance traditions in England.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Before we go, try one step.
-NARRATION: Perform a steady circular procession walk.
-NARRATION: Follow with a two-row face-off approach and retreat.
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8, covering eight counts over two bars.
+NARRATION: Before we go, try one step: a steady circular procession walk.
+NARRATION: Next, a two-row face-off approach and retreat.
+NARRATION: Count it: one-two-three-four, then five-six-seven-eight, covering eight counts and two bars.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -97,7 +96,7 @@ MUSIC: theme (20 s)
 
 ### 1. Welcome (45 s) · `welcome`
 NARRATION: Chapter 1 covers first steps. Today, master the basic circular procession and row crossing figures.
-NARRATION: The level is beginner, and the difficulty of the dance overall is beginner.
+NARRATION: Level: beginner. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor is a traditional side leader grounded in community custom.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -117,26 +116,26 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1 is a steady circular procession walk.
-NARRATION: Step 2 is a two-row face-off approach and retreat.
-NARRATION: The drill is a steady walking drill maintaining 4/4 time with an accordion.
+NARRATION: Step 1: Steady circular procession walk
+NARRATION: Step 2: Two-row face-off approach and retreat
+NARRATION: Drill: Steady walking drill maintaining 4/4 time with an accordion
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3 is a cross-over and turn sequence.
-NARRATION: The drill is a circular group procession formation.
+NARRATION: Step 3 is the cross-over and turn sequence.
+NARRATION: Drill the circular group procession formation.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Perform Step A, then Step B, without stopping. Start slow.
+NARRATION: Put Step A and Step B together without stopping, starting slowly.
 NARRATION: Now move to half tempo, then full tempo.
-NARRATION: The instructor faces you and mirrors the movements, so your right is your right.
-NARRATION: The drill is a two-row approach, retreat, and cross-over.
+NARRATION: The instructor faces you and mirrors your movements, so your right is your right.
+NARRATION: Drill the two-row approach, retreat, and cross-over sequence.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -149,8 +148,8 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the upper body turns, arm lifts, and rhythmic steps while seated, using lightweight replica poles. · For children: A shorter circular procession game using lightweight cardboard antlers or props. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
-NARRATION: Full tempo, the whole sequence, twice.
+NARRATION: Count in with one-two-three-four, then five-six-seven-eight across eight counts and two bars.
+NARRATION: Dance the full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
@@ -166,8 +165,8 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — the building the dance of Abbots Bromley Horn Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 focuses on building the dance of the Abbots Bromley Horn Dance.
-NARRATION: The level is intermediate, and the difficulty of the dance overall is beginner.
+NARRATION: Chapter 2 focuses on building the dance. Today, build the dance of the Abbots Bromley Horn Dance.
+NARRATION: Level: intermediate. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor is a traditional side leader grounded in community custom.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -195,18 +194,18 @@ MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Step 3 is a cross-over and turn sequence.
-NARRATION: In the Horn Circle, dancers process around in a circle before turning and circling back.
-NARRATION: In the Row Cross-Over, dancers face off in two rows, dancing together and apart before crossing over and turning around.
+NARRATION: Step 3 is the cross-over and turn sequence.
+NARRATION: In the horn circle, dancers process around in a circle before turning and circling back.
+NARRATION: In the row cross-over, dancers face off in two rows, dancing together and apart before crossing over and turning around.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Perform Step A, then Step B, without stopping. Start slow.
+NARRATION: Put Step A and Step B together without stopping, starting slowly.
 NARRATION: Now move to half tempo, then full tempo.
-NARRATION: The instructor faces you and mirrors the movements, so your right is your right.
+NARRATION: The instructor faces you and mirrors your movements, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -219,15 +218,15 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the upper body turns, arm lifts, and rhythmic steps while seated, using lightweight replica poles. · For children: A shorter circular procession game using lightweight cardboard antlers or props. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
-NARRATION: Full tempo, the whole sequence, twice. Formation: Circular procession followed by two opposing rows that face off, dance together, and cross over
+NARRATION: Count in with one-two-three-four, then five-six-seven-eight across eight counts and two bars.
+NARRATION: Dance at full tempo through the whole sequence twice in a formation of a circular procession followed by two opposing rows that face off, dance together, and cross over.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now build the dance of the Abbots Bromley Horn Dance.
-NARRATION: Key figures include Robert Plot, who provided the first detailed description in 1686; Cecil Sharp, who recorded the dance figures and music in 1911; and local families such as the Bentleys and Fowells, who have historically led the tradition.
+NARRATION: Key figures documented in the history of the dance include Robert Plot, who provided the first detailed description in 1686; Cecil Sharp, who recorded the dance figures and music in 1911; and local families such as the Bentleys and Fowells, who have historically led the tradition.
 NARRATION: Next is Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
@@ -236,8 +235,8 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — the dancing it fully of Abbots Bromley Horn Dance · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 is about dancing it fully. Today, perform the Abbots Bromley Horn Dance.
-NARRATION: The level is advanced, and the difficulty of the dance overall is beginner.
+NARRATION: Chapter 3 covers dancing it fully. Today, dance the Abbots Bromley Horn Dance in its entirety.
+NARRATION: Level: advanced. Difficulty of the dance overall: beginner.
 NARRATION: Your instructor is a traditional side leader grounded in community custom.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
@@ -265,17 +264,17 @@ MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: In the Horn Circle, dancers process around in a circle before turning and circling back.
-NARRATION: In the Row Cross-Over, dancers face off in two rows, dancing together and apart before crossing over and turning around.
+NARRATION: In the horn circle, dancers process around in a circle before turning and circling back.
+NARRATION: In the row cross-over, dancers face off in two rows, dancing together and apart before crossing over and turning around.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Perform Step A, then Step B, without stopping. Start slow.
+NARRATION: Put Step A and Step B together without stopping, starting slowly.
 NARRATION: Now move to half tempo, then full tempo.
-NARRATION: The instructor faces you and mirrors the movements, so your right is your right.
+NARRATION: The instructor faces you and mirrors your movements, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -288,14 +287,14 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the upper body turns, arm lifts, and rhythmic steps while seated, using lightweight replica poles. · For children: A shorter circular procession game using lightweight cardboard antlers or props. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
-NARRATION: Full tempo, the whole sequence, twice. Formation: Circular procession followed by two opposing rows that face off, dance together, and cross over
+NARRATION: Count in with one-two-three-four, then five-six-seven-eight across eight counts and two bars.
+NARRATION: Dance at full tempo through the whole sequence twice in a formation of a circular procession followed by two opposing rows that face off, dance together, and cross over.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now dance the Abbots Bromley Horn Dance fully.
+NARRATION: You can now perform the Abbots Bromley Horn Dance fully.
 NARRATION: The dance is connected to broader English morris and ritual animal disguise traditions, sharing historical performance contexts with winter guising customs across the Midlands.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -325,9 +324,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 145 tutorial(s) of the folk-circle family studied · videos studied: 145
+Source: 161 tutorial(s) of the folk-circle family studied · videos studied: 161
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right
+Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; putar; atrs
 
 Sources (3): https://en.wikipedia.org/wiki/Abbots_Bromley_Horn_Dance; https://www.wikidata.org/wiki/Q4664265; https://fr.wikipedia.org/wiki/Abbots_Bromley_Horn_Dance

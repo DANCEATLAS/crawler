@@ -1,6 +1,6 @@
 {
  "slug": "walkaround",
- "qc_at": "2026-11-24T01:41:40Z",
+ "qc_at": "2026-12-02T04:18:36Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": false,
-   "detail": "sacred=True cues=['sacred', 'religious']"
+   "detail": "sacred=True cues=['sacred', 'religious'] read=None"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "publish",
   "notes": "The profile is historically rigorous and well-sourced. It handles the sensitive context of blackface minstrelsy with appropriate academic distance and clarity. The teaching section is functional for historical recreation, though it correctly notes the lack of specific technical documentation for certain movement aspects."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": true,
+ "restriction": null,
  "reasons": [
   "sacred_handled",
   "judge_score=9.45",

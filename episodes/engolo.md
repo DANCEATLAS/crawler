@@ -1,6 +1,6 @@
 # Engolo — episode pack
 
-*Status: withheld-chapters · built 2026-12-01 · judge 9.7 · 5/5 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-02 · judge 9.7 · 5/5 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; signature moves; two or more connections
 
@@ -25,6 +25,7 @@ MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
 NARRATION: Practiced during community gatherings and the Efundala puberty festival, embodying ancestral strength, tactical agility, and peaceful conflict resolution.
+NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
@@ -97,9 +98,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 25 tutorial(s) of the african-diaspora family studied · videos studied: 25
+Source: 27 tutorial(s) of the african-diaspora family studied · videos studied: 27
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: bend your knees; short verbal cue the teacher repeats  8 words; 5-6-7-8-hold; lets build it up; now put them together; bend the knees; change the weight; turn on the heels; keep it small; 1-2-1-2; side to side; forward and backward
+Cues: short verbal cue the teacher repeats  8 words; 5-6-7-8-hold; lets build it up; now put them together; bend the knees; change the weight; turn on the heels; keep it small; 1-2-1-2; side to side; forward and backward; bend your knees
 
 Sources (4): https://en.wikipedia.org/wiki/Engolo; https://www.wikidata.org/wiki/Q746429; https://fr.wikipedia.org/wiki/N'golo; https://pt.wikipedia.org/wiki/Engolo

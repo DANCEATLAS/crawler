@@ -1,13 +1,76 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "group dances",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "joyful",
+        "energetic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "not described in sources",
+          "title": "Jai Ho"
+        },
+        {
+          "artist": "not described in sources",
+          "title": "Mundian To Bach Ke"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "0",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "group dances",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "2678bad4bacd1a94bb1c1ed8b94c0e757e1f873841e236a3107f17a2ceaeca77",
+  "fingerprint": "f729596da0a4354f8691f9d78bc9c101547e72d37991493f379e50baaf4c64fe",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,8 +78,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "movement: footwork, posture, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
@@ -33,7 +95,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How are specific footwork patterns and upper body postures executed in modern Bollywood choreography given the lack of granular technical descriptions in current texts? Evidence needed: Video analysis of professional choreographers such as Shiamak Davar and Saroj Khan."
     ]
   },
   "id": "atlas:bollywood",
@@ -44,8 +107,18 @@
   ],
   "music_options": [],
   "name": "Bollywood",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "6fea0308b37818d4",
+      "next_evidence": "Video analysis of professional choreographers such as Shiamak Davar and Saroj Khan.",
+      "question": "How are specific footwork patterns and upper body postures executed in modern Bollywood choreography given the lack of granular technical descriptions in current texts?",
+      "source": "https://en.wikipedia.org/wiki/Hindi_dance_music",
+      "status": "candidate_unreviewed",
+      "why_needed": "Needed for interactive movement instruction and pose tracking."
+    }
+  ],
+  "research_file": "research_results/bollywood.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +130,7 @@
   "slug": "bollywood",
   "sources": [
     "https://en.wikipedia.org/wiki/Hindi_dance_music",
-    "https://www.ipassio.com/wiki/dance/bollywood-dance"
+    "https://www.wikidata.org/wiki/Q5766029"
   ],
   "state": "researching",
   "video_evidence": [

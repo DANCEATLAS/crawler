@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "argentine-tango",
  "name": "Argentine Tango",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AR"
@@ -12,11 +12,13 @@
   "name": "Argentine Tango",
   "country": "Argentina",
   "country_code": "AR",
+  "flag_emoji": "🇦🇷",
   "region": "South America",
+  "family": "street-urban",
   "era": "Late 19th century (1880s), Buenos Aires/Montevideo",
   "tagline": "Close-embrace improvised partner dance of Río de la Plata passion.",
-  "profile": "Argentine tango is a partner dance and musical genre that developed in the working-class immigrant neighborhoods (arrabales) and academias of Buenos Aires and Montevideo in the late 19th century, evolving from milonga, candombe, and habanera. It is danced in a close or open embrace built on improvised walking, with the bandoneón giving the orquesta típica its distinctive voice (English Wikipedia). Lyrics are marked by nostalgia and lost love; leading figures include Carlos Gardel and Ástor Piazzolla.",
-  "insight": "Tango was recognized by Argentina's Ley 24.684 (1996) as integral to the nation's cultural patrimony, covering its music, lyrics, and dance; it embodies and encourages cultural dialogue across the Río de la Plata (Argentina InfoLeg; UNESCO).",
+  "profile": "Argentine tango is a partner dance and musical genre that developed in the working-class neighborhoods and academias of Buenos Aires and Montevideo in the late 19th century, evolving from milonga, candombe, and habanera. Danced in a close or open embrace with the bandoneón giving the orquesta típica its distinctive voice, it reflects nostalgia and lost love. Recognized by UNESCO in 2009, it has spread internationally while maintaining its improvisational roots.",
+  "insight": "In 1996, Argentina passed Ley 24.684, establishing a national academy to preserve tango as an essential pillar of the nation's cultural patrimony.",
   "aliases": [
    "Tango argentino",
    "Tango de salón",
@@ -30,7 +32,9 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Argentine_tango",
-   "https://ich.unesco.org/en/RL/tango-00258"
+   "https://ich.unesco.org/en/RL/tango-00258",
+   "https://www.wikidata.org/wiki/Q25116",
+   "https://de.wikipedia.org/wiki/Tango_Argentino"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Argentine_tango",
   "wikidata_qid": "Q25116",
@@ -38,7 +42,7 @@
   "hero_video_youtube_id": "p_BiS4xKq3Q",
   "lat": -34.61,
   "lng": -58.38,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_albums": [
    {
@@ -56,6 +60,45 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.55,
+  "last_researched_at": "2026-12-02T04:00:38Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Argentine tango is a vibrant partner dance and musical genre that emerged at the end of the nineteenth century in the working-class suburbs and port neighborhoods of Buenos Aires and Montevideo. Driven by a massive influx of European immigrants, rural gauchos, and Afro-Argentine communities, the Río de la Plata region became a crucible for a new urban expression. The origins of tango are deeply intertwined with the cultural synthesis of these marginalized populations. Afro-Argentine candombe provided foundational rhythms and choreographic influences, while the Cuban habanera, European polka, mazurka, and waltz added melodic and structural elements. In the dim street corners, patios, and early dance halls, locals blended these traditions into a distinct social dance characterized by expressive pauses and improvised walking. Musically, Argentine tango is anchored by a 2/4 or 4/4 rhythmic time signature, featuring a strong, repetitive pulse known as the dos por cuatro. The quintessential sound of the orquesta típica is defined by the bandoneón, a German-invented instrument that gives the music its melancholic and piercing voice, accompanied by violins, pianos, and double basses. Early pioneers of mobility and composition during the Guardia Vieja epoch, such as Ángel Villoldo and Rosendo Mendizábal—whose 1897 piece 'El Entreriano' was among the first published tango scores—paved the way for legendary bandleaders and singers. Figures like Carlos Gardel popularized tango vocals worldwide, while Golden Age masters such as Francisco Canaro, Juan D'Arienzo, Carlos Di Sarli, and Osvaldo Pugliese shaped the dance orchestras that filled bustling ballrooms. Later, Ástor Piazzolla stretched classical harmony and counterpoint, moving tango from the dance floor to the concert stage with his innovative nuevo tango compositions. The dance itself is built upon an intimate, improvised embrace, whether close or open, where partners communicate subtle shifts in weight and direction. Unlike rigid ballroom variants, Argentine tango relies heavily on connection and improvisation, incorporating traditional elements like cortes y quebradas—cuts and breaks that introduce pauses and dramatic poses into the continuous flow of movement. While initial elites in Argentina rejected tango due to its association with lower-class neighborhoods, the dance gained immense popularity in European capitals like Paris, Berlin, Rome, and Vienna between 1910 and 1920. Despite initial bans by monarchs and conservative leaders, tango cemented its place in international society. Occasions for dancing traditionally centered around the milonga—both the musical precursor and the social dance event itself. Lyrics of tango songs famously explore themes of nostalgia, sadness, and lost love, capturing the existential struggles of the porteño. In recognition of its profound cultural impact, the Argentine government passed the Ley Nacional del Tango in 1996, establishing a national academy, and in September 2009, tango was officially inscribed as an Intangible Cultural Heritage of Humanity by UNESCO. Throughout the late 20th century, touring stage shows like Tango Argentino and Forever Tango propelled a massive resurgence across the United States and Europe, supported by dedicated festivals and workshops from San Francisco to Paris. Today, Argentine tango continues to thrive globally, sustained by international festivals, dedicated milongueros, and a living community that bridges its rich historical roots with contemporary creative expression.",
+  "album_candidates": [
+   {
+    "title": "El Entreriano",
+    "artist": "Rosendo Mendizábal",
+    "source": "https://de.wikipedia.org/wiki/Tango_Argentino",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/San_Telmo_Plaza_Dorrego.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/San_Telmo_Plaza_Dorrego.JPG/1280px-San_Telmo_Plaza_Dorrego.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3648,
+    "height": 2736,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Helge Høifødt / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASan_Telmo_Plaza_Dorrego.JPG",
+    "description": "Sunday afternoon tango at Plaza Dorrego in neighborhood San Telmo, Buenos Aires"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Tango_Porte%C3%B1o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Tango_Porte%C3%B1o.jpg/1280px-Tango_Porte%C3%B1o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4559,
+    "height": 3024,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Manticora87 / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATango_Porte%C3%B1o.jpg",
+    "description": "The grace and strength of tango, in the mythical Corrientes street of Buenos Aires. The dancers are Sabrina Ramos Carrasco (left) and Horacio Herrera (right), who can be contacted on their Facebook, Instagram and Youtube."
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -97,6 +140,224 @@
   "related_slugs": [
    "milonga"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Developed in the late 19th century in working-class neighborhoods of Buenos Aires and Montevideo, drawing on Afro-Argentine candombe, Cuban habanera, and European immigrant influences.",
+   "how_it_is_danced": "Improvised walking in a close or open embrace, featuring steps originating from milonga and structured around the 2x4 rhythm with traditional cuts and breaks.",
+   "music_and_instruments": "Driven by the orquesta típica, featuring the bandoneón, violin, piano, and double bass, with a 2/4 or 4/4 time signature and a repetitive dos por cuatro pulse.",
+   "costume_and_setting": "Danced in milongas, dance halls, streets, and patios, originally in working-class shantytowns and later in international ballrooms and theatrical stage shows.",
+   "occasions_and_meaning": "Expresses nostalgia, sadness, and the socio-economic realities of immigrants and the working class in the Río de la Plata region, celebrated as cultural heritage.",
+   "notable_figures": "Carlos Gardel, Ástor Piazzolla, Francisco Canaro, Juan D'Arienzo, Carlos Di Sarli, Osvaldo Pugliese, Ángel Villoldo, Rosendo Mendizábal.",
+   "regional_variants": "Includes traditional salon tango, tango nuevo with alternative music, international ballroom tango, and Uruguayan tango.",
+   "lineage": "Rooted in candombe, habanera, and milonga, influencing modern alternative tango, electronic tango, and global stage productions."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Improvised walking step in embrace",
+    "Cortes y quebradas pauses and poses"
+   ],
+   "rhythm": "2 strong beats on 4 (dos por cuatro)",
+   "formation": "Partner dance in close or open embrace",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "Argentine tango originated at the end of the 19th century in the suburbs of Buenos Aires.",
+    "source": "https://en.wikipedia.org/wiki/Argentine_tango"
+   },
+   {
+    "text": "The law recognizing tango as cultural heritage was passed in 1996.",
+    "source": "https://en.wikipedia.org/wiki/Argentine_tango"
+   },
+   {
+    "text": "Tango became part of the UNESCO intangible cultural heritage in 2009.",
+    "source": "https://de.wikipedia.org/wiki/Tango_Argentino"
+   },
+   {
+    "text": "The first published tango piano score was El Entreriano by Rosendo Mendizábal.",
+    "source": "https://de.wikipedia.org/wiki/Tango_Argentino"
+   },
+   {
+    "text": "Tango lyrics are characterized by themes of nostalgia and lost love.",
+    "source": "https://en.wikipedia.org/wiki/Argentine_tango"
+   },
+   {
+    "text": "The distinctive air of the orchestra is provided by the bandoneon.",
+    "source": "https://en.wikipedia.org/wiki/Argentine_tango"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:San Telmo Plaza Dorrego.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/San_Telmo_Plaza_Dorrego.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/San_Telmo_Plaza_Dorrego.JPG/1280px-San_Telmo_Plaza_Dorrego.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3648,
+    "height": 2736,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Helge Høifødt",
+    "description": "Sunday afternoon tango at Plaza Dorrego in neighborhood San Telmo, Buenos Aires",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASan_Telmo_Plaza_Dorrego.JPG",
+    "attribution": "Helge Høifødt / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Tango Porteño.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Tango_Porte%C3%B1o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Tango_Porte%C3%B1o.jpg/1280px-Tango_Porte%C3%B1o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4559,
+    "height": 3024,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Manticora87",
+    "description": "The grace and strength of tango, in the mythical Corrientes street of Buenos Aires. The dancers are Sabrina Ramos Carrasco (left) and Horacio Herrera (right), who can be contacted on their Facebook, Instagram and Youtube.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATango_Porte%C3%B1o.jpg",
+    "attribution": "Manticora87 / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Detailed step-by-step footwork counts and body mechanics are not described in the sources.",
+   "Specific pedagogical breakdown for teaching beginners is limited in the sources."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "2/4 or 4/4 rhythmic time signature",
+   "rhythm_pattern": "2 strong beats on 4 (dos por cuatro)",
+   "instruments": [
+    "bandoneon",
+    "violin",
+    "piano",
+    "flute",
+    "guitar"
+   ],
+   "vocal_style": "nostalgia, sadness, and laments for lost love",
+   "musical_form": "ABAB or ABCAC",
+   "mood_keywords": [
+    "nostalgia",
+    "sadness",
+    "passion"
+   ],
+   "reference_recordings": [
+    {
+     "title": "El Entreriano",
+     "artist": "Rosendo Mendizábal"
+    }
+   ],
+   "sound_description": "The characteristic voice is provided by the bandoneón, playing over a strong 2/4 tango rhythm with clear, repetitive pulses and melancholic melodies."
+  },
+  "movement_profile": {
+   "posture": "close or open embrace built on improvised walking",
+   "footwork": "not described in sources",
+   "arms_and_hands": "close or open embrace",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "partner dance in milongas and social spaces",
+   "partnering": "close or open embrace built on improvised walking",
+   "tempo_feel": "steady tango-rhythm based on 2x4",
+   "signature_moves": [
+    {
+     "name": "cortes y quebradas",
+     "description": "cuts and breaks, pauses and poses"
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "not described in sources",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Heartbeat of the Río de la Plata",
+   "logline": "Discover the improvised, passionate world of Argentine tango from the bustling ports of Buenos Aires to global stages.",
+   "beats": [
+    "Introduction to the working-class arrabales of Buenos Aires in the late 19th century",
+    "The introduction of the bandoneón and the sound of the orquesta típica",
+    "The shift from underground milongas to European acceptance in Paris and Berlin",
+    "The Golden Age bandleaders and the counterpoint rhythm of 2x4",
+    "The modern evolution into Tango Nuevo and international festivals"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "beginner",
+     "goal": "Understand the basic embrace and rhythm",
+     "drills": [
+      "Listen to the 2/4 dos por cuatro pulse",
+      "Practice the basic walking step in embrace"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Bandoneon player with bellows expanding",
+    "Dancers in a dim-lit milonga with close embrace",
+    "Historic cobblestone streets of Buenos Aires"
+   ],
+   "instructor_persona": "A knowledgeable milonguero rooted in traditional Buenos Aires culture",
+   "music_cue": "A classic 2/4 tango track driven by the bandoneón with a strong, clear pulse"
+  },
+  "connections": [
+   {
+    "name": "Milonga",
+    "relation": "parent",
+    "note": "Milonga provided the lighter, faster musical foundation that slowed into tango."
+   },
+   {
+    "name": "Candombe",
+    "relation": "influence",
+    "note": "Afro-Argentine candombe contributed foundational rhythm and choreographic elements."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": [
+     "not derivable yet"
+    ]
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": [
+     "not derivable yet"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-02T04:00:38Z",
+  "qc_score": 9.55
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
+  "via": {
+   "arms": "performance",
+   "signature_moves": "performance",
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -150,6 +411,15 @@
    }
   }
  ],
- "fingerprint": "b2ed4ac479ae1d44",
- "updated": "2026-11-25"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/argentine-tango.json"
+ },
+ "fingerprint": "20ef9e57b0788676",
+ "updated": "2026-12-02"
 }

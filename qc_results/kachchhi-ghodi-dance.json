@@ -1,6 +1,6 @@
 {
  "slug": "kachchhi-ghodi-dance",
- "qc_at": "2026-11-24T22:08:33Z",
+ "qc_at": "2026-12-02T04:18:36Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ceremon', 'temple']"
+   "ok": true,
+   "detail": "sacred=False cues=['ceremon', 'temple'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,12 @@
   "verdict": "publish",
   "notes": "The profile is exceptionally well-researched, accurate, and respectful. It provides clear, actionable teaching guidance while maintaining cultural context. The distinction between the Rajasthani tradition and the Tamil Nadu variant is handled with appropriate nuance."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "sacred_handled",
-  "judge_score=10.0",
-  "sacred"
+  "judge_score=10.0"
  ],
  "citation": {
   "claims": 7,

@@ -1,0 +1,207 @@
+{
+ "youtube_id": "LkoxEk3mm1U",
+ "slug": "clog-dance",
+ "dance": "clog dance",
+ "title": "Millennium Waltz: Beginner Combos | English Clog Dance Lesson",
+ "channel": "Cloggity",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-02T04:46:05Z",
+ "url": "https://www.youtube.com/watch?v=LkoxEk3mm1U",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher demonstrates step-by-step breakdowns of clog dance combinations while facing away from the camera in front of a mirror. They verbally explain foot placements and mechanics, followed by practicing at varying tempos.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "breakdown",
+    "note": "Explaining the step-brush-toe sequence"
+   },
+   {
+    "t": "0:29",
+    "segment": "slow_practice",
+    "note": "Practicing the sequence slowly with verbal counts"
+   },
+   {
+    "t": "2:24",
+    "segment": "other",
+    "note": "Screen title card introducing 3 basics + step, brush, toe"
+   },
+   {
+    "t": "3:00",
+    "segment": "other",
+    "note": "Screen title card introducing 2 basics + step, brush, hop, ball, heel, toe"
+   }
+  ],
+  "counting_scheme": "go-two-three / step-brush-toe",
+  "cues": [
+   "step, brush, toe",
+   "go, two, three"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "back"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [
+   "if that hurts or if you have balance issues feel free to land on your full flat foot"
+  ],
+  "steps_taught": [
+   {
+    "name": "step brush toe",
+    "counts": "1 2 3",
+    "description": "Step, brush with ball of foot, toe with tip"
+   },
+   {
+    "name": "step brush hop ball heel toe",
+    "counts": "1 2 3",
+    "description": "Combined step, brush, hop, ball, heel, and toe combination"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "breaking down each component of the footwork slowly before speeding up",
+    "showing multiple repetitions at a consistent tempo"
+   ],
+   "what_hinders": [
+    "camera angle is from behind only, making it harder to see upper body posture or front-facing visual cues"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:01",
+    "text": "After three basics, step brush toe."
+   },
+   {
+    "t": "1:51",
+    "text": "And for technique, if you're able to land on the ball of your foot after the hop"
+   },
+   {
+    "t": "2:15",
+    "text": "A little bit faster."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 17,
+    "topic": "movement",
+    "observation": "Instructor demonstrates footwork starting from a standing position, lifting one foot back and executing a brush and toe tap.",
+    "viewpoint": "back, mirror visible, unknown if mirrored",
+    "cannot_infer": "weight transfer nuances and upper body posture",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 58,
+    "end_s": 110,
+    "topic": "teaching",
+    "observation": "Instructor counts aloud 'go two three' and performs repeated combinations of the step brush toe sequence.",
+    "viewpoint": "back, mirror visible, unknown if mirrored",
+    "cannot_infer": "precise timing of the musical accompaniment",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Combining rhythm counts with verbal explanations of foot-honing mechanics (like foot hinging and ball-versus-flat landing options) while facing a mirror from behind."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-02T04:51:05Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3 / step, brush, toe / step, brush, hop, ball, heel, toe",
+    "steps": [
+     {
+      "t": "0:02",
+      "name": "step, brush, toe",
+      "counts": "",
+      "feet": "step on right foot, brush left foot back, touch left toe behind right foot",
+      "body": "facing front"
+     },
+     {
+      "t": "0:56",
+      "name": "three basics",
+      "counts": "",
+      "feet": "three consecutive basic steps",
+      "body": "facing front"
+     },
+     {
+      "t": "1:39",
+      "name": "ending",
+      "counts": "",
+      "feet": "step, brush, hop, ball, heel, toe on right foot",
+      "body": "facing front"
+     },
+     {
+      "t": "2:46",
+      "name": "two basics",
+      "counts": "",
+      "feet": "two consecutive basic steps",
+      "body": "facing front"
+     },
+     {
+      "t": "3:07",
+      "name": "two basics plus ending",
+      "counts": "",
+      "feet": "two basic steps followed by step, brush, hop, ball, heel, toe",
+      "body": "facing front"
+     }
+    ],
+    "pattern": "a combination of basic steps and clog dance embellishments taught incrementally",
+    "cannot_tell": "upper body and arms are out of frame",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "step-brush-toe / step-brush-hop-ball-heel-toe",
+    "steps": [
+     {
+      "t": "0:05",
+      "name": "step-brush-toe",
+      "counts": "",
+      "feet": "step with one foot, brush the other foot, tap the toe of the same foot",
+      "body": "the foot hinges up to help with the back brush"
+     },
+     {
+      "t": "1:41",
+      "name": "step-brush-hop-ball-heel-toe",
+      "counts": "",
+      "feet": "step, brush, hop on the supporting foot, ball of the foot, heel, toe",
+      "body": "the teacher explains the option to land on the ball of the foot or the full flat foot"
+     }
+    ],
+    "pattern": "The teacher breaks down two separate steps, each repeated several times.",
+    "cannot_tell": "The teacher's upper body and arms are not in the frame.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

@@ -71,19 +71,6 @@
     "verified": true
    }
   ],
-  "images": [
-   {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Dansul_pinguinului.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Dansul_pinguinului.jpg/1280px-Dansul_pinguinului.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "width": 3596,
-    "height": 1800,
-    "license": "Public domain",
-    "license_url": null,
-    "attribution": "transcription: self-made; music: anonymous / Wikimedia Commons / Public domain",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3ADansul_pinguinului.jpg",
-    "description": "Sheet music from Romanian urban folk song \"Dansul pinguinului\" (Romanian: \"Penguin dance\"). The cross-headed notes may vary in pitch."
-   }
-  ],
   "publish_gate": "publish",
   "movie_ready": false,
   "tradition_status": "living",
@@ -198,22 +185,6 @@
     "type": "Single",
     "source": "https://en.wikipedia.org/wiki/Bunny_hop_(dance)",
     "verified": true
-   }
-  ],
-  "images": [
-   {
-    "title": "File:Dansul pinguinului.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Dansul_pinguinului.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Dansul_pinguinului.jpg/1280px-Dansul_pinguinului.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "width": 3596,
-    "height": 1800,
-    "license": "Public domain",
-    "license_url": null,
-    "artist": "transcription: self-made; music: anonymous",
-    "description": "Sheet music from Romanian urban folk song \"Dansul pinguinului\" (Romanian: \"Penguin dance\"). The cross-headed notes may vary in pitch.",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3ADansul_pinguinului.jpg",
-    "attribution": "transcription: self-made; music: anonymous / Wikimedia Commons / Public domain",
-    "found_in": "a search of Wikimedia Commons for its name"
    }
   ],
   "gaps": [
@@ -333,7 +304,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -347,6 +318,10 @@
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
@@ -557,6 +532,6 @@
   "polished": false,
   "file": "episodes/bunny-hop.json"
  },
- "fingerprint": "aa0b930279d8f1c5",
- "updated": "2026-11-24"
+ "fingerprint": "71e91091c64bdb4e",
+ "updated": "2026-12-02"
 }

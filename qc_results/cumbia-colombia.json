@@ -1,0 +1,126 @@
+{
+ "slug": "cumbia-colombia",
+ "qc_at": "2026-12-02T04:20:36Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "review",
+ "qc_score": 10.0,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Cumbia (Colombia)"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "82"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "196"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "On June 18, 1821, in the Colombian town of Arjona, Admiral José Prudencio Padill"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "686"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "6290"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "7/7 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Colombia"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "South America"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": false,
+   "detail": "foundational,deeply rooted"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "8 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": false,
+   "detail": "{\"slug\": \"cumbia\", \"score\": 1.0, \"via_alias\": \"Cumbiamba\"}"
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=True cues=['ritual', 'spirit'] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 10,
+  "teaching_value": 10,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 10,
+  "verdict": "publish",
+  "notes": "Exceptional, highly detailed, and thoroughly sourced profile of Colombian cumbia with flawless metadata and safety adaptations."
+ },
+ "judge_reused": false,
+ "duplicate_of": {
+  "slug": "cumbia",
+  "score": 1.0,
+  "via_alias": "Cumbiamba"
+ },
+ "is_sacred": true,
+ "restriction": null,
+ "reasons": [
+  "not_duplicate",
+  "banned_phrasing",
+  "judge_score=10.0",
+  "sacred"
+ ],
+ "citation": {
+  "claims": 7,
+  "supported": 7,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-02T03:38:16Z"
+}

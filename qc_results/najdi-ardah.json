@@ -1,6 +1,6 @@
 {
  "slug": "najdi-ardah",
- "qc_at": "2026-11-03T18:20:43Z",
+ "qc_at": "2026-12-02T04:18:36Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'ceremon']"
+   "detail": "sacred=False cues=['ritual', 'ceremon'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "Profile is well-supported by evidence, culturally respectful, and detailed with clear teaching guidance. Adaptations are safe and appropriate. Minor deduction for some generalities but overall very strong."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.6",
-  "sacred"
+  "judge_score=9.6"
  ],
  "citation": {
   "claims": 7,

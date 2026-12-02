@@ -73,9 +73,6 @@
     "description": "President Donald Trump poses for photos with ceremonial swordsmen on his arrival to Murabba Palace, as the guest of King Salman bin Abdulaziz Al Saud of Saudi Arabia, Saturday evening, May 20, 2017, in Riyadh, Saudi Arabia. (Official White House Photo by Shealah Craighead)"
    }
   ],
-  "is_sacred": true,
-  "needs_eyes_on": true,
-  "sacred_note": "Not described in sources as sacred, though it is a significant cultural heritage practice.",
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -287,7 +284,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -299,20 +296,56 @@
     "label": "two or more signature moves"
    },
    {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "LbbNhRabztI",
+   "url": "https://www.youtube.com/watch?v=LbbNhRabztI",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "indoor cultural restaurant or heritage pavilion with decorated walls, tables, and patrons",
+    "dancers": "group of about 8 men, all wearing traditional Saudi dress",
+    "formation_and_space": "line or semi-circle facing outwards/forward",
+    "posture": "upright torso, knees slightly soft as they sway",
+    "footwork": "small side-to-side steps or shifting weight from foot to foot on the beat; lower body mostly obscured by tables and perspective",
+    "arms_and_hands": "holding swords and rifles upright or slanted, lifting and lowering them rhythmically",
+    "hips_and_torso": "slight swaying of the torso from front to back",
+    "partnering": "none",
+    "levels_jumps_turns": "standing level, no jumps or turns visible",
+    "costume_and_props": "white thobes, traditional headdresses, carrying swords and long rifles",
+    "cannot_infer": "footwork details below waist level are partially occluded by furniture and people",
+    "music_heard": {
+     "instruments": [
+      "drum"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 5,
+      "end_s": 15,
+      "what": "men holding swords and rifles vertical while swaying and chanting in unison"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -322,6 +355,6 @@
   "polished": false,
   "file": "episodes/najdi-ardah.json"
  },
- "fingerprint": "b8cd6593c757bc28",
- "updated": "2026-11-21"
+ "fingerprint": "a9a2764041a24a52",
+ "updated": "2026-12-02"
 }

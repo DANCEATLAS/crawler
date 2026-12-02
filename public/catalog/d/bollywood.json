@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bollywood",
  "name": "Bollywood",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -12,11 +12,13 @@
   "name": "Bollywood",
   "country": "India",
   "country_code": "IN",
+  "flag_emoji": "🇮🇳",
   "region": "South Asia",
+  "family": "stage-contemporary",
   "era": "Emerged early 20th century with Hindi cinema; term coined 1970s",
-  "tagline": "Film-derived Indian fusion dance blending classical, folk and Western styles",
-  "profile": "Bollywood dance is the popular film-derived dance style of Hindi cinema, a synthesis of Indian classical (Kathak, Bharatanatyam) and folk traditions (bhangra, garba) fused with Western forms such as jazz, disco and hip-hop (Wikipedia). It evolved with the rise of Indian cinema in the early 20th century; the term 'Bollywood' (Bombay + Hollywood) was coined in the 1970s when the conventions of commercial masala Hindi films were established, with Yaadon Ki Baarat (1973) cited as the first quintessentially Bollywood film (Wikipedia). Group choreography, expressive facial gestures and synchronization to playback songs make it a global cultural phenomenon.",
-  "insight": "Performers such as Helen, often called Bollywood's first 'item girl', helped blend Western cabaret and disco with Indian elements, and Hindi dance music reached global audiences through tracks such as 'Jai Ho', which won the Academy Award for Best Original Song on 22 February 2009 (Wikipedia).",
+  "tagline": "Energetic fusion dance of Hindi cinema with a growing global fan base.",
+  "profile": "Bollywood dance and music encompass a wide range of songs predominantly featured in Hindi cinema with a growing worldwide attraction. The dances are a synthesis of formal and folk Indian traditional music traditions fused with Middle Eastern techniques. Choreography takes inspiration from classical styles like kathak, Indian folk dances, disco, and earlier filmi dances, evolving into a unique and energetic group style.",
+  "insight": "By the late 2000s, Hindi dance music attained worldwide recognition following the success of the Oscar-winning song 'Jai Ho'.",
   "aliases": [
    "Bollywood dance",
    "Filmi dance",
@@ -31,7 +33,8 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Hindi_dance_music",
-   "https://www.ipassio.com/wiki/dance/bollywood-dance"
+   "https://www.ipassio.com/wiki/dance/bollywood-dance",
+   "https://www.wikidata.org/wiki/Q5766029"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hindi_dance_music",
   "wikidata_qid": "Q5766029",
@@ -48,7 +51,7 @@
   ],
   "lat": 19.076,
   "lng": 72.8777,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_albums": [
    {
@@ -70,6 +73,37 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 8.7,
+  "last_researched_at": "2026-12-02T03:59:39Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Bollywood dance and music encompass a wide range of songs predominantly featured in Hindi cinema with a growing worldwide attraction. The music became popular among overseas Indians in places such as South Africa, Mauritius, Fiji, the Caribbean, Canada, the United Kingdom, the Netherlands, and the United States of America, eventually developing a global fan base. While Hindi dance music forms part of the music of Hindi cinema, the wide-based genre songs became popular by the early-to-mid-2000s after the worldwide success of Punjabi songs and other famous dance tracks. By the late 2000s, Hindi dance music attained worldwide recognition following the success of the Oscar-winning song 'Jai Ho'. By the 2010s, due to the growing fan base of electronic dance music, Hindi dance music began incorporating EDM elements, prompting the recognition of songs such as 'Baby Doll'. The style of music was also an influence for international artists, and Hindi songs are frequently sampled in global hits, such as 'Whoopty' by CJ coming from the Bollywood title song 'Sanm Re' and Britney Spears' song 'Toxic' coming from an old school Hindi film song.\n\nThe filmi music and dances in Hindi films are a synthesis of formal and folk Indian traditional music and dance traditions, in fusion with Middle Eastern techniques. The dances in older Hindi films represented supposed dances of the common people, although they involved original choreography. Bollywood dances have evolved as a unique and energetic style. Since they are group dances, they are often used as joyful exercise music. The style of dance has also highly influenced international artists and appears in songs across global music charts and media. The choreography of Hindi film dances takes inspiration from Indian folk dances, classical dances like kathak, as well as disco and from earlier Hindi filmi dances.\n\nSeveral prominent figures have shaped the tradition across generations. Notable choreographers of past years include B. Sohanlal, who worked on films such as 'Sahib Bibi Aur Ghulam', 'Jewel Thief', and 'Chaudhvin ka Chand'; Lachhu Maharaj, known for 'Mahal', 'Pakeezah', and 'Mughal-e-Azam'; Chiman Seth from 'Mother India'; and Krishna Kumar from 'Awaara', 'Madhosh', and 'Andaz'. Among modern choreographers, notable figures include Shiamak Davar, Saroj Khan, Ahmed Khan, Raju Khan, Vaibhavi Merchant, Remo, Farah Khan, and Piyush Bhagat alongside Shazia Samji.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Bollywood_dance_show_in_Bristol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/26/Bollywood_dance_show_in_Bristol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 768,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Skip / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABollywood_dance_show_in_Bristol.jpg",
+    "description": "\"Bollywood Steps\" show from Bristol"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Bollywood-Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Bollywood-Dance.jpg/1280px-Bollywood-Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2340,
+    "height": 1080,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Mainakchatterjee.tech / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABollywood-Dance.jpg",
+    "description": "Bollywood dance performance by students in college."
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "tutorials": [
    {
     "youtube_id": "-UqOkg4NBd4",
@@ -121,6 +155,199 @@
    "kathak",
    "bharatanatyam"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The style emerged from Hindi cinema, evolving from older filmi dances and traditional influences into a recognized global genre with international reach by the 2000s and 2010s.",
+   "how_it_is_danced": "Dances are performed as group numbers featuring original choreography that synthesizes formal and folk Indian traditions with Middle Eastern techniques, classical kathak, disco, and earlier filmi styles.",
+   "music_and_instruments": "Hindi dance music incorporates traditional elements alongside global genres like EDM, featuring notable tracks such as 'Mundian To Bach Ke', 'Jai Ho', and 'Baby Doll', and has been sampled in international pop hits.",
+   "costume_and_setting": "not described in sources",
+   "occasions_and_meaning": "Featured predominantly in Hindi cinema and used as joyful exercise music due to its high-energy group choreography format.",
+   "notable_figures": "Includes past choreographers B. Sohanlal, Lachhu Maharaj, Chiman Seth, and Krishna Kumar, alongside modern figures like Shiamak Davar, Saroj Khan, Ahmed Khan, Raju Khan, Vaibhavi Merchant, Remo, Farah Khan, and Piyush Bhagat with Shazia Samji.",
+   "regional_variants": "Not described in sources beyond international popularity among overseas diaspora communities in South Africa, Mauritius, Fiji, the Caribbean, Canada, the United Kingdom, the Netherlands, and the United States.",
+   "lineage": "Derived from traditional Indian music and dance, classical kathak, folk dances, Middle Eastern techniques, disco, and earlier Hindi filmi dances."
+  },
+  "teaching": {
+   "basic_steps": [],
+   "rhythm": "not described in sources",
+   "formation": "group dances",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "Hindi dance music encompasses a wide range of songs predominantly featured in the Hindi cinema with a growing worldwide attraction.",
+    "source": "https://en.wikipedia.org/wiki/Hindi_dance_music"
+   },
+   {
+    "text": "By the late 2000s, Hindi dance music attained worldwide recognition following the success of the Oscar-winning song 'Jai Ho'.",
+    "source": "https://en.wikipedia.org/wiki/Hindi_dance_music"
+   },
+   {
+    "text": "The filmi music and dances in Hindi films are a synthesis of formal and folk Indian traditional music and dance traditions.",
+    "source": "https://en.wikipedia.org/wiki/Hindi_dance_music"
+   },
+   {
+    "text": "Some of the notable choreographers of past years were B. Sohanlal, Lachhu Maharaj, Chiman Seth, Krishna Kumar.",
+    "source": "https://en.wikipedia.org/wiki/Hindi_dance_music"
+   },
+   {
+    "text": "Among the modern choreographers the notable are Shiamak Davar, Saroj Khan, Ahmed Khan, Raju Khan.",
+    "source": "https://en.wikipedia.org/wiki/Hindi_dance_music"
+   },
+   {
+    "text": "The choreography of Hindi film dances takes inspiration from Indian folk dances, classical dances like kathak as well as disco.",
+    "source": "https://en.wikipedia.org/wiki/Hindi_dance_music"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Bollywood dance show in Bristol.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Bollywood_dance_show_in_Bristol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/26/Bollywood_dance_show_in_Bristol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 768,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Skip",
+    "description": "\"Bollywood Steps\" show from Bristol",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABollywood_dance_show_in_Bristol.jpg",
+    "attribution": "Skip / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Bollywood-Dance.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Bollywood-Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Bollywood-Dance.jpg/1280px-Bollywood-Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2340,
+    "height": 1080,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Mainakchatterjee.tech",
+    "description": "Bollywood dance performance by students in college.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABollywood-Dance.jpg",
+    "attribution": "Mainakchatterjee.tech / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Detailed technical breakdown of footwork, postures, and spatial formations is absent from sources.",
+   "Costume, setting, and exact musical meter or tempo measurements are not documented in the sources."
+  ],
+  "confidence": 0.8,
+  "music_profile": {
+   "tempo_bpm": "0",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "joyful",
+    "energetic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Jai Ho",
+     "artist": "not described in sources"
+    },
+    {
+     "title": "Mundian To Bach Ke",
+     "artist": "not described in sources"
+    }
+   ],
+   "sound_description": "not described in sources"
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "group dances",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Cinematic Pulse",
+   "logline": "Explore how Hindi film dance fuses classical, folk, and global styles into an energetic cinematic phenomenon.",
+   "beats": [],
+   "lesson_ladder": [],
+   "visual_motifs": [],
+   "instructor_persona": "not described in sources",
+   "music_cue": "not described in sources"
+  },
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": [
+     "not derivable yet"
+    ]
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "0",
+    "counts": "not derivable yet",
+    "avoid": [
+     "not derivable yet"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-02T03:59:39Z",
+  "qc_score": 8.7
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 8,
+  "of": 15,
+  "missing": [
+   {
+    "key": "story",
+    "label": "origins, meaning and occasions, dress and setting — written from sources"
+   },
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "formation",
+    "label": "formation and use of space"
+   },
+   {
+    "key": "sound",
+    "label": "the instruments and what the music sounds like"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   }
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "lesson_plan": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -278,6 +505,15 @@
    }
   }
  ],
- "fingerprint": "c09977a69e0d2360",
- "updated": "2026-11-22"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 13,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/bollywood.json"
+ },
+ "fingerprint": "6cdc999dff00efff",
+ "updated": "2026-12-02"
 }

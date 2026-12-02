@@ -39,6 +39,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Kapa_o_Pango",
   "wikidata_qid": "Q786497",
   "unesco": false,
+  "hero_video_youtube_id": "I3gbneDt-S4",
+  "video_stack": [
+   {
+    "youtube_id": "I3gbneDt-S4",
+    "role": "hero",
+    "title": "All Blacks haka vs Australia (Kapa o Pango)",
+    "channel": "All Blacks",
+    "hd": true
+   },
+   {
+    "youtube_id": "L42auxoTkP4",
+    "role": "rendition",
+    "title": "First ever Kapa O Pango Haka",
+    "channel": "All Blacks",
+    "hd": true
+   },
+   {
+    "youtube_id": "mKNZtyY3xD0",
+    "role": "rendition",
+    "title": "Kapa O Pango vs South Africa - 100th Test",
+    "channel": "All Blacks",
+    "hd": true
+   },
+   {
+    "youtube_id": "gf4MWwwXOls",
+    "role": "rendition",
+    "title": "INCREDIBLE HAKA SCENES at Ellis Park | Kapa O Pango & 747 Flyover 🔥",
+    "channel": "All Blacks",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -54,6 +85,12 @@
   "sacred_note": "While created for a national sports team, Kapa o Pango incorporates sacred Māori cultural concepts (tikanga) including tapu and the drawing of hauora (vital energy). It should be treated with cultural respect and not trivialized or parodied.",
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-02T04:26:35Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "cibi",
    "kailao",
@@ -162,13 +199,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 6,
   "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
@@ -180,11 +213,11 @@
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/kapa-o-pango.json"
  },
- "fingerprint": "8e77e59eaf8e0f60",
- "updated": "2026-12-01"
+ "fingerprint": "e5eefd04f89de0cd",
+ "updated": "2026-12-02"
 }

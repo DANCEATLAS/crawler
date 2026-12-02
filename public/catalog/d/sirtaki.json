@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "sirtaki",
  "name": "Sirtaki",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GR"
@@ -12,7 +12,9 @@
   "name": "Sirtaki",
   "country": "Greece",
   "country_code": "GR",
+  "flag_emoji": "🇬🇷",
   "region": "Europe",
+  "family": "folk-circle",
   "era": "Modern; choreographed 1964 (an invented tradition)",
   "tagline": "The 1964 'Zorba's Dance' - Greece's famous invented dance.",
   "profile": "A 20th-century choreographed dance created for the 1964 film 'Zorba the Greek.' Mikis Theodorakis's 'Zorba's Dance' adapted a traditional Chania syrtos tune by composer Giorgis Koutsourelis; the film choreography is attributed to Giorgos Provias. It is NOT a traditional folk dance but an amalgam of slow hasapiko and faster hasaposerviko, with syrtos (dragging) and pidikhtos (hopping) elements. Danced in line or circle, hands on neighbours' shoulders; meter 4/4 accelerating, often shifting to 2/4 in the fast part, beginning slow then becoming vigorous with hops and leaps. Bouzouki-led music; performed at tavernas, weddings and festivals (English Wikipedia; Society of Folk Dance Historians).",
@@ -20,7 +22,8 @@
   "aliases": [
    "Syrtaki",
    "Zorba's dance",
-   "the dance of Zorba"
+   "the dance of Zorba",
+   "Zorba"
   ],
   "related": [
    "Hasapiko",
@@ -30,7 +33,12 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Sirtaki",
-   "https://sfdh.us/encyclopedia/syrtaki.html"
+   "https://sfdh.us/encyclopedia/syrtaki.html",
+   "https://www.wikidata.org/wiki/Q520894",
+   "https://es.wikipedia.org/wiki/Sirtaki",
+   "https://fr.wikipedia.org/wiki/Sirtaki",
+   "https://de.wikipedia.org/wiki/Sirtaki",
+   "https://it.wikipedia.org/wiki/Sirtaki"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sirtaki",
   "wikidata_qid": "Q520894",
@@ -101,6 +109,34 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-02T04:01:08Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Sirtaki is a 20th-century choreographed dance that emerged on the international stage through cinema, becoming one of the most widely recognized cultural symbols of Greece. Despite its deep global association with traditional Greek heritage, it is an invented tradition crafted specifically in 1964 for the film adaptation of Nikos Kazantzakis's novel, *Zorba the Greek*. The choreography of the dance for the film has been attributed to Giorgos Provias, though its physical reality was heavily shaped during production by actor Anthony Quinn. Quinn faced physical limitations due to a broken foot, which prevented him from executing the high-energy hopping movements originally planned by the choreographer. Consequently, Quinn improvised a series of dragging and sliding steps close to the ground, which became the signature movement vocabulary of the dance. The name itself was coined on the fly during the film's first screening, drawing inspiration from the traditional Cretan syrtos style of dragging feet.\n\nThe structural choreography of Sirtaki is an amalgamation of distinct traditional Greek dance forms. It begins with the slower, smoother movements of the Constantinople hasapiko, also known as the butcher's dance, combined with the dragging character of the syrtos. As the performance progresses, it transitions into the rapid, vivid energy of the hasaposerviko and pidikhtos styles, which incorporate hops and leaps. Dancers typically perform in an open circle or a linear formation, placing their hands firmly across the shoulders of their neighbors. When performed as a solo presentation, the dancer maintains an upright posture while extending their arms horizontally on both sides of the body. Part of the footwork and body action subtly evokes historical labor movements, such as the crushing of grapes.\n\nThe musical foundation of Sirtaki, composed by Mikis Theodorakis and famously led by the bouzouki, mirrors the physical acceleration of the dance. The meter begins in a steady 4/4 time signature with a slow, syncopated tempo. As the music builds, it transforms dynamically, frequently shifting into a rapid 2/4 meter for the final section. This structured crescendo takes participants and audiences on a journey from grounded, measured steps to explosive, joyful motion. While initially a cinematic construct, Sirtaki rapidly transitioned from the silver screen into real-world cultural practice. It became a staple at Greek tavernas, weddings, festivals, and large public gatherings worldwide. Its immense popular reach was highlighted on August 31, 2012, when 5,614 people filled the waterfront of Volos, Greece, dancing Sirtaki simultaneously to break the Guinness World Record.\n\nOver the decades, Sirtaki has occupied a unique space between staged choreography and popular folklore. While purists recognize its modern theatrical birth, communities across Greece and the diaspora embrace it as a vehicle for collective celebration. Figures such as composer Mikis Theodorakis, choreographer Giorgos Provias, and actor Anthony Quinn remain inextricably linked to its creation. By fusing disparate elements of regional Greek dance into a single, accessible narrative arc, Sirtaki endures as a testament to how creative adaptation in times of physical constraint can capture the imagination of the entire world.",
+  "album_candidates": [
+   {
+    "title": "Zorba the Greek Soundtrack",
+    "artist": "Mikis Theodorakis",
+    "source": "https://en.wikipedia.org/wiki/Sirtaki",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Sirtaki_at_Accroches_coeurs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Sirtaki_at_Accroches_coeurs.jpg/1280px-Sirtaki_at_Accroches_coeurs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3393,
+    "height": 2271,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Simon Bonaventure / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASirtaki_at_Accroches_coeurs.jpg",
+    "description": "Sirtaki flash mob at Accroche-Cœurs festival."
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -131,6 +167,238 @@
    "zeibekiko"
   ]
  },
- "fingerprint": "8c7e9ce847563980",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "Created for the 1964 film Zorba the Greek, Sirtaki is an invented tradition rather than an ancient folk dance. Choreographed by Giorgos Provias, the dance was shaped by actor Anthony Quinn's foot injury, which prevented him from performing the originally planned hopping steps. Quinn improvised dragging and sliding movements, and the name Sirtaki was coined at the film's first screening.",
+   "how_it_is_danced": "Dancers form a line or an open circle, placing their hands on their neighbors' shoulders. When performed solo, a dancer extends their arms horizontally. The movement begins with slow, smooth steps close to the ground, drawing from the hasapiko and syrtos styles. As the music accelerates, it shifts into faster pidikhtos elements, including hops and leaps.",
+   "music_and_instruments": "Composed by Mikis Theodorakis, the music is famously led by the bouzouki. It blends the slow hasapiko, fast hasapiko, and hasaposerviko rhythms. The tempo progressively increases, transitioning from a 4/4 meter in the slow opening sections to a 2/4 meter in the rapid finale.",
+   "costume_and_setting": "Originally performed on film sets in Cretan village settings, Sirtaki has since been danced widely in tavernas, weddings, festivals, and public squares. It gained massive communal visibility, such as a 2012 Guinness World Record event in Volos, Greece, where thousands danced by the sea.",
+   "occasions_and_meaning": "While initially a cinematic creation, Sirtaki has become a major cultural symbol of Greece, widely performed at celebrations, tourist venues, and large public gatherings. It represents Greek popular identity globally, despite its modern and constructed origins.",
+   "notable_figures": "Key figures include actor Anthony Quinn, who improvised the signature dragging steps due to injury; composer Mikis Theodorakis, who created the iconic music; and choreographer Giorgos Provias, who staged the dance for the film Zorba the Greek.",
+   "regional_variants": "Sirtaki incorporates elements from regional traditional dances like the Cretan Chaniotikos syrtos, the Constantinople hasapiko, and the hasaposerviko, though it is itself a unified theatrical construct rather than a regional folk variation.",
+   "lineage": "Derived from traditional Greek forms including hasapiko, syrtos, and pidikhtos, Sirtaki represents a 20th-century synthesis designed for the silver screen."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Drag-sliding step to the side close to the ground",
+    "Slow syncopated weight shifts in 4/4 meter",
+    "Transitioning into faster steps with hops and leaps"
+   ],
+   "rhythm": "4/4 meter accelerating and often shifting to 2/4 in the fast section",
+   "formation": "Line or open circle formation with hands on neighbors' shoulders",
+   "level_notes": "Begins slow and smooth, gradually transforming into faster, vivid movements with hops."
+  },
+  "claims": [
+   {
+    "text": "Sirtaki was choreographed for the 1964 film Zorba the Greek as a recent folk dance combining syrtos and hasapiko.",
+    "source": "https://en.wikipedia.org/wiki/Sirtaki"
+   },
+   {
+    "text": "Anthony Quinn invented the dragging-sliding steps because he had a broken foot during filming.",
+    "source": "https://en.wikipedia.org/wiki/Sirtaki"
+   },
+   {
+    "text": "Dancers perform sirtaki in a line or circle formation with hands held on neighbors' shoulders.",
+    "source": "https://en.wikipedia.org/wiki/Sirtaki"
+   },
+   {
+    "text": "The meter is 4/4 with increasing tempo, often changing to 2/4 in the fastest part.",
+    "source": "https://en.wikipedia.org/wiki/Sirtaki"
+   },
+   {
+    "text": "The choreography of the dance for the film has been attributed to Giorgos Provias.",
+    "source": "https://en.wikipedia.org/wiki/Sirtaki"
+   },
+   {
+    "text": "On August 31, 2012, 5,614 people broke the Guinness World Record by dancing sirtaki in Volos.",
+    "source": "https://en.wikipedia.org/wiki/Sirtaki"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Sirtaki at Accroches coeurs.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Sirtaki_at_Accroches_coeurs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Sirtaki_at_Accroches_coeurs.jpg/1280px-Sirtaki_at_Accroches_coeurs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3393,
+    "height": 2271,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Simon Bonaventure",
+    "description": "Sirtaki flash mob at Accroche-Cœurs festival.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASirtaki_at_Accroches_coeurs.jpg",
+    "attribution": "Simon Bonaventure / Wikimedia Commons / CC BY-SA 2.0"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "4/4, often changing to 2/4 in the fastest part",
+   "rhythm_pattern": "slow and syncopated, gradually accelerating",
+   "instruments": [
+    "Bouzouki"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "combination of slow hasapiko, fast hasapiko, and hasaposerviko",
+   "mood_keywords": [
+    "vivid",
+    "accelerating",
+    "festive"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Zorba's Dance",
+     "artist": "Mikis Theodorakis"
+    }
+   ],
+   "sound_description": "Led by the bouzouki, the music begins with a slow, syncopated 4/4 rhythm and progressively accelerates, transforming into a faster 2/4 tempo associated with hasaposerviko."
+  },
+  "movement_profile": {
+   "posture": "standing upright, hands on neighbors' shoulders in line or circle, or arms raised horizontally when solo",
+   "footwork": "dragging-sliding steps close to the ground, transitioning to hops and leaps in the fast part",
+   "arms_and_hands": "hands held on neighbors' shoulders, or arms raised horizontally on both sides during solo performance",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "line or open circle formation",
+   "partnering": "group formation with physical contact on shoulders",
+   "tempo_feel": "begins slow and smooth, gradually transforming into faster, vivid actions",
+   "signature_moves": [
+    {
+     "name": "Dragging-sliding step",
+     "description": "Foot dragged along the ground due to injury constraint during filming"
+    }
+   ],
+   "levels_and_jumps": "begins low near the ground, ending with hops and leaps in the fast section",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Movie Dance That Became Greece's National Icon",
+   "logline": "Discover how a broken foot and a 1964 film created Sirtaki, the world's most famous invented Greek dance.",
+   "beats": [
+    "Introduction to Zorba the Greek and the cinematic origins of Sirtaki",
+    "Anthony Quinn's foot injury and the creation of the dragging step",
+    "The musical architecture of Mikis Theodorakis and the bouzouki",
+    "Line and circle formation mechanics with hands on shoulders",
+    "The grand finale acceleration into hops, leaps, and world records"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "beginner",
+     "goal": "Learn the slow dragging-sliding steps in a line",
+     "drills": [
+      "Shoulder hold formation",
+      "Slow 4/4 weight shifts",
+      "Dragging footwork close to the ground"
+     ]
+    },
+    {
+     "level": "intermediate",
+     "goal": "Manage the tempo acceleration",
+     "drills": [
+      "Transitioning from slow to fast pacing",
+      "Adapting posture for solo or group"
+     ]
+    },
+    {
+     "level": "advanced",
+     "goal": "Execute the fast 2/4 finale hops and leaps",
+     "drills": [
+      "Controlled jumping",
+      "Maintaining line cohesion during fast tempo"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Line of dancers with hands on shoulders by the sea",
+    "Bouzouki instrument closeup",
+    "Archival film clips of Anthony Quinn dancing"
+   ],
+   "instructor_persona": "A knowledgeable folk dance educator focused on historical context and accessible group participation.",
+   "music_cue": "Mikis Theodorakis's Zorba's Dance, starting slow and building to a fast crescendo."
+  },
+  "connections": [
+   {
+    "name": "Hasapiko",
+    "relation": "parent",
+    "note": "Provides the slow and fast traditional butcher dance styles incorporated into Sirtaki."
+   },
+   {
+    "name": "Syrtos",
+    "relation": "parent",
+    "note": "Provides the dragging footwork style and name root."
+   },
+   {
+    "name": "Hasaposerviko",
+    "relation": "parent",
+    "note": "Provides the faster rhythmic ending structure."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated line-style upper body swaying and shoulder-touch simulation",
+    "standing_version": "Supported standing with gentle side-to-side weight shifts",
+    "tempo_and_range": "Reduced tempo, minimal range of motion avoiding deep bends or leaps",
+    "counts": "4/4 steady slow count",
+    "avoid": [
+     "balance",
+     "knees",
+     "spine",
+     "jumps"
+    ]
+   },
+   "children": {
+    "game_version": "Group line-dance game following a leader's increasing speed",
+    "duration_minutes": "3",
+    "counts": "Simple 4/4 counting up to the fast section",
+    "avoid": [
+     "jumps",
+     "rapid unpredictable turns"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-02T04:01:08Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ]
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 4,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/sirtaki.json"
+ },
+ "fingerprint": "f90e6ed44ebb77fd",
+ "updated": "2026-12-02"
 }

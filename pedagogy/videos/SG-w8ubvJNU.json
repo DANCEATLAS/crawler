@@ -166,5 +166,37 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-02T04:51:34Z",
+  "window": {
+   "start_s": 66,
+   "end_s": 546,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "Finger roll variations are demonstrated and practiced with directional changes.",
+    "cannot_tell": "Feet are not visible as the person is sitting at a desk and only upper body is shown.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The basic pattern is to open and close fingers one by one, which can be repeated continuously.",
+    "cannot_tell": "The video does not use counts, and the feet are not shown.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
  }
 }

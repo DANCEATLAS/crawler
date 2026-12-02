@@ -73,5 +73,37 @@
   ],
   "distinctive_method": "Group participatory immersion without verbal breakdowns."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-02T04:55:08Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a group dancing outdoors with a drummer, but no steps are broken down or taught.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The dancers move in a line, performing a rhythmic, repetitive sequence of steps that involves bending their knees and shifting their weight, while moving forward in a coordinated manner.",
+    "cannot_tell": "The teacher does not break down the steps or count aloud; the video shows a group of people performing the dance together.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

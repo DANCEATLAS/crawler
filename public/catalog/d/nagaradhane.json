@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "nagaradhane",
  "name": "Nagaradhane",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -36,6 +36,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Nagaradhane",
   "wikidata_qid": "Q138469",
   "unesco": false,
+  "hero_video_youtube_id": "bGqgOAsANhM",
+  "video_stack": [
+   {
+    "youtube_id": "bGqgOAsANhM",
+    "role": "hero",
+    "title": "Nagaradhana - Dakkebali Isha | Balakrishna Vaidya | Sadhguru",
+    "channel": "GOD",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -108,6 +118,12 @@
   "sacred_note": "Nagaradhane is a sacred ritual involving spirit possession and specific religious offerings. Outsiders should observe with respect, refrain from interfering with the ritual space or the mandala, and follow local guidelines regarding photography and participation.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_weak",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-02T04:27:04Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "buta-kola"
   ]
@@ -283,25 +299,19 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "Nagaradhane is a sacred ritual involving spirit possession and specific religious offerings. Outsiders should observe with respect, refrain from interfering with the ritual space or the mandala, and follow local guidelines regarding photography and participation.",
  "episodes": {
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/nagaradhane.json"
  },
- "fingerprint": "9f444e79df9db41e",
- "updated": "2026-12-01"
+ "fingerprint": "ac45473447fd83c6",
+ "updated": "2026-12-02"
 }

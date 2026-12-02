@@ -2,7 +2,7 @@
  "slug": "kapa-o-pango",
  "name": "Kapa o Pango",
  "pack_version": "e2",
- "built_at": "2026-12-01T01:16:36Z",
+ "built_at": "2026-12-02T05:13:40Z",
  "researched_at": "2026-11-30T22:49:26Z",
  "qc_score": 10.0,
  "status": "withheld-chapters",
@@ -65,7 +65,7 @@
      "This is Kapa o Pango. 2000s (introduced 2005)."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (I3gbneDt-S4)",
      "Title card: Kapa o Pango · New Zealand · 2000s (introduced 2005)"
     ],
     "music": "theme (30 s)"
@@ -107,7 +107,7 @@
      "Watch for Draw of Hauora."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (I3gbneDt-S4)",
      "Captions name each signature move as it appears",
      "Formation: Staggered wedge or line facing directly across the field at the opposition."
     ],
@@ -265,7 +265,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "I3gbneDt-S4",
+   "checked_by_vision_model": true,
+   "title": "All Blacks haka vs Australia (Kapa o Pango)"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -300,8 +304,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "26 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 26,
+  "source": "28 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 28,
   "counting": "count the unmetered vocal chant with strict percussive rhythm bar out loud, then in pairs of bars",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -327,7 +331,6 @@
   "segment_order": [
    "intro",
    "context",
-   "count_in",
    "follow_along",
    "breakdown",
    "full_demo",
@@ -339,7 +342,6 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "two or more connections"
@@ -354,6 +356,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "2825852668e76080623353bc972736b2d3b52a619531c45b6df9164692b06f9b",
- "hero_checked": null
+ "input_fingerprint": "f1da51525e419e6ada31b55c0e317d328a464c92db14f1542bb717e8ff25227a",
+ "hero_checked": "pass"
 }

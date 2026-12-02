@@ -1,6 +1,6 @@
 {
  "slug": "kolkali",
- "qc_at": "2026-11-14T17:25:11Z",
+ "qc_at": "2026-12-02T04:18:36Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ceremon', 'religious']"
+   "detail": "sacred=False cues=['ceremon', 'religious'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,13 @@
   "verdict": "publish",
   "notes": "Extremely thorough, accurate profile with excellent historical context and clear physical descriptions."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "banned_phrasing",
-  "judge_score=9.25",
-  "sacred"
+  "judge_score=9.25"
  ],
  "citation": {
   "claims": 7,

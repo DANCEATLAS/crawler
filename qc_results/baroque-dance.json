@@ -1,6 +1,6 @@
 {
  "slug": "baroque-dance",
- "qc_at": "2026-11-15T17:54:34Z",
+ "qc_at": "2026-12-02T04:18:36Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ceremon', 'ancestor']"
+   "detail": "sacred=False cues=['ceremon', 'ancestor'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,13 @@
   "verdict": "publish",
   "notes": "An exemplary profile. It accurately distinguishes between the historical practice and the modern revival, provides excellent historical context, and correctly identifies the primary sources (Beauchamp-Feuillet notation) that define the field."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "banned_phrasing",
-  "judge_score=9.85",
-  "sacred"
+  "judge_score=9.85"
  ],
  "citation": {
   "claims": 6,

@@ -487,10 +487,53 @@
   ],
   "via": {
    "rhythm": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "3o5xZPp-Bpw",
+   "url": "https://www.youtube.com/watch?v=3o5xZPp-Bpw",
+   "title": "Tari Panyembrama - belajar tari(solo)",
+   "channel": "Hana Syankhara",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "A dancer demonstrates the Tari Panyembrama solo performance outdoors on grass."
+    }
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 7,
+     "topic": "teaching",
+     "observation": "Title card displaying Tari Panyembrama information.",
+     "viewpoint": "front",
+     "cannot_infer": "No movement shown",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 12,
+     "end_s": 25,
+     "topic": "movement",
+     "observation": "Dancer performs traditional Balinese welcoming dance poses with low stance and hand gestures holding a plate.",
+     "viewpoint": "front",
+     "cannot_infer": "Weight transfer details obscured by traditional skirt",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "1WeW-oimh0c",
@@ -545,6 +588,6 @@
   "polished": false,
   "file": "episodes/panyembrama.json"
  },
- "fingerprint": "baa2f87575c46f4e",
- "updated": "2026-12-01"
+ "fingerprint": "850da6798fcbd3e8",
+ "updated": "2026-12-02"
 }

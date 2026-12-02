@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "inai",
  "name": "Inai",
- "state": "building",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MY"
@@ -92,16 +92,6 @@
    "regional_variants": "The Perlis, Kedah, and Kelantan variant is a ceremonial court dance performed for children on thrones. The Perak variant is performed by palace maids in gardens during the nights of Berinai Kecil and Berinai Besar.",
    "lineage": "The dance draws from Mak Yong and Silat."
   },
-  "teaching": {
-   "basic_steps": [
-    "Continuous circular movement",
-    "Intricate finger and hand gestures",
-    "Acrobatic backward bending"
-   ],
-   "rhythm": "not described in sources",
-   "formation": "Historically performed by two men; palace maids perform in gardens.",
-   "level_notes": "Advanced: requires significant flexibility for the bending position."
-  },
   "claims": [
    {
     "text": "Inai dance or Terinai dance is a traditional Malay dance.",
@@ -182,24 +172,6 @@
    "reference_recordings": [],
    "sound_description": "The music is driven by the Gendang Terinai, featuring a rhythmic interplay of drums, gongs, and flutes, supporting the three core songs: Temang Welo, Selong, and Mak Inang."
   },
-  "movement_profile": {
-   "posture": "Standing, with an acrobatic backward arch.",
-   "footwork": "not described in sources",
-   "arms_and_hands": "Intricate finger and hand gestures.",
-   "hips_and_torso": "Continuous circular movement; torso arches backward.",
-   "formation_and_space": "Palace throne room or palace garden.",
-   "partnering": "Historically performed by two men.",
-   "tempo_feel": "not described in sources",
-   "signature_moves": [
-    {
-     "name": "Bending",
-     "description": "The dancer arches their body backward while standing until their face looks toward the floor."
-    }
-   ],
-   "levels_and_jumps": "Standing to extreme backward arch.",
-   "difficulty": "advanced",
-   "what_to_avoid": "Do not attempt the backward bending without proper physical training and supervision."
-  },
   "episode_brief": {
    "title_hook": "The Royal Bend: Inside the Inai Court Dance",
    "logline": "Discover the rare Malay court tradition of Inai, where acrobatic flexibility meets royal ceremony.",
@@ -212,39 +184,12 @@
     "The Perak palace maid variant in the flower garden.",
     "The role of the Gendang Terinai ensemble."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Understand the circular movement flow",
-     "drills": [
-      "Slow circular walking",
-      "Basic hand gesture isolation"
-     ]
-    },
-    {
-     "level": "Intermediate",
-     "goal": "Integrate Silat-inspired arm movements",
-     "drills": [
-      "Arm flow coordination",
-      "Stance maintenance"
-     ]
-    },
-    {
-     "level": "Advanced",
-     "goal": "Controlled backward arching",
-     "drills": [
-      "Spine flexibility exercises",
-      "Controlled backward leaning with support"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Ornate palace architecture",
     "Henna leaves",
     "The royal throne",
     "Intricate hand gestures in close-up"
    ],
-   "instructor_persona": "A cultural historian or traditional Malay dance practitioner.",
    "music_cue": "Gendang Terinai rhythm"
   },
   "connections": [
@@ -262,63 +207,24 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform hand gestures while seated in a supportive chair.",
-    "standing_version": "Not recommended due to balance requirements.",
-    "tempo_and_range": "Reduced tempo; focus on hand gestures only.",
-    "counts": "not described in sources",
-    "avoid": [
-     "backward bending",
-     "rapid circular movement"
-    ]
-   },
-   "children": {
-    "game_version": "A garden-based movement game focusing on the 'flower picking' aspect of the Perak variant.",
-    "duration_minutes": "3-5 minutes",
-    "counts": "not described in sources",
-    "avoid": [
-     "backward bending"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-17T20:14:03Z",
   "qc_score": 9.85
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
-  "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ],
-  "ritual_context": true
+  "have": 6,
+  "of": 6
  },
+ "teaching_withheld": "The dance is a restricted court tradition reserved for specific royal ceremonies; outsiders should observe with respect and refrain from attempting to perform the acrobatic bending without professional guidance.",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
   "gaps": 6,
-  "runtime_min": 50,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/inai.json"
  },
- "fingerprint": "02a806c2ab647ae1",
- "updated": "2026-11-24"
+ "fingerprint": "4542196830c79312",
+ "updated": "2026-12-02"
 }

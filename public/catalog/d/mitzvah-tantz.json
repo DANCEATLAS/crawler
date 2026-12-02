@@ -39,6 +39,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Mitzvah_tantz",
   "wikidata_qid": "Q2920724",
   "unesco": false,
+  "hero_video_youtube_id": "8hN9t6xKnYs",
+  "video_stack": [
+   {
+    "youtube_id": "8hN9t6xKnYs",
+    "role": "hero",
+    "title": "Bobov Wedding Reb Chaim Shulem Mitzvah Tantz",
+    "channel": "Achim",
+    "hd": true
+   },
+   {
+    "youtube_id": "NBnS8-k3_go",
+    "role": "rendition",
+    "title": "Rabbi Yoel Roth Shlit\"a Dancing Mitzvah Tantz",
+    "channel": "Yiddishe Boys",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -54,6 +71,12 @@
   "sacred_note": "The Mitzvah tantz is a solemn Hasidic wedding ritual involving prayer and traditional modest separation; non-participants should observe respectfully from designated sections.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-02T04:27:00Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "hora"
   ]
@@ -159,13 +182,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 6,
   "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
@@ -177,11 +196,11 @@
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 5,
+  "gaps": 3,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/mitzvah-tantz.json"
  },
- "fingerprint": "b7532dfe523984d4",
- "updated": "2026-12-01"
+ "fingerprint": "6b9c5ac93ef334ad",
+ "updated": "2026-12-02"
 }

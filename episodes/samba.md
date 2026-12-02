@@ -1,6 +1,6 @@
 # Samba — episode pack
 
-*Status: draft · built 2026-12-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-02 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -140,6 +140,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stiff locking of the knees or rigid torso posture that prevents natural rhythmic hip articulation
 NARRATION: Teachers of this dance warn against: getting confused with the coordination of the arms
+NARRATION: Teachers of this dance warn against: letting the heel drop down instead of staying up on the ball of the foot in the back
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rhythmic weight-shifting and upper body clapping to the 2/4 meter · For children: Call-and-response circle game mimicking leader movements in a mini-roda
 MUSIC: silence
@@ -213,6 +214,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stiff locking of the knees or rigid torso posture that prevents natural rhythmic hip articulation
 NARRATION: Teachers of this dance warn against: getting confused with the coordination of the arms
+NARRATION: Teachers of this dance warn against: letting the heel drop down instead of staying up on the ball of the foot in the back
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rhythmic weight-shifting and upper body clapping to the 2/4 meter · For children: Call-and-response circle game mimicking leader movements in a mini-roda
 MUSIC: silence
@@ -284,6 +286,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stiff locking of the knees or rigid torso posture that prevents natural rhythmic hip articulation
 NARRATION: Teachers of this dance warn against: getting confused with the coordination of the arms
+NARRATION: Teachers of this dance warn against: letting the heel drop down instead of staying up on the ball of the foot in the back
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rhythmic weight-shifting and upper body clapping to the 2/4 meter · For children: Call-and-response circle game mimicking leader movements in a mini-roda
 MUSIC: silence
@@ -329,10 +332,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-and-2-3
-Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
-Cues: step back one; take a small step forward; bring together
-Common mistakes the studied teachers name: getting confused with the coordination of the arms
+Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 4
+Cues: step back one; take a small step forward; bring together; side behind replace; ball flat; keep it up on the ball; up and over
+Common mistakes the studied teachers name: getting confused with the coordination of the arms; letting the heel drop down instead of staying up on the ball of the foot in the back
 
 Sources (8): https://en.wikipedia.org/wiki/Samba; https://www.wikidata.org/wiki/Q11403; https://pt.wikipedia.org/wiki/Samba; https://es.wikipedia.org/wiki/Samba_(música); https://fr.wikipedia.org/wiki/Samba_(musique); https://de.wikipedia.org/wiki/Samba_(Musik); https://ich.unesco.org/en/RL/00101; https://archive.org/details/potreroviewnovem10unse_2

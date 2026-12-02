@@ -1,13 +1,87 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "close or open embrace",
+      "difficulty": "not described in sources",
+      "footwork": "not described in sources",
+      "formation_and_space": "partner dance in milongas and social spaces",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "close or open embrace built on improvised walking",
+      "posture": "close or open embrace built on improvised walking",
+      "signature_moves": [
+        {
+          "description": "cuts and breaks, pauses and poses",
+          "name": "cortes y quebradas"
+        }
+      ],
+      "tempo_feel": "steady tango-rhythm based on 2x4",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "bandoneon",
+        "violin",
+        "piano",
+        "flute",
+        "guitar"
+      ],
+      "meter": "2/4 or 4/4 rhythmic time signature",
+      "mood_keywords": [
+        "nostalgia",
+        "sadness",
+        "passion"
+      ],
+      "musical_form": "ABAB or ABCAC",
+      "reference_recordings": [
+        {
+          "artist": "Rosendo Mendizábal",
+          "title": "El Entreriano"
+        }
+      ],
+      "rhythm_pattern": "2 strong beats on 4 (dos por cuatro)",
+      "sound_description": "The characteristic voice is provided by the bandoneón, playing over a strong 2/4 tango rhythm with clear, repetitive pulses and melancholic melodies.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "nostalgia, sadness, and laments for lost love"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Improvised walking step in embrace",
+        "Cortes y quebradas pauses and poses"
+      ],
+      "formation": "Partner dance in close or open embrace",
+      "level_notes": "not described in sources",
+      "rhythm": "2 strong beats on 4 (dos por cuatro)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "3900447e8c0675e24f1816e09d4a7c29bac39c05e1e76561f1f34e93c6348d9b",
+  "fingerprint": "bbb99fb29b7b9257a873ad5ab684639f27eed8a64663afdcdc86c8a090e8f1cc",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +89,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific footwork counts and step sequences characterized the early Guardia Vieja period? Evidence needed: Historical dance manuals or oral histories from early milongueros"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +118,18 @@
   ],
   "music_options": [],
   "name": "Argentine Tango",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "3d43ad19dd57cb8e",
+      "next_evidence": "Historical dance manuals or oral histories from early milongueros",
+      "question": "What specific footwork counts and step sequences characterized the early Guardia Vieja period?",
+      "source": "https://en.wikipedia.org/wiki/Argentine_tango",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources lack detailed technical breakdowns of footwork for early periods."
+    }
+  ],
+  "research_file": "research_results/argentine-tango.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +141,8 @@
   "slug": "argentine-tango",
   "sources": [
     "https://en.wikipedia.org/wiki/Argentine_tango",
-    "https://ich.unesco.org/en/RL/tango-00258"
+    "https://www.wikidata.org/wiki/Q25116",
+    "https://de.wikipedia.org/wiki/Tango_Argentino"
   ],
   "state": "researching",
   "video_evidence": []

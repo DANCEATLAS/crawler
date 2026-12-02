@@ -1,0 +1,156 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "5",
+        "game_version": "The dance itself originated as a children's competition during full-moon nights."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Competitive group format historically used by children during full-moon gatherings.",
+          "source": "https://en.wikipedia.org/wiki/Mangaliba"
+        },
+        {
+          "description": "Communal performance during circumcision ceremonies and national holidays.",
+          "source": "https://en.wikipedia.org/wiki/Mangaliba"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Historically performed in village squares during full-moon nights; often organized as competitions.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "celebratory",
+        "competitive",
+        "communal"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "Hazolahy",
+          "title": "Works by Hazolahy"
+        },
+        {
+          "artist": "Ange-lah",
+          "title": "Works by Ange-lah"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A regional Malagasy music style from the Anosy region, popularized by local artists and used to accompany both competitive and ceremonial dancing.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "The dance was historically competitive, implying varying levels of difficulty and mastery.",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "776975e380e77b1977e09d11381ceb6aa4da369f7114a7b374dbc7c178b46cba",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What is the specific rhythmic meter (e.g., 6/8 or 4/4) used by artists like Hazolahy for Mangaliba? Evidence needed: https://en.wikipedia.org/wiki/Mangaliba"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific leg and arm movements used in the competitive version of Mangaliba? Evidence needed: https://en.wikipedia.org/wiki/Mangaliba"
+    ]
+  },
+  "id": "atlas:mangaliba",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Mangaliba",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "39d4ff6934f9aa7b",
+      "next_evidence": "https://en.wikipedia.org/wiki/Mangaliba",
+      "question": "What are the specific leg and arm movements used in the competitive version of Mangaliba?",
+      "source": "https://en.wikipedia.org/wiki/Mangaliba",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention competitions but do not describe the physical mechanics required for teaching."
+    },
+    {
+      "domain": "research",
+      "id": "9726807db53e83b1",
+      "next_evidence": "https://en.wikipedia.org/wiki/Mangaliba",
+      "question": "What is the specific rhythmic meter (e.g., 6/8 or 4/4) used by artists like Hazolahy for Mangaliba?",
+      "source": "https://en.wikipedia.org/wiki/Mangaliba",
+      "status": "candidate_unreviewed",
+      "why_needed": "To recreate the sound profile accurately for a composer or student."
+    }
+  ],
+  "research_file": "research_results/mangaliba.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "mangaliba",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mangaliba",
+    "https://www.wikidata.org/wiki/Q137785844"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

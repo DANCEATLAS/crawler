@@ -1,13 +1,73 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not described in sources",
+        "duration_minutes": "5",
+        "game_version": "Hand gesture storytelling game"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not described in sources",
+        "seated_version": "Already documented in sources as a seated performance style (aparima vāvā)",
+        "standing_version": "Standing group formation with reduced range",
+        "tempo_and_range": "Slower tempo, reduced arm range"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "arms and hands describe narrative gestures (apa for gestures, rima for hands)",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "group dance, can be performed seated",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "can be performed seated or standing",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "slower rhythm",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "ukulele",
+        "guitar",
+        "to'ere",
+        "pahu"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "narrative",
+        "slower",
+        "sung",
+        "instrumental"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Characterized by a slower rhythm featuring the ukulele, sometimes the guitar, group singing, and the rhythmic beat of to'ere and pahu percussions.",
+      "tempo_bpm": "",
+      "vocal_style": "sung (in aparima himene)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Group hand and arm gesture performance (apa and rima)",
+        "Seated or standing group formation movement"
+      ],
+      "formation": "Group dance, can be performed seated or standing",
+      "level_notes": "not described in sources",
+      "rhythm": "Slower rhythm compared to oteea, accompanied by strings and percussion"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "350d4486b530d9b8e54c2d8b178b06f17ee56fc21fb7cf20ce27fc7afd6e0a32",
+  "fingerprint": "12c99ccf9b507f535c54121d5bfea799a16319937fdee2e8a1290aef98d5211d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +75,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific hand gestures correspond to individual words or myths in the aparima? Evidence needed: Ethnographic records or instructional manuals from Tahitian dance schools."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +105,18 @@
   ],
   "music_options": [],
   "name": "Aparima",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "dd6baa5eec5d204d",
+      "next_evidence": "Ethnographic records or instructional manuals from Tahitian dance schools.",
+      "question": "What specific hand gestures correspond to individual words or myths in the aparima?",
+      "source": "https://en.wikipedia.org/wiki/%CA%BBAparima",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources state hands narrate stories but do not catalogue specific gesture lexicons."
+    }
+  ],
+  "research_file": "research_results/aparima.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +127,9 @@
   },
   "slug": "aparima",
   "sources": [
-    "https://en.wikipedia.org/wiki/'Aparima",
-    "https://tahitidanceonline.com/aparima/"
+    "https://en.wikipedia.org/wiki/%CA%BBAparima",
+    "https://www.wikidata.org/wiki/Q2858132",
+    "https://fr.wikipedia.org/wiki/Aparima"
   ],
   "state": "researching",
   "video_evidence": []

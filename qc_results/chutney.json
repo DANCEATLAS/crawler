@@ -1,6 +1,6 @@
 {
  "slug": "chutney",
- "qc_at": "2026-11-28T18:47:31Z",
+ "qc_at": "2026-12-02T04:18:36Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ceremon', 'religious', 'devotional']"
+   "detail": "sacred=False cues=['ceremon', 'religious', 'devotional'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "Solid historical overview of chutney music and dance, fully backed by evidence claims. Teaching and movement sections are sparse due to source limitations."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=8.7",
-  "sacred"
+  "judge_score=8.7"
  ],
  "citation": {
   "claims": 6,

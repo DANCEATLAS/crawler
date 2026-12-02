@@ -1,0 +1,937 @@
+{
+ "slug": "belly-dance",
+ "name": "Belly dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-02T05:13:39Z",
+ "researched_at": "2026-12-02T03:53:51Z",
+ "qc_score": 9.65,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A seasoned Cairo-trained professional who emphasizes both technical precision and cultural history.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Belly dance",
+   "raqs sharqi",
+   "danse du ventre",
+   "Oriental dance",
+   "Arabic dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Belly dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Pulse of the Nile",
+     "This is Belly dance. 20th century (modern form)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (OsEDDcsvB-c)",
+     "Title card: Belly dance · Egypt · 20th century (modern form)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "While some theories suggest origins in ancient Egyptian frescoes (c. 1300 BCE) or fertility rites, the dance's documented history involves the Awalim and Ghawazi of the 18th and 19th centuries.",
+     "The modern professional form, Raqs Sharqi, was codified in Cairo's cabarets during the 1920s, blending indigenous movements with Western stage techniques."
+    ],
+    "on_screen": [
+     "Map: Egypt · Middle East",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Raqs Baladi is a social dance for celebrations like weddings.",
+     "Raqs Sharqi is a professional performance art.",
+     "Historically, movements were associated with childbirth preparation and religious festivals.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:German Belly Dancer Emily, TAF German National Bellydance Championship 2024.webm (https://upload.wikimedia.org/wikipedia/commons/1/1e/German_Belly_Dancer_Emily%2C_TAF_German_National_Bellydance_Championship_2024.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance focuses on isolations of the torso.",
+     "It features percussive hip drops and lifts, fluid figures of eight, and shimmies (vibrations).",
+     "Arms frame the body or create dramatic lines, while the feet perform traveling steps or remain grounded to support hip articulations.",
+     "Watch for Shimmy, Figure of 8."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (OsEDDcsvB-c)",
+     "Captions name each signature move as it appears",
+     "Formation: Professional is usually a solo center-stage performance; social is a communal space"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Traditionally accompanied by Middle Eastern instruments including the tablah (drum), riq (tambourine), oud (lute), qanun (zither), and ney (flute).",
+     "Modern classical Arabic music (al-jadid) is the standard for professional performances.",
+     "Listen for the tablah, riq, oud, qanun.",
+     "The pulse is 4/4 at about 90 beats a minute.",
+     "A blend of intricate percussion (tablah) and melodic improvisation (taksim) on the oud or ney, characterized by sudden shifts between slow, fluid melodies and fast, rhythmic drum solos."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Ojos Así — Shakira; Whenever, Wherever — Shakira (2001)",
+     "Waveform or rhythm-pattern graphic: Dum-tek-tek-dum-tek (Maqsum)"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The professional 'bedleh' costume consists of a beaded bra, a hip belt, and a skirt or harem pants.",
+     "Social dancing is performed in ordinary clothing.",
+     "Historical Ghawazi wore layered skirts, vests, and facial tattoos."
+    ],
+    "on_screen": [
+     "Image gallery: 7 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Badia Masabni (club owner), Samia Gamal, Taheyya Kariokka, and Hekmet Fahmy (cinema stars).",
+     "Modern figures include Khayreyya Maazin (Ghawazi) and global icons like Shakira.",
+     "Egyptian (precise, controlled), Turkish (Oryantal, influenced by Romani styles, more energetic), Lebanese (wide shimmies), and American Cabaret (uses props like veils and audience interaction).",
+     "Descended from Middle Eastern folk traditions; influenced by Romani (Ghawazi) and courtly (Awalim) performers; modern stage form influenced by Western ballet and jazz."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Belly dance is influence of Flamenco: Theorized fusion of Al-Andalus style with Romani dances in Spain.",
+     "Belly dance is variant of American Tribal Style: A modern American group improvisational form created in 1987."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Hip Drop: Lift one hip and release it sharply downward using the oblique muscles",
+     "Figure Eight: Trace a horizontal or vertical infinity loop with the hips",
+     "Count it: 4-3-2-1 / slow counting.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "From the ancient temples of Egypt to the silver screens of Cairo, discover how a dance of the 'belly' became a global phenomenon.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Mastering Isolations",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Mastering Isolations.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned Cairo-trained professional who emphasizes both technical precision and cultural history."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Straight spine, slightly tucked pelvis, soft knees, and lifted chest",
+      "Framing the body at hip or head level; soft, undulating 'snake arms'; use of zills (finger cymbals)",
+      "Primary focus; isolations including drops, lifts, circles, and shimmies"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 4-3-2-1 / slow counting. The meter is 4/4.",
+      "Rhythm pattern: Dum-tek-tek-dum-tek (Maqsum).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 62 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Hip Drop: Lift one hip and release it sharply downward using the oblique muscles",
+      "Step 2: Figure Eight: Trace a horizontal or vertical infinity loop with the hips",
+      "Footwork from the sources: Flat-footed for grounding or on the balls of the feet (relevé) for traveling; small, controlled steps",
+      "Drill: The Hip Hit: Isolating the hip without moving the upper body"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "4-3-2-1 / slow counting",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Shimmy: Rapidly alternate knee movements to create a vibration in the hips",
+      "Step 4: Chest Lift: Isolate and lift the ribcage without moving the shoulders",
+      "Drill: Chest Slides: Moving the ribcage side-to-side"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "4-3-2-1 / slow counting",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: The Basic Shimmy: Knee-driven vibration"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Overextending the lower back; moving the shoulders during hip isolations",
+      "Teachers of this dance warn against: bending forward instead of keeping posture",
+      "Teachers of this dance warn against: arching pelvis too far under or back",
+      "Teachers of this dance warn against: slanted side-to-side movement instead of pulling"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on upper body isolations: chest slides, shoulder rolls, and snake arms while seated. · For children: Follow-the-leader focusing on 'animal' movements (snake arms, camel walk)."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on upper body isolations: chest slides, shoulder rolls, and snake arms while seated.",
+      "For children: Follow-the-leader focusing on 'animal' movements (snake arms, camel walk)."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 4-3-2-1 / slow counting.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 90 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Mastering Isolations.",
+      "Raqs Baladi is a social dance for celebrations like weddings.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Fluidity and Transitions",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Fluidity and Transitions.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned Cairo-trained professional who emphasizes both technical precision and cultural history."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Straight spine, slightly tucked pelvis, soft knees, and lifted chest",
+      "Framing the body at hip or head level; soft, undulating 'snake arms'; use of zills (finger cymbals)",
+      "Primary focus; isolations including drops, lifts, circles, and shimmies"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 4-3-2-1 / slow counting. The meter is 4/4.",
+      "Rhythm pattern: Dum-tek-tek-dum-tek (Maqsum).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 62 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Snake Arms: Sinuous, undulating arm movements starting from the shoulder",
+      "Drill: Vertical Figure 8s"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "4-3-2-1 / slow counting",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Shimmy: Small, fast, continuous vibrations of the hips or ribcage",
+      "Figure of 8: Sinuous horizontal or vertical infinity loops with the hips",
+      "Drill: Snake Arms coordination"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "4-3-2-1 / slow counting",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Layering a shimmy on a walk"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Overextending the lower back; moving the shoulders during hip isolations",
+      "Teachers of this dance warn against: bending forward instead of keeping posture",
+      "Teachers of this dance warn against: arching pelvis too far under or back",
+      "Teachers of this dance warn against: slanted side-to-side movement instead of pulling"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on upper body isolations: chest slides, shoulder rolls, and snake arms while seated. · For children: Follow-the-leader focusing on 'animal' movements (snake arms, camel walk)."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on upper body isolations: chest slides, shoulder rolls, and snake arms while seated.",
+      "For children: Follow-the-leader focusing on 'animal' movements (snake arms, camel walk)."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 4-3-2-1 / slow counting.",
+      "Full tempo, the whole sequence, twice. Formation: Professional is usually a solo center-stage performance; social is a communal space"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 90 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Fluidity and Transitions.",
+      "Badia Masabni (club owner), Samia Gamal, Taheyya Kariokka, and Hekmet Fahmy (cinema stars).",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Belly dance",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Belly dance.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned Cairo-trained professional who emphasizes both technical precision and cultural history."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Straight spine, slightly tucked pelvis, soft knees, and lifted chest",
+      "Framing the body at hip or head level; soft, undulating 'snake arms'; use of zills (finger cymbals)",
+      "Primary focus; isolations including drops, lifts, circles, and shimmies"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 4-3-2-1 / slow counting. The meter is 4/4.",
+      "Rhythm pattern: Dum-tek-tek-dum-tek (Maqsum).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 62 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Chest Lift: Isolate and lift the ribcage without moving the shoulders",
+      "Step 2: Snake Arms: Sinuous, undulating arm movements starting from the shoulder"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "4-3-2-1 / slow counting",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Shimmy: Small, fast, continuous vibrations of the hips or ribcage",
+      "Figure of 8: Sinuous horizontal or vertical infinity loops with the hips"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "4-3-2-1 / slow counting",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Overextending the lower back; moving the shoulders during hip isolations",
+      "Teachers of this dance warn against: bending forward instead of keeping posture",
+      "Teachers of this dance warn against: arching pelvis too far under or back",
+      "Teachers of this dance warn against: slanted side-to-side movement instead of pulling"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on upper body isolations: chest slides, shoulder rolls, and snake arms while seated. · For children: Follow-the-leader focusing on 'animal' movements (snake arms, camel walk)."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on upper body isolations: chest slides, shoulder rolls, and snake arms while seated.",
+      "For children: Follow-the-leader focusing on 'animal' movements (snake arms, camel walk)."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 4-3-2-1 / slow counting.",
+      "Full tempo, the whole sequence, twice. Formation: Professional is usually a solo center-stage performance; social is a communal space"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 90 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Belly dance.",
+      "Descended from Middle Eastern folk traditions; influenced by Romani (Ghawazi) and courtly (Awalim) performers; modern stage form influenced by Western ballet and jazz.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 90,
+  "meter": "4/4",
+  "rhythm_pattern": "Dum-tek-tek-dum-tek (Maqsum)",
+  "instruments": [
+   "tablah",
+   "riq",
+   "oud",
+   "qanun",
+   "ney",
+   "zills"
+  ],
+  "vocal_style": "Melismatic, emotive, often following the 'tarab' tradition",
+  "musical_form": "Taksim (improvisation) followed by structured rhythmic sections",
+  "mood": [
+   "sensual",
+   "joyful",
+   "dramatic",
+   "rhythmic"
+  ],
+  "sound_description": "A blend of intricate percussion (tablah) and melodic improvisation (taksim) on the oud or ney, characterized by sudden shifts between slow, fluid melodies and fast, rhythmic drum solos.",
+  "listen_before_composing": [
+   "Ojos Así — Shakira",
+   "Whenever, Wherever — Shakira (2001)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Belly dance (Egypt). Meter 4/4. Tempo about 90 bpm. Rhythm pattern: Dum-tek-tek-dum-tek (Maqsum). Instruments: tablah, riq, oud, qanun, ney, zills. Vocal style: Melismatic, emotive, often following the 'tarab' tradition. Form: Taksim (improvisation) followed by structured rhythmic sections. Mood: sensual, joyful, dramatic, rhythmic. It should sound like this: A blend of intricate percussion (tablah) and melodic improvisation (taksim) on the oud or ney, characterized by sudden shifts between slow, fluid melodies and fast, rhythmic drum solos. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 62
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 90
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "OsEDDcsvB-c",
+   "checked_by_vision_model": false,
+   "title": "Chiftetelli Ciftiteli Chifftatelli | Darbuka Rhythms #11"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "The professional 'bedleh' costume consists of a beaded bra, a hip belt, and a skirt or harem pants. Social dancing is performed in ordinary clothing. Historical Ghawazi wore layered skirts, vests, and facial tattoos.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AJean-L%C3%A9on_G%C3%A9r%C3%B4me_011.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ARanda_Kamel_Egyptian_Bellydancer_2007_1.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ARachel_Brice_1_DSC_0126.jpeg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Jean-L%C3%A9on_G%C3%A9r%C3%B4me_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Jean-L%C3%A9on_G%C3%A9r%C3%B4me_011.jpg/1280px-Jean-L%C3%A9on_G%C3%A9r%C3%B4me_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Jean-Léon Gérôme / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJean-L%C3%A9on_G%C3%A9r%C3%B4me_011.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Randa_Kamel_Egyptian_Bellydancer_2007_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Randa_Kamel_Egyptian_Bellydancer_2007_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Judith Scheepstra / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARanda_Kamel_Egyptian_Bellydancer_2007_1.jpg",
+    "description": "Egyptian bellydancer Randa Kamel dances in the floating restaurant Nile Maxim in Cairo (2007)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Rachel_Brice_1_DSC_0126.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Rachel_Brice_1_DSC_0126.jpeg/1280px-Rachel_Brice_1_DSC_0126.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Trizek / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARachel_Brice_1_DSC_0126.jpeg",
+    "description": "Rachel Brice at the Tribal Umrah festival, Rennes August 2012"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Bailarina_de_Danza_Arabe_%28Aisha_Bellydance%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Bailarina_de_Danza_Arabe_%28Aisha_Bellydance%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Josue Hermoza / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABailarina_de_Danza_Arabe_%28Aisha_Bellydance%29.jpg",
+    "description": "Foto tomada en un teatro en Lima, Perú\nDanza con velo"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Dalilah_bailando_danza_oriental_en_la_Esfinge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/25/Dalilah_bailando_danza_oriental_en_la_Esfinge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Peter Bristow / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADalilah_bailando_danza_oriental_en_la_Esfinge.jpg",
+    "description": "Dalilah, bailarina legendaria de la época dorada del baile en Oriente Medio, bailando delante de las pirámides, en El Cairo."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/20111110_Egypt_0421_Cairo_dinner_cruise_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/20111110_Egypt_0421_Cairo_dinner_cruise_%28cropped%29.jpg/1280px-20111110_Egypt_0421_Cairo_dinner_cruise_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Dan Lundberg / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A20111110_Egypt_0421_Cairo_dinner_cruise_%28cropped%29.jpg",
+    "description": "Cairo dinner cruise. Entertainment included a bellydancer.   Bellydancers are a popular entertainment but most of the performers are imported as it is not seen as an appropriate activity for proper Egyptian women."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Maq%C4%81ma_21_%28fols._58v%E2%80%9359r%2C_double-page_spread_as_a_unit%29%2C_Maqamat_al-Harari%2C_1237.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Maq%C4%81ma_21_%28fols._58v%E2%80%9359r%2C_double-page_spread_as_a_unit%29%2C_Maqamat_al-Harari%2C_1237.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "13th century artist / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMaq%C4%81ma_21_%28fols._58v%E2%80%9359r%2C_double-page_spread_as_a_unit%29%2C_Maqamat_al-Harari%2C_1237.jpg",
+    "description": "Maqāma 21 (fols. 58v–59r, double-page spread as a unit), Maqamat al-Harari, 1237Reference: (1 January 2010). \"The Schefer Ḥarīrī: A Study in Islamic Frontispiece Design\". Arab Painting: 118, note 10. DOI:10.1163/9789004236615_011."
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:German Belly Dancer Emily, TAF German National Bellydance Championship 2024.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/German_Belly_Dancer_Emily%2C_TAF_German_National_Bellydance_Championship_2024.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Shark1989z / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:German Belly Dancer Jana Scheiermann, Leverkusen, 9th November 2024.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/German_Belly_Dancer_Jana_Scheiermann%2C_Leverkusen%2C_9th_November_2024.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Irina Gordeeva / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "Belly Dance by Leslie",
+    "url": "https://archive.org/details/411Show-BellyDanceByLeslie611",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc-sa/2.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "dance scary video arabic dancer wave elections bellydance ny",
+    "url": "https://archive.org/details/Danzaarabe-danceScaryVideoArabicDancerWaveElectionsBellydanceNy927",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Taktaba Episode 1: Repetition and Alternation",
+    "url": "https://archive.org/details/NadiraTaktabaEpisode1_RepetitionandAlternation",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/2.5/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Bauchtanz Technik kostenlose Online-Kurs Video Musik arab",
+    "url": "https://archive.org/details/Danzaarabe-BauchtanzTechnikKostenloseOnlineKursVideoMusikArab873",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Glittering beads and sequins catching the light",
+   "The rhythmic ripple of abdominal muscles",
+   "Dusty streets of Cairo vs. neon-lit cabarets"
+  ],
+  "costume_notes": "The professional 'bedleh' costume consists of a beaded bra, a hip belt, and a skirt or harem pants. Social dancing is performed in ordinary clothing. Historical Ghawazi wore layered skirts, vests, and facial tattoos.",
+  "setting_notes": "Raqs Baladi is a social dance for celebrations like weddings. Raqs Sharqi is a professional performance art. Historically, movements were associated with childbirth preparation and religious festivals.",
+  "map": {
+   "country": "Egypt",
+   "region": "Middle East",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "4-3-2-1 / slow counting",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, mirror",
+   "tempo progression: slow → half",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "keep that belly up",
+   "bend the knees",
+   "shoulders back",
+   "stretch"
+  ],
+  "common_mistakes": [
+   "bending forward instead of keeping posture",
+   "arching pelvis too far under or back",
+   "slanted side-to-side movement instead of pulling"
+  ],
+  "segment_order": [
+   "intro",
+   "context",
+   "warmup",
+   "slow_practice",
+   "breakdown"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Basic Posture",
+    "counts": "",
+    "description": "Feet under hips, knees slightly bent, pelvis in mid neutral position, shoulders back, chest lifted."
+   },
+   {
+    "name": "Plie Stretch Warmup",
+    "counts": "",
+    "description": "In and release plie with arms crossing and extending overhead."
+   },
+   {
+    "name": "Hip Side Stretch",
+    "counts": "4-3-2-1",
+    "description": "Squeezing and pushing hip to one side with knees bent for glute stretch."
+   },
+   {
+    "name": "Hip Shifts",
+    "counts": "4-3-2-1",
+    "description": "Shifting hips side to side outside regular alignment with chest still."
+   }
+  ]
+ },
+ "gaps": [
+  "the hero video's vision check"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Belly_dance",
+  "https://www.wikidata.org/wiki/Q182863",
+  "https://es.wikipedia.org/wiki/Danza_del_vientre",
+  "https://fr.wikipedia.org/wiki/Danse_orientale",
+  "https://pt.wikipedia.org/wiki/Dança_do_ventre",
+  "https://de.wikipedia.org/wiki/Orientalischer_Tanz"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "8ef1e94fe2d7fdc4ea6e4c71b0574809b4e1380003ecc18548da9860bc0bc355",
+ "hero_checked": null
+}

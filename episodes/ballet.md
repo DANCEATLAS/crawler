@@ -1,6 +1,6 @@
 # Ballet — episode pack
 
-*Status: draft · built 2026-12-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-02 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; two or more connections
 
@@ -140,6 +140,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: unsupervised young children starting intense ballet training without proper posture preparation.
+NARRATION: Teachers of this dance warn against: pulling retire to the back of the knee instead of underneath
+NARRATION: Teachers of this dance warn against: weight not centered during plié
 NARRATION: Teachers of this dance warn against: rolling in (weight shifting forward)
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper body port de bras and posture alignment exercises. · For children: Creative movement and non-demanding pre-ballet classes focusing on spatial awareness.
@@ -211,6 +213,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: unsupervised young children starting intense ballet training without proper posture preparation.
+NARRATION: Teachers of this dance warn against: pulling retire to the back of the knee instead of underneath
+NARRATION: Teachers of this dance warn against: weight not centered during plié
 NARRATION: Teachers of this dance warn against: rolling in (weight shifting forward)
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper body port de bras and posture alignment exercises. · For children: Creative movement and non-demanding pre-ballet classes focusing on spatial awareness.
@@ -281,6 +285,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: unsupervised young children starting intense ballet training without proper posture preparation.
+NARRATION: Teachers of this dance warn against: pulling retire to the back of the knee instead of underneath
+NARRATION: Teachers of this dance warn against: weight not centered during plié
 NARRATION: Teachers of this dance warn against: rolling in (weight shifting forward)
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper body port de bras and posture alignment exercises. · For children: Creative movement and non-demanding pre-ballet classes focusing on spatial awareness.
@@ -325,10 +331,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front; tempo progression: full; repetitions per step: about 4
-Cues: half-toe full-toe half-toe down; suck your abs tummy in; don't roll in
-Common mistakes the studied teachers name: rolling in (weight shifting forward)
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
+Cues: grab some space; start with a nice tandu devant; shoulders down; half-toe full-toe half-toe down; suck your abs tummy in; don't roll in
+Common mistakes the studied teachers name: pulling retire to the back of the knee instead of underneath; weight not centered during plié; rolling in (weight shifting forward)
 
 Sources (10): https://en.wikipedia.org/wiki/Ballet; https://www.wikidata.org/wiki/Q41425; https://it.wikipedia.org/wiki/Balletto; https://es.wikipedia.org/wiki/Ballet; https://fr.wikipedia.org/wiki/Ballet; https://pt.wikipedia.org/wiki/Balé; https://ich.unesco.org/en/RL/00060; https://archive.org/details/gramaticadelale00bourgoog

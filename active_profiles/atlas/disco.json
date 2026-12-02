@@ -1,24 +1,119 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex partner grips",
+          "Fast floor work",
+          "Crowded collisions"
+        ],
+        "counts": "Simple 4-beat counting",
+        "duration_minutes": "15",
+        "game_version": "Musical freeze-dance game where children move freely to disco tracks and freeze in dynamic poses when the music stops."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid turns",
+          "Knee twisting",
+          "Jumping",
+          "Extreme spinal hyperextension"
+        ],
+        "counts": "Steady 4-count steps matching the underlying rhythm.",
+        "seated_version": "Seated upper-body groove focusing on shoulder rolls, gentle arm extensions, and foot taps to the 4/4 beat.",
+        "standing_version": "Supported standing side-step and weight-shift exercise holding onto a stable ballet barre or sturdy chair.",
+        "tempo_and_range": "Reduced tempo (approx. 95-100 BPM) with restricted range of motion to protect joints."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Loose, expressive arm movements responding to the rhythm, occasional pointing or clapping on off-beats.",
+      "difficulty": "beginner",
+      "footwork": "Stepping steadily to the beat with improvised variations or structured counts depending on the specific dance style (e.g., Hustle).",
+      "formation_and_space": "Fluid spatial positioning on crowded club dance floors or aligned rows for line dances.",
+      "hips_and_torso": "Sensual, continuous swaying and pivoting of the hips and torso reflecting the driving beat.",
+      "levels_and_jumps": "Low to medium levels, primarily upright with occasional dips or turns; heavy jumping avoided on crowded floors.",
+      "partnering": "Open or closed partner connection in styles like the Hustle, allowing dynamic turns and pulls.",
+      "posture": "Upright yet relaxed and fluid, permitting easy hip movement and torso motion.",
+      "signature_moves": [
+        {
+          "description": "Bumping hips gently with a partner in time with the heavy bass beat.",
+          "name": "The Bump"
+        },
+        {
+          "description": "A highly stylized, sophisticated partner dance incorporating precise turns and syncopated steps.",
+          "name": "The Hustle"
+        },
+        {
+          "description": "Executing rigid, mechanical isolations that contrast sharply with fluid disco grooves.",
+          "name": "The Robot"
+        }
+      ],
+      "tempo_feel": "Uplifting and driving, compelling continuous motion aligned with a 120-125 BPM pulse.",
+      "what_to_avoid": "Stiff upper-body posture, ignoring the four-on-the-floor beat, and uncoordinated rapid movements in confined spaces."
+    },
+    "music_profile": {
+      "instruments": [
+        "Bass guitar",
+        "Drum kit",
+        "Electric rhythm guitar",
+        "String section",
+        "Horns",
+        "Fender Rhodes electric piano",
+        "Synthesizers"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "euphoric",
+        "energetic",
+        "grooving",
+        "hedonistic"
+      ],
+      "musical_form": "Continuous dance mix with verses, bridges, and extended breaks designed for 12-inch maxi singles.",
+      "reference_recordings": [
+        {
+          "artist": "Donna Summer",
+          "title": "I Feel Love"
+        },
+        {
+          "artist": "Gloria Gaynor",
+          "title": "Never Can Say Goodbye"
+        }
+      ],
+      "rhythm_pattern": "Four-on-the-floor bass drum with an open hissing hi-hat on the off-beat and heavy syncopated basslines.",
+      "sound_description": "A dense, driving wall of sound driven by a relentless bass drum pulse, shimmering strings, syncopated funk guitars, and soaring vocals designed for continuous dancing.",
+      "tempo_bpm": "125",
+      "vocal_style": "Soaring, heavily reverberated vocals, often doubled by horns or sung in falsetto."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Freestyle hang loose body movement",
+        "Four-on-the-floor foot tapping to the beat",
+        "Basic Hustle step pattern",
+        "Off-beat hi-hat body accentuation"
+      ],
+      "formation": "Improvised individual freestyle, crowded social pairs, or formatted line dances on a illuminated dance floor.",
+      "level_notes": "Beginners start with basic steady-beat stepping and freestyle looseness before attempting synchronized partner dances like the Hustle.",
+      "rhythm": "4/4 meter with steady four-on-the-floor bass drum beats and 16th-note hi-hat patterns at approximately 110 to 136 BPM."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "a0404fc2b5433240af8c5d568c923ba9090a6bd9c0c4f7da325787ce082abfa7",
+  "fingerprint": "39d24fb72c064b4ab5b9611015c5f94055619292c5bf3a66e774a62684a24e7c",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
       "Human BDF consent/matching, moderation and measured session synchronization",
-      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+      "Tested camera/split-screen delivery; AR remains an optional future adapter",
+      "Investigate: How can motion-tracking sensors accurately differentiate between improvised freestyle disco movement and structured hustle partner counts? Evidence needed: Pilot sensor testing data using 1970s social dance choreography samples."
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific footwork mechanics distinguished regional variants such as the Brooklyn Hustle versus the Latin Hustle? Evidence needed: Detailed archival dance manuals or video analyses from 1970s instructional television."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +140,27 @@
   ],
   "music_options": [],
   "name": "Disco",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "07258ab869f2a162",
+      "next_evidence": "Detailed archival dance manuals or video analyses from 1970s instructional television.",
+      "question": "What specific footwork mechanics distinguished regional variants such as the Brooklyn Hustle versus the Latin Hustle?",
+      "source": "https://en.wikipedia.org/wiki/Disco",
+      "status": "candidate_unreviewed",
+      "why_needed": "Detailed footwork counts are necessary for precise instructional digital modules."
+    },
+    {
+      "domain": "platform",
+      "id": "a40361c1bb454325",
+      "next_evidence": "Pilot sensor testing data using 1970s social dance choreography samples.",
+      "question": "How can motion-tracking sensors accurately differentiate between improvised freestyle disco movement and structured hustle partner counts?",
+      "source": "https://en.wikipedia.org/wiki/Disco",
+      "status": "candidate_unreviewed",
+      "why_needed": "Interactive feedback algorithms require distinct pose validation parameters."
+    }
+  ],
+  "research_file": "research_results/disco.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +172,14 @@
   "slug": "disco",
   "sources": [
     "https://en.wikipedia.org/wiki/Disco",
-    "Source: Disco on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Disco"
+    "https://www.wikidata.org/wiki/Q58339",
+    "https://es.wikipedia.org/wiki/Música_disco",
+    "https://fr.wikipedia.org/wiki/Disco",
+    "https://pt.wikipedia.org/wiki/Música_disco",
+    "https://de.wikipedia.org/wiki/Disco_(Musik)",
+    "https://archive.org/details/smash-hits-1981-01-08",
+    "https://archive.org/details/smash-hits-1979-03-22",
+    "https://archive.org/details/smash-hits-1979-01"
   ],
   "state": "researching",
   "video_evidence": []

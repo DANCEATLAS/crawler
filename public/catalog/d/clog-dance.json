@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "clog-dance",
  "name": "clog dance",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GB"
@@ -470,20 +470,106 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "LkoxEk3mm1U",
+   "url": "https://www.youtube.com/watch?v=LkoxEk3mm1U",
+   "title": "Millennium Waltz: Beginner Combos | English Clog Dance Lesson",
+   "channel": "Cloggity",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "go-two-three / step-brush-toe",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "breakdown",
+     "note": "Explaining the step-brush-toe sequence"
+    },
+    {
+     "t": "0:29",
+     "seconds": 29,
+     "segment": "slow_practice",
+     "note": "Practicing the sequence slowly with verbal counts"
+    },
+    {
+     "t": "2:24",
+     "seconds": 144,
+     "segment": "other",
+     "note": "Screen title card introducing 3 basics + step, brush, toe"
+    },
+    {
+     "t": "3:00",
+     "seconds": 180,
+     "segment": "other",
+     "note": "Screen title card introducing 2 basics + step, brush, hop, ball, heel, toe"
+    }
+   ],
+   "steps": [
+    {
+     "name": "step brush toe",
+     "counts": "1 2 3",
+     "description": "Step, brush with ball of foot, toe with tip"
+    },
+    {
+     "name": "step brush hop ball heel toe",
+     "counts": "1 2 3",
+     "description": "Combined step, brush, hop, ball, heel, and toe combination"
+    }
+   ],
+   "cues": [
+    "step, brush, toe",
+    "go, two, three"
+   ],
+   "safety": [
+    "if that hurts or if you have balance issues feel free to land on your full flat foot"
+   ],
+   "teacher_style": "The teacher demonstrates step-by-step breakdowns of clog dance combinations while facing away from the camera in front of a mirror. They verbally explain foot placements and mechanics, followed by practicing at varying tempos.",
+   "distinctive_method": "Combining rhythm counts with verbal explanations of foot-honing mechanics (like foot hinging and ball-versus-flat landing options) while facing a mirror from behind.",
+   "what_works": [
+    "breaking down each component of the footwork slowly before speeding up",
+    "showing multiple repetitions at a consistent tempo"
+   ],
+   "what_hinders": [
+    "camera angle is from behind only, making it harder to see upper body posture or front-facing visual cues"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 17,
+     "topic": "movement",
+     "observation": "Instructor demonstrates footwork starting from a standing position, lifting one foot back and executing a brush and toe tap.",
+     "viewpoint": "back, mirror visible, unknown if mirrored",
+     "cannot_infer": "weight transfer nuances and upper body posture",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 58,
+     "end_s": 110,
+     "topic": "teaching",
+     "observation": "Instructor counts aloud 'go two three' and performs repeated combinations of the step brush toe sequence.",
+     "viewpoint": "back, mirror visible, unknown if mirrored",
+     "cannot_infer": "precise timing of the musical accompaniment",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "BT9naCq0fdE",
@@ -546,6 +632,6 @@
   ],
   "file": "episodes/clog-dance.json"
  },
- "fingerprint": "32fc74e4c4976654",
- "updated": "2026-12-01"
+ "fingerprint": "e3c7dd4a8ee35ae7",
+ "updated": "2026-12-02"
 }

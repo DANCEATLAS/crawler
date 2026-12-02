@@ -1,8 +1,8 @@
 # Jhijhiya — episode pack
 
-*Status: withheld-chapters · built 2026-12-01 · judge 10.0 · 6/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-02 · judge 10.0 · 6/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An elder woman from the Musahar community who speaks with authority on the spiritual weight of the ritual.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Dance Against the Dark
 NARRATION: This is Jhijhiya. Ancient/Traditional (Living).
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (CN0Hxrmq-Ho)
 ON SCREEN: Title card: Jhijhiya · Nepal, India · Ancient/Traditional (Living)
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Women and girls dance in groups of five to fifteen.
 NARRATION: The primary movement involves rotating 'round and round' at a fixed place or while moving through the village.
 NARRATION: The dancers must balance an earthen pitcher on their heads throughout the performance.
 NARRATION: Watch for Jhijhari Balancing, Protective Rotation.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (CN0Hxrmq-Ho)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circular group formation (5-15 people) or processional movement from house to house
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -103,7 +103,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'CN0Hxrmq-Ho', 'checked_by_vision_model': True, 'title': 'Tohre Bharose Braham Baba|| Renuka Rai Jhijhiya Dance in Mero Dance Cup S4 E12 || Maithli Lokgeet'}
 Images: 4 licensed — Augustus Binu/ facebook / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); DEV / Wikimedia Commons / CC BY 3.0 (CC BY 3.0); eXploration Etoile / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Niti shah / Wikimedia Commons / CC0 (CC0)
 Footage: MISSING
 Motifs: Beams of light through pot holes, The flickering flame in the dark, The dusty village streets at twilight, The vibrant colors of Maithili dress
@@ -113,7 +113,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 26 tutorial(s) of the ritual-sacred family studied · videos studied: 26
+Source: 28 tutorial(s) of the ritual-sacred family studied · videos studied: 28
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
 Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors

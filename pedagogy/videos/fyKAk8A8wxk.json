@@ -1,0 +1,102 @@
+{
+ "youtube_id": "fyKAk8A8wxk",
+ "slug": "azerbaijani-folk-dance",
+ "dance": "Azerbaijani folk dance",
+ "title": "Azerbaijani Folk Dance classes in NYC",
+ "channel": "Elya Os",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-02T04:49:15Z",
+ "url": "https://www.youtube.com/watch?v=fyKAk8A8wxk",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher leads the class through energetic steps, demonstrating footwork and arm movements alongside the students. He maintains an enthusiastic and encouraging presence throughout the studio session.",
+  "language": "English",
+  "level": "mixed",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Class opening and title cards introducing Azerbaijani folk dance"
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [
+    "Clear demonstration by the instructor in front of the mirror"
+   ],
+   "what_hinders": [
+    "Lack of verbal breakdown or counts"
+   ]
+  },
+  "quotes": [],
+  "evidence_segments": [
+   {
+    "start_s": 3,
+    "end_s": 12,
+    "topic": "movement",
+    "observation": "Instructor and students practicing leg raises and stepping movements facing mirrors",
+    "viewpoint": "front and mirror view, unknown if mirrored",
+    "cannot_infer": "weight transfer",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": ""
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-02T04:55:02Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a promotional montage of dance classes with music playing and some dancing in a circle, but no step-by-step breakdown or instruction is given.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The video shows a group of people following an instructor in a dance studio, but there is no breakdown of steps or counting.",
+    "cannot_tell": "The video does not contain any instructional breakdown of the dance steps; it is a montage of a class in progress.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

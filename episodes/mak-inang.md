@@ -1,6 +1,6 @@
 # Mak Inang — episode pack
 
-*Status: draft · built 2026-12-01 · judge 8.95 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-02 · judge 8.95 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); the how-it-is-danced section; signature moves; the music & instruments section; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -289,7 +289,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: full; repetitions per step: about 8
 Cues: langkah kaki menapak; posisi kaki kanan ditentukan apabila kaki jatuh di atas bunyi gong; tangan dilenggang aras bahu; tangan dilenggang aras pinggang ke dada

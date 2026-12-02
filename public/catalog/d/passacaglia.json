@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "passacaglia",
  "name": "passacaglia",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ES",
@@ -256,29 +256,193 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "File:Entrevista en pasacalle de San Borja.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Entrevista_en_pasacalle_de_San_Borja.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Carmela Lock Reyna / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "Una madre de familia proveniente de Japón presente en pasacalle peruano",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEntrevista_en_pasacalle_de_San_Borja.webm",
+    "source": "commons"
+   },
+   {
+    "title": "File:Pasacalles Navideño - Municipalidad de Maipú - 2023.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Pasacalles_Navide%C3%B1o_-_Municipalidad_de_Maip%C3%BA_-_2023.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Jorgebarrios / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "El pasacalles o caravana de Navidad organizado por la Municipalidad de Maipú transitando por avenida Portales, en el barrio Pajaritos Sur. En el primer carro alegórico va el alcalde la comuna, Tomás Vodanovic. Santiago, Chile, 20 de diciembre de 2023.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APasacalles_Navide%C3%B1o_-_Municipalidad_de_Maip%C3%BA_-_2023.webm",
+    "source": "commons"
+   },
+   {
+    "title": "File:Procesión (video-converter.com).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Procesi%C3%B3n_%28video-converter.com%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "Dieguiño 01 / Wikimedia Commons / CC0",
+    "description": "En el antiguo pueblo de Pariamarca, la fiesta patronal en honor a San Antonio es un evento lleno de significado y tradición. El pasacalle del andar del santo San Antonio transforma las calles en un vibrante espectáculo de fe y comunidad. Los habitantes, vestidos con trajes típicos, acompañan la imag",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AProcesi%C3%B3n_%28video-converter.com%29.webm",
+    "source": "commons"
+   }
+  ],
   "researched_at": "2026-11-30T23:14:32Z",
   "qc_score": 9.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
    "signature_moves": "lesson",
    "lesson_plan": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "2EjKQifABew",
+   "url": "https://www.youtube.com/watch?v=2EjKQifABew",
+   "title": "Tutorial para bailar Pasacalle Ecuatoriano - Paso a Paso",
+   "channel": "Edison Anchundia (Danza Patrimonial)",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "es",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:02",
+     "seconds": 2,
+     "segment": "intro",
+     "note": "Introduction and greeting by the instructor"
+    },
+    {
+     "t": "0:20",
+     "seconds": 20,
+     "segment": "context",
+     "note": "Explanation of the musical rhythm and counting in two times"
+    },
+    {
+     "t": "0:39",
+     "seconds": 39,
+     "segment": "breakdown",
+     "note": "Teaching the basic march step"
+    },
+    {
+     "t": "2:16",
+     "seconds": 136,
+     "segment": "breakdown",
+     "note": "Teaching lateral hip movement (cadereio lateral con acento)"
+    },
+    {
+     "t": "3:47",
+     "seconds": 227,
+     "segment": "breakdown",
+     "note": "Teaching the 'va y ven con giro' step"
+    },
+    {
+     "t": "6:13",
+     "seconds": 373,
+     "segment": "breakdown",
+     "note": "Teaching the paseillo step"
+    },
+    {
+     "t": "7:20",
+     "seconds": 440,
+     "segment": "breakdown",
+     "note": "Teaching the zigzag or cruzado step"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Marcha Simple",
+     "counts": "1-2",
+     "description": "Basic marching step keeping two accents"
+    },
+    {
+     "name": "Cadereio Lateral con Asento",
+     "counts": "1-2-3-4",
+     "description": "Lateral hip movement with an accent on the fourth count"
+    },
+    {
+     "name": "Va y Ven con Giro",
+     "counts": "1-2-3-4",
+     "description": "Moving forward and backward with a turn"
+    },
+    {
+     "name": "Paseillo",
+     "counts": "1-2-3-4",
+     "description": "Walking side to side in a figure-eight pattern"
+    },
+    {
+     "name": "Zig Zag o Cruzado",
+     "counts": "1-2-3-4",
+     "description": "Crossing step moving left and right"
+    }
+   ],
+   "cues": [
+    "Un, dos",
+    "Simple",
+    "Adelante",
+    "Atrás",
+    "Giramos"
+   ],
+   "images": [
+    "como su nombre lo dice"
+   ],
+   "common_mistakes": [
+    "hacer los merengues"
+   ],
+   "teacher_style": "The teacher demonstrates step-by-step with an encouraging tone, breaking down each count and pairing movements with musical counts. He incorporates background dancers to show both male and female styling.",
+   "distinctive_method": "Breaking down steps first without music using vocal counts, then adding upper body posture (hands on waist for women, vest for men), and finally performing with background music.",
+   "what_works": [
+    "Clear verbal counting and demonstration",
+    "Presence of background dancers showing couple form"
+   ],
+   "what_hinders": [
+    "Static camera angle limits foot visibility"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher introduces the tutorial standing in front of two background dancers",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 42,
+     "end_s": 58,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the simple march in place",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight transfer details on the tiled floor",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 222,
+     "end_s": 250,
+     "topic": "movement",
+     "observation": "Teacher demonstrates lateral hip movement stepping side to side",
+     "viewpoint": "front",
+     "cannot_infer": "foot placement nuances",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "FbubGYlXgtM",
    "url": "https://www.youtube.com/watch?v=FbubGYlXgtM",
@@ -457,11 +621,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/passacaglia.json"
  },
- "fingerprint": "fdd7a1d2ca188dcf",
- "updated": "2026-12-01"
+ "fingerprint": "382316e4d81c884e",
+ "updated": "2026-12-02"
 }

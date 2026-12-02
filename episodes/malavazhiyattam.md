@@ -1,8 +1,8 @@
 # Malavazhiyattam — episode pack
 
-*Status: withheld-chapters · built 2026-12-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-02 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; notable figures
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Daughters of the Third Eye: Kerala's All-Night Paraya Ritual
 NARRATION: This is Malavazhiyattam. ancient origin.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (7-m5zCrs60U)
 ON SCREEN: Title card: Malavazhiyattam · India · ancient origin
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Sword and Stick Enactment, Sacrificial Blood Ritual.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (7-m5zCrs60U)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Open space ritual dance drama area where characters move dramatically in view of the community.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -98,7 +98,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '7-m5zCrs60U', 'checked_by_vision_model': True, 'title': 'മലവാഴിയാട്ടം /Malavazhiyattam/അനുഷ്ഠാനകല'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Natural face art drawn in bright yellow turmeric, black charcoal, and white rice powder., Crown made of woven coconut leaves and peacock feathers., Striking of a tilted chenda drum on both sides alternately., Sacred silamb metallic anklets sound during movement.
@@ -108,7 +108,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 26 tutorial(s) of the ritual-sacred family studied · videos studied: 26
+Source: 28 tutorial(s) of the ritual-sacred family studied · videos studied: 28
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
 Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors

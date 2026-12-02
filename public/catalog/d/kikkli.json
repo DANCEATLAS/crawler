@@ -285,11 +285,101 @@
    }
   ],
   "via": {
-   "signature_moves": "performance",
+   "signature_moves": "lesson",
    "rhythm": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "7zZSov4yxZ0",
+   "url": "https://www.youtube.com/watch?v=7zZSov4yxZ0",
+   "title": "Kikli lesson-4 class 7 rbse punjabi kuldeep singh",
+   "channel": "Punjabi Lectures KD Sir",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "Punjabi",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces lesson 4 on Kikli for class 7 Punjabi."
+    },
+    {
+     "t": "0:28",
+     "seconds": 28,
+     "segment": "context",
+     "note": "Reading the textbook definition and origins of the dance."
+    },
+    {
+     "t": "1:35",
+     "seconds": 95,
+     "segment": "other",
+     "note": "Reading and explaining Kikli folk song lyrics."
+    },
+    {
+     "t": "5:42",
+     "seconds": 342,
+     "segment": "other",
+     "note": "Explaining difficult vocabulary words from the chapter."
+    },
+    {
+     "t": "7:00",
+     "seconds": 420,
+     "segment": "recap",
+     "note": "Filling in blanks exercise based on the chapter."
+    }
+   ],
+   "steps": [
+    {
+     "name": "ਕੰਘੀਆਂ ਪਾਉਣਾ",
+     "description": "Two girls stand opposite each other, crossing and interlocking their hands firmly."
+    },
+    {
+     "name": "ਚੱਕਰਚੂੰਡਾ ਵਾਂਗ ਘੁੰਮਣਾ",
+     "description": "Spinning in continuous circular motions like a merry-go-round."
+    }
+   ],
+   "images": [
+    "ਚੱਕਰਚੂੰਡਾ ਇੱਕ ਝੂਲਾ ਹੈ",
+    "ਜਿਸ ਦੇ ਦੋਹਾਂ ਸਿਰਿਆਂ ਤੇ ਬੈਠ ਕੇ ਬੱਚੇ ਝੂਟੇ ਲੈਂਦੇ ਹਨ"
+   ],
+   "teacher_style": "The teacher reads through a textbook chapter on the dance, explaining the meaning of words and folk songs in Punjabi. He combines textbook reading with a video-in-picture presentation of himself and illustrations.",
+   "distinctive_method": "Teaching a folk dance entirely through a school textbook reading, vocabulary explanation, and song recitation format.",
+   "what_works": [
+    "Clear explanations of vocabulary and lyrics in Punjabi."
+   ],
+   "what_hinders": [
+    "The lesson is purely theoretical textbook reading rather than physical instruction."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 12,
+     "topic": "teaching",
+     "observation": "Teacher wearing a turban and glasses appears in a video inset talking to the camera while textbook pages are shown.",
+     "viewpoint": "front",
+     "cannot_infer": "exact classroom setup",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 45,
+     "end_s": 49,
+     "topic": "movement",
+     "observation": "An illustration shows two girls holding hands in a traditional dancing posture.",
+     "viewpoint": "front",
+     "cannot_infer": "actual dancer weight transfer",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "OvC4_lwKFSY",
@@ -350,6 +440,6 @@
   "polished": false,
   "file": "episodes/kikkli.json"
  },
- "fingerprint": "986b81aa7209e97a",
- "updated": "2026-11-26"
+ "fingerprint": "d9efb8a04f23eb85",
+ "updated": "2026-12-02"
 }

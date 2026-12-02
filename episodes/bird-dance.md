@@ -1,8 +1,8 @@
 # Bird Dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-01 · judge 9.1 · 5/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-02 · judge 9.1 · 5/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed reference footage; signature moves; the costume & setting section; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; signature moves; the costume & setting section; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Cultural historian or Yuman tradition bearer.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Bird Dance: A Night of Yuman Song
 NARRATION: This is Bird Dance. Traditional.
-ON SCREEN: Hero video, first 10 seconds (kDHpok8XKRQ)
+ON SCREEN: Hero video, first 10 seconds (KZOHfMIHth0)
 ON SCREEN: Title card: Bird Dance · USA · Traditional
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ MUSIC: underscore
 NARRATION: Dancers, typically young women (1-5), stand in a row facing the singers.
 NARRATION: The movement consists of moving backward and forward over a distance of about 15 feet.
 NARRATION: The performance is nocturnal and follows a specific sequence of songs.
-ON SCREEN: Hero video full screen, 30–45 s (kDHpok8XKRQ)
+ON SCREEN: Hero video full screen, 30–45 s (KZOHfMIHth0)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Row of 1-5 women facing singers; 15-foot path.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -100,7 +100,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'kDHpok8XKRQ', 'checked_by_vision_model': False, 'title': 'How To Do The "Birds For Some Reason" Dance |\xa0Step by Step Tutorial'}
+Hero video: {'youtube_id': 'KZOHfMIHth0', 'checked_by_vision_model': True, 'title': 'MM - Incredible Bird Dancing to an awesome song'}
 Images: 4 licensed — Joe Mabel / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Joe Mabel / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Infrogmation of New Orleans / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Villwock / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: Gourd rattles, Nocturnal desert setting, Row formation
@@ -110,7 +110,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 26 tutorial(s) of the ritual-sacred family studied · videos studied: 26
+Source: 28 tutorial(s) of the ritual-sacred family studied · videos studied: 28
 Counting: count the 5-8 time noted for some songs bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
 Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors

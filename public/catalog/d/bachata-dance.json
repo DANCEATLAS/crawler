@@ -100,6 +100,22 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "tutorials": [
+   {
+    "youtube_id": "dhHGdBBF7Xk",
+    "title": "How to Do a Bachata Basic Side to Side | Bachata Dance",
+    "channel": "Howcast",
+    "level": "general",
+    "pos": 2,
+    "neg": 0,
+    "ratio": 2.0,
+    "evidence": [
+     "you guys teach so well i love the dancing and you explain it so easy to follow thanks\n",
+     "oh wow thanks i learned so much i am on video 34 :)\n"
+    ],
+    "lesson_status": "in_review"
+   }
+  ],
   "related_slugs": [
    "bolero",
    "merengue",
@@ -391,24 +407,167 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "VALERIA Bachata Dance Performance At TSR TYSONS",
+    "url": "https://archive.org/details/youtube-LWXklkGlcys",
+    "year": 2022,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "",
+    "source": "archive"
+   },
+   {
+    "title": "Jana\"Instrumental Waray Waray Chacha\"Bachata dance festival #DonMackieAlyasWaray",
+    "url": "https://archive.org/details/83354985-2575617039365107-1385332952476418048-n",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Jana\"Instrumental Waray Waray Chacha\"Bachata dance festival #DonMackieAlyasWaray ",
+    "source": "archive"
+   },
+   {
+    "title": "claim11",
+    "url": "https://archive.org/details/claim11_202206",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "bachata dance performance video from moscow shared claiming robot dance performance",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-11-30T22:43:31Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "dhHGdBBF7Xk",
+   "url": "https://www.youtube.com/watch?v=dhHGdBBF7Xk",
+   "title": "How to Do a Bachata Basic Side to Side | Bachata Dance",
+   "channel": "Howcast",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8 / 1-2-3-tap",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title screen introducing Bachata Dance Steps"
+    },
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "breakdown",
+     "note": "Instructors demonstrate the basic step side to side counting aloud"
+    },
+    {
+     "t": "0:17",
+     "seconds": 17,
+     "segment": "layering",
+     "note": "Female instructor breaks down hip movement on counts 4 and 8"
+    },
+    {
+     "t": "0:36",
+     "seconds": 36,
+     "segment": "breakdown",
+     "note": "Demonstration repeated facing backwards"
+    },
+    {
+     "t": "0:59",
+     "seconds": 59,
+     "segment": "music_practice",
+     "note": "Demonstration of side to side basic with music in closed position"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Bachata Basic Side to Side",
+     "counts": "1-2-3-tap, 5-6-7-tap",
+     "description": "Three steps to one side followed by a tap with a hip check, then repeat to the other side."
+    }
+   ],
+   "cues": [
+    "1, 2, 3, tap",
+    "5, 6, 7, tap",
+    "figure 8 for the hips"
+   ],
+   "images": [
+    "figure 8 for the hips"
+   ],
+   "teacher_style": "The instructors break down the basic side-to-side steps and hip movements clearly while facing front and back. They provide separate focus for male and female mechanics before demonstrating the steps together.",
+   "distinctive_method": "Turning around to demonstrate from the back view so students can follow along directly without reversing left and right mentally.",
+   "what_works": [
+    "Clear counts",
+    "Demonstration from both front and back angles",
+    "Separate focus on hip movements"
+   ],
+   "what_hinders": [
+    "No slow-motion breakdown of footwork"
+   ],
+   "evidence": [
+    {
+     "start_s": 5,
+     "end_s": 17,
+     "topic": "movement",
+     "observation": "Instructors perform side to side steps facing the camera while counting",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight distribution between feet",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 20,
+     "end_s": 33,
+     "topic": "teaching",
+     "observation": "Female instructor isolates hip movement while male instructor stands by",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "subtle muscle activation",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 38,
+     "end_s": 52,
+     "topic": "movement",
+     "observation": "Instructors turn around and demonstrate steps from the back view",
+     "viewpoint": "back, unmirrored",
+     "cannot_infer": "partner connection details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 105,
+     "end_s": 133,
+     "topic": "movement",
+     "observation": "Instructors dance together in closed position to music, changing angles",
+     "viewpoint": "front and side, unmirrored",
+     "cannot_infer": "hand pressure and tension",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -418,6 +577,6 @@
   "polished": false,
   "file": "episodes/bachata-dance.json"
  },
- "fingerprint": "068846946c6f4f16",
- "updated": "2026-12-01"
+ "fingerprint": "0162552f77dc4657",
+ "updated": "2026-12-02"
 }

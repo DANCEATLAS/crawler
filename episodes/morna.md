@@ -1,6 +1,6 @@
 # morna — episode pack
 
-*Status: draft · built 2026-12-01 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-02 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage; the costume & setting section; what to avoid / common mistakes
 
@@ -315,9 +315,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 22 tutorial(s) of the ballroom-partner family studied · videos studied: 22
+Source: 25 tutorial(s) of the ballroom-partner family studied · videos studied: 25
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: walk walk; triple step; step point; side by side; quick quick slow; push with the palm; use your right arm; slightly activate the arm; side with the left; bring it in; switch weight; change weight onto the left
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
+Cues: walk walk; triple step; slow slow quick quick; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; step point; side by side; quick quick slow; push with the palm
 
 Sources (7): https://en.wikipedia.org/wiki/Morna_(music); https://www.wikidata.org/wiki/Q502535; https://es.wikipedia.org/wiki/Morna; https://fr.wikipedia.org/wiki/Morna; https://pt.wikipedia.org/wiki/Morna; https://ich.unesco.org/en/RL/01469; https://archive.org/details/WWS_1932110201

@@ -1,0 +1,115 @@
+{
+ "youtube_id": "LQgZTBkXtNI",
+ "slug": "dunhuang-dance",
+ "dance": "Dunhuang dance",
+ "title": "Elegant Demeanour of Chinese Classical Dance Dunhuang Dance Master Class: Phase One in Beijing",
+ "channel": "Huan Dance Master Class",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-02T04:40:36Z",
+ "url": "https://www.youtube.com/watch?v=LQgZTBkXtNI",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher demonstrates positions alongside the students and provides hands-on adjustments for hand and arm placement. She breaks down movements clearly while leading a large group of students in a master class setting.",
+  "language": "Chinese",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "full_demo",
+    "note": "Students performing seated Dunhuang dance movements with mudra hand gestures."
+   },
+   {
+    "t": "0:07",
+    "segment": "full_demo",
+    "note": "Students demonstrating standing balance poses with extended leg and arms."
+   },
+   {
+    "t": "0:43",
+    "segment": "other",
+    "note": "Teacher leading students seated on the floor through arm and hand exercises."
+   },
+   {
+    "t": "0:57",
+    "segment": "other",
+    "note": "Teacher giving physical corrections to a student's arm position."
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [
+    "Clear visual demonstration by the teacher",
+    "Group practice structure"
+   ],
+   "what_hinders": [
+    "No spoken breakdown with counting audible in the excerpt"
+   ]
+  },
+  "quotes": [],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 6,
+    "topic": "movement",
+    "observation": "Group of dancers seated on the floor performing coordinated hand gestures and upper body curves.",
+    "viewpoint": "front, mirror visible",
+    "cannot_infer": "exact mudra finger positioning",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Combining large-scale group choreography demonstrations with individual tactile corrections during master class sessions."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-02T04:51:29Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video is a performance and montage of master class clips without step-by-step breakdown or counting.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video is a performance and a montage of a master class, not a step-by-step tutorial.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

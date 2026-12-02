@@ -2,7 +2,7 @@
  "slug": "charleston",
  "name": "Charleston",
  "pack_version": "e2",
- "built_at": "2026-12-01T01:16:36Z",
+ "built_at": "2026-12-02T05:13:40Z",
  "researched_at": "2026-11-30T23:35:47Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -834,12 +834,12 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back",
+   "views used by most teachers: front, mirror, back",
    "tempo progression: slow → full",
    "repetitions per step: about 8"
   ],
@@ -856,9 +856,25 @@
   "segment_order": [
    "intro",
    "follow_along",
-   "breakdown"
+   "breakdown",
+   "full_demo"
   ],
   "steps_as_taught": [
+   {
+    "name": "Double Tap",
+    "counts": "",
+    "description": "Double tap footwork sequence with arms"
+   },
+   {
+    "name": "Bounce & Twists",
+    "counts": "",
+    "description": "Lower body bouncing and twisting movement"
+   },
+   {
+    "name": "Basic, Arms & More",
+    "counts": "",
+    "description": "Basic Charleston steps combined with arm styling"
+   },
    {
     "name": "Basic Charleston step",
     "counts": "5-6-7-8",
@@ -898,6 +914,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "401d82c37495e05f5312626ca42ceb9f7e0daaca55094cc379856e04916db31f",
+ "input_fingerprint": "8897f7378dfb5e47899ae1cbef20537c0cc20dac8951779a5440951c85cde4ca",
  "hero_checked": null
 }

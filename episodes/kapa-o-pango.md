@@ -1,8 +1,8 @@
 # Kapa o Pango — episode pack
 
-*Status: withheld-chapters · built 2026-12-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-02 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A respectful Māori cultural and sporting educator who emphasizes intent, dignity, and protocol.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Breath of the Black Jersey: The Story of Kapa o Pango
 NARRATION: This is Kapa o Pango. 2000s (introduced 2005).
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (I3gbneDt-S4)
 ON SCREEN: Title card: Kapa o Pango · New Zealand · 2000s (introduced 2005)
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 NARRATION: The performance is led by a kaea and involves aggressive posture, synchronized foot stamping, arm slaps, exaggerated facial expressions, and vocal shouting.
 NARRATION: It ends with a signature gesture of drawing hand across the chest/neck to pull hauora (vital breath) into the heart and lungs, ending on an explosive 'Ha'.
 NARRATION: Watch for Draw of Hauora.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (I3gbneDt-S4)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Staggered wedge or line facing directly across the field at the opposition.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -99,7 +99,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'I3gbneDt-S4', 'checked_by_vision_model': True, 'title': 'All Blacks haka vs Australia (Kapa o Pango)'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Silver fern emblems on black jerseys., Intense eye contact and facial expressions (pūkana)., Stadium floodlights illuminating heavy grass pitch.
@@ -109,7 +109,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 26 tutorial(s) of the ritual-sacred family studied · videos studied: 26
+Source: 28 tutorial(s) of the ritual-sacred family studied · videos studied: 28
 Counting: count the unmetered vocal chant with strict percussive rhythm bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
 Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors

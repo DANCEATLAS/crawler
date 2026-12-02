@@ -1,13 +1,102 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Provocative partner grinding",
+          "Explicit lyrics in music selection"
+        ],
+        "counts": "Use 'Boom-Ch-Boom-Chik' vocalizations to teach the rhythm.",
+        "duration_minutes": "15",
+        "game_version": "Musical Statues: Dance to the dembow beat and freeze when the 'kick' stops."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep forward bends",
+          "Rapid pelvic thrusts",
+          "Unsupported grinding"
+        ],
+        "counts": "Focus on the 1 and 3 of the 4/4 beat for simplicity.",
+        "seated_version": "Perform hip circles and rhythmic torso sways while seated; use hands on thighs for stability.",
+        "standing_version": "Hold onto a stable barre or chair while performing gentle hip isolations; avoid deep leaning.",
+        "tempo_and_range": "Reduce tempo to 70-80% of original; limit the range of pelvic motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Often placed on the knees (for the follower) or used for balance and gesturing in freestyle.",
+      "difficulty": "beginner",
+      "footwork": "Small, rhythmic steps or weight shifts that support hip movement; not footwork-intensive.",
+      "formation_and_space": "Close-contact partner dancing or informal solo dancing in crowded club settings.",
+      "hips_and_torso": "The primary focus; involves circular grinding, 'pelvic thrusts', and rhythmic shaking (perreo).",
+      "levels_and_jumps": "Mostly low levels; no significant jumps.",
+      "partnering": "The 'perreo' involves the man behind the woman in a grinding position.",
+      "posture": "Low center of gravity, knees bent, torso often tilted forward.",
+      "signature_moves": [
+        {
+          "description": "A grinding dance where the woman leans forward and the man dances closely behind her.",
+          "name": "Perreo"
+        }
+      ],
+      "tempo_feel": "Heavy and grounded, emphasizing the 'and' of the beat.",
+      "what_to_avoid": "Avoid stiff upright posture; the dance requires fluid hip and lower back movement."
+    },
+    "music_profile": {
+      "instruments": [
+        "Drum machine",
+        "Synthesizer",
+        "Sampler",
+        "Electronic keyboard",
+        "Timbales"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "Energetic",
+        "Provocative",
+        "Urban",
+        "Rhythmic"
+      ],
+      "musical_form": "Verse-chorus structure with repetitive hooks",
+      "reference_recordings": [
+        {
+          "artist": "Daddy Yankee",
+          "title": "Gasolina"
+        },
+        {
+          "artist": "Shabba Ranks",
+          "title": "Dem Bow"
+        },
+        {
+          "artist": "Luis Fonsi ft. Daddy Yankee",
+          "title": "Despacito"
+        }
+      ],
+      "rhythm_pattern": "Tresillo (3+3+2) snare over a steady kick",
+      "sound_description": "A heavy, driving electronic bass drum on every beat, punctuated by a syncopated snare that creates a 'galloping' feel. Vocals are often aggressive or highly rhythmic, delivered in Spanish slang.",
+      "tempo_bpm": "90",
+      "vocal_style": "Toasting, rapping, and melodic singing in Spanish"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Find the dembow pulse: a steady 4/4 kick with a syncopated 'boom-ch-boom-chik' snare.",
+        "Adopt a low, grounded stance with knees slightly bent.",
+        "Isolate the hips for a rhythmic grinding or 'perreo' motion.",
+        "In partner work, the 'follower' leans forward with hands on knees.",
+        "The 'leader' stays behind, matching the follower's hip rhythm."
+      ],
+      "formation": "Partner grinding or solo freestyle",
+      "level_notes": "Beginners should focus on hip isolations and finding the 'back-heavy' syncopation of the snare.",
+      "rhythm": "3+3+2 (tresillo) snare pattern over a 4/4 kick drum"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "73f046051c37be899959e066a3f31fa9a4cc87e4dcaf407205512f27e2890577",
+  "fingerprint": "2abf03af4bc500ea712099df0f5b1846e78012b18f6298aa5c410457dfd06d40",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +104,6 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -33,7 +119,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific hand placements and weight distributions for the 'follower' in traditional perreo? Evidence needed: https://pt.wikipedia.org/wiki/Reggaeton"
     ]
   },
   "id": "atlas:reggaeton",
@@ -44,8 +131,18 @@
   ],
   "music_options": [],
   "name": "Reggaeton",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "4e2f40e5918dd3b5",
+      "next_evidence": "https://pt.wikipedia.org/wiki/Reggaeton",
+      "question": "What are the specific hand placements and weight distributions for the 'follower' in traditional perreo?",
+      "source": "https://pt.wikipedia.org/wiki/Reggaeton",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources describe the general posture but lack the mechanical detail needed for safe and accurate instructional modeling."
+    }
+  ],
+  "research_file": "research_results/reggaeton.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +154,11 @@
   "slug": "reggaeton",
   "sources": [
     "https://en.wikipedia.org/wiki/Reggaeton",
-    "Source: Reggaeton on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Reggaeton"
+    "https://www.wikidata.org/wiki/Q202930",
+    "https://es.wikipedia.org/wiki/Reguetón",
+    "https://fr.wikipedia.org/wiki/Reggaeton",
+    "https://pt.wikipedia.org/wiki/Reggaeton",
+    "https://de.wikipedia.org/wiki/Reggaeton"
   ],
   "state": "researching",
   "video_evidence": [

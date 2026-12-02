@@ -1,0 +1,162 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Intense core thrusts",
+          "High-tempo exhaustion"
+        ],
+        "counts": "Basic slow walking counts.",
+        "duration_minutes": "two to three minutes",
+        "game_version": "Group walking and arm-positioning game mimicking spring rain."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid pelvic thrusts",
+          "Deep forward waist bends",
+          "Brisk steps"
+        ],
+        "counts": "Slow 4-count entry and sway.",
+        "seated_version": "Seated upper-body sway with inverted triangle hand placement and shoulder opening.",
+        "standing_version": "Supported standing sway with reduced waist bend and slow foot steps.",
+        "tempo_and_range": "Reduced tempo and limited spinal range of motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Inverted triangle hand placement and slow sway",
+          "source": "https://en.wikipedia.org/wiki/Bihu_dance"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Ability to maintain a slight forward waist bend while standing",
+          "source": "https://en.wikipedia.org/wiki/Bihu_dance"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Group performance featuring young men and women",
+          "source": "https://en.wikipedia.org/wiki/Bihu_dance"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Rapid hand movements, with hands placed above hips and palms facing outwards to form an inverted triangle.",
+      "difficulty": "intermediate",
+      "footwork": "Brisk steps.",
+      "formation_and_space": "Performed in groups of young men and women.",
+      "hips_and_torso": "Swaying from the waist, followed by alternating thrusts of the pelvis and breasts as tempo increases.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Women bend slightly forward from the waist with shoulders open and legs slightly apart.",
+      "signature_moves": [
+        {
+          "description": "Women alternatively thrust forward their pelvis and breasts in tune with accelerating music.",
+          "name": "Pelvic and breast thrust"
+        }
+      ],
+      "tempo_feel": "Starts slow and picks up in tempo.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "double-headed dhol",
+        "horn-pipes",
+        "flutes"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "joyful",
+        "vigorous",
+        "romantic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Driven by double-headed dhol drums, horn-pipes, and flutes, the music builds in tempo to mimic the sound of rain and thunder.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Slowly walk into the performance space in a group",
+        "Place hands above hips with palms facing outwards in an inverted triangular shape",
+        "Sway and bend slightly forward from the waist with legs slightly apart",
+        "Thrust breasts and pelvis alternatively as music tempo increases"
+      ],
+      "formation": "Group of young men and women",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "0f65a9ccceec73a70a1498e6d3aa11b9b24795469457326d405b09912e88f5ef",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: feedback_rules",
+      "Investigate: What are the exact rhythmic counts and footwork weight-transfers used during the acceleration phase of the dhol? Evidence needed: Ethnomusicological field studies of Assamese folk traditions."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:bihu-dance-india",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Bihu Dance",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "543d6c51d84b4f86",
+      "next_evidence": "Ethnomusicological field studies of Assamese folk traditions.",
+      "question": "What are the exact rhythmic counts and footwork weight-transfers used during the acceleration phase of the dhol?",
+      "source": "https://en.wikipedia.org/wiki/Bihu_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required for precise instructional breakdown."
+    }
+  ],
+  "research_file": "research_results/bihu-dance-india.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "bihu-dance-india",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bihu_dance",
+    "https://www.wikidata.org/wiki/Q3351768"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

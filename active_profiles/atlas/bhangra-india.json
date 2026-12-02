@@ -1,0 +1,154 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "acrobatic jumps",
+          "overexertion"
+        ],
+        "counts": "Simple 4/4 syncopated beat",
+        "duration_minutes": "3",
+        "game_version": "Call-and-response shouting of refrains like Bale-Bale with rhythmic marching"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "deep knee bends",
+          "high leaps",
+          "balance challenges"
+        ],
+        "counts": "4-count syncopated pulse matching the dhol beat",
+        "seated_version": "Seated arm thrusts, shoulder rolls, and torso bends matching the vocal boliyan rhythm",
+        "standing_version": "Supported stepping without deep knee bends or high leaps",
+        "tempo_and_range": "Reduced tempo with a controlled range of motion"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Upraised, thrusting arm movements and dynamic shoulder actions",
+      "difficulty": "intermediate",
+      "footwork": "Vigorous kicks, leaps, and dynamic stepping patterns synchronized to drum beats",
+      "formation_and_space": "Traditional open circle in village spaces; organized lines or formations on stage",
+      "hips_and_torso": "Active bends and powerful torso twists",
+      "levels_and_jumps": "High-energy aerial jumps paired with low torso bends",
+      "partnering": "Solo or group formation without closed-couple partner holds",
+      "posture": "Upright with slightly bent knees, engaging the core for explosive movement",
+      "signature_moves": [
+        {
+          "description": "Explosive leg extensions and high jumps paired with upward arm thrusts",
+          "name": "Vigorous Kicks and Leaps"
+        },
+        {
+          "description": "Rhythmic shrugging and thrusting of the shoulders to the beat of the dhol",
+          "name": "Shoulder Thrusts"
+        }
+      ],
+      "tempo_feel": "Fast and enlivening",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "dhol",
+        "cymbals",
+        "chimta"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "exuberant",
+        "energetic",
+        "virile",
+        "joyful"
+      ],
+      "musical_form": "Call-and-response couplets punctuated by enlivening drum phrases",
+      "reference_recordings": [],
+      "rhythm_pattern": "Syncopated swinging rhythmic character with accents on weak beats",
+      "sound_description": "A heavy double-headed dhol drum struck with a blunt stick and fingers, generating a syncopated, swinging pulse punctuated by sharp vocal shouts and short folk couplets.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Short folk song couplets (boliyan/boll/dhola) followed by shouted refrains like Bale-Bale, Oai-Oai, and U hun-Uhun"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Vigorous leg kicks",
+        "Leaps and explosive jumps",
+        "Body bends with torso action",
+        "Upraised and thrusting arm movements",
+        "Shoulder shrugging and thrusting"
+      ],
+      "formation": "Circle in traditional village settings; linear rows in modern stage competitions",
+      "level_notes": "Requires high cardiovascular endurance, leg strength, and precise coordination with drum accents.",
+      "rhythm": "Syncopated, swinging dhol rhythm with accents on weak beats"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "3cefa3ff7c61502c49310dbb00c94db2687c9444df88734c4b7ec196a459bff4",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do traditional village circle spatial formations transition into linear competitive stage choreography in contemporary events? Evidence needed: Field recordings of rural Gurdaspur performances versus modern competition stage entries."
+    ]
+  },
+  "id": "atlas:bhangra-india",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Bhangra",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "b95b0b072deb1c31",
+      "next_evidence": "Field recordings of rural Gurdaspur performances versus modern competition stage entries.",
+      "question": "How do traditional village circle spatial formations transition into linear competitive stage choreography in contemporary events?",
+      "source": "https://en.wikipedia.org/wiki/Bhangra_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Stage blocking requires spatial mechanics that text descriptions alone do not fully resolve."
+    }
+  ],
+  "research_file": "research_results/bhangra-india.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "bhangra-india",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bhangra_(dance)",
+    "https://www.wikidata.org/wiki/Q13479601",
+    "https://archive.org/details/celebrationoflif0000pani"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

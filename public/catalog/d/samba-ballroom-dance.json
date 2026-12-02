@@ -82,6 +82,17 @@
      "GREAT TEACHER!"
     ],
     "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "RGN5UJTP-0U",
+    "title": "Learn Brazilian Samba in 5 minutes!",
+    "channel": "Sambaliscious",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -446,6 +457,127 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "ZkC_EjZl9z0",
+   "url": "https://www.youtube.com/watch?v=ZkC_EjZl9z0",
+   "title": "SAMBA NO PÉ - APRENDER DO ZERO",
+   "channel": "Dance Tudo - Rodrigo Scherer",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "Portuguese",
+   "counting_scheme": "1-2-3 / tum-tum / trás-frente-trás",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to the samba no pé tutorial."
+    },
+    {
+     "t": "0:50",
+     "seconds": 50,
+     "segment": "breakdown",
+     "note": "Explanation of foot terminology as white and grey foot."
+    },
+    {
+     "t": "2:16",
+     "seconds": 136,
+     "segment": "slow_practice",
+     "note": "Practicing single-foot weight shifts backward step by step."
+    },
+    {
+     "t": "4:00",
+     "seconds": 240,
+     "segment": "music_practice",
+     "note": "Practicing movements along with metronome beats."
+    },
+    {
+     "t": "4:50",
+     "seconds": 290,
+     "segment": "breakdown",
+     "note": "Teaching stationary foot transitions without traveling."
+    },
+    {
+     "t": "6:05",
+     "seconds": 365,
+     "segment": "music_practice",
+     "note": "Practicing count-based weight shifts with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Samba no pé basic weight transfer",
+     "counts": "1",
+     "description": "Stepping half a foot backward and transferring weight to the moving foot."
+    },
+    {
+     "name": "Trás-frente-trás",
+     "counts": "1-2-3",
+     "description": "Alternating footwork pattern moving backward and forward."
+    }
+   ],
+   "cues": [
+    "pé branco e pé cinza",
+    "meio pé",
+    "trás, frente, trás"
+   ],
+   "common_mistakes": [
+    "Walking backward instead of taking half-steps",
+    "Doing two consecutive steps with the front leg"
+   ],
+   "teacher_style": "The teacher explains basic movements with structured steps and precise visual demonstrations. He breaks down weight transfer and foot placement clearly for absolute beginners.",
+   "distinctive_method": "Using the color of the shoes (white and grey) instead of left and right foot terminology to simplify instruction.",
+   "what_works": [
+    "Breaking down steps into half-foot movements",
+    "Using visual distinctions like white and grey shoes"
+   ],
+   "what_hinders": [
+    "Lengthy explanations before practicing"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 8,
+     "topic": "teaching",
+     "observation": "Teacher stands facing the camera and introduces the lesson with hand gestures.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact footwork details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 102,
+     "end_s": 110,
+     "topic": "movement",
+     "observation": "Teacher turns to the side to demonstrate backward stepping posture.",
+     "viewpoint": "side, unmirrored",
+     "cannot_infer": "weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 220,
+     "end_s": 230,
+     "topic": "movement",
+     "observation": "Teacher demonstrates alternating backward weight shifts.",
+     "viewpoint": "side, unmirrored",
+     "cannot_infer": "foot pressure",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 405,
+     "end_s": 415,
+     "topic": "teaching",
+     "observation": "Teacher counts along with a metronome sound while stepping in profile view.",
+     "viewpoint": "side, unmirrored",
+     "cannot_infer": "timing precision",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -457,6 +589,6 @@
   "polished": false,
   "file": "episodes/samba-ballroom-dance.json"
  },
- "fingerprint": "180df9f6621a37d7",
- "updated": "2026-12-01"
+ "fingerprint": "e84a0875d9d4f652",
+ "updated": "2026-12-02"
 }

@@ -35,6 +35,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Malavazhiyattam",
   "wikidata_qid": "Q116966737",
   "unesco": false,
+  "hero_video_youtube_id": "7-m5zCrs60U",
+  "video_stack": [
+   {
+    "youtube_id": "7-m5zCrs60U",
+    "role": "hero",
+    "title": "മലവാഴിയാട്ടം /Malavazhiyattam/അനുഷ്ഠാനകല",
+    "channel": "Darsanam Media",
+    "hd": true
+   },
+   {
+    "youtube_id": "G1VpaqOZuZg",
+    "role": "rendition",
+    "title": "Malavazhiyattom part-2,Indian Tribal Dance",
+    "channel": "suresh kumar",
+    "hd": false
+   },
+   {
+    "youtube_id": "vZacYJ2DyRU",
+    "role": "rendition",
+    "title": "പൂങ്കുന്നം മലവാഴിയാട്ടം Part 4 #malavazhiyattam #thrissur",
+    "channel": "SAJITH K A ",
+    "hd": true
+   },
+   {
+    "youtube_id": "cJkSoTTIpCI",
+    "role": "rendition",
+    "title": "മലവാഴിയാട്ടം ❤🔥  videoNo 44 #Malavayattam #malavazhiyaattam #malavazhyattam",
+    "channel": "Akshay Anilkumar",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -50,6 +81,12 @@
   "sacred_note": "Malavazhiyattam is a sacred ritual dance drama of the Paraya community performed to worship household deities. Outsiders must respect its sacred ritual context, including sensitive animal sacrifical rites such as chicken blood offering.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-02T04:26:39Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "thirra"
   ]
@@ -166,13 +203,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 6,
   "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
@@ -184,11 +217,11 @@
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/malavazhiyattam.json"
  },
- "fingerprint": "926a8d59fc628287",
- "updated": "2026-12-01"
+ "fingerprint": "f059d766017fa73b",
+ "updated": "2026-12-02"
 }

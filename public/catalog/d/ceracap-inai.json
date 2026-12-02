@@ -42,8 +42,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-21",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -51,7 +51,6 @@
   "last_researched_at": "2026-11-21T18:25:38Z",
   "pipeline_version": "v3.3",
   "profile_long": "Ceracap Inai is a significant cultural artifact of the Johor region, specifically rooted in the Muar District. Its historical lineage is tied to the final days of the Malacca Sultanate. According to local tradition, the dance emerged during the period when Sultan Mahmud Shah retreated to Sungai Muar following the fall of Malacca. Originally a courtly entertainment performed exclusively for the Sultan and high-ranking state dignitaries, the dance's movements are infused with 'worship duli'—gestures of profound respect, forgiveness, and humility. This royal heritage transitioned over centuries into the folk tradition observed today, where the 'King of the Day' (the groom) and his bride receive the honors once reserved for monarchs.\n\nHow it is danced involves a precise arrangement of performers and symbolic objects. Dancers carry 'Golden Flowers' and lit candles, which serve as visual metaphors for happiness, well-being, and the 'rays' of a bright future. The performance can be executed by an odd number of dancers, by male-female pairs, or by an all-female ensemble. Typically, a troupe consists of five to eight individuals. The presence of fire—the lit candles—requires a steady hand and controlled posture, emphasizing the discipline inherent in its palace origins. The choreography is centered on the Muar District, particularly the village of Kampung Baru Lenga, which remains a primary custodian of the style.\n\nMusic and instruments are central to the atmosphere of Ceracap Inai, though the specific instrumental lineup is often consistent with other Johor Malay folk traditions such as the Ghazal or traditional percussion ensembles. The rhythm supports the slow, deliberate movements required to keep the candles upright. The setting is almost always ceremonial, taking place on a decorated stage or in front of the wedding dais (pelamin). The costume typically reflects traditional Malay formal wear, often including the Baju Kurung or Baju Kebaya for women and Baju Melayu for men, adorned with traditional textiles that catch the light of the candles.\n\nOccasions and meaning for Ceracap Inai are deeply tied to the social fabric of Johor. While it began as a political act of loyalty to a retreating Sultan, it has evolved into a celebratory rite of passage. The candles do not merely provide light; they symbolize the spiritual and emotional illumination of the new couple. By performing this dance, the community bestows a sense of historical gravity and royal dignity upon the wedding ceremony. Notable figures in the dance's history are the practitioners of Kampung Baru Lenga, who have maintained the specific regional nuances of the Muar style against the pressures of modernization.\n\nRegional variants of the dance exist, but the version from Batu 28, Lenga, is considered the most famous and representative. The lineage of the dance shows a clear path from the 16th-century Malaccan court to the rural villages of Johor. It stands as a living link to the Sultanate's history, preserving the aesthetics of the Muar riverine culture. Despite its folk status, it retains the 'worship' elements that distinguish it from more casual social dances, making it a formal, reverent display of Malay heritage.",
-  "needs_eyes_on": true,
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -242,32 +241,74 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
+  "via": {
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "W213NQC7iCg",
+   "url": "https://www.youtube.com/watch?v=W213NQC7iCg",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "indoor stage with blue lighting, ornate carved wooden backdrop panel and draped curtains",
+    "dancers": "four women, group",
+    "formation_and_space": "horizontal line shifting to kneeling formations and staggered positions across the stage",
+    "posture": "upright torso when standing, bending knees to lower into deep kneeling positions",
+    "footwork": "small gliding steps, pivoting turns, and dropping smoothly to the knees on the beat",
+    "arms_and_hands": "arms extended outward at shoulder height or raised, holding small decorative candleholders with lit candles and golden flower arrangements",
+    "hips_and_torso": "slight upper body tilts and controlled rotation from the waist, hips relatively still",
+    "partnering": "none, group coordination without physical contact",
+    "levels_jumps_turns": "transitions between standing and low kneeling levels, pivoting turns",
+    "costume_and_props": "gold-patterned long-sleeved tops, sarongs, sashes across the chest, hair in an updo adorned with flowers; holding lit candle-and-flower stands in each hand",
+    "cannot_infer": "exact footwork details under long skirts and foot positioning during kneeling transitions are partially obscured by lighting and costume length",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "flute",
+      "stringed instrument"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 7,
+      "end_s": 10,
+      "what": "dancers slowly lower themselves to their knees while holding out lit candle-and-flower props"
+     },
+     {
+      "start_s": 33,
+      "end_s": 38,
+      "what": "a dancer extends arms outward and turns while maintaining balance of the lit candles"
+     },
+     {
+      "start_s": 130,
+      "end_s": 135,
+      "what": "synchronized kneeling movement with arms extended low to the sides"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -277,6 +318,6 @@
   "polished": false,
   "file": "episodes/ceracap-inai.json"
  },
- "fingerprint": "69d1166cb32ae26e",
- "updated": "2026-11-22"
+ "fingerprint": "89a6d1ee022f1bbc",
+ "updated": "2026-12-02"
 }

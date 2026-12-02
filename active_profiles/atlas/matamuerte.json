@@ -1,0 +1,151 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Poking gestures directed toward a body on the ground.",
+      "difficulty": "beginner",
+      "footwork": "technique not described in sources",
+      "formation_and_space": "Dancers interact around a central figure lying prone on the floor.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Includes floor work for the dancer playing the body and standing gestures for those poking it.",
+      "partnering": "Interactive mime between standing dancers and a dancer portraying a body on the beach.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Dancers poke a motionless body lying on the beach to test whether it is dead or alive.",
+          "name": "Poking the body"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Drums"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "humorous",
+        "rhythmic",
+        "theatrical"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic drum pattern",
+      "sound_description": "A percussive soundscape driven by rhythmic Garinagu hand drumming that provides a steady background pulse for theatrical storytelling.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Approach the prone dancer lying on the ground",
+        "Poke the body to check for signs of life or death"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "technique not described in sources",
+      "rhythm": "Rhythmic drum background"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "8f9f5fcba999adb90accb1d9a07be7aeb17fcbe7e0942c1660dbd7bab60077b1",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Which specific Garinagu drum rhythms (such as Primera or Segunda drum roles) accompany Matamuerte? Evidence needed: Ethnomusicological documentation of Garinagu dance music in Central America."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific footwork patterns and body movements accompany the narrative poking action in Matamuerte? Evidence needed: Field video recordings of Garifuna dance troupes performing Matamuerte in Honduras or Belize."
+    ]
+  },
+  "id": "atlas:matamuerte",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Matamuerte",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "6953e7cc0747fbb7",
+      "next_evidence": "Field video recordings of Garifuna dance troupes performing Matamuerte in Honduras or Belize.",
+      "question": "What specific footwork patterns and body movements accompany the narrative poking action in Matamuerte?",
+      "source": "https://en.wikipedia.org/wiki/Matamuerte",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement technique is currently unrecorded in textual sources, preventing accurate motion analysis."
+    },
+    {
+      "domain": "research",
+      "id": "3c62dcd2eb0c0c2c",
+      "next_evidence": "Ethnomusicological documentation of Garinagu dance music in Central America.",
+      "question": "Which specific Garinagu drum rhythms (such as Primera or Segunda drum roles) accompany Matamuerte?",
+      "source": "https://en.wikipedia.org/wiki/Matamuerte",
+      "status": "candidate_unreviewed",
+      "why_needed": "Musical breakdown currently lacks specific rhythmic notation or drum designation."
+    }
+  ],
+  "research_file": "research_results/matamuerte.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "matamuerte",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Matamuerte",
+    "https://www.wikidata.org/wiki/Q2511143",
+    "https://es.wikipedia.org/wiki/Matamuerte"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

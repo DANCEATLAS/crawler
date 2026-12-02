@@ -1,6 +1,6 @@
 # Nutbush — episode pack
 
-*Status: draft · built 2026-12-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-02 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage; two or more connections
 
@@ -77,7 +77,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Touch right foot to the side and return twice, then touch left foot to the side and return twice (8 beats)
 NARRATION: Touch right foot half a pace back and return twice, then touch left foot back and return twice (8 beats)
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count it: bop-bop / 1-2.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: bop-bop / 1-2. The meter is 4/4.
 NARRATION: Rhythm pattern: Driving 4/4 rock-funk drum beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -118,10 +118,10 @@ NARRATION: Step 1: Touch right foot to the side and return twice, then touch lef
 NARRATION: Step 2: Touch right foot half a pace back and return twice, then touch left foot back and return twice (8 beats)
 NARRATION: Footwork from the sources: Side touches right and left (8 counts), back touches right and left (8 counts), knee raises (8 counts), cross kicks (4 counts), quarter turn and clap (4 counts).
 NARRATION: Drill: Practice double right side touch and left side touch on beat
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: bop-bop / 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Raise right knee across body to left hip twice, then raise left knee across body to right hip twice (8 beats)
@@ -129,7 +129,7 @@ NARRATION: Step 4: Kick right leg across body once, then kick left leg across bo
 NARRATION: Drill: Practice double right back touch and left back touch on beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: bop-bop / 1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -141,13 +141,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Turning counter-clockwise instead of clockwise; losing count during knee raises.
+NARRATION: Teachers of this dance warn against: start fights
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform side taps and back heel-touches while seated in a chair; perform seated knee lifts across the midline and finish with a clap without turning. · For children: Play 'Statue Nutbush' where kids do the grid steps but must freeze instantly if the music pauses during the turn-and-clap step.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform side taps and back heel-touches while seated in a chair; perform seated knee lifts across the midline and finish with a clap without turning. · For children: Play 'Statue Nutbush' where kids do the grid steps but must freeze instantly if the music pauses during the turn-and-clap step. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: bop-bop / 1-2.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 117 bpm
@@ -178,7 +179,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: bop-bop / 1-2. The meter is 4/4.
 NARRATION: Rhythm pattern: Driving 4/4 rock-funk drum beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -188,10 +189,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Turn 1/4 clockwise, pause, and clap hands (4 beats)
 NARRATION: Drill: Lift right knee to left hip twice, left knee to right hip twice
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: bop-bop / 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Turn-and-clap: A 90-degree clockwise turn on the spot followed by a single sharp handclap.
@@ -200,7 +201,7 @@ NARRATION: Drill: Single kick right across, single kick left across
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: bop-bop / 1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -212,13 +213,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Turning counter-clockwise instead of clockwise; losing count during knee raises.
+NARRATION: Teachers of this dance warn against: start fights
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform side taps and back heel-touches while seated in a chair; perform seated knee lifts across the midline and finish with a clap without turning. · For children: Play 'Statue Nutbush' where kids do the grid steps but must freeze instantly if the music pauses during the turn-and-clap step.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform side taps and back heel-touches while seated in a chair; perform seated knee lifts across the midline and finish with a clap without turning. · For children: Play 'Statue Nutbush' where kids do the grid steps but must freeze instantly if the music pauses during the turn-and-clap step. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: bop-bop / 1-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Box or grid formation, dancers facing the same wall and turning 90 degrees clockwise at the end of each 32-beat cycle.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 117 bpm
@@ -249,7 +251,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: bop-bop / 1-2. The meter is 4/4.
 NARRATION: Rhythm pattern: Driving 4/4 rock-funk drum beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -260,10 +262,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Kick right leg across body once, then kick left leg across body once (4 beats)
 NARRATION: Step 2: Turn 1/4 clockwise, pause, and clap hands (4 beats)
 NARRATION: Drill: Practice the turn-and-clap step to reorient facing wall
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: bop-bop / 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Turn-and-clap: A 90-degree clockwise turn on the spot followed by a single sharp handclap.
@@ -272,7 +274,7 @@ NARRATION: Drill: Run the full 32-beat cycle through four wall rotations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: bop-bop / 1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -284,13 +286,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Turning counter-clockwise instead of clockwise; losing count during knee raises.
+NARRATION: Teachers of this dance warn against: start fights
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform side taps and back heel-touches while seated in a chair; perform seated knee lifts across the midline and finish with a clap without turning. · For children: Play 'Statue Nutbush' where kids do the grid steps but must freeze instantly if the music pauses during the turn-and-clap step.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform side taps and back heel-touches while seated in a chair; perform seated knee lifts across the midline and finish with a clap without turning. · For children: Play 'Statue Nutbush' where kids do the grid steps but must freeze instantly if the music pauses during the turn-and-clap step. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: bop-bop / 1-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Box or grid formation, dancers facing the same wall and turning 90 degrees clockwise at the end of each 32-beat cycle.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 117 bpm
@@ -329,9 +332,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 145 tutorial(s) of the folk-circle family studied · videos studied: 145
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; 1 2 3 4; 1-2-3; step together step; up knee; hop back; 1 2 3 4 5 6; opa; putar; mundur; step to the right
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: bop-bop / 1-2
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
+Cues: bop bop; jump criss cross your legs
+Common mistakes the studied teachers name: start fights
 
 Sources (2): https://en.wikipedia.org/wiki/Nutbush_(dance); https://www.wikidata.org/wiki/Q7754521

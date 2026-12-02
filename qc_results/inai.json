@@ -1,6 +1,6 @@
 {
  "slug": "inai",
- "qc_at": "2026-11-17T20:49:16Z",
+ "qc_at": "2026-12-02T04:18:36Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'ceremon', 'offering']"
+   "detail": "sacred=True cues=['ritual', 'ceremon', 'offering'] read=restricted"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "publish",
   "notes": "The profile is exceptionally well-researched, accurate, and respectful. It clearly distinguishes between the ceremonial court tradition and the regional variant in Perak. The safety warnings regarding the acrobatic 'bending' move are appropriate and responsible."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": true,
+ "restriction": "restricted",
  "reasons": [
   "judge_score=9.85",
   "sacred"

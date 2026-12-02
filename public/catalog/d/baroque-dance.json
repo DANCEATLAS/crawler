@@ -118,9 +118,6 @@
    }
   ],
   "publish_gate": "publish",
-  "is_sacred": true,
-  "needs_eyes_on": true,
-  "sacred_note": "not described in sources",
   "movie_ready": false,
   "tradition_status": "revived",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -408,16 +405,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
    },
    {
     "key": "signature_moves",
@@ -426,14 +419,55 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "3uoHr22VmFQ",
+   "url": "https://www.youtube.com/watch?v=3uoHr22VmFQ",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "indoor room with wood floor, large painting on the wall, chandelier and wall sconces",
+    "dancers": "one man and one woman, mixed couple; also a solo woman speaking and demonstrating",
+    "formation_and_space": "partners facing each other, holding hands and moving around the floor",
+    "posture": "upright torso, knees bent slightly at times, weight shifts between feet",
+    "footwork": "stepping forward, back, and side-to-side on the counts, pointing toes, rising and sinking",
+    "arms_and_hands": "arms held rounded in front of the body, hands holding each other or gesturing outward, woman holding skirt",
+    "hips_and_torso": "torso held upright and still",
+    "partnering": "holding hands while dancing together as a couple",
+    "levels_jumps_turns": "turns on the floor, rising onto balls of feet, gentle level changes through knee flexion",
+    "costume_and_props": "18th-century European court attire: man in green coat, breeches, powdered wig, and hat; woman in cream-colored gown and headdress; woman in green dress for solo demonstration",
+    "cannot_infer": "exact foot placement during rapid changes or fine details of weight transfer due to camera angle and distance",
+    "music_heard": {
+     "instruments": [
+      "harpsichord",
+      "violin"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "triple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 51,
+      "end_s": 63,
+      "what": "Partners hold hands, step forward and around each other with precise footwork and turned-out feet in a minuet"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -443,6 +477,6 @@
   "polished": false,
   "file": "episodes/baroque-dance.json"
  },
- "fingerprint": "b9e3fe6cd935e8d3",
- "updated": "2026-11-24"
+ "fingerprint": "d05dbcfcedc508f2",
+ "updated": "2026-12-02"
 }

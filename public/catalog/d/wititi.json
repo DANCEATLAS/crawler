@@ -39,14 +39,21 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Carnaval_de_Oruro",
   "wikidata_qid": "Q1500828",
   "unesco": true,
-  "hero_video_youtube_id": "PVgim_8cb4I",
+  "hero_video_youtube_id": "gUuUuVcHYaU",
   "video_stack": [
    {
-    "youtube_id": "PVgim_8cb4I",
+    "youtube_id": "gUuUuVcHYaU",
     "role": "hero",
-    "title": "Wititi Danza, Arequipa, Danza del amor, wititi quena, flauta.",
-    "channel": "Balvin",
-    "hd": false
+    "title": "Wiñay Llacta Peru - Wititi - 15º Aniversario",
+    "channel": "Wiñay Llaqta Perú",
+    "hd": true
+   },
+   {
+    "youtube_id": "PJC3e1pGHog",
+    "role": "rendition",
+    "title": "CEMDUC - Wititi",
+    "channel": "Cultura PUCP",
+    "hd": true
    }
   ],
   "image_significance": "Colca courtship; men in women's skirts. A representative image shows colorful regional costume and lively partner or troupe footwork — Colca/Arequipa, Peru.",
@@ -152,14 +159,11 @@
   "sacred_note": "not described in sources",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-30T23:48:26Z",
-   "soft_fail": [
-    "hd",
-    "camera_ok"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-02T04:24:49Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "samba",
@@ -428,7 +432,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 7,
   "of": 15,
   "missing": [
    {
@@ -460,10 +464,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -474,11 +474,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/wititi.json"
  },
- "fingerprint": "905808ca9cf6adad",
- "updated": "2026-12-01"
+ "fingerprint": "c80db7ea8e513c27",
+ "updated": "2026-12-02"
 }

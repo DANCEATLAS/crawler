@@ -1,0 +1,873 @@
+{
+ "slug": "foxtrot",
+ "name": "Foxtrot",
+ "pack_version": "e2",
+ "built_at": "2026-12-02T05:13:40Z",
+ "researched_at": "2026-12-02T04:04:11Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A precise, elegant ballroom instructor emphasizing musical phrasing and floorcraft.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Foxtrot",
+   "فوكستروت",
+   "فاکس‌ترات",
+   "פוקסטרוט",
+   "フォックストロット"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Foxtrot",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The 1914 Trot That Conquered the Ballroom",
+     "This is Foxtrot. 1914."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (LQCDkaDaMjI)",
+     "Title card: Foxtrot · United States · 1914"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The foxtrot premiered in 1914 in the United States, drawing on African American social dance traditions documented by Vernon Castle and Betty Lee.",
+     "W.C. Handy noted his 'The Memphis Blues,' played slowly by James Reese Europe, served as a direct musical inspiration.",
+     "Originally named the 'Bunny Hug,' it was renamed mid-ocean via wireless by Vernon and Irene Castle."
+    ],
+    "on_screen": [
+     "Map: United States · North America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally a social craze in vaudeville and cabarets, the foxtrot transitioned into a staple of American musical theater, social parties, and international ballroom sports championships.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Nederlandse danskampioenschappen voor professionals.webm (https://upload.wikimedia.org/wikipedia/commons/4/47/Nederlandse_danskampioenschappen_voor_professionals.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Couples progress in a counter-clockwise direction around the dance floor using a 4/4 meter.",
+     "Depending on the style, dancers either close their feet at the end of figures (American Social Style) or pass their feet continuously (American Continuity and International styles).",
+     "Basic rhythmic units follow a slow-slow-quick-quick or slow-quick-quick structure.",
+     "Watch for Feather Step, Three Step."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (LQCDkaDaMjI)",
+     "Captions name each signature move as it appears",
+     "Formation: Counter-clockwise progression around the perimeter of the dance floor"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The dance is traditionally accompanied by big band music, originating from ragtime accompaniments in the early twentieth century.",
+     "It utilizes a 4/4 time signature with tempos varying by style, featuring brass, woodwinds, and rhythm sections supporting vocal or instrumental arrangements.",
+     "Listen for the big band brass, woodwinds, rhythm section.",
+     "The pulse is 4/4.",
+     "Steady, sweeping big band swing arrangements featuring soaring brass melodies and a rhythmic four-four pulse designed to sustain continuous forward travel."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: The Memphis Blues — James Reese Europe; Rock Around the Clock — Bill Haley and His Comets; Rock Around the Clock — Bill Haley and His Comets (1956)",
+     "Waveform or rhythm-pattern graphic: slow (2 counts), slow (2 counts), quick (1 count), quick (1 count)"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Practiced primarily in ballrooms, social dance halls, and competitive arenas.",
+     "Attire ranges from casual evening wear for social settings to formal evening gowns and tailored tailsuits for international standard competitions."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures include vaudevillian Harry Fox, performers Vernon and Irene Castle, bandleader James Reese Europe, blues composer W.C. Handy, and dance educator Arthur Murray.",
+     "Three main variants exist: American Social Foxtrot (bronze level, closed feet), American Continuity Style (silver level and above, passing feet), and International Style / Slowfox (constant body contact, heel turns, strict ISTD syllabus).",
+     "Developed from ragtime-era steps, the Castle Walk, and the One-step, the foxtrot subsequently branched into the quickstep and influenced modern social partner dances."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Foxtrot is variant of Quickstep: Developed as the faster, running counterpart to the slow foxtrot.",
+     "Foxtrot is sibling of Waltz: Shares progressive ballroom spatial patterns but differs in 4/4 meter versus 3/4 meter.",
+     "Foxtrot is influence of Tango: Adopted shared closed-position framing characteristics through Arthur Murray's standardization."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Forward step on the left foot (slow)",
+     "Forward step on the right foot (slow)",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a New York vaudeville craze transformed ragtime rhythms into the smoothest glide in Big Band history.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic American Social footwork and rhythm.",
+   "level": "Bronze",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic American Social footwork and rhythm..",
+      "Level: Bronze. Difficulty of the dance overall: advanced.",
+      "Your instructor: A precise, elegant ballroom instructor emphasizing musical phrasing and floorcraft."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, frame maintained through the arms with optional or continuous body contact depending on style",
+      "Firm ballroom frame with the leader's right hand on the follower's back and left hand holding the follower's right hand at eye level",
+      "Controlled torso alignment moving progressively across the floor without vertical bouncing"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: slow (2 counts), slow (2 counts), quick (1 count), quick (1 count).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Forward step on the left foot (slow)",
+      "Step 2: Forward step on the right foot (slow)",
+      "Footwork from the sources: Heel leads on forward steps and toe-heel action on backward steps, closing or passing feet depending on style variant",
+      "Drill: Forward and back walking steps"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Side-close step to the left (quick, quick)",
+      "Drill: Side-close timing drills"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Alternating quarter turns"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Up-and-down bouncing or hopping of the head and body, especially during side steps."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated rhythmic upper body swaying and arm framing following the 4/4 pulse. · For children: A follow-the-leader gliding game across marked floor squares."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated rhythmic upper body swaying and arm framing following the 4/4 pulse.",
+      "For children: A follow-the-leader gliding game across marked floor squares."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic American Social footwork and rhythm..",
+      "Originally a social craze in vaudeville and cabarets, the foxtrot transitioned into a staple of American musical theater, social parties, and international ballroom sports championships.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Transition from closed steps to passing footwork.",
+   "level": "Silver",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Transition from closed steps to passing footwork..",
+      "Level: Silver. Difficulty of the dance overall: advanced.",
+      "Your instructor: A precise, elegant ballroom instructor emphasizing musical phrasing and floorcraft."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, frame maintained through the arms with optional or continuous body contact depending on style",
+      "Firm ballroom frame with the leader's right hand on the follower's back and left hand holding the follower's right hand at eye level",
+      "Controlled torso alignment moving progressively across the floor without vertical bouncing"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: slow (2 counts), slow (2 counts), quick (1 count), quick (1 count).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Forward step on the left foot (slow)",
+      "Step 2: Forward step on the right foot (slow)",
+      "Drill: Open box turns"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Side-close step to the left (quick, quick)",
+      "Feather Step: An international style footwork pattern creating a gentle curving movement.",
+      "Three Step: Three consecutive progressive steps forward maintaining frame.",
+      "Drill: Open twinkles"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Position changes"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Up-and-down bouncing or hopping of the head and body, especially during side steps."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated rhythmic upper body swaying and arm framing following the 4/4 pulse. · For children: A follow-the-leader gliding game across marked floor squares."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated rhythmic upper body swaying and arm framing following the 4/4 pulse.",
+      "For children: A follow-the-leader gliding game across marked floor squares."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Counter-clockwise progression around the perimeter of the dance floor"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Transition from closed steps to passing footwork..",
+      "Key figures include vaudevillian Harry Fox, performers Vernon and Irene Castle, bandleader James Reese Europe, blues composer W.C. Handy, and dance educator Arthur Murray.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute international style continuous body contact and heel turns.",
+   "level": "Gold",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute international style continuous body contact and heel turns..",
+      "Level: Gold. Difficulty of the dance overall: advanced.",
+      "Your instructor: A precise, elegant ballroom instructor emphasizing musical phrasing and floorcraft."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, frame maintained through the arms with optional or continuous body contact depending on style",
+      "Firm ballroom frame with the leader's right hand on the follower's back and left hand holding the follower's right hand at eye level",
+      "Controlled torso alignment moving progressively across the floor without vertical bouncing"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: slow (2 counts), slow (2 counts), quick (1 count), quick (1 count).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Forward step on the right foot (slow)",
+      "Step 2: Side-close step to the left (quick, quick)",
+      "Drill: Feather step execution"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Feather Step: An international style footwork pattern creating a gentle curving movement.",
+      "Three Step: Three consecutive progressive steps forward maintaining frame.",
+      "Drill: Reverse turns with heel leads"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Weave patterns"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Up-and-down bouncing or hopping of the head and body, especially during side steps."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated rhythmic upper body swaying and arm framing following the 4/4 pulse. · For children: A follow-the-leader gliding game across marked floor squares."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated rhythmic upper body swaying and arm framing following the 4/4 pulse.",
+      "For children: A follow-the-leader gliding game across marked floor squares."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Counter-clockwise progression around the perimeter of the dance floor"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute international style continuous body contact and heel turns..",
+      "Developed from ragtime-era steps, the Castle Walk, and the One-step, the foxtrot subsequently branched into the quickstep and influenced modern social partner dances.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "4/4",
+  "rhythm_pattern": "slow (2 counts), slow (2 counts), quick (1 count), quick (1 count)",
+  "instruments": [
+   "big band brass",
+   "woodwinds",
+   "rhythm section"
+  ],
+  "vocal_style": "usually vocal or instrumental big band arrangement",
+  "musical_form": null,
+  "mood": [
+   "smooth",
+   "elegant",
+   "sophisticated",
+   "swinging"
+  ],
+  "sound_description": "Steady, sweeping big band swing arrangements featuring soaring brass melodies and a rhythmic four-four pulse designed to sustain continuous forward travel.",
+  "listen_before_composing": [
+   "The Memphis Blues — James Reese Europe",
+   "Rock Around the Clock — Bill Haley and His Comets",
+   "Rock Around the Clock — Bill Haley and His Comets (1956)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Foxtrot (United States). Meter 4/4. Rhythm pattern: slow (2 counts), slow (2 counts), quick (1 count), quick (1 count). Instruments: big band brass, woodwinds, rhythm section. Vocal style: usually vocal or instrumental big band arrangement. Mood: smooth, elegant, sophisticated, swinging. It should sound like this: Steady, sweeping big band swing arrangements featuring soaring brass melodies and a rhythmic four-four pulse designed to sustain continuous forward travel. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "LQCDkaDaMjI",
+   "checked_by_vision_model": false,
+   "title": "How to Do Basic Foxtrot Steps | Ballroom Dance"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Practiced primarily in ballrooms, social dance halls, and competitive arenas. Attire ranges from casual evening wear for social settings to formal evening gowns and tailored tailsuits for international standard competitions.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AFoxtrot.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Foxtrot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Foxtrot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "F. J. A. Forster / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFoxtrot.jpg",
+    "description": "Public domain. Created before 1923. Foxtrot.\n\n\nPublic domainPublic domainfalsefalse\n\n\n\n\n\n\nThe author died in 1915, so this work is in the public domain in its country of origin and other countries and areas where the copyright term is the author's life plus 70 years or fewer.\n\n\nThis work is in the public domain in the United States because it was published (or registered with the U.S. Copyright Of"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Nederlandse danskampioenschappen voor professionals.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Nederlandse_danskampioenschappen_voor_professionals.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "Public domain",
+    "attribution": "Polygoon Hollands Nieuws (producent) / Nederlands Instituut voor Beeld en Geluid (beheerder) / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "Shall We Dance: Foxtrot",
+    "url": "https://archive.org/details/shallwedance8",
+    "year": 2000,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Shall We Dance #17 Foxtrot",
+    "url": "https://archive.org/details/SHALLWEDANCE17",
+    "year": 2001,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "1990s VHS • Wedding Day Dancing 60 FPS",
+    "url": "https://archive.org/details/TheVistaGroup-WeddingDayDancing1990s_TVG_",
+    "year": 1990,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "1987 VHS • Swingtime Dance Instruction 60 FPS",
+    "url": "https://archive.org/details/TheVistaGroup-SwingtimeDanceInstruction1987",
+    "year": 1987,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Vintage 1910s sheet music and ballroom photographs",
+   "Big band orchestra instruments in motion",
+   "Footwork diagrams on polished wooden floors"
+  ],
+  "costume_notes": "Practiced primarily in ballrooms, social dance halls, and competitive arenas. Attire ranges from casual evening wear for social settings to formal evening gowns and tailored tailsuits for international standard competitions.",
+  "setting_notes": "Originally a social craze in vaudeville and cabarets, the foxtrot transitioned into a staple of American musical theater, social parties, and international ballroom sports championships.",
+  "map": {
+   "country": "United States",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "25 tutorial(s) of the ballroom-partner family studied",
+  "videos_studied": 25,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "walk walk",
+   "triple step",
+   "slow slow quick quick",
+   "heel heel ball ball flat",
+   "side together",
+   "gentlemen left lady right",
+   "step point step point",
+   "slow quick quick slow",
+   "step point",
+   "side by side",
+   "quick quick slow",
+   "push with the palm"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "full_demo",
+   "context",
+   "breakdown",
+   "recap",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "the hero video's vision check",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Foxtrot",
+  "https://www.wikidata.org/wiki/Q245418",
+  "https://es.wikipedia.org/wiki/Foxtrot_(baile)",
+  "https://fr.wikipedia.org/wiki/Slow_fox",
+  "https://pt.wikipedia.org/wiki/Foxtrote",
+  "https://de.wikipedia.org/wiki/Foxtrott",
+  "https://archive.org/details/ERIC_ED146720"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "a523f59b7b5d2d118a0637d2ae249f5629fe8481c81bc48c89172b1fe095f941",
+ "hero_checked": null
+}

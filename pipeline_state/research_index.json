@@ -29,7 +29,8 @@
   "kind": "new",
   "citation_rate": 1.0,
   "albums": 0,
-  "images": 0
+  "images": 0,
+  "tradition_status": "living"
  },
  "dinka-dance": {
   "researched_at": "2026-11-16T21:00:35Z",
@@ -258,7 +259,8 @@
   "kind": "new",
   "citation_rate": 1.0,
   "albums": 0,
-  "images": 0
+  "images": 0,
+  "tradition_status": "living"
  },
  "party-of-the-people": {
   "researched_at": "2026-10-28T16:22:35Z",
@@ -274,7 +276,8 @@
   "kind": "new",
   "citation_rate": 1.0,
   "albums": 0,
-  "images": 6
+  "images": 6,
+  "tradition_status": "living"
  },
  "raffaella": {
   "researched_at": "2026-10-28T16:23:31Z",
@@ -466,7 +469,8 @@
   "albums": 0,
   "images": 4,
   "attempted_at": "2026-11-27T20:00:47Z",
-  "attempt": "llm_failed"
+  "attempt": "llm_failed",
+  "tradition_status": "living"
  },
  "hula-kahiko": {
   "researched_at": "2026-11-09T20:44:18Z",
@@ -614,7 +618,8 @@
   "kind": "enrich",
   "citation_rate": 1.0,
   "albums": 0,
-  "images": 2
+  "images": 2,
+  "tradition_status": "living"
  },
  "kapa-haka": {
   "researched_at": "2026-11-18T20:22:28Z",
@@ -667,7 +672,8 @@
   "kind": "enrich",
   "citation_rate": 1.0,
   "albums": 0,
-  "images": 1
+  "images": 1,
+  "tradition_status": "living"
  },
  "zonaradiko": {
   "researched_at": "2026-10-29T01:44:14Z",
@@ -1105,7 +1111,8 @@
   "kind": "new",
   "citation_rate": 1.0,
   "albums": 0,
-  "images": 8
+  "images": 8,
+  "tradition_status": "living"
  },
  "aerial-cartwheel": {
   "researched_at": "2026-10-29T16:32:29Z",
@@ -1209,7 +1216,8 @@
   "kind": "enrich",
   "citation_rate": 1.0,
   "albums": 0,
-  "images": 1
+  "images": 1,
+  "tradition_status": "living"
  },
  "swing-dance": {
   "researched_at": "2026-10-29T16:35:52Z",
@@ -1217,7 +1225,8 @@
   "kind": "enrich",
   "citation_rate": 0.923,
   "albums": 1,
-  "images": 3
+  "images": 3,
+  "tradition_status": "living"
  },
  "jazz-dance": {
   "researched_at": "2026-11-09T20:54:18Z",
@@ -2998,7 +3007,8 @@
   ],
   "citation_rate": 1.0,
   "albums": 0,
-  "images": 8
+  "images": 8,
+  "tradition_status": "living"
  },
  "pachanga": {
   "researched_at": "2026-11-19T19:46:22Z",
@@ -3087,21 +3097,20 @@
   "images": 3
  },
  "soukous": {
-  "researched_at": "2026-11-24T21:26:56Z",
+  "researched_at": "2026-12-02T03:50:41Z",
   "status": "researched",
   "kind": "enrich",
   "schema": 5,
   "movie_ready": true,
-  "class_have": 15,
+  "class_have": 16,
   "class_of": 18,
   "class_missing": [
    "footwork_with_counts",
-   "lesson_ladder",
    "recordings"
   ],
   "tradition_status": "living",
   "footage": 5,
-  "citation_rate": 0.833,
+  "citation_rate": 1.0,
   "albums": 0,
   "images": 8
  },
@@ -4943,7 +4952,7 @@
   "footage": 0,
   "citation_rate": 1.0,
   "albums": 1,
-  "images": 4
+  "images": 1
  },
  "daggering": {
   "researched_at": "2026-11-11T18:20:14Z",
@@ -6524,7 +6533,9 @@
   "footage": 8,
   "citation_rate": 1.0,
   "albums": 0,
-  "images": 5
+  "images": 5,
+  "attempted_at": "2026-12-02T03:50:21Z",
+  "attempt": "llm_failed"
  },
  "piva": {
   "researched_at": "2026-11-05T18:05:40Z",
@@ -7185,7 +7196,7 @@
   "footage": 0,
   "citation_rate": 1.0,
   "albums": 0,
-  "images": 3
+  "images": 2
  },
  "las-chilenas": {
   "researched_at": "2026-11-05T19:04:57Z",
@@ -16303,7 +16314,7 @@
   "footage": 7,
   "citation_rate": 1.0,
   "albums": 0,
-  "images": 6
+  "images": 5
  },
  "bubble-dance": {
   "researched_at": "2026-11-16T20:14:35Z",
@@ -17737,7 +17748,7 @@
   "footage": 2,
   "citation_rate": 1.0,
   "albums": 0,
-  "images": 6
+  "images": 5
  },
  "dance-of-the-bee": {
   "researched_at": "2026-11-17T20:13:10Z",
@@ -19936,7 +19947,7 @@
  "kebyar-duduk": {
   "researched_at": "2026-11-19T19:36:22Z",
   "status": "researched",
-  "kind": "new",
+  "kind": "enrich",
   "schema": 5,
   "movie_ready": true,
   "class_have": 16,
@@ -22472,7 +22483,7 @@
  "parichamuttukali": {
   "researched_at": "2026-11-21T18:26:24Z",
   "status": "researched",
-  "kind": "new",
+  "kind": "enrich",
   "schema": 5,
   "movie_ready": true,
   "class_have": 14,
@@ -24516,7 +24527,7 @@
  "tongyeong-ogwandae": {
   "researched_at": "2026-11-23T21:50:28Z",
   "status": "researched",
-  "kind": "new",
+  "kind": "enrich",
   "schema": 5,
   "movie_ready": true,
   "class_have": 13,
@@ -24916,7 +24927,7 @@
  "turkey-dance": {
   "researched_at": "2026-11-23T22:14:20Z",
   "status": "researched",
-  "kind": "new",
+  "kind": "enrich",
   "schema": 5,
   "movie_ready": true,
   "class_have": 12,
@@ -26110,7 +26121,7 @@
  "xuc": {
   "researched_at": "2026-11-24T20:57:25Z",
   "status": "researched",
-  "kind": "new",
+  "kind": "enrich",
   "schema": 5,
   "movie_ready": true,
   "class_have": 15,
@@ -26882,7 +26893,7 @@
   "footage": 0,
   "citation_rate": 1.0,
   "albums": 0,
-  "images": 2
+  "images": 0
  },
  "big-apple": {
   "researched_at": "2026-11-24T22:05:20Z",
@@ -32274,17 +32285,25 @@
   "images": 2
  },
  "bomba-ecuador": {
-  "researched_at": "2026-11-30T22:45:43Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-02T03:06:21Z",
+  "status": "researched",
   "kind": "new",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 11,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "costume",
+   "occasions",
+   "notable_figures",
+   "recordings",
+   "images",
+   "footage"
+  ],
+  "tradition_status": "living",
   "footage": 0,
-  "citation_rate": null,
+  "citation_rate": 1.0,
   "albums": 0,
   "images": 1
  },
@@ -32439,17 +32458,22 @@
   "images": 0
  },
  "wdsf-world-formation-latin-championships": {
-  "researched_at": "2026-11-30T22:46:06Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-02T03:07:05Z",
+  "status": "researched",
   "kind": "new",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 14,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "recordings",
+   "images",
+   "footage"
+  ],
+  "tradition_status": "living",
   "footage": 0,
-  "citation_rate": null,
+  "citation_rate": 1.0,
   "albums": 0,
   "images": 1
  },
@@ -32674,17 +32698,20 @@
   "images": 3
  },
  "eisa-dance": {
-  "researched_at": "2026-11-30T22:48:18Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-02T03:07:27Z",
+  "status": "researched",
   "kind": "new",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
-  "footage": 0,
-  "citation_rate": null,
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 16,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "recordings"
+  ],
+  "tradition_status": "living",
+  "footage": 3,
+  "citation_rate": 1.0,
   "albums": 0,
   "images": 3
  },
@@ -32756,17 +32783,24 @@
   "images": 1
  },
  "indra-jatra": {
-  "researched_at": "2026-11-30T22:48:42Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-02T03:08:41Z",
+  "status": "researched",
   "kind": "new",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
-  "footage": 0,
-  "citation_rate": null,
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 12,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "lesson_ladder",
+   "costume",
+   "occasions",
+   "notable_figures",
+   "recordings"
+  ],
+  "tradition_status": "living",
+  "footage": 2,
+  "citation_rate": 1.0,
   "albums": 0,
   "images": 8
  },
@@ -33693,47 +33727,61 @@
   "images": 1
  },
  "poothan-and-thira": {
-  "researched_at": "2026-11-30T23:00:07Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-02T03:08:59Z",
+  "status": "researched",
   "kind": "new",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 13,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "tempo_or_meter",
+   "recordings",
+   "images",
+   "footage"
+  ],
+  "tradition_status": "living",
   "footage": 0,
-  "citation_rate": null,
+  "citation_rate": 1.0,
   "albums": 0,
   "images": 1
  },
  "rainmaking": {
-  "researched_at": "2026-11-30T23:01:22Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-02T03:09:46Z",
+  "status": "researched",
   "kind": "new",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
-  "footage": 0,
-  "citation_rate": null,
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 14,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "lesson_ladder",
+   "recordings",
+   "images"
+  ],
+  "tradition_status": "living",
+  "footage": 7,
+  "citation_rate": 1.0,
   "albums": 0,
   "images": 2
  },
  "sama-sufism": {
-  "researched_at": "2026-11-30T23:04:08Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-02T03:15:17Z",
+  "status": "researched",
   "kind": "new",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
-  "footage": 0,
-  "citation_rate": null,
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 16,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "recordings"
+  ],
+  "tradition_status": "living",
+  "footage": 8,
+  "citation_rate": 1.0,
   "albums": 0,
   "images": 5
  },
@@ -33778,17 +33826,24 @@
   "images": 1
  },
  "big-apple-dance": {
-  "researched_at": "2026-11-30T23:05:25Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-02T03:16:31Z",
+  "status": "researched",
   "kind": "new",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
-  "footage": 0,
-  "citation_rate": null,
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 12,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "costume",
+   "occasions",
+   "notable_figures",
+   "recordings",
+   "images"
+  ],
+  "tradition_status": "revived",
+  "footage": 3,
+  "citation_rate": 1.0,
   "albums": 0,
   "images": 0
  },
@@ -33832,47 +33887,55 @@
   "images": 1
  },
  "hora-dance": {
-  "researched_at": "2026-11-30T23:06:27Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-02T03:16:55Z",
+  "status": "researched",
   "kind": "new",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
-  "footage": 0,
-  "citation_rate": null,
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 17,
+  "class_of": 18,
+  "class_missing": [
+   "recordings"
+  ],
+  "tradition_status": "living",
+  "footage": 7,
+  "citation_rate": 1.0,
   "albums": 0,
   "images": 4
  },
  "kolo-dance": {
-  "researched_at": "2026-11-30T23:06:50Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-02T03:17:26Z",
+  "status": "researched",
   "kind": "new",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
-  "footage": 0,
-  "citation_rate": null,
-  "albums": 0,
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 16,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "hooks"
+  ],
+  "tradition_status": "living",
+  "footage": 1,
+  "citation_rate": 1.0,
+  "albums": 1,
   "images": 4
  },
  "roda-formation": {
-  "researched_at": "2026-11-30T23:07:12Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-02T03:17:59Z",
+  "status": "researched",
   "kind": "new",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
-  "footage": 0,
-  "citation_rate": null,
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 16,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "recordings"
+  ],
+  "tradition_status": "living",
+  "footage": 1,
+  "citation_rate": 1.0,
   "albums": 0,
   "images": 6
  },
@@ -33899,17 +33962,22 @@
   "images": 3
  },
  "sebiba": {
-  "researched_at": "2026-11-30T23:07:52Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-02T03:20:50Z",
+  "status": "researched",
   "kind": "new",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 14,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "tempo_or_meter",
+   "recordings",
+   "footage"
+  ],
+  "tradition_status": "living",
   "footage": 0,
-  "citation_rate": null,
+  "citation_rate": 1.0,
   "albums": 0,
   "images": 8
  },
@@ -33935,18 +34003,21 @@
   "images": 0
  },
  "cotton-eyed-joe": {
-  "researched_at": "2026-11-30T23:09:33Z",
-  "status": "llm_failed",
+  "researched_at": "2026-12-02T03:25:55Z",
+  "status": "researched",
   "kind": "new",
-  "schema": null,
-  "movie_ready": null,
-  "class_have": null,
-  "class_of": null,
-  "class_missing": null,
-  "tradition_status": null,
-  "footage": 0,
-  "citation_rate": null,
-  "albums": 0,
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 16,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "images"
+  ],
+  "tradition_status": "living",
+  "footage": 8,
+  "citation_rate": 1.0,
+  "albums": 1,
   "images": 0
  },
  "flat-footing": {
@@ -34439,5 +34510,1019 @@
   "citation_rate": 1.0,
   "albums": 0,
   "images": 0
+ },
+ "anglaise-dance": {
+  "researched_at": "2026-12-02T03:27:03Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 15,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "images",
+   "footage"
+  ],
+  "tradition_status": "historical",
+  "footage": 0,
+  "citation_rate": 1.0,
+  "albums": 1,
+  "images": 0
+ },
+ "hop-tu-naa-dance": {
+  "researched_at": "2026-12-02T03:27:53Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 13,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "recordings",
+   "images",
+   "connections",
+   "footage"
+  ],
+  "tradition_status": "living",
+  "footage": 0,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 0
+ },
+ "troyl": {
+  "researched_at": "2026-12-02T03:28:41Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 11,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "posture",
+   "arms_and_hands",
+   "tempo_or_meter",
+   "recordings",
+   "images",
+   "footage"
+  ],
+  "tradition_status": "revived",
+  "footage": 0,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 0
+ },
+ "welsh-dance": {
+  "researched_at": "2026-12-02T03:31:45Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 14,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "posture",
+   "arms_and_hands",
+   "recordings"
+  ],
+  "tradition_status": "living",
+  "footage": 5,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 8
+ },
+ "zervos-dance": {
+  "researched_at": "2026-12-02T03:32:26Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 5,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "posture",
+   "arms_and_hands",
+   "tempo_or_meter",
+   "signature_moves",
+   "lesson_ladder",
+   "story_beats",
+   "costume",
+   "occasions",
+   "notable_figures",
+   "recordings",
+   "images",
+   "footage"
+  ],
+  "tradition_status": "living",
+  "footage": 0,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 0
+ },
+ "areito": {
+  "researched_at": "2026-12-02T03:35:46Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 11,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "tempo_or_meter",
+   "lesson_ladder",
+   "recordings",
+   "images",
+   "connections",
+   "footage"
+  ],
+  "tradition_status": "historical",
+  "footage": 0,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 2
+ },
+ "ballet-folklorico-de-mexico": {
+  "researched_at": "2026-12-02T03:36:57Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 9,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "posture",
+   "arms_and_hands",
+   "tempo_or_meter",
+   "instruments",
+   "sound_description",
+   "lesson_ladder",
+   "recordings",
+   "images"
+  ],
+  "tradition_status": "living",
+  "footage": 1,
+  "citation_rate": 0.5,
+  "albums": 0,
+  "images": 2
+ },
+ "cumbia-colombia": {
+  "researched_at": "2026-12-02T03:38:16Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 16,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "recordings"
+  ],
+  "tradition_status": "living",
+  "footage": 4,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 6
+ },
+ "matamuerte": {
+  "researched_at": "2026-12-02T03:39:09Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 10,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "posture",
+   "tempo_or_meter",
+   "costume",
+   "notable_figures",
+   "recordings",
+   "images",
+   "footage"
+  ],
+  "tradition_status": "living",
+  "footage": 0,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 0
+ },
+ "mayan-deer-dance": {
+  "researched_at": "2026-12-02T03:39:53Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 11,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "arms_and_hands",
+   "tempo_or_meter",
+   "lesson_ladder",
+   "recordings",
+   "images",
+   "connections"
+  ],
+  "tradition_status": "living",
+  "footage": 1,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 0
+ },
+ "mexican-cumbia": {
+  "researched_at": "2026-12-02T03:40:21Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 7,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "posture",
+   "arms_and_hands",
+   "formation",
+   "tempo_or_meter",
+   "signature_moves",
+   "lesson_ladder",
+   "story_beats",
+   "costume",
+   "images",
+   "footage"
+  ],
+  "tradition_status": "living",
+  "footage": 0,
+  "citation_rate": 1.0,
+  "albums": 1,
+  "images": 1
+ },
+ "saya-art-form": {
+  "researched_at": "2026-12-02T03:41:03Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 11,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "costume",
+   "occasions",
+   "notable_figures",
+   "recordings",
+   "images",
+   "footage"
+  ],
+  "tradition_status": "living",
+  "footage": 0,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 1
+ },
+ "dance-in-cameroon": {
+  "researched_at": "2026-12-02T03:42:24Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 13,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "tempo_or_meter",
+   "lesson_ladder",
+   "recordings",
+   "footage"
+  ],
+  "tradition_status": "living",
+  "footage": 0,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 4
+ },
+ "dance-in-zimbabwe": {
+  "researched_at": "2026-12-02T03:43:09Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 15,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "recordings",
+   "footage"
+  ],
+  "tradition_status": "living",
+  "footage": 0,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 3
+ },
+ "beni-music": {
+  "researched_at": "2026-12-02T03:43:52Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 15,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "recordings",
+   "images"
+  ],
+  "tradition_status": "living",
+  "footage": 8,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 2
+ },
+ "goli-dance": {
+  "researched_at": "2026-12-02T03:44:15Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 8,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "posture",
+   "arms_and_hands",
+   "tempo_or_meter",
+   "instruments",
+   "sound_description",
+   "lesson_ladder",
+   "hooks",
+   "recordings",
+   "images"
+  ],
+  "tradition_status": "living",
+  "footage": 1,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 1
+ },
+ "mangaliba": {
+  "researched_at": "2026-12-02T03:44:34Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 7,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "posture",
+   "arms_and_hands",
+   "tempo_or_meter",
+   "instruments",
+   "signature_moves",
+   "lesson_ladder",
+   "recordings",
+   "images",
+   "connections",
+   "footage"
+  ],
+  "tradition_status": "living",
+  "footage": 0,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 0
+ },
+ "swange": {
+  "researched_at": "2026-12-02T03:45:31Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 9,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "posture",
+   "arms_and_hands",
+   "tempo_or_meter",
+   "hooks",
+   "costume",
+   "recordings",
+   "images",
+   "footage"
+  ],
+  "tradition_status": "living",
+  "footage": 0,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 0
+ },
+ "tufo-dance": {
+  "researched_at": "2026-12-02T03:45:53Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 12,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "arms_and_hands",
+   "tempo_or_meter",
+   "recordings",
+   "images",
+   "footage"
+  ],
+  "tradition_status": "living",
+  "footage": 0,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 1
+ },
+ "moon-water-dance": {
+  "researched_at": "2026-12-02T03:46:14Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 15,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "recordings",
+   "images"
+  ],
+  "tradition_status": "historical",
+  "footage": 1,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 0
+ },
+ "newar-dance": {
+  "researched_at": "2026-12-02T03:46:36Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 14,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "tempo_or_meter",
+   "recordings",
+   "images"
+  ],
+  "tradition_status": "living",
+  "footage": 1,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 2
+ },
+ "nine-songs-contemporary-dance": {
+  "researched_at": "2026-12-02T03:47:10Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 10,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "posture",
+   "arms_and_hands",
+   "tempo_or_meter",
+   "lesson_ladder",
+   "recordings",
+   "images",
+   "footage"
+  ],
+  "tradition_status": "living",
+  "footage": 0,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 0
+ },
+ "european-dances": {
+  "researched_at": "2026-12-02T03:47:33Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 9,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "posture",
+   "arms_and_hands",
+   "formation",
+   "sound_description",
+   "signature_moves",
+   "lesson_ladder",
+   "recordings",
+   "footage"
+  ],
+  "tradition_status": "living",
+  "footage": 0,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 5
+ },
+ "swedish-dances-bruch": {
+  "researched_at": "2026-12-02T03:47:52Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 7,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "posture",
+   "arms_and_hands",
+   "formation",
+   "signature_moves",
+   "lesson_ladder",
+   "story_beats",
+   "recordings",
+   "images",
+   "connections",
+   "footage"
+  ],
+  "tradition_status": "historical",
+  "footage": 0,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 1
+ },
+ "venezuelan-merengue": {
+  "researched_at": "2026-12-02T03:48:14Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 11,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "arms_and_hands",
+   "formation",
+   "lesson_ladder",
+   "costume",
+   "recordings",
+   "images"
+  ],
+  "tradition_status": "living",
+  "footage": 7,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 1
+ },
+ "dance-in-australia": {
+  "researched_at": "2026-12-02T03:48:55Z",
+  "status": "llm_failed",
+  "kind": "new",
+  "schema": null,
+  "movie_ready": null,
+  "class_have": null,
+  "class_of": null,
+  "class_missing": null,
+  "tradition_status": null,
+  "footage": 0,
+  "citation_rate": null,
+  "albums": 0,
+  "images": 1
+ },
+ "australian-archives-of-the-dance": {
+  "researched_at": "2026-12-02T03:49:18Z",
+  "status": "researched",
+  "kind": "new",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 7,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "posture",
+   "arms_and_hands",
+   "formation",
+   "tempo_or_meter",
+   "instruments",
+   "signature_moves",
+   "lesson_ladder",
+   "recordings",
+   "images",
+   "footage"
+  ],
+  "tradition_status": "living",
+  "footage": 0,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 0
+ },
+ "international-standard-waltz": {
+  "researched_at": "2026-12-02T03:51:38Z",
+  "status": "researched",
+  "kind": "enrich",
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 14,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "instruments",
+   "recordings",
+   "images"
+  ],
+  "tradition_status": "living",
+  "footage": 1,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 1
+ },
+ "reggaeton": {
+  "researched_at": "2026-12-02T03:52:45Z",
+  "status": "researched",
+  "kind": "enrich",
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 17,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts"
+  ],
+  "tradition_status": "living",
+  "footage": 7,
+  "citation_rate": 1.0,
+  "albums": 2,
+  "images": 4
+ },
+ "belly-dance": {
+  "researched_at": "2026-12-02T03:53:51Z",
+  "status": "researched",
+  "kind": "enrich",
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 15,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "lesson_ladder",
+   "hooks"
+  ],
+  "tradition_status": "living",
+  "footage": 8,
+  "citation_rate": 1.0,
+  "albums": 1,
+  "images": 7
+ },
+ "tamure": {
+  "researched_at": "2026-12-02T03:54:13Z",
+  "status": "llm_failed",
+  "kind": "enrich",
+  "schema": null,
+  "movie_ready": null,
+  "class_have": null,
+  "class_of": null,
+  "class_missing": null,
+  "tradition_status": null,
+  "footage": 0,
+  "citation_rate": null,
+  "albums": 0,
+  "images": 1
+ },
+ "kathak-india": {
+  "researched_at": "2026-12-02T03:55:16Z",
+  "status": "researched",
+  "kind": "enrich",
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 16,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "recordings"
+  ],
+  "tradition_status": "living",
+  "footage": 8,
+  "citation_rate": 0.833,
+  "albums": 0,
+  "images": 8
+ },
+ "calypso-tt": {
+  "researched_at": "2026-12-02T03:56:28Z",
+  "status": "researched",
+  "kind": "enrich",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 11,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "posture",
+   "arms_and_hands",
+   "formation",
+   "signature_moves",
+   "lesson_ladder",
+   "images"
+  ],
+  "tradition_status": "living",
+  "footage": 8,
+  "citation_rate": 1.0,
+  "albums": 1,
+  "images": 2
+ },
+ "tango": {
+  "researched_at": "2026-12-02T03:57:48Z",
+  "status": "researched",
+  "kind": "enrich",
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 17,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts"
+  ],
+  "tradition_status": "living",
+  "footage": 8,
+  "citation_rate": 1.0,
+  "albums": 2,
+  "images": 8
+ },
+ "bhangra-india": {
+  "researched_at": "2026-12-02T03:58:40Z",
+  "status": "researched",
+  "kind": "enrich",
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 15,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "tempo_or_meter",
+   "recordings"
+  ],
+  "tradition_status": "living",
+  "footage": 8,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 5
+ },
+ "bollywood": {
+  "researched_at": "2026-12-02T03:59:39Z",
+  "status": "researched",
+  "kind": "enrich",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 4,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "posture",
+   "arms_and_hands",
+   "formation",
+   "instruments",
+   "sound_description",
+   "signature_moves",
+   "lesson_ladder",
+   "story_beats",
+   "hooks",
+   "costume",
+   "recordings",
+   "images",
+   "connections"
+  ],
+  "tradition_status": "living",
+  "footage": 8,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 2
+ },
+ "argentine-tango": {
+  "researched_at": "2026-12-02T04:00:38Z",
+  "status": "researched",
+  "kind": "enrich",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 13,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "arms_and_hands",
+   "lesson_ladder",
+   "recordings",
+   "images"
+  ],
+  "tradition_status": "living",
+  "footage": 8,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 2
+ },
+ "sirtaki": {
+  "researched_at": "2026-12-02T04:01:08Z",
+  "status": "researched",
+  "kind": "enrich",
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 15,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "recordings",
+   "images"
+  ],
+  "tradition_status": "living",
+  "footage": 6,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 1
+ },
+ "disco": {
+  "researched_at": "2026-12-02T04:02:04Z",
+  "status": "researched",
+  "kind": "enrich",
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 17,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts"
+  ],
+  "tradition_status": "living",
+  "footage": 7,
+  "citation_rate": 1.0,
+  "albums": 2,
+  "images": 8
+ },
+ "aparima": {
+  "researched_at": "2026-12-02T04:02:33Z",
+  "status": "researched",
+  "kind": "enrich",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 10,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "posture",
+   "tempo_or_meter",
+   "signature_moves",
+   "lesson_ladder",
+   "recordings",
+   "images",
+   "footage"
+  ],
+  "tradition_status": "living",
+  "footage": 0,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 0
+ },
+ "foxtrot-usa": {
+  "researched_at": "2026-12-02T04:03:29Z",
+  "status": "researched",
+  "kind": "enrich",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 14,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "posture",
+   "lesson_ladder",
+   "images"
+  ],
+  "tradition_status": "living",
+  "footage": 8,
+  "citation_rate": 1.0,
+  "albums": 1,
+  "images": 1
+ },
+ "foxtrot": {
+  "researched_at": "2026-12-02T04:04:11Z",
+  "status": "researched",
+  "kind": "enrich",
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 16,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "images"
+  ],
+  "tradition_status": "living",
+  "footage": 8,
+  "citation_rate": 1.0,
+  "albums": 1,
+  "images": 1
+ },
+ "bihu-dance": {
+  "researched_at": "2026-12-02T04:04:45Z",
+  "status": "researched",
+  "kind": "enrich",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 12,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "tempo_or_meter",
+   "lesson_ladder",
+   "notable_figures",
+   "recordings",
+   "images"
+  ],
+  "tradition_status": "living",
+  "footage": 8,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 1
+ },
+ "kuchipudi-india": {
+  "researched_at": "2026-12-02T04:05:59Z",
+  "status": "researched",
+  "kind": "enrich",
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 16,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "recordings"
+  ],
+  "tradition_status": "living",
+  "footage": 8,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 8
+ },
+ "bihu-dance-india": {
+  "researched_at": "2026-12-02T04:06:24Z",
+  "status": "researched",
+  "kind": "enrich",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 12,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "tempo_or_meter",
+   "notable_figures",
+   "recordings",
+   "images",
+   "connections"
+  ],
+  "tradition_status": "living",
+  "footage": 8,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 1
+ },
+ "house-dance": {
+  "researched_at": "2026-12-02T04:06:46Z",
+  "status": "researched",
+  "kind": "enrich",
+  "schema": 5,
+  "movie_ready": true,
+  "class_have": 14,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "arms_and_hands",
+   "tempo_or_meter",
+   "images"
+  ],
+  "tradition_status": "living",
+  "footage": 6,
+  "citation_rate": 1.0,
+  "albums": 1,
+  "images": 0
+ },
+ "cham-dance-tibet-china": {
+  "researched_at": "2026-12-02T04:07:14Z",
+  "status": "researched",
+  "kind": "enrich",
+  "schema": 5,
+  "movie_ready": false,
+  "class_have": 13,
+  "class_of": 18,
+  "class_missing": [
+   "footwork_with_counts",
+   "tempo_or_meter",
+   "recordings",
+   "images",
+   "connections"
+  ],
+  "tradition_status": "living",
+  "footage": 8,
+  "citation_rate": 1.0,
+  "albums": 0,
+  "images": 2
  }
 }

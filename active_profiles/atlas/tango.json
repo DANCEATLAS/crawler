@@ -1,13 +1,120 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "close chest-to-chest embrace strain",
+          "complex body dissociation"
+        ],
+        "counts": "Basic 4-beat walking count.",
+        "duration_minutes": "15",
+        "game_version": "A rhythm-matching mirroring game in pairs focusing on walking on the beat."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "balance",
+          "knees",
+          "spine",
+          "jumps"
+        ],
+        "counts": "Slow 4/4 walking counts.",
+        "seated_version": "Seated upper-body embrace and weight shift drills mirroring tango walking rhythms.",
+        "standing_version": "Supported wall-side walking steps focusing on posture without close-embrace strain.",
+        "tempo_and_range": "Reduced tempo and shortened step range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Distinguish postural tension in the embrace from expressive musical pauses.",
+          "source": "https://es.wikipedia.org/wiki/Tango_(baile)"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Basic walking step forward in close embrace maintaining posture and shared rhythm.",
+          "source": "https://es.wikipedia.org/wiki/Tango_(baile)"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Ability to maintain balance and posture while stepping on 2/4 or 4/4 time.",
+          "source": "https://en.wikipedia.org/wiki/Tango"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Couples dancing in close or open embrace within a social milonga floor format.",
+          "source": "https://en.wikipedia.org/wiki/Tango"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Leader's right hand on follower's back, left hand holding follower's hand",
+      "difficulty": "intermediate",
+      "footwork": "Walking steps (caminata), syncopated rhythmic footwork, cuts and breaks",
+      "formation_and_space": "Couple in embrace moving along a line of dance in social venues",
+      "hips_and_torso": "Body dissociation for leading, shared or individual axis",
+      "levels_and_jumps": "Grounded footwork in social tango; gymnastic lifts, kicks, and drops in stage tango",
+      "partnering": "Leader guides through upper body and embrace; follower walks naturally by releasing weight",
+      "posture": "Close embrace with chest-to-chest or upper thigh connection, or open elastic embrace",
+      "signature_moves": [
+        {
+          "description": "A sudden pause or break in forward movement",
+          "name": "Corté"
+        },
+        {
+          "description": "A bending or breaking movement of the body",
+          "name": "Quebrada"
+        }
+      ],
+      "tempo_feel": "Slow and stately or incisive, exciting, and playful",
+      "what_to_avoid": "Immodest or ungraceful exaggerated gyrations when adhering to traditional salon norms"
+    },
+    "music_profile": {
+      "instruments": [
+        "bandoneón",
+        "violin",
+        "guitar",
+        "flute",
+        "piano",
+        "double bass"
+      ],
+      "meter": "2/4 or 4/4 time",
+      "mood_keywords": [
+        "sensual",
+        "passionate",
+        "stately",
+        "incisive"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "Enrique Saborido",
+          "title": "La morocha"
+        }
+      ],
+      "rhythm_pattern": "habanera or syncopated rhythmic pattern",
+      "sound_description": "Played by an orquesta típica featuring a prominent section of bandoneons, a string section, and a rhythm section with piano and double bass, characterized by syncopated habanera rhythms.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Four steps forward and back",
+        "Circling",
+        "The grape vine",
+        "The draw",
+        "The Corté"
+      ],
+      "formation": "Partner embrace",
+      "level_notes": "not described in sources",
+      "rhythm": "2/4 or 4/4 time"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "862cd0b057ac575ba85a6d7e475eaa21f2743e58089a9d73b5584beb1b10558a",
+  "fingerprint": "06867320f3bcdefade3c276dd44701a3e070cf1937a2db26750b5f03b62bd90c",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +122,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "Investigate: What precise pedagogical breakdown did early 20th-century instructors use to teach the footwork of the corté outside Buenos Aires? Evidence needed: Historical dance manuals from the 1910s tango craze."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,8 +148,18 @@
   ],
   "music_options": [],
   "name": "Tango",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "39a925d16382e86e",
+      "next_evidence": "Historical dance manuals from the 1910s tango craze.",
+      "question": "What precise pedagogical breakdown did early 20th-century instructors use to teach the footwork of the corté outside Buenos Aires?",
+      "source": "https://archive.org/details/danceman161",
+      "status": "candidate_unreviewed",
+      "why_needed": "To improve interactive digital step progression for learners."
+    }
+  ],
+  "research_file": "research_results/tango.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +171,16 @@
   "slug": "tango",
   "sources": [
     "https://en.wikipedia.org/wiki/Tango",
-    "https://ich.unesco.org/en/RL/tango-00258"
+    "https://www.wikidata.org/wiki/Q338450",
+    "https://es.wikipedia.org/wiki/Tango_(baile)",
+    "https://fr.wikipedia.org/wiki/Tango_(danse)",
+    "https://pt.wikipedia.org/wiki/Tango",
+    "https://it.wikipedia.org/wiki/Tango",
+    "https://ich.unesco.org/en/RL/00258",
+    "https://archive.org/details/danceman051",
+    "https://archive.org/details/danceman161"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/qrdE4jqXq_k.json",

@@ -1,13 +1,111 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex floor spins",
+          "High-impact jumps",
+          "Exhausting rapid sequences"
+        ],
+        "counts": "Basic counts synced to house music beats.",
+        "duration_minutes": "15",
+        "game_version": "A call-and-response circle game where participants match the instructor's torso wave and step rhythm."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Floor work / lofting",
+          "Jumps",
+          "Rapid footwork"
+        ],
+        "counts": "Steady counts at a slow, manageable pace.",
+        "seated_version": "Perform jacking torso movements from a stable seated position in a chair.",
+        "standing_version": "Practice slow weight transfers and basic foot shifts without jumps.",
+        "tempo_and_range": "Reduced tempo with limited range of motion for torso and feet."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "fast and complex foot-oriented steps performed mostly standing up, following subtle rhythms and riffs",
+      "formation_and_space": "the circle that is created when dancing is one of the most important structural elements in the club",
+      "hips_and_torso": "ecstatic, sex-driven rippling movement of the torso and hips (jacking)",
+      "levels_and_jumps": "standing footwork and floor work (lofting)",
+      "partnering": "independent movement while interacting with others across the dance floor, defying fixed-partner dancing",
+      "posture": "fluid movements in the torso combined with an upright upper body for standing footwork",
+      "signature_moves": [
+        {
+          "description": "Ecstatic, sex-driven rippling movement of the torso and hips.",
+          "name": "Jacking"
+        },
+        {
+          "description": "Fast and complex foot-oriented steps, weight changes, jumps, and turns performed standing.",
+          "name": "Footwork"
+        },
+        {
+          "description": "Floor movements with influences from capoeira de Angola and jazz solo.",
+          "name": "Lofting"
+        }
+      ],
+      "tempo_feel": "fast, following subtle rhythms and continuous beats of electronic house music",
+      "what_to_avoid": "forgetting the music to perform high difficulty moves; if a dancer forgets the music, they are not dancing house."
+    },
+    "music_profile": {
+      "instruments": [
+        "electronic instruments",
+        "turntables"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "bass-heavy",
+        "ecstatic",
+        "continuous",
+        "rhythmic",
+        "charged"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "Chip E.",
+          "title": "Jack Trax EP"
+        },
+        {
+          "artist": "Farley 'Jackmaster' Funk",
+          "title": "Jack'n the House"
+        },
+        {
+          "artist": "Steve 'Silk' Hurley",
+          "title": "Jack Your Body"
+        },
+        {
+          "artist": "Fast Eddie",
+          "title": "Jack to the Sound of the Underground"
+        }
+      ],
+      "rhythm_pattern": "continuous rhythmic music with subtle rhythms and riffs",
+      "sound_description": "Loud and bass-heavy electronic dance music featuring continuous rhythmic patterns, subtle rhythms, and musical riffs that drive physical response.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Jacking (torso rippling and swaying)",
+        "Footwork (standing weight transfers, shuffles, and steps)",
+        "Lofting (floor work and sweeps)"
+      ],
+      "formation": "Spontaneous circle formed by dancers on the club floor",
+      "level_notes": "Emphasizes improvisation, musical interpretation, and community interaction over rigid steps.",
+      "rhythm": "Continuous 4/4 electronic house beat with attention to subtle rhythms and musical riffs"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "c082af1a55f3fdc577598393f88d8ca1204e916843533423594e8415c99d6809",
+  "fingerprint": "a4b0cea0993b93a45c9cd95fc9688d6d8aae76eed7d11b7f7abc21af207528ed",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +113,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific regional training variations emerged between the Chicago jacking style and the New York footwork focus during the 1980s? Evidence needed: Oral history archives or specialized urban dance monographs covering 1980s club pedagogy."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +142,18 @@
   ],
   "music_options": [],
   "name": "House Dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "7261afea4857a9de",
+      "next_evidence": "Oral history archives or specialized urban dance monographs covering 1980s club pedagogy.",
+      "question": "What specific regional training variations emerged between the Chicago jacking style and the New York footwork focus during the 1980s?",
+      "source": "https://en.wikipedia.org/wiki/House_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources mention both cities as roots but group pioneers broadly without detailing localized stylistic divergences."
+    }
+  ],
+  "research_file": "research_results/house-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,9 +165,13 @@
   "slug": "house-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/House_dance",
-    "Source: House dance on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/House_dance"
+    "https://www.wikidata.org/wiki/Q4356517",
+    "https://pt.wikipedia.org/wiki/Dança_House",
+    "https://archive.org/details/GAT_1945110901",
+    "https://archive.org/details/GAT_1937103001",
+    "https://archive.org/details/GAT_1938022401"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/ELpdOqsl0Xw.json",

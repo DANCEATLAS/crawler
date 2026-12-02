@@ -62,8 +62,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-16",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -117,7 +117,6 @@
     "description": "Culture, Dance, Art, Music, Folklore"
    }
   ],
-  "needs_eyes_on": true,
   "movie_ready": true,
   "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
@@ -405,28 +404,67 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "arms": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "KaVMSVIcD7c",
+   "url": "https://www.youtube.com/watch?v=KaVMSVIcD7c",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "outdoor grassy area under a tree, beside a building with a white-and-red exterior",
+    "dancers": "mixed group of men and women, several dancers and seated musicians",
+    "formation_and_space": "dancers move in front of seated musicians, forming loose groups and pairing up close to each other",
+    "posture": "upright to slightly leaning forward, knees bent with weight shifting actively between feet",
+    "footwork": "fast, rhythmic stepping and stamping in time with the drums",
+    "arms_and_hands": "arms held out to the sides or slightly forward, elbows bent, hands moving naturally with the body's rhythm",
+    "hips_and_torso": "pronounced hip movement and shaking, torso remains upright while hips articulate actively",
+    "partnering": "pairs dancing close to each other with face-to-face interaction and synchronized movements",
+    "levels_jumps_turns": "low to medium level, with energetic jumping and bounding steps by male dancers",
+    "costume_and_props": "men wear red shirts, trousers, and large gourd/calabash leg rattles (ebinyege) around shins; women wear patterned skirts, tops, and beaded waist ornaments; seated musicians play drums",
+    "cannot_infer": "exact foot placement on the grass and subtle upper body weight shifts due to video compression and camera angle",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "gourd leg rattles"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 133,
+      "end_s": 155,
+      "what": "male dancers bounding and vigorously shaking leg rattles while jumping in place"
+     },
+     {
+      "start_s": 236,
+      "end_s": 260,
+      "what": "female and male dancers facing each other and intensely shaking hips and leg rattles"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -436,6 +474,6 @@
   "polished": false,
   "file": "episodes/entogoro.json"
  },
- "fingerprint": "9a3a5fa57454becb",
- "updated": "2026-11-21"
+ "fingerprint": "4140de0c2db491a0",
+ "updated": "2026-12-02"
 }

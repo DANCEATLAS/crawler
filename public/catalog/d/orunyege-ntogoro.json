@@ -61,8 +61,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-08",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -116,7 +116,6 @@
     "description": "Culture, Dance, Art, Music, Folklore"
    }
   ],
-  "needs_eyes_on": true,
   "movie_ready": true,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -409,28 +408,66 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "arms": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "H_2lVBWAH3U",
+   "url": "https://www.youtube.com/watch?v=H_2lVBWAH3U",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "outdoor grassy area with banners, seated musicians, and spectators in the background",
+    "dancers": "mixed group of around 10 to 12 young men and women",
+    "formation_and_space": "group arranged in two lines facing each other, later shifting into pairs and moving around the space",
+    "posture": "torsos upright with slight forward lean, knees bent and bouncing with weight shifting continuously",
+    "footwork": "fast, continuous stepping and hopping on the spot and traveling, keeping low to the ground with rapid leg articulation",
+    "arms_and_hands": "arms held out to the sides or raised, hands moving flexibly; some dancers hold small props",
+    "hips_and_torso": "active hip shaking and vibrating torso movements",
+    "partnering": "pairs approach and interact closely facing each other, with minimal direct physical contact",
+    "levels_jumps_turns": "low bouncing levels with occasional jumps, spins, and male dancers dropping to the ground",
+    "costume_and_props": "traditional attire including striped tops, fringed skirts or waist wraps, beaded headbands, and leg rattles",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "xylophone"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 146,
+      "end_s": 158,
+      "what": "male and female dancers performing high energy jumps and arm extensions while shaking leg rattles"
+     },
+     {
+      "start_s": 224,
+      "end_s": 240,
+      "what": "male and female dancers facing each other closely, shaking hips and bending low in courtship interaction"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -440,6 +477,6 @@
   "polished": false,
   "file": "episodes/orunyege-ntogoro.json"
  },
- "fingerprint": "c3b1980519927b57",
- "updated": "2026-11-21"
+ "fingerprint": "d3db1824e2aae1eb",
+ "updated": "2026-12-02"
 }

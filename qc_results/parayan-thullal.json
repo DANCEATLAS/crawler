@@ -1,6 +1,6 @@
 {
  "slug": "parayan-thullal",
- "qc_at": "2026-11-19T20:24:55Z",
+ "qc_at": "2026-12-02T04:18:36Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'temple', 'spirit', 'religious', 'offering']"
+   "detail": "sacred=False cues=['ritual', 'temple', 'spirit', 'religious', 'offering'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,13 @@
   "verdict": "publish",
   "notes": "Very thorough profile on Parayan Thullal with strong adherence to the provided evidence and cultural context."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "banned_phrasing",
-  "judge_score=9.45",
-  "sacred"
+  "judge_score=9.45"
  ],
  "citation": {
   "claims": 7,

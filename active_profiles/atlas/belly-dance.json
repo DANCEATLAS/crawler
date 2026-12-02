@@ -1,13 +1,100 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex abdominal isolations",
+          "over-sexualized costuming",
+          "long duration"
+        ],
+        "counts": "Simple 1-2-3-4 rhythmic clapping.",
+        "duration_minutes": "15",
+        "game_version": "Follow-the-leader focusing on 'animal' movements (snake arms, camel walk)."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "balance-heavy turns",
+          "deep backbends",
+          "high-impact shimmies"
+        ],
+        "counts": "Slow 4-count movements.",
+        "seated_version": "Focus on upper body isolations: chest slides, shoulder rolls, and snake arms while seated.",
+        "standing_version": "Gentle hip sways and figure-eights with hand support on a chair.",
+        "tempo_and_range": "Reduced tempo; avoid deep backbends or sharp percussive hits."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Framing the body at hip or head level; soft, undulating 'snake arms'; use of zills (finger cymbals)",
+      "difficulty": "intermediate",
+      "footwork": "Flat-footed for grounding or on the balls of the feet (relevé) for traveling; small, controlled steps",
+      "formation_and_space": "Professional is usually a solo center-stage performance; social is a communal space",
+      "hips_and_torso": "Primary focus; isolations including drops, lifts, circles, and shimmies",
+      "levels_and_jumps": "Minimal jumps; includes 'floor work' (kneeling/backbends) in some styles",
+      "partnering": "Primarily solo; occasionally dancers interact with musicians or audience",
+      "posture": "Straight spine, slightly tucked pelvis, soft knees, and lifted chest",
+      "signature_moves": [
+        {
+          "description": "Small, fast, continuous vibrations of the hips or ribcage",
+          "name": "Shimmy"
+        },
+        {
+          "description": "Sinuous horizontal or vertical infinity loops with the hips",
+          "name": "Figure of 8"
+        }
+      ],
+      "tempo_feel": "Varies from slow, sinuous 'taksim' to high-energy 'drum solos'",
+      "what_to_avoid": "Overextending the lower back; moving the shoulders during hip isolations"
+    },
+    "music_profile": {
+      "instruments": [
+        "tablah",
+        "riq",
+        "oud",
+        "qanun",
+        "ney",
+        "zills"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "sensual",
+        "joyful",
+        "dramatic",
+        "rhythmic"
+      ],
+      "musical_form": "Taksim (improvisation) followed by structured rhythmic sections",
+      "reference_recordings": [
+        {
+          "artist": "Shakira",
+          "title": "Ojos Así"
+        }
+      ],
+      "rhythm_pattern": "Dum-tek-tek-dum-tek (Maqsum)",
+      "sound_description": "A blend of intricate percussion (tablah) and melodic improvisation (taksim) on the oud or ney, characterized by sudden shifts between slow, fluid melodies and fast, rhythmic drum solos.",
+      "tempo_bpm": "90",
+      "vocal_style": "Melismatic, emotive, often following the 'tarab' tradition"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Hip Drop: Lift one hip and release it sharply downward using the oblique muscles",
+        "Figure Eight: Trace a horizontal or vertical infinity loop with the hips",
+        "Shimmy: Rapidly alternate knee movements to create a vibration in the hips",
+        "Chest Lift: Isolate and lift the ribcage without moving the shoulders",
+        "Snake Arms: Sinuous, undulating arm movements starting from the shoulder"
+      ],
+      "formation": "Solo performance (Sharqi) or informal circle/group (Baladi)",
+      "level_notes": "Beginners focus on basic isolations and posture; advanced dancers layer shimmies over fluid movements.",
+      "rhythm": "Varies; common rhythms include Maqsum, Masmoudi, and Saidi"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "dc97b30c7d03096ec9d6586d750a20c54e9ddc1da42f6e5d37e1d0ff70f1089d",
+  "fingerprint": "da7fd1cb1ab037d6d3161619cb29ea5b94c98abc8cccafb51cd88f80880ed41a",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +102,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific 'pharaonic' poses cited by Dr. Mo Geddawi that link modern movements to ancient Egypt? Evidence needed: https://es.wikipedia.org/wiki/Danza_del_vientre"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +118,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific muscle engagement differences between a 'knee-driven' shimmy and a 'hip-driven' shimmy? Evidence needed: https://en.wikipedia.org/wiki/Belly_dance"
     ]
   },
   "id": "atlas:belly-dance",
@@ -44,8 +130,27 @@
   ],
   "music_options": [],
   "name": "Belly dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "8bb35873e197e79e",
+      "next_evidence": "https://en.wikipedia.org/wiki/Belly_dance",
+      "question": "What are the specific muscle engagement differences between a 'knee-driven' shimmy and a 'hip-driven' shimmy?",
+      "source": "https://en.wikipedia.org/wiki/Belly_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate technical feedback in an interactive setting."
+    },
+    {
+      "domain": "research",
+      "id": "e75c10244ba405a9",
+      "next_evidence": "https://es.wikipedia.org/wiki/Danza_del_vientre",
+      "question": "What are the specific 'pharaonic' poses cited by Dr. Mo Geddawi that link modern movements to ancient Egypt?",
+      "source": "https://es.wikipedia.org/wiki/Danza_del_vientre",
+      "status": "candidate_unreviewed",
+      "why_needed": "To validate the historical lineage claims beyond speculation."
+    }
+  ],
+  "research_file": "research_results/belly-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +162,11 @@
   "slug": "belly-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Belly_dance",
-    "https://en.wikipedia.org/wiki/Raqs_sharqi"
+    "https://www.wikidata.org/wiki/Q182863",
+    "https://es.wikipedia.org/wiki/Danza_del_vientre",
+    "https://fr.wikipedia.org/wiki/Danse_orientale",
+    "https://pt.wikipedia.org/wiki/Dança_do_ventre",
+    "https://de.wikipedia.org/wiki/Orientalischer_Tanz"
   ],
   "state": "researching",
   "video_evidence": [

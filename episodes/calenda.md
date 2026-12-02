@@ -1,6 +1,6 @@
 # Calenda (Kalinda) — episode pack
 
-*Status: withheld-chapters · built 2026-12-01 · judge 8.95 · 4/4 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-02 · judge 8.95 · 4/4 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; two or more connections
 
@@ -27,6 +27,7 @@ MUSIC: underscore
 ### 3. When it is danced (60 s) · `occasion`
 NARRATION: Calenda is performed during Carnival, Vodou ceremonies, and as a competitive martial art.
 NARRATION: Historically, it served as a means of entertainment for enslaved people and a tool for resistance during colonial rule.
+NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
@@ -104,9 +105,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 25 tutorial(s) of the african-diaspora family studied · videos studied: 25
+Source: 27 tutorial(s) of the african-diaspora family studied · videos studied: 27
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: bend your knees; short verbal cue the teacher repeats  8 words; 5-6-7-8-hold; lets build it up; now put them together; bend the knees; change the weight; turn on the heels; keep it small; 1-2-1-2; side to side; forward and backward
+Cues: short verbal cue the teacher repeats  8 words; 5-6-7-8-hold; lets build it up; now put them together; bend the knees; change the weight; turn on the heels; keep it small; 1-2-1-2; side to side; forward and backward; bend your knees
 
 Sources (4): https://en.wikipedia.org/wiki/Calinda; https://www.wikidata.org/wiki/Q2741465; https://es.wikipedia.org/wiki/Kalenda; https://fr.wikipedia.org/wiki/Calinda

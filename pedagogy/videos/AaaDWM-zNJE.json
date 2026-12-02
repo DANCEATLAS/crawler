@@ -1,0 +1,148 @@
+{
+ "youtube_id": "AaaDWM-zNJE",
+ "slug": "cakewalk",
+ "dance": "Cakewalk",
+ "title": "The Cake Walk - Learn the dance and history",
+ "channel": "JiveSwing.Com",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-02T04:38:14Z",
+ "url": "https://www.youtube.com/watch?v=AaaDWM-zNJE",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor combines historical context with physical demonstration, discussing origins while a dancer demonstrates movements in a studio setting. The teaching format shifts between conversational commentary and solo performance footage.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Introduction to the cake walk and its historical importance."
+   },
+   {
+    "t": "0:54",
+    "segment": "full_demo",
+    "note": "Full demonstration of cakewalk steps by a dancer in a studio."
+   },
+   {
+    "t": "2:03",
+    "segment": "context",
+    "note": "Discussion on how the cakewalk influenced other dances globally."
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "back",
+    "front",
+    "side"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "high-stepping kick",
+    "counts": "1-2-3-4",
+    "description": "High-stepping kick and strut with erect upper body."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear demonstration by a skilled dancer",
+    "Historical context provided alongside visuals"
+   ],
+   "what_hinders": [
+    "Lack of verbal breakdown of specific footwork"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:01",
+    "text": "is showing us how the cake walk"
+   },
+   {
+    "t": "2:05",
+    "text": "It was nice in the class today to bring in a few things"
+   },
+   {
+    "t": "4:27",
+    "text": "also done by the slaves originally to mock the slave masters"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 55,
+    "end_s": 115,
+    "topic": "movement",
+    "observation": "Dancer performing high-stepping kicks and struts facing away from the camera in a studio setting.",
+    "viewpoint": "back, unknown if mirrored",
+    "cannot_infer": "exact weight transfer details due to distant camera angle",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Interspersing deep historical and cultural background discussion with unprompted solo demonstration footage of the steps."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-02T04:50:09Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows no dance step breakdown, only a discussion and historical overview of the Cakewalk.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:58",
+      "name": "Cakewalk basic step",
+      "counts": "",
+      "feet": "The dancer takes a step forward with one foot, then brings the other foot up to the knee, then steps forward again, alternating feet.",
+      "body": "The dancer leans back slightly and swings their arms in a rhythmic, exaggerated motion."
+     },
+     {
+      "t": "1:18",
+      "name": "Cakewalk variation",
+      "counts": "",
+      "feet": "The dancer takes a step forward, then kicks the other leg forward, then steps back, alternating feet.",
+      "body": "The dancer keeps their arms extended and moves their torso in a rhythmic, swaying motion."
+     }
+    ],
+    "pattern": "The steps are performed in a continuous, rhythmic sequence, with the dancer moving forward and back, and side to side.",
+    "cannot_tell": "The video does not provide specific counts for the steps, and the speed of the dance is not explicitly stated.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}
