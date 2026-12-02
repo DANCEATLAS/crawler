@@ -2,7 +2,7 @@
  "slug": "mangaliba",
  "name": "Mangaliba",
  "pack_version": "e2",
- "built_at": "2026-12-02T05:13:40Z",
+ "built_at": "2026-12-02T09:33:43Z",
  "researched_at": "2026-12-02T03:44:34Z",
  "qc_score": 8.7,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Mangaliba. Traditional (documented through 21st century)."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (ffvaFRm7ihU)",
      "Title card: Mangaliba · Madagascar · Traditional (documented through 21st century)"
     ],
     "music": "theme (30 s)"
@@ -104,7 +104,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (ffvaFRm7ihU)",
      "Signature moves — MISSING",
      "Formation: Historically performed in village squares during full-moon nights; often organized as competitions."
     ],
@@ -706,7 +706,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "ffvaFRm7ihU",
+   "checked_by_vision_model": false,
+   "title": "RABAZA - Eh Rabaza [[MANGALIBA]]"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -742,8 +746,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "161 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 161,
+  "source": "178 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 178,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -762,8 +766,8 @@
    "1 2 3 4 5 6",
    "shoulders back",
    "opa",
-   "putar",
-   "atrs"
+   "1-2-3-4-5-6-7-8",
+   "putar"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -782,7 +786,7 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -799,6 +803,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "6f44146420adb754e38db6c82107cfa27b4f1d453952e7e2fc411d3bbcbd6b03",
- "hero_checked": null
+ "input_fingerprint": "525f6f22cb8433e7e90a6e4ae03df9e7318b8f7032f726c5599ca5cb9c3af8b3",
+ "hero_checked": "fail"
 }

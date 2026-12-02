@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bhangra-india",
  "name": "Bhangra",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -434,28 +434,230 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "File:Punjabi Dance Performance at Cultural Fest, Himachal Pradesh University, Shimla.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Punjabi_Dance_Performance_at_Cultural_Fest%2C_Himachal_Pradesh_University%2C_Shimla.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Rajani Gairshail / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "This video shows a lively Punjabi dance performance by students during a cultural fest held at Himachal Pradesh University, Shimla, India. Dressed in colorful traditional attire, the performers showcase energetic movements typical of Punjabi folk dances such as Bhangra and Giddha. The event reflects",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APunjabi_Dance_Performance_at_Cultural_Fest%2C_Himachal_Pradesh_University%2C_Shimla.webm",
+    "source": "commons"
+   },
+   {
+    "title": "Episode 5 - sobTV @ Bhangra Masti 3",
+    "url": "https://archive.org/details/sobTVEpisode5-sobTV_BhangraMasti3",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by/2.5/",
+    "license_url": "http://creativecommons.org/licenses/by/2.5/",
+    "attribution": "Internet Archive",
+    "description": "sobTV goes international as we follow the exploits of SMD Bhangra Club as they travel to Brampton, ON for Bhangra Masti 3. Along the way, the lovely ladies manage to cause beef between top teams, get seduced by Punjabi singing, dance classic routines while driving, and help out a homeless person.",
+    "source": "archive"
+   },
+   {
+    "title": "File:Hot seasons Punjabi Folk dance.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Hot_seasons_Punjabi_Folk_dance.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "Hot seasons Punjabi Folk dance at Bhopal",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHot_seasons_Punjabi_Folk_dance.webm",
+    "source": "commons"
+   }
+  ],
   "researched_at": "2026-12-02T03:58:40Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
-   "rhythm": "performance",
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "rhythm": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "Ax3LF-EPvKU",
+   "url": "https://www.youtube.com/watch?v=Ax3LF-EPvKU",
+   "title": "Easy Bhangra Dance Tutorial || Candlelight || Top 3 Beginner Bhangra Steps || BHANGRAlicious",
+   "channel": "BHANGRAlicious",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Instructor introduces herself and the tutorial topic"
+    },
+    {
+     "t": "0:37",
+     "seconds": 37,
+     "segment": "breakdown",
+     "note": "Step 1: Dhamaal legs breakdown"
+    },
+    {
+     "t": "1:52",
+     "seconds": 112,
+     "segment": "breakdown",
+     "note": "Step 1: Dhamaal upper body breakdown"
+    },
+    {
+     "t": "2:27",
+     "seconds": 147,
+     "segment": "slow_practice",
+     "note": "Step 1: Dhamaal 8-count practice"
+    },
+    {
+     "t": "2:42",
+     "seconds": 162,
+     "segment": "music_practice",
+     "note": "Step 1: Dhamaal with music"
+    },
+    {
+     "t": "3:05",
+     "seconds": 185,
+     "segment": "breakdown",
+     "note": "Step 2: Bedi legs breakdown"
+    },
+    {
+     "t": "4:15",
+     "seconds": 255,
+     "segment": "slow_practice",
+     "note": "Step 2: Bedi 8-count practice"
+    },
+    {
+     "t": "4:28",
+     "seconds": 268,
+     "segment": "breakdown",
+     "note": "Step 2: Bedi upper body breakdown"
+    },
+    {
+     "t": "5:30",
+     "seconds": 330,
+     "segment": "music_practice",
+     "note": "Step 2: Bedi with music"
+    },
+    {
+     "t": "5:48",
+     "seconds": 348,
+     "segment": "breakdown",
+     "note": "Step 3: Punjab legs breakdown"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Dhamaal",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Hop on one foot while lifting the other knee to waist height, alternating legs.; Arms raised above head with elbows slightly bent, index finger touching thumb, shoulders bouncing.",
+     "t": "0:39",
+     "seconds": 39
+    },
+    {
+     "name": "Bedi",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Side-to-side tap step, hopping on the supporting leg while tapping the other foot in the middle.; Arms move in a circular motion from chest, palms facing each other, with a light clapping motion.",
+     "t": "3:08",
+     "seconds": 188
+    },
+    {
+     "name": "Punjab",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Hop on both feet, bringing one leg up and over the other, tapping in front.; Arms raised above head with elbows slightly bent, index finger touching thumb, shoulders bouncing.",
+     "t": "5:53",
+     "seconds": 353
+    }
+   ],
+   "cues": [
+    "Keep your feet shoulder-width apart",
+    "Keep your knees bent",
+    "Don't lock your knees",
+    "Keep your spine relatively straight"
+   ],
+   "images": [
+    "party in the shoulders",
+    "feels a bit like cat walk"
+   ],
+   "common_mistakes": [
+    "Slouching while doing Bhangra",
+    "Not keeping knees bent"
+   ],
+   "safety": [
+    "Do not lock your knees"
+   ],
+   "teacher_style": "The instructor breaks down beginner Bhangra steps clearly by separating lower body footwork from upper body movements before combining them. She uses encouraging language and demonstrates each step slowly before practicing with music.",
+   "distinctive_method": "Breaking down each step into separate lower body and upper body components before combining them with music.",
+   "what_works": [
+    "Clear separation of lower body and upper body instruction",
+    "Repetition of counts with music practice"
+   ],
+   "what_hinders": [
+    "None noted"
+   ],
+   "evidence": [
+    {
+     "start_s": 37,
+     "end_s": 56,
+     "topic": "teaching",
+     "observation": "Instructor stands facing front and demonstrates foot placement and knee bend for Dhamaal step",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 98,
+     "end_s": 117,
+     "topic": "movement",
+     "observation": "Instructor lifts alternate legs high while maintaining a bounce",
+     "viewpoint": "front",
+     "cannot_infer": "exact muscle engagement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 140,
+     "end_s": 148,
+     "topic": "movement",
+     "observation": "Instructor turns to the side to show posture and spine alignment",
+     "viewpoint": "side",
+     "cannot_infer": "hidden footwork details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 333,
+     "end_s": 351,
+     "topic": "movement",
+     "observation": "Instructor demonstrates side-to-side tapping for Bedi step",
+     "viewpoint": "front",
+     "cannot_infer": "precise foot pressure",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 17,
+    "to_s": 497,
+    "asked_on": "2026-12-02",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "pTHfk-HRr7k",
@@ -517,11 +719,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/bhangra-india.json"
  },
- "fingerprint": "83bd0760819a374d",
+ "fingerprint": "9558545cf06b68aa",
  "updated": "2026-12-02"
 }

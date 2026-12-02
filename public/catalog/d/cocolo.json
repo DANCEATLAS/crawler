@@ -50,8 +50,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-24",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -72,7 +72,6 @@
     "description": "Guloya de San Pedro de Macorís descendiente de los Negros Cocolos que emigraron a esta ciudad."
    }
   ],
-  "needs_eyes_on": true,
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
@@ -154,7 +153,8 @@
     "description": "Guloya de San Pedro de Macorís descendiente de los Negros Cocolos que emigraron a esta ciudad.",
     "source_page": "https://commons.wikimedia.org/wiki/File%3AGuloya_de_San_Pedro_de_Macoris.jpg",
     "attribution": "MarieDiaz / Wikimedia Commons / CC BY-SA 4.0",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "A Cocolo dancer in elaborate traditional costume with feather headpiece."
    }
   ],
   "gaps": [
@@ -255,24 +255,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -281,14 +269,64 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "D7zWZf_0nLs",
+   "url": "https://www.youtube.com/watch?v=D7zWZf_0nLs",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "outdoor dirt road or open area in a rural settlement, with spectators standing on both sides watching",
+    "dancers": "group of mixed-age performers, predominantly men and children, plus a separate group of male musicians",
+    "formation_and_space": "performers move individually or in small groups on the dirt path, while musicians stand stationary on the side",
+    "posture": "upright torso with occasional bending forward and knee flexing during steps",
+    "footwork": "fast stepping and skipping steps on the spot and moving forward, synchronized with the percussion and flute rhythm",
+    "arms_and_hands": "arms move outward or swing while holding props such as fans, machete-like implements, or ropes",
+    "hips_and_torso": "occasional torso twists and dips accompanying arm and foot movements",
+    "partnering": "none, solo and individual movement within the group",
+    "levels_jumps_turns": "low level crouches, high steps, and turning steps",
+    "costume_and_props": "elaborate costumes featuring tall feathered or decorated crowns, colorful tunics or shirts adorned with fringes, mirrors, beads, and ribbons; holding hand props including fans, toy machetes, or ropes",
+    "cannot_infer": "exact foot weight transfers and subtle footwork details are obscured by low video resolution and camera movement",
+    "music_heard": {
+     "instruments": [
+      "flute",
+      "snare drum",
+      "bass drum",
+      "triangle"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 140,
+      "end_s": 149,
+      "what": "a dancer in a green and patterned costume dips low toward the ground in a crouch while holding a prop fan"
+     },
+     {
+      "start_s": 213,
+      "end_s": 226,
+      "what": "a dancer wearing a blue headscarf and green skirt steps rhythmically while swinging a coiled rope with both hands"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -298,6 +336,6 @@
   "polished": false,
   "file": "episodes/cocolo.json"
  },
- "fingerprint": "f4a51744aa7e2d90",
- "updated": "2026-11-25"
+ "fingerprint": "4bd7976765b72328",
+ "updated": "2026-12-02"
 }

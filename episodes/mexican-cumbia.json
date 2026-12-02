@@ -2,7 +2,7 @@
  "slug": "mexican-cumbia",
  "name": "Mexican cumbia",
  "pack_version": "e2",
- "built_at": "2026-12-02T05:13:40Z",
+ "built_at": "2026-12-02T09:33:43Z",
  "researched_at": "2026-12-02T03:40:21Z",
  "qc_score": 8.95,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Mexican cumbia. 1940s to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (zVi2p5aXsEk)",
      "Title card: Mexican cumbia · Mexico · 1940s to present"
     ],
     "music": "theme (30 s)"
@@ -105,7 +105,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (zVi2p5aXsEk)",
      "Signature moves — MISSING"
     ],
     "music": "diegetic (the video's own sound), underscore under narration",
@@ -705,7 +705,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "zVi2p5aXsEk",
+   "checked_by_vision_model": true,
+   "title": "Learn MEXICAN CUMBIA in Minutes 🫔Easy Cumbia Steps for Beginners"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -751,8 +755,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "12 tutorial(s) of the latin-caribbean family studied",
-  "videos_studied": 12,
+  "source": "15 tutorial(s) of the latin-caribbean family studied",
+  "videos_studied": 15,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -778,9 +782,9 @@
   "segment_order": [
    "intro",
    "slow_practice",
+   "full_demo",
    "breakdown",
    "follow_along",
-   "full_demo",
    "music_practice"
   ],
   "steps_as_taught": []
@@ -788,7 +792,6 @@
  "gaps": [
   "tempo (bpm)",
   "meter",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -807,6 +810,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "6f51f62a4d88fb8edc2f0bb4cce1f82a25898a999265a87a2da0d259e8897c69",
- "hero_checked": null
+ "input_fingerprint": "37f1dd9271675a0d9da93896f46c6fb79c87316698da3d28e506449673e08b76",
+ "hero_checked": "pass"
 }

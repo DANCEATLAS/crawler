@@ -1,0 +1,125 @@
+{
+ "slug": "carabinier-dance",
+ "qc_at": "2026-12-02T08:17:25Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "review",
+ "qc_score": 7.15,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Carabinier (dance)"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "100"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "171"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "Named for the rifle regiments of the post-1804 Haitian army, the Carabinier emer"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "300"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "2408"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": false,
+   "detail": "origins_and_history"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "5/5 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Haiti"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Caribbean"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": "testament to"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "1 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": false,
+   "detail": "{\"slug\": \"karabinye\", \"score\": 1.0, \"via_alias\": \"Karabinye\"}"
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=[] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 4,
+  "teaching_value": 1,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 6,
+  "verdict": "review",
+  "notes": "Profile is historically accurate according to evidence, but severely lacking in practical movement details (most sections marked 'not described in sources'). Teaching and movement profiles are empty, making it hard to use as a dance guide."
+ },
+ "judge_reused": false,
+ "duplicate_of": {
+  "slug": "karabinye",
+  "score": 1.0,
+  "via_alias": "Karabinye"
+ },
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "not_duplicate",
+  "sections_filled",
+  "judge_score=7.15"
+ ],
+ "citation": {
+  "claims": 5,
+  "supported": 5,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-02T07:26:24Z"
+}

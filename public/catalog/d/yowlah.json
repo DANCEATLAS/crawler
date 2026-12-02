@@ -102,9 +102,6 @@
    }
   ],
   "publish_gate": "publish",
-  "is_sacred": true,
-  "needs_eyes_on": true,
-  "sacred_note": "not described in sources",
   "movie_ready": true,
   "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
@@ -338,7 +335,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -346,28 +343,62 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
     "key": "signature_moves",
     "label": "two or more signature moves"
    },
    {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "XP2dzjSuL6Q",
+   "url": "https://www.youtube.com/watch?v=XP2dzjSuL6Q",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "outdoor public plaza with many flag poles, large modern buildings, and spectators watching in the background",
+    "dancers": "group of adult men, numbering over ten, forming two facing lines and individuals performing solo movements",
+    "formation_and_space": "two parallel lines of men facing each other, with space between them where individual dancers move back and forth",
+    "posture": "upright torso, slight knee bend, weight shifting between feet",
+    "footwork": "stepping side to side or marching on the beat; exact foot placement details cannot be seen clearly due to long robes and video resolution",
+    "arms_and_hands": "holding sticks or dummy rifles horizontally or vertically, occasionally raising or waving them in the air",
+    "hips_and_torso": "minimal torso movement, slight leaning forward and backward during rhythmic bowing motions",
+    "partnering": "none",
+    "levels_jumps_turns": "some dancers perform bows or dips down toward the ground in unison while in line",
+    "costume_and_props": "traditional white kandura robes, white ghutrah headscarves with black igal cord, holding wooden sticks or dummy rifles",
+    "cannot_infer": "exact footwork details, weight distribution nuances, and subtle facial expressions are obscured by loose clothing and camera distance",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "drums"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 49,
+      "end_s": 59,
+      "what": "a solo dancer walks forward holding a stick horizontally with both hands, swaying it side to side while stepping to the rhythm"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -377,6 +408,6 @@
   "polished": false,
   "file": "episodes/yowlah.json"
  },
- "fingerprint": "fbe5b8ded9024cfd",
- "updated": "2026-12-01"
+ "fingerprint": "492d215d2adf8d23",
+ "updated": "2026-12-02"
 }

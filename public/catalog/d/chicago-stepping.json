@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "chicago-stepping",
  "name": "Chicago stepping",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -11,10 +11,18 @@
   "slug": "chicago-stepping",
   "name": "Chicago stepping",
   "country": "United States",
+  "country_code": "US",
+  "flag_emoji": "🇺🇸",
   "region": "North America",
-  "tagline": "United States — dance that originated in Chicago and continues to evolve nationwide and overseas, while defining its unique…",
-  "profile": "Chicago-Style Stepping (also known as Steppin') is a dance that originated in Chicago and continues to evolve nationwide and overseas, while defining its unique style and culture. within urban community. \"Chicago-Style Stepping\" makes reference to other urban styles of dance found throughout the United States in urban enclaves such as Detroit, Cleveland, Baltimore and Washington, D.C.",
-  "insight": "In 1971 with the release of the JB's song entitled \"Gimmie Some More\" the younger generation of dancers created another variation of the partner which was called \"The New Bop\".",
+  "family": "street-urban",
+  "era": "20th century to present",
+  "tagline": "A partner dance from Chicago characterized by a linear, smooth, and cool aesthetic.",
+  "profile": "Chicago stepping is a partner dance that evolved from the Chicago Bop, transitioning from circular, acrobatic swing-based movements to a smooth, linear, and cool style. It is a living tradition deeply rooted in Chicago's urban dance culture, characterized by a north-south spatial pattern. The dance gained national prominence through the music of artists like R. Kelly and James Brown, and it continues to be practiced in urban communities across the United States.",
+  "insight": "In 1974, DJ Sam Chatman coined the term 'Stepping' after observing a couple separate while dancing, noting that their movement looked like they were stepping.",
+  "aliases": [
+   "Steppin'",
+   "Bopping"
+  ],
   "related": [
    "African-American dance",
    "Alvin Ailey American Dance Theater",
@@ -31,7 +39,8 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Chicago_stepping",
-   "Source: Chicago stepping on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Chicago_stepping"
+   "Source: Chicago stepping on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Chicago_stepping",
+   "https://www.wikidata.org/wiki/Q16987027"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Chicago_stepping",
   "wikidata_qid": "Q16987027",
@@ -46,8 +55,49 @@
     "viral_score": 0
    }
   ],
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 9.55,
+  "last_researched_at": "2026-12-02T07:40:55Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Chicago stepping, or 'Steppin',' is a partner dance that emerged from the social dance culture of Chicago during the late 1940s and 1950s. Originally known as 'Bopping,' the dance was heavily influenced by East Coast swing styles, including the Jitterbug and the Lindy Hop. During the 1950s and 1960s, the Chicago Bop flourished in the city's clubs and ballrooms, defined by a six-count pattern similar to other swing dances of the era. The style was notably smooth, cool, and less acrobatic than its swing predecessors, typically performed with one hand connected between partners. In the late 1960s, high school youth in Chicago began to shift the dance's geometry, moving away from circular rotations toward a straight-line, north-south pattern. This evolution accelerated in 1971 with the release of the JB's song 'Gimmie Some More,' which inspired a variation known as 'The New Bop.' This iteration introduced two-handed connection and a side-to-side body motion, forming the foundation of modern Stepping. The name 'Stepping' itself was popularized in 1974 when DJ Sam Chatman, observing a couple dancing, remarked that their movement resembled 'stepping.' The dance remained a local staple for decades, eventually gaining a broader audience through radio programming on stations like WKKC in 1975 and WVAZ in 1989. In the early 2000s, the release of R. Kelly's 'Step in the Name of Love' and 'Happy People' brought the dance into the national mainstream. Today, Chicago stepping is recognized as a distinct urban dance form, maintained by a dedicated community that continues to evolve the style while honoring its historical lineage in Chicago's social clubs and ballrooms.",
+  "albums": [
+   {
+    "title": "Step in the Name of Love (remix)",
+    "artist": "R. Kelly",
+    "year": "2003",
+    "mbid": "5927d22d-1155-39d8-8917-e62bafd66e0c",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/5927d22d-1155-39d8-8917-e62bafd66e0c",
+    "type": "Single",
+    "source": "https://en.wikipedia.org/wiki/Chicago_stepping",
+    "verified": true
+   }
+  ],
+  "album_candidates": [
+   {
+    "title": "Gimmie Some More",
+    "artist": "The JB's",
+    "source": "https://en.wikipedia.org/wiki/Chicago_stepping",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 974,
+    "height": 1400,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "William H. Johnson / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWilliam_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg",
+    "description": "Artist: William H. Johnson, born Florence, SC 1901-died Central Islip, NY 1970\nType: Graphic Arts-Print\nDate: ca. 1941-1942\nTopic: Figure group\n     Ethnic\\African-American\n     Recreation\\dancing\n     Object\\musical instrument\\drum\n     Object\\musical instrument\\horn\nObject number: 1971.136\nMedium: serigraph on paper\nCredit Line: Smithsonian American Art Museum, Gift of Mrs. Douglas E. Younger\nPe"
+   }
+  ],
+  "publish_gate": "publish",
+  "movie_ready": false,
+  "tradition_status": "living",
   "tutorials": [
    {
     "youtube_id": "b1WAQFv7GPg",
@@ -69,6 +119,211 @@
    "juba-dance",
    "step-dance"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance originated in Chicago during the late 1940s and early 1950s, evolving from the Chicago Bop. It transitioned from a circular swing-based dance to a linear, two-handed partner dance in the early 1970s. The term 'Stepping' was coined in 1974 by DJ Sam Chatman.",
+   "how_it_is_danced": "The dance is performed as a partner dance. It features a linear, north-south spatial pattern. The movement is characterized by a smooth, cool, and non-acrobatic aesthetic, utilizing a two-handed connection between partners and side-to-side body motion.",
+   "music_and_instruments": "The music is rooted in soul, R&B, and funk. Key influences include Chess Records, Motown Records, and artists such as James Brown, Grover Washington, Jr., and Earth, Wind and Fire.",
+   "costume_and_setting": "The dance is traditionally performed in clubs and ballrooms. No specific costume is described in sources.",
+   "occasions_and_meaning": "Stepping is a social dance practiced in urban communities. It has been a staple of Chicago nightlife since the mid-20th century.",
+   "notable_figures": "Sam Chatman, a DJ and prompter who coined the term 'Stepping' in 1974.",
+   "regional_variants": "The dance makes reference to other urban styles found in Detroit, Cleveland, Baltimore, and Washington, D.C.",
+   "lineage": "It is a descendant of East Coast swing dances, the Jitterbug, the Lindy Hop, and the Chicago Bop."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Linear north-south movement",
+    "Two-handed connection",
+    "Side-to-side body motion"
+   ],
+   "rhythm": "not described in sources",
+   "formation": "Partner dance",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "Chicago-Style Stepping originated in Chicago and continues to evolve.",
+    "source": "https://en.wikipedia.org/wiki/Chicago_stepping"
+   },
+   {
+    "text": "The dance began in the big band era, influenced by East Coast swing.",
+    "source": "https://en.wikipedia.org/wiki/Chicago_stepping"
+   },
+   {
+    "text": "The Chicago Bop was the precursor to Stepping.",
+    "source": "https://en.wikipedia.org/wiki/Chicago_stepping"
+   },
+   {
+    "text": "In 1971, the younger generation created 'The New Bop' with the release of a James Brown song.",
+    "source": "https://en.wikipedia.org/wiki/Chicago_stepping"
+   },
+   {
+    "text": "The term 'Stepping' was coined in 1974 by Sam Chatman.",
+    "source": "https://en.wikipedia.org/wiki/Chicago_stepping"
+   },
+   {
+    "text": "The dance is a living tradition.",
+    "source": "https://en.wikipedia.org/wiki/Chicago_stepping"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "Step in the Name of Love (remix)",
+    "artist": "R. Kelly",
+    "year": "2003",
+    "mbid": "5927d22d-1155-39d8-8917-e62bafd66e0c",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/5927d22d-1155-39d8-8917-e62bafd66e0c",
+    "type": "Single",
+    "source": "https://en.wikipedia.org/wiki/Chicago_stepping",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "title": "File:William H. Johnson - Jitterbugs (V) - Smithsonian American Art Museum.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 974,
+    "height": 1400,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "William H. Johnson",
+    "description": "Artist: William H. Johnson, born Florence, SC 1901-died Central Islip, NY 1970\nType: Graphic Arts-Print\nDate: ca. 1941-1942\nTopic: Figure group\n     Ethnic\\African-American\n     Recreation\\dancing\n     Object\\musical instrument\\drum\n     Object\\musical instrument\\horn\nObject number: 1971.136\nMedium: serigraph on paper\nCredit Line: Smithsonian American Art Museum, Gift of Mrs. Douglas E. Younger\nPe",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWilliam_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg",
+    "attribution": "William H. Johnson / Wikimedia Commons / Public domain"
+   }
+  ],
+  "gaps": [
+   "Specific footwork patterns and counts",
+   "Detailed posture and body mechanics",
+   "Specific teaching methodology for beginners"
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "",
+   "rhythm_pattern": "",
+   "instruments": [],
+   "vocal_style": "",
+   "musical_form": "",
+   "mood_keywords": [
+    "smooth",
+    "cool"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Gimmie Some More",
+     "artist": "The JB's"
+    },
+    {
+     "title": "Step in The Name of Love",
+     "artist": "R. Kelly"
+    },
+    {
+     "title": "Happy People",
+     "artist": "R. Kelly"
+    }
+   ],
+   "sound_description": "Music is characterized by soul, funk, and R&B rhythms that facilitate a smooth, steady partner dance."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "Two-handed connection between partners",
+   "hips_and_torso": "Side-to-side body motion",
+   "formation_and_space": "Linear, north-south pattern",
+   "partnering": "Partner dance",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "not described in sources",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Step: Chicago's Coolest Rhythm",
+   "logline": "Discover how a 1970s club scene transformed swing into the smooth, linear dance known as Chicago Stepping.",
+   "beats": [
+    "Introduction to the Chicago Bop roots",
+    "The shift from circular to linear movement",
+    "The 1971 influence of The JB's",
+    "Sam Chatman's 1974 naming of the dance",
+    "The role of Chicago radio in popularizing the style",
+    "The impact of 2000s R&B music videos"
+   ],
+   "lesson_ladder": [],
+   "visual_motifs": [
+    "North-south floor patterns",
+    "Two-handed connection",
+    "Urban ballroom setting"
+   ],
+   "instructor_persona": "not described in sources",
+   "music_cue": "Gimmie Some More by The JB's"
+  },
+  "connections": [
+   {
+    "name": "Chicago Bop",
+    "relation": "parent",
+    "note": "Stepping evolved directly from the Chicago Bop."
+   },
+   {
+    "name": "Lindy Hop",
+    "relation": "influence",
+    "note": "An early swing influence on the Chicago Bop."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-02T07:40:55Z",
+  "qc_score": 9.55
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "sound",
+    "label": "the instruments and what the music sounds like"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   }
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -150,6 +405,15 @@
    }
   }
  ],
- "fingerprint": "1ad5103c2ea6edc8",
- "updated": "2026-12-01"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/chicago-stepping.json"
+ },
+ "fingerprint": "789882dce185017a",
+ "updated": "2026-12-02"
 }

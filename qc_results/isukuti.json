@@ -1,6 +1,6 @@
 {
  "slug": "isukuti",
- "qc_at": "2026-11-27T20:16:37Z",
+ "qc_at": "2026-12-02T08:14:58Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['initiation', 'funeral', 'religious']"
+   "detail": "sacred=False cues=['initiation', 'funeral', 'religious'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "notes": "Well-sourced profile accurately reflecting UNESCO documentation for Isukuti dance.",
   "verdict": "publish"
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.55",
-  "sacred"
+  "judge_score=9.55"
  ],
  "citation": {
   "claims": 6,

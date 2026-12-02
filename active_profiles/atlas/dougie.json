@@ -1,24 +1,98 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex choreography"
+        ],
+        "counts": "not described in sources",
+        "duration_minutes": "5",
+        "game_version": "Imitation game copying the hand-through-hair and side-to-side motion."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "rapid shoulder shakes",
+          "sudden balance shifts"
+        ],
+        "counts": "not described in sources",
+        "seated_version": "Seated side-to-side torso sway and hand-through-hair gesture.",
+        "standing_version": "Standing with reduced range of motion, omitting rapid shoulder shakes.",
+        "tempo_and_range": "Slowed tempo with gentle upper-body movement."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "passing a hand through or near the hair on one's own head",
+      "difficulty": "beginner",
+      "footwork": "moving one's body from side to side",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "lowering and shaking shoulders",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Passing a hand through or near the hair on one's own head while shifting side to side.",
+          "name": "Hand-through-hair"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "hip hop",
+        "energetic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "Lil' Wil",
+          "title": "My Dougie"
+        },
+        {
+          "artist": "Cali Swag District",
+          "title": "Teach Me How to Dougie"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Commercial late-2000s hip hop tracks featuring prominent beats and vocal delivery tailored for viral dance movements.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Move the body from side to side",
+        "Pass a hand through or near the hair on one's head",
+        "Lower and shake the shoulders"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "No defined way to perform; everyone executes it with their own variations.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "cf4ec383756d8733dcb3c3e842ffb6a93574eb0c65e39c4d123a14b1990f60fc",
+  "fingerprint": "29b283a0c6f563a332becb7786d65ff181776eaf8534237540c4d15ca33f5049",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
       "Human BDF consent/matching, moderation and measured session synchronization",
-      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+      "Tested camera/split-screen delivery; AR remains an optional future adapter",
+      "Investigate: How can individual improvisational style be evaluated in an automated interactive learning environment? Evidence needed: User testing data on open-form movement capture."
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture, formation_and_space, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What exact rhythmic structures or tempos did early 2000s hip hop tracks like My Dougie utilize? Evidence needed: Musicological analysis of Southern hip hop tracks from 2007."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,8 +118,27 @@
   ],
   "music_options": [],
   "name": "Dougie",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "f96a8291dbea074d",
+      "next_evidence": "Musicological analysis of Southern hip hop tracks from 2007.",
+      "question": "What exact rhythmic structures or tempos did early 2000s hip hop tracks like My Dougie utilize?",
+      "source": "https://en.wikipedia.org/wiki/Dougie",
+      "status": "candidate_unreviewed",
+      "why_needed": "To establish precise musical guidelines for instruction."
+    },
+    {
+      "domain": "platform",
+      "id": "2afdd02852766848",
+      "next_evidence": "User testing data on open-form movement capture.",
+      "question": "How can individual improvisational style be evaluated in an automated interactive learning environment?",
+      "source": "https://it.wikipedia.org/wiki/Dougie_(danza)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The dance explicitly relies on personal variation rather than fixed choreography."
+    }
+  ],
+  "research_file": "research_results/dougie.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +150,8 @@
   "slug": "dougie",
   "sources": [
     "https://en.wikipedia.org/wiki/Dougie",
-    "Source: Dougie on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Dougie"
+    "https://www.wikidata.org/wiki/Q934009",
+    "https://it.wikipedia.org/wiki/Dougie_(danza)"
   ],
   "state": "researching",
   "video_evidence": [

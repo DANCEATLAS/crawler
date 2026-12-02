@@ -1,13 +1,91 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex footwork"
+        ],
+        "counts": "Simplified counts.",
+        "duration_minutes": "15 minutes",
+        "game_version": "Circle game involving rhythmic stomping and call-and-response."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumping",
+          "Balance-intensive movements"
+        ],
+        "counts": "Simplified counts.",
+        "seated_version": "Rhythmic clapping and foot tapping while seated.",
+        "standing_version": "Swaying and rhythmic stepping with support.",
+        "tempo_and_range": "Reduced tempo and range of motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "Rhythmic stomping, often amplified by wooden clogs.",
+      "formation_and_space": "Circle or pair formation.",
+      "hips_and_torso": "Includes the umbigada, where the navel is extended toward a partner.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Invitation via umbigada.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A dance invitation where a dancer extends their navel toward another to invite them into the circle.",
+          "name": "Umbigada"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "ganzá",
+        "surdo",
+        "pandeiro",
+        "triangle",
+        "zabumba",
+        "pífano",
+        "sanfona"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "high-energy",
+        "rhythmic",
+        "expressive"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "Jackson do Pandeiro",
+          "title": "Sebastiana"
+        }
+      ],
+      "rhythm_pattern": "Repetitive, percussive beat",
+      "sound_description": "A high-energy, percussive sound driven by drums and shakers, featuring call-and-response vocals and rhythmic stomping.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Call-and-response, improvised lyrics"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Rhythmic stomping with feet",
+        "Circle formation movement",
+        "Umbigada invitation gesture"
+      ],
+      "formation": "Circle or pair",
+      "level_notes": "Focus on improvisation and rhythm rather than fixed steps.",
+      "rhythm": "Repetitive, percussive beat"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b29fac63aa72e9becd1bbe09494bca6f4fab33a2be9b587dbb548f9095718c72",
+  "fingerprint": "0df54f50032e8cbe96bbe8af118bc4546c30b8c9c7002283d51e2a8caa15ce67",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +93,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic time signatures used in different regional variants of Coco? Evidence needed: Musicological analysis of regional Coco recordings."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +123,18 @@
   ],
   "music_options": [],
   "name": "Coco",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "19663db191cfdad9",
+      "next_evidence": "Musicological analysis of regional Coco recordings.",
+      "question": "What are the specific rhythmic time signatures used in different regional variants of Coco?",
+      "source": "https://de.wikipedia.org/wiki/Coco_(Musik)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate musical instruction for practitioners."
+    }
+  ],
+  "research_file": "research_results/coco.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +146,10 @@
   "slug": "coco",
   "sources": [
     "https://en.wikipedia.org/wiki/Coco_(music)",
-    "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/coco"
+    "https://www.wikidata.org/wiki/Q502448",
+    "https://de.wikipedia.org/wiki/Coco_(Musik)",
+    "https://archive.org/details/ERIC_ED218042",
+    "https://archive.org/details/the_morris_and_sword_dances_of_england"
   ],
   "state": "researching",
   "video_evidence": []

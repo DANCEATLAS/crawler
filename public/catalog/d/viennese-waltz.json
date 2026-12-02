@@ -1,20 +1,28 @@
 {
  "contract": "da_dance_v1",
  "slug": "viennese-waltz",
- "name": "Viennese waltz",
- "state": "listed",
+ "name": "Viennese Waltz",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
-  "FR"
+  "AT"
  ],
  "card": {
   "slug": "viennese-waltz",
-  "name": "Viennese waltz",
-  "country": "France",
+  "name": "Viennese Waltz",
+  "country": "Austria",
+  "country_code": "AT",
+  "flag_emoji": "🇦🇹",
   "region": "Europe",
-  "tagline": "France — form of ballroom dance",
-  "profile": "Viennese waltz (German: Wiener Walzer) is a form of ballroom dance. At least four different meanings are recognized. In the historically first sense, the name may refer to several versions of the waltz, including the earliest waltzes done in ballroom dancing, danced to the music of Viennese waltz. What is now called the Viennese waltz is the original form of the waltz. It was the first ballroom dance performed in the closed hold or \"waltz\" position.",
-  "insight": "== History ==\n\n\n=== Early history ===\nThe Viennese waltz, so called to distinguish it from the waltz, is the oldest of the current ballroom dances.",
+  "family": "ballroom-partner",
+  "era": "Late 18th century-present",
+  "tagline": "Fast rotary 3/4 ballroom waltz, the heart of Vienna's ball culture.",
+  "profile": "The Viennese waltz is a fast-paced rotary ballroom dance in 3/4 time, characterized by continuous turning and fluid movement. Emerging in late 18th-century Austria from the Ländler and German dance, it became a global standard of ball culture through the compositions of the Strauss dynasty. Today, it remains a core component of international ballroom competition and Viennese social life, defined by its signature 180 beats per minute tempo.",
+  "insight": "In November 2017, the Austrian Commission for UNESCO added 'The Viennese Waltz - Played, Danced, and Sung' to Austria's National Inventory of Intangible Cultural Heritage.",
+  "aliases": [
+   "Wiener Walzer",
+   "Quick Waltz"
+  ],
   "related": [
    "acro-dance",
    "african-dance",
@@ -29,13 +37,17 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Viennese_waltz",
-   "Source: Viennese waltz on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Viennese_waltz"
+   "Source: Viennese waltz on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Viennese_waltz",
+   "https://www.wikidata.org/wiki/Q878948",
+   "https://de.wikipedia.org/wiki/Wiener_Walzer",
+   "https://es.wikipedia.org/wiki/Vals_vienés",
+   "https://fr.wikipedia.org/wiki/Valse_viennoise"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Viennese_waltz",
   "wikidata_qid": "Q878948",
   "unesco": false,
   "hero_video_youtube_id": "mGxgm-Xo1GE",
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "_albums": [
    {
     "title": "Viennese Waltz",
@@ -51,6 +63,51 @@
    }
   ],
   "_is_sacred": false,
+  "country_before_research": "France",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-02T07:40:25Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Viennese waltz, known in German as the Wiener Walzer, stands as the oldest of the modern ballroom dances. It emerged in the second half of the 18th century, evolving from regional Austrian and Bavarian dances such as the Ländler and the German dance. Unlike the sequence dances that preceded it, where couples performed preset patterns for onlookers, the waltz introduced an independent couple-based movement that faced inward, a shift that initially drew significant moral criticism for the perceived intimacy of the closed hold. By the early 19th century, particularly following the Congress of Vienna in 1814–15, the dance gained widespread social acceptance and became a fixture of Viennese life. The music of Josef Lanner and the Strauss family—Johann Strauss I and Johann Strauss II—elevated the waltz to a respected musical genre, cementing its place in the city's ballrooms. Large venues like the Zum Sperl and the Apollo were established to accommodate the thousands of dancers who flocked to the city. Throughout the 20th century, the dance underwent periods of decline and revival, notably being standardized for competition in the 1930s by figures like Karl von Mirkowitsch and later refined by Paul Krebs, who integrated Austrian traditions with English ballroom styles. Today, the Viennese waltz is recognized as one of the five international standard ballroom dances. It is performed in two primary styles: the International style, which emphasizes a strict syllabus of natural and reverse turns, and the American style, which allows for greater freedom in figures and positions. The dance is defined by its rapid, rotary nature, with dancers constantly turning in clockwise or counter-clockwise directions, interspersed with change steps. It remains a central element of the Viennese ball season, where the proclamation 'Alles Walzer!' signals the opening of the floor, and it continues to be a staple of New Year's celebrations globally.",
+  "albums": [
+   {
+    "title": "The Blue Danube",
+    "artist": "Johann Strauss",
+    "year": "1989",
+    "mbid": "9f22d8f9-a1ab-46ca-8ed6-1a2fd538a2a9",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/9f22d8f9-a1ab-46ca-8ed6-1a2fd538a2a9",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Viennese_waltz",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Waltz1816_72.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Waltz1816_72.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1151,
+    "height": 741,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "unknown engraver / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWaltz1816_72.jpg",
+    "description": "Detail from frontispiece to Thomas Wilson's Correct Method of German and French Waltzing (1816), showing nine positions of the Waltz, clockwise from the left (the musicians are at far left).  At that time, the Waltz was a relatively new dance in England, and the fact that it was a couples dance (as opposed to the traditional group dances), and that the gentleman actually clasped his arm around the"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Tanzturnier_59.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Tanzturnier_59.JPG/1280px-Tanzturnier_59.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1523,
+    "height": 1523,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Sigismund von Dobschütz / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATanzturnier_59.JPG",
+    "description": "Benedetto Feruggia und Claudia Köhler, Deutsche Meister, Europa- (2009,2010) und Weltmeister (2009) der Amateure im Standardtanz"
+   }
+  ],
+  "publish_gate": "publish",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -85,6 +142,241 @@
    "belly-dance",
    "burmese-dance"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Emerging in the late 18th century, the Viennese waltz evolved from the Ländler and German dance. It faced early moral opposition due to the close physical contact between partners, yet it became a symbol of Viennese culture during the Congress of Vienna. The 20th century saw its formalization into competitive ballroom standards.",
+   "how_it_is_danced": "The dance is a rotary movement performed in a closed hold. Dancers rotate continuously in either natural (right) or reverse (left) directions, using non-rotating change steps to transition. International style is strictly limited to turns and changes, while American style permits more varied figures.",
+   "music_and_instruments": "The music is composed in 3/4 time, typically played at a tempo of 180 beats per minute (58-60 measures per minute). The Strauss family compositions are central to the tradition, often featuring orchestral arrangements.",
+   "costume_and_setting": "Historically, dancers wore long gowns that required lifting to prevent dragging; modern competitive attire follows standard ballroom dress codes for men and women.",
+   "occasions_and_meaning": "It is the centerpiece of the Viennese ball season, notably the Vienna Opera Ball. It is also a traditional wedding dance and a staple of New Year's celebrations.",
+   "notable_figures": "Johann Strauss I, Johann Strauss II, Josef Lanner, Karl von Mirkowitsch, and Paul Krebs.",
+   "regional_variants": "International Style (standardized globally) and American Style (prevalent in the US and Canada).",
+   "lineage": "Derived from the Ländler and German dance; parent to modern ballroom waltz variants."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Natural Turn (clockwise rotation)",
+    "Reverse Turn (counter-clockwise rotation)",
+    "Closed Change steps"
+   ],
+   "rhythm": "3/4 time",
+   "formation": "Couples moving counter-clockwise around the dance floor",
+   "level_notes": "Requires high stamina due to the rapid tempo and constant rotation."
+  },
+  "claims": [
+   {
+    "text": "The Viennese waltz emerged in the second half of the 18th century from the German dance and the Ländler in Austria.",
+    "source": "https://en.wikipedia.org/wiki/Viennese_waltz"
+   },
+   {
+    "text": "The Viennese waltz is danced at about 180 beats (58-60 measures) per minute.",
+    "source": "https://en.wikipedia.org/wiki/Viennese_waltz"
+   },
+   {
+    "text": "In November 2017, the Viennese waltz was added to the list of Intangible Cultural Heritage in Austria.",
+    "source": "https://de.wikipedia.org/wiki/Wiener_Walzer"
+   },
+   {
+    "text": "The dance gained ground through the Congress of Vienna at the beginning of the 19th century.",
+    "source": "https://en.wikipedia.org/wiki/Viennese_waltz"
+   },
+   {
+    "text": "A true Viennese waltz consists only of turns and change steps.",
+    "source": "https://es.wikipedia.org/wiki/Vals_vienés"
+   },
+   {
+    "text": "The Viennese waltz is one of the five standard dances forming the central structure of international style dance competitions.",
+    "source": "https://fr.wikipedia.org/wiki/Valse_viennoise"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "The Blue Danube",
+    "artist": "Johann Strauss",
+    "year": "1989",
+    "mbid": "9f22d8f9-a1ab-46ca-8ed6-1a2fd538a2a9",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/9f22d8f9-a1ab-46ca-8ed6-1a2fd538a2a9",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Viennese_waltz",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "title": "File:Waltz1816 72.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Waltz1816_72.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Waltz1816_72.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1151,
+    "height": 741,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "unknown engraver",
+    "description": "Detail from frontispiece to Thomas Wilson's Correct Method of German and French Waltzing (1816), showing nine positions of the Waltz, clockwise from the left (the musicians are at far left).  At that time, the Waltz was a relatively new dance in England, and the fact that it was a couples dance (as opposed to the traditional group dances), and that the gentleman actually clasped his arm around the",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWaltz1816_72.jpg",
+    "attribution": "unknown engraver / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Tanzturnier 59.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Tanzturnier_59.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Tanzturnier_59.JPG/1280px-Tanzturnier_59.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1523,
+    "height": 1523,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Sigismund von Dobschütz",
+    "description": "Benedetto Feruggia und Claudia Köhler, Deutsche Meister, Europa- (2009,2010) und Weltmeister (2009) der Amateure im Standardtanz",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATanzturnier_59.JPG",
+    "attribution": "Sigismund von Dobschütz / Wikimedia Commons / CC BY-SA 3.0"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "180",
+   "meter": "3/4",
+   "rhythm_pattern": "One basic step consists of six steps covering two full measures.",
+   "instruments": [
+    "Orchestra",
+    "Strings",
+    "Brass",
+    "Percussion"
+   ],
+   "vocal_style": "Instrumental focus, though some choral adaptations exist.",
+   "musical_form": "Waltz",
+   "mood_keywords": [
+    "fluid",
+    "rapid",
+    "graceful",
+    "rotary"
+   ],
+   "reference_recordings": [
+    {
+     "title": "The Blue Danube",
+     "artist": "Johann Strauss II"
+    }
+   ],
+   "sound_description": "A fast, sweeping orchestral sound in 3/4 time characterized by a distinct 'one-two-three' pulse that drives continuous rotation."
+  },
+  "movement_profile": {
+   "posture": "Upright, closed hold with partners facing each other.",
+   "footwork": "Six steps per two measures; constant rotation.",
+   "arms_and_hands": "Closed hold; man's right hand on partner's left shoulder blade, left hand holding partner's right hand.",
+   "hips_and_torso": "Body contact on the right side from abdomen to thigh.",
+   "formation_and_space": "Progressive dance moving counter-clockwise around the room.",
+   "partnering": "Leader guides through torso movement; follower matches rotation.",
+   "tempo_feel": "Very fast, 'floating' sensation.",
+   "signature_moves": [
+    {
+     "name": "Natural Turn",
+     "description": "A clockwise rotation."
+    },
+    {
+     "name": "Reverse Turn",
+     "description": "A counter-clockwise rotation."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "advanced",
+   "what_to_avoid": "Avoid excessive rising in the feet; keep knees flexible."
+  },
+  "episode_brief": {
+   "title_hook": "Alles Walzer: The Heartbeat of Vienna",
+   "logline": "Discover the history and technique of the world's fastest ballroom dance.",
+   "beats": [
+    "Introduction to the ball culture of Vienna.",
+    "Historical context of the Ländler and early moral controversy.",
+    "The influence of the Strauss family.",
+    "Technique breakdown: The Natural and Reverse turns.",
+    "The role of the Viennese waltz in modern ballroom competition.",
+    "Closing with a demonstration of the 'floating' style."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic box step rhythm.",
+     "drills": [
+      "Weight transfer in 3/4 time",
+      "Basic forward and backward steps"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Introduce rotation.",
+     "drills": [
+      "Natural turn practice",
+      "Reverse turn practice"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Maintain speed and flow.",
+     "drills": [
+      "Continuous rotation without stopping",
+      "Transitioning between turns"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Ornate ballrooms",
+    "Spinning skirts",
+    "Orchestral conductors"
+   ],
+   "instructor_persona": "Professional ballroom dancer with a focus on classical technique.",
+   "music_cue": "The Blue Danube, Johann Strauss II"
+  },
+  "connections": [
+   {
+    "name": "Ländler",
+    "relation": "parent",
+    "note": "The Viennese waltz evolved from this regional dance."
+   },
+   {
+    "name": "English Waltz",
+    "relation": "sibling",
+    "note": "A slower variant of the waltz."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated rotation with upper body focus.",
+    "standing_version": "Supported waltz with reduced tempo.",
+    "tempo_and_range": "Reduced speed, limited range of motion.",
+    "counts": "Simplified 3/4 count.",
+    "avoid": [
+     "Rapid spinning",
+     "Balance-heavy movements"
+    ]
+   },
+   "children": {
+    "game_version": "Circle dance with simple 1-2-3 steps.",
+    "duration_minutes": "3",
+    "counts": "Basic 1-2-3 count.",
+    "avoid": [
+     "Complex closed hold",
+     "High-speed rotation"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-02T07:40:25Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 15,
+  "of": 15,
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -210,6 +502,68 @@
    }
   }
  ],
- "fingerprint": "0387d21abec27d68",
- "updated": "2026-11-29"
+ "performances": [
+  {
+   "youtube_id": "mGxgm-Xo1GE",
+   "url": "https://www.youtube.com/watch?v=mGxgm-Xo1GE",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "A large indoor ballroom with a wooden floor, tables, and seated audience members around the perimeter; formal event.",
+    "dancers": "A large group of mixed couples (men in formal tailcoats, women in white ballgowns).",
+    "formation_and_space": "Initially entering in a double file line procession, then dispersing into multiple couples distributed across the ballroom floor for rotary partner dancing.",
+    "posture": "Upright, erect torso, frames maintained with closed ballroom holds.",
+    "footwork": "Rapid stepping patterns matching the 3/4 beat, executing continuous turns and traveling steps; exact foot placement details occluded by long gowns and camera angles.",
+    "arms_and_hands": "Initially holding the skirts out or down during procession; transitioned into closed ballroom dance hold with arms raised and elbows elevated.",
+    "hips_and_torso": "Torso remains upright and relatively still with rotational movement emanating from the core during turns; no isolated hip movements.",
+    "partnering": "Couples dance in a closed ballroom embrace and hold, leading and following continuous rotary turns around the floor.",
+    "levels_jumps_turns": "Continuous rapid rotary turns traveling around the floor; no jumps, floor work, or crouching.",
+    "costume_and_props": "Men wear black tailcoats, white shirts, bow ties, boutonnieres, and white gloves; women wear long white ballgowns with full skirts, white gloves, and hair pinned up.",
+    "cannot_infer": "Exact foot placement on individual beats is obscured by the long white skirts of the gowns and floor-level camera distance.",
+    "music_heard": {
+     "instruments": [
+      "strings",
+      "wind instruments",
+      "brass",
+      "percussion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "triple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 46,
+      "end_s": 58,
+      "what": "Couples transition from procession formation into closed dance holds and begin rapid rotary waltz turns across the floor."
+     },
+     {
+      "start_s": 150,
+      "end_s": 160,
+      "what": "Couples execute synchronized poses leaning backward in closed hold while maintaining ballroom frame."
+     },
+     {
+      "start_s": 198,
+      "end_s": 215,
+      "what": "Continuous fast-paced circular waltzing in pairs traversing the entire wooden floor."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 1,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/viennese-waltz.json"
+ },
+ "fingerprint": "bfc7db2f58725d19",
+ "updated": "2026-12-02"
 }

@@ -1,6 +1,6 @@
 {
  "slug": "goseong-ogwangdae",
- "qc_at": "2026-11-20T19:49:09Z",
+ "qc_at": "2026-12-02T08:14:58Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'ceremon', 'shaman', 'exorcis', 'spirit']"
+   "detail": "sacred=False cues=['ritual', 'ceremon', 'shaman', 'exorcis', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "Comprehensive, highly specific, and fully supported profile of a distinct traditional mask dance drama."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.85",
-  "sacred"
+  "judge_score=9.85"
  ],
  "citation": {
   "claims": 6,

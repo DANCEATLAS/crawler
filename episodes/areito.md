@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-02 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Documentary historian and cultural heritage specialist delivering respectful, ground-level analysis.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Lost Epics of the Plaza
 NARRATION: This is Areíto. Pre-Columbian to 16th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (PZEbNyQu9RU)
 ON SCREEN: Title card: Areíto · Hispaniola (Dominican Republic / Haiti), Puerto Rico, Cuba · Pre-Columbian to 16th century
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: The areíto was performed in large group formations, often consisting
 NARRATION: Guided by a male or female dance-master, the group executed precise, complex step patterns coordinated with call-and-response singing.
 NARRATION: Dancers maintained continuous percussive contact with the ground through measured footwork, stamping or stepping in lockstep while incorporating dramatic pantomime that reflected the specific narrative of the epic song.
 NARRATION: Watch for Shoulder-linked chain.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (PZEbNyQu9RU)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Large linear chains or circles moving within an open rectangular dance court or plaza
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -101,7 +101,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'PZEbNyQu9RU', 'checked_by_vision_model': True, 'title': 'Arawak Taino Dance in Dominican Republic'}
 Images: 2 licensed — Fondo Antiguo de la Biblioteca de la Universidad de Sevilla from Sevilla, España / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Fondo Antiguo de la Biblioteca de la Universidad de Sevilla from Sevilla, España / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: MISSING
 Motifs: Carved stone cemis, Hollowed log drums, Sea shell horns, Earthwork plaza banks, Body-mounted gourd rattles
@@ -111,9 +111,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 28 tutorial(s) of the ritual-sacred family studied · videos studied: 28
+Source: 31 tutorial(s) of the ritual-sacred family studied · videos studied: 31
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors
+Cues: uno dos; 1-2-3-4; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag
 
 Sources (2): https://en.wikipedia.org/wiki/Are%C3%ADto; https://www.wikidata.org/wiki/Q16833597

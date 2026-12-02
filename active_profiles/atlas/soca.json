@@ -1,13 +1,91 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex isolations"
+        ],
+        "counts": "Simplified 4-count rhythm.",
+        "duration_minutes": "3",
+        "game_version": "Rhythmic hip-movement dance game."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "high-impact jumps",
+          "rapid balance shifts"
+        ],
+        "counts": "Simplified 4-count rhythm.",
+        "seated_version": "Seated hip circles and torso rotations.",
+        "standing_version": "Supported standing hip movements with reduced range.",
+        "tempo_and_range": "Reduced tempo."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "Wining: rhythmic, circular hip and waist movements.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Upright, relaxed.",
+      "signature_moves": [
+        {
+          "description": "Rhythmic, circular rotation of the hips and waist.",
+          "name": "Wining"
+        }
+      ],
+      "tempo_feel": "Fast and energetic.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "synthesized drums",
+        "electric bass",
+        "electric guitar",
+        "trumpets",
+        "trombones"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "high-energy",
+        "festive",
+        "percussive"
+      ],
+      "musical_form": "Verse-chorus structure common in popular music.",
+      "reference_recordings": [
+        {
+          "artist": "Lord Shorty",
+          "title": "Indrani"
+        },
+        {
+          "artist": "Lord Shorty",
+          "title": "Endless Vibrations"
+        }
+      ],
+      "rhythm_pattern": "Fast, percussive, syncopated beats.",
+      "sound_description": "Loud, fast percussive beats driven by synthesized drums and sequenced basslines, often featuring bright horn accents.",
+      "tempo_bpm": "110-163",
+      "vocal_style": "Energetic, often rhythmic chanting or singing."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Wining: A rhythmic, circular rotation of the hips and waist."
+      ],
+      "formation": "Individual or group, often in a party or procession setting.",
+      "level_notes": "Beginner: Focus on isolating hip movement from the upper body.",
+      "rhythm": "Fast, percussive 4/4 meter."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "ef96dd1ca8eeb2182229636dd07a8653d5886e43f14ee540dfc93491160432c9",
+  "fingerprint": "a87f689614026a784686e63f134c6282860e3bdbb4f021cef6966b29e5d531d8",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +93,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, formation_and_space, what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific, codified footwork patterns for soca dancing, or is the movement primarily focused on hip and waist isolation? Evidence needed: Ethnographic studies or instructional dance manuals from Trinidad and Tobago."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,8 +121,18 @@
   ],
   "music_options": [],
   "name": "Soca",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "d2e26d081709d71a",
+      "next_evidence": "Ethnographic studies or instructional dance manuals from Trinidad and Tobago.",
+      "question": "Are there specific, codified footwork patterns for soca dancing, or is the movement primarily focused on hip and waist isolation?",
+      "source": "https://en.wikipedia.org/wiki/Soca_music",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources only describe the 'wining' hip movement; understanding footwork is essential for a complete movement profile."
+    }
+  ],
+  "research_file": "research_results/soca.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +143,12 @@
   },
   "slug": "soca",
   "sources": [
-    "https://en.wikipedia.org/wiki/Soca_music"
+    "https://en.wikipedia.org/wiki/Soca_music",
+    "https://www.wikidata.org/wiki/Q1051735",
+    "https://es.wikipedia.org/wiki/Soca",
+    "https://fr.wikipedia.org/wiki/Soca",
+    "https://pt.wikipedia.org/wiki/Soca",
+    "https://de.wikipedia.org/wiki/Soca_(Musikrichtung)"
   ],
   "state": "researching",
   "video_evidence": [

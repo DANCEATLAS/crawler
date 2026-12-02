@@ -1,6 +1,6 @@
 {
  "slug": "jathilan",
- "qc_at": "2026-11-09T21:23:56Z",
+ "qc_at": "2026-12-02T08:12:19Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'shaman', 'trance', 'possession', 'spirit']"
+   "detail": "sacred=False cues=['ritual', 'shaman', 'trance', 'possession', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "Extremely thorough, highly specific, and accurate profile with clear distinctions between regional variants and trance vs. non-trance forms."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.55",
-  "sacred"
+  "judge_score=9.55"
  ],
  "citation": {
   "claims": 8,

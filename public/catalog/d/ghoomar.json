@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "ghoomar",
  "name": "Ghoomar",
- "state": "listed",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -12,7 +12,9 @@
   "name": "Ghoomar",
   "country": "India",
   "country_code": "IN",
+  "flag_emoji": "🇮🇳",
   "region": "South Asia",
+  "family": "folk-circle",
   "era": "Bhil tribal origins, later adopted by Rajputs",
   "tagline": "Rajasthani twirling veil-and-ghaghara women's folk dance",
   "profile": "Ghoomar is a traditional folk dance of Rajasthan originally performed by the Bhil tribe to worship the goddess Saraswati and later embraced by Rajput communities (Wikipedia). Chiefly performed by veiled women in flowing skirts (ghaghara), dancers pirouette while moving in and out of a wide circle; the word derives from 'ghoomna', meaning twirling (Wikipedia). Newly married brides are traditionally expected to dance ghoomar when welcomed to their marital home, and it features at weddings, Teej and religious occasions, with regional variations across Udaipur, Jodhpur and Kota-Bundi (Pratha).",
@@ -31,7 +33,9 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Ghoomar",
-   "https://www.prathaculturalschool.com/post/ghoomar"
+   "https://www.prathaculturalschool.com/post/ghoomar",
+   "https://www.wikidata.org/wiki/Q5556922",
+   "https://archive.org/details/celebrationoflif0000pani"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ghoomar",
   "wikidata_qid": "Q5556922",
@@ -76,189 +80,282 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-02T07:41:36Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Ghoomar is a traditional folk dance of Rajasthan, India, characterized by its circular movement and the dramatic flare of the dancers' skirts. Historically, the dance originated within the Bhil tribe as a ritual to worship the goddess Saraswati. Over time, as the Bhil community and Rajput kings moved from conflict to peace and interaction, the dance was adopted by Rajput communities. In its traditional tribal form, both men and women participate, whereas in non-tribal and urban settings, the dance is performed exclusively by women. The name of the dance is derived from 'ghoomna', which describes the characteristic twirling or whirling movement of the performers. When dancers execute fast turns, their highly pleated long skirts, known as ghaghara, flare outward to resemble rotating umbrellas. The dance is deeply embedded in the social fabric of Rajasthan, particularly during weddings, where a newly married bride is expected to perform Ghoomar upon being welcomed into her marital home. It is also a staple of festivals and religious occasions, sometimes lasting for hours. The musical accompaniment and dance style vary by region; for instance, areas near the Gujarat border feature faster beats and movements similar to the Garba style, while the Dhaulpur, Karauli, and Braj regions favor slower tempos. The preservation of this tradition has been bolstered by figures such as Maharani Rajmata Goverdhan Kumari, who established the Gangaur Ghoomar Dance Academy in 1986. The dance continues to be a living tradition, appearing in both local community celebrations and contemporary media, such as the 2017 film Padmaavat.",
+  "album_candidates": [
+   {
+    "title": "Gorband",
+    "artist": "Traditional",
+    "source": "https://en.wikipedia.org/wiki/Ghoomar",
+    "verified": false
+   },
+   {
+    "title": "Mhari Ghoomar Chye Nakhrali",
+    "artist": "Traditional",
+    "source": "https://en.wikipedia.org/wiki/Ghoomar",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Ghoomar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Ghoomar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 780,
+    "height": 623,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Kalpana / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGhoomar.jpg",
+    "description": "Women performing Ghoomar dance at a wedding."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Rajput_Woman_performing_Ghoomar_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/71/Rajput_Woman_performing_Ghoomar_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 741,
+    "height": 1112,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "TrendSPLEND / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARajput_Woman_performing_Ghoomar_01.jpg",
+    "description": "The image is of a Rajput woman performing Ghoomar dance at an cultural event."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Ghoomar_Dancer_in_Chokhi_Rajasthan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Ghoomar_Dancer_in_Chokhi_Rajasthan.jpg/1280px-Ghoomar_Dancer_in_Chokhi_Rajasthan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2593,
+    "height": 1766,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Ktorrespr / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGhoomar_Dancer_in_Chokhi_Rajasthan.jpg",
+    "description": "This media has been taken in the country: India"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Ghoomar_dancers_%28Rajasthan%2C_India%2C_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Ghoomar_dancers_%28Rajasthan%2C_India%2C_2023%29.jpg/1280px-Ghoomar_dancers_%28Rajasthan%2C_India%2C_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 6000,
+    "height": 4000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Aali Jain / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGhoomar_dancers_%28Rajasthan%2C_India%2C_2023%29.jpg",
+    "description": "Ghoomar or ghumar is a traditional folk dance of Rajasthan."
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Originally performed to worship the goddess Saraswati.",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-01T17:55:27Z",
    "soft_fail": []
   },
-  "tutorials": [
-   {
-    "youtube_id": "uGyNFQcRXYw",
-    "title": "Rajasthani Dance Tutorial -Part 3|राजस्थानी/घूमर डांस में हाथो के 10 बेसिक स्टेप्स |रक्षा राजपुरोहित",
-    "channel": "RAKSHA RAJPUROHIT",
-    "level": "general",
-    "pos": 5,
-    "neg": 0,
-    "ratio": 5.0,
-    "evidence": [
-     "Very nice your way of teaching is so simple and easy thank you so much jija hkm❣️",
-     "Didi bahut bahut pasand aaye..m bhi sikhna chahti hu...mujhe ghoomar bahut pasand h...thank you so much dii🙏🙏❤️",
-     "Thank you so much for this video❤…. I learnt steps so easily"
-    ],
-    "lesson_status": "in_review"
-   }
-  ],
   "related_slugs": [
    "kalbelia",
    "garba",
    "chari-dance"
   ]
  },
- "lessons": [
-  {
-   "youtube_id": "uGyNFQcRXYw",
-   "url": "https://www.youtube.com/watch?v=uGyNFQcRXYw",
-   "title": "Rajasthani Dance Tutorial -Part 3|राजस्थानी/घूमर डांस में हाथो के 10 बेसिक स्टेप्स |रक्षा राजपुरोहित",
-   "channel": "RAKSHA RAJPUROHIT",
-   "analysed_on": "2026-11-24",
-   "level": "beginner",
-   "language": "Hindi",
-   "counting_scheme": "1-2-3-4",
-   "parts": [
-    {
-     "t": "0:08",
-     "seconds": 8,
-     "segment": "intro",
-     "note": "Introduction and welcome to part 3 of the Rajasthani dance tutorial series."
-    },
-    {
-     "t": "1:34",
-     "seconds": 94,
-     "segment": "breakdown",
-     "note": "Detailed step-by-step instruction of 10 basic hand steps for Rajasthani and Ghoomar dance."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Step 1",
-     "counts": "1-2-3-4",
-     "description": "Fingers joined together, moving right and left while gliding downwards."
-    },
-    {
-     "name": "Step 2",
-     "counts": "1-2-3-4",
-     "description": "Twisting hands and touching the opposite shoulder alternately."
-    },
-    {
-     "name": "Step 3",
-     "counts": "1-2-3-4",
-     "description": "Creating an L-shape with arms and waving while moving side to side."
-    },
-    {
-     "name": "Step 4",
-     "counts": "1-2-3-4",
-     "description": "Twisting both hands outward as if lifting a veil from the face."
-    },
-    {
-     "name": "Step 5",
-     "counts": "1-2-3-4",
-     "description": "Crossing hands in a diagonal path and touching shoulders."
-    },
-    {
-     "name": "Step 6",
-     "counts": "1-2",
-     "description": "Swaying hands smoothly from side to side with joined fingers."
-    }
-   ],
-   "teacher_style": "The instructor patiently guides viewers through foundational Rajasthani hand movements with clear verbal breakdowns. She demonstrates each step at a measured tempo from a frontal perspective.",
-   "distinctive_method": "Focuses exclusively on hand and arm placements across multiple progressive steps before combining them with music.",
-   "what_works": [
-    "Step-by-step numerical counting helps follow the rhythm easily.",
-    "Clear visual demonstrations of hand placements and postures."
-   ],
-   "what_hinders": [
-    "The dancer's face is covered by a veil, which obscures facial expressions."
-   ],
-   "evidence": [
-    {
-     "start_s": 8,
-     "end_s": 30,
-     "topic": "teaching",
-     "observation": "Teacher speaks to the camera with hand gestures introducing the dance tutorial series.",
-     "viewpoint": "front view, unknown mirror",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 134,
-     "end_s": 160,
-     "topic": "movement",
-     "observation": "Teacher stands in traditional attire and demonstrates wrist and finger posture.",
-     "viewpoint": "front view, unknown mirror",
-     "cannot_infer": "weight transfer",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 207,
-     "end_s": 256,
-     "topic": "movement",
-     "observation": "Demonstration of Step 1 with hand movements moving right and left.",
-     "viewpoint": "front view, unknown mirror",
-     "cannot_infer": "footwork details",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "9L7sQHXsvkU",
-   "url": "https://www.youtube.com/watch?v=9L7sQHXsvkU",
-   "analysed_on": "2026-11-27",
-   "observation": {
-    "setting": "spacious hall with marble floors, pillars, large staircase, and multiple crystal chandeliers",
-    "dancers": "one female solo dancer",
-    "formation_and_space": "solo dancer moving freely across the center of the hall",
-    "posture": "upright torso, soft knees, weight shifting across feet",
-    "footwork": "fast turning steps, foot pacing, side steps synchronized to the rhythm",
-    "arms_and_hands": "arms gesturing gracefully, hands holding or adjusting veil, twirling with flowing arm movements",
-    "hips_and_torso": "fluid hip and torso rotation during spins and turns",
-    "partnering": "none",
-    "levels_jumps_turns": "continuous fast spins and turns, ending in a low floor drop",
-    "costume_and_props": "red and blue lehenga with gold embroidery, sheer veil with borders, heavy gold jewelry including necklace, earrings, nose ring, bracelets, and hand harness",
-    "cannot_infer": "exact footwork details obscured by heavy skirts and quick camera pans",
-    "music_heard": {
-     "instruments": [
-      "tabla",
-      "sitar",
-      "synth strings",
-      "percussion"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 42,
-      "end_s": 50,
-      "what": "spinning rapidly with arms raised and veil flowing"
-     },
-     {
-      "start_s": 100,
-      "end_s": 110,
-      "what": "twirling in place with one arm extended high and upper body arching"
-     },
-     {
-      "start_s": 227,
-      "end_s": 239,
-      "what": "fast synchronized spins leading into a dramatic drop to the floor"
-     }
-    ]
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance originated with the Bhil tribe as a worship ritual for the goddess Saraswati. Following historical interactions between the Bhil community and Rajput kings, the dance was embraced by Rajput communities, eventually becoming a staple of Rajputana culture.",
+   "how_it_is_danced": "The dance centers on turning and circular movement. Performers move in and out of a wide circle, executing pirouettes that cause their pleated skirts to flare. Dancers sing while performing.",
+   "music_and_instruments": "Tribal Ghoomar is accompanied by the Dhol, Jhalar (an idiophone), and Algoza (a double flute). Non-tribal Ghoomar uses the Dholak, Nagara (bowl-shaped drums), Shehnai, and harmonium.",
+   "costume_and_setting": "Dancers wear highly pleated long skirts called ghaghara. Women perform with a ghoonghat (veil) covering their heads and faces.",
+   "occasions_and_meaning": "Performed at weddings, festivals, and religious occasions. It is a traditional requirement for a newly married bride to perform Ghoomar when entering her new home.",
+   "notable_figures": "Maharani Rajmata Goverdhan Kumari, who founded the Gangaur Ghoomar Dance Academy in 1986.",
+   "regional_variants": "Faster, Garba-style beats are found in areas adjoining Gujarat; slower beats are characteristic of the Dhaulpur, Karauli, and Braj regions.",
+   "lineage": "Bhil tribal roots; later integrated into Rajput courtly and social life."
+  },
+  "claims": [
+   {
+    "text": "Ghoomar originated with the Bhil tribe to worship the goddess Saraswati.",
+    "source": "https://en.wikipedia.org/wiki/Ghoomar"
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "text": "The dance involves pirouetting in a wide circle.",
+    "source": "https://en.wikipedia.org/wiki/Ghoomar"
+   },
+   {
+    "text": "The word 'ghoomna' describes the twirling movement.",
+    "source": "https://en.wikipedia.org/wiki/Ghoomar"
+   },
+   {
+    "text": "Newly married brides are expected to perform the dance.",
+    "source": "https://en.wikipedia.org/wiki/Ghoomar"
+   },
+   {
+    "text": "Tribal and non-tribal Ghoomar differ in gender participation.",
+    "source": "https://archive.org/details/celebrationoflif0000pani"
+   },
+   {
+    "text": "The skirts flare like umbrellas during fast turns.",
+    "source": "https://archive.org/details/celebrationoflif0000pani"
    }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Ghoomar.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Ghoomar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Ghoomar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 780,
+    "height": 623,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Kalpana",
+    "description": "Women performing Ghoomar dance at a wedding.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGhoomar.jpg",
+    "attribution": "Kalpana / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Rajput Woman performing Ghoomar 01.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Rajput_Woman_performing_Ghoomar_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/71/Rajput_Woman_performing_Ghoomar_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 741,
+    "height": 1112,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "TrendSPLEND",
+    "description": "The image is of a Rajput woman performing Ghoomar dance at an cultural event.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARajput_Woman_performing_Ghoomar_01.jpg",
+    "attribution": "TrendSPLEND / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Ghoomar Dancer in Chokhi Rajasthan.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Ghoomar_Dancer_in_Chokhi_Rajasthan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Ghoomar_Dancer_in_Chokhi_Rajasthan.jpg/1280px-Ghoomar_Dancer_in_Chokhi_Rajasthan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2593,
+    "height": 1766,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ktorrespr",
+    "description": "This media has been taken in the country: India",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGhoomar_Dancer_in_Chokhi_Rajasthan.jpg",
+    "attribution": "Ktorrespr / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Ghoomar dancers (Rajasthan, India, 2023).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Ghoomar_dancers_%28Rajasthan%2C_India%2C_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Ghoomar_dancers_%28Rajasthan%2C_India%2C_2023%29.jpg/1280px-Ghoomar_dancers_%28Rajasthan%2C_India%2C_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 6000,
+    "height": 4000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Aali Jain",
+    "description": "Ghoomar or ghumar is a traditional folk dance of Rajasthan.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGhoomar_dancers_%28Rajasthan%2C_India%2C_2023%29.jpg",
+    "attribution": "Aali Jain / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Specific counts for footwork",
+   "Detailed arm and hand gestures",
+   "Specific hip and torso mechanics",
+   "Safety guidelines for seniors and children"
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Circular and whirling",
+   "instruments": [
+    "Dhol",
+    "Jhalar",
+    "Algoza",
+    "Dholak",
+    "Nagara",
+    "Shehnai",
+    "Harmonium"
+   ],
+   "vocal_style": "Dancers sing while dancing",
+   "musical_form": "Traditional folk songs",
+   "mood_keywords": [
+    "celebratory",
+    "rhythmic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Gorband",
+     "artist": "Traditional"
+    },
+    {
+     "title": "Mhari Ghoomar Chye Nakhrali",
+     "artist": "Traditional"
+    }
+   ],
+   "sound_description": "A rhythmic ensemble featuring percussion (Dhol/Nagara) and melodic wind instruments (Shehnai/Algoza) supporting the vocal performance of the dancers."
+  },
+  "episode_brief": {
+   "title_hook": "The Umbrella of Silk",
+   "logline": "A journey through the swirling traditions of Rajasthan.",
+   "beats": [
+    "Origin with the Bhil tribe and the worship of Saraswati.",
+    "The transition from tribal ritual to Rajput social tradition.",
+    "The mechanics of the skirt: achieving the umbrella flare.",
+    "Regional differences in tempo and style.",
+    "The bride's arrival: Ghoomar as a welcoming ritual.",
+    "Contemporary preservation through the Gangaur Ghoomar Dance Academy."
+   ],
+   "visual_motifs": [
+    "Highly pleated ghaghara skirts",
+    "Ghoonghat veils",
+    "Circular formations"
+   ],
+   "music_cue": "Traditional Ghoomar folk song"
+  },
+  "connections": [
+   {
+    "name": "Garba",
+    "relation": "shares_music",
+    "note": "Ghoomar in regions near Gujarat shares similar beats and steps with Garba."
+   },
+   {
+    "name": "Kalbelia",
+    "relation": "same_region",
+    "note": "Another prominent Rajasthani folk dance."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-02T07:41:36Z",
+  "qc_score": 9.85
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 6,
+  "of": 6,
+  "via": {
+   "footwork_counts": "lesson",
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
   }
- ],
- "fingerprint": "9d389390921a4b63",
- "updated": "2026-11-27"
+ },
+ "teaching_withheld": "Originally performed to worship the goddess Saraswati.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 3,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/ghoomar.json"
+ },
+ "fingerprint": "639669ef4162d5e6",
+ "updated": "2026-12-02"
 }

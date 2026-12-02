@@ -1,0 +1,948 @@
+{
+ "slug": "irish-dance",
+ "name": "Irish dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-02T09:33:42Z",
+ "researched_at": "2026-12-02T07:36:20Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A certified TCRG instructor with competitive adjudication experience",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Irish dance",
+   "ceili dancing",
+   "Irish dancing",
+   "stepdance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Irish dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "In 1674, writer Richard Head noted that in every Irish field there was a fiddle and lasses footing till in a foam.",
+     "This is Irish dance. 17th-20th century codified; 1994 globalized stage era."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (z5e9MWfsnI4)",
+     "Title card: Irish dance · Ireland · 17th-20th century codified; 1994 globalized stage era"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Irish dance traditions grew alongside traditional Irish music, with early documentation including fourteenth-century English verse and fifteenth-century chronicles of festive gatherings.",
+     "Travelling dancing masters of the eighteenth and nineteenth centuries established regional repertoires, teaching in small venues that dictated rigid upper-body postures and confined footwork."
+    ],
+    "on_screen": [
+     "Map: Ireland · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally a cornerstone of rural social life, rural festivities, and crossroad dances, Irish dance transformed into a vehicle for cultural preservation and national identity under the Gaelic League.",
+     "Today, it functions as both a widespread social pastime and a highly regulated global competitive sport.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:The Harvey Sisters Irish Reel Dance Performance.webm (https://upload.wikimedia.org/wikipedia/commons/4/41/The_Harvey_Sisters_Irish_Reel_Dance_Performance.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Solo stepdance is characterized by a rigid torso, straight back, and exceptionally fast footwork executed high on the balls of the feet.",
+     "Ceili dances involve groups of two to sixteen people focusing on precise geometric figures and formations, while set dances are performed by four couples in square formations, blending social quadrille structures with intricate step choreography.",
+     "Watch for hard shoe clicks, reels and jigs footwork."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (z5e9MWfsnI4)",
+     "Captions name each signature move as it appears",
+     "Formation: solo on stage or arranged in squares of four couples for sets and lines for ceili"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Accompaniment relies on traditional Irish music forms including reels in 4/4 time, slip jigs in 9/8 time, light and single jigs in 6/8 time, and syncopated hornpipes.",
+     "Central instruments include the fiddle, bodhran, concertina, flute, tin whistle, bagpipes, and Jew's harp.",
+     "Listen for the fiddle, bodhran, concertina, flute.",
+     "The pulse is 4/4, 9/8, 6/8, 2/4.",
+     "Traditional Irish music driven by the rhythmic scrape of the fiddle and the pulse of the bodhran, moving between the rolling 9/8 time of slip jigs and the crisp, driving 4/4 of reels."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: reels, slip jigs, single jigs, hornpipes"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Competitions take place at events called feiseanna.",
+     "Dancers wear school dresses or ornately embroidered solo costumes adorned with Celtic knotwork, rhinestones, and sequins, frequently paired with curled wigs.",
+     "Dancers wear soft ghillies or hard shoes fitted with fiberglass tips and heels."
+    ],
+    "on_screen": [
+     "Image gallery: 7 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Travelling eighteenth-century dancing masters shaped early regional step repertoires.",
+     "In the twentieth century, scholars and organizers such as J.G. O'Keeffe and Art O'Brien compiled foundational handbooks, while organizations like CLRG established formal teacher and adjudicator certifications.",
+     "Regional styles include Munster stepdance, which formed the basis of codified competition standards; sean-nós dancing, an improvised, close-to-the-floor solo style from Connemara and Munster; and regional set dances named after their home districts, such as the Clare Lancers and South Galway sets.",
+     "Rooted in early indigenous Irish gatherings and medieval round dances, the tradition absorbed continental French quadrille influences in the late eighteenth century and was systematically standardized by nationalist cultural organizations in the twentieth century."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Irish dance is variant of Irish set dance: Derived from French quadrilles adapted to Irish traditional music.",
+     "Irish dance is variant of sean-nos dance: An improvised, close-to-the-floor traditional solo style."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Five-position foot placement with turnout",
+     "Soft shoe light reel travelling steps",
+     "Count it: 1-2-3-and.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the explosive footwork, rigid posture, and centuries-old tradition of Irish dance.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master basic posture and light reel foot placement",
+   "level": "beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master basic posture and light reel foot placement.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: A certified TCRG instructor with competitive adjudication experience"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "rigid upper body, back and shoulders held straight",
+      "arms kept rigidly at the sides, slightly pulled back, fists clenched",
+      "torso remains rigid with minimal lateral upper body movement"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-and. The meter is 4/4, 9/8, 6/8, 2/4.",
+      "Rhythm pattern: reels, slip jigs, single jigs, hornpipes.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Five-position foot placement with turnout",
+      "Step 2: Soft shoe light reel travelling steps",
+      "Footwork from the sources: intricate and fast footwork performed high on the balls of the feet",
+      "Drill: Fifth position foot turnout hold"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-and",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Hard shoe treble jig basic stamp and hop",
+      "Step 4: Ceili figure progression in square formation",
+      "Drill: Basic pointing and toe placement drills"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-and",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Simple 4/4 timing step marching"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "arms moving away from the sides during strict competition routines",
+      "Teachers of this dance warn against: tripping yourself over when bringing the leg down"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated foot-tapping and upper-body rhythmic sway maintaining posture guidelines. · For children: Ceili circle game focusing on simple group formations and clapping rhythms."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated foot-tapping and upper-body rhythmic sway maintaining posture guidelines.",
+      "For children: Ceili circle game focusing on simple group formations and clapping rhythms."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-and.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master basic posture and light reel foot placement.",
+      "Originally a cornerstone of rural social life, rural festivities, and crossroad dances, Irish dance transformed into a vehicle for cultural preservation and national identity under the Gaelic League.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute soft shoe crossing steps and light jumps",
+   "level": "intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute soft shoe crossing steps and light jumps.",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: A certified TCRG instructor with competitive adjudication experience"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "rigid upper body, back and shoulders held straight",
+      "arms kept rigidly at the sides, slightly pulled back, fists clenched",
+      "torso remains rigid with minimal lateral upper body movement"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-and. The meter is 4/4, 9/8, 6/8, 2/4.",
+      "Rhythm pattern: reels, slip jigs, single jigs, hornpipes.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Five-position foot placement with turnout",
+      "Step 2: Soft shoe light reel travelling steps",
+      "Drill: Side-step crossing drill"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-and",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Hard shoe treble jig basic stamp and hop",
+      "Step 4: Ceili figure progression in square formation",
+      "hard shoe clicks: audible heel and toe clicks using fiberglass-tipped shoes",
+      "reels and jigs footwork: rapid crossing and tapping steps executed on toes",
+      "Drill: Elevated ball-of-foot bounce"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-and",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Slip jig 9/8 rhythm matching"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "arms moving away from the sides during strict competition routines",
+      "Teachers of this dance warn against: tripping yourself over when bringing the leg down"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated foot-tapping and upper-body rhythmic sway maintaining posture guidelines. · For children: Ceili circle game focusing on simple group formations and clapping rhythms."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated foot-tapping and upper-body rhythmic sway maintaining posture guidelines.",
+      "For children: Ceili circle game focusing on simple group formations and clapping rhythms."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-and.",
+      "Full tempo, the whole sequence, twice. Formation: solo on stage or arranged in squares of four couples for sets and lines for ceili"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute soft shoe crossing steps and light jumps.",
+      "Travelling eighteenth-century dancing masters shaped early regional step repertoires.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Produce percussive hard shoe clicks and treble jigs",
+   "level": "advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Produce percussive hard shoe clicks and treble jigs.",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: A certified TCRG instructor with competitive adjudication experience"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "rigid upper body, back and shoulders held straight",
+      "arms kept rigidly at the sides, slightly pulled back, fists clenched",
+      "torso remains rigid with minimal lateral upper body movement"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-and. The meter is 4/4, 9/8, 6/8, 2/4.",
+      "Rhythm pattern: reels, slip jigs, single jigs, hornpipes.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Hard shoe treble jig basic stamp and hop",
+      "Step 2: Ceili figure progression in square formation",
+      "Drill: Heel and toe tap coordination"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-and",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "hard shoe clicks: audible heel and toe clicks using fiberglass-tipped shoes",
+      "reels and jigs footwork: rapid crossing and tapping steps executed on toes",
+      "Drill: Treble jig heavy rhythm stamping"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-and",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Full 16-bar step solo combination"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "arms moving away from the sides during strict competition routines",
+      "Teachers of this dance warn against: tripping yourself over when bringing the leg down"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated foot-tapping and upper-body rhythmic sway maintaining posture guidelines. · For children: Ceili circle game focusing on simple group formations and clapping rhythms."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated foot-tapping and upper-body rhythmic sway maintaining posture guidelines.",
+      "For children: Ceili circle game focusing on simple group formations and clapping rhythms."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-and.",
+      "Full tempo, the whole sequence, twice. Formation: solo on stage or arranged in squares of four couples for sets and lines for ceili"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Produce percussive hard shoe clicks and treble jigs.",
+      "Rooted in early indigenous Irish gatherings and medieval round dances, the tradition absorbed continental French quadrille influences in the late eighteenth century and was systematically standardized by nationalist cultural organizations in the twentieth century.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "4/4, 9/8, 6/8, 2/4",
+  "rhythm_pattern": "reels, slip jigs, single jigs, hornpipes",
+  "instruments": [
+   "fiddle",
+   "bodhran",
+   "concertina",
+   "flute",
+   "whistle",
+   "bagpipes"
+  ],
+  "vocal_style": null,
+  "musical_form": "traditional dance tunes structured in repeated 8 or 16-bar parts",
+  "mood": [
+   "lively",
+   "energetic",
+   "syncopated"
+  ],
+  "sound_description": "Traditional Irish music driven by the rhythmic scrape of the fiddle and the pulse of the bodhran, moving between the rolling 9/8 time of slip jigs and the crisp, driving 4/4 of reels.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Irish dance (Ireland). Meter 4/4, 9/8, 6/8, 2/4. Rhythm pattern: reels, slip jigs, single jigs, hornpipes. Instruments: fiddle, bodhran, concertina, flute, whistle, bagpipes. Form: traditional dance tunes structured in repeated 8 or 16-bar parts. Mood: lively, energetic, syncopated. It should sound like this: Traditional Irish music driven by the rhythmic scrape of the fiddle and the pulse of the bodhran, moving between the rolling 9/8 time of slip jigs and the crisp, driving 4/4 of reels. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "z5e9MWfsnI4",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Competitions take place at events called feiseanna. Dancers wear school dresses or ornately embroidered solo costumes adorned with Celtic knotwork, rhinestones, and sequins, frequently paired with curled wigs. Dancers wear soft ghillies or hard shoes fitted with fiberglass tips and heels.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ACladdaghSet.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AIrish_dancers_in_team_costume%2C_Davis_Academy%2C_USA.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ATrinity_Academy_of_Irish_Dance.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/CladdaghSet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/CladdaghSet.jpg/1280px-CladdaghSet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Michael A. Zapletal / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACladdaghSet.jpg",
+    "description": "CladdaghSetDance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Irish_dancers_in_team_costume%2C_Davis_Academy%2C_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Irish_dancers_in_team_costume%2C_Davis_Academy%2C_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "U.S. Army / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIrish_dancers_in_team_costume%2C_Davis_Academy%2C_USA.jpg",
+    "description": "Members of the Davis Academy of Irish Dance leap before the Picatinny crowd"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Trinity_Academy_of_Irish_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Trinity_Academy_of_Irish_Dance.jpg/1280px-Trinity_Academy_of_Irish_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "John Benson / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATrinity_Academy_of_Irish_Dance.jpg",
+    "description": "Here I am shooting a performance at 3200 again.  Pretty usual.  Except this time it's to stop motion.  Takes about 3 stops more to do a dancer than a singer.  \n\nKids in the rotunda at the Overture."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Women_performing_Irish_dance_in_contemporary_costume.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Women_performing_Irish_dance_in_contemporary_costume.jpg/1280px-Women_performing_Irish_dance_in_contemporary_costume.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Brendan / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWomen_performing_Irish_dance_in_contemporary_costume.jpg",
+    "description": "Irish dance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Irish_dance_%284944374782%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Irish_dance_%284944374782%29.jpg/1280px-Irish_dance_%284944374782%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Brendan / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIrish_dance_%284944374782%29.jpg",
+    "description": "Irish dance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Chestnuts_Folk_Day_1985-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Chestnuts_Folk_Day_1985-2.jpg/1280px-Chestnuts_Folk_Day_1985-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Tony 1212 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChestnuts_Folk_Day_1985-2.jpg",
+    "description": "Irish folk dancers from \"Clann na nGael\" at the 1985 Chestnuts Folk Day, Walthamstow, London (Tony Rees photograph). Dancers from right to left: Barbara Slater, Dianne Newman and Maria Chapman-Collins; musicians: Patrick Knight, flute and Andrew Knight, concertina. (Information supplied by Barbara Slater, with thanks)."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/18th_International_Folklore_Festival_2012%2C_Plovdiv_%28Bulgaria%29_-_Irish_dance_group_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/18th_International_Folklore_Festival_2012%2C_Plovdiv_%28Bulgaria%29_-_Irish_dance_group_04.jpg/1280px-18th_International_Folklore_Festival_2012%2C_Plovdiv_%28Bulgaria%29_-_Irish_dance_group_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "BrankaVV / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A18th_International_Folklore_Festival_2012%2C_Plovdiv_%28Bulgaria%29_-_Irish_dance_group_04.jpg",
+    "description": "18th International Folklore Festival, Plovdiv (Bulgaria) - Irish dance group."
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:The Harvey Sisters Irish Reel Dance Performance.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/The_Harvey_Sisters_Irish_Reel_Dance_Performance.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "The Cafe (Archive) / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "Irish family dance",
+    "url": "https://archive.org/details/IrishFamilyDance",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Hometown Picken' Show 10-09-08: Rare Combination and the Hubbardston Irish Dance Troupe",
+    "url": "https://archive.org/details/HPRareCombination10-09-08.mpg",
+    "year": 2008,
+    "license": "http://creativecommons.org/licenses/by-sa/3.0/us/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Riverdance 20th Anniversary World Tour!",
+    "url": "https://archive.org/details/Riverdance_20th_Anniversary_World_Tour",
+    "year": 2015,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Irish Dance",
+    "url": "https://archive.org/details/2021-03-29-11-56-19",
+    "year": 1996,
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Tartanvision 13",
+    "url": "https://archive.org/details/TartanvisionTartanvision13",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/2.5/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "1995 VHS • Irish Dancing Celtic Feet with Colin Dunne 60 FPS",
+    "url": "https://archive.org/details/TheVistaGroup-IrishDancingCelticFeetWithColinDunne",
+    "year": 1995,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Irish Dancing in Naperville",
+    "url": "https://archive.org/details/Irish_Dancing_in_Naperville",
+    "year": 2016,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Buckled hard shoes striking a wooden floor",
+   "Ornate embroidered solo dresses swirling under stage lights",
+   "Dancers aligned in a square set formation"
+  ],
+  "costume_notes": "Competitions take place at events called feiseanna. Dancers wear school dresses or ornately embroidered solo costumes adorned with Celtic knotwork, rhinestones, and sequins, frequently paired with curled wigs. Dancers wear soft ghillies or hard shoes fitted with fiberglass tips and heels.",
+  "setting_notes": "Originally a cornerstone of rural social life, rural festivities, and crossroad dances, Irish dance transformed into a vehicle for cultural preservation and national identity under the Gaelic League. Today, it functions as both a widespread social pastime and a highly regulated global competitive sport.",
+  "map": {
+   "country": "Ireland",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-and",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, back",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "right foot point",
+   "switch point",
+   "touch the floor with our big toe",
+   "push off your back foot"
+  ],
+  "common_mistakes": [
+   "tripping yourself over when bringing the leg down"
+  ],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Point",
+    "counts": "1",
+    "description": "Pointing the big toe forward onto the floor."
+   },
+   {
+    "name": "Switch Point",
+    "counts": "2",
+    "description": "Switching feet to point with the opposite toe."
+   },
+   {
+    "name": "Cut",
+    "counts": "3 and",
+    "description": "Bringing the foot up and over in a dab-like motion."
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Irish_dance",
+  "https://www.wikidata.org/wiki/Q1146185",
+  "https://es.wikipedia.org/wiki/Danza_irlandesa",
+  "https://fr.wikipedia.org/wiki/Danse_irlandaise",
+  "https://de.wikipedia.org/wiki/Irish_Dance",
+  "https://it.wikipedia.org/wiki/Danza_irlandese",
+  "https://archive.org/details/aschersirishdancefolio"
+ ],
+ "claims_verified": 7,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "cfcea64a7c7cee630158868ce940516ed1d80a2de5dc861c474f0fe84e482b98",
+ "hero_checked": "pass"
+}

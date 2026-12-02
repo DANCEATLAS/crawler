@@ -54,8 +54,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-06",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -101,7 +101,6 @@
     "description": "Clapping of the hands used to accompany flamenco dancers, singers and guitarists."
    }
   ],
-  "needs_eyes_on": true,
   "movie_ready": true,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -352,36 +351,76 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 13,
   "of": 15,
   "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
    },
    {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "arms": "performance",
+   "signature_moves": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "xumQS4tDDdk",
+   "url": "https://www.youtube.com/watch?v=xumQS4tDDdk",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "a studio or stage with a plain light-colored backdrop, also showing musicians nearby",
+    "dancers": "one man and one woman, partnered",
+    "formation_and_space": "the couple moves together in the center of the open floor space",
+    "posture": "upright torso, erect and proud posture with slightly bent knees and weight shifted dynamically",
+    "footwork": "percussive heel and toe strikes tapping and stamping rapidly against the floor in rhythm with the music",
+    "arms_and_hands": "arms held high with graceful wrist rotations and expressive hand movements; the woman holds her ruffled skirt at times",
+    "hips_and_torso": "torso remains upright and restrained while hips adjust slightly with shifts in weight and footwork",
+    "partnering": "partnered couple dancing closely in coordination, occasionally holding hands or moving in tandem without continuous physical contact",
+    "levels_jumps_turns": "upright dancing with sharp turns and rapid footwork steps on the floor, no floor work or high jumps",
+    "costume_and_props": "woman wears a white ruffled flamenco dress with a low back; man wears a dark jacket, trousers, and shirt",
+    "cannot_infer": "exact 12-beat compás counting from visual cues alone and subtle micro-movements of the feet due to monochrome low-resolution footage",
+    "music_heard": {
+     "instruments": [
+      "guitar",
+      "percussion / clapping"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "compound"
+    },
+    "signature_moments": [
+     {
+      "start_s": 12,
+      "end_s": 16,
+      "what": "the dancers strike sharp percussive footwork stamps while holding arms aloft"
+     },
+     {
+      "start_s": 27,
+      "end_s": 32,
+      "what": "close-up on rapid heel work tapping out intricate counter-rhythms"
+     },
+     {
+      "start_s": 44,
+      "end_s": 49,
+      "what": "the female dancer executes a sharp turn while holding her ruffled skirt out"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -391,6 +430,6 @@
   "polished": false,
   "file": "episodes/siguiriyas.json"
  },
- "fingerprint": "b934ef7093b09c9e",
- "updated": "2026-11-21"
+ "fingerprint": "292242e5ad19f76d",
+ "updated": "2026-12-02"
 }

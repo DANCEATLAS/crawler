@@ -1,6 +1,6 @@
 {
  "slug": "chakkirako",
- "qc_at": "2026-11-08T17:11:38Z",
+ "qc_at": "2026-12-02T08:12:19Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'prayer', 'spirit']"
+   "detail": "sacred=True cues=['ritual', 'prayer', 'spirit'] read=restricted"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "publish",
   "notes": "The profile is highly accurate, well-researched, and adheres to all cultural sensitivity standards. It correctly identifies the UNESCO status and the 2022 transition to the Furyu-odori category. The teaching and adaptation sections are safe and appropriate for the context."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": true,
+ "restriction": "restricted",
  "reasons": [
   "judge_score=9.7",
   "sacred"

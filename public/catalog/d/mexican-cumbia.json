@@ -38,6 +38,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Mexican_cumbia",
   "wikidata_qid": "Q6826021",
   "unesco": false,
+  "hero_video_youtube_id": "zVi2p5aXsEk",
+  "video_stack": [
+   {
+    "youtube_id": "zVi2p5aXsEk",
+    "role": "hero",
+    "title": "Learn MEXICAN CUMBIA in Minutes 🫔Easy Cumbia Steps for Beginners",
+    "channel": "OneHowto",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -76,6 +86,12 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-02T08:20:49Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "porro"
   ]
@@ -277,36 +293,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 12,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -315,26 +307,72 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "zVi2p5aXsEk",
+   "url": "https://www.youtube.com/watch?v=zVi2p5aXsEk",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "indoor studio with grey walls and white floor",
+    "dancers": "solo female instructor",
+    "formation_and_space": "solo, standing in the center facing the camera",
+    "posture": "upright torso, soft knees, weight shifting between feet",
+    "footwork": "diagonal backward stepping patterns and crossing step variations on the beat",
+    "arms_and_hands": "arms relaxed by sides or held at chest/waist level, hands open",
+    "hips_and_torso": "gentle hip sway accompanying the footwork",
+    "partnering": "none",
+    "levels_jumps_turns": "standing level, no jumps or turns visible in the demonstration",
+    "costume_and_props": "black sports bra, black leggings, and white athletic sneakers; no props",
+    "cannot_infer": "exact weight transfer details are obscured by sneaker design and camera angle",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "electronic keyboard"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 130,
+      "end_s": 138,
+      "what": "diagonal backward stepping pattern with subtle hip sway"
+     },
+     {
+      "start_s": 217,
+      "end_s": 226,
+      "what": "stepping forward and crossing one foot over the other"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/mexican-cumbia.json"
  },
- "fingerprint": "d7b68aab3e08d523",
+ "fingerprint": "2aad8b042cf02b52",
  "updated": "2026-12-02"
 }

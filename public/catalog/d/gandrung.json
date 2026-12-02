@@ -68,8 +68,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-03",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -123,8 +123,6 @@
     "description": "Gandrung Sewu is a colossal dance event involving thousands of dancers. The Gandrung dance is a typical Banyuwangi dance with the accompaniment of Gamelan Osing sounds. The dance is a form of gratitude for fertile soil and abundant harvests."
    }
   ],
-  "needs_eyes_on": true,
-  "sacred_note": "Originally a ritual dance, but it has now lost its ritual connotations.",
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -370,7 +368,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -378,32 +376,74 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "-dxcamTUIsw",
+   "url": "https://www.youtube.com/watch?v=-dxcamTUIsw",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "Outdoor stage with a stone temple-like structure in the background, likely a cultural performance or competition.",
+    "dancers": "5 women.",
+    "formation_and_space": "The dancers start in a line, then move into a V-formation, and later into a line again, using the full width of the stage.",
+    "posture": "Upright torso, knees bent in a deep plie, weight centered.",
+    "footwork": "Small, rhythmic steps, often shifting weight from side to side or moving in a low, gliding motion.",
+    "arms_and_hands": "Arms are extended, often at shoulder height or above, with fingers held in a delicate, expressive manner. Dancers hold and manipulate red shawls.",
+    "hips_and_torso": "Subtle hip sways and torso movements that follow the rhythm of the music.",
+    "partnering": "None.",
+    "levels_jumps_turns": "The dancers move between standing and kneeling positions, with some turns and graceful, sweeping movements.",
+    "costume_and_props": "Traditional Indonesian dance costumes with elaborate headpieces, long skirts, and red shawls.",
+    "cannot_infer": "The video is a wide shot, making it difficult to see the fine details of the footwork and facial expressions.",
+    "music_heard": {
+     "instruments": [
+      "Gamelan ensemble (drums, gongs, metallophones)"
+     ],
+     "vocals": "Chorus",
+     "tempo_feel": "varied",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "Dancers stand in a line with arms extended and knees bent, moving in unison."
+     },
+     {
+      "start_s": 36,
+      "end_s": 45,
+      "what": "Dancers move into a V-formation, extending their arms and holding the red shawls."
+     },
+     {
+      "start_s": 118,
+      "end_s": 128,
+      "what": "Dancers perform a sequence of movements while holding and waving the red shawls."
+     },
+     {
+      "start_s": 200,
+      "end_s": 210,
+      "what": "Dancers move in a line, waving the red shawls in a rhythmic, coordinated fashion."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -413,6 +453,6 @@
   "polished": false,
   "file": "episodes/gandrung.json"
  },
- "fingerprint": "dd0de80dce0e289a",
- "updated": "2026-11-24"
+ "fingerprint": "f4c55d79677b9d4d",
+ "updated": "2026-12-02"
 }

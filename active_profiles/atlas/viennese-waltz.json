@@ -1,13 +1,94 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex closed hold",
+          "High-speed rotation"
+        ],
+        "counts": "Basic 1-2-3 count.",
+        "duration_minutes": "3",
+        "game_version": "Circle dance with simple 1-2-3 steps."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid spinning",
+          "Balance-heavy movements"
+        ],
+        "counts": "Simplified 3/4 count.",
+        "seated_version": "Seated rotation with upper body focus.",
+        "standing_version": "Supported waltz with reduced tempo.",
+        "tempo_and_range": "Reduced speed, limited range of motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Closed hold; man's right hand on partner's left shoulder blade, left hand holding partner's right hand.",
+      "difficulty": "advanced",
+      "footwork": "Six steps per two measures; constant rotation.",
+      "formation_and_space": "Progressive dance moving counter-clockwise around the room.",
+      "hips_and_torso": "Body contact on the right side from abdomen to thigh.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Leader guides through torso movement; follower matches rotation.",
+      "posture": "Upright, closed hold with partners facing each other.",
+      "signature_moves": [
+        {
+          "description": "A clockwise rotation.",
+          "name": "Natural Turn"
+        },
+        {
+          "description": "A counter-clockwise rotation.",
+          "name": "Reverse Turn"
+        }
+      ],
+      "tempo_feel": "Very fast, 'floating' sensation.",
+      "what_to_avoid": "Avoid excessive rising in the feet; keep knees flexible."
+    },
+    "music_profile": {
+      "instruments": [
+        "Orchestra",
+        "Strings",
+        "Brass",
+        "Percussion"
+      ],
+      "meter": "3/4",
+      "mood_keywords": [
+        "fluid",
+        "rapid",
+        "graceful",
+        "rotary"
+      ],
+      "musical_form": "Waltz",
+      "reference_recordings": [
+        {
+          "artist": "Johann Strauss II",
+          "title": "The Blue Danube"
+        }
+      ],
+      "rhythm_pattern": "One basic step consists of six steps covering two full measures.",
+      "sound_description": "A fast, sweeping orchestral sound in 3/4 time characterized by a distinct 'one-two-three' pulse that drives continuous rotation.",
+      "tempo_bpm": "180",
+      "vocal_style": "Instrumental focus, though some choral adaptations exist."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Natural Turn (clockwise rotation)",
+        "Reverse Turn (counter-clockwise rotation)",
+        "Closed Change steps"
+      ],
+      "formation": "Couples moving counter-clockwise around the dance floor",
+      "level_notes": "Requires high stamina due to the rapid tempo and constant rotation.",
+      "rhythm": "3/4 time"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "d47f4b555eeecd7566a07c12baa8ffa12bdcacb8f2dfc36bcb7e09e3f83d1f87",
+  "fingerprint": "a4d0280c9117fef4b9edbff95ce129842aa41eae1c8a828c6f91b0fc4ea88b69",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +96,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific pedagogical methods for teaching the 'fleckerl' to beginners safely? Evidence needed: Instructional manuals for competitive ballroom dance."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,9 +123,19 @@
     "Video model observations are candidates, not motion capture or expert verification."
   ],
   "music_options": [],
-  "name": "Viennese waltz",
-  "open_questions": [],
-  "research_file": null,
+  "name": "Viennese Waltz",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "7fc16a985f58b7b2",
+      "next_evidence": "Instructional manuals for competitive ballroom dance.",
+      "question": "Are there specific pedagogical methods for teaching the 'fleckerl' to beginners safely?",
+      "source": "https://fr.wikipedia.org/wiki/Valse_viennoise",
+      "status": "candidate_unreviewed",
+      "why_needed": "The fleckerl is a signature move but is noted as difficult; safe teaching protocols would improve the platform's utility."
+    }
+  ],
+  "research_file": "research_results/viennese-waltz.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +147,10 @@
   "slug": "viennese-waltz",
   "sources": [
     "https://en.wikipedia.org/wiki/Viennese_waltz",
-    "Source: Viennese waltz on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Viennese_waltz"
+    "https://www.wikidata.org/wiki/Q878948",
+    "https://de.wikipedia.org/wiki/Wiener_Walzer",
+    "https://es.wikipedia.org/wiki/Vals_vienés",
+    "https://fr.wikipedia.org/wiki/Valse_viennoise"
   ],
   "state": "researching",
   "video_evidence": [

@@ -337,9 +337,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6
-Demonstration: views used by most teachers: back, mirror; tempo progression: slow → full
-Cues: march on the spot; walk forward; do it again; to the side; turn; paso a paso; un dos tres
+Demonstration: views used by most teachers: back, mirror, front; tempo progression: slow → full
+Cues: march on the spot; walk forward; do it again; to the side; turn; 1-2-3; patada; eso es; cambio; velocidad; paso a paso; un dos tres
 
 Sources (6): https://en.wikipedia.org/wiki/Mambo_(dance); https://www.wikidata.org/wiki/Q333002; https://es.wikipedia.org/wiki/Mambo_(baile); https://fr.wikipedia.org/wiki/Mambo; https://pt.wikipedia.org/wiki/Mambo; https://de.wikipedia.org/wiki/Mambo

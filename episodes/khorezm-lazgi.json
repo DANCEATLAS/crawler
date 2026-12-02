@@ -2,9 +2,9 @@
  "slug": "khorezm-lazgi",
  "name": "Khorezm Lazgi",
  "pack_version": "e2",
- "built_at": "2026-12-01T01:16:36Z",
- "researched_at": "2026-10-29T16:38:29Z",
- "qc_score": 10.0,
+ "built_at": "2026-12-02T09:33:42Z",
+ "researched_at": "2026-12-02T07:31:34Z",
+ "qc_score": 9.85,
  "status": "draft",
  "release_status": "not_validated",
  "sacred": false,
@@ -45,13 +45,13 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes",
+   "persona": "A traditional Khorezmian dance expert",
    "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
   },
   "pronunciation": [
    "Khorezm Lazgi",
-   "Khorazm dance, Lazgi",
-   "Khorezm Lazgi"
+   "Khorazm dance",
+   "Lazgi"
   ]
  },
  "episode_1": {
@@ -62,12 +62,12 @@
     "title": "Cold open",
     "duration_s": 35,
     "narration": [
-     "Legend says Lazgi was the divine music that first coaxed the human soul into a body of clay, causing the fingers, wrists, and elbows to stir with life for the very first time.",
-     "This is Khorezm Lazgi. ancient."
+     "The Dance of Life: Khorezm Lazgi",
+     "This is Khorezm Lazgi. Ancient."
     ],
     "on_screen": [
      "Hero video, first 10 seconds (gLcj_WLam9w)",
-     "Title card: Khorezm Lazgi · Uzbekistan · ancient"
+     "Title card: Khorezm Lazgi · Uzbekistan · Ancient"
     ],
     "music": "theme (30 s)"
    },
@@ -76,9 +76,8 @@
     "title": "Where and when",
     "duration_s": 70,
     "narration": [
-     "Oral traditions describe Lazgi as the divine music that allowed the soul to enter a body of clay.",
-     "Historically, the dance has been preserved through the Khorezmian community and was formally recognized by UNESCO in 2019.",
-     "In the 20th century, musicians like Komiljon Otaniyozov modernized the form by creating new instrumental and vocal variations."
+     "The dance is rooted in the oral traditions of Khorezm, with legends describing it as the music that animated the first human body.",
+     "It has been modernized throughout the 20th century by musicians like Komiljon Otaniyozov, who introduced new instrumental variations and lyrical yalla versions."
     ],
     "on_screen": [
      "Map: Uzbekistan · Central Asia",
@@ -91,9 +90,8 @@
     "title": "When it is danced",
     "duration_s": 60,
     "narration": [
-     "Lazgi serves as a cultural expression of Khorezmian identity.",
-     "It is performed to demonstrate heroic and courageous traits in men and lyrical, humorous traits in women.",
-     "It is also linked to the legend of the soul's creation.",
+     "Lazgi is a central pillar of Khorezmian cultural identity, performed at festivals and social gatherings.",
+     "It is recognized as an intangible cultural heritage by UNESCO.",
      "Today it is a living tradition."
     ],
     "on_screen": [
@@ -106,51 +104,50 @@
     "title": "Watch it",
     "duration_s": 75,
     "narration": [
-     "The dance begins with slow, simple movements of the fingers, wrists, and elbows.",
-     "As the music progresses, the dancer incorporates more complex movements of the feet and body.",
-     "The performance is characterized by dancing on bent legs, shoulder movements, and the use of finger bells."
+     "The dance begins with slow, isolated movements of the fingers, wrists, and elbows.",
+     "As the music accelerates, the dancer moves on bent legs, incorporating shoulder movements and shaking the hands, often with bells attached.",
+     "The performance ends abruptly after a period of intense, rapid movement.",
+     "Watch for Extremity Isolation."
     ],
     "on_screen": [
      "Hero video full screen, 30–45 s (gLcj_WLam9w)",
-     "Signature moves — MISSING"
+     "Captions name each signature move as it appears"
     ],
-    "music": "diegetic (the video's own sound), underscore under narration",
-    "needs": [
-     "signature_moves"
-    ]
+    "music": "diegetic (the video's own sound), underscore under narration"
    },
    {
     "code": "music",
     "title": "Listen",
     "duration_s": 70,
     "narration": [
-     "The music is composed of a short introduction followed by three distinct parts, played in a 6/8 meter.",
-     "Instruments vary by the type of Lazgi, with specific styles named after instruments like the dutar, surnay, and garmon."
+     "The music is composed of a small introduction and three parts, set in a 6/8 meter.",
+     "Key instruments include the surnay, dutor, and qayroq (clappers).",
+     "Listen for the Surnay, Dutor, Qayroq, Garmon.",
+     "The pulse is 6/8.",
+     "The music starts with a small introduction and progresses through three distinct sections, characterized by a lively 6/8 meter that gradually increases in speed and intensity until an abrupt finish."
     ],
     "on_screen": [
      "Instrument names on screen as each is mentioned",
-     "Verified recording — MISSING",
-     "Waveform or rhythm-pattern graphic: "
+     "Listen later: Maral Ibragimova-Lazgi 2013 — Maral Ibragimova",
+     "Waveform or rhythm-pattern graphic: Lively rhythm that accelerates throughout the piece"
     ],
     "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
     "needs": [
-     "tempo",
-     "meter"
+     "tempo"
     ]
    },
    {
     "code": "costume",
     "title": "The costume and the setting",
     "duration_s": 60,
-    "narration": [
-     "Dancers often wear finger bells, which are fixed to the hands to accentuate the rhythmic movements of the wrists and fingers."
-    ],
+    "narration": [],
     "on_screen": [
      "Images — MISSING",
      "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
     ],
     "music": "underscore",
     "needs": [
+     "costume_and_setting",
      "images"
     ]
    },
@@ -159,9 +156,9 @@
     "title": "The people",
     "duration_s": 60,
     "narration": [
-     "Tamara Khanum, Mukarrama Turgunbayeva, Gavhar Matyakubova, and Komiljon Otaniyozov are central figures in the development and global promotion of the dance.",
-     "There are eight recognized types of Lazgi in Khorezm: Qayroq, Dutor, Surnay, Masxaraboz, Saroy, Changak, Khiva, and Garmon Lazgi.",
-     "The dance has evolved from ancient oral traditions into a structured performance art, with modern yalla versions incorporating lyrics created by various 20th-century performers."
+     "Tamara Khanum, Mukarrama Turgunbayeva, Gavhar Matyakubova, Komiljon Otaniyozov, Abdusharif Otajonov, and Matniyoz Yusupov.",
+     "There are 8 recognized types: Qayroq lazgi, Dutor lazgi, Surnay lazgi, Masxaraboz lazgi, Saroy lazgi, Changak lazgi, Khiva lazgi, and Garmon lazgi.",
+     "Part of the broader tradition of Khorezmian folk music and dance, distinct from the styles of Bukhara and Samarkand."
     ],
     "on_screen": [
      "Names on screen as they are spoken",
@@ -173,9 +170,11 @@
     "code": "family",
     "title": "Family tree",
     "duration_s": 40,
-    "narration": [],
+    "narration": [
+     "Khorezm Lazgi is contrast of Bukhara dance: Lazgi is more energetic and intense compared to the calmer Bukhara style."
+    ],
     "on_screen": [
-     "Connections — MISSING"
+     "Graph: the connections with their relation labels"
     ],
     "music": "underscore",
     "needs": [
@@ -187,8 +186,8 @@
     "title": "Try one step",
     "duration_s": 60,
     "narration": [
-     "Before we go, one step. Isolate and move fingers",
-     "Rotate wrists",
+     "Before we go, one step. Isolation of fingers and wrists",
+     "Isolation of elbows",
      "Count it: the teacher uses verbal cues and rhythmic counts to guide th.",
      "Chapter 1 takes it slowly from here."
     ],
@@ -203,6 +202,7 @@
     "title": "Until next time",
     "duration_s": 25,
     "narration": [
+     "Discover the ancient Khorezmian dance that legend says first brought the human soul to life.",
      "Sources: 3 references are listed with the profile."
     ],
     "on_screen": [
@@ -217,17 +217,17 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "the first steps of Khorezm Lazgi",
-   "level": null,
+   "goal": "Master extremity isolations",
+   "level": "Beginner",
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: the first steps of Khorezm Lazgi.",
-      "Level: beginner. ",
-      "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+      "Chapter 1 — First steps. Today: Master extremity isolations.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A traditional Khorezmian dance expert"
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -238,21 +238,21 @@
      "code": "body",
      "title": "Body and posture",
      "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Demonstration withheld until posture is sourced"
+     "narration": [
+      "Shaking hands, often with bells attached"
      ],
-     "music": "silence",
-     "needs": [
-      "posture"
-     ]
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
     },
     {
      "code": "count",
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: the teacher uses verbal cues and rhythmic counts to guide th.",
+      "Count: the teacher uses verbal cues and rhythmic counts to guide th. The meter is 6/8.",
+      "Rhythm pattern: Lively rhythm that accelerates throughout the piece.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -261,8 +261,7 @@
      ],
      "music": "lesson_slow (clicks only until the step lands)",
      "needs": [
-      "tempo",
-      "meter"
+      "tempo"
      ]
     },
     {
@@ -270,8 +269,10 @@
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Isolate and move fingers",
-      "Step 2: Rotate wrists"
+      "Step 1: Isolation of fingers and wrists",
+      "Step 2: Isolation of elbows",
+      "Footwork from the sources: Rhythmic movement on bent legs",
+      "Drill: Wrist rotations"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
@@ -286,8 +287,9 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Flex elbows",
-      "Step 4: Engage full body on bent legs"
+      "Step 3: Movement on bent legs",
+      "Step 4: Shoulder shaking",
+      "Drill: Finger fluttering"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
@@ -303,7 +305,8 @@
      "narration": [
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
-      "Mirror: the instructor faces you and mirrors, so your right is your right."
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Elbow isolations"
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -319,10 +322,14 @@
       "Teachers of this dance warn against: the teacher emphasizes the importance of the 'strike' gesture and the correct movement of the hands"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction"
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on hand and wrist isolations while seated. · For children: Storytelling game based on the 'soul entering the body' legend."
      ],
      "music": "silence",
-     "options": [],
+     "options": [
+      "Seated or supported option: Focus on hand and wrist isolations while seated.",
+      "For children: Storytelling game based on the 'soul entering the body' legend."
+     ],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -344,8 +351,8 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: the first steps of Khorezm Lazgi.",
-      "Lazgi serves as a cultural expression of Khorezmian identity.",
+      "You can now: Master extremity isolations.",
+      "Lazgi is a central pillar of Khorezmian cultural identity, performed at festivals and social gatherings.",
       "Next: Chapter 2."
      ],
      "on_screen": [
@@ -368,8 +375,8 @@
      "duration_s": 45,
      "narration": [
       "Chapter 2 — Building the dance. Today: the building the dance of Khorezm Lazgi.",
-      "Level: intermediate. ",
-      "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A traditional Khorezmian dance expert"
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -380,21 +387,21 @@
      "code": "body",
      "title": "Body and posture",
      "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Demonstration withheld until posture is sourced"
+     "narration": [
+      "Shaking hands, often with bells attached"
      ],
-     "music": "silence",
-     "needs": [
-      "posture"
-     ]
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
     },
     {
      "code": "count",
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: the teacher uses verbal cues and rhythmic counts to guide th.",
+      "Count: the teacher uses verbal cues and rhythmic counts to guide th. The meter is 6/8.",
+      "Rhythm pattern: Lively rhythm that accelerates throughout the piece.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -403,8 +410,7 @@
      ],
      "music": "lesson_slow (clicks only until the step lands)",
      "needs": [
-      "tempo",
-      "meter"
+      "tempo"
      ]
     },
     {
@@ -412,8 +418,7 @@
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Isolate and move fingers",
-      "Step 2: Rotate wrists"
+      "Step 1: Hand shaking with bells"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
@@ -428,11 +433,11 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Flex elbows",
-      "Step 4: Engage full body on bent legs"
+      "Extremity Isolation: Slow, deliberate movements of fingers, wrists, and elbows at the start of the dance."
      ],
      "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
      "counts": "the teacher uses verbal cues and rhythmic counts to guide th",
@@ -461,10 +466,14 @@
       "Teachers of this dance warn against: the teacher emphasizes the importance of the 'strike' gesture and the correct movement of the hands"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction"
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on hand and wrist isolations while seated. · For children: Storytelling game based on the 'soul entering the body' legend."
      ],
      "music": "silence",
-     "options": [],
+     "options": [
+      "Seated or supported option: Focus on hand and wrist isolations while seated.",
+      "For children: Storytelling game based on the 'soul entering the body' legend."
+     ],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -487,7 +496,7 @@
      "duration_s": 40,
      "narration": [
       "You can now: the building the dance of Khorezm Lazgi.",
-      "Tamara Khanum, Mukarrama Turgunbayeva, Gavhar Matyakubova, and Komiljon Otaniyozov are central figures in the development and global promotion of the dance.",
+      "Tamara Khanum, Mukarrama Turgunbayeva, Gavhar Matyakubova, Komiljon Otaniyozov, Abdusharif Otajonov, and Matniyoz Yusupov.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -510,8 +519,8 @@
      "duration_s": 45,
      "narration": [
       "Chapter 3 — Dancing it fully. Today: the dancing it fully of Khorezm Lazgi.",
-      "Level: advanced. ",
-      "Your instructor: a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes"
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A traditional Khorezmian dance expert"
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -522,21 +531,21 @@
      "code": "body",
      "title": "Body and posture",
      "duration_s": 60,
-     "narration": [],
-     "on_screen": [
-      "Demonstration withheld until posture is sourced"
+     "narration": [
+      "Shaking hands, often with bells attached"
      ],
-     "music": "silence",
-     "needs": [
-      "posture"
-     ]
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
     },
     {
      "code": "count",
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: the teacher uses verbal cues and rhythmic counts to guide th.",
+      "Count: the teacher uses verbal cues and rhythmic counts to guide th. The meter is 6/8.",
+      "Rhythm pattern: Lively rhythm that accelerates throughout the piece.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -545,8 +554,7 @@
      ],
      "music": "lesson_slow (clicks only until the step lands)",
      "needs": [
-      "tempo",
-      "meter"
+      "tempo"
      ]
     },
     {
@@ -554,8 +562,8 @@
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Flex elbows",
-      "Step 2: Engage full body on bent legs"
+      "Step 1: Shoulder shaking",
+      "Step 2: Hand shaking with bells"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
@@ -569,16 +577,16 @@
      "code": "step_b",
      "title": "Step B — the next layer",
      "duration_s": 150,
-     "narration": [],
+     "narration": [
+      "Extremity Isolation: Slow, deliberate movements of fingers, wrists, and elbows at the start of the dance."
+     ],
      "on_screen": [
-      "Instructor front and back view; slow, then half tempo"
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
      "counts": "the teacher uses verbal cues and rhythmic counts to guide th",
-     "repetitions": 3,
-     "needs": [
-      "signature moves"
-     ]
+     "repetitions": 3
     },
     {
      "code": "combine",
@@ -603,10 +611,14 @@
       "Teachers of this dance warn against: the teacher emphasizes the importance of the 'strike' gesture and the correct movement of the hands"
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction"
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on hand and wrist isolations while seated. · For children: Storytelling game based on the 'soul entering the body' legend."
      ],
      "music": "silence",
-     "options": [],
+     "options": [
+      "Seated or supported option: Focus on hand and wrist isolations while seated.",
+      "For children: Storytelling game based on the 'soul entering the body' legend."
+     ],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -629,7 +641,7 @@
      "duration_s": 40,
      "narration": [
       "You can now: the dancing it fully of Khorezm Lazgi.",
-      "The dance has evolved from ancient oral traditions into a structured performance art, with modern yalla versions incorporating lyrics created by various 20th-century performers.",
+      "Part of the broader tradition of Khorezmian folk music and dance, distinct from the styles of Bukhara and Samarkand.",
       "You know the dance. Go and dance it with people."
      ],
      "on_screen": [
@@ -646,15 +658,26 @@
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
   "tempo_bpm": null,
-  "meter": null,
-  "rhythm_pattern": null,
-  "instruments": [],
-  "vocal_style": null,
-  "musical_form": null,
-  "mood": [],
-  "sound_description": null,
-  "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Khorezm Lazgi (Uzbekistan). New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "meter": "6/8",
+  "rhythm_pattern": "Lively rhythm that accelerates throughout the piece",
+  "instruments": [
+   "Surnay",
+   "Dutor",
+   "Qayroq",
+   "Garmon"
+  ],
+  "vocal_style": "Yalla (lyrical singing)",
+  "musical_form": "Introduction followed by three parts",
+  "mood": [
+   "energetic",
+   "intense",
+   "lively"
+  ],
+  "sound_description": "The music starts with a small introduction and progresses through three distinct sections, characterized by a lively 6/8 meter that gradually increases in speed and intensity until an abrupt finish.",
+  "listen_before_composing": [
+   "Maral Ibragimova-Lazgi 2013 — Maral Ibragimova"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Khorezm Lazgi (Uzbekistan). Meter 6/8. Rhythm pattern: Lively rhythm that accelerates throughout the piece. Instruments: Surnay, Dutor, Qayroq, Garmon. Vocal style: Yalla (lyrical singing). Form: Introduction followed by three parts. Mood: energetic, intense, lively. It should sound like this: The music starts with a small introduction and progresses through three distinct sections, characterized by a lively 6/8 meter that gradually increases in speed and intensity until an abrupt finish. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -693,10 +716,10 @@
    "title": "Khorezm Lazgi, Uzbekistan's UNESCO-Honored Dance"
   },
   "wardrobe": {
-   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
-   "dress_the_narrator": true,
+   "policy": "neutral dress: the sources do not describe the costume yet",
+   "dress_the_narrator": false,
    "restricted_attire": false,
-   "from_sources": "Dancers often wear finger bells, which are fixed to the hands to accentuate the rhythmic movements of the wrists and fingers.",
+   "from_sources": null,
    "reference_images": [],
    "care": [
     "every element traceable to the costume notes or a licensed image; nothing added for effect",
@@ -707,9 +730,13 @@
   },
   "images": [],
   "footage": [],
-  "motifs": [],
-  "costume_notes": "Dancers often wear finger bells, which are fixed to the hands to accentuate the rhythmic movements of the wrists and fingers.",
-  "setting_notes": "Lazgi serves as a cultural expression of Khorezmian identity. It is performed to demonstrate heroic and courageous traits in men and lyrical, humorous traits in women. It is also linked to the legend of the soul's creation.",
+  "motifs": [
+   "Close-ups of hands and wrists",
+   "Dancers in traditional Khorezmian attire",
+   "Close-ups of bells"
+  ],
+  "costume_notes": null,
+  "setting_notes": "Lazgi is a central pillar of Khorezmian cultural identity, performed at festivals and social gatherings. It is recognized as an intangible cultural heritage by UNESCO.",
   "map": {
    "country": "Uzbekistan",
    "region": "Central Asia",
@@ -767,13 +794,10 @@
  },
  "gaps": [
   "tempo (bpm)",
-  "meter",
-  "instruments",
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage",
-  "posture, arms and hands",
-  "signature moves",
+  "the costume & setting section",
   "two or more connections"
  ],
  "sources": [
@@ -781,9 +805,9 @@
   "https://www.wikidata.org/wiki/Q12825911",
   "https://it.wikipedia.org/wiki/Lazgi"
  ],
- "claims_verified": 4,
- "claims": 4,
+ "claims_verified": 6,
+ "claims": 6,
  "polished": false,
- "input_fingerprint": "fe387de8c9a5c2cd222a4de013d0c3a58bc09e55aaf4001296b9944d5082da61",
+ "input_fingerprint": "0e685ab290e39c89ef9915b868065ff99d8fe085a1ee372f804f05078bb0a820",
  "hero_checked": "pass"
 }

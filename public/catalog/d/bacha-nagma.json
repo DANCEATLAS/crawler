@@ -45,8 +45,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-10",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -67,8 +67,6 @@
     "description": "a dancer dancing"
    }
   ],
-  "needs_eyes_on": true,
-  "sacred_note": "not described in sources",
   "movie_ready": true,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -278,7 +276,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -286,28 +284,64 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
     "key": "signature_moves",
     "label": "two or more signature moves"
    },
    {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "LV_7H0n0j1g",
+   "url": "https://www.youtube.com/watch?v=LV_7H0n0j1g",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "A dimly lit indoor stage with a wooden vaulted ceiling, brick pillars, and warm lighting, framed by seating areas and musicians on the sides.",
+    "dancers": "One solo dancer in female attire",
+    "formation_and_space": "Solo performance centered on a raised wooden stage area, utilizing the central space for turning and expressive gestures.",
+    "posture": "Upright torso with flexible movement, knees slightly bent to facilitate turning and stepping.",
+    "footwork": "Rhythmic stepping and pivoting on the spot, transitioning into rapid spins; exact foot placements are obscured by the long skirt.",
+    "arms_and_hands": "Arms held out and moving fluidly with expressive hand gestures, framing the face and body during turns.",
+    "hips_and_torso": "Fluid torso rotations and hip alignment accompanying rapid spins.",
+    "partnering": "None, solo performance.",
+    "levels_jumps_turns": "Frequent rapid full-body spins (charkhi-style turns) while maintaining balance on the spot.",
+    "costume_and_props": "A long, flowing blue and pink skirt with metallic trim, a matching vest or choga-style top, and headwear.",
+    "cannot_infer": "Precise footwork details like weight shifts and heel-toe articulation are occluded by the dancer's long costume skirt.",
+    "music_heard": {
+     "instruments": [
+      "dholak",
+      "rabab",
+      "sarangi",
+      "harmonium"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 2,
+      "end_s": 4,
+      "what": "A rapid full-rotation spin with arms extended outward while the skirt flares widely."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -317,6 +351,6 @@
   "polished": false,
   "file": "episodes/bacha-nagma.json"
  },
- "fingerprint": "4d539e0091190c39",
+ "fingerprint": "296a41e882a5d783",
  "updated": "2026-12-02"
 }

@@ -194,6 +194,19 @@
    "checked_at": "2026-11-16T21:56:32Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "AaaDWM-zNJE",
+    "title": "The Cake Walk - Learn the dance and history",
+    "channel": "JiveSwing.Com",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "ring-shout",
    "lindy-hop"
@@ -679,6 +692,103 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "mAHZ14ccVWo",
+   "url": "https://www.youtube.com/watch?v=mAHZ14ccVWo",
+   "title": "How to do Cake Walks - Quick Jazz Lesson | YouDance.com",
+   "channel": "YouDance — Homeschool Dance Curriculum",
+   "analysed_on": "2026-12-02",
+   "level": "intermediate",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "Introduction to the jazz step"
+    },
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "full_demo",
+     "note": "Demonstration of the cake walk kicks step"
+    },
+    {
+     "t": "0:21",
+     "seconds": 21,
+     "segment": "breakdown",
+     "note": "Step-by-step breakdown of the footwork and direction"
+    },
+    {
+     "t": "0:59",
+     "seconds": 59,
+     "segment": "slow_practice",
+     "note": "Practicing the steps with counts"
+    },
+    {
+     "t": "1:28",
+     "seconds": 88,
+     "segment": "music_practice",
+     "note": "Practicing the routine with music"
+    },
+    {
+     "t": "1:55",
+     "seconds": 115,
+     "segment": "music_practice",
+     "note": "Final repetition of the combo with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Cake Walk Kicks",
+     "counts": "1-8",
+     "description": "Alternating steps and kicks crossing towards corners with hands on hips or in jazz hands"
+    }
+   ],
+   "cues": [
+    "Step, kick, step, kick",
+    "Hands on hips",
+    "Jazz hands"
+   ],
+   "common_mistakes": [
+    "Legs too high initially"
+   ],
+   "teacher_style": "The instructor explains steps clearly with direct verbal instructions and demonstrates movements facing a mirror. She guides students through counts and transitions from hands on hips to jazz hands.",
+   "distinctive_method": "Breaking down combinations strictly into two blocks of eight counts, first with hands on hips and then with jazz hands.",
+   "what_works": [
+    "Clear breakdown of counts and hand placement",
+    "Repetition with and without music"
+   ],
+   "what_hinders": [
+    "Only demonstrates facing away from camera into the mirror"
+   ],
+   "evidence": [
+    {
+     "start_s": 21,
+     "end_s": 48,
+     "topic": "teaching",
+     "observation": "Instructor stands facing away from camera in front of a mirror, explaining footwork and crossing kick directions.",
+     "viewpoint": "back",
+     "cannot_infer": "exact weight distribution details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 98,
+     "end_s": 124,
+     "topic": "movement",
+     "observation": "Instructor counts aloud while executing alternating kicks and steps to counts of 8.",
+     "viewpoint": "back",
+     "cannot_infer": "whether feet make specific tap sounds",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -746,6 +856,6 @@
   "polished": false,
   "file": "episodes/cakewalk.json"
  },
- "fingerprint": "64f12d37bc513e0a",
+ "fingerprint": "ebdfec07be3b8e2f",
  "updated": "2026-12-02"
 }

@@ -120,21 +120,6 @@
   },
   "tutorials": [
    {
-    "youtube_id": "0ITIJfOpcm0",
-    "title": "Spins and Turn in Latin American Dancing | Three Step Turn, Spiral Turn and Hip Twist Turn",
-    "channel": "375 Dance Studio",
-    "level": "general",
-    "pos": 7,
-    "neg": 0,
-    "ratio": 7.0,
-    "evidence": [
-     "Great routine! Thank you so much Amanda❤",
-     "Great Teacher!!!",
-     "Thank you so much."
-    ],
-    "lesson_status": "in_review"
-   },
-   {
     "youtube_id": "XGGm3QK0OWQ",
     "title": "Twist Dance | 60s Style | Beginner Dance Steps | Step By Step Tutorial | Twists | Learn Simple Moves",
     "channel": "Begin Dance Now ",
@@ -407,11 +392,153 @@
    }
   ],
   "via": {
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "XGGm3QK0OWQ",
+   "url": "https://www.youtube.com/watch?v=XGGm3QK0OWQ",
+   "title": "Twist Dance | 60s Style | Beginner Dance Steps | Step By Step Tutorial | Twists | Learn Simple Moves",
+   "channel": "Begin Dance Now ",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Instructors introduce the twist compilation"
+    },
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "full_demo",
+     "note": "Demonstration of Single Leg Twist"
+    },
+    {
+     "t": "0:22",
+     "seconds": 22,
+     "segment": "full_demo",
+     "note": "Demonstration of Double Leg Twist"
+    },
+    {
+     "t": "0:28",
+     "seconds": 28,
+     "segment": "full_demo",
+     "note": "Demonstration of Twist Up & Down"
+    },
+    {
+     "t": "0:39",
+     "seconds": 39,
+     "segment": "full_demo",
+     "note": "Demonstration of Twist & Swim"
+    },
+    {
+     "t": "0:49",
+     "seconds": 49,
+     "segment": "full_demo",
+     "note": "Demonstration of Twist & Lean"
+    },
+    {
+     "t": "0:03",
+     "seconds": 3,
+     "segment": "full_demo",
+     "note": "Demonstration of Twist & Lift"
+    },
+    {
+     "t": "1:09",
+     "seconds": 69,
+     "segment": "full_demo",
+     "note": "Demonstration of Twist & Drown"
+    },
+    {
+     "t": "1:14",
+     "seconds": 74,
+     "segment": "full_demo",
+     "note": "Repetition of Double Leg Twist"
+    },
+    {
+     "t": "1:23",
+     "seconds": 83,
+     "segment": "full_demo",
+     "note": "Final partner twist demonstration"
+    },
+    {
+     "t": "1:28",
+     "seconds": 88,
+     "segment": "recap",
+     "note": "Outro and closing remarks"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Single Leg Twist",
+     "description": "Twisting movement focusing on a single moving leg"
+    },
+    {
+     "name": "Double Leg Twist",
+     "description": "Classic twist with both legs rotating together"
+    },
+    {
+     "name": "Twist Up & Down",
+     "description": "Twisting while squatting down and rising up"
+    },
+    {
+     "name": "Twist & Swim",
+     "description": "Twisting combined with arm swimming motions"
+    },
+    {
+     "name": "Twist & Lean",
+     "description": "Twisting while leaning toward partner"
+    },
+    {
+     "name": "Twist & Lift",
+     "description": "Twisting with one leg lifted"
+    },
+    {
+     "name": "Twist & Drown",
+     "description": "Twisting with extended arm overhead"
+    }
+   ],
+   "teacher_style": "The instructors present a compilation of twist variations through demonstration without verbal breakdown. They perform movements together facing front, using on-screen text labels for each variation.",
+   "distinctive_method": "Presenting a showcase video consisting entirely of named twist variations without instructional breakdown.",
+   "what_works": [
+    "Clear on-screen titles for each variation"
+   ],
+   "what_hinders": [
+    "No verbal breakdown or counting instruction provided"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 4,
+     "topic": "teaching",
+     "observation": "Two instructors standing side by side talking to camera",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "any dance mechanics",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 10,
+     "end_s": 21,
+     "topic": "movement",
+     "observation": "Instructors demonstrating single leg twist with upper body and arm motion",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact foot weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "ofBp0Mvt3S8",
@@ -489,6 +616,6 @@
   "polished": false,
   "file": "episodes/twist.json"
  },
- "fingerprint": "bce8edab88b9c360",
+ "fingerprint": "cd4739289fac0c32",
  "updated": "2026-12-02"
 }

@@ -64,16 +64,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 2,
+  "have": 10,
   "of": 15,
   "missing": [
    {
     "key": "published",
     "label": "passed every quality gate and the independent judge"
-   },
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
    },
    {
     "key": "status",
@@ -84,43 +80,79 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
    },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
- "fingerprint": "72d2cd410beae3a1",
- "updated": "2026-12-01"
+ "performances": [
+  {
+   "youtube_id": "C7BtaarbcT8",
+   "url": "https://www.youtube.com/watch?v=C7BtaarbcT8",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "A stage performance at a cultural event",
+    "dancers": "A group of about 7 men",
+    "formation_and_space": "Dancers move in and out of a central cluster, sometimes forming a line or a circle around a central figure",
+    "posture": "Low, crouched posture with knees deeply bent and torso leaning forward",
+    "footwork": "Quick, rhythmic stepping and stomping that follows the beat of the percussion",
+    "arms_and_hands": "Arms are used to hold and manipulate spears and shields, often in a striking or defensive motion",
+    "hips_and_torso": "Torso is mostly held in a forward-leaning position, with some rotation during combat-like movements",
+    "partnering": "No direct physical contact, but dancers interact in a simulated combat or ritualistic manner",
+    "levels_jumps_turns": "Frequent changes in level from deep squats to standing, with some small jumps and quick turns",
+    "costume_and_props": "Dancers wear traditional loincloths (bahag) and some have headbands; they carry spears and wooden shields",
+    "cannot_infer": "The low resolution and stage lighting make it difficult to see fine details of the costumes and facial expressions.",
+    "music_heard": {
+     "instruments": [
+      "percussion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 7,
+      "end_s": 15,
+      "what": "A dancer moves across the stage in a low crouch, mimicking the movements of a bird"
+     },
+     {
+      "start_s": 43,
+      "end_s": 50,
+      "what": "Two dancers engage in a simulated combat with spears and shields"
+     },
+     {
+      "start_s": 130,
+      "end_s": 140,
+      "what": "The group forms a circle around a central dancer, all moving in a rhythmic, crouched step"
+     },
+     {
+      "start_s": 215,
+      "end_s": 225,
+      "what": "The dancers form a line and perform a series of synchronized stomps and shield strikes"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "574d3440781141b0",
+ "updated": "2026-12-02"
 }

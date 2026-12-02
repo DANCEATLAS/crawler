@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "otea-french-polynesia",
  "name": "Otea",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "FR"
@@ -322,23 +322,149 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
-   "rhythm": "performance",
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "rhythm": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "Kn540JcIYo0",
+   "url": "https://www.youtube.com/watch?v=Kn540JcIYo0",
+   "title": "❤ STEP BY STEP Tahitian Dance Workout for Beginners Tutorial  | Cardio Fitness❤",
+   "channel": "Tahiti Dance Fitness",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5",
+   "parts": [
+    {
+     "t": "0:02",
+     "seconds": 2,
+     "segment": "intro",
+     "note": "Instructor introduces herself and today's workout"
+    },
+    {
+     "t": "0:21",
+     "seconds": 21,
+     "segment": "warmup",
+     "note": "Stretching arms and rotating neck and shoulders"
+    },
+    {
+     "t": "1:11",
+     "seconds": 71,
+     "segment": "breakdown",
+     "note": "Teaching hip sway basics"
+    },
+    {
+     "t": "3:07",
+     "seconds": 187,
+     "segment": "breakdown",
+     "note": "Teaching basic steps from the back angle"
+    },
+    {
+     "t": "6:53",
+     "seconds": 413,
+     "segment": "recap",
+     "note": "Closing remarks and encouragement"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Tamau front and back count",
+     "counts": "1-2-3-4-5",
+     "description": "facing away, weight shifting; arms back, hips moving on counts",
+     "t": "3:40",
+     "seconds": 220
+    },
+    {
+     "name": "Tamau",
+     "counts": "1-2-3-4-5",
+     "description": "Hip sway and push from side to side"
+    },
+    {
+     "name": "Varu",
+     "counts": "1-2-3-4-5",
+     "description": "Figure eight hip motion"
+    }
+   ],
+   "cues": [
+    "Keep your upper body still",
+    "Move those hips",
+    "There you go",
+    "You're doing great"
+   ],
+   "images": [
+    "Make a big circle with your hips",
+    "Figure eight with your hips"
+   ],
+   "common_mistakes": [
+    "Moving upper body while doing hip movements"
+   ],
+   "safety": [
+    "Keep your knees slightly bent and upper body still"
+   ],
+   "teacher_style": "The instructor guides students through warm-up and dance steps with an encouraging and positive tone. She breaks down movements systematically from upper body to hip variations.",
+   "distinctive_method": "Combining upper body warm-ups directly into rhythm-based hip isolation exercises before transitioning into full basic steps.",
+   "what_works": [
+    "Clear step-by-step breakdown from front and back views",
+    "Encouraging and positive tone"
+   ],
+   "what_hinders": [
+    "Lack of explicit verbal count naming throughout"
+   ],
+   "evidence": [
+    {
+     "start_s": 21,
+     "end_s": 37,
+     "topic": "movement",
+     "observation": "Instructor raising arms overhead and lowering them while standing facing front",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact breathing rhythm",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 111,
+     "end_s": 125,
+     "topic": "movement",
+     "observation": "Instructor demonstrating side-to-side hip sway with hands on hips",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "precise weight distribution on feet",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 312,
+     "end_s": 325,
+     "topic": "teaching",
+     "observation": "Instructor demonstrating steps facing away from camera to show back view",
+     "viewpoint": "back, unmirrored",
+     "cannot_infer": "facial expressions during turn",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 51,
+    "to_s": 531,
+    "asked_on": "2026-12-02",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "hL4A4iKIXqk",
@@ -403,11 +529,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/otea-french-polynesia.json"
  },
- "fingerprint": "5d4a582303930498",
+ "fingerprint": "4ecf1e07912dcfc6",
  "updated": "2026-12-02"
 }

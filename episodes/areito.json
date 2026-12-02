@@ -2,7 +2,7 @@
  "slug": "areito",
  "name": "Areíto",
  "pack_version": "e2",
- "built_at": "2026-12-02T05:13:39Z",
+ "built_at": "2026-12-02T09:33:42Z",
  "researched_at": "2026-12-02T03:35:46Z",
  "qc_score": 9.7,
  "status": "withheld-chapters",
@@ -66,7 +66,7 @@
      "This is Areíto. Pre-Columbian to 16th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (PZEbNyQu9RU)",
      "Title card: Areíto · Hispaniola (Dominican Republic / Haiti), Puerto Rico, Cuba · Pre-Columbian to 16th century"
     ],
     "music": "theme (30 s)"
@@ -111,7 +111,7 @@
      "Watch for Shoulder-linked chain."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (PZEbNyQu9RU)",
      "Captions name each signature move as it appears",
      "Formation: Large linear chains or circles moving within an open rectangular dance court or plaza"
     ],
@@ -272,7 +272,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "PZEbNyQu9RU",
+   "checked_by_vision_model": true,
+   "title": "Arawak Taino Dance in Dominican Republic"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -329,8 +333,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "28 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 28,
+  "source": "31 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 31,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -340,6 +344,7 @@
   ],
   "cues": [
    "uno dos",
+   "1-2-3-4",
    "stretch one and two",
    "lift three and four",
    "shift your weight",
@@ -349,15 +354,14 @@
    "remember to breathe",
    "1-2-3",
    "1 and 2",
-   "flag",
-   "scissors"
+   "flag"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "context",
-   "follow_along",
    "breakdown",
+   "follow_along",
    "full_demo",
    "music_practice",
    "recap"
@@ -368,7 +372,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "two or more connections"
@@ -380,6 +383,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "571c03e5a2082e051c1cffbbe27d9adf8a807d3f061bc8ecdd1fdb23ee1b72e8",
- "hero_checked": null
+ "input_fingerprint": "c7634ef39ade5b6596514348f659f45c3955168857a9a7da49a58d6ef2fc7679",
+ "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-02 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable Tahitian dance researcher and practitioner emphasizing rhythmic precision and cultural context.
@@ -22,7 +22,7 @@ NARRATION: The otea is one of the oldest Tahitian dances, existing prior to Euro
 NARRATION: Early accounts from 1928 described it as a violent, saccadic war dance.
 NARRATION: The modern structure was codified during the second half of the twentieth century through dance competitions in the Tiurai celebrations, which later became the Heiva i Tahiti festival.
 ON SCREEN: Map: France · Europe
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -57,7 +57,7 @@ NEEDS: tempo, meter
 NARRATION: Costumes feature elaborate plant-fiber skirts, pareos, flowers, and leaves.
 NARRATION: Tassels attached to belts accentuate hip movements.
 NARRATION: Dancers also wear decorative headpieces, necklaces, and hand-held plumes.
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 1 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Pa'oti (scissor leg movement for men)
 NARRATION: Varu (hip movement for women)
-NARRATION: Count it: .
+NARRATION: Count it: 1-2-3-4-5.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4-5.
 NARRATION: Rhythm pattern: fast rhythm driven by percussion.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,15 +121,17 @@ NARRATION: Step 1: Pa'oti (scissor leg movement for men)
 NARRATION: Step 2: Varu (hip movement for women)
 NARRATION: Footwork from the sources: Scissor leg movement for men
 NARRATION: Drill: Maintain upright posture to drum beats
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Fa'arapu
 NARRATION: Drill: Practice synchronized group arm gestures
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,14 +142,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: moving upper body while doing hip movements
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body gesture and arm movement drill maintaining rhythm alignment. · For children: A rhythm-following game mimicking simple hand gestures of nature such as a butterfly.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body gesture and arm movement drill maintaining rhythm alignment. · For children: A rhythm-following game mimicking simple hand gestures of nature such as a butterfly. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4-5.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -178,7 +180,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4-5.
 NARRATION: Rhythm pattern: fast rhythm driven by percussion.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -190,9 +192,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Pa'oti (scissor leg movement for men)
 NARRATION: Step 2: Varu (hip movement for women)
 NARRATION: Drill: Practice male scissor leg footwork
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Fa'arapu
@@ -202,6 +205,7 @@ NARRATION: Drill: Practice female hip shaking and swaying
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -212,14 +216,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: moving upper body while doing hip movements
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body gesture and arm movement drill maintaining rhythm alignment. · For children: A rhythm-following game mimicking simple hand gestures of nature such as a butterfly.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body gesture and arm movement drill maintaining rhythm alignment. · For children: A rhythm-following game mimicking simple hand gestures of nature such as a butterfly. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4-5.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Standing in several rows, executing choreographed figures and spatial layouts
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -250,7 +254,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4-5.
 NARRATION: Rhythm pattern: fast rhythm driven by percussion.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -262,9 +266,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Varu (hip movement for women)
 NARRATION: Step 2: Fa'arapu
 NARRATION: Drill: Execute tamau and fa'arapu while maintaining upper body gestures
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Fa'arapu: Rapid hip-shaking motion
@@ -272,6 +277,7 @@ NARRATION: Drill: Perform group spatial formations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -282,14 +288,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: moving upper body while doing hip movements
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body gesture and arm movement drill maintaining rhythm alignment. · For children: A rhythm-following game mimicking simple hand gestures of nature such as a butterfly.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body gesture and arm movement drill maintaining rhythm alignment. · For children: A rhythm-following game mimicking simple hand gestures of nature such as a butterfly. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4-5.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Standing in several rows, executing choreographed figures and spatial layouts
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -317,7 +323,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'hL4A4iKIXqk', 'checked_by_vision_model': True, 'title': None}
-Images: 0 licensed
+Images: 1 licensed — Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: File:Otea grupo - dance - 2013 Nov 3.webm — https://upload.wikimedia.org/wikipedia/commons/3/35/Otea_grupo_-_dance_-_2013_Nov_3.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Carved wooden tōʻere drums struck with sticks, Plant fiber more skirts and tassel belts in motion, Dancers arranged in clean rows executing synchronized arm movements
 Costume notes: Costumes feature elaborate plant-fiber skirts, pareos, flowers, and leaves. Tassels attached to belts accentuate hip movements. Dancers also wear decorative headpieces, necklaces, and hand-held plumes. Modern tourist productions occasionally employ synthetic materials and fluorescent colors.
@@ -326,9 +332,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 161 tutorial(s) of the folk-circle family studied · videos studied: 161
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; putar; atrs
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full
+Cues: keep your upper body still; move those hips; there you go; you're doing great
+Common mistakes the studied teachers name: moving upper body while doing hip movements
 
 Sources (3): https://en.wikipedia.org/wiki/%27ote%27a; https://www.wikidata.org/wiki/Q3357584; https://fr.wikipedia.org/wiki/Otea

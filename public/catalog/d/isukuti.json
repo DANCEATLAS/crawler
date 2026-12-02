@@ -117,9 +117,6 @@
     "description": "This is an image with the theme \"Rites and Rituals\" from:"
    }
   ],
-  "is_sacred": true,
-  "needs_eyes_on": true,
-  "sacred_note": "not described in sources",
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -339,28 +336,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -369,14 +350,73 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "KP11NBH9dkQ",
+   "url": "https://www.youtube.com/watch?v=KP11NBH9dkQ",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "outdoor lawn and paved area at a daytime celebration or gathering",
+    "dancers": "mixed group of men and women, adults",
+    "formation_and_space": "informal grouping, dancing close to or alongside musicians",
+    "posture": "upright torso with soft, bending knees and active bouncing weight changes",
+    "footwork": "fast-paced rhythmic stepping on the spot and traveling, shifting weight side to side or forward in sync with drum accents",
+    "arms_and_hands": "arms held near the torso with elbows bent, hands moving freely, some holding objects or clapping",
+    "hips_and_torso": "bouncing and slight lateral hip movements driven by knee action and footwork",
+    "partnering": "none",
+    "levels_jumps_turns": "upright level with quick bouncing steps and occasional squatting/dipping motions",
+    "costume_and_props": "some men wearing matching patterned shirts and caps, others in casual shirts and trousers; women in colorful dresses, skirts, and headwraps; several musicians carrying and playing cylindrical drums slung across their bodies",
+    "cannot_infer": "exact foot placement details and individual weight transfer nuances due to camera motion and group density",
+    "music_heard": {
+     "instruments": [
+      "isukuti drums",
+      "rattles"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 4,
+      "end_s": 15,
+      "what": "men playing cylindrical drums slung from their shoulders while stepping briskly and bouncing on the spot"
+     },
+     {
+      "start_s": 50,
+      "end_s": 65,
+      "what": "dancers stepping rhythmically with arms bent and elbows pumping to the fast drum beat"
+     },
+     {
+      "start_s": 100,
+      "end_s": 110,
+      "what": "women in colourful dresses walking and swaying their arms and hips alongside the musicians"
+     },
+     {
+      "start_s": 115,
+      "end_s": 125,
+      "what": "group moving across a wooden bridge structure while maintaining the fast rhythmic bounce"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -386,6 +426,6 @@
   "polished": false,
   "file": "episodes/isukuti.json"
  },
- "fingerprint": "1e0b0ac3a1cdff99",
- "updated": "2026-11-28"
+ "fingerprint": "b5fbf865840f49d9",
+ "updated": "2026-12-02"
 }

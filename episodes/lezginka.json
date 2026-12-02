@@ -1,0 +1,879 @@
+{
+ "slug": "lezginka",
+ "name": "Lezginka",
+ "pack_version": "e2",
+ "built_at": "2026-12-02T09:33:42Z",
+ "researched_at": "2026-12-02T07:51:03Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A professional dancer from a Caucasian ensemble with deep knowledge of regional folk traditions.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Lezginka",
+   "Lekuri",
+   "Lezghinka",
+   "Lezgianka",
+   "Kafkas Oyunları"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Lezginka",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Eagle and the Swan: The Spirit of the Lezginka",
+     "This is Lezginka. 19th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (ua95fPR6HC8)",
+     "Title card: Lezginka · Russia · 19th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance originated in Dagestan among the Lezgin people.",
+     "By the 19th century, it had spread across the North Caucasus, often serving as a catch-all term for various regional rapid dances.",
+     "During the Soviet era, it was popularized through state-sponsored ensembles, leading to standardized stage versions that often blended local variations."
+    ],
+    "on_screen": [
+     "Map: Russia · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Traditionally performed in a social circle, the dance is a centerpiece of weddings and community gatherings.",
+     "It serves as a display of strength and modesty, with the man demonstrating physical prowess and the woman demonstrating grace and reserve.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Russia 🇷🇺 - Enjoy beautiful dance battle: Caucasian #lezginka vs #breakdance! It is definitely worth watching! #Russia #Caucasus (https://archive.org/details/twitter-890588202880442371)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance features a sharp contrast between the male and female roles.",
+     "The man performs athletic, rapid steps, leaps, and falls to the knees, often imitating an eagle.",
+     "The woman moves with fluid, restrained grace, often with eyes downcast.",
+     "Watch for Eagle dance, Swan dance."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (ua95fPR6HC8)",
+     "Captions name each signature move as it appears",
+     "Formation: Circular formation; non-touching couple interaction"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is defined by a very fast, dynamic 6/8 rhythm.",
+     "Traditional instrumentation includes the tombak (bechertrommel), ghaval (frame drum), and the diplipito (Georgian kettle drum pair).",
+     "Listen for the tombak, ghaval, diplipito, garmon.",
+     "The pulse is 6/8.",
+     "A rapid, driving 6/8 rhythm characterized by the interplay of percussive drums and the melodic, often sharp, lines of the accordion."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Gayane — Aram Khachaturian; Le Papillon — Jacques Offenbach; Gayane: A Ballet in 3 Acts — Արամ Խաչատրյան, Большой симфонический оркестр имени П. И. Чайковского, Djansug Kakhidze (1978)",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dancers typically wear traditional Caucasian folk costumes.",
+     "Men often carry a sword or dagger as part of the performance, while women wear long, decorated dresses that emphasize fluid movement."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Aram Khachaturian (composer of the ballet Gayane), Emma Livry and Louis-Alexandre Mérante (dancers of the Lezginka in the ballet Le Papillon).",
+     "Variants include the Georgian 'Lekuri' (later Kartuli), the Chechen 'Chelchar', the Ossetian 'Simd', and the Circassian 'Qafa'.",
+     "The dance is part of the broader Caucasian folk dance family, sharing roots with various regional war and lyrical dances."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Lezginka is variant of Lekuri: The Georgian name for the dance, historically linked to the Lezginka.",
+     "Lezginka is variant of Kartuli: The rebranded Georgian version of the Lekuri."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Rapid, concise steps for the male dancer",
+     "Leaping and falling to the knees for the male dancer",
+     "Count it: 1-2-3-4 / 1-and-2-and.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore the high-energy, iconic folk dance of the North Caucasus that has captivated stages from Perm to Paris.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic 6/8 rhythm and posture.",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic 6/8 rhythm and posture..",
+      "Level: Beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: A professional dancer from a Caucasian ensemble with deep knowledge of regional folk traditions."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Strong, sharp arm movements for men; fluid, graceful gestures for women",
+      "Controlled and upright"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 / 1-and-2-and. The meter is 6/8.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Rapid, concise steps for the male dancer",
+      "Step 2: Leaping and falling to the knees for the male dancer",
+      "Footwork from the sources: Concise, rapid steps; toe-dancing; heel and toe tapping",
+      "Drill: Clapping the 6/8 rhythm"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 / 1-and-2-and",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Fluid, graceful movement for the female dancer",
+      "Step 4: Maintaining non-touching proximity in pairs",
+      "Drill: Maintaining upright posture"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 / 1-and-2-and",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Simple rhythmic walking"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Touching the partner; lack of respect in the dance display.",
+      "Teachers of this dance warn against: dropping or not fixing the fingers",
+      "Teachers of this dance warn against: moving shoulders, neck, and head instead of isolating the upper body",
+      "Teachers of this dance warn against: moving arms too fast or bouncing around"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform arm movements and rhythmic clapping while seated. · For children: A 'follow the leader' game imitating eagle and swan movements."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform arm movements and rhythmic clapping while seated.",
+      "For children: A 'follow the leader' game imitating eagle and swan movements."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 / 1-and-2-and.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic 6/8 rhythm and posture..",
+      "Traditionally performed in a social circle, the dance is a centerpiece of weddings and community gatherings.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Learn the basic footwork and arm positions.",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Learn the basic footwork and arm positions..",
+      "Level: Intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: A professional dancer from a Caucasian ensemble with deep knowledge of regional folk traditions."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Strong, sharp arm movements for men; fluid, graceful gestures for women",
+      "Controlled and upright"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 / 1-and-2-and. The meter is 6/8.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Rapid, concise steps for the male dancer",
+      "Step 2: Leaping and falling to the knees for the male dancer",
+      "Drill: Concise, rapid steps"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 / 1-and-2-and",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Fluid, graceful movement for the female dancer",
+      "Step 4: Maintaining non-touching proximity in pairs",
+      "Eagle dance: Male solo movement involving leaps, sharp arm gestures, and falling to the knees.",
+      "Swan dance: Female movement characterized by fluid, restrained grace.",
+      "Drill: Basic arm extensions"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 / 1-and-2-and",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintaining distance from a partner"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Touching the partner; lack of respect in the dance display.",
+      "Teachers of this dance warn against: dropping or not fixing the fingers",
+      "Teachers of this dance warn against: moving shoulders, neck, and head instead of isolating the upper body",
+      "Teachers of this dance warn against: moving arms too fast or bouncing around"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform arm movements and rhythmic clapping while seated. · For children: A 'follow the leader' game imitating eagle and swan movements."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform arm movements and rhythmic clapping while seated.",
+      "For children: A 'follow the leader' game imitating eagle and swan movements."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 / 1-and-2-and.",
+      "Full tempo, the whole sequence, twice. Formation: Circular formation; non-touching couple interaction"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Learn the basic footwork and arm positions..",
+      "Aram Khachaturian (composer of the ballet Gayane), Emma Livry and Louis-Alexandre Mérante (dancers of the Lezginka in the ballet Le Papillon).",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute the signature eagle and swan movements.",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute the signature eagle and swan movements..",
+      "Level: Advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: A professional dancer from a Caucasian ensemble with deep knowledge of regional folk traditions."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Strong, sharp arm movements for men; fluid, graceful gestures for women",
+      "Controlled and upright"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 / 1-and-2-and. The meter is 6/8.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Fluid, graceful movement for the female dancer",
+      "Step 2: Maintaining non-touching proximity in pairs",
+      "Drill: Controlled knee-falls"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 / 1-and-2-and",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Eagle dance: Male solo movement involving leaps, sharp arm gestures, and falling to the knees.",
+      "Swan dance: Female movement characterized by fluid, restrained grace.",
+      "Drill: Fluid arm undulations"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 / 1-and-2-and",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Toe-dancing techniques"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Touching the partner; lack of respect in the dance display.",
+      "Teachers of this dance warn against: dropping or not fixing the fingers",
+      "Teachers of this dance warn against: moving shoulders, neck, and head instead of isolating the upper body",
+      "Teachers of this dance warn against: moving arms too fast or bouncing around"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform arm movements and rhythmic clapping while seated. · For children: A 'follow the leader' game imitating eagle and swan movements."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform arm movements and rhythmic clapping while seated.",
+      "For children: A 'follow the leader' game imitating eagle and swan movements."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 / 1-and-2-and.",
+      "Full tempo, the whole sequence, twice. Formation: Circular formation; non-touching couple interaction"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the signature eagle and swan movements..",
+      "The dance is part of the broader Caucasian folk dance family, sharing roots with various regional war and lyrical dances.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "6/8",
+  "rhythm_pattern": null,
+  "instruments": [
+   "tombak",
+   "ghaval",
+   "diplipito",
+   "garmon"
+  ],
+  "vocal_style": null,
+  "musical_form": "Traditional folk dance music",
+  "mood": [
+   "energetic",
+   "dynamic",
+   "fast"
+  ],
+  "sound_description": "A rapid, driving 6/8 rhythm characterized by the interplay of percussive drums and the melodic, often sharp, lines of the accordion.",
+  "listen_before_composing": [
+   "Gayane — Aram Khachaturian",
+   "Le Papillon — Jacques Offenbach",
+   "Gayane: A Ballet in 3 Acts — Արամ Խաչատրյան, Большой симфонический оркестр имени П. И. Чайковского, Djansug Kakhidze (1978)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Lezginka (Russia). Meter 6/8. Instruments: tombak, ghaval, diplipito, garmon. Form: Traditional folk dance music. Mood: energetic, dynamic, fast. It should sound like this: A rapid, driving 6/8 rhythm characterized by the interplay of percussive drums and the melodic, often sharp, lines of the accordion. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "ua95fPR6HC8",
+   "checked_by_vision_model": true,
+   "title": "Suvar - Dance of Eagles"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Dancers typically wear traditional Caucasian folk costumes. Men often carry a sword or dagger as part of the performance, while women wear long, decorated dresses that emphasize fluid movement.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AVereshchaginVasilyVasilyevich-Lezginka%281867%29higher_resolution.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/VereshchaginVasilyVasilyevich-Lezginka%281867%29higher_resolution.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/ff/VereshchaginVasilyVasilyevich-Lezginka%281867%29higher_resolution.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Vasily Vereshchagin / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AVereshchaginVasilyVasilyevich-Lezginka%281867%29higher_resolution.jpg",
+    "description": "Лезгинка"
+   }
+  ],
+  "footage": [
+   {
+    "title": "Russia 🇷🇺 - Enjoy beautiful dance battle: Caucasian #lezginka vs #breakdance! It is definitely worth watching! #Russia #Caucasus",
+    "url": "https://archive.org/details/twitter-890588202880442371",
+    "year": 2017,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Russia 🇷🇺 - Keep Calm & Dance Lezginka! 💃🕺 #DidYouKnow that this Caucasian #dance includes aspects of #martial #art🥋! Check out the #brilliant performance by #chechen folk dance company 'Vaynah'! 🤩 #C",
+    "url": "https://archive.org/details/twitter-1180096240266203136",
+    "year": 2019,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Russia 🇷🇺 - 🕺Take a look at this amazing national dance of Dagestani people at the peak of Tarki-Tau mountain in front of #Makhachkala, the capital of the Republic of #Dagestan, #Russia🇷🇺! #lezginka",
+    "url": "https://archive.org/details/twitter-1119235583434477568",
+    "year": 2019,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Lezginka dance lesson in Russian",
+    "url": "https://archive.org/details/youtube-gwfoJFypVMA",
+    "year": 2015,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Nobody can resist lezginka",
+    "url": "https://archive.org/details/youtube-3YvcV9dWVRI",
+    "year": 2012,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Traditional Caucasian costumes",
+   "The circular dance space",
+   "Daggers or swords used in performance"
+  ],
+  "costume_notes": "Dancers typically wear traditional Caucasian folk costumes. Men often carry a sword or dagger as part of the performance, while women wear long, decorated dresses that emphasize fluid movement.",
+  "setting_notes": "Traditionally performed in a social circle, the dance is a centerpiece of weddings and community gatherings. It serves as a display of strength and modesty, with the man demonstrating physical prowess and the woman demonstrating grace and reserve.",
+  "map": {
+   "country": "Russia",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4 / 1-and-2-and",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "fix them",
+   "keep your fingers like this",
+   "fix your posture"
+  ],
+  "common_mistakes": [
+   "dropping or not fixing the fingers",
+   "moving shoulders, neck, and head instead of isolating the upper body",
+   "moving arms too fast or bouncing around"
+  ],
+  "segment_order": [
+   "intro",
+   "breakdown",
+   "layering",
+   "music_practice"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Basic Lezginka Footwork",
+    "counts": "1-2-3-4",
+    "description": "Small quick steps in place with legs close together"
+   },
+   {
+    "name": "Arm Port de Bras",
+    "counts": "1-2-3-4",
+    "description": "Soft fluid arm and elbow movement leading the hands"
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Lezginka",
+  "https://www.wikidata.org/wiki/Q1142848",
+  "https://fr.wikipedia.org/wiki/Lezginka",
+  "https://de.wikipedia.org/wiki/Lesginka",
+  "https://it.wikipedia.org/wiki/Lezginka"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "d5b781c640fbaa4897c66cde886e8e53e7231be472317a3ff26d51901314f1b9",
+ "hero_checked": "pass"
+}

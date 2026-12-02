@@ -1,6 +1,6 @@
 {
  "slug": "hula-auana",
- "qc_at": "2026-11-02T14:47:01Z",
+ "qc_at": "2026-12-02T08:12:12Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'sacred', 'temple', 'god', 'goddess', 'spirit']"
+   "detail": "sacred=False cues=['ritual', 'sacred', 'temple', 'god', 'goddess', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -106,10 +106,10 @@
  },
  "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=10.0",
-  "sacred"
+  "judge_score=10.0"
  ],
  "citation": {
   "claims": 5,

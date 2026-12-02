@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "boogaloo",
  "name": "Boogaloo",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -11,7 +11,10 @@
   "slug": "boogaloo",
   "name": "Boogaloo",
   "country": "United States",
+  "country_code": "US",
+  "flag_emoji": "🇺🇸",
   "region": "North America",
+  "family": "latin-caribbean",
   "era": "Mid-20th century",
   "tagline": "New York City, mid-1960s — Latin Boogaloo was the crossover that fused Cuban son montuno, Puerto Rican rhythms, and Black American R&B and s",
   "profile": "Boogaloo or bugalú (also: shing-a-ling, Latin boogaloo, Latin R&B) is a modern jazz genre of Latin music and dance which was popular in the United States in the 1960s. Boogaloo originated in New York City mainly by stateside Cubans and Puerto Ricans with African American music influences. The style was a fusion of popular African American jazz, rhythm and blues (R&B) and soul music with mambo and son montuno, with songs in both English and Spanish. The American Bandstand television program introduced the dance and the music to the mainstream American audience.",
@@ -21,7 +24,10 @@
    "Bugalú",
    "ブーガルー",
    "Boogaloo (Musikstil)",
-   "Boogaloo (genere musicale)"
+   "Boogaloo (genere musicale)",
+   "shing-a-ling",
+   "Latin boogaloo",
+   "Latin R&B"
   ],
   "related": [
    "charleston",
@@ -32,7 +38,12 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Boogaloo",
-   "Source: Boogaloo on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Boogaloo"
+   "Source: Boogaloo on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Boogaloo",
+   "https://www.wikidata.org/wiki/Q892958",
+   "https://es.wikipedia.org/wiki/Bugalú",
+   "https://fr.wikipedia.org/wiki/Boogaloo",
+   "https://de.wikipedia.org/wiki/Boogaloo_(Musikstil)",
+   "https://it.wikipedia.org/wiki/Boogaloo_(genere_musicale)"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Boogaloo",
   "wikidata_qid": "Q892958",
@@ -86,6 +97,35 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-02T07:39:02Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Boogaloo, also known as bugalú, latin boogaloo, or latin soul, represents one of the most vibrant musical and dance explosions of the mid-20th century United States. Originating primarily in New York City during the 1960s, the style was born from the daily cultural collisions and friendships among stateside Cubans, Puerto Ricans, and African Americans living in neighborhoods like Spanish Harlem. In local clubs, these communities shared musical tastes spanning jump blues, doo-wop, R&B, soul, mambo, and son montuno, eventually pushing house bands to find common ground. The resulting genre married intense conga and timbale percussion with infectious American R&B backbeats and bilingual lyrics that switched fluidly between English and Spanish slang.\n\nThe dance accompanying this musical wave was similarly energetic yet accessible, characterized by free-form individual expression and casual partner interaction. Unlike the rigid big-band mambo era that preceded it, boogaloo was danced with a relaxed, freestyle approach. Dancers incorporated swing elements alongside spontaneous floor movements, bending their knees and executing simple foot steps paired with heel taps while the torso and arms moved in a gentle, rhythmic vertical bounce. This democratic and youthful energy resonated deeply with teenagers and young adults across New York, eventually catching the mainstream eye through television broadcasts on American Bandstand.\n\nCommercial success arrived swiftly in the mid-1960s, propelled by landmark recordings from young musicians and compact ensembles. Joe Cuba's sextet stripped down traditional large orchestras to a lean lineup of bass, piano, vibraphone, and percussion, producing massive hits like 'Bang Bang' which sold over one million copies in 1966. Other pivotal contributions came from Pete Rodríguez with 'I Like It Like That', Johnny Colón with 'Boogaloo Blues', and Ray Barretto with 'El Watusi'. These tracks captured the spirited attitude of urban youth culture, bridging cultural divides and introducing Latin rhythms to broader American audiences who were previously unfamiliar with traditional Caribbean forms.\n\nDespite its meteoric rise, the boogaloo craze experienced a sharp decline around 1969 and 1970. The reasons behind its rapid fading remain a subject of historical debate, with various accounts pointing either to a natural exhaustion of the fad or to deliberate blacklisting by established Latin music veterans, booking agents, and record labels who felt threatened by the youth-driven movement. The simultaneous closure of iconic venues like the Palladium Ballroom marked the end of an era. However, the foundational rhythm did not disappear; rather, it fed directly into the explosive evolution of salsa in the early 1970s. In subsequent decades, boogaloo experienced notable revivals, embraced by international soul and mod scenes in Europe, dedicated DJs in Cali, Colombia, and contemporary revivalist groups committed to keeping the Nuyorican groove alive.",
+  "albums": [
+   {
+    "title": "King of the Boogaloo",
+    "artist": "Pete Terrace",
+    "year": "2017",
+    "mbid": "9c03546c-e81f-4b39-94df-fa54badc5c45",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/9c03546c-e81f-4b39-94df-fa54badc5c45",
+    "type": "Album",
+    "source": "https://fr.wikipedia.org/wiki/Boogaloo",
+    "verified": true
+   },
+   {
+    "title": "Jala Jala y Boogaloo",
+    "artist": "Ricardo Ray",
+    "year": "1967",
+    "mbid": "aa3e6694-6f82-3079-b789-c2b834bd9bcc",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/aa3e6694-6f82-3079-b789-c2b834bd9bcc",
+    "type": "Album",
+    "source": "https://de.wikipedia.org/wiki/Boogaloo_(Musikstil)",
+    "verified": true
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "tutorials": [
    {
     "youtube_id": "si_13rEP59c",
@@ -125,6 +165,218 @@
    "breaking",
    "popping"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Boogaloo emerged in New York City during the 1960s, forged by Puerto Rican, Cuban, and African American communities living side by side in neighborhoods like Spanish Harlem. The genre fused Afro-Cuban forms like son montuno, guaguancó, and mambo with American R&B, soul, and jazz. Early breakthroughs included Mongo Santamaría's cover of 'Watermelon Man' in 1963 and Ray Barretto's 'El Watusi'. The movement peaked in 1966 with massive hits like Joe Cuba's 'Bang Bang' before fading by 1970 amid industry shifts and the rise of salsa.",
+   "how_it_is_danced": "The dance style was simple and accessible, performed as a freestyle form blending swing elements with spontaneous floor movement. Dancers moved their feet by stepping with the left foot and tapping the right heel, accompanied by a subtle up-and-down motion of the torso, arms, and body. It allowed dancers to express themselves freely without complex codified routines.",
+   "music_and_instruments": "Boogaloo music is characterized by a reduced instrumentation compared to traditional Latin big bands, focusing on a lean rhythm section featuring congas, timbale drums, piano, bass, and often vibraphone. Songs feature an infectious fusion of Latin percussion patterns with R&B backbeats, call-and-response structures, and bilingual lyrics sung in both English and Spanish.",
+   "costume_and_setting": "Boogaloo was danced in urban clubs, community halls, and youth-oriented social spaces throughout New York City, such as the Palladium Ballroom before its closure in 1966. Attire reflected 1960s metropolitan fashion, ranging from casual streetwear to sharp club clothes suitable for energetic dancing.",
+   "occasions_and_meaning": "As 'the first Nuyorican music', boogaloo served as a powerful cultural identity marker for young Latinos navigating life in the United States. It provided a bridge between immigrant heritage and American urban youth culture, celebrating bicultural identity through music and dance.",
+   "notable_figures": "Key figures of the boogaloo movement include Pete Rodríguez, Joe Cuba, Ray Barretto, Johnny Colón, Richie Ray and Bobby Cruz, Joe Bataan, and Bobby Valentín, alongside vocalists like Tony Rojas and Tito Ramos.",
+   "regional_variants": "Beyond New York, boogaloo spread rapidly to Puerto Rico, where artists like El Gran Combo recorded numerous tracks. It also established a deep, lasting presence in Cali, Colombia, where local DJs and dancers accelerated the tempo for fast-paced club styles.",
+   "lineage": "Boogaloo developed as an offshoot and cross-pollination of earlier Latin genres like mambo, son montuno, and cha-cha-chá, combined with American soul and R&B. In turn, it served as a direct musical and rhythmic bridge into the salsa explosion of the 1970s."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Step with the left foot on the beat",
+    "Tap the right heel on the off-beat",
+    "Maintain a subtle vertical bounce in the torso and arms"
+   ],
+   "rhythm": "Fast, danceable 4/4 meter with syncopated Latin percussion",
+   "formation": "Freestyle individual or loose partner positioning",
+   "level_notes": "Beginner-friendly movement focused on rhythmic foot shifts and body groove"
+  },
+  "claims": [
+   {
+    "text": "Boogaloo or bugalú is a modern jazz genre of Latin music and dance which was popular in the United States in the 1960s.",
+    "source": "https://en.wikipedia.org/wiki/Boogaloo"
+   },
+   {
+    "text": "The basic dance involved simple foot movements combined with body motions.",
+    "source": "https://es.wikipedia.org/wiki/Bugalú"
+   },
+   {
+    "text": "Boogaloo achieved commercial success among American audiences unfamiliar with Latin rhythms.",
+    "source": "https://de.wikipedia.org/wiki/Boogaloo_(Musikstil)"
+   },
+   {
+    "text": "Boogaloo originated in New York City primarily among Latino teenagers.",
+    "source": "https://it.wikipedia.org/wiki/Boogaloo_(genere_musicale)"
+   },
+   {
+    "text": "Boogaloo emerged as a Latin music genre combining Afro-Cuban rhythms and soul music.",
+    "source": "https://fr.wikipedia.org/wiki/Boogaloo"
+   },
+   {
+    "text": "Joe Cuba Sextet produced the biggest boogaloo hit of the 1960s.",
+    "source": "https://en.wikipedia.org/wiki/Boogaloo"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "King of the Boogaloo",
+    "artist": "Pete Terrace",
+    "year": "2017",
+    "mbid": "9c03546c-e81f-4b39-94df-fa54badc5c45",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/9c03546c-e81f-4b39-94df-fa54badc5c45",
+    "type": "Album",
+    "source": "https://fr.wikipedia.org/wiki/Boogaloo",
+    "verified": true
+   },
+   {
+    "title": "Jala Jala y Boogaloo",
+    "artist": "Ricardo Ray",
+    "year": "1967",
+    "mbid": "aa3e6694-6f82-3079-b789-c2b834bd9bcc",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/aa3e6694-6f82-3079-b789-c2b834bd9bcc",
+    "type": "Album",
+    "source": "https://de.wikipedia.org/wiki/Boogaloo_(Musikstil)",
+    "verified": true
+   }
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "4/4",
+   "rhythm_pattern": "Afro-Cuban conga and son rhythms fused with R&B backbeats",
+   "instruments": [
+    "congas",
+    "timbales",
+    "piano",
+    "bass",
+    "vibraphone"
+   ],
+   "vocal_style": "Call and response, bilingual lyrics in English and Spanish with street slang",
+   "musical_form": "Verse-chorus structure with prominent percussion breaks and piano montunos",
+   "mood_keywords": [
+    "energetic",
+    "infectious",
+    "joyful",
+    "youthful"
+   ],
+   "reference_recordings": [
+    {
+     "title": "I Like It Like That",
+     "artist": "Pete Rodríguez"
+    },
+    {
+     "title": "Bang Bang",
+     "artist": "Joe Cuba Sextet"
+    }
+   ],
+   "sound_description": "A driving blend of heavy conga and timbale percussion carrying a catchy R&B piano montuno, punctuated by bilingual shouts and vibraphone melodies."
+  },
+  "movement_profile": {
+   "posture": "Upright with a relaxed, continuous vertical bounce",
+   "footwork": "Stepping with the left foot and tapping the right heel in time with the beat",
+   "arms_and_hands": "Natural arm swings complementing the body's vertical motion",
+   "hips_and_torso": "Gentle up and down torso movements with spontaneous groove",
+   "formation_and_space": "Freestyle individual or casual partner positioning on the dance floor",
+   "partnering": "Independent freestyle or loose partner holding",
+   "tempo_feel": "Fast and driving, optimized for energetic club dancing",
+   "signature_moves": [
+    {
+     "name": "Pisa y Talón",
+     "description": "Stepping with the left foot while dropping the right heel in time with the music."
+    }
+   ],
+   "levels_and_jumps": "Low level, grounded foot steps without airborne jumps",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "Spanish Harlem's 1966 Dance Craze",
+   "logline": "Discover how young Nuyoricans fused Latin rhythms with soul to create boogaloo.",
+   "beats": [
+    "Introduction to 1960s Spanish Harlem club culture",
+    "The collision of Cuban son and American R&B",
+    "Joe Cuba and the million-selling 'Bang Bang'",
+    "Learning the basic pisa y talón footwork",
+    "The sudden fade and legacy in salsa and global revivals"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic foot step and heel tap",
+     "drills": [
+      "Step left foot on the beat",
+      "Tap right heel on the off-beat",
+      "Add gentle vertical arm and torso motion"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Vintage 1960s vinyl records",
+    "Crowded dance floors in Spanish Harlem",
+    "Timbales and congas side by side"
+   ],
+   "instructor_persona": "A knowledgeable Nuyorican dance historian with deep ties to the 1960s club scene",
+   "music_cue": "The opening piano montuno and shouting chorus of Pete Rodríguez's 'I Like It Like That'"
+  },
+  "connections": [
+   {
+    "name": "Salsa",
+    "relation": "child",
+    "note": "Boogaloo directly preceded and fed into the explosive rise of salsa in the early 1970s."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the foot step and heel tap while seated, maintaining upper body bounce.",
+    "standing_version": "Stand with chair support, executing small left foot steps and right heel taps.",
+    "tempo_and_range": "Reduced tempo with minimized vertical range.",
+    "counts": "1-2-3-4 matching the slow or moderate beat.",
+    "avoid": [
+     "Deep knee bends",
+     "Rapid turns"
+    ]
+   },
+   "children": {
+    "game_version": "A rhythm-matching step game copying the leader's heel-tap movements.",
+    "duration_minutes": "10",
+    "counts": "Simple 4/4 counts to step and tap.",
+    "avoid": [
+     "Over-exertion",
+     "Complex footwork"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-02T07:39:02Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "signature_moves": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -285,6 +537,15 @@
    }
   }
  ],
- "fingerprint": "9bfdc04848ccbf22",
- "updated": "2026-11-24"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 4,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/boogaloo.json"
+ },
+ "fingerprint": "9990910e972d0eb4",
+ "updated": "2026-12-02"
 }

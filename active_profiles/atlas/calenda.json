@@ -1,22 +1,59 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Fights occur in a 'gayelle' (arena).",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Dancers jump over bottles of water in some versions.",
+      "partnering": "Combat-based interaction.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Combat using sticks, historically practiced by boismen.",
+          "name": "Stick-fighting"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "martial",
+        "ceremonial",
+        "rhythmic"
+      ],
+      "musical_form": "Call-and-response",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Call-and-response chants (lavways) led by a chantwell."
+    },
     "teaching": {
       "basic_steps": [
-        "Establish a firm stance within the gayelle (arena).",
-        "Engage in rhythmic stick manipulation.",
-        "Execute jumps over obstacles (e.g., water bottles) without disturbing them."
+        "not described in sources"
       ],
-      "formation": "Circular arena (gayelle).",
-      "level_notes": "Requires high level of physical coordination and awareness of combat-style movement.",
-      "rhythm": "Call-and-response rhythmic patterns."
+      "formation": "Fights take place in a 'gayelle' or arena.",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "bb3bd7c980c94a54dcaaf8768f9319eb65c15f417b2efb5e0293edabfd2a7216",
+  "fingerprint": "e39e7ccb00d82ac5b0508a9b664b38ceef77adbcd11d4b91f6ea61f5ebbd6c38",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -24,9 +61,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "movement: footwork, posture, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic structures of the 'lavways' chants? Evidence needed: Ethnomusicological studies of Caribbean stick-fighting music."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -53,7 +91,17 @@
   ],
   "music_options": [],
   "name": "Calenda (Kalinda)",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "569754c81112a3ed",
+      "next_evidence": "Ethnomusicological studies of Caribbean stick-fighting music.",
+      "question": "What are the specific rhythmic structures of the 'lavways' chants?",
+      "source": "https://en.wikipedia.org/wiki/Calinda",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate musical guidance for practitioners."
+    }
+  ],
   "research_file": "research_results/calenda.json",
   "runtime_active": false,
   "scope": {
@@ -67,8 +115,9 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Calinda",
     "https://www.wikidata.org/wiki/Q2741465",
+    "https://fr.wikipedia.org/wiki/Calinda",
     "https://es.wikipedia.org/wiki/Kalenda",
-    "https://fr.wikipedia.org/wiki/Calinda"
+    "https://pt.wikipedia.org/wiki/Calinda"
   ],
   "state": "teaching_withheld",
   "video_evidence": []

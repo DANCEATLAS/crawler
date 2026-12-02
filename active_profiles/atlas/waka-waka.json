@@ -2,26 +2,18 @@
   "candidate_material": {
     "adaptations": {
       "children": {
-        "avoid": [
-          "heavy skirts",
-          "complex choreography",
-          "unsafe jumps"
-        ],
-        "counts": "simple 4-count steps",
-        "duration_minutes": "5",
-        "game_version": "simplified playful mimicry of bull and milkmaid roles"
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
       },
       "derived": true,
       "seniors": {
-        "avoid": [
-          "jumps",
-          "rapid turns",
-          "heavy skirt weight"
-        ],
-        "counts": "simplified counts focusing on basic sway",
+        "avoid": [],
+        "counts": "not derivable yet",
         "seated_version": "not derivable yet",
         "standing_version": "not derivable yet",
-        "tempo_and_range": "reduced tempo and limited waist movement"
+        "tempo_and_range": "not derivable yet"
       }
     },
     "interaction_profile": {
@@ -31,65 +23,57 @@
       "social_formats": []
     },
     "movement_profile": {
-      "arms_and_hands": "gestures to mimic bullfighting and to distract bulls",
-      "difficulty": "intermediate",
+      "arms_and_hands": "not described in sources",
+      "difficulty": "not described in sources",
       "footwork": "not described in sources",
-      "formation_and_space": "group formations with characters interacting dynamically",
-      "hips_and_torso": "women move waists side to side despite heavy skirts",
-      "levels_and_jumps": "includes jumps by kusillos and agile movements by bull dancers",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "Side-to-side swaying of the waist",
+      "levels_and_jumps": "Bull dancers perform agile, jumping movements.",
       "partnering": "not described in sources",
-      "posture": "upright with active waist movement for women; agile and dynamic for men",
+      "posture": "not described in sources",
       "signature_moves": [
         {
-          "description": "Women sway waists side to side rhythmically under many skirts",
-          "name": "Waist sway"
-        },
-        {
-          "description": "Men carrying bull costumes simulate charging movements",
+          "description": "Male dancers simulate charging and aggressive bull movements.",
           "name": "Bull charge"
         },
         {
-          "description": "Young dancers jump energetically to entertain",
-          "name": "Kusillo jumps"
+          "description": "Female dancers sway hips side-to-side while wearing multiple skirts.",
+          "name": "Lechera sway"
         }
       ],
-      "tempo_feel": "lively and rhythmic",
-      "what_to_avoid": "disrespecting the satirical nature damaging heavy skirts unsafe jumps"
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
     },
     "music_profile": {
       "instruments": [
-        "brass band",
-        "zampoñas",
-        "bells on bulls' necks"
+        "brass instruments",
+        "estudiantina",
+        "zampoñas"
       ],
       "meter": "not described in sources",
       "mood_keywords": [
-        "lively",
-        "festive",
-        "satirical"
+        "satirical",
+        "lively"
       ],
       "musical_form": "not described in sources",
       "reference_recordings": [],
       "rhythm_pattern": "not described in sources",
-      "sound_description": "Music combines brass and traditional Andean instruments with rhythmic bell sounds from bulls, creating a festive and satirical atmosphere.",
+      "sound_description": "The music is characterized by the sound of brass bands or traditional Andean instruments like panpipes, accompanied by the clanging of bells worn by the bull dancers.",
       "tempo_bpm": "not described in sources",
       "vocal_style": "not described in sources"
     },
     "teaching": {
       "basic_steps": [
-        "Women move waists side to side rhythmically",
-        "Men simulate bull charges carrying bull costumes",
-        "Kusillos jump and move playfully among dancers",
-        "Lecheras distract bulls with hand gestures and containers",
-        "Torero performs mock bullfighting movements"
+        "Side-to-side hip swaying for female dancers",
+        "Agile jumping movements for bull dancers"
       ],
-      "formation": "group dance with characters moving dynamically in open space",
-      "level_notes": "beginners start by learning waist movements and simple steps; advanced dancers perform jumps and character interactions",
+      "formation": "Group procession and performance in festival settings",
+      "level_notes": "Technique not described in sources",
       "rhythm": "not described in sources"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "ff284212ceb4f22216ca65bcf72f36ad110ec3033218aafc4c3ec7dcc88612c0",
+  "fingerprint": "737d7b8bec3d5928292680f53dc6cabeb215591014fec3bff41dcfbc47c8c4df",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -97,9 +81,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork",
+      "movement: footwork, posture, formation_and_space, what_to_avoid",
       "music_structure: meter, rhythm_pattern",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic counts used by the lecheras when swaying their hips? Evidence needed: Field observation or dance notation records."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -114,7 +99,6 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Timestamped movement and teaching evidence with observation limits",
       "Compare independent teachers/variants; preserve unique methods"
     ]
   },
@@ -126,7 +110,17 @@
   ],
   "music_options": [],
   "name": "Waka Waka",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "f4eadd37fbc31784",
+      "next_evidence": "Field observation or dance notation records.",
+      "question": "What are the specific rhythmic counts used by the lecheras when swaying their hips?",
+      "source": "https://en.wikipedia.org/wiki/Waka_waka_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate teaching instructions for the hip movement."
+    }
+  ],
   "research_file": "research_results/waka-waka.json",
   "runtime_active": false,
   "scope": {
@@ -143,5 +137,11 @@
     "https://es.wikipedia.org/wiki/Waka_Waka_(danza)"
   ],
   "state": "researching",
-  "video_evidence": []
+  "video_evidence": [
+    {
+      "file": "pedagogy/videos/EWmYwFafBqg.json",
+      "status": "candidate_unreviewed",
+      "url": "https://www.youtube.com/watch?v=EWmYwFafBqg"
+    }
+  ]
 }

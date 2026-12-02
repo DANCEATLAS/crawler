@@ -332,9 +332,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 102 tutorial(s) of the street-urban family studied · videos studied: 102
+Source: 108 tutorial(s) of the street-urban family studied · videos studied: 108
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; step touch; one two three four; side to side; cross; one and two; let's go; lock your arms; heel toe; side step; slide to close; collect your legs
+Cues: 5-6-7-8; step touch; one two three four; bend your knees; side to side; cross; one and two; let's go; lock your arms; heel toe; side step; slide to close
 
 Sources (7): https://en.wikipedia.org/wiki/Hip-hop_dance; https://www.wikidata.org/wiki/Q2071053; https://es.wikipedia.org/wiki/Hip-hop_(baile); https://fr.wikipedia.org/wiki/Danse_hip-hop; https://pt.wikipedia.org/wiki/Dança_hip-hop; https://it.wikipedia.org/wiki/Danza_hip_hop; https://archive.org/details/ERIC_EJ1068659

@@ -1,13 +1,99 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Exhaustion-level pacing",
+          "Weapons or heavy props",
+          "Fast head snapping"
+        ],
+        "counts": "Simple 2-step or 4-step circle progression with one central clap.",
+        "duration_minutes": "5",
+        "game_version": "A joyful circle-clapping game where children step to a slow drum beat and clap on cue."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid acceleration",
+          "Full twists and spotting",
+          "Kneeling and squatting",
+          "Hair flicks and head snaps"
+        ],
+        "counts": "Maintain a steady, slow four-count for claps.",
+        "seated_version": "Seated circle upper-body and arm clapping routine following the rhythm without fast footwork.",
+        "standing_version": "Standing in a stationary circle with slow steps and arm extensions, omitting acceleration and turns.",
+        "tempo_and_range": "Reduced tempo, restricted range of motion, no floor work or high-speed spins."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "extending arms into the air clapping inside the circle on the beat waving handkerchiefs and regalia",
+      "difficulty": "advanced",
+      "footwork": "Slow steps progressing to fast 2 to 10 step combinations, skipping, squatting, and full twists",
+      "formation_and_space": "Large circle surrounding the musician, maintaining a continuous circular path",
+      "hips_and_torso": "Sequential movement including left and right tilts with twisting wrists",
+      "levels_and_jumps": "Ranges from erect standing to squatting, kneeling, and high-speed spinning",
+      "partnering": "Dancers hold hands or revolve in individual circles",
+      "posture": "Standing erect or walking with knees, varying by tribal style",
+      "signature_moves": [
+        {
+          "description": "Men flick their long black hair in a circular motion to the beat.",
+          "name": "Hair flick"
+        },
+        {
+          "description": "Dancers project hands outward and bring them together for a clap inside the circle.",
+          "name": "Center clap"
+        },
+        {
+          "description": "Rapid turns using spotting techniques, often accentuated with handkerchiefs.",
+          "name": "Spotting and twisting"
+        }
+      ],
+      "tempo_feel": "Starts slow and gradually accelerates to extreme speed",
+      "what_to_avoid": "Making errors in step sequences during high-tempo acceleration, which traditionally requires leaving the circle"
+    },
+    "music_profile": {
+      "instruments": [
+        "Dohol",
+        "Rubab",
+        "Sorna",
+        "Indian Harmonium",
+        "Zerbaghali",
+        "Tula"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "energetic",
+        "proud",
+        "festive",
+        "fierce"
+      ],
+      "musical_form": "Accelerating suite starting at a measured pace and finishing at high speed",
+      "reference_recordings": [],
+      "rhythm_pattern": "Consistent percussive pulse that starts slow and accelerates progressively",
+      "sound_description": "Driven by the heavy pulse of the double-headed dohol drum and layered with cone oboes and plucked lutes, the music begins at a deliberate, slow tempo before building into a relentless, high-speed percussive crescendo.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Group singing at the start in specific regional variants before transitioning entirely to instrumental accompaniment"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Gather in a circle and take hands or prepare to revolve",
+        "Step slowly in a circular path to the initial measured dohol beat",
+        "Bring hands outward and clap inside the circle on the drumbeat",
+        "Accelerate step speed and transition into multi-clap routines or turns"
+      ],
+      "formation": "Large circle surrounding the musician, occasionally featuring concentric circles",
+      "level_notes": "Begins with slow, accessible steps but escalates in tempo until advanced performers execute rapid turns, head snaps, and high-speed endurance sequences.",
+      "rhythm": "Consistent beat and rhythm driven by a dohol drum, starting slow and gradually increasing in speed"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "944a9087ec40c207ba6eae961572ac025fd0aac4fdc8e5dcd915676e4733172e",
+  "fingerprint": "def0008d862795a7142d721c11dac7e6320a1e86de1bb32a9946462e988ab334",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +101,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the exact step counts and rhythmic meters for regional variants like Logari and Wardaki? Evidence needed: Field recordings and ethnomusicological notations of regional Afghan musicians."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,8 +129,18 @@
   ],
   "music_options": [],
   "name": "Attan",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "9037cbb842ea00f5",
+      "next_evidence": "Field recordings and ethnomusicological notations of regional Afghan musicians.",
+      "question": "What are the exact step counts and rhythmic meters for regional variants like Logari and Wardaki?",
+      "source": "https://en.wikipedia.org/wiki/Attan",
+      "status": "candidate_unreviewed",
+      "why_needed": "Detailed pedagogical instruction requires precise counts beyond general qualitative descriptions."
+    }
+  ],
+  "research_file": "research_results/attan.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,10 +152,10 @@
   "slug": "attan",
   "sources": [
     "https://en.wikipedia.org/wiki/Attan",
-    "https://www.britannica.com/art/attan",
-    "https://www.arabnews.com/node/1820566/amp"
+    "https://www.wikidata.org/wiki/Q176076",
+    "https://de.wikipedia.org/wiki/Atan"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/2ctx-ZaNxq8.json",

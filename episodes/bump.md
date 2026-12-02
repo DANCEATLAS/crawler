@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The 1970s Hip-Bumping Phenomenon
 NARRATION: This is Bump. 1970s.
-ON SCREEN: Hero video, first 10 seconds (m_fkux6Ha9g)
+ON SCREEN: Hero video, first 10 seconds (GdCGJ3_Lso8)
 ON SCREEN: Title card: Bump · United States · 1970s
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 NARRATION: Two partners, generally one male and one female, bump their hips or rear ends against each other to the beat of the song, but otherwise do not touch.
 NARRATION: Sometimes the dance can be more suggestive, with the female dancer bumping her hip against the male dancer's crotch.
 NARRATION: Watch for Hip Bump.
-ON SCREEN: Hero video full screen, 30–45 s (m_fkux6Ha9g)
+ON SCREEN: Hero video full screen, 30–45 s (GdCGJ3_Lso8)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Two partners, generally one male and one female
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -283,7 +283,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'm_fkux6Ha9g', 'checked_by_vision_model': False, 'title': 'Kenny   The Bump HQ  1975'}
+Hero video: {'youtube_id': 'GdCGJ3_Lso8', 'checked_by_vision_model': False, 'title': 'B2K - Bump Bump Bump - 2002 AMAs'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: 1970s disco setting, Two partners bumping hips
@@ -293,9 +293,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 102 tutorial(s) of the street-urban family studied · videos studied: 102
+Source: 108 tutorial(s) of the street-urban family studied · videos studied: 108
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; step touch; one two three four; side to side; cross; one and two; let's go; lock your arms; heel toe; side step; slide to close; collect your legs
+Cues: 5-6-7-8; step touch; one two three four; bend your knees; side to side; cross; one and two; let's go; lock your arms; heel toe; side step; slide to close
 
 Sources (4): https://en.wikipedia.org/wiki/Bump_(dance); https://www.wikidata.org/wiki/Q1004850; https://pt.wikipedia.org/wiki/Bump; https://de.wikipedia.org/wiki/Bump

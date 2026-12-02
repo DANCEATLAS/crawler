@@ -1,6 +1,6 @@
 {
  "slug": "garadi",
- "qc_at": "2026-11-20T19:48:56Z",
+ "qc_at": "2026-12-02T08:14:58Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'ceremon', 'temple', 'deity', 'worship', 'religious', 'offering', 'monk']"
+   "detail": "sacred=False cues=['ritual', 'ceremon', 'temple', 'deity', 'worship', 'religious', 'offering', 'monk'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,13 @@
   "verdict": "publish",
   "notes": "Profile is accurate, specific, and well-supported by the evidence. Minor mismatch in one table of contents categorization quote, but overall statements are fully backed by the source texts."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "banned_phrasing",
-  "judge_score=9.1",
-  "sacred"
+  "judge_score=9.1"
  ],
  "citation": {
   "claims": 7,

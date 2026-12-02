@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Quattrocento Code: How 15th-Century Italians Danced to Changing Meters
 NARRATION: This is Ballo. 15th-18th century.
-ON SCREEN: Hero video, first 10 seconds (65jM7k4VEBk)
+ON SCREEN: Hero video, first 10 seconds (0DO63oS7GGY)
 ON SCREEN: Title card: Ballo · Italy · 15th-18th century
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Dancers move with a debita misura, maintaining a gentle, moderate, an
 NARRATION: The body is held with a noble and lordly carriage, remaining light on the feet with well-formed gestures.
 NARRATION: Dancers keep their gaze cast modestly toward the ground with the head held straight.
 NARRATION: Watch for Onesta e piatosa riverenza.
-ON SCREEN: Hero video full screen, 30–45 s (65jM7k4VEBk)
+ON SCREEN: Hero video full screen, 30–45 s (0DO63oS7GGY)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Walking in columns or lines (in schiera) within noble chambers or performance spaces.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -321,7 +321,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance was performed in Renaissance noble courts, chambers, and civic festival spaces. Participants wore formal court attire appropriate to the Quattrocento and subsequent Baroque periods, reflecting their high social standing and the elite nature of the gatherings.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '65jM7k4VEBk', 'checked_by_vision_model': False, 'title': 'PASE BALLO 2022 OCTOBER SPECIAL VIDEO (AVP) | BLUE JEANS AND ISKUL BUKOL 👩\u200d🏫🏫'}
+Hero video: {'youtube_id': '0DO63oS7GGY', 'checked_by_vision_model': False, 'title': "MAMBO ALL'ITALIANA - Ballo di Gruppo | Ma.Mo. Dance - DJ Berta"}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Quattrocento manuscript pages from Guglielmo Ebreo's treatise, Dancers moving in structured lines inside a noble hall, Lute tablature scores alongside early music ensembles
@@ -331,9 +331,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 28 tutorial(s) of the classical-court family studied · videos studied: 28
+Source: 31 tutorial(s) of the classical-court family studied · videos studied: 31
 Counting: count the variable across four misure (bassadanza structured as slow 64 or 32; quadernaria, saltarello, and piva at faster relative fractions) bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: one two; 1; 2; 3; 4; 5; 6; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked; paso delante
+Cues: one two; shoulders down; 1; 2; 3; 4; 5; 6; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked
 
 Sources (5): https://en.wikipedia.org/wiki/Ballo; https://www.wikidata.org/wiki/Q16837390; https://archive.org/details/trattatodellarte00gugluoft; https://archive.org/details/ilballarinodimf00vatigoog; https://archive.org/details/trattatodelballo00dufo

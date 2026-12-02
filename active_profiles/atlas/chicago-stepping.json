@@ -1,13 +1,80 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Two-handed connection between partners",
+      "difficulty": "not described in sources",
+      "footwork": "not described in sources",
+      "formation_and_space": "Linear, north-south pattern",
+      "hips_and_torso": "Side-to-side body motion",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Partner dance",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "",
+      "mood_keywords": [
+        "smooth",
+        "cool"
+      ],
+      "musical_form": "",
+      "reference_recordings": [
+        {
+          "artist": "The JB's",
+          "title": "Gimmie Some More"
+        },
+        {
+          "artist": "R. Kelly",
+          "title": "Step in The Name of Love"
+        },
+        {
+          "artist": "R. Kelly",
+          "title": "Happy People"
+        }
+      ],
+      "rhythm_pattern": "",
+      "sound_description": "Music is characterized by soul, funk, and R&B rhythms that facilitate a smooth, steady partner dance.",
+      "tempo_bpm": "",
+      "vocal_style": ""
+    },
+    "teaching": {
+      "basic_steps": [
+        "Linear north-south movement",
+        "Two-handed connection",
+        "Side-to-side body motion"
+      ],
+      "formation": "Partner dance",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "48cef7381715c04e8ca71343125a8cda5c1aa187a8f464be75e32bbc5acc9637",
+  "fingerprint": "7ab8751a7d09438be7cd65e0cfd3770fa1bb324a310a87c8fc76fc735b19b0ee",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +82,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific footwork counts (e.g., 6-count vs 8-count) that define the modern 'Stepping' style versus the historical 'Bop'? Evidence needed: https://en.wikipedia.org/wiki/Chicago_stepping"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +112,18 @@
   ],
   "music_options": [],
   "name": "Chicago stepping",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "ec13aae292c67784",
+      "next_evidence": "https://en.wikipedia.org/wiki/Chicago_stepping",
+      "question": "Are there specific footwork counts (e.g., 6-count vs 8-count) that define the modern 'Stepping' style versus the historical 'Bop'?",
+      "source": "https://en.wikipedia.org/wiki/Chicago_stepping",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention both 6-count and 8-count in the context of Steppersflow.com, but do not explicitly define the current standard for teaching."
+    }
+  ],
+  "research_file": "research_results/chicago-stepping.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +135,7 @@
   "slug": "chicago-stepping",
   "sources": [
     "https://en.wikipedia.org/wiki/Chicago_stepping",
-    "Source: Chicago stepping on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Chicago_stepping"
+    "https://www.wikidata.org/wiki/Q16987027"
   ],
   "state": "researching",
   "video_evidence": [

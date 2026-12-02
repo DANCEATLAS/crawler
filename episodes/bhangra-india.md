@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-02 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A grounded Punjabi folk dance practitioner with deep knowledge of traditional dhol rhythms and regional heritage.
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Vigorous leg kicks
 NARRATION: Leaps and explosive jumps
-NARRATION: Count it: .
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Rhythm pattern: Syncopated swinging rhythmic character with accents on weak beats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -119,9 +119,10 @@ NARRATION: Step 1: Vigorous leg kicks
 NARRATION: Step 2: Leaps and explosive jumps
 NARRATION: Footwork from the sources: Vigorous kicks, leaps, and dynamic stepping patterns synchronized to drum beats
 NARRATION: Drill: Soft knee bounce maintaining a steady pulse
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Body bends with torso action
@@ -129,6 +130,7 @@ NARRATION: Step 4: Upraised and thrusting arm movements
 NARRATION: Drill: Single shoulder shrugging on the beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,14 +142,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: slouching while doing bhangra
+NARRATION: Teachers of this dance warn against: not keeping knees bent
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated arm thrusts, shoulder rolls, and torso bends matching the vocal boliyan rhythm · For children: Call-and-response shouting of refrains like Bale-Bale with rhythmic marching
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated arm thrusts, shoulder rolls, and torso bends matching the vocal boliyan rhythm · For children: Call-and-response shouting of refrains like Bale-Bale with rhythmic marching (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -178,7 +181,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Rhythm pattern: Syncopated swinging rhythmic character with accents on weak beats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -189,9 +192,10 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Shoulder shrugging and thrusting
 NARRATION: Drill: Controlled low leg extensions
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Vigorous Kicks and Leaps: Explosive leg extensions and high jumps paired with upward arm thrusts
@@ -200,6 +204,7 @@ NARRATION: Drill: Torso bends paired with arm swings
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -211,14 +216,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: slouching while doing bhangra
+NARRATION: Teachers of this dance warn against: not keeping knees bent
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated arm thrusts, shoulder rolls, and torso bends matching the vocal boliyan rhythm · For children: Call-and-response shouting of refrains like Bale-Bale with rhythmic marching
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated arm thrusts, shoulder rolls, and torso bends matching the vocal boliyan rhythm · For children: Call-and-response shouting of refrains like Bale-Bale with rhythmic marching (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Traditional open circle in village spaces; organized lines or formations on stage
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -249,7 +255,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Rhythm pattern: Syncopated swinging rhythmic character with accents on weak beats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -261,9 +267,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Upraised and thrusting arm movements
 NARRATION: Step 2: Shoulder shrugging and thrusting
 NARRATION: Drill: Small explosive jumps in place
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Vigorous Kicks and Leaps: Explosive leg extensions and high jumps paired with upward arm thrusts
@@ -272,6 +279,7 @@ NARRATION: Drill: Adding shouted refrains of Bale-Bale
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -283,14 +291,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: slouching while doing bhangra
+NARRATION: Teachers of this dance warn against: not keeping knees bent
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated arm thrusts, shoulder rolls, and torso bends matching the vocal boliyan rhythm · For children: Call-and-response shouting of refrains like Bale-Bale with rhythmic marching
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated arm thrusts, shoulder rolls, and torso bends matching the vocal boliyan rhythm · For children: Call-and-response shouting of refrains like Bale-Bale with rhythmic marching (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Traditional open circle in village spaces; organized lines or formations on stage
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -327,9 +336,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 161 tutorial(s) of the folk-circle family studied · videos studied: 161
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; putar; atrs
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full
+Cues: keep your feet shoulder-width apart; keep your knees bent; don't lock your knees; keep your spine relatively straight
+Common mistakes the studied teachers name: slouching while doing bhangra; not keeping knees bent
 
 Sources (3): https://en.wikipedia.org/wiki/Bhangra_(dance); https://www.wikidata.org/wiki/Q13479601; https://archive.org/details/celebrationoflif0000pani

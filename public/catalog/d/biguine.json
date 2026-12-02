@@ -42,27 +42,20 @@
   "_is_sacred": false,
   "lat": 16.25,
   "lng": -61.58,
-  "hero_video_youtube_id": "XlK0zIITJlo",
+  "hero_video_youtube_id": "s0V8j3i3AYM",
   "video_stack": [
    {
-    "youtube_id": "XlK0zIITJlo",
+    "youtube_id": "s0V8j3i3AYM",
     "role": "hero",
-    "title": "La Biguine- Martinique",
-    "channel": "Sachelle Thomas",
+    "title": "Biguine Tambou K'raïb #martinique #lyon",
+    "channel": "Fred Thd",
     "hd": true
-   },
-   {
-    "youtube_id": "wtGUvK5gFZs",
-    "role": "rendition",
-    "title": "Rueda di beguine",
-    "channel": "Giovanni Altomare",
-    "hd": false
    }
   ],
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-02T04:29:14Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-02T08:22:29Z",
    "soft_fail": []
   },
   "tutorials": [
@@ -168,6 +161,69 @@
    }
   }
  ],
- "fingerprint": "0dfc37f69557e8a3",
+ "performances": [
+  {
+   "youtube_id": "s0V8j3i3AYM",
+   "url": "https://www.youtube.com/watch?v=s0V8j3i3AYM",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "A public park and a grassy field, likely for a cultural demonstration or performance.",
+    "dancers": "A group of about 6-8 dancers; men and women; dancing in couples and as a group.",
+    "formation_and_space": "Couples in a loose circle or line; group travels in a circular path or stays in place.",
+    "posture": "Upright torso with a slight forward lean; knees are often bent, and weight is shifted from side to side.",
+    "footwork": "A rhythmic stepping pattern with weight transfers on each beat; steps are often small and grounded.",
+    "arms_and_hands": "Arms are held out to the sides or in a closed dance position; hands may hold the partner's hands or be placed on the partner's waist or shoulders.",
+    "hips_and_torso": "Pronounced hip sways and rolls, coordinated with the footwork; torso remains relatively still but follows the hip movement.",
+    "partnering": "Close contact in a closed dance position; lead and follow are evident through hand and body cues.",
+    "levels_jumps_turns": "Mostly at a standing level; occasional small jumps or hops; frequent turns, both solo and with a partner.",
+    "costume_and_props": "Women wear colorful, patterned dresses with full skirts and headwraps; men wear white pants, colorful shirts, vests, and straw hats.",
+    "cannot_infer": "The exact weight transfer and fast footwork are difficult to see due to the camera distance and resolution.",
+    "music_heard": {
+     "instruments": [
+      "clarinet",
+      "trombone",
+      "drums",
+      "tibwa sticks"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 13,
+      "end_s": 23,
+      "what": "A couple dancing in a closed position with rhythmic hip sways and small steps."
+     },
+     {
+      "start_s": 28,
+      "end_s": 43,
+      "what": "Men performing solo steps with exaggerated hip movements and arm gestures."
+     },
+     {
+      "start_s": 113,
+      "end_s": 128,
+      "what": "Women dancing in a line, holding their skirts and performing rhythmic footwork."
+     },
+     {
+      "start_s": 151,
+      "end_s": 166,
+      "what": "Couples performing a series of turns while maintaining a closed dance position."
+     },
+     {
+      "start_s": 191,
+      "end_s": 206,
+      "what": "A couple performing a more intricate sequence of steps and turns, showcasing the interplay between partners."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "a100b8cf936bec03",
  "updated": "2026-12-02"
 }

@@ -341,9 +341,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 102 tutorial(s) of the street-urban family studied · videos studied: 102
+Source: 108 tutorial(s) of the street-urban family studied · videos studied: 108
 Counting: count the Polyrhythmic acapella meter bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; step touch; one two three four; side to side; cross; one and two; let's go; lock your arms; heel toe; side step; slide to close; collect your legs
+Cues: 5-6-7-8; step touch; one two three four; bend your knees; side to side; cross; one and two; let's go; lock your arms; heel toe; side step; slide to close
 
 Sources (4): https://en.wikipedia.org/wiki/Stepping_(African-American); https://www.wikidata.org/wiki/Q7611114; https://fr.wikipedia.org/wiki/Stepping_(danse); https://archive.org/details/smash-hits-1980-06-12

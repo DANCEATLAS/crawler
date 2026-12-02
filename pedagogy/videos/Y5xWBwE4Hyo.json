@@ -128,5 +128,81 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-02T09:01:43Z",
+  "window": {
+   "start_s": 152,
+   "end_s": 632,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "03:17",
+      "name": "Neck O Flex",
+      "counts": "",
+      "feet": "feet together in place",
+      "body": "head moves to shoulder, spins, body around, head stays facing that way"
+     },
+     {
+      "t": "05:22",
+      "name": "Dimestop",
+      "counts": "",
+      "feet": "feet step and stop",
+      "body": "arms make stop movements, isolation of body parts"
+     },
+     {
+      "t": "08:48",
+      "name": "Air Pose",
+      "counts": "",
+      "feet": "knees lock and unlock, floating feeling",
+      "body": "upper body does turns, loose and floating"
+     }
+    ],
+    "pattern": "The teacher introduces three foundational Electric Boogaloo moves (Neck O Flex, Dimestop, Air Pose), breaking down each move with upper and lower body coordination.",
+    "cannot_tell": "precise counts used by the teacher",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "3:16",
+      "name": "neck-o-flex",
+      "counts": "",
+      "feet": "feet planted, knees slightly bent",
+      "body": "chin moves to one shoulder, then the other, while the torso rotates in the opposite direction"
+     },
+     {
+      "t": "5:17",
+      "name": "dime stop",
+      "counts": "",
+      "feet": "feet planted, knees slightly bent",
+      "body": "arms and torso make sharp, sudden stops in various positions"
+     },
+     {
+      "t": "8:15",
+      "name": "air pose",
+      "counts": "",
+      "feet": "weight shifts from one leg to the other, knees bent and relaxed",
+      "body": "arms and torso move in a loose, floating manner"
+     }
+    ],
+    "pattern": "The teacher demonstrates each step, explains the technique, and then shows the step in motion.",
+    "cannot_tell": "The video has significant visual distortion throughout, making it difficult to see the exact footwork and body movements clearly.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
  }
 }

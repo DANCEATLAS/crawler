@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-02 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a hero video; licensed reference footage
+**Gaps** (handed to the research queue): licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic, grounded folklore dancer from Belgrade who emphasizes community connection and crisp foot precision.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Circle of Iron Feet
 NARRATION: This is Kolo (dance). 19th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (HdcACqkWwg4)
 ON SCREEN: Title card: Kolo (dance) · Serbia · 19th century to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Dancers form closed circles, single chains, spirals, or parallel line
 NARRATION: The upper body above the waist remains stable while the feet perform basic or syncopated steps.
 NARRATION: Beginners learn fundamental steps quickly, but mastering regional variations requires deep precision.
 NARRATION: Watch for Drmeš shake, Glamoč stamp.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (HdcACqkWwg4)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Closed circle, open chain moving laterally, spiral, or parallel lines.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -328,7 +328,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'HdcACqkWwg4', 'checked_by_vision_model': True, 'title': 'Kolo Dance Lesson'}
 Images: 4 licensed — Sasa.mazinjanin / Wikimedia Commons / Public domain (Public domain); Sasa.mazinjanin / Wikimedia Commons / Public domain (Public domain); Dmitry Boyarin from Russia / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Danko Durbić / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: MISSING
 Motifs: Close-up of leather opanci shoes stamping on wood, Wide overhead shot of spiraling human circles, Detail of vibrant floral embroidery on velvet aprons
@@ -338,9 +338,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 161 tutorial(s) of the folk-circle family studied · videos studied: 161
+Source: 178 tutorial(s) of the folk-circle family studied · videos studied: 178
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; putar; atrs
+Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; 1-2-3-4-5-6-7-8; putar
 
 Sources (5): https://en.wikipedia.org/wiki/Kolo_(dance); https://www.wikidata.org/wiki/Q1076115; https://fr.wikipedia.org/wiki/Kolo_(danse); https://de.wikipedia.org/wiki/Kolo_(Tanz); https://it.wikipedia.org/wiki/Kolo_(danza)

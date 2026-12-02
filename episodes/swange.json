@@ -2,7 +2,7 @@
  "slug": "swange",
  "name": "Swange",
  "pack_version": "e2",
- "built_at": "2026-12-02T05:13:41Z",
+ "built_at": "2026-12-02T09:33:43Z",
  "researched_at": "2026-12-02T03:45:31Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Swange. Mid-20th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (4NbDQsr8QEE)",
      "Title card: Swange · Nigeria · Mid-20th century to present"
     ],
     "music": "theme (30 s)"
@@ -82,7 +82,7 @@
     ],
     "on_screen": [
      "Map: Nigeria · Africa",
-     "Image — MISSING"
+     "Image 1 with attribution"
     ],
     "music": "underscore"
    },
@@ -111,7 +111,7 @@
      "Watch for Rhythmic Dialogue."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (4NbDQsr8QEE)",
      "Captions name each signature move as it appears",
      "Formation: Mixed-gender circle formation"
     ],
@@ -144,7 +144,7 @@
     "duration_s": 60,
     "narration": [],
     "on_screen": [
-     "Images — MISSING",
+     "Image gallery: 1 licensed images with attribution",
      "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
     ],
     "music": "underscore",
@@ -718,13 +718,19 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "4NbDQsr8QEE",
+   "checked_by_vision_model": true,
+   "title": "Tiv (Swange) Dancers from Benue State Nigeria - Doing the Fire Dance | African Culture TV"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
    "restricted_attire": true,
    "from_sources": null,
-   "reference_images": [],
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AIMG-20200915-WA0009.jpg"
+   ],
    "care": [
     "every element traceable to the costume notes or a licensed image; nothing added for effect",
     "no caricature, no exaggeration, no mixing of regions or eras",
@@ -732,7 +738,16 @@
     "credits name the tradition and the sources of the reconstruction"
    ]
   },
-  "images": [],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/IMG-20200915-WA0009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/10/IMG-20200915-WA0009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Annette Nabirye A. / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIMG-20200915-WA0009.jpg",
+    "description": "From my friend David in Nigeria  to me,\nOur tribe has the best dance in Nigeria. The dance is called Swange.\nOur tribe has the best dance in Nigeria. The dance is called Swange.\nIt involves twisting of the body and some vibrant gyration.\n\nOur traditional regalia is black and white cloth called Angerr"
+   }
+  ],
   "footage": [],
   "motifs": [
    "The circular formation",
@@ -754,8 +769,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "161 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 161,
+  "source": "178 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 178,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -774,8 +789,8 @@
    "1 2 3 4 5 6",
    "shoulders back",
    "opa",
-   "putar",
-   "atrs"
+   "1-2-3-4-5-6-7-8",
+   "putar"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -793,7 +808,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "the costume & setting section"
@@ -805,6 +819,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "a4f829e23797bc8ef5f47f978a2ebc656b6704253795d1331a4ff4397c8e44db",
- "hero_checked": null
+ "input_fingerprint": "255bae7292661fafcb4456572b1ea89407b1d4d355a16c0c0b151b69c9a588ab",
+ "hero_checked": "pass"
 }

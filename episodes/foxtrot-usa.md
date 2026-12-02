@@ -339,10 +339,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: slow-slow-quick-quick
-Demonstration: views used by most teachers: front, side; tempo progression: slow → full
-Cues: slow slow quick quick; heel heel ball ball flat; side together
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
+Cues: slow slow quick quick; heel heel ball ball flat; side together; forward forward side close; back back side close
 Common mistakes the studied teachers name: followers leaning on the leader; turning our shoulders instead of using hand pressure
 
 Sources (7): https://en.wikipedia.org/wiki/Foxtrot; https://www.wikidata.org/wiki/Q245418; https://es.wikipedia.org/wiki/Foxtrot_(baile); https://fr.wikipedia.org/wiki/Slow_fox; https://pt.wikipedia.org/wiki/Foxtrote; https://de.wikipedia.org/wiki/Foxtrott; https://archive.org/details/ERIC_ED146720

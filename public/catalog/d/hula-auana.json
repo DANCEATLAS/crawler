@@ -167,9 +167,6 @@
    }
   ],
   "publish_gate": "publish",
-  "is_sacred": true,
-  "needs_eyes_on": true,
-  "sacred_note": "While ʻauana is generally less ritually restricted than kahiko, it is still deeply rooted in Hawaiian spirituality and the concept of mana in language. Dancers should respect the mele (poetry) and the cultural protocols of the hālau.",
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -348,7 +345,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -356,36 +353,71 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "sw51ThkIvRM",
+   "url": "https://www.youtube.com/watch?v=sw51ThkIvRM",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "indoor stage with arched roof, decorated with plants, flower arrangements, and framed portraits at the back",
+    "dancers": "one female solo dancer",
+    "formation_and_space": "solo dancer moving across the center stage",
+    "posture": "upright torso, soft knees, gentle weight shifts",
+    "footwork": "fluid stepping and side-to-side weight changes with bare feet on the floor",
+    "arms_and_hands": "expressive hand gestures and arm movements accompanying the song lyrics",
+    "hips_and_torso": "gentle hip sways and rotations matching the footwork",
+    "partnering": "none",
+    "levels_jumps_turns": "standing throughout with low knee bends",
+    "costume_and_props": "strapless dark green gown, floral lei around neck, and flowers pinned in hair",
+    "cannot_infer": "exact foot placement details are obscured by the long dress skirt",
+    "music_heard": {
+     "instruments": [
+      "guitar",
+      "ukulele"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "triple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 6,
+      "end_s": 15,
+      "what": "dancer steps side-to-side with flowing hand gestures reaching up and outward"
+     },
+     {
+      "start_s": 16,
+      "end_s": 22,
+      "what": "dancer performs hip sways with arms crossed over chest"
+     },
+     {
+      "start_s": 29,
+      "end_s": 34,
+      "what": "dancer extends arms gracefully while shifting weight between feet"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -395,6 +427,6 @@
   "polished": false,
   "file": "episodes/hula-auana.json"
  },
- "fingerprint": "9e7a840356dd935c",
- "updated": "2026-12-01"
+ "fingerprint": "f94ab3402088e82a",
+ "updated": "2026-12-02"
 }

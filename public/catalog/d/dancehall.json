@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "dancehall",
  "name": "Dancehall",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "JM"
@@ -11,7 +11,10 @@
   "slug": "dancehall",
   "name": "Dancehall",
   "country": "Jamaica",
+  "country_code": "JM",
+  "flag_emoji": "🇯🇲",
   "region": "Caribbean",
+  "family": "street-urban",
   "era": "Mid-20th century",
   "tagline": "Kingston, Jamaica, 1980s — reggae sped up and toasted over. Street poetry danced at sound-system parties from Spanish Town to Tokyo.",
   "profile": "Dancehall is a genre of Jamaican popular music that originated in the late 1970s. Initially, dancehall was a more sparse version of reggae than the roots style, which had dominated much of the 1970s. This music genre was not officially named until the 1980s, when the two words Dance and Hall (referring to the common venue) were joined to form Dancehall, which was then promoted internationally for the first time. At that time digital instrumentation became more prevalent, changing the sound considerably, with digital dancehall (or \"ragga\") becoming increasingly characterized by faster rhythms.",
@@ -24,7 +27,11 @@
    "댄스홀",
    "Дэнсхолл",
    "แดนซ์ฮอลล์",
-   "舞厅音乐"
+   "舞厅音乐",
+   "reggae dancehall",
+   "bashment",
+   "dancehall reggae",
+   "ragga"
   ],
   "related": [
    "reggaeton",
@@ -35,7 +42,12 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Dancehall",
-   "Source: Dancehall on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Dancehall"
+   "Source: Dancehall on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Dancehall",
+   "https://www.wikidata.org/wiki/Q474027",
+   "https://es.wikipedia.org/wiki/Dancehall",
+   "https://fr.wikipedia.org/wiki/Dancehall",
+   "https://pt.wikipedia.org/wiki/Dancehall",
+   "https://de.wikipedia.org/wiki/Dancehall"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Dancehall",
   "wikidata_qid": "Q474027",
@@ -96,6 +108,67 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-02T07:32:41Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Dancehall music and dance originated in the late 1970s amid political turbulence and social change in the inner-city neighborhoods of Kingston, such as Trench Town, Rose Town, and Denham Town. Lower and working-class residents, unable to access uptown venues, created open-air social gatherings powered by mobile sound systems. These gatherings served as the physical and cultural foundation where music, fashion, art, and dance intertwined to form a complete way of life. Unlike roots reggae, which aimed for global respectability and international recognition, early dancehall directly engaged with the day-to-day realities, hardships, and basal interests of ordinary Jamaicans in a provocative and gritty manner.\n\nThe music underwent a profound technical transformation in the mid-1980s with the introduction of digital instrumentation. King Jammy's 1985 production of Wayne Smith's '(Under Me) Sleng Teng,' built on a Casio MT-40 digital rhythm hook, revolutionized the genre. This digital dancehall style, often termed ragga, featured significantly faster tempos and synthesized beats that departed from traditional acoustic arrangements. Selectors and deejays became dominant cultural figures, using sound systems to broadcast poetic chanting, or 'toasting,' over specialized instrumental tracks known as 'riddims.' Early stars like Yellowman achieved massive popularity, while sound clash competitions—where rival sound systems and deejays competed head-to-head—became central to the underground dissemination of the culture.\n\nAlongside the musical evolution, a distinct physical dance tradition emerged directly from the downtown ghettos of Jamaica. Dancehall dance is fundamentally social, political, and economic, with individual steps—called 'steps'—serving as narrative movements that chronicle everyday life, struggles, and celebrations. Dance historians and practitioners divide the physical evolution of dancehall into three distinct eras: Old School, which spanned the 1990s through 2002 and was anchored by the foundational bounce and feel popularized by icons like Gerald Levy, known as Mr Bogle; Middle School, representing a transitional period of increased technical complexity during the early 2000s; and New School, encompassing the continuous, intricate innovations developed by contemporary dance crews.\n\nWithin this physical vocabulary, specific stylistic currents emerged to express community realities. The Badman style functions as an expressive outlet for urban tension and street hostility, utilizing controlled gestures, intense attitudes, and stylized imitations of weapons. Conversely, the Dancehall Queen style provides a platform for women to assert autonomy, physical confidence, and power, utilizing acrobatic figures and provocative movement to claim public space in street sessions. Women like Lady Saw, Spice, and Sister Nancy shaped both lyrical and physical spaces within the culture, challenging traditional gender ideologies through visibility and performance.\n\nAs the genre entered the 2000s and 2010s, dancehall achieved massive international integration. Producers and artists collaborated across genres, bringing dancehall rhythms and vocal cadences into mainstream Western pop music, hip-hop, and European electronic scenes. From the local lawns of Kingston to digital platforms worldwide, dancehall maintains its status as a dynamic, evolving archive of Jamaican street life, bodily expression, and sonic innovation.",
+  "albums": [
+   {
+    "title": "As Raw as Ever",
+    "artist": "Shabba Ranks",
+    "year": "1991",
+    "mbid": "d321664c-7d4b-3014-b6d1-235e74d27874",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/d321664c-7d4b-3014-b6d1-235e74d27874",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Dancehall",
+    "verified": true
+   },
+   {
+    "title": "New Level Unlocked",
+    "artist": "Alkaline",
+    "year": "2016",
+    "mbid": "ad5ff315-4375-4b1a-91c0-9ce71fc25ca9",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/ad5ff315-4375-4b1a-91c0-9ce71fc25ca9",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Dancehall",
+    "verified": true
+   }
+  ],
+  "album_candidates": [
+   {
+    "title": "A Whole New Generation of DJs",
+    "artist": "Junjo Lawes",
+    "source": "https://en.wikipedia.org/wiki/Dancehall",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Girl_dancing_Holi_feest_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Girl_dancing_Holi_feest_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 658,
+    "height": 942,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Peter Dewit / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGirl_dancing_Holi_feest_2008.jpg",
+    "description": "En kvinne som rister på rumpen under feiring av Holi."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Dizzy_Dee_%26_Dancehall_artist_Slicker_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Dizzy_Dee_%26_Dancehall_artist_Slicker_1.jpg/1280px-Dizzy_Dee_%26_Dancehall_artist_Slicker_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1500,
+    "height": 1000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Desiresibbs / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADizzy_Dee_%26_Dancehall_artist_Slicker_1.jpg",
+    "description": "Dizzy Dee &amp; Slicker 1 in 2016"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "tutorials": [
    {
     "youtube_id": "1ZtDigKvT9U",
@@ -135,6 +208,273 @@
    "son-cubano",
    "cuban-rumba"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Dancehall originated in the late 1970s in the inner-city communities of Kingston, Jamaica, arising as working-class populations gathered around open-air sound systems. Shifting away from the internationally oriented roots reggae of the 1970s, the style focused on local consumption, reflecting social upheaval and everyday realities. In the mid-1980s, digital production revolutionized the sound, led by tracks like 'Sleng Teng.' The term 'Dancehall' was formally solidified as a genre name through concert series organized by Michael Tomlinson and Lois Grant's InnerCity Promotions in the early 1980s.",
+   "how_it_is_danced": "Dancehall dance is a social street tradition born in the downtown ghettos of Jamaica, where individual steps tell stories drawn from daily life. The tradition is categorized into Old School (1990s-2002, centered on body bounce and feeling, pioneered by Mr Bogle), Middle School (early 2000s, more technical steps), and New School (post-2010, complex and varied movements). It features two primary sub-styles: the Badman style, which expresses urban tension and street attitude through stylized weapon gestures and aggressive postures, and the Dancehall Queen style, where women command space using high-energy acrobatics, pelvic articulation, and expressions of bodily confidence.",
+   "music_and_instruments": "Dancehall music relies on bass-heavy, danceable instrumental tracks called 'riddims,' mixed by selectors using sound systems. The mid-1980s introduced digital instrumentation, replacing acoustic bass and drums with synthesizers and drum machines such as the Casio MT-40. Vocal delivery centers on the deejay or MC who 'toasts' or chants in Jamaican Patois, alongside 'sweet sing' falsetto vocalists and singjays who blend singing and rhythmic speech.",
+   "costume_and_setting": "Dancehall events, historically known as dances, bashments, or sound system sessions, take place in open-air venues, street lawns, and specialized spaces. Visual culture is heavily shaped by vibrant, handmade promotional posters pasted across Kingston. Participants use bold fashion, hair styling, and accessories, while women in contemporary street sessions utilize video lights to capture and project their performances into the social sphere.",
+   "occasions_and_meaning": "Dancehall functions as a complete way of life, serving as a social, political, and economic medium for lower-class Jamaicans. Events operate as community gatherings where dancers, crews, and selectors contest for prestige. While early lyrics focused on dancing, sexuality, and daily survival—alongside controversial themes of violence and homophobia—later waves incorporated conscious Rastafari themes and social commentary.",
+   "notable_figures": "Key figures in the development of dancehall include deejays and artists such as Yellowman, Shabba Ranks, Beenie Man, Bounty Killer, Sean Paul, Vybz Kartel, Sizzla, and Capleton. Female pioneers and stars include Sister Nancy, Lady G, Lady Saw, and Spice. In dance, Gerald Levy (Mr Bogle) established foundational steps like the Willie Bounce and Wacky Dip. Producers such as King Jammy, Henry 'Junjo' Lawes, and Steely & Clevie shaped the genre's sonic architecture.",
+   "regional_variants": "Regional adaptations include ragga dancehall in Jamaica, European adaptations in countries like Germany and the United Kingdom where local artists blend dancehall with Grime and UK rap, and French Caribbean styles in Martinique and Guadeloupe featuring artists like Admiral T and Kalash. Reggaeton emerged in Latin America, notably Puerto Rico and Panama, as a Spanish-language adaptation built on dancehall riddims such as the Dem Bow riddim.",
+   "lineage": "Dancehall descends directly from Jamaican popular music, evolving out of 1970s roots reggae, sound system culture, and early toasting traditions established by pioneers like U-Roy. It shares structural and technical parallels with American hip-hop through the use of digital sampling, MCing, and remix culture."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Core body bounce aligned with the bass rhythm",
+    "Skank-inspired footwork stepping to the beat",
+    "Named signature steps (e.g., Willie Bounce, Wacky Dip)"
+   ],
+   "rhythm": "Fast electronic or recycled reggae riddim with strong low-frequency bass and emphasis on the beat",
+   "formation": "Open-air street circles, sound system sessions, or group formations with individual dancers taking center stage",
+   "level_notes": "Categorized internationally into Old School (foundation and bounce), Middle School (technical steps), and New School (complex modern variations)"
+  },
+  "claims": [
+   {
+    "text": "Dancehall is a genre of Jamaican popular music that originated in the late 1970s.",
+    "source": "https://en.wikipedia.org/wiki/Dancehall"
+   },
+   {
+    "text": "King Jammy's 1985 hit '(Under Me) Sleng Teng' by Wayne Smith, with an entirely-digital rhythm hook took the dancehall reggae world by storm.",
+    "source": "https://en.wikipedia.org/wiki/Dancehall"
+   },
+   {
+    "text": "Née et développée dans les « Downtowns » (ghettos pauvres) du pays, la Dancehall est une danse sociale, politique et économique.",
+    "source": "https://fr.wikipedia.org/wiki/Dancehall"
+   },
+   {
+    "text": "Le premier danseur qui a fait connaître la Dancehall de manière populaire est Gerald Levy, plus connu sous le nom de Mr Bogle.",
+    "source": "https://fr.wikipedia.org/wiki/Dancehall"
+   },
+   {
+    "text": "Ursprünglich bezeichnete der Begriff Dancehall Reggae keine eigenständige Stilrichtung, sondern einfach die Musik, die in den jamaikanischen Dancehalls gespielt wird.",
+    "source": "https://de.wikipedia.org/wiki/Dancehall"
+   },
+   {
+    "text": "El dancehall es un género tradicional de música popular jamaicana que se originó a mediados de la década de los años setenta.",
+    "source": "https://es.wikipedia.org/wiki/Dancehall"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "As Raw as Ever",
+    "artist": "Shabba Ranks",
+    "year": "1991",
+    "mbid": "d321664c-7d4b-3014-b6d1-235e74d27874",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/d321664c-7d4b-3014-b6d1-235e74d27874",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Dancehall",
+    "verified": true
+   },
+   {
+    "title": "New Level Unlocked",
+    "artist": "Alkaline",
+    "year": "2016",
+    "mbid": "ad5ff315-4375-4b1a-91c0-9ce71fc25ca9",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/ad5ff315-4375-4b1a-91c0-9ce71fc25ca9",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Dancehall",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "title": "File:Girl dancing Holi feest 2008.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Girl_dancing_Holi_feest_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Girl_dancing_Holi_feest_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 658,
+    "height": 942,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Peter Dewit",
+    "description": "En kvinne som rister på rumpen under feiring av Holi.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGirl_dancing_Holi_feest_2008.jpg",
+    "attribution": "Peter Dewit / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Dizzy Dee & Dancehall artist Slicker 1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Dizzy_Dee_%26_Dancehall_artist_Slicker_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Dizzy_Dee_%26_Dancehall_artist_Slicker_1.jpg/1280px-Dizzy_Dee_%26_Dancehall_artist_Slicker_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1500,
+    "height": 1000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Desiresibbs",
+    "description": "Dizzy Dee &amp; Slicker 1 in 2016",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADizzy_Dee_%26_Dancehall_artist_Slicker_1.jpg",
+    "attribution": "Desiresibbs / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Exact musical tempo in BPM is not specified in the sources.",
+   "Detailed technical footwork counts are not described in the sources."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "4/4",
+   "rhythm_pattern": "Digital or recycled reggae riddim with heavy bass and electronic drum machine accents",
+   "instruments": [
+    "Synthesizers",
+    "Drum machines",
+    "Bass guitar",
+    "Digital keyboards"
+   ],
+   "vocal_style": "Toasting, chanting, deejaying in Jamaican Patois, alongside sweet-sing falsetto and singjay delivery",
+   "musical_form": "Verse-chorus structure over repeating instrumental riddim tracks",
+   "mood_keywords": [
+    "energetic",
+    "gritty",
+    "danceable",
+    "aggressive",
+    "provocative"
+   ],
+   "reference_recordings": [
+    {
+     "title": "(Under Me) Sleng Teng",
+     "artist": "Wayne Smith"
+    },
+    {
+     "title": "As Raw as Ever",
+     "artist": "Shabba Ranks"
+    }
+   ],
+   "sound_description": "Dancehall music is driven by heavy, low-frequency bass vibrations and fast digital or electronic rhythm tracks. Over these synchronized riddims, deejays deliver rhythmic toasting and chanting in Jamaican Patois, creating an intense, bass-heavy atmosphere designed for sound systems."
+  },
+  "movement_profile": {
+   "posture": "Grounded and fluid, centered around a continuous vertical body bounce",
+   "footwork": "Rhythmic stepping inspired by skank and specific named steps that carry narrative meanings",
+   "arms_and_hands": "Active gesturing; in Badman style includes stylized gun imitations, while Dancehall Queen style incorporates acrobatic and expressive framing",
+   "hips_and_torso": "High articulation of hips and pelvis, particularly in female-led styles, combined with torso isolation and bounce",
+   "formation_and_space": "Street circles around dancers, open-air sound system crowds, and spatial takeover during queen segments",
+   "partnering": "Solo dancing within a group circle, competitive crew battles, or dynamic solo showcases",
+   "tempo_feel": "Fast, high-energy, synchronized with accelerated digital riddims",
+   "signature_moves": [
+    {
+     "name": "Willie Bounce",
+     "description": "Foundational Old School bounce step created by Mr Bogle"
+    },
+    {
+     "name": "Wacky Dip",
+     "description": "Technical Old School step involving rhythmic body control and extension"
+    }
+   ],
+   "levels_and_jumps": "Utilizes floor levels, standing bounce, and high-energy acrobatic figures in female styles",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "Kingston Sound Systems and the Digital Bass Revolution",
+   "logline": "Explore how Kingston street dances and digital riddims birthed dancehall, a global movement of storytelling steps and sound system culture.",
+   "beats": [
+    "Introduction to the inner-city sound system culture of late-1970s Kingston.",
+    "The shift from roots reggae to gritty, local dancehall realities.",
+    "The 1985 digital revolution sparked by Wayne Smith's '(Under Me) Sleng Teng.'",
+    "The emergence of dance as a social archive through pioneer Mr Bogle.",
+    "Global expansion and modern street styles from Kingston to Tokyo."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Old School Foundation",
+     "goal": "Master the core body bounce and basic skank rhythm.",
+     "drills": [
+      "Continuous vertical bounce on the beat",
+      "Basic foot-stepping to reggae riddims",
+      "Introduction to Mr Bogle's Willie Bounce"
+     ]
+    },
+    {
+     "level": "Middle School Technique",
+     "goal": "Execute intermediate footwork steps with precision.",
+     "drills": [
+      "Isolating torso and hip movements",
+      "Transitioning between foot patterns",
+      "Maintaining rhythm at increased tempos"
+     ]
+    },
+    {
+     "level": "New School Expression",
+     "goal": "Combine attitude, spatial awareness, and complex step sequences.",
+     "drills": [
+      "Executing dynamic arm gestures",
+      "Improvising within a street circle format",
+      "Combining style-specific attitude with footwork"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Vibrant handmade Jamaican dancehall posters",
+    "Open-air sound system speaker stacks",
+    "Dancers illuminated by video lights in street sessions"
+   ],
+   "instructor_persona": "A knowledgeable Kingston dance practitioner rooted in sound system culture and street dance history.",
+   "music_cue": "Heavy bass riddim with digital synthesizer hooks and patois deejay chanting."
+  },
+  "connections": [
+   {
+    "name": "reggae",
+    "relation": "parent",
+    "note": "Dancehall evolved directly out of Jamaican reggae as a sparse, faster, and digitally influenced variant."
+   },
+   {
+    "name": "reggaeton",
+    "relation": "child",
+    "note": "Reggaeton developed in Latin America using dancehall riddims such as the Dem Bow riddim."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Performed in a chair focusing on upper body bounce, arm gestures, and rhythm tracking.",
+    "standing_version": "Supported standing balance practice with reduced range of motion in hips and knees.",
+    "tempo_and_range": "Reduced tempo with minimized jumping and controlled joint articulation.",
+    "counts": "Counted to steady 4/4 meter matching the riddim bassline.",
+    "avoid": [
+     "Rapid knee impact",
+     "Acrobatic floor drops",
+     "High-velocity turns"
+    ]
+   },
+   "children": {
+    "game_version": "A rhythmic movement game where children mirror named steps called out by the instructor in a circle.",
+    "duration_minutes": "15",
+    "counts": "Simplified 4/4 counts matching basic bounce rhythms.",
+    "avoid": [
+     "Aggressive badman gesture styling",
+     "Complex floor acrobatics"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-02T07:32:41Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   }
+  ],
+  "via": {
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -211,6 +551,15 @@
    }
   }
  ],
- "fingerprint": "18cf483047912d89",
- "updated": "2026-11-26"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/dancehall.json"
+ },
+ "fingerprint": "00bef92aab53890a",
+ "updated": "2026-12-02"
 }

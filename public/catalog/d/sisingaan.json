@@ -49,8 +49,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-10",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -148,8 +148,6 @@
     "description": "Seni Tari Piring"
    }
   ],
-  "needs_eyes_on": true,
-  "sacred_note": "not applicable",
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
@@ -415,7 +413,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -423,32 +421,72 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "66jouszDYNI",
+   "url": "https://www.youtube.com/watch?v=66jouszDYNI",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "outdoor paved courtyard in front of a covered stage with musicians sitting in the background",
+    "dancers": "six young female dancers",
+    "formation_and_space": "group formation moving between rows, circle, and kneeling floor patterns",
+    "posture": "upright torso with bent knees and low stances during crouching movements",
+    "footwork": "stepping, tapping, and lifting knees high to the beat; fast footwork details obscured by video resolution",
+    "arms_and_hands": "arms held out to sides or curved, hands gesturing with fluid wrist movements and holding long red sashes",
+    "hips_and_torso": "slight upper body dips and turns with stable hips",
+    "partnering": "none",
+    "levels_jumps_turns": "levels vary between standing and low kneeling/crouching positions; circular turns",
+    "costume_and_props": "gold patterned tops, patterned skirts, red sashes draped over shoulders, green boots, hair ornaments; holding long red sashes",
+    "cannot_infer": "exact weight transfer and subtle footwork details are obscured by video resolution and sample rate",
+    "music_heard": {
+     "instruments": [
+      "drum",
+      "gong",
+      "xylophone-like percussion",
+      "flute"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 20,
+      "end_s": 30,
+      "what": "dancers enter in line, holding sashes outstretched while stepping in sync"
+     },
+     {
+      "start_s": 35,
+      "end_s": 40,
+      "what": "dancers crouch low in a circle while moving arms and sashes"
+     },
+     {
+      "start_s": 135,
+      "end_s": 145,
+      "what": "dancers kneel in a semicircle and perform graceful hand gestures upward"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -458,6 +496,6 @@
   "polished": false,
   "file": "episodes/sisingaan.json"
  },
- "fingerprint": "dce1976ea69d93a7",
- "updated": "2026-11-24"
+ "fingerprint": "ce21f76bd239277e",
+ "updated": "2026-12-02"
 }

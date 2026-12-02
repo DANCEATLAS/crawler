@@ -122,7 +122,7 @@ NARRATION: Step 1: Couples link arms and stand erect with slight backward tilt o
 NARRATION: Step 2: Step forward with right foot, lifting knee high in a strut
 NARRATION: Footwork from the sources: High-stepping kicks alternating with slides and struts, performed in time with syncopated rhythm
 NARRATION: Drill: Practice erect posture with slight backward tilt
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -146,6 +146,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing posture or rhythm; do not perform jumps that risk injury; respect cultural origins and avoid caricature
+NARRATION: Teachers of this dance warn against: legs too high initially
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: For children: Simplified procession walk with playful struts and gentle kicks
 MUSIC: silence
@@ -194,7 +195,7 @@ NEEDS: tempo
 NARRATION: Step 1: Repeat with left leg stepping and kicking
 NARRATION: Step 2: Alternate struts and slides in time with music
 NARRATION: Drill: Incorporate smooth slides between steps
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -219,6 +220,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing posture or rhythm; do not perform jumps that risk injury; respect cultural origins and avoid caricature
+NARRATION: Teachers of this dance warn against: legs too high initially
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: For children: Simplified procession walk with playful struts and gentle kicks
 MUSIC: silence
@@ -267,7 +269,7 @@ NEEDS: tempo
 NARRATION: Step 1: Repeat with left leg stepping and kicking
 NARRATION: Step 2: Alternate struts and slides in time with music
 NARRATION: Drill: Experiment with timing variations
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -291,6 +293,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing posture or rhythm; do not perform jumps that risk injury; respect cultural origins and avoid caricature
+NARRATION: Teachers of this dance warn against: legs too high initially
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: For children: Simplified procession walk with playful struts and gentle kicks
 MUSIC: silence
@@ -336,9 +339,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: back, front, side; tempo progression: full
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
+Demonstration: views used by most teachers: back, front, side; tempo progression: slow → full; repetitions per step: about 8
+Cues: step kick step kick; hands on hips; jazz hands
+Common mistakes the studied teachers name: legs too high initially
 
 Sources (5): https://en.wikipedia.org/wiki/Cakewalk; https://www.wikidata.org/wiki/Q1026113; https://es.wikipedia.org/wiki/Cakewalk_(baile); https://fr.wikipedia.org/wiki/Cake-walk; https://pt.wikipedia.org/wiki/Cakewalk

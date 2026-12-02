@@ -331,9 +331,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 25 tutorial(s) of the ballroom-partner family studied · videos studied: 25
+Source: 27 tutorial(s) of the ballroom-partner family studied · videos studied: 27
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
-Cues: walk walk; triple step; slow slow quick quick; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; step point; side by side; quick quick slow; push with the palm
+Cues: slow slow quick quick; walk walk; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; step point; side by side; quick quick slow; 1 2 3
 
 Sources (6): https://en.wikipedia.org/wiki/Western_swing; https://www.wikidata.org/wiki/Q1730388; https://es.wikipedia.org/wiki/Western_swing; https://fr.wikipedia.org/wiki/Western_swing; https://pt.wikipedia.org/wiki/Western_swing; https://archive.org/details/festivalofameric00fe

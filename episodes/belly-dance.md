@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Hip Drop: Lift one hip and release it sharply downward using the oblique muscles
 NARRATION: Figure Eight: Trace a horizontal or vertical infinity loop with the hips
-NARRATION: Count it: 4-3-2-1 / slow counting.
+NARRATION: Count it: the teacher does not use a formal counting scheme, but rathe.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 4-3-2-1 / slow counting. The meter is 4/4.
+NARRATION: Count: the teacher does not use a formal counting scheme, but rathe. The meter is 4/4.
 NARRATION: Rhythm pattern: Dum-tek-tek-dum-tek (Maqsum).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,7 +123,7 @@ NARRATION: Drill: The Hip Hit: Isolating the hip without moving the upper body
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 4-3-2-1 / slow counting · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, but rathe · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Shimmy: Rapidly alternate knee movements to create a vibration in the hips
@@ -131,7 +131,7 @@ NARRATION: Step 4: Chest Lift: Isolate and lift the ribcage without moving the s
 NARRATION: Drill: Chest Slides: Moving the ribcage side-to-side
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 4-3-2-1 / slow counting · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, but rathe · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -144,16 +144,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Overextending the lower back; moving the shoulders during hip isolations
+NARRATION: Teachers of this dance warn against: bouncing in space
 NARRATION: Teachers of this dance warn against: bending forward instead of keeping posture
 NARRATION: Teachers of this dance warn against: arching pelvis too far under or back
-NARRATION: Teachers of this dance warn against: slanted side-to-side movement instead of pulling
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on upper body isolations: chest slides, shoulder rolls, and snake arms while seated. · For children: Follow-the-leader focusing on 'animal' movements (snake arms, camel walk).
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on upper body isolations: chest slides, shoulder rolls, and snake arms while seated. · For children: Follow-the-leader focusing on 'animal' movements (snake arms, camel walk). (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 4-3-2-1 / slow counting.
+NARRATION: Count-in: the teacher does not use a formal counting scheme, but rathe.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 90 bpm
@@ -184,7 +184,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 4-3-2-1 / slow counting. The meter is 4/4.
+NARRATION: Count: the teacher does not use a formal counting scheme, but rathe. The meter is 4/4.
 NARRATION: Rhythm pattern: Dum-tek-tek-dum-tek (Maqsum).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -197,7 +197,7 @@ NARRATION: Drill: Vertical Figure 8s
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 4-3-2-1 / slow counting · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, but rathe · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shimmy: Small, fast, continuous vibrations of the hips or ribcage
@@ -206,7 +206,7 @@ NARRATION: Drill: Snake Arms coordination
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 4-3-2-1 / slow counting · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, but rathe · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -219,16 +219,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Overextending the lower back; moving the shoulders during hip isolations
+NARRATION: Teachers of this dance warn against: bouncing in space
 NARRATION: Teachers of this dance warn against: bending forward instead of keeping posture
 NARRATION: Teachers of this dance warn against: arching pelvis too far under or back
-NARRATION: Teachers of this dance warn against: slanted side-to-side movement instead of pulling
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on upper body isolations: chest slides, shoulder rolls, and snake arms while seated. · For children: Follow-the-leader focusing on 'animal' movements (snake arms, camel walk).
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on upper body isolations: chest slides, shoulder rolls, and snake arms while seated. · For children: Follow-the-leader focusing on 'animal' movements (snake arms, camel walk). (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 4-3-2-1 / slow counting.
+NARRATION: Count-in: the teacher does not use a formal counting scheme, but rathe.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Professional is usually a solo center-stage performance; social is a communal space
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 90 bpm
@@ -259,7 +259,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 4-3-2-1 / slow counting. The meter is 4/4.
+NARRATION: Count: the teacher does not use a formal counting scheme, but rathe. The meter is 4/4.
 NARRATION: Rhythm pattern: Dum-tek-tek-dum-tek (Maqsum).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -272,7 +272,7 @@ NARRATION: Step 2: Snake Arms: Sinuous, undulating arm movements starting from t
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 4-3-2-1 / slow counting · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, but rathe · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shimmy: Small, fast, continuous vibrations of the hips or ribcage
@@ -280,7 +280,7 @@ NARRATION: Figure of 8: Sinuous horizontal or vertical infinity loops with the h
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 4-3-2-1 / slow counting · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, but rathe · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -292,16 +292,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Overextending the lower back; moving the shoulders during hip isolations
+NARRATION: Teachers of this dance warn against: bouncing in space
 NARRATION: Teachers of this dance warn against: bending forward instead of keeping posture
 NARRATION: Teachers of this dance warn against: arching pelvis too far under or back
-NARRATION: Teachers of this dance warn against: slanted side-to-side movement instead of pulling
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on upper body isolations: chest slides, shoulder rolls, and snake arms while seated. · For children: Follow-the-leader focusing on 'animal' movements (snake arms, camel walk).
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on upper body isolations: chest slides, shoulder rolls, and snake arms while seated. · For children: Follow-the-leader focusing on 'animal' movements (snake arms, camel walk). (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 4-3-2-1 / slow counting.
+NARRATION: Count-in: the teacher does not use a formal counting scheme, but rathe.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Professional is usually a solo center-stage performance; social is a communal space
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 90 bpm
@@ -340,10 +340,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 4-3-2-1 / slow counting
-Demonstration: views used by most teachers: front, mirror; tempo progression: slow → half; repetitions per step: about 4
-Cues: keep that belly up; bend the knees; shoulders back; stretch
-Common mistakes the studied teachers name: bending forward instead of keeping posture; arching pelvis too far under or back; slanted side-to-side movement instead of pulling
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: the teacher does not use a formal counting scheme, but rathe
+Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → half → full; repetitions per step: about 4
+Cues: keep the knees slightly bent; chest lifted lower abs in; push the hip up and release; keep that belly up; bend the knees; shoulders back; stretch
+Common mistakes the studied teachers name: bouncing in space; bending forward instead of keeping posture; arching pelvis too far under or back; slanted side-to-side movement instead of pulling
 
 Sources (6): https://en.wikipedia.org/wiki/Belly_dance; https://www.wikidata.org/wiki/Q182863; https://es.wikipedia.org/wiki/Danza_del_vientre; https://fr.wikipedia.org/wiki/Danse_orientale; https://pt.wikipedia.org/wiki/Dança_do_ventre; https://de.wikipedia.org/wiki/Orientalischer_Tanz

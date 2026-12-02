@@ -1,13 +1,99 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Acrobatic jumps",
+          "Deep squats"
+        ],
+        "counts": "Basic 1-2-3-4 counts.",
+        "duration_minutes": "2-3 minutes",
+        "game_version": "Circle dance game focusing on simple hopping and following a leader."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Deep squats",
+          "Rapid spins"
+        ],
+        "counts": "Simplified 4-count steps.",
+        "seated_version": "Seated rhythmic clapping and upper body swaying to 2/4 music.",
+        "standing_version": "Standing steps without jumps or deep squats, focusing on arm movements.",
+        "tempo_and_range": "Reduced tempo and limited range of motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "Squatting sequences and quick steps",
+      "formation_and_space": "Circle forms and pairs moving in formation",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "High leaps and low squatting",
+      "partnering": "Mixed-gender pairs moving together",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Squatting kicks performed by male dancers.",
+          "name": "Prysiadka"
+        },
+        {
+          "description": "Acrobatic jumps.",
+          "name": "Strybky"
+        }
+      ],
+      "tempo_feel": "Fast and energetic",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "violins",
+        "bagpipes",
+        "bandura",
+        "cimbaloms",
+        "sopilka"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "rousing",
+        "boisterous",
+        "energetic"
+      ],
+      "musical_form": "Improvisational feel with changing tempos",
+      "reference_recordings": [
+        {
+          "artist": "Traditional",
+          "title": "Hop, moyi hrechanyky"
+        },
+        {
+          "artist": "Traditional",
+          "title": "Od Kyieva do Luben"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Fast-paced, high-energy folk music that allows for improvisational shifts in tempo, often concluding with a boisterous march.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Prysiadka (squatting kicks)",
+        "Strybky (acrobatic jumps)",
+        "Unison footwork for women"
+      ],
+      "formation": "Solo, pairs, or mixed groups in circles or lines",
+      "level_notes": "Requires high energy and physical conditioning",
+      "rhythm": "2/4 time"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "81399d4486489951099fb0dcdde17eb8e1dda546bdbfb6ced54b7168e539c477",
+  "fingerprint": "5680c3c5021a97125536bc70300999a258d1a2642f851eb0053ee2971b5fc2e9",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +101,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture, what_to_avoid",
+      "music_structure: rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific arm and hand positions for the Hopak? Evidence needed: Instructional manuals for Ukrainian folk dance."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +131,18 @@
   ],
   "music_options": [],
   "name": "Hopak",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "35b739bfc2ed7a5e",
+      "next_evidence": "Instructional manuals for Ukrainian folk dance.",
+      "question": "What are the specific arm and hand positions for the Hopak?",
+      "source": "https://en.wikipedia.org/wiki/Hopak",
+      "status": "candidate_unreviewed",
+      "why_needed": "Essential for accurate teaching and movement profiles."
+    }
+  ],
+  "research_file": "research_results/hopak.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +154,7 @@
   "slug": "hopak",
   "sources": [
     "https://en.wikipedia.org/wiki/Hopak",
-    "Source: Hopak on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Hopak"
+    "https://archive.org/details/voropaj"
   ],
   "state": "researching",
   "video_evidence": []

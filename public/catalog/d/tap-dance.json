@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "tap-dance",
  "name": "Tap dance",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -656,23 +656,198 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
-   "rhythm": "performance",
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "rhythm": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "LH_EyxsupRE",
+   "url": "https://www.youtube.com/watch?v=LH_EyxsupRE",
+   "title": "How to TAP DANCE - Beginner Tutorial",
+   "channel": "Taptopia",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "intro",
+     "note": "Introduction of the instructor Bill Simpson"
+    },
+    {
+     "t": "0:32",
+     "seconds": 32,
+     "segment": "breakdown",
+     "note": "Explanation of correct posture, foot parallel position, and knee bend"
+    },
+    {
+     "t": "1:13",
+     "seconds": 73,
+     "segment": "breakdown",
+     "note": "Instruction on shaking out feet and relaxing ankles"
+    },
+    {
+     "t": "1:43",
+     "seconds": 103,
+     "segment": "breakdown",
+     "note": "Breakdown of the ball-heel step"
+    },
+    {
+     "t": "2:02",
+     "seconds": 122,
+     "segment": "breakdown",
+     "note": "Breakdown of heel drop"
+    },
+    {
+     "t": "2:37",
+     "seconds": 157,
+     "segment": "breakdown",
+     "note": "Breakdown of ball dig"
+    },
+    {
+     "t": "3:15",
+     "seconds": 195,
+     "segment": "slow_practice",
+     "note": "Practicing ball-heel combination slowly"
+    },
+    {
+     "t": "4:06",
+     "seconds": 246,
+     "segment": "breakdown",
+     "note": "Breakdown of the shuffle step"
+    },
+    {
+     "t": "4:39",
+     "seconds": 279,
+     "segment": "breakdown",
+     "note": "Breakdown of brush forward and brush back"
+    },
+    {
+     "t": "6:20",
+     "seconds": 380,
+     "segment": "recap",
+     "note": "Reviewing shuffle ball-heel combination and fundamentals"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Heel Drop",
+     "counts": "1 beat",
+     "description": "Lifting and dropping the heel while toes stay on the ground"
+    },
+    {
+     "name": "Ball Dig",
+     "counts": "1 beat",
+     "description": "Lifting leg and stepping the ball of the foot into the ground under the hips"
+    },
+    {
+     "name": "Ball-Heel",
+     "counts": "2 beats",
+     "description": "Combination of ball dig and heel drop"
+    },
+    {
+     "name": "Shuffle",
+     "counts": "2 beats",
+     "description": "Combination of brush forward and brush back using vertical leg motion"
+    },
+    {
+     "name": "Shuffle Ball-Heel",
+     "counts": "4 beats",
+     "description": "Combination of shuffle followed by ball-heel"
+    }
+   ],
+   "cues": [
+    "Keep your body weight on top of the feet",
+    "No straight legs",
+    "Shake out your feet",
+    "Relax the ankle",
+    "Start off slowly"
+   ],
+   "images": [
+    "imaginary resistance between your heel and the floor",
+    "spot on the floor, not a streak or a stripe",
+    "building blocks"
+   ],
+   "common_mistakes": [
+    "Legs too wide or too narrow",
+    "Straight legs",
+    "Tense ankles",
+    "Leg swinging too far back during shuffles"
+   ],
+   "safety": [
+    "Keep knees bent at all times to avoid discomfort and injury"
+   ],
+   "teacher_style": "The teacher is structured, highly encouraging, and analytical, breaking down movement mechanics with clarity. He uses frequent demonstrations and close-up angles to emphasize posture and technique.",
+   "distinctive_method": "Detailed emphasis on isolating ankle relaxation from quad muscle engagement for cleaner percussive sounds.",
+   "what_works": [
+    "Clear visual cues and slow-motion replays",
+    "Detailed breakdown of ankle relaxation versus leg muscle work"
+   ],
+   "what_hinders": [
+    "Dense terminology introduced rapidly"
+   ],
+   "evidence": [
+    {
+     "start_s": 32,
+     "end_s": 42,
+     "topic": "movement",
+     "observation": "Instructor stands with feet parallel directly under hips and explains posture.",
+     "viewpoint": "front",
+     "cannot_infer": "weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 116,
+     "end_s": 125,
+     "topic": "movement",
+     "observation": "Instructor demonstrates shaking out the leg with relaxed ankle.",
+     "viewpoint": "side",
+     "cannot_infer": "muscle tension level",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 204,
+     "end_s": 216,
+     "topic": "movement",
+     "observation": "Instructor demonstrates heel drop alternating feet.",
+     "viewpoint": "back",
+     "cannot_infer": "exact floor friction",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 240,
+     "end_s": 248,
+     "topic": "movement",
+     "observation": "Instructor demonstrates ball dig with leg lift.",
+     "viewpoint": "side",
+     "cannot_infer": "weight transfer clarity",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 415,
+     "end_s": 421,
+     "topic": "movement",
+     "observation": "Instructor demonstrates brush movement with side/back view.",
+     "viewpoint": "back",
+     "cannot_infer": "speed variations",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "5rCIQ1rXfuM",
@@ -723,11 +898,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/tap-dance.json"
  },
- "fingerprint": "4ec4dfa8bf6b3002",
+ "fingerprint": "ca3d02250c84f732",
  "updated": "2026-12-02"
 }

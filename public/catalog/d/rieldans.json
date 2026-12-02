@@ -304,25 +304,185 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "O5GhzT4z_kI",
+   "url": "https://www.youtube.com/watch?v=O5GhzT4z_kI",
+   "title": "Online Tutorial: Kaapse Dans Kaleideskoop: Rieldans",
+   "channel": "Western Cape Cultural Affairs and Sport",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the basic step of the Rieldans."
+    },
+    {
+     "t": "0:33",
+     "seconds": 33,
+     "segment": "slow_practice",
+     "note": "The teacher instructs the students to add a bounce to their movement."
+    },
+    {
+     "t": "0:52",
+     "seconds": 52,
+     "segment": "full_demo",
+     "note": "The teacher demonstrates the basic step at full tempo."
+    },
+    {
+     "t": "1:16",
+     "seconds": 76,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the male version of the basic step."
+    },
+    {
+     "t": "2:52",
+     "seconds": 172,
+     "segment": "breakdown",
+     "note": "The teacher explains and demonstrates the male 'askook' movement."
+    },
+    {
+     "t": "3:25",
+     "seconds": 205,
+     "segment": "breakdown",
+     "note": "The teacher explains and demonstrates the female 'askook' movement."
+    },
+    {
+     "t": "4:28",
+     "seconds": 268,
+     "segment": "breakdown",
+     "note": "The teacher explains and demonstrates the double-clutch step."
+    },
+    {
+     "t": "5:23",
+     "seconds": 323,
+     "segment": "context",
+     "note": "The teacher explains the importance of eye contact and storytelling in the Rieldans."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic step",
+     "counts": "1-2",
+     "description": "A kick-step movement performed by female dancers."
+    },
+    {
+     "name": "Male basic step",
+     "counts": "1-2-3",
+     "description": "A kick-step movement performed by male dancers."
+    },
+    {
+     "name": "Askook",
+     "counts": "1-2-3",
+     "description": "A movement involving dancers' ankles or feet knocking against each other."
+    },
+    {
+     "name": "Double-clutch step",
+     "counts": "1-2",
+     "description": "A movement involving kicking out with one foot and stepping over with the other."
+    }
+   ],
+   "cues": [
+    "Kick out and step",
+    "Have a little bit of bounce",
+    "One, two, three"
+   ],
+   "images": [
+    "The foot hitting the inside of the thigh"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions for each movement, often demonstrating the steps herself before having students perform them. She maintains a supportive and encouraging tone, frequently checking in with the dancers to ensure they understand the steps.",
+   "distinctive_method": "The teacher uses storytelling and cultural context to explain the meaning behind specific movements, such as the 'askook' and the courtship aspect of the dance.",
+   "what_works": [
+    "Clear verbal instructions",
+    "Demonstrations at both slow and full tempos",
+    "The teacher's encouraging and supportive tone"
+   ],
+   "what_hinders": [
+    "Lack of close-up shots for footwork"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic step by kicking out with her right foot and then stepping.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 33,
+     "end_s": 40,
+     "topic": "teaching",
+     "observation": "The teacher instructs the students to add a bounce to their movement while performing the basic step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 218,
+     "end_s": 228,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the male basic step by counting in threes.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 304,
+     "end_s": 314,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the male 'askook' movement by jumping and touching ankles.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 341,
+     "end_s": 348,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the female 'askook' movement by hitting the inside of the thigh.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 448,
+     "end_s": 458,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the double-clutch step by kicking out and stepping over.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "ceVCpPNnXvc",
@@ -384,6 +544,6 @@
   "polished": false,
   "file": "episodes/rieldans.json"
  },
- "fingerprint": "7e7ede0b9208e41f",
+ "fingerprint": "43f0faac0dd77cfb",
  "updated": "2026-12-02"
 }

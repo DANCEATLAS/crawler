@@ -1,10 +1,10 @@
 {
  "slug": "khorezm-lazgi",
- "qc_at": "2026-11-02T14:49:09Z",
+ "qc_at": "2026-12-02T08:12:19Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
- "qc_score": 10.0,
+ "qc_score": 9.85,
  "gates": [
   {
    "gate": "has_name",
@@ -19,12 +19,12 @@
   {
    "gate": "insight_len",
    "ok": true,
-   "detail": "175"
+   "detail": "169"
   },
   {
    "gate": "insight_concrete",
    "ok": true,
-   "detail": "Legend says Lazgi was the divine music that first coaxed the human soul into a b"
+   "detail": "Legend says Lazgi was the divine music that coaxed the human soul into a body of"
   },
   {
    "gate": "profile_len",
@@ -34,17 +34,17 @@
   {
    "gate": "profile_long_len",
    "ok": true,
-   "detail": "1465"
+   "detail": "2202"
   },
   {
    "gate": "sections_filled",
    "ok": true,
-   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,occasions_and_meaning,notable_figures,regional_variants"
   },
   {
    "gate": "citations",
    "ok": true,
-   "detail": "4/4 rate=1.0"
+   "detail": "6/6 rate=1.0"
   },
   {
    "gate": "sources",
@@ -64,7 +64,7 @@
   {
    "gate": "banned_phrasing",
    "ok": true,
-   "detail": ""
+   "detail": "foundational"
   },
   {
    "gate": "ai_tells",
@@ -84,34 +84,36 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=[]"
+   "detail": "sacred=False cues=[] read=None"
   }
  ],
  "judge": {
   "accuracy": 10,
   "respect": 10,
   "specificity": 10,
-  "teaching_value": 10,
+  "teaching_value": 9,
   "is_a_dance": true,
   "factual_doubt": [],
   "harm_or_disrespect": [],
   "duplicate_suspicion": null,
   "insight_ok": true,
   "album_doubt": [],
+  "adaptations_safe": true,
   "overall": 10,
   "verdict": "publish",
-  "notes": "Extremely well-researched and fully supported profile on Khorezm Lazgi, complete with concrete regional variants, precise musical meters, and clear teaching notes."
+  "notes": "An excellent, well-researched profile. It accurately reflects the UNESCO-recognized Khorezm Lazgi, maintains cultural sensitivity regarding its origins, and provides clear, actionable teaching guidance. The structure is logical and the evidence claims are perfectly aligned with the provided profile text."
  },
- "judge_reused": true,
+ "judge_reused": false,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": null,
  "reasons": [
-  "judge_score=10.0"
+  "judge_score=9.85"
  ],
  "citation": {
-  "claims": 4,
-  "supported": 4,
+  "claims": 6,
+  "supported": 6,
   "rate": 1.0
  },
- "researched_at": "2026-10-29T16:38:29Z"
+ "researched_at": "2026-12-02T07:31:34Z"
 }

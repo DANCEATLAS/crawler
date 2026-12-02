@@ -286,9 +286,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 161 tutorial(s) of the folk-circle family studied · videos studied: 161
+Source: 178 tutorial(s) of the folk-circle family studied · videos studied: 178
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; putar; atrs
+Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; 1-2-3-4-5-6-7-8; putar
 
 Sources (4): https://en.wikipedia.org/wiki/Idakho; https://www.wikidata.org/wiki/Q96213124; https://fr.wikipedia.org/wiki/Isukuti; https://ich.unesco.org/en/USL/00981

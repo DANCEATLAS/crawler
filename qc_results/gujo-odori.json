@@ -1,6 +1,6 @@
 {
  "slug": "gujo-odori",
- "qc_at": "2026-11-28T18:48:45Z",
+ "qc_at": "2026-12-02T08:14:58Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'ancestor', 'spirit', 'religious']"
+   "detail": "sacred=False cues=['ritual', 'ancestor', 'spirit', 'religious'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "Exceptional, highly specific and completely accurate profile with safe adaptations."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.85",
-  "sacred"
+  "judge_score=9.85"
  ],
  "citation": {
   "claims": 8,

@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-02 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the costume & setting section
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A seasoned member of the Benue State Council for Arts and Culture, emphasizing both the satirical wit and the physical fluidity of the dance.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Pulse of the Benue
 NARRATION: This is Swange. Mid-20th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (4NbDQsr8QEE)
 ON SCREEN: Title card: Swange · Nigeria · Mid-20th century to present
 MUSIC: theme (30 s)
 
@@ -22,7 +22,7 @@ NARRATION: Swange developed in the urban centers of the Middle Belt, specificall
 NARRATION: It evolved from the 19th-century satirical Ange and the 1940s Gbanyi style developed by Yamuel Yashi.
 NARRATION: The name was adopted around 1948.
 ON SCREEN: Map: Nigeria · Africa
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -37,7 +37,7 @@ NARRATION: Men and women dance together in a circle formation.
 NARRATION: The technique is characterized by undulating, flowing body movements that shift between slow and fast tempos.
 NARRATION: Performances often culminate in a solo dancer improvising in a rhythmic dialogue with the lead drummer.
 NARRATION: Watch for Rhythmic Dialogue.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (4NbDQsr8QEE)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Mixed-gender circle formation
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -54,7 +54,7 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 1 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: costume_and_setting, images
@@ -308,8 +308,8 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
-Images: 0 licensed
+Hero video: {'youtube_id': '4NbDQsr8QEE', 'checked_by_vision_model': True, 'title': 'Tiv (Swange) Dancers from Benue State Nigeria - Doing the Fire Dance | African Culture TV'}
+Images: 1 licensed — Annette Nabirye A. / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: The circular formation, The shimmering surface of the Benue River, The intricate carving of the gbande drums, Sweat and fluid motion in slow motion
 
@@ -318,9 +318,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 161 tutorial(s) of the folk-circle family studied · videos studied: 161
+Source: 178 tutorial(s) of the folk-circle family studied · videos studied: 178
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; putar; atrs
+Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; 1-2-3-4-5-6-7-8; putar
 
 Sources (2): https://en.wikipedia.org/wiki/Swange; https://www.wikidata.org/wiki/Q141684002

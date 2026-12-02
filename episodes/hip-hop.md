@@ -1,8 +1,8 @@
 # Hip Hop Dance — episode pack
 
-*Status: draft · built 2026-12-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-02 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; what to avoid / common mistakes
+**Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable street dance practitioner with a focus on history and technique.
@@ -120,7 +120,7 @@ NARRATION: Step 1: Toprock: Standing footwork used to open a performance.
 NARRATION: Step 2: The Lock: A sudden pause or freeze in movement.
 NARRATION: Footwork from the sources: Toprock (standing), gliding, and intricate floor-based steps.
 NARRATION: Drill: Step-touch patterns
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -143,11 +143,13 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: becoming very stiff
+NARRATION: Teachers of this dance warn against: arms not knowing what to do
+NARRATION: Teachers of this dance warn against: putting legs flat down on the ground instead of staying on toes
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on arm locks, points, and upper body rhythm while seated. · For children: Freeze dance using hip-hop music.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on arm locks, points, and upper body rhythm while seated. · For children: Freeze dance using hip-hop music. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -191,7 +193,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Toprock: Standing footwork used to open a performance.
 NARRATION: Step 2: The Lock: A sudden pause or freeze in movement.
 NARRATION: Drill: Muscle contraction exercises
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -217,11 +219,13 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: becoming very stiff
+NARRATION: Teachers of this dance warn against: arms not knowing what to do
+NARRATION: Teachers of this dance warn against: putting legs flat down on the ground instead of staying on toes
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on arm locks, points, and upper body rhythm while seated. · For children: Freeze dance using hip-hop music.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on arm locks, points, and upper body rhythm while seated. · For children: Freeze dance using hip-hop music. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -264,7 +268,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: The Pop: A quick contraction and relaxation of muscles.
 NARRATION: Step 2: Downrock: Footwork performed with hands and feet on the floor.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -286,11 +290,13 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: becoming very stiff
+NARRATION: Teachers of this dance warn against: arms not knowing what to do
+NARRATION: Teachers of this dance warn against: putting legs flat down on the ground instead of staying on toes
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on arm locks, points, and upper body rhythm while seated. · For children: Freeze dance using hip-hop music.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on arm locks, points, and upper body rhythm while seated. · For children: Freeze dance using hip-hop music. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 5-6-7-8.
@@ -332,9 +338,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-7-8
-Demonstration: views used by most teachers: front, mirror; tempo progression: slow → half → full
-Cues: left right left left right; stretch bend parallel stretch; seven eight
+Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → half → full; repetitions per step: about 8
+Cues: left right left left right; stretch bend parallel stretch; seven eight; keep the beat; stay on your toes; bend your knees
+Common mistakes the studied teachers name: becoming very stiff; arms not knowing what to do; putting legs flat down on the ground instead of staying on toes
 
 Sources (9): https://en.wikipedia.org/wiki/Hip-hop_dance; https://www.wikidata.org/wiki/Q2071053; https://es.wikipedia.org/wiki/Hip-hop_(baile); https://fr.wikipedia.org/wiki/Danse_hip-hop; https://pt.wikipedia.org/wiki/Dança_hip-hop; https://it.wikipedia.org/wiki/Danza_hip_hop; https://archive.org/details/muzik019_december_1996; https://archive.org/details/muzik014_july_1996

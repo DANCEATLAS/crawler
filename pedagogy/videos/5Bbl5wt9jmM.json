@@ -117,5 +117,53 @@
   ],
   "distinctive_method": "Teaching historical Renaissance dance through fairy tale character roleplay."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-02T09:02:45Z",
+  "window": {
+   "start_s": 114,
+   "end_s": 594,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "kick-kick-kick-kick-step",
+    "steps": [
+     {
+      "t": "2:37",
+      "name": "galliard basic",
+      "counts": "",
+      "feet": "four kicks with alternating feet, then step on the fifth count",
+      "body": "hands on hips, standing side by side"
+     }
+    ],
+    "pattern": "four galliard basics danced side by side, followed by challenges and turns",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "kick-kick-kick-kick-step",
+    "steps": [
+     {
+      "t": "2:37",
+      "name": "Galliard basic",
+      "counts": "",
+      "feet": "four kicks followed by a step",
+      "body": "side-by-side position holding hands"
+     }
+    ],
+    "pattern": "The basic step is repeated in a side-by-side position, followed by a challenge and a turn.",
+    "cannot_tell": "The exact tempo of the music is not provided.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

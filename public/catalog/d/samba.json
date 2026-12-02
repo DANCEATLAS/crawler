@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "samba",
  "name": "Samba",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BR"
@@ -656,15 +656,10 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -737,9 +732,18 @@
    ],
    "steps": [
     {
-     "name": "samba whisk",
-     "counts": "5-6-7-8 and 1-a-2",
-     "description": "Step to the side, cross behind, and replace weight while maintaining bounce action"
+     "name": "Samba Whisk",
+     "counts": "1-a-2",
+     "description": "Step right foot to the side, cross left foot behind right, replace weight onto right foot; Arms move to the side and then back to center",
+     "t": "0:32",
+     "seconds": 32
+    },
+    {
+     "name": "Footwork",
+     "counts": "1-a-2",
+     "description": "Step right foot to the side on ball-flat, cross left foot behind on ball, replace weight onto right foot on ball-flat; Bounce action in knees",
+     "t": "1:36",
+     "seconds": 96
     }
    ],
    "cues": [
@@ -777,6 +781,139 @@
      "observation": "Teacher turns to the side view to highlight foot positioning in the back",
      "viewpoint": "side, mirrored",
      "cannot_infer": "exact foot pressure",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.5,
+    "from_s": 0,
+    "to_s": 480,
+    "asked_on": "2026-12-02",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "jOMWFq0YRKc",
+   "url": "https://www.youtube.com/watch?v=jOMWFq0YRKc",
+   "title": "Beginner Friendly Samba Tutorial | Breaking Down The Footwork",
+   "channel": "Georgette B",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction and tutorial overview"
+    },
+    {
+     "t": "0:40",
+     "seconds": 40,
+     "segment": "breakdown",
+     "note": "Explanation of the 1-2-3 samba step counting"
+    },
+    {
+     "t": "1:05",
+     "seconds": 65,
+     "segment": "slow_practice",
+     "note": "Practicing samba in place facing front"
+    },
+    {
+     "t": "1:26",
+     "seconds": 86,
+     "segment": "slow_practice",
+     "note": "Practicing samba in place facing side and back angles"
+    },
+    {
+     "t": "3:09",
+     "seconds": 189,
+     "segment": "music_practice",
+     "note": "Practicing the in-place samba drill with music"
+    },
+    {
+     "t": "4:16",
+     "seconds": 256,
+     "segment": "breakdown",
+     "note": "Introducing foot separation for the samba footwork look"
+    },
+    {
+     "t": "5:50",
+     "seconds": 350,
+     "segment": "slow_practice",
+     "note": "Putting foot separation together for right and left sides"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Samba in place",
+     "counts": "1-2-3"
+    },
+    {
+     "name": "Samba footwork with separation",
+     "counts": "1-2"
+    }
+   ],
+   "cues": [
+    "Right left right left right left",
+    "1 2 3",
+    "Back front together"
+   ],
+   "safety": [
+    "Make sure you are stretched, make sure you are warmed up before doing any type of physical activity"
+   ],
+   "teacher_style": "Georgette provides clear, step-by-step breakdowns of samba footwork with verbal count cues and repeated practice from multiple angles. She builds from stationary basics to separated samba steps, emphasizing practice until the rhythm is mastered.",
+   "distinctive_method": "Breaking down the transition from basic in-place steps to foot separation by isolating the heel placement count before adding music.",
+   "what_works": [
+    "Repeating drills multiple times from different angles",
+    "Gradual progression from in-place steps to foot separation"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 20,
+     "topic": "teaching",
+     "observation": "Teacher stands facing front outdoors giving introductory overview of the lesson.",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 105,
+     "end_s": 125,
+     "topic": "movement",
+     "observation": "Demonstrating in-place weight shifts counting 1-2-3 facing the front.",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "fast movement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 126,
+     "end_s": 156,
+     "topic": "teaching",
+     "observation": "Turning to the side angle to demonstrate foot lift on count three.",
+     "viewpoint": "side, unknown if mirrored",
+     "cannot_infer": "occlusion",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 310,
+     "end_s": 350,
+     "topic": "movement",
+     "observation": "Practicing the steps continuously to background music from front and side views.",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "fast movement",
      "verification": "model_candidate"
     }
    ],
@@ -948,6 +1085,6 @@
   "polished": false,
   "file": "episodes/samba.json"
  },
- "fingerprint": "23814ea59d8a077c",
+ "fingerprint": "d7d5a380b14c3aff",
  "updated": "2026-12-02"
 }

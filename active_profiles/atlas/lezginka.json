@@ -1,13 +1,100 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Daggers",
+          "Swords",
+          "Complex knee-falls"
+        ],
+        "counts": "Simplified 6/8 counts.",
+        "duration_minutes": "3",
+        "game_version": "A 'follow the leader' game imitating eagle and swan movements."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Knee-falls",
+          "Balance-intensive movements"
+        ],
+        "counts": "Simplified 6/8 counts.",
+        "seated_version": "Perform arm movements and rhythmic clapping while seated.",
+        "standing_version": "Focus on graceful arm movements and rhythmic stepping without jumps or knee-falls.",
+        "tempo_and_range": "Reduced tempo and limited range of motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Strong, sharp arm movements for men; fluid, graceful gestures for women",
+      "difficulty": "advanced",
+      "footwork": "Concise, rapid steps; toe-dancing; heel and toe tapping",
+      "formation_and_space": "Circular formation; non-touching couple interaction",
+      "hips_and_torso": "Controlled and upright",
+      "levels_and_jumps": "Includes leaps and dropping to the knees for the male dancer.",
+      "partnering": "Non-touching, respectful distance",
+      "posture": "Upright and proud",
+      "signature_moves": [
+        {
+          "description": "Male solo movement involving leaps, sharp arm gestures, and falling to the knees.",
+          "name": "Eagle dance"
+        },
+        {
+          "description": "Female movement characterized by fluid, restrained grace.",
+          "name": "Swan dance"
+        }
+      ],
+      "tempo_feel": "Very fast and energetic",
+      "what_to_avoid": "Touching the partner; lack of respect in the dance display."
+    },
+    "music_profile": {
+      "instruments": [
+        "tombak",
+        "ghaval",
+        "diplipito",
+        "garmon"
+      ],
+      "meter": "6/8",
+      "mood_keywords": [
+        "energetic",
+        "dynamic",
+        "fast"
+      ],
+      "musical_form": "Traditional folk dance music",
+      "reference_recordings": [
+        {
+          "artist": "Aram Khachaturian",
+          "title": "Gayane"
+        },
+        {
+          "artist": "Jacques Offenbach",
+          "title": "Le Papillon"
+        }
+      ],
+      "rhythm_pattern": "Fast and dynamic",
+      "sound_description": "A rapid, driving 6/8 rhythm characterized by the interplay of percussive drums and the melodic, often sharp, lines of the accordion.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Rapid, concise steps for the male dancer",
+        "Leaping and falling to the knees for the male dancer",
+        "Fluid, graceful movement for the female dancer",
+        "Maintaining non-touching proximity in pairs"
+      ],
+      "formation": "Solo or non-touching couples in a circle",
+      "level_notes": "Requires high physical stamina for the male role and refined, subtle control for the female role.",
+      "rhythm": "Fast 6/8 time"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "4cc38164d2f3afeafeb9cca60e9b1edc76e4852bf911065118207d51bab8f049",
+  "fingerprint": "bc8d4b80962b5929b681fc0a911acfb0144cb6a748ebb545d56fe4ba6ab28c0a",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +102,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific pedagogical methods for teaching the 'eagle' knee-fall safely? Evidence needed: Instructional manuals from professional Caucasian dance ensembles."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,8 +129,18 @@
   ],
   "music_options": [],
   "name": "Lezginka",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "5bd6c4fb3c3dfa19",
+      "next_evidence": "Instructional manuals from professional Caucasian dance ensembles.",
+      "question": "What are the specific pedagogical methods for teaching the 'eagle' knee-fall safely?",
+      "source": "https://en.wikipedia.org/wiki/Lezginka",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure the safety of students while performing athletic moves."
+    }
+  ],
+  "research_file": "research_results/lezginka.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +152,10 @@
   "slug": "lezginka",
   "sources": [
     "https://en.wikipedia.org/wiki/Lezginka",
-    "Source: Lezginka on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Lezginka"
+    "https://www.wikidata.org/wiki/Q1142848",
+    "https://fr.wikipedia.org/wiki/Lezginka",
+    "https://de.wikipedia.org/wiki/Lesginka",
+    "https://it.wikipedia.org/wiki/Lezginka"
   ],
   "state": "researching",
   "video_evidence": [

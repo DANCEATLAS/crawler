@@ -1,0 +1,854 @@
+{
+ "slug": "cuban-rumba",
+ "name": "Cuban Rumba",
+ "pack_version": "e2",
+ "built_at": "2026-12-02T09:33:42Z",
+ "researched_at": "2026-12-02T07:35:29Z",
+ "qc_score": 9.7,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A local rumbero or folkloric dancer",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Cuban Rumba",
+   "Afro-Cuban rumba",
+   "rumba cubana",
+   "rumba complex"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Cuban Rumba",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Pulse of the Solares",
+     "This is Cuban Rumba. Late 19th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (ChDSRU5Na8w)",
+     "Title card: Cuban Rumba · Cuba · Late 19th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Rumba originated in the 1880s in the solares of Havana and Matanzas, drawing from African traditions like Abakuá and Yuka, and Spanish coros de clave.",
+     "It served as a social outlet for the underclass and enslaved populations, evolving from proto-rumba styles played on household items to the conga-based ensembles of the 20th century."
+    ],
+    "on_screen": [
+     "Map: Cuba · Caribbean",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Historically an expression of social identity and resistance for oppressed Afro-Cuban communities.",
+     "It is a secular, festive practice used for social gathering and celebration.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: The Origin and Legacy of the Cuban Rumba (https://archive.org/details/origin-rumba)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers move to the rhythm of the clave, using pelvic and hip movements.",
+     "In guaguancó, a couple performs a pantomime of pursuit and evasion, culminating in the vacunao.",
+     "Columbia is a solo, acrobatic display of male virtuosity, while yambú is a slower couple dance.",
+     "Watch for Vacunao."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (ChDSRU5Na8w)",
+     "Captions name each signature move as it appears"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The core ensemble includes claves, a catá (wooden cylinder), and three tumbadoras: the quinto (lead), tres dos (middle), and tumba (bass).",
+     "The music features a soloist and a chorus, often utilizing call-and-response patterns.",
+     "Listen for the Claves, Tumbadoras (quinto, tres dos, tumba), Catá, Palitos.",
+     "The pulse is Binary (2/4, 4/4) or ternary (6/8, 9/8, 3/4).",
+     "Polyrhythmic percussion foundation with a high-pitched lead drum (quinto) improvising over a steady clave beat, accompanied by call-and-response vocals."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: El vive bien — Alberto Zayas and his Conjunto Afrocubano Lulú Yonkori",
+     "Waveform or rhythm-pattern graphic: Five-stroke clave pattern"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Traditionally performed in streets, solares, and backyards.",
+     "Modern performances also occur in theatrical settings and tourist-oriented venues."
+    ],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Los Muñequitos de Matanzas, Los Papines, Mongo Santamaría, Alberto Zayas, and the Conjunto Folklórico Nacional de Cuba.",
+     "Yambú (slow, couple), Guaguancó (couple, Havana-based), and Columbia (fast, solo, Matanzas-based).",
+     "Derived from African Bantu, Yoruba, and Efik traditions, and Spanish coros de clave."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Cuban Rumba is influence of Yuka: Provided percussion instruments and dance moves.",
+     "Cuban Rumba is influence of Abakua: Influenced the development of rumba as a syncretic genre."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Pelvic and hip movement in a figure-eight pattern",
+     "Semi-flexed leg position",
+     "Count it: 1-2-3-4 / ba-change-ba-ru-pa-change.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore the rhythmic heart of Cuba through the three forms of rumba.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Learn the basic hip movement",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Learn the basic hip movement.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A local rumbero or folkloric dancer"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Semi-flexed legs, slightly hunched back",
+      "Arms move in opposition to the leading leg",
+      "Pelvic and hip movement in a figure-eight pattern"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 / ba-change-ba-ru-pa-change. The meter is Binary (2/4, 4/4) or ternary (6/8, 9/8, 3/4).",
+      "Rhythm pattern: Five-stroke clave pattern.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Pelvic and hip movement in a figure-eight pattern",
+      "Step 2: Semi-flexed leg position",
+      "Footwork from the sources: Alternating steps synchronized with arm movements",
+      "Drill: Rhythmic hip swaying"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 / ba-change-ba-ru-pa-change",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Alternating arm and leg movement",
+      "Drill: Clave clapping"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 / ba-change-ba-ru-pa-change",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Basic step coordination"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Teachers of this dance warn against: losing chest posture when bending knees",
+      "Teachers of this dance warn against: making side steps massive and messing up weight transfer"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 / ba-change-ba-ru-pa-change.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Learn the basic hip movement.",
+      "Historically an expression of social identity and resistance for oppressed Afro-Cuban communities.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Cuban Rumba",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Cuban Rumba.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A local rumbero or folkloric dancer"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Semi-flexed legs, slightly hunched back",
+      "Arms move in opposition to the leading leg",
+      "Pelvic and hip movement in a figure-eight pattern"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 / ba-change-ba-ru-pa-change. The meter is Binary (2/4, 4/4) or ternary (6/8, 9/8, 3/4).",
+      "Rhythm pattern: Five-stroke clave pattern.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Pelvic and hip movement in a figure-eight pattern",
+      "Step 2: Semi-flexed leg position"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 / ba-change-ba-ru-pa-change",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Alternating arm and leg movement",
+      "Vacunao: An erotic pelvic thrust gesture performed by the man and evaded by the woman"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 / ba-change-ba-ru-pa-change",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Teachers of this dance warn against: losing chest posture when bending knees",
+      "Teachers of this dance warn against: making side steps massive and messing up weight transfer"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 / ba-change-ba-ru-pa-change.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Cuban Rumba.",
+      "Los Muñequitos de Matanzas, Los Papines, Mongo Santamaría, Alberto Zayas, and the Conjunto Folklórico Nacional de Cuba.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Cuban Rumba",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Cuban Rumba.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A local rumbero or folkloric dancer"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Semi-flexed legs, slightly hunched back",
+      "Arms move in opposition to the leading leg",
+      "Pelvic and hip movement in a figure-eight pattern"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 / ba-change-ba-ru-pa-change. The meter is Binary (2/4, 4/4) or ternary (6/8, 9/8, 3/4).",
+      "Rhythm pattern: Five-stroke clave pattern.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Semi-flexed leg position",
+      "Step 2: Alternating arm and leg movement"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 / ba-change-ba-ru-pa-change",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Vacunao: An erotic pelvic thrust gesture performed by the man and evaded by the woman"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 / ba-change-ba-ru-pa-change",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Teachers of this dance warn against: losing chest posture when bending knees",
+      "Teachers of this dance warn against: making side steps massive and messing up weight transfer"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 / ba-change-ba-ru-pa-change.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Cuban Rumba.",
+      "Derived from African Bantu, Yoruba, and Efik traditions, and Spanish coros de clave.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "Binary (2/4, 4/4) or ternary (6/8, 9/8, 3/4)",
+  "rhythm_pattern": "Five-stroke clave pattern",
+  "instruments": [
+   "Claves",
+   "Tumbadoras (quinto, tres dos, tumba)",
+   "Catá",
+   "Palitos"
+  ],
+  "vocal_style": "Call-and-response with introductory diana",
+  "musical_form": "Canto (verse) followed by montuno (chorus)",
+  "mood": [
+   "festive",
+   "rhythmic",
+   "improvisational"
+  ],
+  "sound_description": "Polyrhythmic percussion foundation with a high-pitched lead drum (quinto) improvising over a steady clave beat, accompanied by call-and-response vocals.",
+  "listen_before_composing": [
+   "El vive bien — Alberto Zayas and his Conjunto Afrocubano Lulú Yonkori"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Cuban Rumba (Cuba). Meter Binary (2/4, 4/4) or ternary (6/8, 9/8, 3/4). Rhythm pattern: Five-stroke clave pattern. Instruments: Claves, Tumbadoras (quinto, tres dos, tumba), Catá, Palitos. Vocal style: Call-and-response with introductory diana. Form: Canto (verse) followed by montuno (chorus). Mood: festive, rhythmic, improvisational. It should sound like this: Polyrhythmic percussion foundation with a high-pitched lead drum (quinto) improvising over a steady clave beat, accompanied by call-and-response vocals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "ChDSRU5Na8w",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Traditionally performed in streets, solares, and backyards. Modern performances also occur in theatrical settings and tourist-oriented venues.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABare-bones_quinto_lock.jpg",
+    "https://commons.wikimedia.org/wiki/File%3A12_8_quinto_lock.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABailarines_de_rumba_cubana_en_la_plaza_de_los_trabajadores_de_Camag%C3%BCey%2C_Cuba.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Bare-bones_quinto_lock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Bare-bones_quinto_lock.jpg/1280px-Bare-bones_quinto_lock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Dr clave / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABare-bones_quinto_lock.jpg",
+    "description": "The most sparse form of the alternating tone-slap quinto lock."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/12_8_quinto_lock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/12_8_quinto_lock.jpg/1280px-12_8_quinto_lock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Dr clave / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A12_8_quinto_lock.jpg",
+    "description": "the 12/8 main quinto part for Matanzas-style columbia"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Bailarines_de_rumba_cubana_en_la_plaza_de_los_trabajadores_de_Camag%C3%BCey%2C_Cuba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Bailarines_de_rumba_cubana_en_la_plaza_de_los_trabajadores_de_Camag%C3%BCey%2C_Cuba.jpg/1280px-Bailarines_de_rumba_cubana_en_la_plaza_de_los_trabajadores_de_Camag%C3%BCey%2C_Cuba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Manuel Díaz Reyes / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABailarines_de_rumba_cubana_en_la_plaza_de_los_trabajadores_de_Camag%C3%BCey%2C_Cuba.jpg",
+    "description": "Cuban rumba dancers at the workers square in Camagüey, Cuba."
+   }
+  ],
+  "footage": [
+   {
+    "title": "The Origin and Legacy of the Cuban Rumba",
+    "url": "https://archive.org/details/origin-rumba",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Afro-Latin Series: Rumba Cubana con Ire Elese Abure",
+    "url": "https://archive.org/details/736169",
+    "year": 2016,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Conga drums",
+   "Wooden claves",
+   "Urban courtyards"
+  ],
+  "costume_notes": "Traditionally performed in streets, solares, and backyards. Modern performances also occur in theatrical settings and tourist-oriented venues.",
+  "setting_notes": "Historically an expression of social identity and resistance for oppressed Afro-Cuban communities. It is a secular, festive practice used for social gathering and celebration.",
+  "map": {
+   "country": "Cuba",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4 / ba-change-ba-ru-pa-change",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, back",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "press and then a step",
+   "opposite arm drives the upper body movement",
+   "press change weight"
+  ],
+  "common_mistakes": [
+   "losing chest posture when bending knees",
+   "making side steps massive and messing up weight transfer"
+  ],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Basic step in place",
+    "counts": "press and step",
+    "description": "Press with one foot and step without full weight change on the press."
+   },
+   {
+    "name": "Side step",
+    "counts": "press and step",
+    "description": "Step out to the side while maintaining the press and weight transfer rhythm."
+   },
+   {
+    "name": "Traveling forward/back",
+    "counts": "press and step",
+    "description": "Applying the basic in-place press and weight transfer while moving forward and backward."
+   },
+   {
+    "name": "3-step",
+    "counts": "1-2-3",
+    "description": "Step under your center with movement happening on counts 2 and 3."
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cuban_rumba",
+  "https://www.wikidata.org/wiki/Q388475",
+  "https://es.wikipedia.org/wiki/Rumba",
+  "https://fr.wikipedia.org/wiki/Rumba",
+  "https://pt.wikipedia.org/wiki/Rumba_cubana",
+  "https://de.wikipedia.org/wiki/Afrokubanische_Rumba"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "46de16e5358bcfceb8591fb72b280d04502f1d96a7e081ac0f479aec9dfe22bb",
+ "hero_checked": "pass"
+}

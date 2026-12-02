@@ -2,7 +2,7 @@
  "slug": "kolo-dance",
  "name": "Kolo (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-02T05:13:40Z",
+ "built_at": "2026-12-02T09:33:42Z",
  "researched_at": "2026-12-02T03:17:26Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Kolo (dance). 19th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (HdcACqkWwg4)",
      "Title card: Kolo (dance) · Serbia · 19th century to present"
     ],
     "music": "theme (30 s)"
@@ -112,7 +112,7 @@
      "Watch for Drmeš shake, Glamoč stamp."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (HdcACqkWwg4)",
      "Captions name each signature move as it appears",
      "Formation: Closed circle, open chain moving laterally, spiral, or parallel lines."
     ],
@@ -724,7 +724,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "HdcACqkWwg4",
+   "checked_by_vision_model": true,
+   "title": "Kolo Dance Lesson"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -796,8 +800,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "161 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 161,
+  "source": "178 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 178,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -816,8 +820,8 @@
    "1 2 3 4 5 6",
    "shoulders back",
    "opa",
-   "putar",
-   "atrs"
+   "1-2-3-4-5-6-7-8",
+   "putar"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -832,7 +836,6 @@
   "steps_as_taught": []
  },
  "gaps": [
-  "a hero video",
   "licensed reference footage"
  ],
  "sources": [
@@ -845,6 +848,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "3aa069313664c93b8c3189eff4b901dd101dc4b38e043df945569aa3dafb43f8",
- "hero_checked": null
+ "input_fingerprint": "1513f8fcec9419c583ee9978c01a136f6d976ca21fe6ca017a2ae21ceefa909e",
+ "hero_checked": "pass"
 }

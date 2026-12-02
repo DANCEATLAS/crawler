@@ -556,13 +556,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
@@ -570,6 +566,7 @@
   ],
   "via": {
    "footwork_counts": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
@@ -678,17 +675,148 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "ujREEgxEP7g",
+   "url": "https://www.youtube.com/watch?v=ujREEgxEP7g",
+   "title": "3 Simple Dance Moves for Beginners (Hip Hop Dance Moves Tutorial) | Mihran Kirakosian",
+   "channel": "MihranTV",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8 and 1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:09",
+     "seconds": 9,
+     "segment": "intro",
+     "note": "Welcomes viewers and introduces three basic hip-hop moves for beginners."
+    },
+    {
+     "t": "0:21",
+     "seconds": 21,
+     "segment": "breakdown",
+     "note": "Breaks down move 1: the step touch with bounce and arm variation."
+    },
+    {
+     "t": "1:34",
+     "seconds": 94,
+     "segment": "breakdown",
+     "note": "Breaks down move 2: staying in place while stepping one leg out and in."
+    },
+    {
+     "t": "3:13",
+     "seconds": 193,
+     "segment": "breakdown",
+     "note": "Breaks down move 3: incorporating a slide step."
+    },
+    {
+     "t": "4:24",
+     "seconds": 264,
+     "segment": "music_practice",
+     "note": "Connects and practices all three moves together with counts."
+    },
+    {
+     "t": "6:01",
+     "seconds": 361,
+     "segment": "recap",
+     "note": "Wrap up and call to action for comments."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Step Touch",
+     "counts": "1-8",
+     "description": "Stepping side to side with knee bounce and arm movement."
+    },
+    {
+     "name": "In-Place Step Touch",
+     "counts": "1-8",
+     "description": "Staying centered while one leg steps out and touches in."
+    },
+    {
+     "name": "Slide Step",
+     "counts": "1-8",
+     "description": "Taking a big step out and dragging the other leg in."
+    }
+   ],
+   "cues": [
+    "Keep the beat",
+    "Stay on your toes",
+    "Bend your knees"
+   ],
+   "common_mistakes": [
+    "Becoming very stiff",
+    "Arms not knowing what to do",
+    "Putting legs flat down on the ground instead of staying on toes"
+   ],
+   "safety": [
+    "Make sure the knees are bend"
+   ],
+   "teacher_style": "Mihran Kirakosian teaches in a friendly, encouraging manner, breaking down foundational hip-hop grooves step-by-step. He emphasizes posture, rhythm, and upper-body freedom.",
+   "distinctive_method": "Progressing from simple arm claps to freestyle arm movements while keeping the foundational footwork identical.",
+   "what_works": [
+    "Clear verbal counts and breakdown",
+    "Repetition from multiple angles",
+    "Options for arm movement ranging from simple to relaxed"
+   ],
+   "what_hinders": [
+    "None noted"
+   ],
+   "evidence": [
+    {
+     "start_s": 28,
+     "end_s": 34,
+     "topic": "movement",
+     "observation": "Teacher demonstrates step touch side-to-side facing front with a mirrored perspective.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "exact weight distribution between heels and balls of feet",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 111,
+     "end_s": 116,
+     "topic": "movement",
+     "observation": "Close-up of footwork during step touch from front angle.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "upper body posture during this foot close-up",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 212,
+     "end_s": 220,
+     "topic": "movement",
+     "observation": "Teacher turns to the side profile to demonstrate foot position on toes.",
+     "viewpoint": "side, mirrored",
+     "cannot_infer": "exact balance maintenance over time",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 399,
+     "end_s": 407,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the slide step from a profile view.",
+     "viewpoint": "side, mirrored",
+     "cannot_infer": "floor friction or shoe grip details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 3,
+  "gaps": 2,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/hip-hop.json"
  },
- "fingerprint": "10bcae1fcdbf55dd",
+ "fingerprint": "3a60a16ad72dbd16",
  "updated": "2026-12-02"
 }

@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Ardhamandali half-sitting posture setup
 NARRATION: Chaukam basic stepping pattern
-NARRATION: Count it: count the Carnatic talas bar out loud, then in pairs of bars.
+NARRATION: Count it: taka tina tam taka tina tam taka tina tam tatai tei hi tatta.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Carnatic talas bar out loud, then in pairs of bars. The meter is Carnatic talas.
+NARRATION: Count: taka tina tam taka tina tam taka tina tam tatai tei hi tatta. The meter is Carnatic talas.
 NARRATION: Rhythm pattern: Rhythmic syllables (jatis) and solfa passages set to South Indian percussion..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,10 +122,10 @@ NARRATION: Step 1: Ardhamandali half-sitting posture setup
 NARRATION: Step 2: Chaukam basic stepping pattern
 NARRATION: Footwork from the sources: Dynamic adavus including Chaukam, Katteranatu, Kuppi Adugu, Ontaduvu, Jaraduvu, and Pakkanatu.
 NARRATION: Drill: Hold the ardhamandali half-squat stance
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions of every step before moving on
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Carnatic talas bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: taka tina tam taka tina tam taka tina tam tatai tei hi tatta · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Katteranatu footwork unit
@@ -133,7 +133,7 @@ NARRATION: Step 4: Kuppi Adugu movement
 NARRATION: Drill: Practice basic rhythm steps (Chaukam)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the Carnatic talas bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: taka tina tam taka tina tam taka tina tam tatai tei hi tatta · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -151,7 +151,7 @@ OPTIONS: Seated or supported option: Seated upper-body mudra and facial expressi
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Carnatic talas bar out loud, then in pairs of bars.
+NARRATION: Count-in: taka tina tam taka tina tam taka tina tam tatai tei hi tatta.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -182,7 +182,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Carnatic talas bar out loud, then in pairs of bars. The meter is Carnatic talas.
+NARRATION: Count: taka tina tam taka tina tam taka tina tam tatai tei hi tatta. The meter is Carnatic talas.
 NARRATION: Rhythm pattern: Rhythmic syllables (jatis) and solfa passages set to South Indian percussion..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -193,10 +193,10 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Tarangam brass plate balance progression
 NARRATION: Drill: Execute basic mudras with eye movements
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions of every step before moving on
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Carnatic talas bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: taka tina tam taka tina tam taka tina tam tatai tei hi tatta · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Tarangam: Dancing while balancing atop the raised rim of a brass plate, often while carrying a pot of water on the head.
@@ -204,7 +204,7 @@ NARRATION: Drill: Perform a short daru character introduction sequence
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the Carnatic talas bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: taka tina tam taka tina tam taka tina tam tatai tei hi tatta · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -222,7 +222,7 @@ OPTIONS: Seated or supported option: Seated upper-body mudra and facial expressi
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Carnatic talas bar out loud, then in pairs of bars.
+NARRATION: Count-in: taka tina tam taka tina tam taka tina tam tatai tei hi tatta.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Expansive stage movements with dynamic spatial patterns ranging from solo positioning to large theatrical ensembles.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -253,7 +253,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Carnatic talas bar out loud, then in pairs of bars. The meter is Carnatic talas.
+NARRATION: Count: taka tina tam taka tina tam taka tina tam tatai tei hi tatta. The meter is Carnatic talas.
 NARRATION: Rhythm pattern: Rhythmic syllables (jatis) and solfa passages set to South Indian percussion..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -265,10 +265,10 @@ NEEDS: tempo
 NARRATION: Step 1: Kuppi Adugu movement
 NARRATION: Step 2: Tarangam brass plate balance progression
 NARRATION: Drill: Step securely onto a brass plate balance setup
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions of every step before moving on
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Carnatic talas bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: taka tina tam taka tina tam taka tina tam tatai tei hi tatta · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Tarangam: Dancing while balancing atop the raised rim of a brass plate, often while carrying a pot of water on the head.
@@ -276,7 +276,7 @@ NARRATION: Drill: Combine plate footwork with sustained upper body fluidity
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the Carnatic talas bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: taka tina tam taka tina tam taka tina tam tatai tei hi tatta · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -294,7 +294,7 @@ OPTIONS: Seated or supported option: Seated upper-body mudra and facial expressi
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Carnatic talas bar out loud, then in pairs of bars.
+NARRATION: Count-in: taka tina tam taka tina tam taka tina tam tatai tei hi tatta.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Expansive stage movements with dynamic spatial patterns ranging from solo positioning to large theatrical ensembles.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -331,9 +331,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: count the Carnatic talas bar out loud, then in pairs of bars
-Demonstration: front view, then back view (student's perspective); slow, then half tempo, then full tempo; three repetitions of every step before moving on
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: taka tina tam taka tina tam taka tina tam tatai tei hi tatta
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: taka tina tam; tatta tam tei hi
 
 Sources (7): https://en.wikipedia.org/wiki/Kuchipudi; https://www.wikidata.org/wiki/Q1145471; https://es.wikipedia.org/wiki/Kuchipudi; https://fr.wikipedia.org/wiki/Kuchipudi; https://pt.wikipedia.org/wiki/Kuchipudi; https://de.wikipedia.org/wiki/Kuchipudi; https://archive.org/details/kuchipudidance00cent

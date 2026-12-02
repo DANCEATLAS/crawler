@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kabuki",
  "name": "Kabuki",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "JP"
@@ -12,7 +12,9 @@
   "name": "Kabuki",
   "country": "Japan",
   "country_code": "JP",
+  "flag_emoji": "🇯🇵",
   "region": "Japan",
+  "family": "classical-court",
   "era": "Early Edo period, c. 1603 (founded by Izumo no Okuni)",
   "tagline": "Stylized Japanese classical theatre fusing drama, music and dance",
   "profile": "Kabuki is a classical form of Japanese theatre mixing dramatic performance with traditional dance, known for heavily stylised acting, lavish costumes and elaborate kumadori makeup (Wikipedia). It is thought to have originated in the early Edo period when Izumo no Okuni formed a female dance troupe performing in Kyoto around 1603; after women were banned in 1629 it became all-male, with onnagata specialists playing female roles (Wikipedia). Dance is integral through shosagoto dance pieces, alongside jidaimono history plays and sewamono domestic plays (Artelino). UNESCO proclaimed Kabuki a Masterpiece in 2005 and inscribed it on the Representative List in 2008 (UNESCO).",
@@ -31,7 +33,14 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Kabuki",
-   "https://ich.unesco.org/en/RL/kabuki-theatre-00163"
+   "https://ich.unesco.org/en/RL/kabuki-theatre-00163",
+   "https://www.wikidata.org/wiki/Q199701",
+   "https://es.wikipedia.org/wiki/Kabuki",
+   "https://fr.wikipedia.org/wiki/Kabuki",
+   "https://pt.wikipedia.org/wiki/Kabuki",
+   "https://de.wikipedia.org/wiki/Kabuki",
+   "https://ich.unesco.org/en/RL/00163",
+   "https://archive.org/details/ERIC_ED236712"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Kabuki",
   "wikidata_qid": "Q199701",
@@ -81,11 +90,410 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.55,
+  "last_researched_at": "2026-12-02T07:50:31Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Kabuki emerged in the early Edo period, around 1603, when Izumo no Okuni, a shrine maiden, performed a new style of dance drama on a makeshift stage in the dry bed of the Kamo River in Kyoto. Initially, these performances were ensemble pieces featuring female dancers who played both male and female roles in comic sketches about everyday life. The art form quickly gained popularity, but its association with the red-light districts and the perceived indecency of its performers led the shogunate to ban women from the stage in 1629. Following this, young boys performed the roles, but they were also eventually banned due to similar concerns regarding morality and public order. By the mid-17th century, the tradition stabilized into 'yaro-kabuki' (men's kabuki), performed exclusively by adult males. This shift necessitated the development of the 'onnagata' role, where male actors specialized in portraying women with refined movements and falsetto voices. During the Genroku period (1673–1735), the structure of kabuki plays became formalized, and the art form began to share a symbiotic relationship with bunraku (puppet theatre). Playwrights like Chikamatsu Monzaemon contributed significant works that remain in the repertoire today. The 18th century saw the introduction of sophisticated stage technology, including revolving stages and trapdoors, which enhanced the visual spectacle. The performance style is defined by two primary acting modes: 'aragoto' (rough style), characterized by exaggerated gestures, makeup, and costumes, and 'wagoto' (soft style), which is more realistic and focused on romantic or domestic narratives. A central element of the performance is the 'mie' pose, a striking, frozen posture used to emphasize a character's emotional peak or identity. The 'hanamichi,' a footbridge extending through the audience, allows for dramatic entrances and exits, physically connecting the performers to the spectators. Throughout the Meiji period and into the modern era, kabuki adapted to changing social conditions, with actors working to elevate its reputation among the upper classes while maintaining its traditional roots. UNESCO inscribed Kabuki theatre on the Representative List of the Intangible Cultural Heritage of Humanity in 2008, acknowledging its outstanding universal value.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/SharakuTwoActors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/48/SharakuTwoActors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 671,
+    "height": 1077,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASharakuTwoActors.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Okuni_kabuki_byobu-zu_cropped_and_enhanced.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/75/Okuni_kabuki_byobu-zu_cropped_and_enhanced.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 624,
+    "height": 934,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AOkuni_kabuki_byobu-zu_cropped_and_enhanced.jpg",
+    "description": "Izumo no Okuni (from Okuni Kabuki-zu Byōbu, a six-panel screen, a collection of Kyoto National Museum)."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Odori_Keiy%C5%8D_Edo-e_no_sakae_by_Toyokuni_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Odori_Keiy%C5%8D_Edo-e_no_sakae_by_Toyokuni_III.jpg/1280px-Odori_Keiy%C5%8D_Edo-e_no_sakae_by_Toyokuni_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2570,
+    "height": 1167,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "三代目歌川豐國 / Toyokuni Utagawa III / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AOdori_Keiy%C5%8D_Edo-e_no_sakae_by_Toyokuni_III.jpg",
+    "description": "Odori-keiyō Edo-e no Sakae by Toyokuni Utagawa III, depicting the July 1858 production of Shibaraku."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Kanadehon_Ch%C5%ABshingura_by_Toyokuni_Utagawa_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Kanadehon_Ch%C5%ABshingura_by_Toyokuni_Utagawa_III.jpg/1280px-Kanadehon_Ch%C5%ABshingura_by_Toyokuni_Utagawa_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2936,
+    "height": 1410,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Utagawa Kunisada / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKanadehon_Ch%C5%ABshingura_by_Toyokuni_Utagawa_III.jpg",
+    "description": "Kanadehon Chūshingura, by Toyokuni Utagawa III (the March 1849 production at Edo Nakamura-za)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Heike_Ny%C5%8Dgo-ga-shima_by_Shibakuni_and_Hokush%C5%AB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Heike_Ny%C5%8Dgo-ga-shima_by_Shibakuni_and_Hokush%C5%AB.jpg/1280px-Heike_Ny%C5%8Dgo-ga-shima_by_Shibakuni_and_Hokush%C5%AB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3629,
+    "height": 1328,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "西光亭芝國・春好齋北洲 / Shibakuni Saikōtei &amp; Hokushū Shunkōsai / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHeike_Ny%C5%8Dgo-ga-shima_by_Shibakuni_and_Hokush%C5%AB.jpg",
+    "description": "“Heike Nyogo-ga-shima: The memorial production for the late Ichikawa Danzō IV” a set of four ukiyoe prints by Saikōtei Shibakuni &amp; Shunkōsai Hokushū, depicting the September 1824 production of Heike Nyogo-ga-shima at Osaka Kado-za"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Kyoto_Minamiza_2010-7_hanamichi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Kyoto_Minamiza_2010-7_hanamichi.JPG/1280px-Kyoto_Minamiza_2010-7_hanamichi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1936,
+    "height": 1296,
+    "license": "GFDL",
+    "license_url": "http://www.gnu.org/copyleft/fdl.html",
+    "attribution": "Sumire-Lover / Wikimedia Commons / GFDL",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKyoto_Minamiza_2010-7_hanamichi.JPG",
+    "description": "京都四條南座"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Brooklyn_Museum_-_Kabuki_Scene_%28Diptych%29_-85.282.6a-_Hokushu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Brooklyn_Museum_-_Kabuki_Scene_%28Diptych%29_-85.282.6a-_Hokushu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1143,
+    "height": 1536,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Utagawa Yoshitaki / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABrooklyn_Museum_-_Kabuki_Scene_%28Diptych%29_-85.282.6a-_Hokushu.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Kabuki-za_Theatre_2013_1125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Kabuki-za_Theatre_2013_1125.jpg/1280px-Kabuki-za_Theatre_2013_1125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3200,
+    "height": 2400,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Tak1701d / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKabuki-za_Theatre_2013_1125.jpg",
+    "description": "Kabuki-za theatre in Ginza, Tokyo"
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "related_slugs": [
    "noh",
    "buyo"
   ]
  },
- "fingerprint": "b5096448d3de7e2d",
- "updated": "2026-11-25"
+ "profile": {
+  "sections": {
+   "origins_and_history": "Founded in 1603 by Izumo no Okuni in Kyoto, kabuki began as a female-led dance drama. After bans on women (1629) and young boys (1652), it became an all-male art form. The Genroku period (1673–1735) saw the formalization of play structures and the rise of the aragoto and wagoto acting styles.",
+   "how_it_is_danced": "Performances are highly stylized, emphasizing specific postures and movements. The 'mie' pose is a signature technique where the actor freezes to establish character. Actors use the 'hanamichi' to move through the audience. Technique includes specific vocal styles, such as the falsetto used by onnagata, and precise, codified gestures.",
+   "music_and_instruments": "Kabuki music accompanies the drama and is played on traditional instruments. The shamisen is a central instrument. Music is integral to the performance, supporting the mood and rhythm of the actors' movements.",
+   "costume_and_setting": "Costumes are lavish and highly decorated. Performers use 'kumadori' makeup—a mask-like, elaborate style—to indicate character types. Stages feature revolving platforms, trapdoors, and the 'hanamichi' (flower path) walkway.",
+   "occasions_and_meaning": "Kabuki was originally popular entertainment for townspeople in the Edo period. It explores historical events (jidaimono), domestic life (sewamono), and dance pieces (shosagoto), focusing on moral conflicts and relationships.",
+   "notable_figures": "Izumo no Okuni (founder), Ichikawa Danjūrō I (aragoto style, mie pose, kumadori), Sakata Tōjūrō I (wagoto style), Chikamatsu Monzaemon (playwright), Bandō Tamasaburō V (onnagata).",
+   "regional_variants": "While Edo (Tokyo) favored the rougher aragoto style, the Kamigata region (Kyoto/Osaka) preferred the softer wagoto style. Local troupes like the Ōshika Kabuki continue to perform in rural areas.",
+   "lineage": "Kabuki evolved from early dance dramas, influenced by Noh and Kyogen, and developed in parallel with Bunraku puppet theatre."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Mie pose: striking a frozen, dramatic posture",
+    "Hanamichi walk: stylized movement along the footbridge"
+   ],
+   "rhythm": "not described in sources",
+   "formation": "Stage with hanamichi extending into the audience",
+   "level_notes": "Technique requires years of training in family-based schools."
+  },
+  "claims": [
+   {
+    "text": "Kabuki originated in 1603 when Izumo no Okuni formed a female dance troupe.",
+    "source": "https://en.wikipedia.org/wiki/Kabuki"
+   },
+   {
+    "text": "Women were banned from performing in 1629.",
+    "source": "https://en.wikipedia.org/wiki/Kabuki"
+   },
+   {
+    "text": "The mie pose is a characteristic pose used to establish a character.",
+    "source": "https://ich.unesco.org/en/RL/00163"
+   },
+   {
+    "text": "The hanamichi is a footbridge that extends into the audience.",
+    "source": "https://ich.unesco.org/en/RL/00163"
+   },
+   {
+    "text": "The word kabuki is believed to derive from the verb kabuku, meaning 'to lean' or 'to be out of the ordinary'.",
+    "source": "https://en.wikipedia.org/wiki/Kabuki"
+   },
+   {
+    "text": "Kabuki was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity in 2008.",
+    "source": "https://en.wikipedia.org/wiki/Kabuki"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:SharakuTwoActors.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/SharakuTwoActors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/48/SharakuTwoActors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 671,
+    "height": 1077,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "",
+    "description": "",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASharakuTwoActors.jpg",
+    "attribution": "Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Okuni kabuki byobu-zu cropped and enhanced.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Okuni_kabuki_byobu-zu_cropped_and_enhanced.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/75/Okuni_kabuki_byobu-zu_cropped_and_enhanced.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 624,
+    "height": 934,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Unknown authorUnknown author",
+    "description": "Izumo no Okuni (from Okuni Kabuki-zu Byōbu, a six-panel screen, a collection of Kyoto National Museum).",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AOkuni_kabuki_byobu-zu_cropped_and_enhanced.jpg",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Odori Keiyō Edo-e no sakae by Toyokuni III.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Odori_Keiy%C5%8D_Edo-e_no_sakae_by_Toyokuni_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Odori_Keiy%C5%8D_Edo-e_no_sakae_by_Toyokuni_III.jpg/1280px-Odori_Keiy%C5%8D_Edo-e_no_sakae_by_Toyokuni_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2570,
+    "height": 1167,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "三代目歌川豐國 / Toyokuni Utagawa III",
+    "description": "Odori-keiyō Edo-e no Sakae by Toyokuni Utagawa III, depicting the July 1858 production of Shibaraku.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AOdori_Keiy%C5%8D_Edo-e_no_sakae_by_Toyokuni_III.jpg",
+    "attribution": "三代目歌川豐國 / Toyokuni Utagawa III / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Kanadehon Chūshingura by Toyokuni Utagawa III.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Kanadehon_Ch%C5%ABshingura_by_Toyokuni_Utagawa_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Kanadehon_Ch%C5%ABshingura_by_Toyokuni_Utagawa_III.jpg/1280px-Kanadehon_Ch%C5%ABshingura_by_Toyokuni_Utagawa_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2936,
+    "height": 1410,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Utagawa Kunisada",
+    "description": "Kanadehon Chūshingura, by Toyokuni Utagawa III (the March 1849 production at Edo Nakamura-za)",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKanadehon_Ch%C5%ABshingura_by_Toyokuni_Utagawa_III.jpg",
+    "attribution": "Utagawa Kunisada / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Heike Nyōgo-ga-shima by Shibakuni and Hokushū.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Heike_Ny%C5%8Dgo-ga-shima_by_Shibakuni_and_Hokush%C5%AB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Heike_Ny%C5%8Dgo-ga-shima_by_Shibakuni_and_Hokush%C5%AB.jpg/1280px-Heike_Ny%C5%8Dgo-ga-shima_by_Shibakuni_and_Hokush%C5%AB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3629,
+    "height": 1328,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "西光亭芝國・春好齋北洲 / Shibakuni Saikōtei &amp; Hokushū Shunkōsai",
+    "description": "“Heike Nyogo-ga-shima: The memorial production for the late Ichikawa Danzō IV” a set of four ukiyoe prints by Saikōtei Shibakuni &amp; Shunkōsai Hokushū, depicting the September 1824 production of Heike Nyogo-ga-shima at Osaka Kado-za",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHeike_Ny%C5%8Dgo-ga-shima_by_Shibakuni_and_Hokush%C5%AB.jpg",
+    "attribution": "西光亭芝國・春好齋北洲 / Shibakuni Saikōtei &amp; Hokushū Shunkōsai / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Kyoto Minamiza 2010-7 hanamichi.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Kyoto_Minamiza_2010-7_hanamichi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Kyoto_Minamiza_2010-7_hanamichi.JPG/1280px-Kyoto_Minamiza_2010-7_hanamichi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1936,
+    "height": 1296,
+    "license": "GFDL",
+    "license_url": "http://www.gnu.org/copyleft/fdl.html",
+    "artist": "Sumire-Lover",
+    "description": "京都四條南座",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKyoto_Minamiza_2010-7_hanamichi.JPG",
+    "attribution": "Sumire-Lover / Wikimedia Commons / GFDL"
+   },
+   {
+    "title": "File:Brooklyn Museum - Kabuki Scene (Diptych) -85.282.6a- Hokushu.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Brooklyn_Museum_-_Kabuki_Scene_%28Diptych%29_-85.282.6a-_Hokushu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Brooklyn_Museum_-_Kabuki_Scene_%28Diptych%29_-85.282.6a-_Hokushu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1143,
+    "height": 1536,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Utagawa Yoshitaki",
+    "description": "",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABrooklyn_Museum_-_Kabuki_Scene_%28Diptych%29_-85.282.6a-_Hokushu.jpg",
+    "attribution": "Utagawa Yoshitaki / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Kabuki-za Theatre 2013 1125.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Kabuki-za_Theatre_2013_1125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Kabuki-za_Theatre_2013_1125.jpg/1280px-Kabuki-za_Theatre_2013_1125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3200,
+    "height": 2400,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Tak1701d",
+    "description": "Kabuki-za theatre in Ginza, Tokyo",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKabuki-za_Theatre_2013_1125.jpg",
+    "attribution": "Tak1701d / Wikimedia Commons / Public domain"
+   }
+  ],
+  "gaps": [
+   "Detailed footwork and specific movement counts are not described in the sources.",
+   "Specific musical notation or rhythm patterns are not provided in the sources."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "Shamisen"
+   ],
+   "vocal_style": "Monotone voice and falsetto for onnagata roles",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "dramatic",
+    "stylized"
+   ],
+   "reference_recordings": [],
+   "sound_description": "Accompanied by traditional instruments and monotone vocal delivery."
+  },
+  "movement_profile": {
+   "posture": "Highly stylized and codified",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Uses the hanamichi (footbridge) extending into the audience",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "Mie",
+     "description": "A characteristic pose where the actor holds a frozen posture to establish his character."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "advanced",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Art of the Lean: Kabuki",
+   "logline": "Explore the history and stylized performance of Japan's most iconic theatrical tradition.",
+   "beats": [
+    "Introduction to Izumo no Okuni and the origins in the Kamo River bed.",
+    "The transition from female-led troupes to all-male yaro-kabuki.",
+    "The significance of the Genroku period in formalizing the art.",
+    "Demonstration of the mie pose and kumadori makeup.",
+    "The role of the hanamichi in connecting actors to the audience.",
+    "Modern-day preservation and the role of onnagata."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Understand the mie pose",
+     "drills": [
+      "Observation of historical mie prints",
+      "Mimicking basic hand gestures"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Kumadori makeup",
+    "Hanamichi walkway",
+    "Traditional wooden theatre architecture"
+   ],
+   "instructor_persona": "A trained kabuki actor or theatre historian",
+   "music_cue": "Shamisen-led traditional ensemble"
+  },
+  "connections": [
+   {
+    "name": "Bunraku",
+    "relation": "shares_music",
+    "note": "Kabuki and Bunraku (puppet theatre) mutually influenced each other's development during the Genroku period."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Not derivable yet",
+    "standing_version": "Not derivable yet",
+    "tempo_and_range": "Not derivable yet",
+    "counts": "Not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "Not derivable yet",
+    "duration_minutes": "Not derivable yet",
+    "counts": "Not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-02T07:50:31Z",
+  "qc_score": 9.55
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 7,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ]
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/kabuki.json"
+ },
+ "fingerprint": "c186ddf7ca197338",
+ "updated": "2026-12-02"
 }

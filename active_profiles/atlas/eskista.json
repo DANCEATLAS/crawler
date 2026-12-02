@@ -1,13 +1,83 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "foot movements are relatively small and often reduced to simple steps",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "rapid, rhythmic movements of the upper body, particularly the shoulders, but also the chest, head, and neck",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "vertical wave movements of the upper body",
+      "signature_moves": [
+        {
+          "description": "rapid, rhythmic rolling and bouncing of the shoulders",
+          "name": "shoulder roll and bounce"
+        },
+        {
+          "description": "vertical wave movements of the upper body",
+          "name": "vertical upper body wave"
+        }
+      ],
+      "tempo_feel": "rapid",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "vibrant",
+        "festive",
+        "joyful"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "Kassmasse",
+          "title": "Maleda"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Traditional Amhara music and modern Ethiopian music incorporating rhythmic upper-body performance styles.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Simple foot steps",
+        "Vertical wave movements of the upper body",
+        "Rapid shoulder rolling and bouncing",
+        "Chest, head, and neck isolations"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b5544af01bda53121c58d748f693fa1cddfcd715221a973a7845743a373c72b1",
+  "fingerprint": "12d9737b5242db646fff45c599f580d1bdc8a0209f8490b7a06c14a48e687e61",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +85,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: formation_and_space, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +103,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How are the vertical upper body waves coordinated with simple foot steps during instructional delivery? Evidence needed: Field recordings of Amhara dance instructors demonstrating basic eskista technique."
     ]
   },
   "id": "atlas:eskista",
@@ -45,8 +115,18 @@
   ],
   "music_options": [],
   "name": "Eskista",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "7c6842b256d48692",
+      "next_evidence": "Field recordings of Amhara dance instructors demonstrating basic eskista technique.",
+      "question": "How are the vertical upper body waves coordinated with simple foot steps during instructional delivery?",
+      "source": "https://en.wikipedia.org/wiki/Eskista",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources note footwork is reduced to simple steps but do not detail exact coordination or timing counts."
+    }
+  ],
+  "research_file": "research_results/eskista.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +138,8 @@
   "slug": "eskista",
   "sources": [
     "https://en.wikipedia.org/wiki/Eskista",
-    "https://lakewood-center.org/ohbd-behind-the-art/"
+    "https://www.wikidata.org/wiki/Q12409005",
+    "https://de.wikipedia.org/wiki/Eskista"
   ],
   "state": "researching",
   "video_evidence": []

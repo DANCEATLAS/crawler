@@ -1,6 +1,6 @@
 {
  "slug": "sanding",
- "qc_at": "2026-11-28T18:48:20Z",
+ "qc_at": "2026-12-02T08:14:58Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": false,
-   "detail": "sacred=True cues=['ritual', 'ceremon']"
+   "detail": "sacred=True cues=['ritual', 'ceremon'] read=None"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "publish",
   "notes": "Extremely well-researched, accurate profile covering the history, technique, and key figures of sand dancing."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": true,
+ "restriction": null,
  "reasons": [
   "sacred_handled",
   "judge_score=10.0",

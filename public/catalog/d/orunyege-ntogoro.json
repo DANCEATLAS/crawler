@@ -418,11 +418,90 @@
   ],
   "via": {
    "arms": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "vgm6HOkS5hA",
+   "url": "https://www.youtube.com/watch?v=vgm6HOkS5hA",
+   "title": "Learn Runyege Moves with Us!",
+   "channel": "Bumu Cultural Performers ",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "the rhythm is dictated by the drum beats rather than verbal ",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "The group performs the dance together to the rhythm of the drums."
+    },
+    {
+     "t": "0:20",
+     "seconds": 20,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates specific footwork and arm movements for the students to follow."
+    },
+    {
+     "t": "1:32",
+     "seconds": 92,
+     "segment": "follow_along",
+     "note": "The students practice the movements in pairs, following the teacher's lead."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Runyege step",
+     "counts": "drum-driven",
+     "description": "A rhythmic stepping movement with coordinated arm swings."
+    }
+   ],
+   "cues": [
+    "Follow the rhythm",
+    "Watch my feet",
+    "Keep moving"
+   ],
+   "teacher_style": "The teacher leads by example, demonstrating the steps alongside the students in a group setting. They provide minimal verbal instruction, focusing instead on rhythmic movement and visual imitation.",
+   "distinctive_method": "The teacher uses a purely observational approach, relying on the students to pick up the steps through imitation and rhythmic alignment with the music.",
+   "what_works": [
+    "The visual demonstration is clear and easy to follow.",
+    "The repetitive nature of the movements helps with learning."
+   ],
+   "what_hinders": [
+    "Lack of verbal explanation for the steps.",
+    "The fast pace of the music might be challenging for beginners."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The group is performing a synchronized dance with rhythmic footwork and arm movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 20,
+     "end_s": 30,
+     "topic": "teaching",
+     "observation": "The teacher is demonstrating the footwork while the students observe and attempt to mimic the movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "H_2lVBWAH3U",
@@ -477,6 +556,6 @@
   "polished": false,
   "file": "episodes/orunyege-ntogoro.json"
  },
- "fingerprint": "d3db1824e2aae1eb",
+ "fingerprint": "9fa67260a287c873",
  "updated": "2026-12-02"
 }

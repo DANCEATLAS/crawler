@@ -332,10 +332,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 2-3 and
-Demonstration: views used by most teachers: back; tempo progression: slow → full
-Cues: bang; step; treble; hop back
+Demonstration: views used by most teachers: back, front; tempo progression: slow → full
+Cues: bang; step; treble; hop back; let's try this all together
 Common mistakes the studied teachers name: dropping heels and creating extra sounds that muddy the rhythm
 
 Sources (6): https://en.wikipedia.org/wiki/Reel_(dance); https://www.wikidata.org/wiki/Q118120; https://es.wikipedia.org/wiki/Reel; https://fr.wikipedia.org/wiki/Reel; https://de.wikipedia.org/wiki/Reel; https://it.wikipedia.org/wiki/Reel

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "casino-cuban",
  "name": "Casino",
- "state": "listed",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CU"
@@ -12,11 +12,13 @@
   "name": "Casino",
   "country": "Cuba",
   "country_code": "CU",
+  "flag_emoji": "🇨🇺",
   "region": "Havana",
+  "family": "african-diaspora",
   "era": "1950s",
-  "tagline": "Cuban-style salsa, basis of Rueda de Casino.",
-  "profile": "Casino (known since the 1970s as Cuban salsa / salsa cubana) is a partner dance developed in Havana in the early-to-mid 1950s, named after the casinos deportivos dance halls. A circular (rather than slotted) partner dance, it fuses Son Cubano footwork with figures from Cuban mambo, cha-cha-cha, rumba guaguanco and North American jive, traditionally danced contratiempo. Dancers improvise references to Afro-Cuban folklore (Orisha gestures, rumba). It is the basis of Rueda de Casino, a round dance with a caller and frequent partner changes (English Wikipedia).",
-  "insight": "Casino's spontaneous integration of Afro-Cuban dance vocabulary (rumba, Orisha gestures) within a partner dance distinguishes it sharply from the slotted, linear North American salsa styles (English Wikipedia).",
+  "tagline": "A circular Cuban partner dance integrating Afro-Cuban folklore and social improvisation.",
+  "profile": "Casino, also known as Cuban salsa, is a partner dance originating in Havana during the 1950s. It is characterized by its circular movement, the integration of Afro-Cuban folklore, and its roots in Son Cubano. Unlike linear salsa styles, Casino emphasizes spontaneous improvisation and complex partner interplay.",
+  "insight": "Casino is a circular partner dance from 1950s Havana that integrates Afro-Cuban Rumba and Orisha gestures into social dance, distinct from the linear, slotted styles of North American salsa.",
   "aliases": [
    "Cuban salsa",
    "salsa cubana",
@@ -29,7 +31,14 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Cuban_salsa",
-   "https://en.wikipedia.org/wiki/Rueda_de_Casino"
+   "https://en.wikipedia.org/wiki/Rueda_de_Casino",
+   "https://www.wikidata.org/wiki/Q1744659",
+   "https://es.wikipedia.org/wiki/Salsa_(estilo_cubano)",
+   "https://fr.wikipedia.org/wiki/Salsa_(style_cubain)",
+   "https://de.wikipedia.org/wiki/Klassisch-kubanischer_Stil",
+   "https://it.wikipedia.org/wiki/Salsa_cubana",
+   "https://archive.org/details/beautejada00valv",
+   "https://archive.org/details/alittlegarrison01bilsgoog"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cuban_salsa",
   "wikidata_qid": "Q1744659",
@@ -43,10 +52,41 @@
   },
   "lat": 23.1136,
   "lng": -82.3666,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-02T07:35:04Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Casino, often referred to as Cuban salsa or salsa cubana, emerged in Havana during the mid-1950s. The dance takes its name from the 'casinos deportivos', which were the social clubs and dance halls where the style was first cultivated by the Cuban middle class. Historically, Casino evolved from Son Cubano, incorporating figures from Cuban Mambo, Cha-cha-cha, Rumba Guaguancó, and North American Jive. Unlike the linear, slotted styles of salsa that became popular in North America and Europe, Casino is fundamentally a circular dance. Partners move around a common center, creating intricate patterns of arms and body movement that emphasize a continuous, fluid rotation rather than a back-and-forth track.\n\nThe technical foundation of Casino is deeply rooted in the broader Afro-Caribbean cultural context. A defining feature is the integration of Afro-Cuban dance vocabulary, including gestures and movements from Orisha worship and Rumba. Dancers frequently incorporate these elements spontaneously, reflecting a 'sabor' or flavor that prioritizes the feeling of the music over rigid mechanical execution. In traditional practice, Casino was danced 'contratiempo', meaning dancers emphasized the fourth and eighth beats of the clave pattern, though modern practice often favors 'a tiempo', stepping on the first and fifth beats. The basic step, known as 'guapea' or 'pausa', involves the leader dragging their left foot backward, a movement that contrasts with the forward-stepping basic of other salsa styles.\n\nSocially, Casino is an expression of Cuban popular culture. It is not merely a performance but a form of social interaction that allows for teasing, sexual interplay, and individual expression. Men, in particular, often adopt a 'macho' persona, using the dance to show off and attract attention, a behavior influenced by the Guaguancó tradition. During percussion solos, partners may break away to perform 'despelote', an advanced styling where they dance in close proximity without touching, using hip and shoulder gyrations to engage in a playful, non-contact dialogue. This focus on individual styling and spontaneous improvisation distinguishes Casino from the ballroom-influenced styles where the male acts as a static frame for the female dancer.\n\nThe Rueda de Casino is perhaps the most recognizable group form of the dance. Developed in Havana, it features couples dancing in a circle (a 'rueda' or wheel) and performing synchronized figures called out by a leader. This structure necessitates a high degree of coordination and allows for frequent partner changes, making it a highly social and communal activity. While the Rueda is popular globally, it is often misidentified by international dance schools as 'salsa rueda' or 'casino rueda'.\n\nFollowing the Cuban Revolution and subsequent migration, Casino spread to Miami, where it evolved into a distinct 'Miami Cuban-style salsa'. This variant incorporates American show-style elements while maintaining the circularity and the 'atras' or diagonal back-breaking steps. Despite the emergence of these regional variants, the core of Casino remains its connection to the Afro-Cuban heritage and its function as a vibrant, living social practice. Whether danced as a couple ('parejas') or in a group ('rueda'), Casino remains a testament to the enduring influence of Cuban musical and dance traditions on the global stage.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Troupe_salsa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/87/Troupe_salsa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 700,
+    "height": 525,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATroupe_salsa.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/CUBA_Havana_-_salsa_Anthony_and_Steph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/CUBA_Havana_-_salsa_Anthony_and_Steph.jpg/1280px-CUBA_Havana_-_salsa_Anthony_and_Steph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3072,
+    "height": 2304,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Anthonydpadgett / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACUBA_Havana_-_salsa_Anthony_and_Steph.jpg",
+    "description": "CUBA Havana - salsa Anthony and Steph"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -102,6 +142,229 @@
    "rueda-de-casino",
    "son-cubano"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Casino originated in 1950s Havana, named after the 'casinos deportivos' dance halls. It evolved from Son Cubano, integrating elements of Mambo, Cha-cha-cha, and Rumba. Following the 1959 Cuban Revolution, the dance spread to Miami and internationally, evolving into various styles including the Miami Cuban-style salsa.",
+   "how_it_is_danced": "Casino is a circular partner dance. Dancers move around a common center rather than in a slot. The basic step, 'guapea', involves the leader dragging the left foot backward. Dancers incorporate Afro-Cuban isolations, Rumba gestures, and Orisha-inspired movements. In Rueda de Casino, couples form a circle and execute called figures with frequent partner changes.",
+   "music_and_instruments": "Music for Casino is typically Cuban popular music, including Son and Timba. Key instruments include the clave (two wooden sticks), congas, timbales, piano, tres guitar, bongos, bass, maracas, and güiro. The music is polyrhythmic, and dancers often contribute to this pattern through their movements.",
+   "costume_and_setting": "Historically associated with the 'casinos deportivos' of 1950s Havana. Today, it is performed in social dance settings, clubs, and community gatherings. There is no specific costume, but the dance is characterized by a playful, social atmosphere.",
+   "occasions_and_meaning": "Casino is an expression of Cuban social culture, centering on music and community. It involves interplay between genders, teasing, and the demonstration of 'sabor'. It is a way to find a partner and engage in social conquest, deeply rooted in the Afro-Caribbean cultural context.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "Miami Cuban-style salsa (incorporates American show-style elements and diagonal back-breaking steps); Rueda de Casino (group circle dance with a caller).",
+   "lineage": "Direct descendant of Son Cubano; influenced by Mambo, Cha-cha-cha, Rumba Guaguancó, and North American Jive."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Guapea (leader drags left foot backward)",
+    "Pausa (a tap or pause on the 4th and 8th beats)"
+   ],
+   "rhythm": "4/4 time, often counted as 1, 2, 3, (pause), 5, 6, 7, (pause).",
+   "formation": "Circular partner dance or Rueda (circle of couples).",
+   "level_notes": "Intermediate: requires understanding of Afro-Cuban isolations and partner leading."
+  },
+  "claims": [
+   {
+    "text": "Casino takes its name from casinos deportivos, the dance halls popular among better-off, white Cubans during the mid-1950s and onwards where the style was first created and popularised.",
+    "source": "https://en.wikipedia.org/wiki/Cuban_salsa"
+   },
+   {
+    "text": "Casino traces its roots as a partner dance from Son Cubano, which was fused with partner figures borrowed from Cuban Mambo, Cuban Cha Cha Cha, Rumba Guaguancó, and North American Jive.",
+    "source": "https://en.wikipedia.org/wiki/Cuban_salsa"
+   },
+   {
+    "text": "Casino is a 'circular' salsa, in which the dancers turn around each other, recalling the East Coast Swing.",
+    "source": "https://it.wikipedia.org/wiki/Salsa_cubana"
+   },
+   {
+    "text": "Casino is closely intertwined with Afro-Cuban dance traditions, and dancers frequently integrate movements, gestures, and extended passages from Orisha and Rumba",
+    "source": "https://en.wikipedia.org/wiki/Cuban_salsa"
+   },
+   {
+    "text": "One of them, known as guapea (also known as pausa or swagger) among other attested names, involves the leader lead performing a more or less pronounced dragging of his left foot backward",
+    "source": "https://en.wikipedia.org/wiki/Cuban_salsa"
+   },
+   {
+    "text": "Rueda de Casino is a lively dance in the round featuring called dance moves and frequent changes of partner.",
+    "source": "https://en.wikipedia.org/wiki/Cuban_salsa"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Troupe salsa.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Troupe_salsa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/87/Troupe_salsa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 700,
+    "height": 525,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "",
+    "description": "",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATroupe_salsa.jpg",
+    "attribution": "Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:CUBA Havana - salsa Anthony and Steph.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/CUBA_Havana_-_salsa_Anthony_and_Steph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/CUBA_Havana_-_salsa_Anthony_and_Steph.jpg/1280px-CUBA_Havana_-_salsa_Anthony_and_Steph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3072,
+    "height": 2304,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Anthonydpadgett",
+    "description": "CUBA Havana - salsa Anthony and Steph",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACUBA_Havana_-_salsa_Anthony_and_Steph.jpg",
+    "attribution": "Anthonydpadgett / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Specific tempo ranges for music",
+   "Detailed pedagogical methodology for beginners",
+   "Historical documentation of specific dance masters"
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "4/4",
+   "rhythm_pattern": "Clave-based polyrhythms",
+   "instruments": [
+    "clave",
+    "congas",
+    "timbales",
+    "piano",
+    "tres guitar",
+    "bongos",
+    "bass",
+    "maracas",
+    "güiro"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "playful",
+    "rhythmic",
+    "lively"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The music is driven by the clave rhythm, with a complex interplay of percussion instruments like congas and timbales supporting the melodic lines of the piano and tres guitar."
+  },
+  "movement_profile": {
+   "posture": "Upright, relaxed, and balanced.",
+   "footwork": "Guapea (dragging left foot backward), stepping on 1, 2, 3 and 5, 6, 7.",
+   "arms_and_hands": "Used for leading and communication; in open position, hands hold one or both hands; in closed position, right hand on partner's back, left hand on partner's shoulder.",
+   "hips_and_torso": "Significant hip movement and body isolations, influenced by Rumba.",
+   "formation_and_space": "Circular; partners move around each other.",
+   "partnering": "Continuous connection; leader guides the follower through turns and figures.",
+   "tempo_feel": "A tiempo (on 1) or contratiempo (on 2/offbeat).",
+   "signature_moves": [
+    {
+     "name": "Guapea",
+     "description": "Leader drags left foot backward from an advanced position."
+    },
+    {
+     "name": "Despelote",
+     "description": "Advanced styling where partners dance close without touching, using hip and shoulder isolations."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Linear, slotted movement characteristic of North American salsa styles."
+  },
+  "episode_brief": {
+   "title_hook": "The Circle of Havana",
+   "logline": "Discover the circular rhythm and spontaneous spirit of Casino, the heart of Cuban social dance.",
+   "beats": [
+    "Introduction to the Havana dance halls of the 1950s.",
+    "The distinction between linear salsa and circular Casino.",
+    "Learning the basic 'guapea' step.",
+    "Integrating Afro-Cuban isolations.",
+    "The social dynamics of 'sabor' and teasing.",
+    "Introduction to the Rueda de Casino formation.",
+    "Closing with a community Rueda session."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic guapea step.",
+     "drills": [
+      "Weight shifting practice",
+      "Dragging the left foot back",
+      "Maintaining rhythm with the clave"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Execute basic partner turns.",
+     "drills": [
+      "Open position connection",
+      "Leading a basic turn",
+      "Maintaining circular path"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Incorporate Afro-Cuban styling.",
+     "drills": [
+      "Shoulder and hip isolations",
+      "Rumba-inspired gestures",
+      "Despelote practice"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Circular dance floor patterns",
+    "Close-up of footwork",
+    "Dynamic partner interplay"
+   ],
+   "instructor_persona": "Knowledgeable, rhythmic, and culturally grounded.",
+   "music_cue": "Upbeat Cuban Son or Timba track."
+  },
+  "connections": [
+   {
+    "name": "Rueda de Casino",
+    "relation": "child",
+    "note": "A group formation of Casino where couples dance in a circle."
+   },
+   {
+    "name": "Son cubano",
+    "relation": "parent",
+    "note": "The foundational dance from which Casino evolved."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-02T07:35:04Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 15,
+  "of": 15,
+  "via": {
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -307,6 +570,15 @@
    }
   }
  ],
- "fingerprint": "e7d4866e95d931d3",
- "updated": "2026-11-28"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/casino-cuban.json"
+ },
+ "fingerprint": "056b9c3782dbf22a",
+ "updated": "2026-12-02"
 }

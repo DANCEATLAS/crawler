@@ -2,7 +2,7 @@
  "slug": "twist",
  "name": "Twist",
  "pack_version": "e2",
- "built_at": "2026-12-02T05:13:41Z",
+ "built_at": "2026-12-02T09:33:43Z",
  "researched_at": "2026-11-13T17:52:36Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -271,7 +271,7 @@
       "Drill: Practice hip swivels while standing still."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -417,7 +417,7 @@
       "Step 2: Bend knees slightly."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -563,7 +563,7 @@
       "Step 2: Grind the balls of the feet against the floor as if putting out a cigarette."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -782,41 +782,62 @@
   ]
  },
  "teaching_formula": {
-  "source": "102 tutorial(s) of the street-urban family studied",
-  "videos_studied": 102,
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
-   "views used by most teachers: front, side, back",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 3"
+   "views used by most teachers: front",
+   "tempo progression: full"
   ],
   "cues": [
-   "5-6-7-8",
-   "step touch",
-   "one two three four",
-   "side to side",
-   "cross",
-   "one and two",
-   "let's go",
-   "lock your arms",
-   "heel toe",
-   "side step",
-   "slide to close",
-   "collect your legs"
+   "say the count before the move",
+   "name the body part, then the direction",
+   "one correction at a time"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
-   "context",
    "full_demo",
-   "breakdown",
-   "slow_practice",
-   "layering",
-   "music_practice",
    "recap"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "Single Leg Twist",
+    "counts": "",
+    "description": "Twisting movement focusing on a single moving leg"
+   },
+   {
+    "name": "Double Leg Twist",
+    "counts": "",
+    "description": "Classic twist with both legs rotating together"
+   },
+   {
+    "name": "Twist Up & Down",
+    "counts": "",
+    "description": "Twisting while squatting down and rising up"
+   },
+   {
+    "name": "Twist & Swim",
+    "counts": "",
+    "description": "Twisting combined with arm swimming motions"
+   },
+   {
+    "name": "Twist & Lean",
+    "counts": "",
+    "description": "Twisting while leaning toward partner"
+   },
+   {
+    "name": "Twist & Lift",
+    "counts": "",
+    "description": "Twisting with one leg lifted"
+   },
+   {
+    "name": "Twist & Drown",
+    "counts": "",
+    "description": "Twisting with extended arm overhead"
+   }
+  ]
  },
  "gaps": [
   "licensed images (3 needed)"
@@ -831,6 +852,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "7f224835dd21f8aa2a95aacf62d4880047101603fbe9b0e61909ddead059eaf8",
+ "input_fingerprint": "d9eb8ecf07420712edf3ced7861157fd092b3f2ecf81abf6a3c5e8ee6c41e4c3",
  "hero_checked": "pass"
 }

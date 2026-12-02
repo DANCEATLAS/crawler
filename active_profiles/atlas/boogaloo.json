@@ -1,13 +1,95 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Over-exertion",
+          "Complex footwork"
+        ],
+        "counts": "Simple 4/4 counts to step and tap.",
+        "duration_minutes": "10",
+        "game_version": "A rhythm-matching step game copying the leader's heel-tap movements."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep knee bends",
+          "Rapid turns"
+        ],
+        "counts": "1-2-3-4 matching the slow or moderate beat.",
+        "seated_version": "Perform the foot step and heel tap while seated, maintaining upper body bounce.",
+        "standing_version": "Stand with chair support, executing small left foot steps and right heel taps.",
+        "tempo_and_range": "Reduced tempo with minimized vertical range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Natural arm swings complementing the body's vertical motion",
+      "difficulty": "beginner",
+      "footwork": "Stepping with the left foot and tapping the right heel in time with the beat",
+      "formation_and_space": "Freestyle individual or casual partner positioning on the dance floor",
+      "hips_and_torso": "Gentle up and down torso movements with spontaneous groove",
+      "levels_and_jumps": "Low level, grounded foot steps without airborne jumps",
+      "partnering": "Independent freestyle or loose partner holding",
+      "posture": "Upright with a relaxed, continuous vertical bounce",
+      "signature_moves": [
+        {
+          "description": "Stepping with the left foot while dropping the right heel in time with the music.",
+          "name": "Pisa y Talón"
+        }
+      ],
+      "tempo_feel": "Fast and driving, optimized for energetic club dancing",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "congas",
+        "timbales",
+        "piano",
+        "bass",
+        "vibraphone"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "energetic",
+        "infectious",
+        "joyful",
+        "youthful"
+      ],
+      "musical_form": "Verse-chorus structure with prominent percussion breaks and piano montunos",
+      "reference_recordings": [
+        {
+          "artist": "Pete Rodríguez",
+          "title": "I Like It Like That"
+        },
+        {
+          "artist": "Joe Cuba Sextet",
+          "title": "Bang Bang"
+        }
+      ],
+      "rhythm_pattern": "Afro-Cuban conga and son rhythms fused with R&B backbeats",
+      "sound_description": "A driving blend of heavy conga and timbale percussion carrying a catchy R&B piano montuno, punctuated by bilingual shouts and vibraphone melodies.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Call and response, bilingual lyrics in English and Spanish with street slang"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step with the left foot on the beat",
+        "Tap the right heel on the off-beat",
+        "Maintain a subtle vertical bounce in the torso and arms"
+      ],
+      "formation": "Freestyle individual or loose partner positioning",
+      "level_notes": "Beginner-friendly movement focused on rhythmic foot shifts and body groove",
+      "rhythm": "Fast, danceable 4/4 meter with syncopated Latin percussion"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "422b0b4d5d899d5d762a00aab843488af738ccc0fb06a5cfde8e5c58c045187e",
+  "fingerprint": "fe4abe0f8409b9e60d872bc2496e48f274696b1c9f2658872dd54d4ea3a9eb8e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +97,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: what_to_avoid",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -33,7 +113,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What precise archival footage exists demonstrating the exact footwork balance between freestyle swing and boogaloo steps? Evidence needed: Catalogued television clips from American Bandstand or 1960s variety shows."
     ]
   },
   "id": "atlas:boogaloo",
@@ -44,8 +125,18 @@
   ],
   "music_options": [],
   "name": "Boogaloo",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "e12ef9e5a1652bd6",
+      "next_evidence": "Catalogued television clips from American Bandstand or 1960s variety shows.",
+      "question": "What precise archival footage exists demonstrating the exact footwork balance between freestyle swing and boogaloo steps?",
+      "source": "https://en.wikipedia.org/wiki/Boogaloo",
+      "status": "candidate_unreviewed",
+      "why_needed": "To verify nuances of mid-1960s club dancing not fully captured in text."
+    }
+  ],
+  "research_file": "research_results/boogaloo.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +148,11 @@
   "slug": "boogaloo",
   "sources": [
     "https://en.wikipedia.org/wiki/Boogaloo",
-    "Source: Boogaloo on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Boogaloo"
+    "https://www.wikidata.org/wiki/Q892958",
+    "https://es.wikipedia.org/wiki/Bugalú",
+    "https://fr.wikipedia.org/wiki/Boogaloo",
+    "https://de.wikipedia.org/wiki/Boogaloo_(Musikstil)",
+    "https://it.wikipedia.org/wiki/Boogaloo_(genere_musicale)"
   ],
   "state": "researching",
   "video_evidence": [

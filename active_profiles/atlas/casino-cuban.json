@@ -1,13 +1,86 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Used for leading and communication; in open position, hands hold one or both hands; in closed position, right hand on partner's back, left hand on partner's shoulder.",
+      "difficulty": "intermediate",
+      "footwork": "Guapea (dragging left foot backward), stepping on 1, 2, 3 and 5, 6, 7.",
+      "formation_and_space": "Circular; partners move around each other.",
+      "hips_and_torso": "Significant hip movement and body isolations, influenced by Rumba.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Continuous connection; leader guides the follower through turns and figures.",
+      "posture": "Upright, relaxed, and balanced.",
+      "signature_moves": [
+        {
+          "description": "Leader drags left foot backward from an advanced position.",
+          "name": "Guapea"
+        },
+        {
+          "description": "Advanced styling where partners dance close without touching, using hip and shoulder isolations.",
+          "name": "Despelote"
+        }
+      ],
+      "tempo_feel": "A tiempo (on 1) or contratiempo (on 2/offbeat).",
+      "what_to_avoid": "Linear, slotted movement characteristic of North American salsa styles."
+    },
+    "music_profile": {
+      "instruments": [
+        "clave",
+        "congas",
+        "timbales",
+        "piano",
+        "tres guitar",
+        "bongos",
+        "bass",
+        "maracas",
+        "güiro"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "playful",
+        "rhythmic",
+        "lively"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Clave-based polyrhythms",
+      "sound_description": "The music is driven by the clave rhythm, with a complex interplay of percussion instruments like congas and timbales supporting the melodic lines of the piano and tres guitar.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Guapea (leader drags left foot backward)",
+        "Pausa (a tap or pause on the 4th and 8th beats)"
+      ],
+      "formation": "Circular partner dance or Rueda (circle of couples).",
+      "level_notes": "Intermediate: requires understanding of Afro-Cuban isolations and partner leading.",
+      "rhythm": "4/4 time, often counted as 1, 2, 3, (pause), 5, 6, 7, (pause)."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "ee8380b98d7ea4d11897d7f99dee1a89417b3ad4b774dbd0ef00a4cff7233d26",
+  "fingerprint": "a2341589f9bed5599775e9186b523578d5624a90c27c0d8fc0c27a7d4c9ab087",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +88,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the standard tempo ranges (BPM) for traditional Casino music? Evidence needed: Musicological analysis of 1950s Cuban Son/Timba recordings."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +116,18 @@
   ],
   "music_options": [],
   "name": "Casino",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "fdc710629589c3ba",
+      "next_evidence": "Musicological analysis of 1950s Cuban Son/Timba recordings.",
+      "question": "What are the standard tempo ranges (BPM) for traditional Casino music?",
+      "source": "https://en.wikipedia.org/wiki/Cuban_salsa",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate musical guidance for learners."
+    }
+  ],
+  "research_file": "research_results/casino-cuban.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +139,13 @@
   "slug": "casino-cuban",
   "sources": [
     "https://en.wikipedia.org/wiki/Cuban_salsa",
-    "https://en.wikipedia.org/wiki/Rueda_de_Casino"
+    "https://www.wikidata.org/wiki/Q1744659",
+    "https://es.wikipedia.org/wiki/Salsa_(estilo_cubano)",
+    "https://fr.wikipedia.org/wiki/Salsa_(style_cubain)",
+    "https://de.wikipedia.org/wiki/Klassisch-kubanischer_Stil",
+    "https://it.wikipedia.org/wiki/Salsa_cubana",
+    "https://archive.org/details/beautejada00valv",
+    "https://archive.org/details/alittlegarrison01bilsgoog"
   ],
   "state": "researching",
   "video_evidence": [

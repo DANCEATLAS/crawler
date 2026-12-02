@@ -1,23 +1,90 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "intense rapid movements"
+        ],
+        "counts": "Simplified 6/8 rhythm.",
+        "duration_minutes": "3",
+        "game_version": "Storytelling game based on the 'soul entering the body' legend."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "deep knee bends",
+          "rapid acceleration"
+        ],
+        "counts": "Simplified 6/8 counts.",
+        "seated_version": "Focus on hand and wrist isolations while seated.",
+        "standing_version": "Reduced tempo, focus on arm movements without deep knee bends.",
+        "tempo_and_range": "Slowed tempo, limited range of motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Shaking hands, often with bells attached",
+      "difficulty": "intermediate",
+      "footwork": "Rhythmic movement on bent legs",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "Shoulder movements",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Bent legs",
+      "signature_moves": [
+        {
+          "description": "Slow, deliberate movements of fingers, wrists, and elbows at the start of the dance.",
+          "name": "Extremity Isolation"
+        }
+      ],
+      "tempo_feel": "Starts slow and simple, accelerates to an intense, uncontrollable finish",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Surnay",
+        "Dutor",
+        "Qayroq",
+        "Garmon"
+      ],
+      "meter": "6/8",
+      "mood_keywords": [
+        "energetic",
+        "intense",
+        "lively"
+      ],
+      "musical_form": "Introduction followed by three parts",
+      "reference_recordings": [
+        {
+          "artist": "Maral Ibragimova",
+          "title": "Maral Ibragimova-Lazgi 2013"
+        }
+      ],
+      "rhythm_pattern": "Lively rhythm that accelerates throughout the piece",
+      "sound_description": "The music starts with a small introduction and progresses through three distinct sections, characterized by a lively 6/8 meter that gradually increases in speed and intensity until an abrupt finish.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Yalla (lyrical singing)"
+    },
     "teaching": {
       "basic_steps": [
-        "Isolate and move fingers",
-        "Rotate wrists",
-        "Flex elbows",
-        "Engage full body on bent legs"
+        "Isolation of fingers and wrists",
+        "Isolation of elbows",
+        "Movement on bent legs",
+        "Shoulder shaking",
+        "Hand shaking with bells"
       ],
-      "formation": "Solo or group performance",
-      "level_notes": "Beginners should focus on the slow, isolated movements of the extremities before attempting the faster, more intense full-body sequences.",
-      "rhythm": "6/8 meter"
+      "formation": "not described in sources",
+      "level_notes": "Beginner: focus on slow, isolated extremity movements. Advanced: focus on speed and intensity.",
+      "rhythm": "6/8 meter, lively and accelerating"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "f65e98a1a7224bfe22111fd7be205e89a13abe4433979ef90f43081c4e330892",
+  "fingerprint": "9fbc043d9e04ac831069a480ba6e8757bd97f92a931d0916c970d5c5f07cfc6e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -25,9 +92,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: formation_and_space, what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there 8 or 9 types of Lazgi? Evidence needed: Consult the UNESCO nomination file for the official classification."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -42,7 +109,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the precise footwork patterns for each of the 8 types? Evidence needed: Review instructional footage from the Khiva International Dance Festival."
     ]
   },
   "id": "atlas:khorezm-lazgi",
@@ -53,7 +121,26 @@
   ],
   "music_options": [],
   "name": "Khorezm Lazgi",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "32e85af056f6b325",
+      "next_evidence": "Consult the UNESCO nomination file for the official classification.",
+      "question": "Are there 8 or 9 types of Lazgi?",
+      "source": "https://en.wikipedia.org/wiki/Lazgi",
+      "status": "candidate_unreviewed",
+      "why_needed": "The English and Italian sources provide conflicting counts."
+    },
+    {
+      "domain": "video",
+      "id": "b66083e24953911e",
+      "next_evidence": "Review instructional footage from the Khiva International Dance Festival.",
+      "question": "What are the precise footwork patterns for each of the 8 types?",
+      "source": "https://en.wikipedia.org/wiki/Lazgi",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources describe the dance generally but lack technical footwork instructions."
+    }
+  ],
   "research_file": "research_results/khorezm-lazgi.json",
   "runtime_active": false,
   "scope": {

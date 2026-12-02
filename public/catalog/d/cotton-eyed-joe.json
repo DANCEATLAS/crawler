@@ -37,6 +37,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cotton-Eyed_Joe",
   "wikidata_qid": "Q314641",
   "unesco": false,
+  "hero_video_youtube_id": "Ovq0YTMGk1A",
+  "video_stack": [
+   {
+    "youtube_id": "Ovq0YTMGk1A",
+    "role": "hero",
+    "title": "Cotton Eye Joe - Line Dance",
+    "channel": "Pure Danse Country par Serge Bédard",
+    "hd": true
+   },
+   {
+    "youtube_id": "oKYHlNG8PCo",
+    "role": "rendition",
+    "title": "Cotton Eye Joe",
+    "channel": "2014DanceFestival",
+    "hd": true
+   },
+   {
+    "youtube_id": "0sfjmA1gixQ",
+    "role": "rendition",
+    "title": "Connally Stars Cotton Eye Joe High Kick Routine",
+    "channel": "Malik VR 111",
+    "hd": true
+   },
+   {
+    "youtube_id": "41UNRGm9wY4",
+    "role": "rendition",
+    "title": "Cotton Eye Joe - Rednex@DanceFit",
+    "channel": "DanceFit Roman",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -76,6 +107,29 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-02T08:20:37Z",
+   "soft_fail": []
+  },
+  "tutorials": [
+   {
+    "youtube_id": "leQNxY_Vyj4",
+    "title": "Cotton Eyed Joe Tutorial",
+    "channel": "Backwoods Dancing",
+    "level": "general",
+    "pos": 4,
+    "neg": 2,
+    "ratio": 1.33,
+    "evidence": [
+     "my son has a dance in his school but the link they gave to practice is fast, so i searched and searched and GOOD thing i found this! just perfect and on point. ",
+     "Thank you! Very helpful and easy to follow!",
+     "This was so clear and easy to follow. Thank you Curtis!"
+    ],
+    "lesson_status": "in_review"
+   }
+  ],
   "related_slugs": [
    "polka",
    "clog-dance"
@@ -297,37 +351,124 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Cotton Eyed Joe Dance Mixer",
+    "url": "https://archive.org/details/cotton-eyed-joe-dance-mixer",
+    "year": null,
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "attribution": "Internet Archive",
+    "description": "Cotton Eye Joe Mixer. The is danced with couples in a big circle.",
+    "source": "archive"
+   },
+   {
+    "title": "[Vintage VHS] Two-Step Dancin' Texas Style; Bonus Lesson: The Cotton-Eyed Joe",
+    "url": "https://archive.org/details/vintage-vhs-two-step-dancin-texas-style-bonus-lesson-the-cotton-eyed-joe",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Transferred from tape using the RF method. Videos processed with vhs-decode and hifi-decode. See: https://github.com/oyvindln/vhs-decode File types included in this upload File Type Naming Convention Video Video decoded - (H.265 deinterlaced viewing copy) *.mp4 Video decoded - (FFV1 lossless interla",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-02T03:25:55Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "Ovq0YTMGk1A",
+   "url": "https://www.youtube.com/watch?v=Ovq0YTMGk1A",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "indoor hall with a stage, banners in the background ('Festival Western de St-Tite', 'Wranglers'), wooden floor",
+    "dancers": "group of 10 women",
+    "formation_and_space": "single horizontal line facing forward, stepping in unison",
+    "posture": "upright torso with slight forward lean, knees soft and bending with rhythm, weight shifting between feet",
+    "footwork": "heel touches, toe taps, side steps, cross steps, and kicks synchronized with the beat",
+    "arms_and_hands": "bent at elbows, swinging naturally at sides or placed on hips/jeans pockets, hands relaxed",
+    "hips_and_torso": "minimal hip movement, torso remains steady with minor weight shifts",
+    "partnering": "none",
+    "levels_jumps_turns": "low level with occasional small pivots and quarter/half turns",
+    "costume_and_props": "cowboy hats, plaid shirts or black/pink tops, blue jeans, and cowboy boots; no props",
+    "cannot_infer": "exact foot pressure, precise weight distribution details due to video compression and resolution",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "electronic beats",
+      "fiddle"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 15,
+      "end_s": 22,
+      "what": "heel and toe tapping pattern with side steps in a line"
+     },
+     {
+      "start_s": 23,
+      "end_s": 30,
+      "what": "synchronized knee lifts and kicks forward while hopping"
+     },
+     {
+      "start_s": 51,
+      "end_s": 59,
+      "what": "high knee lifts with bent legs and sharp heel drops"
+     },
+     {
+      "start_s": 113,
+      "end_s": 121,
+      "what": "alternating high knee kicks with arm swings"
+     },
+     {
+      "start_s": 150,
+      "end_s": 157,
+      "what": "repeated kicking steps facing forward in unison"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
-  "status": "draft",
+  "status": "complete",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 2,
+  "gaps": 0,
   "runtime_min": 50,
   "polished": false,
+  "languages": [
+   "es",
+   "fr",
+   "de",
+   "pt",
+   "it",
+   "ja"
+  ],
   "file": "episodes/cotton-eyed-joe.json"
  },
- "fingerprint": "a0c21db37db10d62",
+ "fingerprint": "aab475af106db343",
  "updated": "2026-12-02"
 }

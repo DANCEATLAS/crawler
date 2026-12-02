@@ -1,0 +1,189 @@
+{
+ "youtube_id": "mAHZ14ccVWo",
+ "slug": "cakewalk",
+ "dance": "Cakewalk",
+ "title": "How to do Cake Walks - Quick Jazz Lesson | YouDance.com",
+ "channel": "YouDance — Homeschool Dance Curriculum",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-02T08:45:37Z",
+ "url": "https://www.youtube.com/watch?v=mAHZ14ccVWo",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor explains steps clearly with direct verbal instructions and demonstrates movements facing a mirror. She guides students through counts and transitions from hands on hips to jazz hands.",
+  "language": "English",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:05",
+    "segment": "intro",
+    "note": "Introduction to the jazz step"
+   },
+   {
+    "t": "0:10",
+    "segment": "full_demo",
+    "note": "Demonstration of the cake walk kicks step"
+   },
+   {
+    "t": "0:21",
+    "segment": "breakdown",
+    "note": "Step-by-step breakdown of the footwork and direction"
+   },
+   {
+    "t": "0:59",
+    "segment": "slow_practice",
+    "note": "Practicing the steps with counts"
+   },
+   {
+    "t": "1:28",
+    "segment": "music_practice",
+    "note": "Practicing the routine with music"
+   },
+   {
+    "t": "1:55",
+    "segment": "music_practice",
+    "note": "Final repetition of the combo with music"
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [
+   "Step, kick, step, kick",
+   "Hands on hips",
+   "Jazz hands"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "back"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": 8
+  },
+  "common_mistakes": [
+   "Legs too high initially"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Cake Walk Kicks",
+    "counts": "1-8",
+    "description": "Alternating steps and kicks crossing towards corners with hands on hips or in jazz hands"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear breakdown of counts and hand placement",
+    "Repetition with and without music"
+   ],
+   "what_hinders": [
+    "Only demonstrates facing away from camera into the mirror"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:05",
+    "text": "This is an old school jazz step from the early jazz days."
+   },
+   {
+    "t": "0:21",
+    "text": "You will start by stepping on your left and develop a kick"
+   },
+   {
+    "t": "0:50",
+    "text": "we will do two counts of eight with our hand on our hips"
+   },
+   {
+    "t": "1:25",
+    "text": "Are you ready to add music? Let's do it."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 21,
+    "end_s": 48,
+    "topic": "teaching",
+    "observation": "Instructor stands facing away from camera in front of a mirror, explaining footwork and crossing kick directions.",
+    "viewpoint": "back",
+    "cannot_infer": "exact weight distribution details",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 98,
+    "end_s": 124,
+    "topic": "movement",
+    "observation": "Instructor counts aloud while executing alternating kicks and steps to counts of 8.",
+    "viewpoint": "back",
+    "cannot_infer": "whether feet make specific tap sounds",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Breaking down combinations strictly into two blocks of eight counts, first with hands on hips and then with jazz hands."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-02T08:56:09Z",
+  "window": {
+   "start_s": 1,
+   "end_s": 481,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "0:21",
+      "name": "Cake Walk Kick",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Step on left foot, kick right foot across to the left corner; step on right foot, kick left foot across to the right corner",
+      "body": "Hands on hips, facing away from the camera"
+     }
+    ],
+    "pattern": "Alternating side kicks on counts 1 to 8, repeated with hands on hips and then jazz hands.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "0:22",
+      "name": "Step-kick",
+      "counts": "1-2",
+      "feet": "Step on left, kick right across to left corner",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "0:28",
+      "name": "Step-kick",
+      "counts": "3-4",
+      "feet": "Step on right, kick left across to right corner",
+      "body": "Hands on hips"
+     }
+    ],
+    "pattern": "The step-kick pattern repeats for 16 counts with hands on hips, then repeats for 16 counts with jazz hands.",
+    "cannot_tell": "The speed of the music is not specified, and the teacher's feet are sometimes partially obscured by the mirror's frame.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
+}

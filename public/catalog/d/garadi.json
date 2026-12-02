@@ -49,8 +49,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-20",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -58,8 +58,6 @@
   "last_researched_at": "2026-11-20T19:19:09Z",
   "pipeline_version": "v3.3",
   "profile_long": "Garadi is a significant ceremonial dance tradition native to the Union Territory of Puducherry in South India. Its origins are deeply rooted in Hindu mythology, specifically tracing back to the era of the Ramayana. According to local tradition, the dance was first performed by the Vanara (monkey) army to celebrate the triumph of Lord Rama over the demon-king Ravana. This mythological foundation elevates the dance from simple folk expression to a ritualized celebration of divine victory, maintaining a specific connection to the heroic figures of the epic. In the contemporary era, it remains a vital part of the region's cultural fabric, particularly during religious observances.\n\nThe performance of Garadi is most prominently featured during the 'car festival' (Rathotsava) of Lord Vishnu. This is a massive public event where the deity is carried through the streets in a large wooden chariot. The dancers accompany the procession or perform in the temple precincts, often sustaining their energy for five to eight hours every single night of the festival. This requirement for physical stamina is a hallmark of the tradition, as the dancers must maintain rhythmic precision and movement throughout the nocturnal hours, mirroring the tireless joy attributed to the Vanara army of legend.\n\nTechnically, the most striking element of Garadi is the use of specialized percussive jewelry. Each dancer wears ten iron rings, known as 'anjali', on each leg, totaling twenty rings per performer. These are not merely decorative; they are functional instruments that provide the primary rhythmic texture of the dance. As the performers execute intricate footwork and body movements, the iron rings strike against one another and the dancer's legs, creating a loud, metallic clanging that synchronizes with the beat of the drums. This sound is considered essential to the atmosphere of the festival, cutting through the noise of the crowds.\n\nThe movements themselves are described as intricate, requiring significant coordination to manage the weight and sound of the anjali. While the specific choreography is passed down through local practitioners, the focus remains on the rhythmic impact of the feet. The dancers typically perform in groups, creating a collective wall of sound that accompanies the religious icons. Despite its ancient mythological roots, the dance is categorized as a ceremonial folk tradition, emphasizing its role in community bonding and public worship rather than the strict, codified structures of classical Indian dance forms like Bharatanatyam.\n\nIn the context of Puducherry's heritage, Garadi represents a unique intersection of Tamil culture and epic storytelling. While many regions of India have dances inspired by the Ramayana, the specific use of the anjali rings and the association with the Vishnu car festivals in this coastal enclave distinguish Garadi as a localized specialty. It continues to be a living tradition, practiced by local troupes who preserve the specific rhythms and techniques required to sustain the grueling eight-hour performance cycles required by the ritual calendar.",
-  "needs_eyes_on": true,
-  "sacred_note": "While performed at religious festivals and based on sacred epics, the source categorizes it as a 'Ceremonial Dance' rather than a restricted ritual or trance dance.",
   "movie_ready": true,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_weak",
@@ -248,7 +246,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -256,32 +254,62 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
     "key": "signature_moves",
     "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "1qPR4cZSzVk",
+   "url": "https://www.youtube.com/watch?v=1qPR4cZSzVk",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "outdoor public square or field, during a festival with a large crowd",
+    "dancers": "group of men",
+    "formation_and_space": "two parallel lines facing each other, moving in place and occasionally shifting",
+    "posture": "torso upright, knees bent in a constant squatting position",
+    "footwork": "rhythmic stomping and lifting of feet to strike the iron rings against each other; exact weight transfer is obscured by the heavy rings",
+    "arms_and_hands": "arms held high, waving red flags; hands also used to balance or gesture",
+    "hips_and_torso": "torso remains relatively stable while the legs perform the rhythmic work",
+    "partnering": "none",
+    "levels_jumps_turns": "constant low-level squatting, no jumps or turns visible",
+    "costume_and_props": "dark shirts and pants, large iron rings (anjali) worn around the lower legs, red flags held in hands",
+    "cannot_infer": "the heavy iron rings and the low camera angle make it difficult to see the precise foot placement and weight distribution",
+    "music_heard": {
+     "instruments": [
+      "drums"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "dancers in two lines rhythmically stomping to create a metallic clanging sound with the iron rings on their legs while waving flags"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -291,6 +319,6 @@
   "polished": false,
   "file": "episodes/garadi.json"
  },
- "fingerprint": "17495183c3462eb3",
- "updated": "2026-11-21"
+ "fingerprint": "20061dc20ec78aa7",
+ "updated": "2026-12-02"
 }

@@ -56,7 +56,7 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
-ON SCREEN: Image gallery: 2 licensed images with attribution
+ON SCREEN: Image gallery: 1 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: costume_and_setting, images
@@ -318,7 +318,7 @@ Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': '6e8i0A_K8ZI', 'checked_by_vision_model': True, 'title': 'Finnish tango 100 years!!     (more info in text section)'}
-Images: 2 licensed — Anders Rixer / Wikimedia Commons / CC BY 3.0 (CC BY 3.0); Orfeuz / Wikimedia Commons / Public domain (Public domain)
+Images: 1 licensed — Orfeuz / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: close embrace, accordion player, Seinäjoki festival crowds, autumn Finnish nature, black and white archival photos
 
@@ -327,9 +327,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 161 tutorial(s) of the folk-circle family studied · videos studied: 161
+Source: 178 tutorial(s) of the folk-circle family studied · videos studied: 178
 Counting: count the not explicitly described; rhythm follows ballroom tango with habanera and beguine influences bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; putar; atrs
+Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; 1-2-3-4-5-6-7-8; putar
 
 Sources (5): https://en.wikipedia.org/wiki/Finnish_tango; https://www.wikidata.org/wiki/Q1762761; https://es.wikipedia.org/wiki/Tango_de_Finlandia; https://fr.wikipedia.org/wiki/Tango_finlandais; https://pt.wikipedia.org/wiki/Tango_finlandês

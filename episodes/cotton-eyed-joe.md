@@ -1,8 +1,6 @@
 # Cotton-Eyed Joe — episode pack
 
-*Status: draft · built 2026-12-02 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
-
-**Gaps** (handed to the research queue): a hero video; licensed images (3 needed)
+*Status: complete · built 2026-12-02 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic country dance historian and choreographer who connects authentic folk footwork with modern social line dancing.
@@ -13,7 +11,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: From Plantation Song to Global Dance Floor
 NARRATION: This is Cotton-Eyed Joe. 19th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (Ovq0YTMGk1A)
 ON SCREEN: Title card: Cotton-Eyed Joe · United States · 19th century to present
 MUSIC: theme (30 s)
 
@@ -22,7 +20,7 @@ NARRATION: The origins of Cotton-Eyed Joe predated the American Civil War (1861�
 NARRATION: American folklorist Dorothy Scarborough documented in her 1925 book On the Trail of Negro Folk-songs that people recalled hearing the song prior to the war, tracing its transmission through plantations in Texas, Louisiana, and Alabama.
 NARRATION: The song's melody has also been linked by some musicians to older Irish folk melodies such as 'The Mountain Top'.
 ON SCREEN: Map: United States · North America
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -36,7 +34,7 @@ NARRATION: The dance took on multiple regional variations over time.
 NARRATION: In Central Texas during the early 1880s, dancers performed it as a heel-and-toe polka augmented with clog step 'fringes' requiring technical skill and extraversion.
 NARRATION: By 1975, formal dance manuals documented a circular arrangement where men formed an inside circle facing outward and women formed an outside circle facing inward, both circles executing synchronized kick steps and struts.
 NARRATION: Watch for Heel-Toe Polka Clog, Circle Strut Kick.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (Ovq0YTMGk1A)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Concentric counter-rotating circles or structured line dance grid moving counter-clockwise around the room
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -54,10 +52,9 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Historically performed on Southern plantation grounds, community square dance halls, and Texas honky-tonks, the dance is strongly associated with Western wear, country-western dance halls, and social group gatherings.
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 3 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
-NEEDS: images
 
 ### 7. The people (60 s) · `people`
 NARRATION: Key figures in documenting and popularizing the tradition include folklorist Dorothy Scarborough, author Louise Clarke Pyrnelle, Western swing and country artists Bob Wills, Adolph Hofner, Al Dean, and modern recording groups such as The Chieftains, The Moody Brothers, and Rednex.
@@ -324,8 +321,8 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Historically performed on Southern plantation grounds, community square dance halls, and Texas honky-tonks, the dance is strongly associated with Western wear, country-western dance halls, and social group gatherings.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
-Images: 0 licensed
+Hero video: {'youtube_id': 'Ovq0YTMGk1A', 'checked_by_vision_model': True, 'title': 'Cotton Eye Joe - Line Dance'}
+Images: 3 licensed — Silar / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Rutebega / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); U.S. Navy photo by Damon J. Moritz. / Wikimedia Commons / Public domain (Public domain)
 Footage: Cotton Eyed Joe Dance Mixer — https://archive.org/details/cotton-eyed-joe-dance-mixer; [Vintage VHS] Two-Step Dancin' Texas Style; Bonus Lesson: The Cotton-Eyed Joe — https://archive.org/details/vintage-vhs-two-step-dancin-texas-style-bonus-lesson-the-cotton-eyed-joe
 Motifs: Fiddle bow gliding across strings, Cowboy boots tapping out heel-toe rhythms on wooden floors, Concentric circles rotating in opposite directions, Historical archive prints of Texas hoedowns
 Costume notes: Historically performed on Southern plantation grounds, community square dance halls, and Texas honky-tonks, the dance is strongly associated with Western wear, country-western dance halls, and social group gatherings.
@@ -334,9 +331,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 161 tutorial(s) of the folk-circle family studied · videos studied: 161
+Source: 178 tutorial(s) of the folk-circle family studied · videos studied: 178
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; putar; atrs
+Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; 1-2-3-4-5-6-7-8; putar
 
 Sources (4): https://en.wikipedia.org/wiki/Cotton-Eyed_Joe; https://www.wikidata.org/wiki/Q314641; https://es.wikipedia.org/wiki/Cotton-Eyed_Joe; https://fr.wikipedia.org/wiki/Cotton-Eyed_Joe

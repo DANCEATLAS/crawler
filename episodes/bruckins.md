@@ -278,9 +278,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 27 tutorial(s) of the african-diaspora family studied · videos studied: 27
+Source: 33 tutorial(s) of the african-diaspora family studied · videos studied: 33
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: short verbal cue the teacher repeats  8 words; 5-6-7-8-hold; lets build it up; now put them together; bend the knees; change the weight; turn on the heels; keep it small; 1-2-1-2; side to side; forward and backward; bend your knees
+Cues: quick quick slow; short verbal cue the teacher repeats  8 words; 5-6-7-8-hold; lets build it up; now put them together; bend the knees; change the weight; turn on the heels; keep it small; 1-2-1-2; side to side; forward and backward
 
 Sources (2): https://en.wikipedia.org/wiki/Bruckins; https://www.wikidata.org/wiki/Q4978584

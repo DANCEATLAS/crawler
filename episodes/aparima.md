@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-02 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; signature moves; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A respectful cultural practitioner grounded in Tahitian dance traditions.
@@ -21,7 +21,7 @@ MUSIC: theme (30 s)
 NARRATION: The ʻaparima originates from Tahiti and the Cook Islands, rooted in the broader tradition of 'ori tahiti.
 NARRATION: Documented historically by scholars such as Patrick O'Reilly, the dance has evolved into a staple performance genre showcased by troupes like O'Tahiti E and featured at events like the Heiva i Tahiti.
 ON SCREEN: Map: French Polynesia · Oceania
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -54,10 +54,9 @@ NEEDS: tempo, meter
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Dancers are more frequently dressed in pāreu and maro compared to other Tahitian dance forms.
 NARRATION: Performances occur in community settings as well as formal festival stages.
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 3 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
-NEEDS: images
 
 ### 7. The people (60 s) · `people`
 NARRATION: Cultural groups like O'Tahiti E, performers such as Gilles Holande at the Heiva i Tahiti 1989, and documentarian Patrick O'Reilly are associated with the tradition.
@@ -295,7 +294,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'BrhPHdqzuzw', 'checked_by_vision_model': True, 'title': None}
-Images: 0 licensed
+Images: 3 licensed — "tahitian Aparima 1" by Makuahine Pa'i Ki'i is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/8952189@N05/571594547 (CC BY 2.0); "tahitian Aparima 5" by Makuahine Pa'i Ki'i is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/8952189@N05/571594919 (CC BY 2.0); "Tahitian Aparima Exhibition by Te Vai Ura Nui 9" by Makuahine Pa'i Ki'i is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/8952189@N05/571255609 (CC BY 2.0)
 Footage: MISSING
 Motifs: Dancers' hands gesturing in unison, Ukulele and percussion instruments, Pāreu costumes, Seated performance formation
 Costume notes: Dancers are more frequently dressed in pāreu and maro compared to other Tahitian dance forms. Performances occur in community settings as well as formal festival stages.
@@ -304,9 +303,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 161 tutorial(s) of the folk-circle family studied · videos studied: 161
+Source: 178 tutorial(s) of the folk-circle family studied · videos studied: 178
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; putar; atrs
+Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; 1-2-3-4-5-6-7-8; putar
 
 Sources (3): https://en.wikipedia.org/wiki/%CA%BBAparima; https://www.wikidata.org/wiki/Q2858132; https://fr.wikipedia.org/wiki/Aparima

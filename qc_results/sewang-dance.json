@@ -1,6 +1,6 @@
 {
  "slug": "sewang-dance",
- "qc_at": "2026-11-04T18:39:38Z",
+ "qc_at": "2026-12-02T08:12:19Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'sacred', 'ceremon', 'temple', 'god', 'spirit', 'religious', 'offering']"
+   "detail": "sacred=False cues=['ritual', 'sacred', 'ceremon', 'temple', 'god', 'spirit', 'religious', 'offering'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,13 @@
   "verdict": "publish",
   "notes": "Profile is exceptionally accurate, fully supported by evidence claims, culturally respectful, and well-structured for teaching."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "banned_phrasing",
-  "judge_score=10.0",
-  "sacred"
+  "judge_score=10.0"
  ],
  "citation": {
   "claims": 8,

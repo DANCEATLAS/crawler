@@ -1,13 +1,120 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Aggressive badman gesture styling",
+          "Complex floor acrobatics"
+        ],
+        "counts": "Simplified 4/4 counts matching basic bounce rhythms.",
+        "duration_minutes": "15",
+        "game_version": "A rhythmic movement game where children mirror named steps called out by the instructor in a circle."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid knee impact",
+          "Acrobatic floor drops",
+          "High-velocity turns"
+        ],
+        "counts": "Counted to steady 4/4 meter matching the riddim bassline.",
+        "seated_version": "Performed in a chair focusing on upper body bounce, arm gestures, and rhythm tracking.",
+        "standing_version": "Supported standing balance practice with reduced range of motion in hips and knees.",
+        "tempo_and_range": "Reduced tempo with minimized jumping and controlled joint articulation."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Distinguish between baseline bounce timing errors and expressive personal execution in street steps.",
+          "source": "https://fr.wikipedia.org/wiki/Dancehall"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Master the core vertical bounce rhythm aligned with riddim bass.",
+          "source": "https://fr.wikipedia.org/wiki/Dancehall"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Basic aerobic capacity and joint mobility for rhythmic bouncing.",
+          "source": "https://fr.wikipedia.org/wiki/Dancehall"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Supported solo dancing within street circles and competitive crew formats.",
+          "source": "https://fr.wikipedia.org/wiki/Dancehall"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Active gesturing; in Badman style includes stylized gun imitations, while Dancehall Queen style incorporates acrobatic and expressive framing",
+      "difficulty": "intermediate",
+      "footwork": "Rhythmic stepping inspired by skank and specific named steps that carry narrative meanings",
+      "formation_and_space": "Street circles around dancers, open-air sound system crowds, and spatial takeover during queen segments",
+      "hips_and_torso": "High articulation of hips and pelvis, particularly in female-led styles, combined with torso isolation and bounce",
+      "levels_and_jumps": "Utilizes floor levels, standing bounce, and high-energy acrobatic figures in female styles",
+      "partnering": "Solo dancing within a group circle, competitive crew battles, or dynamic solo showcases",
+      "posture": "Grounded and fluid, centered around a continuous vertical body bounce",
+      "signature_moves": [
+        {
+          "description": "Foundational Old School bounce step created by Mr Bogle",
+          "name": "Willie Bounce"
+        },
+        {
+          "description": "Technical Old School step involving rhythmic body control and extension",
+          "name": "Wacky Dip"
+        }
+      ],
+      "tempo_feel": "Fast, high-energy, synchronized with accelerated digital riddims",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Synthesizers",
+        "Drum machines",
+        "Bass guitar",
+        "Digital keyboards"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "energetic",
+        "gritty",
+        "danceable",
+        "aggressive",
+        "provocative"
+      ],
+      "musical_form": "Verse-chorus structure over repeating instrumental riddim tracks",
+      "reference_recordings": [
+        {
+          "artist": "Wayne Smith",
+          "title": "(Under Me) Sleng Teng"
+        },
+        {
+          "artist": "Shabba Ranks",
+          "title": "As Raw as Ever"
+        }
+      ],
+      "rhythm_pattern": "Digital or recycled reggae riddim with heavy bass and electronic drum machine accents",
+      "sound_description": "Dancehall music is driven by heavy, low-frequency bass vibrations and fast digital or electronic rhythm tracks. Over these synchronized riddims, deejays deliver rhythmic toasting and chanting in Jamaican Patois, creating an intense, bass-heavy atmosphere designed for sound systems.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Toasting, chanting, deejaying in Jamaican Patois, alongside sweet-sing falsetto and singjay delivery"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Core body bounce aligned with the bass rhythm",
+        "Skank-inspired footwork stepping to the beat",
+        "Named signature steps (e.g., Willie Bounce, Wacky Dip)"
+      ],
+      "formation": "Open-air street circles, sound system sessions, or group formations with individual dancers taking center stage",
+      "level_notes": "Categorized internationally into Old School (foundation and bounce), Middle School (technical steps), and New School (complex modern variations)",
+      "rhythm": "Fast electronic or recycled reggae riddim with strong low-frequency bass and emphasis on the beat"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "3c379e440acf111cdb11f3403d297144b6bf5c30b6c97634dd2a5d5cd7a56e5a",
+  "fingerprint": "f0e2f6064a729602d102ea54554d4e22be2a3a26fbd87966691f441af52d5b8d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +122,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +137,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How are specific New School steps visually broken down for digital learners without losing authentic street context? Evidence needed: Instructional video analyses from Jamaican dance practitioners."
     ]
   },
   "id": "atlas:dancehall",
@@ -44,8 +149,18 @@
   ],
   "music_options": [],
   "name": "Dancehall",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "b42233e175551103",
+      "next_evidence": "Instructional video analyses from Jamaican dance practitioners.",
+      "question": "How are specific New School steps visually broken down for digital learners without losing authentic street context?",
+      "source": "https://fr.wikipedia.org/wiki/Dancehall",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources identify complex step evolution but lack granular instructional breakdowns for digital platforms."
+    }
+  ],
+  "research_file": "research_results/dancehall.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +172,11 @@
   "slug": "dancehall",
   "sources": [
     "https://en.wikipedia.org/wiki/Dancehall",
-    "Source: Dancehall on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Dancehall"
+    "https://www.wikidata.org/wiki/Q474027",
+    "https://es.wikipedia.org/wiki/Dancehall",
+    "https://fr.wikipedia.org/wiki/Dancehall",
+    "https://pt.wikipedia.org/wiki/Dancehall",
+    "https://de.wikipedia.org/wiki/Dancehall"
   ],
   "state": "researching",
   "video_evidence": [

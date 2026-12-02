@@ -314,9 +314,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 520 tutorials across the atlas studied · videos studied: 520
+Source: 546 tutorials across the atlas studied · videos studied: 546
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 5-6-7-8; 1-2-3-4; let's go; 1-2-3; one two; rock step; bend your knees; side to side; quick quick slow; hop back; one two three four; side close side
+Cues: 1-2-3-4; 5-6-7-8; 1-2-3; bend your knees; let's go; one two; rock step; step touch; side to side; quick quick slow; hop back; 1 2 3
 
 Sources (2): https://en.wikipedia.org/wiki/Milonguero_style; https://www.wikidata.org/wiki/Q6860422

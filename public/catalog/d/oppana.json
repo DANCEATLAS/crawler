@@ -371,11 +371,141 @@
   ],
   "via": {
    "posture": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "ZXNpTKH9hDs",
+   "url": "https://www.youtube.com/watch?v=ZXNpTKH9hDs",
+   "title": "Learn Oppana from the Master - Muthu Kurushu tharavattil",
+   "channel": "KeralaCulture",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "Malayalam",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "The teacher demonstrates the dance steps while the students watch."
+    },
+    {
+     "t": "0:26",
+     "seconds": 26,
+     "segment": "follow_along",
+     "note": "The students perform the dance while the teacher claps and provides rhythmic cues."
+    },
+    {
+     "t": "1:40",
+     "seconds": 100,
+     "segment": "breakdown",
+     "note": "The teacher stops the group to correct their posture and movement."
+    },
+    {
+     "t": "2:08",
+     "seconds": 128,
+     "segment": "follow_along",
+     "note": "The students practice the dance again with the teacher's guidance."
+    },
+    {
+     "t": "2:21",
+     "seconds": 141,
+     "segment": "breakdown",
+     "note": "The teacher explains the correct positioning for the dancers."
+    },
+    {
+     "t": "3:24",
+     "seconds": 204,
+     "segment": "music_practice",
+     "note": "The students perform the dance to the music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Oppana basic step",
+     "counts": "1-2-3-4",
+     "description": "A rhythmic step involving clapping and moving in a circle around the bride."
+    }
+   ],
+   "cues": [
+    "Thala ittu kodukka",
+    "Chirikkana",
+    "Manavattiye nokkuka"
+   ],
+   "common_mistakes": [
+    "Incorrect positioning of the dancers",
+    "Lack of focus on the bride"
+   ],
+   "teacher_style": "The teacher actively demonstrates the steps while providing rhythmic guidance and verbal encouragement to the students. He frequently stops the group to correct their positioning and ensure they maintain the correct focus on the bride.",
+   "distinctive_method": "The teacher emphasizes the importance of the dancers' connection with the bride, constantly reminding them to look at her and smile.",
+   "what_works": [
+    "The teacher's active participation and clear rhythmic cues make it easy to follow.",
+    "The repetitive nature of the dance helps in learning the steps."
+   ],
+   "what_hinders": [
+    "The lack of a slow-motion breakdown of the steps might make it difficult for beginners to grasp the nuances."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic Oppana step, which involves rhythmic clapping and a slight knee bend while moving in a circle.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 26,
+     "end_s": 36,
+     "topic": "teaching",
+     "observation": "The teacher claps along with the students to maintain the rhythm while they perform the dance.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 140,
+     "end_s": 150,
+     "topic": "teaching",
+     "observation": "The teacher stops the group to correct their posture and ensure they are facing the bride.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 208,
+     "end_s": 218,
+     "topic": "movement",
+     "observation": "The students perform the dance, focusing on the bride who is seated in the center.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 221,
+     "end_s": 231,
+     "topic": "teaching",
+     "observation": "The teacher explains the correct positioning for the dancers to ensure they are properly spaced around the bride.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 324,
+     "end_s": 334,
+     "topic": "movement",
+     "observation": "The students perform the dance to the music, maintaining the rhythm and the circular formation.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "ampQdhHjNmA",
@@ -442,6 +572,6 @@
   "polished": false,
   "file": "episodes/oppana.json"
  },
- "fingerprint": "a7bd18aa488e737e",
+ "fingerprint": "0c376db55020a8c5",
  "updated": "2026-12-02"
 }

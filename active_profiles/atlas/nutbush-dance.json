@@ -1,0 +1,152 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex turns"
+        ],
+        "counts": "Simplified counts.",
+        "duration_minutes": "Shortened duration.",
+        "game_version": "Incorporate as a follow-the-leader game."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumping",
+          "High-impact kicks",
+          "Rapid turns"
+        ],
+        "counts": "Simplified counts.",
+        "seated_version": "Perform foot touches and knee lifts while seated.",
+        "standing_version": "Use a chair for balance while performing steps.",
+        "tempo_and_range": "Reduced tempo and range of motion for kicks."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands placed akimbo.",
+      "difficulty": "beginner",
+      "footwork": "Touches, half-pace steps, and kicks across the body.",
+      "formation_and_space": "Box configuration or grid.",
+      "hips_and_torso": "Knee lifts involve bringing the knee to the opposite hip.",
+      "levels_and_jumps": "Includes jumping in the 'criss-cross' variation.",
+      "partnering": "None; individual line dance.",
+      "posture": "Neutral, feet shoulder-width apart, hands akimbo.",
+      "signature_moves": [
+        {
+          "description": "A quarter-turn clockwise followed by a pause and a clap.",
+          "name": "Turn-and-clap"
+        },
+        {
+          "description": "A variation of the final step involving jumping feet out, crossing legs, and uncrossing.",
+          "name": "Criss-cross"
+        }
+      ],
+      "tempo_feel": "Consistent with the song's drum beat.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Drums"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "energetic",
+        "rhythmic"
+      ],
+      "musical_form": "Song with a moderately long introduction.",
+      "reference_recordings": [
+        {
+          "artist": "Ike & Tina Turner",
+          "title": "Nutbush City Limits"
+        }
+      ],
+      "rhythm_pattern": "Strong, consistent dance beat.",
+      "sound_description": "A rock-influenced track with a distinct, driving drum beat that provides the cadence for the dance.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Touch right foot to side twice, then left foot to side twice.",
+        "Step back half a pace with right foot twice, then left foot twice.",
+        "Lift right knee to left hip twice, then left knee to right hip twice.",
+        "Kick right leg across body, then left leg across body.",
+        "Turn clockwise 90 degrees and clap."
+      ],
+      "formation": "Grid or box configuration.",
+      "level_notes": "Beginner-friendly; steps are learned by watching others.",
+      "rhythm": "Standard 4/4 time with a strong drum beat."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "cf37cee85b70aa26dd007bcdcb07f7ed03fcffdee4a82ccf1367b75e172dea36",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific variations of the Nutbush in different Australian states? Evidence needed: State-level education curriculum documents from the 1980s."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:nutbush-dance",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Nutbush (dance)",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "98abec7e7ba6e832",
+      "next_evidence": "State-level education curriculum documents from the 1980s.",
+      "question": "Are there specific variations of the Nutbush in different Australian states?",
+      "source": "https://en.wikipedia.org/wiki/Nutbush_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention it is implemented in various state curricula, which may imply regional technical differences."
+    }
+  ],
+  "research_file": "research_results/nutbush-dance.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "nutbush-dance",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nutbush_(dance)",
+    "https://www.wikidata.org/wiki/Q7754521"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

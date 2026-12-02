@@ -34,6 +34,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Swange",
   "wikidata_qid": "Q141684002",
   "unesco": true,
+  "hero_video_youtube_id": "4NbDQsr8QEE",
+  "video_stack": [
+   {
+    "youtube_id": "4NbDQsr8QEE",
+    "role": "hero",
+    "title": "Tiv (Swange) Dancers from Benue State Nigeria - Doing the Fire Dance | African Culture TV",
+    "channel": "African Culture TV",
+    "hd": true
+   },
+   {
+    "youtube_id": "Wp9rTs-ZdSw",
+    "role": "rendition",
+    "title": "SWANGE DANCE",
+    "channel": "ABNTV HOUSTON, TEXAS",
+    "hd": false
+   },
+   {
+    "youtube_id": "CKX0Phi5_l0",
+    "role": "rendition",
+    "title": "BEST AFRICAN DANCE: BEAUTIFUL SWANGE DANCE",
+    "channel": "Gafa Media",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -48,6 +72,12 @@
   "needs_eyes_on": true,
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-02T08:20:58Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "highlife"
   ]
@@ -249,7 +279,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 8,
   "of": 15,
   "missing": [
    {
@@ -277,16 +307,8 @@
     "label": "tempo, meter or the teacher's count"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
-    "key": "picture",
-    "label": "a licensed picture or licensed footage"
    }
   ],
   "ritual_context": true
@@ -295,11 +317,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/swange.json"
  },
- "fingerprint": "c81addb472e3e824",
+ "fingerprint": "6fadc80d4f7c84d3",
  "updated": "2026-12-02"
 }

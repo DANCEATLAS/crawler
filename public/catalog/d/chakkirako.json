@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "chakkirako",
  "name": "Chakkirako",
- "state": "building",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "JP"
@@ -62,16 +62,6 @@
    "regional_variants": "not described in sources",
    "lineage": "The dance is now part of the broader Furyu-odori category of Japanese folk performing arts."
   },
-  "teaching": {
-   "basic_steps": [
-    "Form two rows or a circle",
-    "Hold bamboo strips in hands",
-    "Strike bamboo strips together in rhythm"
-   ],
-   "rhythm": "not described in sources",
-   "formation": "Two rows facing each other or a circle",
-   "level_notes": "not described in sources"
-  },
   "claims": [
    {
     "text": "Chakkirako is a dance performed at a festival in Miura, Japan, to celebrate the New Year and bring good fortune, especially in fishing.",
@@ -126,24 +116,6 @@
    "reference_recordings": [],
    "sound_description": "The music is defined by the contrast between the melodic a cappella singing of older women and the sharp, percussive clicking of bamboo strips held by the young dancers."
   },
-  "movement_profile": {
-   "posture": "not described in sources",
-   "footwork": "not described in sources",
-   "arms_and_hands": "Dancers hold bamboo strips in their hands and strike them together",
-   "hips_and_torso": "not described in sources",
-   "formation_and_space": "Two rows facing each other or a circle",
-   "partnering": "not described in sources",
-   "tempo_feel": "not described in sources",
-   "signature_moves": [
-    {
-     "name": "Bamboo clicking",
-     "description": "Striking bamboo strips together to produce a rhythmic sound."
-    }
-   ],
-   "levels_and_jumps": "not described in sources",
-   "difficulty": "beginner",
-   "what_to_avoid": "not described in sources"
-  },
   "episode_brief": {
    "title_hook": "The Sound of the Sea: Chakkirako",
    "logline": "Young girls in Miura preserve a centuries-old ritual to ensure the prosperity of their fishing village.",
@@ -156,24 +128,12 @@
     "The community gathers to watch and pray for a good fishing season.",
     "Reflections on the UNESCO status and the inclusion in Furyu-odori."
    ],
-   "lesson_ladder": [
-    {
-     "level": "Beginner",
-     "goal": "Learn the rhythmic clicking",
-     "drills": [
-      "Practice holding bamboo strips",
-      "Clicking to a steady beat",
-      "Walking in a circle while clicking"
-     ]
-    }
-   ],
    "visual_motifs": [
     "Vibrant kimono patterns",
     "Striking bamboo strips",
     "Shrine architecture",
     "Coastal scenery of Miura"
    ],
-   "instructor_persona": "A local community leader or elder from Miura",
    "music_cue": "A capella female vocal harmony with rhythmic bamboo percussion"
   },
   "connections": [
@@ -186,79 +146,34 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
-  "adaptations": {
-   "seniors": {
-    "seated_version": "Perform the bamboo clicking while seated in a circle.",
-    "standing_version": "Perform the clicking without complex footwork.",
-    "tempo_and_range": "Reduced tempo to match the comfort of the group.",
-    "counts": "Simplified to 4-count patterns.",
-    "avoid": [
-     "Jumping",
-     "Rapid changes in direction"
-    ]
-   },
-   "children": {
-    "game_version": "A rhythm game where children learn to click bamboo in time with a song.",
-    "duration_minutes": "5",
-    "counts": "Simple 1-2-3-4 rhythm.",
-    "avoid": [
-     "Complex choreography"
-    ]
-   },
-   "derived": true
-  },
   "researched_at": "2026-11-08T16:48:56Z",
   "qc_score": 9.7
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
-  "of": 15,
+  "have": 4,
+  "of": 6,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
    },
    {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ],
-  "ritual_context": true
+  ]
  },
+ "teaching_withheld": "not described in sources",
  "episodes": {
-  "status": "draft",
-  "chapters": 3,
-  "scenes": 37,
-  "gaps": 9,
-  "runtime_min": 50,
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 8,
+  "runtime_min": 9,
   "polished": false,
   "file": "episodes/chakkirako.json"
  },
- "fingerprint": "ce4ead6a12bd6b65",
- "updated": "2026-11-21"
+ "fingerprint": "c0e9f0a438fdce7f",
+ "updated": "2026-12-02"
 }

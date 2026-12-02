@@ -324,9 +324,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 25 tutorial(s) of the ballroom-partner family studied · videos studied: 25
+Source: 27 tutorial(s) of the ballroom-partner family studied · videos studied: 27
 Counting: 1-2-3, 2-2-3 (three counts a bar)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
-Cues: walk walk; triple step; slow slow quick quick; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; step point; side by side; quick quick slow; push with the palm
+Cues: slow slow quick quick; walk walk; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; step point; side by side; quick quick slow; 1 2 3
 
 Sources (7): https://en.wikipedia.org/wiki/Boston_(dance); https://www.wikidata.org/wiki/Q841788; https://fr.wikipedia.org/wiki/Boston_(danse); https://de.wikipedia.org/wiki/Boston_(Tanz); https://archive.org/details/storyoflittlebla1903bann; https://archive.org/details/serbocroatianfol00bart; https://archive.org/details/jamaicaanansisto00beck

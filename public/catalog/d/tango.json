@@ -245,9 +245,6 @@
    }
   ],
   "ich_ref": "258",
-  "is_sacred": true,
-  "needs_eyes_on": true,
-  "sacred_note": "not applicable",
   "movie_ready": true,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -256,6 +253,53 @@
    "checked_at": "2026-11-12T18:46:01Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "qrdE4jqXq_k",
+    "title": "Beginner Argentine Tango Basics",
+    "channel": "Helen Wang Tango",
+    "level": "beginner",
+    "pos": 7,
+    "neg": 0,
+    "ratio": 7.0,
+    "evidence": [
+     "Brilliant Lesson!.\nYou are excellent teachers AND Dancers!\nYou have great presence on stage.\nThank you so much.",
+     "Im starting argentine tango cause of my moms passion for it! I wanna thank you for creating such a easy to follow beginner routine",
+     "Excellent lesson that is clear and easy to follow. Thank you."
+    ],
+    "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "yepuyZCijKY",
+    "title": "3 Argentine Tango steps you must know",
+    "channel": "MIRIAM LEONARDO Tango",
+    "level": "general",
+    "pos": 5,
+    "neg": 0,
+    "ratio": 5.0,
+    "evidence": [
+     "Thank u so so much for creating videos showing steps that r so clear, concise & straightforward whilst also having the name of the step displayed on the screen!",
+     "Very well explained!",
+     "Awesome and easy to follow"
+    ],
+    "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "PSTPuzGhhQM",
+    "title": "Tango dance steps - Tango basic steps for beginners",
+    "channel": "Passion4dancing",
+    "level": "beginner",
+    "pos": 4,
+    "neg": 0,
+    "ratio": 4.0,
+    "evidence": [
+     "thank you so much, this really help us teachers to know the basic steps in tango..More power",
+     "BASIC AND VERY CLEAR AND EASY TO FOLLOW.",
+     "Well explained, thank you 👍😊"
+    ],
+    "lesson_status": "in_review"
+   }
+  ],
   "related_slugs": [
    "argentine-tango",
    "milonga",
@@ -564,6 +608,28 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "File:Tango Dancing at the Ambassadors Reception.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Tango_Dancing_at_the_Ambassadors_Reception.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "The White House / Wikimedia Commons / Public domain",
+    "description": "President Obama and First Lady Michelle Obama host the Ambassadors Reception at the White House. Watch as four pairs of tango dancers spontaneously begin dancing throughout the evening. July, 27, 2009 (Public Domain)",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATango_Dancing_at_the_Ambassadors_Reception.webm",
+    "source": "commons"
+   },
+   {
+    "title": "Dario's Tango Guide 1",
+    "url": "https://archive.org/details/Darios_Tango_Guide_1",
+    "year": 2006,
+    "license": "http://creativecommons.org/licenses/by-nd/2.5/",
+    "license_url": "http://creativecommons.org/licenses/by-nd/2.5/",
+    "attribution": "Internet Archive",
+    "description": "Dario's tango guide is a video guide to help improve your dancing.",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-02T03:57:48Z",
   "qc_score": 10.0
  },
@@ -735,6 +801,58 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "7uA3mwfadAM",
+   "url": "https://www.youtube.com/watch?v=7uA3mwfadAM",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "spacious hall with large glass windows and wooden columns, indoor daytime",
+    "dancers": "one couple, a man and a woman",
+    "formation_and_space": "partners dancing together moving around the floor in a shared space",
+    "posture": "upright, chests lifted, torsos close together in embrace, knees slightly soft",
+    "footwork": "weight transfers on heels and balls of feet, crossing steps, quick weight shifts and sliding steps aligned with the music",
+    "arms_and_hands": "one hand joined at eye level, other arm wrapped around partner's back or holding torso; arms open briefly during turns",
+    "hips_and_torso": "minimal hip isolation, torso leads upper body rotation and subtle leans",
+    "partnering": "close and open embrace, partner connection with lead and follow cues",
+    "levels_jumps_turns": "upright level, pivots and turns on balls of feet, dips and deep leans",
+    "costume_and_props": "man in dark shirt and trousers, woman in dark short dress and heels; no props",
+    "cannot_infer": "exact foot placement details obscured by clothing and lighting angle",
+    "music_heard": {
+     "instruments": [
+      "violin",
+      "piano",
+      "accordion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 8,
+      "end_s": 15,
+      "what": "close embrace partner walk with woman extending her leg on the outside"
+     },
+     {
+      "start_s": 32,
+      "end_s": 38,
+      "what": "open break with arm raise and dip pivot"
+     },
+     {
+      "start_s": 135,
+      "end_s": 140,
+      "what": "deep upper body dip/bend with partner supported"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -744,6 +862,6 @@
   "polished": false,
   "file": "episodes/tango.json"
  },
- "fingerprint": "abfa5341d1b28755",
+ "fingerprint": "e8f607bb17fe70af",
  "updated": "2026-12-02"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "gloving",
  "name": "Gloving",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -96,6 +96,34 @@
    "soft_fail": []
   },
   "tutorials": [
+   {
+    "youtube_id": "QETrsCYs5Hc",
+    "title": "Gloving Tutorial For Beginners | Basics & Foundation",
+    "channel": "GLOVING ACADEMY | Puppet",
+    "level": "beginner",
+    "pos": 3,
+    "neg": 0,
+    "ratio": 3.0,
+    "evidence": [
+     "Thank you so much bro I learned so much I appreciate your time and effort",
+     "I really enjoy your tutorial. I loves to be as good as you are....thank you so much"
+    ],
+    "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "2BfOBVhbAz4",
+    "title": "How To Glove | Gloving Tutorial: Circle Move",
+    "channel": "Sergio Romero",
+    "level": "general",
+    "pos": 2,
+    "neg": 0,
+    "ratio": 2.0,
+    "evidence": [
+     "I turn 26 this year!! Dude, thank you so much for taking the time in making this",
+     "Happy birthday! Love ur videos!!!!! im @pissylips if you wanna talk ever!!! thank you so much for all ur advice :)"
+    ],
+    "lesson_status": "in_review"
+   },
    {
     "youtube_id": "tCICnGoLq7g",
     "title": "How To Glove: Figure 8 Glove Light Show Tutorial [EmazingLights.com]",
@@ -401,15 +429,10 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   }
  },
@@ -525,6 +548,127 @@
      "observation": "Instructor contrasts halfway-bent wrist positions with 90-degree bent wrist positions to show circle scale differences.",
      "viewpoint": "front",
      "cannot_infer": "exact joint extension angle without side view",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "QETrsCYs5Hc",
+   "url": "https://www.youtube.com/watch?v=QETrsCYs5Hc",
+   "title": "Gloving Tutorial For Beginners | Basics & Foundation",
+   "channel": "GLOVING ACADEMY | Puppet",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to the 18 basic gloving tutorials"
+    },
+    {
+     "t": "0:29",
+     "seconds": 29,
+     "segment": "breakdown",
+     "note": "Fingerroll / Underhand Fingerroll breakdown"
+    },
+    {
+     "t": "1:33",
+     "seconds": 93,
+     "segment": "breakdown",
+     "note": "Overhand Fingerroll breakdown"
+    },
+    {
+     "t": "2:22",
+     "seconds": 142,
+     "segment": "breakdown",
+     "note": "Underhand to Overhand Fingerroll transition"
+    },
+    {
+     "t": "3:15",
+     "seconds": 195,
+     "segment": "breakdown",
+     "note": "Continuous / Infinite Fingerroll 1"
+    },
+    {
+     "t": "4:23",
+     "seconds": 263,
+     "segment": "breakdown",
+     "note": "Continuous / Infinite Fingerroll 2"
+    },
+    {
+     "t": "5:48",
+     "seconds": 348,
+     "segment": "breakdown",
+     "note": "Fingerroll Variations"
+    },
+    {
+     "t": "7:24",
+     "seconds": 444,
+     "segment": "breakdown",
+     "note": "Stacked Fingerroll"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Underhand Fingerroll",
+     "counts": "1-2-3-4",
+     "description": "Fingers roll open and closed from pinky to thumb with palms facing upwards."
+    },
+    {
+     "name": "Overhand Fingerroll",
+     "counts": "1-2-3-4",
+     "description": "Fingerroll performed with palms facing downwards, looking for a U-shape or plane of symmetry."
+    },
+    {
+     "name": "Underhand to Overhand Fingerroll Transition",
+     "counts": "1-2-3-4",
+     "description": "Transition moving from underhand fingerroll into overhand fingerroll."
+    },
+    {
+     "name": "Continuous / Infinite Fingerroll",
+     "counts": "1-1",
+     "description": "An ongoing fingerroll that switches hands continuously."
+    },
+    {
+     "name": "Stacked Fingerroll",
+     "counts": "1-1",
+     "description": "Fingerroll performed with hands stacked on top of each other."
+    }
+   ],
+   "cues": [
+    "open one hand",
+    "close",
+    "reverse"
+   ],
+   "images": [
+    "plane of symmetry",
+    "u-shape"
+   ],
+   "teacher_style": "The teacher provides structured, step-by-step demonstrations for beginner gloving moves. He clearly breaks down hand placement, transitions, and variations.",
+   "distinctive_method": "Breaking down continuous motions into explicit left-to-right hand switches and isolating individual finger movements before combining them.",
+   "what_works": [
+    "slow tempo during initial breakdown",
+    "clear verbal descriptions accompanying movements"
+   ],
+   "what_hinders": [
+    "limited camera angles"
+   ],
+   "evidence": [
+    {
+     "start_s": 29,
+     "end_s": 44,
+     "topic": "movement",
+     "observation": "Teacher demonstrates underhand fingerroll starting with closed fists and opening fingers individually.",
+     "viewpoint": "front, mirror unknown",
+     "cannot_infer": "exact finger muscle tension",
      "verification": "model_candidate"
     }
    ],
@@ -810,6 +954,6 @@
   "polished": false,
   "file": "episodes/gloving.json"
  },
- "fingerprint": "1843451e8e57062c",
- "updated": "2026-11-25"
+ "fingerprint": "0fae9e4a176f3ee8",
+ "updated": "2026-12-02"
 }

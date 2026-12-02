@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "areito",
  "name": "Areíto",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "DO",
@@ -33,6 +33,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Are%C3%ADto",
   "wikidata_qid": "Q16833597",
   "unesco": false,
+  "hero_video_youtube_id": "PZEbNyQu9RU",
+  "video_stack": [
+   {
+    "youtube_id": "PZEbNyQu9RU",
+    "role": "hero",
+    "title": "Arawak Taino Dance in Dominican Republic",
+    "channel": "Dominique Karaya",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -71,7 +81,13 @@
   "needs_eyes_on": true,
   "sacred_note": "Historically performed to venerate ancestral spirits and divine cemis. Historical texts note specific ceremonial protocol in public plazas under the oversight of local caciques.",
   "movie_ready": false,
-  "tradition_status": "historical"
+  "tradition_status": "historical",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-02T08:20:20Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -207,25 +223,19 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "Historically performed to venerate ancestral spirits and divine cemis. Historical texts note specific ceremonial protocol in public plazas under the oversight of local caciques.",
  "episodes": {
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/areito.json"
  },
- "fingerprint": "d49f548f9e1ca2b0",
+ "fingerprint": "5b544a432dcf2bec",
  "updated": "2026-12-02"
 }

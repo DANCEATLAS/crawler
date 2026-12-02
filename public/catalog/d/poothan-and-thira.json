@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "poothan-and-thira",
  "name": "Poothan and Thira",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -29,6 +29,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Poothan_and_Thira",
   "wikidata_qid": "Q7228890",
   "unesco": false,
+  "hero_video_youtube_id": "2C6ZInIglfc",
+  "video_stack": [
+   {
+    "youtube_id": "2C6ZInIglfc",
+    "role": "hero",
+    "title": "Poothan and thira kali - Muthuvara Maha Siva Temple | Thira traditional program| Kaavettam Nadan Kal",
+    "channel": "Poora Pranthan - പൂര പ്രാന്തൻ",
+    "hd": true
+   },
+   {
+    "youtube_id": "annOsmuTHF0",
+    "role": "rendition",
+    "title": "Poothan and Thira Kali - Machad Mamankam 2017",
+    "channel": "World Around Me",
+    "hd": true
+   },
+   {
+    "youtube_id": "hJ8bn-kIV1E",
+    "role": "rendition",
+    "title": "Poothan and thira kali - Muthuvara Maha Siva Temple/ Thira Traditional Program",
+    "channel": "MR.REVELER",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -57,6 +81,12 @@
   "sacred_note": "This is a sacred ritual performance associated with Devi (Kali) temples and performed by members of the Perumannan and Vannan communities. Outsiders should respect local temple traditions and house-visitation customs during the festival season.",
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-02T08:20:54Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "kathakali"
   ]
@@ -183,25 +213,19 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "This is a sacred ritual performance associated with Devi (Kali) temples and performed by members of the Perumannan and Vannan communities. Outsiders should respect local temple traditions and house-visitation customs during the festival season.",
  "episodes": {
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/poothan-and-thira.json"
  },
- "fingerprint": "9659ce4975a31116",
+ "fingerprint": "ff7a3a01748f8e0f",
  "updated": "2026-12-02"
 }

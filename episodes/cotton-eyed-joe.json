@@ -2,10 +2,10 @@
  "slug": "cotton-eyed-joe",
  "name": "Cotton-Eyed Joe",
  "pack_version": "e2",
- "built_at": "2026-12-02T05:13:40Z",
+ "built_at": "2026-12-02T09:33:42Z",
  "researched_at": "2026-12-02T03:25:55Z",
  "qc_score": 10.0,
- "status": "draft",
+ "status": "complete",
  "release_status": "not_validated",
  "sacred": false,
  "chapters_note": null,
@@ -66,7 +66,7 @@
      "This is Cotton-Eyed Joe. 19th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (Ovq0YTMGk1A)",
      "Title card: Cotton-Eyed Joe · United States · 19th century to present"
     ],
     "music": "theme (30 s)"
@@ -82,7 +82,7 @@
     ],
     "on_screen": [
      "Map: United States · North America",
-     "Image — MISSING"
+     "Image 1 with attribution"
     ],
     "music": "underscore"
    },
@@ -110,7 +110,7 @@
      "Watch for Heel-Toe Polka Clog, Circle Strut Kick."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (Ovq0YTMGk1A)",
      "Captions name each signature move as it appears",
      "Formation: Concentric counter-rotating circles or structured line dance grid moving counter-clockwise around the room"
     ],
@@ -142,13 +142,10 @@
      "Historically performed on Southern plantation grounds, community square dance halls, and Texas honky-tonks, the dance is strongly associated with Western wear, country-western dance halls, and social group gatherings."
     ],
     "on_screen": [
-     "Images — MISSING",
+     "Image gallery: 3 licensed images with attribution",
      "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
     ],
-    "music": "underscore",
-    "needs": [
-     "images"
-    ]
+    "music": "underscore"
    },
    {
     "code": "people",
@@ -720,13 +717,21 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "Ovq0YTMGk1A",
+   "checked_by_vision_model": true,
+   "title": "Cotton Eye Joe - Line Dance"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
    "restricted_attire": false,
    "from_sources": "Historically performed on Southern plantation grounds, community square dance halls, and Texas honky-tonks, the dance is strongly associated with Western wear, country-western dance halls, and social group gatherings.",
-   "reference_images": [],
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3A07680_Polonia_Chicago_Cotton_Eye_Joe_1.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ACedars_Campfire_Cotton-Eye_Joe.JPG",
+    "https://commons.wikimedia.org/wiki/File%3AUS_Navy_031229-N-9693M-003_U.S._Naval_Academy_%28U.S.N.A.%29_Midshipmen_1st_Class_Adam_Powers%2C_from_Freedom%2C_Okla.%2C_dances_to_Cotton_Eye_Joe_by_Rednex_with_Rohnda_Puyau%2C_a_Yellow_Rose_Clogger%2C_during_the_EV1.Net_Rodeo_Pep_Rally.jpg"
+   ],
    "care": [
     "every element traceable to the costume notes or a licensed image; nothing added for effect",
     "no caricature, no exaggeration, no mixing of regions or eras",
@@ -734,7 +739,32 @@
     "credits name the tradition and the sources of the reconstruction"
    ]
   },
-  "images": [],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/07680_Polonia_Chicago_Cotton_Eye_Joe_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/df/07680_Polonia_Chicago_Cotton_Eye_Joe_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Silar / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A07680_Polonia_Chicago_Cotton_Eye_Joe_1.jpg",
+    "description": "Folk dancers of Polish comunity from Chicago."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Cedars_Campfire_Cotton-Eye_Joe.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Cedars_Campfire_Cotton-Eye_Joe.JPG/1280px-Cedars_Campfire_Cotton-Eye_Joe.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Rutebega / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACedars_Campfire_Cotton-Eye_Joe.JPG",
+    "description": "Staff members at Mid-America Council's Camp Cedars dance to \"Cotton-Eye Joe\" at an evening campfire, a longstanding camp tradition."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/US_Navy_031229-N-9693M-003_U.S._Naval_Academy_%28U.S.N.A.%29_Midshipmen_1st_Class_Adam_Powers%2C_from_Freedom%2C_Okla.%2C_dances_to_Cotton_Eye_Joe_by_Rednex_with_Rohnda_Puyau%2C_a_Yellow_Rose_Clogger%2C_during_the_EV1.Net_Rodeo_Pep_Rally.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/US_Navy_031229-N-9693M-003_U.S._Naval_Academy_%28U.S.N.A.%29_Midshipmen_1st_Class_Adam_Powers%2C_from_Freedom%2C_Okla.%2C_dances_to_Cotton_Eye_Joe_by_Rednex_with_Rohnda_Puyau%2C_a_Yellow_Rose_Clogger%2C_during_the_EV1.Net_Rodeo_Pep_Rally.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "U.S. Navy photo by Damon J. Moritz. / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AUS_Navy_031229-N-9693M-003_U.S._Naval_Academy_%28U.S.N.A.%29_Midshipmen_1st_Class_Adam_Powers%2C_from_Freedom%2C_Okla.%2C_dances_to_Cotton_Eye_Joe_by_Rednex_with_Rohnda_Puyau%2C_a_Yellow_Rose_Clogger%2C_during_the_EV1.Net_Rodeo_Pep_Rally.jpg",
+    "description": "Houston, Texas (Dec. 29, 2003) – U.S. Naval Academy (U.S.N.A.) Midshipmen 1st Class Adam Powers, from Freedom, Okla., dances to “Cotton Eye Joe” by Rednex with Rohnda Puyau, a Yellow Rose Clogger, during the EV1.Net Rodeo Pep Rally in Reliant Arena.  Navy, 8-4, will play Texas Tech, 7-5, on Dec. 30.  This marks the 10th bowl appearance for Navy with their last bowl match-up in 1996. U.S. Navy phot"
+   }
+  ],
   "footage": [
    {
     "title": "Cotton Eyed Joe Dance Mixer",
@@ -771,8 +801,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "161 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 161,
+  "source": "178 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 178,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -791,8 +821,8 @@
    "1 2 3 4 5 6",
    "shoulders back",
    "opa",
-   "putar",
-   "atrs"
+   "1-2-3-4-5-6-7-8",
+   "putar"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -806,10 +836,7 @@
   ],
   "steps_as_taught": []
  },
- "gaps": [
-  "a hero video",
-  "licensed images (3 needed)"
- ],
+ "gaps": [],
  "sources": [
   "https://en.wikipedia.org/wiki/Cotton-Eyed_Joe",
   "https://www.wikidata.org/wiki/Q314641",
@@ -819,6 +846,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "2b4a9bd5cf3814729f3424fe21491321b75a7f66931d0ed3cadc4a734a200ffa",
- "hero_checked": null
+ "input_fingerprint": "b4aff7c1c3444d122514980305afdf7d38931a90f245d8f301fe2e3f5e79247e",
+ "hero_checked": "pass"
 }

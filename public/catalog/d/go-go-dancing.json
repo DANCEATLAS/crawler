@@ -50,8 +50,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-03",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -125,7 +125,6 @@
     "description": "View of Bui Vien Street, Ho Chi Minh City, at night"
    }
   ],
-  "needs_eyes_on": true,
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
@@ -388,28 +387,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -418,14 +401,70 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "ELxtDruXj70",
+   "url": "https://www.youtube.com/watch?v=ELxtDruXj70",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "Art gallery exhibitions in various locations",
+    "dancers": "Solo male dancers, appearing one at a time",
+    "formation_and_space": "Each dancer performs alone on a raised square platform illuminated by perimeter light bulbs",
+    "posture": "Upright torso, relaxed knees, occasional dips and bends",
+    "footwork": "Stepping and shifting weight in place and turning on the platform, wearing sneakers",
+    "arms_and_hands": "Arms move freely, reaching overhead, crossing the chest, touching the head or side of the face",
+    "hips_and_torso": "Natural movement, slight torso twists and hip shifts",
+    "partnering": "none",
+    "levels_jumps_turns": "Stands, small knee bends/squats, turns in place on the platform",
+    "costume_and_props": "Silver/metallic shorts, shirtless, sneakers, sunglasses, arm band/accessory; performed on a lit platform",
+    "cannot_infer": "Music is not audible in the video excerpts; exact beat synchronization of steps cannot be heard.",
+    "music_heard": {
+     "instruments": [],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 34,
+      "end_s": 39,
+      "what": "Dancer stands on lit platform, wearing silver shorts and sunglasses, touching ear and looking around"
+     },
+     {
+      "start_s": 110,
+      "end_s": 118,
+      "what": "Dancer steps and turns in place with arms gesturing outward and upward"
+     },
+     {
+      "start_s": 156,
+      "end_s": 163,
+      "what": "Dancer crosses arms over chest and stretches upper body on platform"
+     },
+     {
+      "start_s": 250,
+      "end_s": 258,
+      "what": "Dancer steps in place, raises arms overhead one by one"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -435,6 +474,6 @@
   "polished": false,
   "file": "episodes/go-go-dancing.json"
  },
- "fingerprint": "18482a5c07916087",
- "updated": "2026-11-21"
+ "fingerprint": "92e619f3377aebf7",
+ "updated": "2026-12-02"
 }

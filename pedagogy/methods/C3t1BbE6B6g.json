@@ -6,7 +6,7 @@
  "teacher": "375 Dance Studio",
  "teacher_key": "375-dance-studio",
  "teacher_score": 62.8,
- "analysed_at": "2026-11-18T21:40:41Z",
+ "analysed_at": "2026-12-02T08:38:50Z",
  "url": "https://www.youtube.com/watch?v=C3t1BbE6B6g",
  "comments_read": 60,
  "schema": 3,
@@ -17,8 +17,8 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher introduces a dance style, explains which foot to start on, and counts out loud while demonstrating the steps facing away from the camera. She leads through basic steps, side steps, and turns in repetitive sequences before transitioning to the next dance style.",
-  "signature": "The teacher records the entire workout facing away from the camera, allowing learners to follow along directly without mirroring the left and right sides.",
+  "teacher_system": "Amanda faces away from the camera in a studio with backup dancers, introducing a sequence step-by-step with counts and then leading full repetitions of the dance style.",
+  "signature": "mirror_view",
   "screen": {
    "views": [
     "front",
@@ -32,32 +32,27 @@
    {
     "tag": "mirror_view",
     "t": "0:08",
-    "what": "The teacher explains she will face away from the camera so it is easier to follow along."
+    "what": "The teacher explains she will face away from the camera so the class is easier to follow along."
    },
    {
     "tag": "chunking",
-    "t": "0:14",
-    "what": "The teacher introduces the first dance style, merengue, and breaks down the marching and stepping pattern."
-   },
-   {
-    "tag": "repetition",
-    "t": "0:23",
-    "what": "The teacher repeats the march and walk sequence multiple times before adding a side step."
+    "t": "0:13",
+    "what": "The teacher introduces the merengue step and breaks down marching in place before walking forward and back."
    },
    {
     "tag": "chunking",
-    "t": "2:59",
-    "what": "The teacher transitions to the next dance style, mambo, and breaks down the basic step starting on the left foot."
-   },
-   {
-    "tag": "counts_and_rhythm",
-    "t": "6:03",
-    "what": "The teacher introduces the cha-cha, counting out the rhythmic steps and side movements."
+    "t": "3:00",
+    "what": "The teacher transitions to mambo, starting with the basic step breaking on two."
    },
    {
     "tag": "chunking",
-    "t": "8:05",
-    "what": "The teacher introduces the samba, starting with side basics and moving into the whisk and botafogo steps."
+    "t": "6:01",
+    "what": "The teacher introduces cha-cha steps with time steps."
+   },
+   {
+    "tag": "chunking",
+    "t": "8:06",
+    "what": "The teacher starts the samba with side basics and travel steps."
    }
   ],
   "adaptations": [],
@@ -67,7 +62,7 @@
   ],
   "pace": {
    "talk_vs_move": "mostly_move",
-   "seconds_before_first_movement": 11,
+   "seconds_before_first_movement": 13,
    "pieces_taught": 4
   },
   "mentor": {
@@ -134,53 +129,68 @@
   "learner_voice": {
    "struggles": [
     {
-     "theme": "Lacking coordination or having two left feet",
-     "tag": "other",
-     "count": 2
+     "theme": "Confusion with left and right when facing the instructor",
+     "tag": "mirror_view",
+     "count": 7
     },
     {
-     "theme": "Mobility issues or pain from past injuries",
+     "theme": "Feeling stiff and awkward at first",
      "tag": "other",
-     "count": 3
+     "count": 1
+    },
+    {
+     "theme": "Takes time to learn the whole sequence",
+     "tag": "other",
+     "count": 1
     }
    ],
    "clicked": [
     {
-     "theme": "Facing away from the camera makes following along much easier",
+     "theme": "The view from the back makes following along so much easier without guesswork",
      "tag": "mirror_view",
-     "count": 14
+     "count": 15
     },
     {
-     "theme": "Easy to follow step-by-step instructions",
+     "theme": "Great workout for seniors and people with injuries or limited mobility",
      "tag": "other",
      "count": 8
+    },
+    {
+     "theme": "Helped with weight loss and staying active during isolation",
+     "tag": "other",
+     "count": 3
     }
    ],
    "requests": [
     {
-     "theme": "Asking for more videos and more complicated routines",
+     "theme": "Want more and longer routines, including more complicated steps",
+     "tag": "progression",
+     "count": 3
+    },
+    {
+     "theme": "More rumba routines",
      "tag": "other",
-     "count": 5
+     "count": 1
     }
    ],
    "meant": [
     {
-     "theme": "Helped with weight loss and staying active while homebound",
+     "theme": "Lifted mood, helped with depression and stress, and kept spirits up",
      "tag": "other",
-     "count": 3
+     "count": 5
     },
     {
-     "theme": "Elevated mood and helped relieve depression or stress",
+     "theme": "Brought back joy of dancing when unable to go to a studio",
      "tag": "other",
      "count": 4
     }
    ]
   },
-  "limits": "Audio quality and music tracks are not fully detailed, and the video cuts off before showing any post-lesson cooldown or stretch."
+  "limits": "Audio is entirely music and counting over instructions; spoken mentor commentary is minimal beyond routine cues."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-18T21:42:24Z",
   "attempts": 1,

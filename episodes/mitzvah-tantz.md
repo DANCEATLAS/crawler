@@ -111,9 +111,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 28 tutorial(s) of the ritual-sacred family studied · videos studied: 28
+Source: 31 tutorial(s) of the ritual-sacred family studied · videos studied: 31
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors
+Cues: uno dos; 1-2-3-4; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag
 
 Sources (4): https://en.wikipedia.org/wiki/Mitzvah_tantz; https://www.wikidata.org/wiki/Q2920724; https://fr.wikipedia.org/wiki/Mitzvah_Tantz; https://de.wikipedia.org/wiki/Mizwe-Tanz

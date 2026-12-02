@@ -38,35 +38,23 @@
   "_is_sacred": false,
   "lat": 16.25,
   "lng": -61.58,
-  "hero_video_youtube_id": "vFDy7cqDTzc",
+  "hero_video_youtube_id": "NmwucTP1C60",
   "video_stack": [
    {
-    "youtube_id": "vFDy7cqDTzc",
+    "youtube_id": "NmwucTP1C60",
     "role": "hero",
-    "title": "Ae Mandi Dhoke Baazan Di , Urwa Khan Mujra Dance Performance 2025",
-    "channel": "SGStudio",
-    "hd": true
-   },
-   {
-    "youtube_id": "8JtPMCV-Aq8",
-    "role": "rendition",
-    "title": "mende cultural dance in Baoma village njaluahun chiefdom.live show.",
-    "channel": "Baimba Hassan",
-    "hd": false
-   },
-   {
-    "youtube_id": "yAmZ5wOkmVU",
-    "role": "rendition",
-    "title": "Mende Dance show  in Sierra Leone",
-    "channel": "Joe Pokawa",
+    "title": "SAKITAW Mennde",
+    "channel": "Laura Ballonad",
     "hd": false
    }
   ],
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-02T04:29:31Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2026-12-02T08:22:32Z",
+   "soft_fail": [
+    "hd"
+   ]
   },
   "related_slugs": [
    "lewoz",
@@ -74,6 +62,57 @@
    "gwoka"
   ]
  },
- "fingerprint": "7fbf45d9af7d3d3d",
+ "performances": [
+  {
+   "youtube_id": "NmwucTP1C60",
+   "url": "https://www.youtube.com/watch?v=NmwucTP1C60",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "A stage performance at night with a large audience.",
+    "dancers": "A group of six young women.",
+    "formation_and_space": "A line formation on stage, moving forward and backward, and occasionally into a circle.",
+    "posture": "Upright torso with slightly bent knees, weight shifting quickly between feet.",
+    "footwork": "Fast, rhythmic stepping and hopping, often on the balls of the feet, synchronized with the drum beats.",
+    "arms_and_hands": "Arms are often raised, with hands open and moving in time with the rhythm; some movements involve hands on hips or reaching out.",
+    "hips_and_torso": "Torso remains relatively still while the hips move subtly with the footwork.",
+    "partnering": "None; the dancers perform in unison as a group.",
+    "levels_jumps_turns": "Frequent small jumps and hops; some movements involve crouching or bending low to the ground.",
+    "costume_and_props": "Dancers wear colorful, ruffled dresses in green, yellow, and red, with matching headbands. Musicians play drums and other percussion instruments.",
+    "cannot_infer": "The exact weight transfer and fast footwork are difficult to see clearly due to the camera distance and stage lighting.",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "percussion"
+     ],
+     "vocals": "call and response",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 12,
+      "end_s": 15,
+      "what": "A series of high-energy hops with arms raised and hands open."
+     },
+     {
+      "start_s": 53,
+      "end_s": 56,
+      "what": "Dancers crouch low to the stage while continuing rhythmic movements."
+     },
+     {
+      "start_s": 108,
+      "end_s": 111,
+      "what": "A synchronized sequence of forward and backward steps in a line."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "728b9fa92f79d687",
  "updated": "2026-12-02"
 }

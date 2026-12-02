@@ -1,0 +1,146 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Utilizes over fifty mudras and hand gestures combined with upper body movement.",
+      "difficulty": "advanced",
+      "footwork": "Involves lower body footwork striking heels and flat feet to rhythmic talas.",
+      "formation_and_space": "Frontal orientation facing the audience, maintaining geometric symmetry.",
+      "hips_and_torso": "Fluid torso movements and independent movement of the head, chest, and pelvis.",
+      "levels_and_jumps": "Includes athletic and acrobatic moves derived from the gotipua tradition.",
+      "partnering": "Solo performance or team dance-drama.",
+      "posture": "Anchored in the square chowk stance or the three-bend tribhangi posture.",
+      "signature_moves": [
+        {
+          "description": "A square, masculine posture with weight distributed equally across both sides.",
+          "name": "Chowk"
+        },
+        {
+          "description": "A sensuous feminine posture where the body is molded into three distinct bends.",
+          "name": "Tribhangi"
+        }
+      ],
+      "tempo_feel": "Ranges from slow, lyrical abhinaya to fast, rapid crescendo in nritta and mokshya.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "pakhawaj",
+        "flute",
+        "sitar",
+        "lithophone"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "devotional",
+        "sensuous",
+        "lyrical",
+        "spiritual"
+      ],
+      "musical_form": "Traditional Odissi music accompanying dance sequences like Mangalacharana, Batu, Pallavi, and Abhinaya.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Strictly follows ragas and talas of Odissi music such as Ekatali, Khemata, and Rupaka.",
+      "sound_description": "Vocal melodies set to regional ragas intertwined with the driving rhythm of the pakhawaj drum and the melodic lines of the flute.",
+      "tempo_bpm": "",
+      "vocal_style": "Verses recited and sung in Odia and Sanskrit language following classical ragas."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Bhumi Pranam (salutation to mother earth)",
+        "Trikhandi Pranam (three-fold salutation to gods, gurus, and audience)",
+        "Chowk stance (square, masculine posture with weight distributed equally)",
+        "Tribhangi stance (feminine, three-bend posture forming an S-curve)",
+        "Basic footwork striking heels and toes to talas"
+      ],
+      "formation": "Traditionally performed solo or in groups facing front toward the audience.",
+      "level_notes": "Beginners start with mastering the static geometry of chowk and tribhangi before advancing to fluid torso movements and abhinaya.",
+      "rhythm": "Set to traditional talas including Ekatali, Khemata, Rupaka, and Tripata."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "43d9ce669316f8656d8cec81351beca720c7a7d97e2544b0c59acc48742b0b71",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How do contemporary instructional methods reconcile the historical divergence between mahari temple traditions and gotipua athletic techniques? Evidence needed: Detailed oral histories or curriculum documents from institutional Odissi schools."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:odissi-india",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Odissi",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "7776ae115d823bdc",
+      "next_evidence": "Detailed oral histories or curriculum documents from institutional Odissi schools.",
+      "question": "How do contemporary instructional methods reconcile the historical divergence between mahari temple traditions and gotipua athletic techniques?",
+      "source": "https://en.wikipedia.org/wiki/Odissi",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure accurate historical representation in interactive teaching modules."
+    }
+  ],
+  "research_file": "research_results/odissi-india.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "odissi-india",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Odissi",
+    "https://www.wikidata.org/wiki/Q2014687",
+    "https://es.wikipedia.org/wiki/Odissi",
+    "https://fr.wikipedia.org/wiki/Odissi",
+    "https://pt.wikipedia.org/wiki/Odissi",
+    "https://de.wikipedia.org/wiki/Odissi",
+    "https://archive.org/details/odissidance00cent"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": [
+    {
+      "file": "pedagogy/videos/KZkqnt56LJA.json",
+      "status": "candidate_unreviewed",
+      "url": "https://www.youtube.com/watch?v=KZkqnt56LJA"
+    }
+  ]
+}

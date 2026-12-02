@@ -1,6 +1,6 @@
 {
  "slug": "tandok-dance",
- "qc_at": "2026-11-11T18:39:56Z",
+ "qc_at": "2026-12-02T08:12:19Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'ceremon', 'ancestor', 'spirit']"
+   "detail": "sacred=False cues=['ritual', 'ceremon', 'ancestor', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "The profile is well-researched, accurate, and respectful. It clearly distinguishes the Tandok as a specific agrarian performance within the broader Batak cultural context. The teaching and adaptation sections are safe and provide a good entry point for beginners."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.45",
-  "sacred"
+  "judge_score=9.45"
  ],
  "citation": {
   "claims": 7,

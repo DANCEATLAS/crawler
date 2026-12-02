@@ -1,0 +1,145 @@
+{
+ "youtube_id": "vgm6HOkS5hA",
+ "slug": "orunyege-ntogoro",
+ "dance": "Orunyege-Ntogoro",
+ "title": "Learn Runyege Moves with Us!",
+ "channel": "Bumu Cultural Performers ",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-02T08:44:34Z",
+ "url": "https://www.youtube.com/watch?v=vgm6HOkS5hA",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher leads by example, demonstrating the steps alongside the students in a group setting. They provide minimal verbal instruction, focusing instead on rhythmic movement and visual imitation.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "full_demo",
+    "note": "The group performs the dance together to the rhythm of the drums."
+   },
+   {
+    "t": "0:20",
+    "segment": "breakdown",
+    "note": "The teacher demonstrates specific footwork and arm movements for the students to follow."
+   },
+   {
+    "t": "1:32",
+    "segment": "follow_along",
+    "note": "The students practice the movements in pairs, following the teacher's lead."
+   }
+  ],
+  "counting_scheme": "the rhythm is dictated by the drum beats rather than verbal ",
+  "cues": [
+   "Follow the rhythm",
+   "Watch my feet",
+   "Keep moving"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Basic Runyege step",
+    "counts": "drum-driven",
+    "description": "A rhythmic stepping movement with coordinated arm swings."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The visual demonstration is clear and easy to follow.",
+    "The repetitive nature of the movements helps with learning."
+   ],
+   "what_hinders": [
+    "Lack of verbal explanation for the steps.",
+    "The fast pace of the music might be challenging for beginners."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:20",
+    "text": "Watch my feet"
+   },
+   {
+    "t": "0:25",
+    "text": "Keep moving"
+   },
+   {
+    "t": "1:35",
+    "text": "Follow the rhythm"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "movement",
+    "observation": "The group is performing a synchronized dance with rhythmic footwork and arm movements.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 20,
+    "end_s": 30,
+    "topic": "teaching",
+    "observation": "The teacher is demonstrating the footwork while the students observe and attempt to mimic the movements.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a purely observational approach, relying on the students to pick up the steps through imitation and rhythmic alignment with the music."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-02T08:57:03Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a group performance and dance practice without any step breakdown, explanation, or counting by a teacher.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video is a performance of the dance, not a tutorial. The dancers perform various steps, but there is no breakdown, no counting, and no instruction provided.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

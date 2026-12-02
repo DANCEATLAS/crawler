@@ -47,8 +47,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-23",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -69,7 +69,6 @@
     "description": "Dhamaal Dance at Rewa"
    }
   ],
-  "needs_eyes_on": true,
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
@@ -292,7 +291,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -300,28 +299,64 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "szu7X9nvggE",
+   "url": "https://www.youtube.com/watch?v=szu7X9nvggE",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "open dirt courtyard or square outdoors, with a large stone fortress or building visible in the background and a crowd of onlookers standing along the side",
+    "dancers": "a group of male dancers in traditional attire surrounding a single female dancer",
+    "formation_and_space": "a shifting circle or open group formation moving around the central space",
+    "posture": "torso upright or leaning forward slightly during deep leg bends, knees flexing dynamically with weight shifting continuously",
+    "footwork": "quick stepping and hopping on the balls of the feet with intermittent deep squatting movements, synchronized with percussive beats",
+    "arms_and_hands": "holding large frame drums (chang/duff) with both hands, striking them, or raising the drums high overhead with one or both hands",
+    "hips_and_torso": "bouncing and turning with the torso, bending at the waist during squatting motions",
+    "partnering": "group coordination with no physical contact between dancers",
+    "levels_jumps_turns": "frequent alternating between standing height, low squats close to the ground, and circular turns",
+    "costume_and_props": "male dancers wear dark vests or maroon tunics over white balloon trousers, red headwraps, and ankle bells; female dancer wears a traditional lehenga choli with a veil; all male dancers carry large frame drums (chang)",
+    "cannot_infer": "exact foot placement details obscured by low video resolution and fast movement",
+    "music_heard": {
+     "instruments": [
+      "chang drums",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "dancers squat low to the ground in unison while continuing to beat their large frame drums"
+     },
+     {
+      "start_s": 11,
+      "end_s": 18,
+      "what": "dancers raise their large frame drums high overhead with both hands while stepping in a circle"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -331,6 +366,6 @@
   "polished": false,
   "file": "episodes/chang-dance.json"
  },
- "fingerprint": "17cb62cd4b41a40e",
- "updated": "2026-11-24"
+ "fingerprint": "b129dae8626876e9",
+ "updated": "2026-12-02"
 }

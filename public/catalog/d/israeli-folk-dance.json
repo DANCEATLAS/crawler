@@ -54,8 +54,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-07",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -131,8 +131,6 @@
     "description": "Collectie / Archief : Fotocollectie Van de Poll\nReportage / Serie : Israël 1948-1949: kinderdorp Oniem\nBeschrijving : Kinderen van het kinderdorp Oniem dansen (vermoedelijk) de hora\nDatum : 1948\nLocatie : Israël\nTrefwoorden : jeugdzorg, kinderdorpen, kinderen, volksdansen\nFotograaf : Poll, Willem van de, [onbekend]\nAuteursrechthebbende : Nationaal Archief \nMateriaalsoort : Negatief (zwart/wit)\nNum"
    }
   ],
-  "needs_eyes_on": true,
-  "sacred_note": "not described in sources",
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
@@ -438,24 +436,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -464,14 +450,51 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "qu-LaDQtwMg",
+   "url": "https://www.youtube.com/watch?v=qu-LaDQtwMg",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "indoor studio room with a white flag showing a blue Star of David, shifting to an outdoor plaza with a large stone wall backdrop in the later segment",
+    "dancers": "solo male dancer",
+    "formation_and_space": "solo performance facing the camera in an open studio space",
+    "posture": "upright torso, knees slightly soft, weight centered on balls of feet",
+    "footwork": "side-to-side stepping patterns and small travelling steps on the beat",
+    "arms_and_hands": "one hand extended upward with palm open, the other hand on hip; alternating sides; clapping sequences",
+    "hips_and_torso": "minimal torso isolation, turning shoulders and torso on specific counts",
+    "partnering": "none",
+    "levels_jumps_turns": "standing level with slight turns and pivots",
+    "costume_and_props": "black t-shirt, black trousers, and sneakers",
+    "cannot_infer": "exact foot weight distribution and floor contact are partially obscured by camera angle and distance",
+    "music_heard": {
+     "instruments": [
+      "keyboard",
+      "synthesizer",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    }
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -481,6 +504,6 @@
   "polished": false,
   "file": "episodes/israeli-folk-dance.json"
  },
- "fingerprint": "7de384859e08bdd4",
- "updated": "2026-11-24"
+ "fingerprint": "45a053825264b090",
+ "updated": "2026-12-02"
 }

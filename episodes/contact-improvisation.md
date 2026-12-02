@@ -323,10 +323,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Source: 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: reach with your hands; split your legs; maintain the kind of pressure that we like; roll the point; replace the point; slide; be completely present; share weight; reach into the negative space
+Cues: reach with your hands; split your legs; co-create the movement; deliberately lead; deliberately follow; maintain the kind of pressure that we like; roll the point; replace the point; slide; be completely present; share weight; reach into the negative space
 Common mistakes the studied teachers name: being too perpendicular like two logs
 
 Sources (5): https://en.wikipedia.org/wiki/Contact_improvisation; https://www.wikidata.org/wiki/Q1128456; https://es.wikipedia.org/wiki/Contact_improvisación; https://fr.wikipedia.org/wiki/Contact_Improvisation; https://pt.wikipedia.org/wiki/Contato_improvisação

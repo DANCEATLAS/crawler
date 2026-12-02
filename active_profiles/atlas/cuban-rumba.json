@@ -1,13 +1,83 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms move in opposition to the leading leg",
+      "difficulty": "intermediate",
+      "footwork": "Alternating steps synchronized with arm movements",
+      "formation_and_space": "Couple or solo",
+      "hips_and_torso": "Pelvic and hip movement in a figure-eight pattern",
+      "levels_and_jumps": "Columbia includes acrobatic movements",
+      "partnering": "In guaguancó, a pantomime of pursuit and evasion",
+      "posture": "Semi-flexed legs, slightly hunched back",
+      "signature_moves": [
+        {
+          "description": "An erotic pelvic thrust gesture performed by the man and evaded by the woman",
+          "name": "Vacunao"
+        }
+      ],
+      "tempo_feel": "Varies by style; yambú is slow, columbia is fast and acrobatic",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Claves",
+        "Tumbadoras (quinto, tres dos, tumba)",
+        "Catá",
+        "Palitos"
+      ],
+      "meter": "Binary (2/4, 4/4) or ternary (6/8, 9/8, 3/4)",
+      "mood_keywords": [
+        "festive",
+        "rhythmic",
+        "improvisational"
+      ],
+      "musical_form": "Canto (verse) followed by montuno (chorus)",
+      "reference_recordings": [
+        {
+          "artist": "Alberto Zayas and his Conjunto Afrocubano Lulú Yonkori",
+          "title": "El vive bien"
+        }
+      ],
+      "rhythm_pattern": "Five-stroke clave pattern",
+      "sound_description": "Polyrhythmic percussion foundation with a high-pitched lead drum (quinto) improvising over a steady clave beat, accompanied by call-and-response vocals.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Call-and-response with introductory diana"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Pelvic and hip movement in a figure-eight pattern",
+        "Semi-flexed leg position",
+        "Alternating arm and leg movement"
+      ],
+      "formation": "Couple or solo",
+      "level_notes": "Requires coordination of hip movement with the clave rhythm",
+      "rhythm": "Binary meter (2/4, 4/4) or ternary meter (6/8, 9/8, 3/4) depending on the style"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "dcf5d28fca324e4ffac61b177b5240a7a80d5a4ceab0b0fbe75b0e8223f138cb",
+  "fingerprint": "5e78f77be408f854e30d4e8bb0777002be4c850470da97392343bedf38e890b4",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +85,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: what_to_avoid",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -46,7 +114,7 @@
   "music_options": [],
   "name": "Cuban Rumba",
   "open_questions": [],
-  "research_file": null,
+  "research_file": "research_results/cuban-rumba.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +126,11 @@
   "slug": "cuban-rumba",
   "sources": [
     "https://en.wikipedia.org/wiki/Cuban_rumba",
-    "https://ich.unesco.org/en/Decisions/11.COM/10.b.7"
+    "https://www.wikidata.org/wiki/Q388475",
+    "https://es.wikipedia.org/wiki/Rumba",
+    "https://fr.wikipedia.org/wiki/Rumba",
+    "https://pt.wikipedia.org/wiki/Rumba_cubana",
+    "https://de.wikipedia.org/wiki/Afrokubanische_Rumba"
   ],
   "state": "researching",
   "video_evidence": [

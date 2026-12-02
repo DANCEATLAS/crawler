@@ -2,7 +2,7 @@
  "slug": "valse-a-deux-temps",
  "name": "Valse à deux temps",
  "pack_version": "e2",
- "built_at": "2026-12-02T05:13:41Z",
+ "built_at": "2026-12-02T09:33:43Z",
  "researched_at": "2026-11-18T19:38:11Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -81,7 +81,7 @@
     ],
     "on_screen": [
      "Map: France · Europe",
-     "Image — MISSING"
+     "Image 1 with attribution"
     ],
     "music": "underscore"
    },
@@ -141,7 +141,7 @@
      "The dance was performed in 19th-century ballrooms and elite salons, requiring formal attire appropriate for the period."
     ],
     "on_screen": [
-     "Images — MISSING",
+     "Image gallery: 1 licensed images with attribution",
      "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
     ],
     "music": "underscore",
@@ -706,7 +706,9 @@
    "dress_the_narrator": true,
    "restricted_attire": false,
    "from_sources": "The dance was performed in 19th-century ballrooms and elite salons, requiring formal attire appropriate for the period.",
-   "reference_images": [],
+   "reference_images": [
+    "https://commons.wikimedia.org/w/index.php?curid=138615348"
+   ],
    "care": [
     "every element traceable to the costume notes or a licensed image; nothing added for effect",
     "no caricature, no exaggeration, no mixing of regions or eras",
@@ -714,7 +716,16 @@
     "credits name the tradition and the sources of the reconstruction"
    ]
   },
-  "images": [],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/La_mode_ou_la_valse_%C3%A0_deux_temps._Par_J._Pasdeloup%2C_G.30988.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/99/La_mode_ou_la_valse_%C3%A0_deux_temps._Par_J._Pasdeloup%2C_G.30988.jpg",
+    "attribution": "\"La mode ou la valse à deux temps. Par J. Pasdeloup, G.30988\" by Inconnu, graveur is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. Source: https://commons.wikimedia.org/w/index.php?curid=138615348",
+    "license": "CC0 1.0",
+    "source_page": "https://commons.wikimedia.org/w/index.php?curid=138615348",
+    "description": ""
+   }
+  ],
   "footage": [],
   "motifs": [
    "19th-century ballroom attire",
@@ -735,8 +746,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "25 tutorial(s) of the ballroom-partner family studied",
-  "videos_studied": 25,
+  "source": "27 tutorial(s) of the ballroom-partner family studied",
+  "videos_studied": 27,
   "counting": "1-2-3, 2-2-3 (three counts a bar)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -745,9 +756,9 @@
    "repetitions per step: about 3"
   ],
   "cues": [
+   "slow slow quick quick",
    "walk walk",
    "triple step",
-   "slow slow quick quick",
    "heel heel ball ball flat",
    "side together",
    "gentlemen left lady right",
@@ -756,7 +767,7 @@
    "step point",
    "side by side",
    "quick quick slow",
-   "push with the palm"
+   "1 2 3"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -785,6 +796,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "cbfa50dcf98ed4c7409ea7c30e3c3c999e399bd418c4db63f61b57a80b200f1a",
+ "input_fingerprint": "d7f33b4b2a976429e29728648f766cdcd0619f2226d5147d2fdb0d5bbf5ba726",
  "hero_checked": null
 }

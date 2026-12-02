@@ -1,6 +1,6 @@
 {
  "slug": "tango",
- "qc_at": "2026-12-02T04:23:02Z",
+ "qc_at": "2026-12-02T08:14:59Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'ceremon'] read=None"
+   "detail": "sacred=False cues=['ritual', 'ceremon'] read=open"
   }
  ],
  "judge": {
@@ -106,13 +106,12 @@
   "verdict": "publish",
   "notes": "Extremely thorough and historically accurate profile. Gotan Project and Tanghetto albums are electro-tango fusion rather than central traditional recordings, perfectly caught by the doubt flag."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
- "restriction": null,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=10.0",
-  "sacred"
+  "judge_score=10.0"
  ],
  "citation": {
   "claims": 7,

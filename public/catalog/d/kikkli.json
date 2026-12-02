@@ -81,7 +81,20 @@
    "verdict": "pass",
    "checked_at": "2026-11-26T20:40:47Z",
    "soft_fail": []
-  }
+  },
+  "tutorials": [
+   {
+    "youtube_id": "7zZSov4yxZ0",
+    "title": "Kikli lesson-4 class 7 rbse punjabi kuldeep singh",
+    "channel": "Punjabi Lectures KD Sir",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ]
  },
  "profile": {
   "sections": {
@@ -378,6 +391,121 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "t7RFaDcNe2I",
+   "url": "https://www.youtube.com/watch?v=t7RFaDcNe2I",
+   "title": "CLASS 5TH, Punjabi 2nd Language, Chapter No. 4 (KIKLI), PSEB",
+   "channel": "Punjabi ਜਮਾਤ Live",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "Punjabi",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction of Chapter 4 Kikli from Class 5 Punjabi textbook"
+    },
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "context",
+     "note": "Reading background information about Kikli as a popular Punjabi girls' game"
+    },
+    {
+     "t": "0:33",
+     "seconds": 33,
+     "segment": "breakdown",
+     "note": "Explaining how pairs form and interlock hands"
+    },
+    {
+     "t": "1:24",
+     "seconds": 84,
+     "segment": "breakdown",
+     "note": "Explaining heel and toe positioning"
+    },
+    {
+     "t": "1:56",
+     "seconds": 116,
+     "segment": "breakdown",
+     "note": "Explaining the arm pull and spinning motion"
+    },
+    {
+     "t": "2:16",
+     "seconds": 136,
+     "segment": "breakdown",
+     "note": "Reading the folk songs sung during Kikli"
+    },
+    {
+     "t": "3:19",
+     "seconds": 199,
+     "segment": "other",
+     "note": "Reciting and explaining specific lyrics line by line"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Kikkli formation",
+     "description": "Two girls stand face to face, cross and interlock their hands, and spin in circles."
+    }
+   ],
+   "images": [
+    "ਚਰਖੁੰਡੇ ਵਾਂਗ",
+    "ਚੱਕਰ ਚੁੰਡੇ ਵਾਂਗ"
+   ],
+   "teacher_style": "The teacher reads through a textbook chapter on Kikkli, explaining the folk dance step-by-step in Punjabi. The presentation relies entirely on reading text and looking at textbook illustrations rather than physical demonstration.",
+   "distinctive_method": "Teaching a dance entirely through reading and explaining textbook prose and poetry line by line.",
+   "what_works": [
+    "Clear reading of textbook descriptions in regional language"
+   ],
+   "what_hinders": [
+    "Lacks live demonstration or video footage of the actual dance",
+    "Static textbook illustrations only"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Teacher speaks while textbook page title is displayed",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 13,
+     "end_s": 30,
+     "topic": "teaching",
+     "observation": "Highlighted textbook text is shown while the teacher reads aloud",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 33,
+     "end_s": 60,
+     "topic": "teaching",
+     "observation": "Cursor highlights different parts of the illustration during explanation",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 144,
+     "end_s": 155,
+     "topic": "movement",
+     "observation": "Zoomed-in illustration showing feet positioning",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -440,6 +568,6 @@
   "polished": false,
   "file": "episodes/kikkli.json"
  },
- "fingerprint": "d9efb8a04f23eb85",
+ "fingerprint": "16aaa3a9ac8c2ce2",
  "updated": "2026-12-02"
 }

@@ -1,13 +1,72 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "not described in sources",
+      "footwork": "not described in sources",
+      "formation_and_space": "performed in a theatrical atmosphere for a large audience or seated in a closed chamber",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "men who dance along with the women lead dancer are called nat or the kinnars",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "fast-tempo",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "dholki",
+        "tabla"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "emotional",
+        "erotic",
+        "satirical",
+        "energetic"
+      ],
+      "musical_form": "Phadachi Lavani and Baithakichi Lavani",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Lavani music is characterized by the powerful, fast-tempo beats of the dholki drum accompanying emotional, erotic, and satirical songs.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "sung in a quick tempo"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "Phadachi Lavani presented before a large theatrical audience; Baithakichi Lavani performed seated in a closed chamber",
+      "level_notes": "not described in sources",
+      "rhythm": "quick tempo with powerful rhythm"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "914aa244cf7b4906ab35e261cf881db49882a2180431b301faf9f0e47101cd01",
+  "fingerprint": "8fe939d543ebc9bf614021ea09b7e5730f5c559b103599457070e1bc1ab2281b",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +74,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific footwork patterns and postural alignments used by dancers during Phadachi Lavani performances? Evidence needed: Field recordings or instructional manuals from Maharashtra folk dance academies."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +104,18 @@
   ],
   "music_options": [],
   "name": "Lavani",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "c52e01e9b512c79d",
+      "next_evidence": "Field recordings or instructional manuals from Maharashtra folk dance academies.",
+      "question": "What are the specific footwork patterns and postural alignments used by dancers during Phadachi Lavani performances?",
+      "source": "https://en.wikipedia.org/wiki/Lavani",
+      "status": "candidate_unreviewed",
+      "why_needed": "Essential for accurate interactive teaching of the physical movement."
+    }
+  ],
+  "research_file": "research_results/lavani.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +127,7 @@
   "slug": "lavani",
   "sources": [
     "https://en.wikipedia.org/wiki/Lavani",
-    "https://enrouteindianhistory.com/the-lavani-confluencescontradictions-and-its-journey-from-royalty-to-marginalisation/"
+    "https://www.wikidata.org/wiki/Q2722134"
   ],
   "state": "researching",
   "video_evidence": [

@@ -78,7 +78,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Frantic dust-kicking footwork at an energetic pace
 NARRATION: Bokspring (gamboling) and horse-like trotting or strutting
-NARRATION: Count it: .
+NARRATION: Count it: 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3.
 NARRATION: Rhythm pattern: Fast boeremusiek and folk beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -119,9 +119,10 @@ NARRATION: Step 1: Frantic dust-kicking footwork at an energetic pace
 NARRATION: Step 2: Bokspring (gamboling) and horse-like trotting or strutting
 NARRATION: Footwork from the sources: Ingenious and frantic footwork designed to kick up dust ('Dans lat die stof so staan'), including trotting, strutting, and cross-knee leg positioning.
 NARRATION: Drill: Rhythmic ground-tapping to fast tempo
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Vlerksleep courtship gesture using coat panel, arm, or hat to invite partner
@@ -129,6 +130,7 @@ NARRATION: Step 4: Askoek slap placing right foot above left knee and slapping t
 NARRATION: Drill: Basic circle walking and trotting patterns
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -146,7 +148,7 @@ OPTIONS: Seated or supported option: Perform hand-slapping askoek movements and 
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -176,7 +178,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3.
 NARRATION: Rhythm pattern: Fast boeremusiek and folk beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -188,9 +190,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Frantic dust-kicking footwork at an energetic pace
 NARRATION: Step 2: Bokspring (gamboling) and horse-like trotting or strutting
 NARRATION: Drill: Vlerksleep hat sweeps and invitations
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Vlerksleep courtship gesture using coat panel, arm, or hat to invite partner
@@ -201,6 +204,7 @@ NARRATION: Drill: Bokspring hops and animal posture transitions
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -218,7 +222,7 @@ OPTIONS: Seated or supported option: Perform hand-slapping askoek movements and 
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Group performed in a circle around a campfire or dusty performance space.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -248,7 +252,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3.
 NARRATION: Rhythm pattern: Fast boeremusiek and folk beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -260,9 +264,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Vlerksleep courtship gesture using coat panel, arm, or hat to invite partner
 NARRATION: Step 2: Askoek slap placing right foot above left knee and slapping to dust off ash
 NARRATION: Drill: Fast-paced askoek slap execution while balancing
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: bokspring: Gamboling and hopping moves mimicking energetic animal leaps.
@@ -270,6 +275,7 @@ NARRATION: Drill: Full-speed circle improvisation featuring frantic footwork
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -287,7 +293,7 @@ OPTIONS: Seated or supported option: Perform hand-slapping askoek movements and 
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Group performed in a circle around a campfire or dusty performance space.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -324,9 +330,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 161 tutorial(s) of the folk-circle family studied · videos studied: 161
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; putar; atrs
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3
+Demonstration: views used by most teachers: front; tempo progression: slow → full
+Cues: kick out and step; have a little bit of bounce; one two three
 
 Sources (2): https://en.wikipedia.org/wiki/Rieldans; https://www.wikidata.org/wiki/Q28223150

@@ -1,6 +1,6 @@
 {
  "slug": "seungmu",
- "qc_at": "2026-11-02T21:13:47Z",
+ "qc_at": "2026-12-02T08:12:19Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'monk', 'priest']"
+   "detail": "sacred=False cues=['ritual', 'monk', 'priest'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "An excellent, well-researched profile. The distinction between its monastic roots and its evolution into a secular stage art is handled with nuance. The technical details regarding the rhythmic cycles and costume are accurate and well-supported by the provided evidence."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.5",
-  "sacred"
+  "judge_score=9.5"
  ],
  "citation": {
   "claims": 5,

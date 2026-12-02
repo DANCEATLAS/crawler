@@ -802,6 +802,177 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "Uy67yin1ylI",
+   "url": "https://www.youtube.com/watch?v=Uy67yin1ylI",
+   "title": "Ballet Class For Beginners | How To Do Simple Ballet Moves With @trainwithkendall",
+   "channel": "BodyKinect by Kendall",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "8-7-6-5-4-3-2-1",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces herself and the class."
+    },
+    {
+     "t": "0:32",
+     "seconds": 32,
+     "segment": "breakdown",
+     "note": "The teacher explains the first and second positions of the feet and arms."
+    },
+    {
+     "t": "1:30",
+     "seconds": 90,
+     "segment": "follow_along",
+     "note": "The teacher leads a series of pliés at the barre."
+    },
+    {
+     "t": "2:40",
+     "seconds": 160,
+     "segment": "breakdown",
+     "note": "The teacher explains the counting scheme for tendus and dégagés."
+    },
+    {
+     "t": "3:16",
+     "seconds": 196,
+     "segment": "follow_along",
+     "note": "The teacher leads the tendu and dégagé exercise."
+    },
+    {
+     "t": "4:41",
+     "seconds": 281,
+     "segment": "breakdown",
+     "note": "The teacher explains the rond de jambe."
+    },
+    {
+     "t": "5:16",
+     "seconds": 316,
+     "segment": "follow_along",
+     "note": "The teacher leads the rond de jambe exercise."
+    },
+    {
+     "t": "6:16",
+     "seconds": 376,
+     "segment": "breakdown",
+     "note": "The teacher explains the mechanics of chainé turns."
+    },
+    {
+     "t": "6:59",
+     "seconds": 419,
+     "segment": "follow_along",
+     "note": "The teacher leads the chainé turn exercise."
+    },
+    {
+     "t": "7:24",
+     "seconds": 444,
+     "segment": "breakdown",
+     "note": "The teacher explains the piqué turn."
+    },
+    {
+     "t": "7:57",
+     "seconds": 477,
+     "segment": "follow_along",
+     "note": "The teacher demonstrates a piqué turn."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Plié",
+     "counts": "1-2-3-4",
+     "description": "A bending of the knees while keeping the heels on the floor."
+    },
+    {
+     "name": "Tendu",
+     "counts": "1-2-3-4",
+     "description": "A stretching of the leg along the floor until only the tip of the toe touches."
+    },
+    {
+     "name": "Dégagé",
+     "counts": "1-2-3-4",
+     "description": "A movement where the leg is lifted off the floor."
+    },
+    {
+     "name": "Rond de jambe",
+     "counts": "1-2-3-4",
+     "description": "A circular movement of the leg."
+    },
+    {
+     "name": "Chainé turn",
+     "counts": "1-2",
+     "description": "A series of rapid turns on the toes."
+    },
+    {
+     "name": "Piqué turn",
+     "counts": "1-2",
+     "description": "A turn performed on one leg while the other is in passé."
+    }
+   ],
+   "cues": [
+    "Keep your chin lifted",
+    "Shoulders down",
+    "Squeeze your butts and guts",
+    "Keep your eye line forward"
+   ],
+   "images": [
+    "Feet turned out like a duck",
+    "Arms rounded like a circle",
+    "You're a pancake",
+    "Little loop like a necklace chain"
+   ],
+   "common_mistakes": [
+    "Elbows drooping",
+    "Shoulders stressed",
+    "Hula dancing with hips"
+   ],
+   "safety": [
+    "Keep your hips stable and avoid hula dancing"
+   ],
+   "teacher_style": "The teacher uses a friendly, encouraging tone and breaks down complex movements into simple, manageable steps. She frequently uses relatable analogies to help students understand the mechanics of the dance.",
+   "distinctive_method": "The teacher uses the 'pancake' metaphor to explain the body's alignment during turns, emphasizing the lack of in-between positions.",
+   "what_works": [
+    "Clear, step-by-step instructions",
+    "Use of relatable metaphors",
+    "Repetitive practice"
+   ],
+   "what_hinders": [
+    "The fast pace of the turn exercises"
+   ],
+   "evidence": [
+    {
+     "start_s": 45,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the first position of the feet and arms.",
+     "viewpoint": "front, mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 140,
+     "end_s": 150,
+     "topic": "movement",
+     "observation": "The teacher performs a plié at the barre.",
+     "viewpoint": "side, mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 325,
+     "end_s": 335,
+     "topic": "movement",
+     "observation": "The teacher performs a tendu exercise.",
+     "viewpoint": "back, mirrored",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -813,6 +984,6 @@
   "polished": false,
   "file": "episodes/ballet.json"
  },
- "fingerprint": "485330191ebbab77",
+ "fingerprint": "c442f070ad8ab6f7",
  "updated": "2026-12-02"
 }

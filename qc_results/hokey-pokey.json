@@ -1,6 +1,6 @@
 {
  "slug": "hokey-pokey",
- "qc_at": "2026-11-10T19:06:53Z",
+ "qc_at": "2026-12-02T08:12:19Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['sacred', 'liturg']"
+   "detail": "sacred=False cues=['sacred', 'liturg'] read=open"
   }
  ],
  "judge": {
@@ -106,12 +106,12 @@
   "verdict": "publish",
   "notes": "The profile is well-supported by evidence, culturally respectful, and specific with clear teaching guidance. The only minor issue is the inclusion of unrelated albums in ALBUMS. Adaptations are safe and appropriate."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.6",
-  "sacred"
+  "judge_score=9.6"
  ],
  "citation": {
   "claims": 6,

@@ -2,7 +2,7 @@
  "slug": "aparima",
  "name": "Aparima",
  "pack_version": "e2",
- "built_at": "2026-12-02T05:13:39Z",
+ "built_at": "2026-12-02T09:33:42Z",
  "researched_at": "2026-12-02T04:02:33Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -83,7 +83,7 @@
     ],
     "on_screen": [
      "Map: French Polynesia · Oceania",
-     "Image — MISSING"
+     "Image 1 with attribution"
     ],
     "music": "underscore"
    },
@@ -149,13 +149,10 @@
      "Performances occur in community settings as well as formal festival stages."
     ],
     "on_screen": [
-     "Images — MISSING",
+     "Image gallery: 3 licensed images with attribution",
      "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
     ],
-    "music": "underscore",
-    "needs": [
-     "images"
-    ]
+    "music": "underscore"
    },
    {
     "code": "people",
@@ -724,7 +721,11 @@
    "dress_the_narrator": true,
    "restricted_attire": false,
    "from_sources": "Dancers are more frequently dressed in pāreu and maro compared to other Tahitian dance forms. Performances occur in community settings as well as formal festival stages.",
-   "reference_images": [],
+   "reference_images": [
+    "https://www.flickr.com/photos/8952189@N05/571594547",
+    "https://www.flickr.com/photos/8952189@N05/571594919",
+    "https://www.flickr.com/photos/8952189@N05/571255609"
+   ],
    "care": [
     "every element traceable to the costume notes or a licensed image; nothing added for effect",
     "no caricature, no exaggeration, no mixing of regions or eras",
@@ -732,7 +733,32 @@
     "credits name the tradition and the sources of the reconstruction"
    ]
   },
-  "images": [],
+  "images": [
+   {
+    "url": "https://live.staticflickr.com/1098/571594547_ef910ec5fe_b.jpg",
+    "thumb": "https://live.staticflickr.com/1098/571594547_ef910ec5fe_b.jpg",
+    "attribution": "\"tahitian Aparima 1\" by Makuahine Pa'i Ki'i is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/8952189@N05/571594547",
+    "license": "CC BY 2.0",
+    "source_page": "https://www.flickr.com/photos/8952189@N05/571594547",
+    "description": ""
+   },
+   {
+    "url": "https://live.staticflickr.com/1310/571594919_de42990628_b.jpg",
+    "thumb": "https://live.staticflickr.com/1310/571594919_de42990628_b.jpg",
+    "attribution": "\"tahitian Aparima 5\" by Makuahine Pa'i Ki'i is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/8952189@N05/571594919",
+    "license": "CC BY 2.0",
+    "source_page": "https://www.flickr.com/photos/8952189@N05/571594919",
+    "description": ""
+   },
+   {
+    "url": "https://live.staticflickr.com/1073/571255609_a4f7e4fb37_b.jpg",
+    "thumb": "https://live.staticflickr.com/1073/571255609_a4f7e4fb37_b.jpg",
+    "attribution": "\"Tahitian Aparima Exhibition by Te Vai Ura Nui 9\" by Makuahine Pa'i Ki'i is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/8952189@N05/571255609",
+    "license": "CC BY 2.0",
+    "source_page": "https://www.flickr.com/photos/8952189@N05/571255609",
+    "description": ""
+   }
+  ],
   "footage": [],
   "motifs": [
    "Dancers' hands gesturing in unison",
@@ -754,8 +780,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "161 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 161,
+  "source": "178 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 178,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -774,8 +800,8 @@
    "1 2 3 4 5 6",
    "shoulders back",
    "opa",
-   "putar",
-   "atrs"
+   "1-2-3-4-5-6-7-8",
+   "putar"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -793,7 +819,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "licensed images (3 needed)",
   "licensed reference footage",
   "signature moves",
   "teaching steps written out",
@@ -807,6 +832,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "0977bc4d36fd3a225da4e63226a2ced999976a673d31fd662f4b76003b977c3e",
+ "input_fingerprint": "8ce578690bb5e3afa94c000bbc7ad2c29ff8052d2616adcd2c3a3ffbb0c95594",
  "hero_checked": "pass"
 }

@@ -140,5 +140,74 @@
   ],
   "distinctive_method": "Emphasizing mirror practice and explicitly contrasting correct versus incorrect postures before teaching the counts."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-02T09:02:11Z",
+  "window": {
+   "start_s": 75,
+   "end_s": 555,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "2:13",
+      "name": "Bhori (footwork)",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "alternating feet",
+      "body": "hands holding skirt"
+     },
+     {
+      "t": "2:49",
+      "name": "Kokaal (waist movement) with footwork",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "stepping on the beat",
+      "body": "waist moving side to side, hands on hips"
+     }
+    ],
+    "pattern": "Basic Bihu footwork combined with waist movement, repeating in counts of 8.",
+    "cannot_tell": "none",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "1:48",
+      "name": "Kokal (waist) movement",
+      "counts": "1-2",
+      "feet": "feet together, knees slightly bent",
+      "body": "hips move side to side, hands on waist"
+     },
+     {
+      "t": "2:13",
+      "name": "Basic footwork",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "feet together, knees bent, shifting weight from one foot to the other",
+      "body": "hands on waist"
+     },
+     {
+      "t": "2:48",
+      "name": "Combined waist and footwork",
+      "counts": "1-2-3-4",
+      "feet": "feet together, knees bent, shifting weight from one foot to the other",
+      "body": "hips move side to side, hands on waist"
+     }
+    ],
+    "pattern": "The basic pattern is a continuous side-to-side hip movement combined with a rhythmic shifting of weight between feet, repeated in sets of 4 or 8 counts.",
+    "cannot_tell": "The video is in Assamese, which I cannot understand, but the visual demonstration is clear.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.8
+ }
 }

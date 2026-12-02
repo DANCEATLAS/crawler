@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Qafa step: A smooth, gliding movement on the half-toes.
 NARRATION: Wuj movement: Rhythmic foot stomping in a circle.
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4 and 8/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4 and 8/4.
 NARRATION: Rhythm pattern: 1&2..3&4 for Tlleperush; off-beat rhythms for Sheshen..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -120,17 +120,17 @@ NARRATION: Step 1: Qafa step: A smooth, gliding movement on the half-toes.
 NARRATION: Step 2: Wuj movement: Rhythmic foot stomping in a circle.
 NARRATION: Footwork from the sources: Gliding on half-toes; raised bent-knee inward kicks; small, agile leaps.
 NARRATION: Drill: Weight transfer on half-toes.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Islamey arm gesture: Opening arms at a slight angle to the sides while on tiptoe.
 NARRATION: Drill: Maintaining upper body stillness.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -143,13 +143,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Overt emotional displays; turning back to the partner; touching in Qafa.
+NARRATION: Teachers of this dance warn against: doing steps in a relaxed way instead of with force and fixed posture
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated version focusing on arm gestures and rhythmic clapping to the music. · For children: Simplified circle game version focusing on basic step-touch and rhythm.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated version focusing on arm gestures and rhythmic clapping to the music. · For children: Simplified circle game version focusing on basic step-touch and rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -180,7 +181,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4 and 8/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4 and 8/4.
 NARRATION: Rhythm pattern: 1&2..3&4 for Tlleperush; off-beat rhythms for Sheshen..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,10 +193,10 @@ NEEDS: tempo
 NARRATION: Step 1: Qafa step: A smooth, gliding movement on the half-toes.
 NARRATION: Step 2: Wuj movement: Rhythmic foot stomping in a circle.
 NARRATION: Drill: Maintaining distance while moving in a circle.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Islamey arm gesture: Opening arms at a slight angle to the sides while on tiptoe.
@@ -205,7 +206,7 @@ NARRATION: Drill: Correct arm angles for men and women.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -218,13 +219,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Overt emotional displays; turning back to the partner; touching in Qafa.
+NARRATION: Teachers of this dance warn against: doing steps in a relaxed way instead of with force and fixed posture
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated version focusing on arm gestures and rhythmic clapping to the music. · For children: Simplified circle game version focusing on basic step-touch and rhythm.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated version focusing on arm gestures and rhythmic clapping to the music. · For children: Simplified circle game version focusing on basic step-touch and rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Counter-clockwise circles; pairs maintaining respectful distance.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -255,7 +257,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4 and 8/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4 and 8/4.
 NARRATION: Rhythm pattern: 1&2..3&4 for Tlleperush; off-beat rhythms for Sheshen..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -267,10 +269,10 @@ NEEDS: tempo
 NARRATION: Step 1: Wuj movement: Rhythmic foot stomping in a circle.
 NARRATION: Step 2: Islamey arm gesture: Opening arms at a slight angle to the sides while on tiptoe.
 NARRATION: Drill: Zakladka movement practice.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Zakladka: A movement symbolizing the dodging of a sword strike.
@@ -279,7 +281,7 @@ NARRATION: Drill: Fast-paced toe-dancing drills.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -292,13 +294,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Overt emotional displays; turning back to the partner; touching in Qafa.
+NARRATION: Teachers of this dance warn against: doing steps in a relaxed way instead of with force and fixed posture
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated version focusing on arm gestures and rhythmic clapping to the music. · For children: Simplified circle game version focusing on basic step-touch and rhythm.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated version focusing on arm gestures and rhythmic clapping to the music. · For children: Simplified circle game version focusing on basic step-touch and rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Counter-clockwise circles; pairs maintaining respectful distance.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -337,9 +340,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 161 tutorial(s) of the folk-circle family studied · videos studied: 161
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; putar; atrs
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 8
+Cues: step touch; one and two and; keep your back
+Common mistakes the studied teachers name: doing steps in a relaxed way instead of with force and fixed posture
 
 Sources (3): https://en.wikipedia.org/wiki/Circassian_dance; https://www.wikidata.org/wiki/Q55607663; https://en.wikipedia.org/wiki/Circassian_music

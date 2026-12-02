@@ -1,13 +1,91 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "provocative or overly intense movements"
+        ],
+        "counts": "Simple 1-2 duple count.",
+        "duration_minutes": "3",
+        "game_version": "Circle game of call-and-response and gentle stepping without intense courtship themes."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "rapid twisting",
+          "strenuous hip shaking",
+          "loss of balance"
+        ],
+        "counts": "Duple meter counts (1-2).",
+        "seated_version": "Seated rhythmic weight shifts and upper-body stationary posture practice.",
+        "standing_version": "Supported standing hip swaying without rapid shaking.",
+        "tempo_and_range": "Reduced tempo, gentle range of motion in hips."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "rapid movements of the feet",
+      "formation_and_space": "man and woman evolve separately in a circle formed by spectators",
+      "hips_and_torso": "rapid shaking of the buttocks and hips; upper torso stays still",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "courtship format where man pursues and woman retreats, or vice versa",
+      "posture": "Upper torso remains motionless while hips and feet move rapidly",
+      "signature_moves": [
+        {
+          "description": "Man and woman alternate pursuing and retreating from each other in the ring.",
+          "name": "Courtship Pursuit"
+        }
+      ],
+      "tempo_feel": "constantly pulsating rhythms that become extremely intense as the evening progresses",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "primera drum",
+        "segunda drum",
+        "sisira (maracas)",
+        "conch-shell trumpets",
+        "turtle shells"
+      ],
+      "meter": "duple meter",
+      "mood_keywords": [
+        "festive",
+        "intense",
+        "joyful",
+        "somber lyrics"
+      ],
+      "musical_form": "call-and-response with soloist and chorus",
+      "reference_recordings": [
+        {
+          "artist": "Banda Blanca",
+          "title": "Sopa De Caracol"
+        }
+      ],
+      "rhythm_pattern": "duple-meter ostinato on segunda drum with improvised lead on primera",
+      "sound_description": "Driven by the steady bass ostinato of the segunda drum alongside the improvising lead primera, punctuated by sisira maracas and call-and-response vocals in the Garifuna language.",
+      "tempo_bpm": "",
+      "vocal_style": "call-and-response singing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Man and woman face each other inside a circle of spectators",
+        "Maintain a motionless upper torso while shifting weight",
+        "Execute rapid movements of the feet and shaking of the hips and buttocks"
+      ],
+      "formation": "Couple dancing inside a circle of spectators",
+      "level_notes": "Begins with conservative swaying hips denoting desire, advancing to rapid, provocative movements requiring high stamina.",
+      "rhythm": "Duple meter"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b0ca8abf95305e486221eb01cf4b1321419bcb0c1a582b9c049e2670a8ff75fa",
+  "fingerprint": "d55e02f85cef1f93e70ee3371621817f79312690dd583c74a5136ae2b0fc542f",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +93,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific pedagogical methods do Garifuna elders use to teach rapid hip isolation to younger generations? Evidence needed: Field recordings or interviews with community dance instructors in Dangriga or La Ceiba."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,8 +121,18 @@
   ],
   "music_options": [],
   "name": "Punta",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "9ccc8e000120f4c2",
+      "next_evidence": "Field recordings or interviews with community dance instructors in Dangriga or La Ceiba.",
+      "question": "What specific pedagogical methods do Garifuna elders use to teach rapid hip isolation to younger generations?",
+      "source": "https://en.wikipedia.org/wiki/Punta",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources note women pass on dances through storytelling, but specific technical breakdown for digital learning is not detailed."
+    }
+  ],
+  "research_file": "research_results/punta.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +144,12 @@
   "slug": "punta",
   "sources": [
     "https://en.wikipedia.org/wiki/Punta",
-    "Source: Punta on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Punta"
+    "https://www.wikidata.org/wiki/Q283405",
+    "https://es.wikipedia.org/wiki/Punta_(música)",
+    "https://fr.wikipedia.org/wiki/Punta_(musique)",
+    "https://de.wikipedia.org/wiki/Punta"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/hET9oNMt0CM.json",

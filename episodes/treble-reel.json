@@ -2,7 +2,7 @@
  "slug": "treble-reel",
  "name": "Treble reel",
  "pack_version": "e2",
- "built_at": "2026-12-02T05:13:41Z",
+ "built_at": "2026-12-02T09:33:43Z",
  "researched_at": "2026-11-29T17:59:04Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -778,19 +778,20 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "2-3 and",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: back",
+   "views used by most teachers: back, front",
    "tempo progression: slow → full"
   ],
   "cues": [
    "bang",
    "step",
    "treble",
-   "hop back"
+   "hop back",
+   "let's try this all together"
   ],
   "common_mistakes": [
    "dropping heels and creating extra sounds that muddy the rhythm"
@@ -798,13 +799,21 @@
   "segment_order": [
    "intro",
    "breakdown",
-   "slow_practice"
+   "context",
+   "music_practice",
+   "slow_practice",
+   "recap"
   ],
   "steps_as_taught": [
    {
     "name": "Beginner Treble Reel First Step",
     "counts": "2-3 and",
     "description": "A percussive combination featuring a bang, step, treble, and hop back in third position."
+   },
+   {
+    "name": "Combined treble reel routine",
+    "counts": "7-2-3-and-8-2-3",
+    "description": "Combines four beginner steps into a continuous treble reel sequence."
    }
   ]
  },
@@ -824,6 +833,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "31d523a0f2f08f88122f86d1f106804075a64de5b90622af8c23df13e5acb684",
+ "input_fingerprint": "67173aadf1768f9bbd1fc4f535e5ad116ee862b533bd8f77c20a0a4706b10a06",
  "hero_checked": "pass"
 }

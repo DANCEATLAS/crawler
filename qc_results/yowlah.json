@@ -1,6 +1,6 @@
 {
  "slug": "yowlah",
- "qc_at": "2026-11-21T19:19:55Z",
+ "qc_at": "2026-12-02T08:14:58Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'ceremon']"
+   "detail": "sacred=False cues=['ritual', 'ceremon'] read=open"
   }
  ],
  "judge": {
@@ -106,13 +106,13 @@
   "verdict": "review",
   "notes": "The profile conflates Yowlah (a solo performance art involving rifle spinning) with Al-Ayyala (a collective folk dance). While they share cultural roots, they are distinct. The UNESCO listing refers to Al-Ayyala. The profile needs to clarify this distinction to be accurate."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "judge_score=7.75",
-  "doubts=2",
-  "sacred"
+  "doubts=2"
  ],
  "citation": {
   "claims": 6,

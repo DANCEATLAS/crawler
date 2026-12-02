@@ -25,13 +25,20 @@
    "bolero"
   ],
   "unesco": false,
-  "hero_video_youtube_id": "mpHmQFA-3MA",
+  "hero_video_youtube_id": "s2Fi6FOCXkE",
   "video_stack": [
    {
-    "youtube_id": "mpHmQFA-3MA",
+    "youtube_id": "s2Fi6FOCXkE",
     "role": "hero",
-    "title": "MAKAYA FROM DD4L LEADING ALCORN GG’S💛💜 | MAJORETTE | Majorette.Planet",
-    "channel": "Majorette Planet",
+    "title": "04  MAI 2022 MAKAYA KAY OUGAN RAYMOND CESAR, KAFOU PENGWEN, JAKMÈL AYITI!4PA4 LIVE PRODUCTION",
+    "channel": "4PA4 LIVE PRODUCTION",
+    "hd": true
+   },
+   {
+    "youtube_id": "3MrDUSrs9Ew",
+    "role": "rendition",
+    "title": "(L1P2)MAKAYA KAY OUGAN BELO!21 JUILLET 2024,FÈT MÈT GRANBWA ILE! CHARÈT,KAY-JAKMÈL-AYITI 4PA4 LIVE!",
+    "channel": "4PA4 LIVE PRODUCTION",
     "hd": true
    }
   ],
@@ -42,13 +49,11 @@
   "qc_score": 8.65,
   "last_researched_at": "2026-11-06T18:28:41Z",
   "pipeline_version": "v3.3",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-02T04:28:36Z",
-   "soft_fail": [
-    "not_vertical"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-02T08:21:53Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "kita",
@@ -59,7 +64,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 0,
+  "have": 8,
   "of": 15,
   "missing": [
    {
@@ -79,30 +84,6 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
    },
@@ -111,19 +92,66 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
- "fingerprint": "17047f0503194b53",
+ "performances": [
+  {
+   "youtube_id": "s2Fi6FOCXkE",
+   "url": "https://www.youtube.com/watch?v=s2Fi6FOCXkE",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "an indoor gathering with religious murals on the walls",
+    "dancers": "a large group of men and women",
+    "formation_and_space": "a dense crowd in a small room; dancers move in place or shift slightly within the group",
+    "posture": "upright torso with slightly bent knees; weight shifts from foot to foot",
+    "footwork": "small, rhythmic steps in place, often a double-step on each foot; feet stay close to the floor",
+    "arms_and_hands": "arms are often bent at the elbows, hands held at chest or waist level; some dancers hold white plates or small pieces of paper",
+    "hips_and_torso": "subtle rhythmic swaying of the torso and hips in time with the music",
+    "partnering": "none; dancers move individually within the group",
+    "levels_jumps_turns": "no jumps or floor work; occasional slow turns in place",
+    "costume_and_props": "many dancers wear red and black clothing, some with green and yellow accents; headwraps are common; some hold white plates or small pieces of paper",
+    "cannot_infer": "the dense crowd and low camera angle often obscure the dancers' feet and lower bodies",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "shakers"
+     ],
+     "vocals": "call and response",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 2,
+      "end_s": 10,
+      "what": "dancers swaying and stepping in place while singing along with the lead vocalist"
+     },
+     {
+      "start_s": 220,
+      "end_s": 230,
+      "what": "a rapid, rhythmic shaking of the torso and arms in time with a drum roll"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "fe61d194dec1fa9a",
  "updated": "2026-12-02"
 }

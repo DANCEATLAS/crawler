@@ -1,0 +1,840 @@
+{
+ "slug": "attan",
+ "name": "Attan",
+ "pack_version": "e2",
+ "built_at": "2026-12-02T09:33:42Z",
+ "researched_at": "2026-12-02T07:33:13Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A grounded, commanding tradition-bearer who emphasizes rhythm, breath control, and communal endurance.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Attan",
+   "Atan",
+   "Attan dance",
+   "Atann",
+   "Gada"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Attan",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Scholars trace the Attan back nearly 3,000 years to early Zoroastrian religious ceremonies, where King Yama celebrated Nowroz by performing it with his warriors before battle.",
+     "This is Attan. Ancient; roots dating back ~3,000 years."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (oxSmdJlP4gI)",
+     "Title card: Attan · Afghanistan · Ancient; roots dating back ~3,000 years"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Most scholars believe the Attan has Zoroastrian roots, identifying the dance as a religious ceremony dating back nearly 3,000 years.",
+     "Zoroastrian folklore records King Yama celebrating Nowroz by performing an Attan with his warriors to build pre-battle confidence.",
+     "Some theories also connect the dance to Ancient Greece and the Pyrrhic war dance during the time of Alexander."
+    ],
+    "on_screen": [
+     "Map: Afghanistan · Central Asia",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Performed at formal and informal gatherings including weddings, picnics, cultural events, tribal meetings, birthdays, and Nowruz celebrations.",
+     "It serves as a powerful symbol of national unity, independence, and sovereignty for Afghanistan.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Gul Zaman Attan (https://archive.org/details/gul-zaman-attan)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers form a circle around a dohol drummer, starting with slow steps that gradually accelerate.",
+     "Participants clap their hands inside the circle in sync with the drumbeat, extending arms into the air, waving handkerchiefs or regalia, and executing turns, spins, and head flicks as the tempo increases.",
+     "Watch for Hair flick, Center clap, Spotting and twisting."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (oxSmdJlP4gI)",
+     "Captions name each signature move as it appears",
+     "Formation: Large circle surrounding the musician, maintaining a continuous circular path"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The primary instrument is the dohol, a double-headed barrel drum struck with sticks.",
+     "Other instruments include the rubab (plucked lute), sorna (cone oboe), Indian harmonium, zerbaghali (goblet drum), and tula (wooden flute).",
+     "Listen for the Dohol, Rubab, Sorna, Indian Harmonium.",
+     "Driven by the heavy pulse of the double-headed dohol drum and layered with cone oboes and plucked lutes, the music begins at a deliberate, slow tempo before building into a relentless, high-speed percussive crescendo."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Consistent percussive pulse that starts slow and accelerates progressively"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Men wear traditional turbans (Lungee or Patkya) indicating tribal affiliation, sometimes growing long hair that is flicked during spins, or wearing suits for formal occasions.",
+     "Women wear bright, colorful traditional Firaq partug dresses embellished with tiny mirrors that reflect light during movement."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "King Yama is noted in Zoroastrian folklore as an early practitioner who performed the dance with his warriors.",
+     "Variants include Kabuli, Wardaki, Logari, Paktiayi, Khosti, Kandahari, Herati, Waziri, Peshawari, Mehsudi, Khattak, and Kochai (Kuchi nomadic style), each featuring distinct step counts, head movements, and prop usage.",
+     "Directly linked to ancient Zoroastrian ritual dances and martial preparation traditions of Pashtun tribes in Afghanistan and Pakistan, with close regional relatives such as the Chapi and Torbati circle dances in Iran."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Attan is variant of Khattak dance: Traditional type of attan performed by Khattak Pashtun tribesmen using swords.",
+     "Attan is sibling of Chapi: Closely related circle dances found in the Khorasan and Sistan and Baluchestan provinces of Iran."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Gather in a circle and take hands or prepare to revolve",
+     "Step slowly in a circular path to the initial measured dohol beat",
+     "Count it: 1-2-3.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Experience Afghanistan's national dance, an accelerating drum-driven circle that tests the limits of endurance.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic slow circle step and synchronized clap",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic slow circle step and synchronized clap.",
+      "Level: Beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: A grounded, commanding tradition-bearer who emphasizes rhythm, breath control, and communal endurance."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Standing erect or walking with knees, varying by tribal style",
+      "extending arms into the air clapping inside the circle on the beat waving handkerchiefs and regalia",
+      "Sequential movement including left and right tilts with twisting wrists"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3.",
+      "Rhythm pattern: Consistent percussive pulse that starts slow and accelerates progressively.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Gather in a circle and take hands or prepare to revolve",
+      "Step 2: Step slowly in a circular path to the initial measured dohol beat",
+      "Footwork from the sources: Slow steps progressing to fast 2 to 10 step combinations, skipping, squatting, and full twists",
+      "Drill: Step in circle to slow dohol beat"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Bring hands outward and clap inside the circle on the drumbeat",
+      "Step 4: Accelerate step speed and transition into multi-clap routines or turns",
+      "Drill: Extend arms outward"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Clap inside the circle on the beat"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Making errors in step sequences during high-tempo acceleration, which traditionally requires leaving the circle"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated circle upper-body and arm clapping routine following the rhythm without fast footwork. · For children: A joyful circle-clapping game where children step to a slow drum beat and clap on cue."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated circle upper-body and arm clapping routine following the rhythm without fast footwork.",
+      "For children: A joyful circle-clapping game where children step to a slow drum beat and clap on cue."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic slow circle step and synchronized clap.",
+      "Performed at formal and informal gatherings including weddings, picnics, cultural events, tribal meetings, birthdays, and Nowruz celebrations.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Introduce acceleration and wrist/arm coordination",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Introduce acceleration and wrist/arm coordination.",
+      "Level: Intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: A grounded, commanding tradition-bearer who emphasizes rhythm, breath control, and communal endurance."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Standing erect or walking with knees, varying by tribal style",
+      "extending arms into the air clapping inside the circle on the beat waving handkerchiefs and regalia",
+      "Sequential movement including left and right tilts with twisting wrists"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3.",
+      "Rhythm pattern: Consistent percussive pulse that starts slow and accelerates progressively.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Gather in a circle and take hands or prepare to revolve",
+      "Step 2: Step slowly in a circular path to the initial measured dohol beat",
+      "Drill: Practice 2 to 5 step sequences"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Bring hands outward and clap inside the circle on the drumbeat",
+      "Step 4: Accelerate step speed and transition into multi-clap routines or turns",
+      "Hair flick: Men flick their long black hair in a circular motion to the beat.",
+      "Center clap: Dancers project hands outward and bring them together for a clap inside the circle.",
+      "Drill: Speed up footwork as tempo rises"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Incorporate wrist twists and arm scoops"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Making errors in step sequences during high-tempo acceleration, which traditionally requires leaving the circle"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated circle upper-body and arm clapping routine following the rhythm without fast footwork. · For children: A joyful circle-clapping game where children step to a slow drum beat and clap on cue."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated circle upper-body and arm clapping routine following the rhythm without fast footwork.",
+      "For children: A joyful circle-clapping game where children step to a slow drum beat and clap on cue."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3.",
+      "Full tempo, the whole sequence, twice. Formation: Large circle surrounding the musician, maintaining a continuous circular path"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Introduce acceleration and wrist/arm coordination.",
+      "King Yama is noted in Zoroastrian folklore as an early practitioner who performed the dance with his warriors.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute rapid turns, spotting, and regional styling",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute rapid turns, spotting, and regional styling.",
+      "Level: Advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: A grounded, commanding tradition-bearer who emphasizes rhythm, breath control, and communal endurance."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Standing erect or walking with knees, varying by tribal style",
+      "extending arms into the air clapping inside the circle on the beat waving handkerchiefs and regalia",
+      "Sequential movement including left and right tilts with twisting wrists"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3.",
+      "Rhythm pattern: Consistent percussive pulse that starts slow and accelerates progressively.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Bring hands outward and clap inside the circle on the drumbeat",
+      "Step 2: Accelerate step speed and transition into multi-clap routines or turns",
+      "Drill: Practice full twists in place"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Spotting and twisting: Rapid turns using spotting techniques, often accentuated with handkerchiefs.",
+      "Drill: Add head snaps and hair flicks"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintain balance at high speed without breaking step"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Making errors in step sequences during high-tempo acceleration, which traditionally requires leaving the circle"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated circle upper-body and arm clapping routine following the rhythm without fast footwork. · For children: A joyful circle-clapping game where children step to a slow drum beat and clap on cue."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated circle upper-body and arm clapping routine following the rhythm without fast footwork.",
+      "For children: A joyful circle-clapping game where children step to a slow drum beat and clap on cue."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3.",
+      "Full tempo, the whole sequence, twice. Formation: Large circle surrounding the musician, maintaining a continuous circular path"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute rapid turns, spotting, and regional styling.",
+      "Directly linked to ancient Zoroastrian ritual dances and martial preparation traditions of Pashtun tribes in Afghanistan and Pakistan, with close regional relatives such as the Chapi and Torbati circle dances in Iran.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Consistent percussive pulse that starts slow and accelerates progressively",
+  "instruments": [
+   "Dohol",
+   "Rubab",
+   "Sorna",
+   "Indian Harmonium",
+   "Zerbaghali",
+   "Tula"
+  ],
+  "vocal_style": "Group singing at the start in specific regional variants before transitioning entirely to instrumental accompaniment",
+  "musical_form": "Accelerating suite starting at a measured pace and finishing at high speed",
+  "mood": [
+   "energetic",
+   "proud",
+   "festive",
+   "fierce"
+  ],
+  "sound_description": "Driven by the heavy pulse of the double-headed dohol drum and layered with cone oboes and plucked lutes, the music begins at a deliberate, slow tempo before building into a relentless, high-speed percussive crescendo.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Attan (Afghanistan). Rhythm pattern: Consistent percussive pulse that starts slow and accelerates progressively. Instruments: Dohol, Rubab, Sorna, Indian Harmonium, Zerbaghali, Tula. Vocal style: Group singing at the start in specific regional variants before transitioning entirely to instrumental accompaniment. Form: Accelerating suite starting at a measured pace and finishing at high speed. Mood: energetic, proud, festive, fierce. It should sound like this: Driven by the heavy pulse of the double-headed dohol drum and layered with cone oboes and plucked lutes, the music begins at a deliberate, slow tempo before building into a relentless, high-speed percussive crescendo. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "oxSmdJlP4gI",
+   "checked_by_vision_model": false,
+   "title": "Afghan Attan - Nazia Iqbal afghan music pashto song"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Men wear traditional turbans (Lungee or Patkya) indicating tribal affiliation, sometimes growing long hair that is flicked during spins, or wearing suits for formal occasions. Women wear bright, colorful traditional Firaq partug dresses embellished with tiny mirrors that reflect light during movement.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [
+   {
+    "title": "Gul Zaman Attan",
+    "url": "https://archive.org/details/gul-zaman-attan",
+    "year": 1986,
+    "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Double-headed dohol drum",
+   "Bright colorful dresses with tiny mirrors",
+   "Long hair whipping in circular motions",
+   "Traditional turbans (Lungee)"
+  ],
+  "costume_notes": "Men wear traditional turbans (Lungee or Patkya) indicating tribal affiliation, sometimes growing long hair that is flicked during spins, or wearing suits for formal occasions. Women wear bright, colorful traditional Firaq partug dresses embellished with tiny mirrors that reflect light during movement.",
+  "setting_notes": "Performed at formal and informal gatherings including weddings, picnics, cultural events, tribal meetings, birthdays, and Nowruz celebrations. It serves as a powerful symbol of national unity, independence, and sovereignty for Afghanistan.",
+  "map": {
+   "country": "Afghanistan",
+   "region": "Central Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "that's it",
+   "got it",
+   "now turn"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "music_practice"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "First three steps",
+    "counts": "1-2-3",
+    "description": "Basic side step movement repeated three times"
+   },
+   {
+    "name": "Full round",
+    "counts": "1-2-3",
+    "description": "Putting left foot in front of right and turning fully"
+   },
+   {
+    "name": "Half turn",
+    "counts": "1-2-3",
+    "description": "Putting right foot in front of left and turning half"
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Attan",
+  "https://www.wikidata.org/wiki/Q176076",
+  "https://de.wikipedia.org/wiki/Atan"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "7b9da27f3b80c8efaa1f6717974c2c475be05b8e52b3a960845add7caa85d3e5",
+ "hero_checked": null
+}

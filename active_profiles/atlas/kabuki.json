@@ -1,13 +1,73 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "Not derivable yet",
+        "duration_minutes": "Not derivable yet",
+        "game_version": "Not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "Not derivable yet",
+        "seated_version": "Not derivable yet",
+        "standing_version": "Not derivable yet",
+        "tempo_and_range": "Not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Uses the hanamichi (footbridge) extending into the audience",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Highly stylized and codified",
+      "signature_moves": [
+        {
+          "description": "A characteristic pose where the actor holds a frozen posture to establish his character.",
+          "name": "Mie"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Shamisen"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "dramatic",
+        "stylized"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Accompanied by traditional instruments and monotone vocal delivery.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Monotone voice and falsetto for onnagata roles"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Mie pose: striking a frozen, dramatic posture",
+        "Hanamichi walk: stylized movement along the footbridge"
+      ],
+      "formation": "Stage with hanamichi extending into the audience",
+      "level_notes": "Technique requires years of training in family-based schools.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "cb6e1d7e6e926e482cf875d90f43412da0b2f6504f48bdf75c56d0f0eca29321",
+  "fingerprint": "98a0415cc05899846e77b2aa923d1a67c1853542acc598c3e821a84f8afe4adf",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +75,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific pedagogical exercises for the 'mie' pose used in modern training schools? Evidence needed: Training manuals from the National Theatre of Japan."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +105,18 @@
   ],
   "music_options": [],
   "name": "Kabuki",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "90b675391ef82b2c",
+      "next_evidence": "Training manuals from the National Theatre of Japan.",
+      "question": "Are there specific pedagogical exercises for the 'mie' pose used in modern training schools?",
+      "source": "https://de.wikipedia.org/wiki/Kabuki",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide actionable teaching material for the 'how_it_is_danced' section."
+    }
+  ],
+  "research_file": "research_results/kabuki.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +128,13 @@
   "slug": "kabuki",
   "sources": [
     "https://en.wikipedia.org/wiki/Kabuki",
-    "https://ich.unesco.org/en/RL/kabuki-theatre-00163"
+    "https://www.wikidata.org/wiki/Q199701",
+    "https://es.wikipedia.org/wiki/Kabuki",
+    "https://fr.wikipedia.org/wiki/Kabuki",
+    "https://pt.wikipedia.org/wiki/Kabuki",
+    "https://de.wikipedia.org/wiki/Kabuki",
+    "https://ich.unesco.org/en/RL/00163",
+    "https://archive.org/details/ERIC_ED236712"
   ],
   "state": "researching",
   "video_evidence": []

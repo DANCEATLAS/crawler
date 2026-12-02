@@ -1,6 +1,6 @@
 {
  "slug": "greek-dance",
- "qc_at": "2026-11-20T19:48:26Z",
+ "qc_at": "2026-12-02T08:14:58Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'worship', 'religious']"
+   "detail": "sacred=False cues=['ritual', 'worship', 'religious'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "Comprehensive and well-supported profile on Greek dance traditions, covering regions, history, and social roles accurately."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.3",
-  "sacred"
+  "judge_score=9.3"
  ],
  "citation": {
   "claims": 6,

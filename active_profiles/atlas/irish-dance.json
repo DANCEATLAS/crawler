@@ -1,13 +1,94 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "excessive toe-standing",
+          "complex hard shoe percussion",
+          "extended core rigidity"
+        ],
+        "counts": "Basic 8-count marching phrases.",
+        "duration_minutes": "15",
+        "game_version": "Ceili circle game focusing on simple group formations and clapping rhythms."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "balance strain",
+          "knee impacts",
+          "spinal twisting",
+          "jumps"
+        ],
+        "counts": "Simplified 4/4 walking counts.",
+        "seated_version": "Seated foot-tapping and upper-body rhythmic sway maintaining posture guidelines.",
+        "standing_version": "Supported bar standing with reduced tempo and low-impact weight shifts.",
+        "tempo_and_range": "Reduced speed, avoiding high leaps and hard shoe impacts."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "arms kept rigidly at the sides, slightly pulled back, fists clenched",
+      "difficulty": "advanced",
+      "footwork": "intricate and fast footwork performed high on the balls of the feet",
+      "formation_and_space": "solo on stage or arranged in squares of four couples for sets and lines for ceili",
+      "hips_and_torso": "torso remains rigid with minimal lateral upper body movement",
+      "levels_and_jumps": "danced high on the balls of the feet; jumps and leaps executed in modern stepdance",
+      "partnering": "partner dancing in set and ceili formations; solo in stepdance",
+      "posture": "rigid upper body, back and shoulders held straight",
+      "signature_moves": [
+        {
+          "description": "audible heel and toe clicks using fiberglass-tipped shoes",
+          "name": "hard shoe clicks"
+        },
+        {
+          "description": "rapid crossing and tapping steps executed on toes",
+          "name": "reels and jigs footwork"
+        }
+      ],
+      "tempo_feel": "fast, precise, driving timing",
+      "what_to_avoid": "arms moving away from the sides during strict competition routines"
+    },
+    "music_profile": {
+      "instruments": [
+        "fiddle",
+        "bodhran",
+        "concertina",
+        "flute",
+        "whistle",
+        "bagpipes"
+      ],
+      "meter": "4/4, 9/8, 6/8, 2/4",
+      "mood_keywords": [
+        "lively",
+        "energetic",
+        "syncopated"
+      ],
+      "musical_form": "traditional dance tunes structured in repeated 8 or 16-bar parts",
+      "reference_recordings": [],
+      "rhythm_pattern": "reels, slip jigs, single jigs, hornpipes",
+      "sound_description": "Traditional Irish music driven by the rhythmic scrape of the fiddle and the pulse of the bodhran, moving between the rolling 9/8 time of slip jigs and the crisp, driving 4/4 of reels.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Five-position foot placement with turnout",
+        "Soft shoe light reel travelling steps",
+        "Hard shoe treble jig basic stamp and hop",
+        "Ceili figure progression in square formation"
+      ],
+      "formation": "Solo on stage, parallel lines for ceili, or square sets of four couples",
+      "level_notes": "Beginners start with soft shoe basic grades, advancing through novice and prizewinner tiers before attempting hard shoe and championship set dances.",
+      "rhythm": "Reel (4/4), slip jig (9/8), or jig (6/8)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "0ebf3dff904951ef96f1667c6803d6a55694a7358560c3956e2ea6a07ef0f4f9",
+  "fingerprint": "2a785f6b839e188d329b22a966f40367d7c4c4cea61c41ff33b7f6e918da3df7",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +96,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How do regional variations in traditional hard shoe 'tips' affect acoustic tempo capture across different wooden stage floors? Evidence needed: Acoustic profiling data of traditional feis venues."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +112,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific camera angle tolerances and computer vision keypoints are required to distinguish correct upper-body rigidity from compensatory shoulder movement in automated stepdance evaluation? Evidence needed: Biomechanical sensor recordings of CLRG championship dancers."
     ]
   },
   "id": "atlas:irish-dance",
@@ -44,8 +124,27 @@
   ],
   "music_options": [],
   "name": "Irish dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "c6df8e20b473226c",
+      "next_evidence": "Biomechanical sensor recordings of CLRG championship dancers.",
+      "question": "What specific camera angle tolerances and computer vision keypoints are required to distinguish correct upper-body rigidity from compensatory shoulder movement in automated stepdance evaluation?",
+      "source": "https://en.wikipedia.org/wiki/Irish_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Automated feedback systems must differentiate rigid competition posture from expressive variations."
+    },
+    {
+      "domain": "research",
+      "id": "c102d18b2c83f0d1",
+      "next_evidence": "Acoustic profiling data of traditional feis venues.",
+      "question": "How do regional variations in traditional hard shoe 'tips' affect acoustic tempo capture across different wooden stage floors?",
+      "source": "https://de.wikipedia.org/wiki/Irish_Dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Hard shoe percussion relies heavily on resin and fiberglass tip resonance which varies by venue."
+    }
+  ],
+  "research_file": "research_results/irish-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +156,12 @@
   "slug": "irish-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Irish_dance",
-    "https://en.wikipedia.org/wiki/Irish_stepdance"
+    "https://www.wikidata.org/wiki/Q1146185",
+    "https://es.wikipedia.org/wiki/Danza_irlandesa",
+    "https://fr.wikipedia.org/wiki/Danse_irlandaise",
+    "https://de.wikipedia.org/wiki/Irish_Dance",
+    "https://it.wikipedia.org/wiki/Danza_irlandese",
+    "https://archive.org/details/aschersirishdancefolio"
   ],
   "state": "researching",
   "video_evidence": [

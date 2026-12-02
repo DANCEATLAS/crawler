@@ -1,6 +1,6 @@
 {
  "slug": "chang-dance",
- "qc_at": "2026-11-24T01:43:22Z",
+ "qc_at": "2026-12-02T08:14:58Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ritual', 'spirit', 'religious']"
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'spirit', 'religious'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,12 @@
   "verdict": "publish",
   "notes": "The profile is well-researched and adheres strictly to the provided evidence. It captures the cultural context of the Shekhawati region effectively. The teaching section is appropriately cautious given the lack of specific technical footwork in the source material."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "sacred_handled",
-  "judge_score=8.95",
-  "sacred"
+  "judge_score=8.95"
  ],
  "citation": {
   "claims": 7,

@@ -1,13 +1,77 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "Turning and circular movement",
+      "formation_and_space": "Wide circle",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Upright",
+      "signature_moves": [
+        {
+          "description": "A twirling or whirling movement that causes the skirt to flare like an umbrella.",
+          "name": "Ghoomna"
+        }
+      ],
+      "tempo_feel": "Varies by region",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Dhol",
+        "Jhalar",
+        "Algoza",
+        "Dholak",
+        "Nagara",
+        "Shehnai",
+        "Harmonium"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "celebratory",
+        "rhythmic"
+      ],
+      "musical_form": "Traditional folk songs",
+      "reference_recordings": [
+        {
+          "artist": "Traditional",
+          "title": "Gorband"
+        },
+        {
+          "artist": "Traditional",
+          "title": "Mhari Ghoomar Chye Nakhrali"
+        }
+      ],
+      "rhythm_pattern": "Circular and whirling",
+      "sound_description": "A rhythmic ensemble featuring percussion (Dhol/Nagara) and melodic wind instruments (Shehnai/Algoza) supporting the vocal performance of the dancers.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Dancers sing while dancing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Circular movement",
+        "Pirouetting/twirling",
+        "Moving in and out of a wide circle"
+      ],
+      "formation": "Wide circle",
+      "level_notes": "Intermediate: requires control of skirt flare during turns.",
+      "rhythm": "Varies by region (faster near Gujarat, slower in Dhaulpur/Karauli)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "dc7896afe037dd0ea933ad612891dba055c62b865de68e2487fe50c6b7c50c6e",
+  "fingerprint": "646de7544cf46db1404ca2cd93147385c74a3b91076e1dbf29bd95d08a00a1e7",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +79,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific, codified arm movements associated with the Ghoomna turn? Evidence needed: Instructional manuals or ethnographic studies on Rajasthani folk dance technique."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,8 +108,18 @@
   ],
   "music_options": [],
   "name": "Ghoomar",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "8dc369794885f77d",
+      "next_evidence": "Instructional manuals or ethnographic studies on Rajasthani folk dance technique.",
+      "question": "Are there specific, codified arm movements associated with the Ghoomna turn?",
+      "source": "https://en.wikipedia.org/wiki/Ghoomar",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources describe the skirt movement but not the upper body or arm placement, which is essential for teaching."
+    }
+  ],
+  "research_file": "research_results/ghoomar.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +131,10 @@
   "slug": "ghoomar",
   "sources": [
     "https://en.wikipedia.org/wiki/Ghoomar",
-    "https://www.prathaculturalschool.com/post/ghoomar"
+    "https://www.wikidata.org/wiki/Q5556922",
+    "https://archive.org/details/celebrationoflif0000pani"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/uGyNFQcRXYw.json",

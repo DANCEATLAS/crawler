@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "attan",
  "name": "Attan",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AF"
@@ -12,7 +12,9 @@
   "name": "Attan",
   "country": "Afghanistan",
   "country_code": "AF",
+  "flag_emoji": "🇦🇫",
   "region": "Central Asia",
+  "family": "folk-circle",
   "era": "Ancient; possible Zoroastrian/pre-Islamic roots, codified over centuries",
   "tagline": "Afghanistan's whirling circle dance, drum-driven and proudly national",
   "profile": "Attan is the national dance of Afghanistan, originating among Pashtun tribes of southern and eastern Afghanistan and northwestern Pakistan. Dancers form a circle around a dohol (double-headed barrel drum) player, beginning with slow steps that accelerate, with spins, hand-claps, head and hair flicks, and handkerchiefs; a performance can last 5 to 30 minutes (Wikipedia; Britannica). Once danced by warriors before battle, it now features at weddings, engagements and Nowruz; regional styles include Kabuli, Logari, Paktia/Khosti, Wardaki, Kandahari and Herati.",
@@ -21,7 +23,8 @@
    "Atan",
    "Attan dance",
    "Atann",
-   "Gada (folk-dance category)"
+   "Gada (folk-dance category)",
+   "Gada"
   ],
   "related": [
    "Logari",
@@ -32,7 +35,9 @@
   "sources": [
    "https://en.wikipedia.org/wiki/Attan",
    "https://www.britannica.com/art/attan",
-   "https://www.arabnews.com/node/1820566/amp"
+   "https://www.arabnews.com/node/1820566/amp",
+   "https://www.wikidata.org/wiki/Q176076",
+   "https://de.wikipedia.org/wiki/Atan"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Attan",
   "wikidata_qid": "Q176076",
@@ -104,43 +109,240 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
-  "tutorials": [
-   {
-    "youtube_id": "2ctx-ZaNxq8",
-    "title": "Learn Attan In Three Easy Steps",
-    "channel": "Farhad Afghan",
-    "level": "beginner",
-    "pos": 4,
-    "neg": 0,
-    "ratio": 4.0,
-    "evidence": [
-     "Thank you so much! There’s a lot of attan videos but I needed a tutorial like that 😊",
-     "Wow zbrdst thank you so much Bro God bless you",
-     "Omg, it was really helpful!!! Thank you so much"
-    ],
-    "lesson_status": "in_review"
-   },
-   {
-    "youtube_id": "DhP77vTpZy4",
-    "title": "Attan Tutorial by Attan Girls [lesson 1]",
-    "channel": "Pure Pixel Films",
-    "level": "general",
-    "pos": 3,
-    "neg": 0,
-    "ratio": 3.0,
-    "evidence": [
-     "Thank you so much very very nice ❤❤❤",
-     "Thank you so much💗",
-     "Thank you so much \nCan you please share the next tutorial"
-    ],
-    "lesson_status": "in_review"
-   }
-  ],
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-02T07:33:13Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Attan is the national dance of Afghanistan, deeply rooted in the cultural traditions of the Pashtun people and performed widely across ethnic groups in Afghanistan and Pakistan. Historically, the dance was conducted by Pashtuns during times of war to instill confidence and energy among warriors preparing for battle. Scholars trace its origins back nearly 3,000 years to early Zoroastrian religious ceremonies, with folklore placing King Yama celebrating Nowroz by performing the dance with his army. Over centuries, it transitioned from a martial ritual into a powerful symbol of national unity, independence, and sovereignty.\n\nThe dance is traditionally performed to the accompaniment of a dohol, a double-headed barrel drum, along with other instruments such as the rubab, sorna, harmonium, zerbaghali, and tula. Dancers gather in a circle, taking each other by the hand or preparing to revolve individually. The performance typically starts with slow, measured steps and simple rhythmic claps outside the circle before moving inward on the beat. As the musician accelerates the tempo, the movements grow faster and more complex, sometimes continuing for hours until only a few resilient performers remain.\n\nAcross different regions and tribes, distinctive styles of the Attan have emerged. The Kuchi nomadic style features spotting, multiple twists, squatting, and men with long hair snapping their heads to the beat. Logari dancers are known for rhythmic interruptions, full twists in place, and simultaneous concentric circles. Paktia and Khost styles involve 5-7 step sequences with sharp head snaps where long hair whips through the air, ending in a medially turned squat. Wardaki Attan emphasizes body movements, turns, spotting, and handkerchiefs without clapping, sometimes opening with a song sung by the lead men before the pace quickens. In Pakistan, the Khattak variant incorporates swords twirled during continuous drumbeats, while the Mehsud Attan features men firing guns upward into the air while kneeling.\n\nTraditionally performed in gender-segregated settings, the dance increasingly features men and women together in urban and educated families. Performers wear vibrant traditional attire; women don colorful dresses adorned with tiny mirrors symbolizing light, while men wear turbans and traditional garments or modern suits. Because of its profound cultural resonance, the Attan was famously the only dance permitted during the period of Taliban rule, underscoring its status as an enduring emblem of Afghan identity and national survival.\n\nGeographically and historically, the Attan bridges ancient ritual practices with contemporary celebrations. From family weddings in Kabul to tribal gatherings in Waziristan, its circular formation and escalating rhythmic intensity create a shared physical bond among participants. As an art form requiring exceptional physical endurance and precise rhythmic synchronization, it continues to evolve while maintaining its foundational link to the cultural heritage of the region.",
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "not described in sources",
+  "movie_ready": true,
+  "tradition_status": "living",
   "related_slugs": [
    "logari",
    "khattak-dance",
    "kochari"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Most scholars believe the Attan has Zoroastrian roots, identifying the dance as a religious ceremony dating back nearly 3,000 years. Zoroastrian folklore records King Yama celebrating Nowroz by performing an Attan with his warriors to build pre-battle confidence. Some theories also connect the dance to Ancient Greece and the Pyrrhic war dance during the time of Alexander.",
+   "how_it_is_danced": "Dancers form a circle around a dohol drummer, starting with slow steps that gradually accelerate. Participants clap their hands inside the circle in sync with the drumbeat, extending arms into the air, waving handkerchiefs or regalia, and executing turns, spins, and head flicks as the tempo increases.",
+   "music_and_instruments": "The primary instrument is the dohol, a double-headed barrel drum struck with sticks. Other instruments include the rubab (plucked lute), sorna (cone oboe), Indian harmonium, zerbaghali (goblet drum), and tula (wooden flute). Musicians dynamically adjust their rhythm to match the dancers' techniques.",
+   "costume_and_setting": "Men wear traditional turbans (Lungee or Patkya) indicating tribal affiliation, sometimes growing long hair that is flicked during spins, or wearing suits for formal occasions. Women wear bright, colorful traditional Firaq partug dresses embellished with tiny mirrors that reflect light during movement.",
+   "occasions_and_meaning": "Performed at formal and informal gatherings including weddings, picnics, cultural events, tribal meetings, birthdays, and Nowruz celebrations. It serves as a powerful symbol of national unity, independence, and sovereignty for Afghanistan.",
+   "notable_figures": "King Yama is noted in Zoroastrian folklore as an early practitioner who performed the dance with his warriors.",
+   "regional_variants": "Variants include Kabuli, Wardaki, Logari, Paktiayi, Khosti, Kandahari, Herati, Waziri, Peshawari, Mehsudi, Khattak, and Kochai (Kuchi nomadic style), each featuring distinct step counts, head movements, and prop usage.",
+   "lineage": "Directly linked to ancient Zoroastrian ritual dances and martial preparation traditions of Pashtun tribes in Afghanistan and Pakistan, with close regional relatives such as the Chapi and Torbati circle dances in Iran."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Gather in a circle and take hands or prepare to revolve",
+    "Step slowly in a circular path to the initial measured dohol beat",
+    "Bring hands outward and clap inside the circle on the drumbeat",
+    "Accelerate step speed and transition into multi-clap routines or turns"
+   ],
+   "rhythm": "Consistent beat and rhythm driven by a dohol drum, starting slow and gradually increasing in speed",
+   "formation": "Large circle surrounding the musician, occasionally featuring concentric circles",
+   "level_notes": "Begins with slow, accessible steps but escalates in tempo until advanced performers execute rapid turns, head snaps, and high-speed endurance sequences."
+  },
+  "claims": [
+   {
+    "text": "Attan is performed during formal and informal gatherings such as weddings, picnics, cultural events, and tribal meetings.",
+    "source": "https://en.wikipedia.org/wiki/Attan"
+   },
+   {
+    "text": "Attan is usually performed with a dohol, which is a double-headed barrel drum.",
+    "source": "https://en.wikipedia.org/wiki/Attan"
+   },
+   {
+    "text": "Scholars believe the Attan has Zoroastrian roots, identifying the dance as a religious ceremony of early Zoroastrianism.",
+    "source": "https://en.wikipedia.org/wiki/Attan"
+   },
+   {
+    "text": "The dance starts with slow steps that gradually get faster and faster until performers must drop from exhaustion.",
+    "source": "https://en.wikipedia.org/wiki/Attan"
+   },
+   {
+    "text": "Wardaki consists of body movements, no clapping, many turns and twists, spotting, and handkerchiefs to accentuate spins.",
+    "source": "https://en.wikipedia.org/wiki/Attan"
+   },
+   {
+    "text": "Attan is considered the symbol of national unity in the multi-ethnic state of Afghanistan.",
+    "source": "https://de.wikipedia.org/wiki/Atan"
+   },
+   {
+    "text": "If a dancer makes a mistake in the step sequence due to high tempo, they must leave the circle.",
+    "source": "https://de.wikipedia.org/wiki/Atan"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Exact musical tempo in BPM and meter signatures are not specified in sources.",
+   "Standardized notation of step counts for all regional variants beyond Logari and Paktia/Khost is incomplete."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Consistent percussive pulse that starts slow and accelerates progressively",
+   "instruments": [
+    "Dohol",
+    "Rubab",
+    "Sorna",
+    "Indian Harmonium",
+    "Zerbaghali",
+    "Tula"
+   ],
+   "vocal_style": "Group singing at the start in specific regional variants before transitioning entirely to instrumental accompaniment",
+   "musical_form": "Accelerating suite starting at a measured pace and finishing at high speed",
+   "mood_keywords": [
+    "energetic",
+    "proud",
+    "festive",
+    "fierce"
+   ],
+   "reference_recordings": [],
+   "sound_description": "Driven by the heavy pulse of the double-headed dohol drum and layered with cone oboes and plucked lutes, the music begins at a deliberate, slow tempo before building into a relentless, high-speed percussive crescendo."
+  },
+  "movement_profile": {
+   "posture": "Standing erect or walking with knees, varying by tribal style",
+   "footwork": "Slow steps progressing to fast 2 to 10 step combinations, skipping, squatting, and full twists",
+   "arms_and_hands": "extending arms into the air clapping inside the circle on the beat waving handkerchiefs and regalia",
+   "hips_and_torso": "Sequential movement including left and right tilts with twisting wrists",
+   "formation_and_space": "Large circle surrounding the musician, maintaining a continuous circular path",
+   "partnering": "Dancers hold hands or revolve in individual circles",
+   "tempo_feel": "Starts slow and gradually accelerates to extreme speed",
+   "signature_moves": [
+    {
+     "name": "Hair flick",
+     "description": "Men flick their long black hair in a circular motion to the beat."
+    },
+    {
+     "name": "Center clap",
+     "description": "Dancers project hands outward and bring them together for a clap inside the circle."
+    },
+    {
+     "name": "Spotting and twisting",
+     "description": "Rapid turns using spotting techniques, often accentuated with handkerchiefs."
+    }
+   ],
+   "levels_and_jumps": "Ranges from erect standing to squatting, kneeling, and high-speed spinning",
+   "difficulty": "advanced",
+   "what_to_avoid": "Making errors in step sequences during high-tempo acceleration, which traditionally requires leaving the circle"
+  },
+  "episode_brief": {
+   "title_hook": "The Circle of Fire",
+   "logline": "Experience Afghanistan's national dance, an accelerating drum-driven circle that tests the limits of endurance.",
+   "beats": [
+    "Gathering in a circle around the dohol drummer",
+    "Starting with slow, measured steps and simple claps",
+    "Accelerating tempo with arms extended and handkerchiefs waving",
+    "Executing regional variations like hair-flicks and full twists",
+    "Reaching peak exhaustion as only the most resilient remain"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic slow circle step and synchronized clap",
+     "drills": [
+      "Step in circle to slow dohol beat",
+      "Extend arms outward",
+      "Clap inside the circle on the beat"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Introduce acceleration and wrist/arm coordination",
+     "drills": [
+      "Practice 2 to 5 step sequences",
+      "Speed up footwork as tempo rises",
+      "Incorporate wrist twists and arm scoops"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Execute rapid turns, spotting, and regional styling",
+     "drills": [
+      "Practice full twists in place",
+      "Add head snaps and hair flicks",
+      "Maintain balance at high speed without breaking step"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Double-headed dohol drum",
+    "Bright colorful dresses with tiny mirrors",
+    "Long hair whipping in circular motions",
+    "Traditional turbans (Lungee)"
+   ],
+   "instructor_persona": "A grounded, commanding tradition-bearer who emphasizes rhythm, breath control, and communal endurance.",
+   "music_cue": "Starts with a heavy, slow dohol drum pulse before building into a rapid, hypnotic percussive crescendo."
+  },
+  "connections": [
+   {
+    "name": "Khattak dance",
+    "relation": "variant",
+    "note": "Traditional type of attan performed by Khattak Pashtun tribesmen using swords."
+   },
+   {
+    "name": "Chapi",
+    "relation": "sibling",
+    "note": "Closely related circle dances found in the Khorasan and Sistan and Baluchestan provinces of Iran."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated circle upper-body and arm clapping routine following the rhythm without fast footwork.",
+    "standing_version": "Standing in a stationary circle with slow steps and arm extensions, omitting acceleration and turns.",
+    "tempo_and_range": "Reduced tempo, restricted range of motion, no floor work or high-speed spins.",
+    "counts": "Maintain a steady, slow four-count for claps.",
+    "avoid": [
+     "Rapid acceleration",
+     "Full twists and spotting",
+     "Kneeling and squatting",
+     "Hair flicks and head snaps"
+    ]
+   },
+   "children": {
+    "game_version": "A joyful circle-clapping game where children step to a slow drum beat and clap on cue.",
+    "duration_minutes": "5",
+    "counts": "Simple 2-step or 4-step circle progression with one central clap.",
+    "avoid": [
+     "Exhaustion-level pacing",
+     "Weapons or heavy props",
+     "Fast head snapping"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-02T07:33:13Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   }
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
+  },
+  "ritual_context": true
  },
  "lessons": [
   {
@@ -248,6 +450,15 @@
    }
   }
  ],
- "fingerprint": "04596fcc53f8ee53",
- "updated": "2026-11-24"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/attan.json"
+ },
+ "fingerprint": "4863f4660b5ab070",
+ "updated": "2026-12-02"
 }

@@ -20,7 +20,7 @@ MUSIC: theme (30 s)
 ### 2. Where and when (70 s) · `where`
 NARRATION: The dance originated in Russia and was introduced to Paris in 1839 by the Baron de Nieuken, who learned the steps from a professor while preparing for a ball given by Count Mole.
 ON SCREEN: Map: France · Europe
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -50,7 +50,7 @@ NEEDS: tempo
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The dance was performed in 19th-century ballrooms and elite salons, requiring formal attire appropriate for the period.
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 1 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
@@ -305,7 +305,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: MISSING
-Images: 0 licensed
+Images: 1 licensed — "La mode ou la valse à deux temps. Par J. Pasdeloup, G.30988" by Inconnu, graveur is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. Source: https://commons.wikimedia.org/w/index.php?curid=138615348 (CC0 1.0)
 Footage: MISSING
 Motifs: 19th-century ballroom attire, diagonal floor patterns, the contrast between elite salons and public halls
 Costume notes: The dance was performed in 19th-century ballrooms and elite salons, requiring formal attire appropriate for the period.
@@ -314,9 +314,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 25 tutorial(s) of the ballroom-partner family studied · videos studied: 25
+Source: 27 tutorial(s) of the ballroom-partner family studied · videos studied: 27
 Counting: 1-2-3, 2-2-3 (three counts a bar)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
-Cues: walk walk; triple step; slow slow quick quick; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; step point; side by side; quick quick slow; push with the palm
+Cues: slow slow quick quick; walk walk; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; step point; side by side; quick quick slow; 1 2 3
 
 Sources (2): https://en.wikipedia.org/wiki/Valse_%C3%A0_deux_temps; https://www.wikidata.org/wiki/Q4103096

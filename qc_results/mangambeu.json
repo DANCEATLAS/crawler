@@ -1,6 +1,6 @@
 {
  "slug": "mangambeu",
- "qc_at": "2026-11-25T20:49:44Z",
+ "qc_at": "2026-12-02T08:14:58Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ritual', 'funeral']"
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'funeral'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,12 @@
   "verdict": "publish",
   "notes": "An exemplary profile. It is well-researched, culturally sensitive, and provides clear, actionable teaching instructions while maintaining academic rigor regarding the dance's history and musical structure."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "sacred_handled",
-  "judge_score=10.0",
-  "sacred"
+  "judge_score=10.0"
  ],
  "citation": {
   "claims": 7,

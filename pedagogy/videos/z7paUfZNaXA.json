@@ -1,0 +1,164 @@
+{
+ "youtube_id": "z7paUfZNaXA",
+ "slug": "treble-reel",
+ "dance": "Treble reel",
+ "title": "BEGINNER TREBLE REEL (Part 5) 〡 Tyler Teaches 〡 Learn Irish Dance Tricks & Steps",
+ "channel": "Tyler Schwartz Dance",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-02T08:45:20Z",
+ "url": "https://www.youtube.com/watch?v=z7paUfZNaXA",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor guides students through the final integration of a beginner series with a cheerful and encouraging tone. He methodically demonstrates the combined steps without music first, followed by a practice session with music.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Welcomes viewers and introduces the final day of the beginner treble reel series."
+   },
+   {
+    "t": "0:47",
+    "segment": "breakdown",
+    "note": "Demonstrates all four steps combined without music."
+   },
+   {
+    "t": "2:09",
+    "segment": "context",
+    "note": "Explains music tempo and practice options."
+   },
+   {
+    "t": "2:53",
+    "segment": "music_practice",
+    "note": "Demonstrates the combined routine with music."
+   },
+   {
+    "t": "3:41",
+    "segment": "recap",
+    "note": "Discusses lengthening the routine and sign-off."
+   }
+  ],
+  "counting_scheme": "7-2-3-and-8-2-3",
+  "cues": [
+   "Let's try this all together"
+  ],
+  "metaphors": [
+   "visual spice to the dance"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Combined treble reel routine",
+    "counts": "7-2-3-and-8-2-3",
+    "description": "Combines four beginner steps into a continuous treble reel sequence."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Breaking down the full sequence without music first helps clarity."
+   ],
+   "what_hinders": [
+    "No slow-motion walkthrough with counts before adding music."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:08",
+    "text": "Today is the finale day of our beginner treble reel series."
+   },
+   {
+    "t": "0:47",
+    "text": "Let's try this all together."
+   },
+   {
+    "t": "2:09",
+    "text": "Let's try all of that to music."
+   },
+   {
+    "t": "4:06",
+    "text": "I hope you enjoyed this content."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 57,
+    "end_s": 143,
+    "topic": "movement",
+    "observation": "Instructor performs the combined treble reel steps facing away from the camera without music.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact foot weight distribution",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Combining all previously learned modular steps into a full-length routine in the final lesson of a series."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-02T08:55:21Z",
+  "window": {
+   "start_s": 27,
+   "end_s": 507,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "7-2-3 and 8-2-3",
+    "steps": [
+     {
+      "t": "0:59",
+      "name": "Treble reel step",
+      "counts": "7-2-3 and 8-2-3",
+      "feet": "Right foot treble, hop, step, left foot treble, hop, step, right foot treble, hop, step, left foot treble, hop, step",
+      "body": "The dancer moves forward while performing the steps."
+     },
+     {
+      "t": "2:56",
+      "name": "Treble reel step",
+      "counts": "3-2-3 and 4-2-3, 5-2-3 and 6-2-3, 7-2-3 and 8-2-3",
+      "feet": "Right foot treble, hop, step, left foot treble, hop, step, right foot treble, hop, step, left foot treble, hop, step, right foot treble, hop, step, left foot treble, hop, step",
+      "body": "The dancer moves forward while performing the steps."
+     }
+    ],
+    "pattern": "The steps are performed in a sequence, and the teacher suggests repeating each step twice to make the dance longer.",
+    "cannot_tell": "The video is a close-up of the dancer's feet and legs, so the upper body is not always visible.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
+}

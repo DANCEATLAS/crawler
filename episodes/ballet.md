@@ -117,7 +117,7 @@ NARRATION: Step 1: first through fifth positions of the feet
 NARRATION: Step 2: port de bras
 NARRATION: Footwork from the sources: Codified footwork using five major positions, fast footwork, pointe work for ballerinas.
 NARRATION: Drill: Standing upright against alignment
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -190,7 +190,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: first through fifth positions of the feet
 NARRATION: Step 2: port de bras
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -263,7 +263,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: port de bras
 NARRATION: Step 2: épaulement
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -331,10 +331,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: grab some space; start with a nice tandu devant; shoulders down; half-toe full-toe half-toe down; suck your abs tummy in; don't roll in
-Common mistakes the studied teachers name: pulling retire to the back of the knee instead of underneath; weight not centered during plié; rolling in (weight shifting forward)
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 8
+Cues: shoulders down; grab some space; start with a nice tandu devant; half-toe full-toe half-toe down; suck your abs tummy in; don't roll in; keep your chin lifted; squeeze your butts and guts; keep your eye line forward
+Common mistakes the studied teachers name: pulling retire to the back of the knee instead of underneath; weight not centered during plié; rolling in (weight shifting forward); elbows drooping; shoulders stressed; hula dancing with hips
 
 Sources (10): https://en.wikipedia.org/wiki/Ballet; https://www.wikidata.org/wiki/Q41425; https://it.wikipedia.org/wiki/Balletto; https://es.wikipedia.org/wiki/Ballet; https://fr.wikipedia.org/wiki/Ballet; https://pt.wikipedia.org/wiki/Balé; https://ich.unesco.org/en/RL/00060; https://archive.org/details/gramaticadelale00bourgoog

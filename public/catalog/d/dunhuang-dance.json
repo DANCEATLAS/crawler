@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "dunhuang-dance",
  "name": "Dunhuang dance",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CN"
@@ -125,6 +125,19 @@
    "checked_at": "2026-11-18T21:23:16Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "LQgZTBkXtNI",
+    "title": "Elegant Demeanour of Chinese Classical Dance Dunhuang Dance Master Class: Phase One in Beijing",
+    "channel": "Huan Dance Master Class",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "bharatanatyam",
    "kathakali"
@@ -401,15 +414,10 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -466,6 +474,125 @@
      "observation": "Group of dancers seated on the floor performing coordinated hand gestures and upper body curves.",
      "viewpoint": "front, mirror visible",
      "cannot_infer": "exact mudra finger positioning",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "o0PHvfs3Ybw",
+   "url": "https://www.youtube.com/watch?v=o0PHvfs3Ybw",
+   "title": "Dunhuang Dance Tutorial - \"Flying Goddess Awakening\" - Part 1 & 2 by Ms Isabella",
+   "channel": "Just Keep Dancing Academy LLC",
+   "analysed_on": "2026-12-02",
+   "level": "intermediate",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "breakdown",
+     "note": "Demonstrating and explaining floor posture and hand positions from behind"
+    },
+    {
+     "t": "0:43",
+     "seconds": 43,
+     "segment": "breakdown",
+     "note": "Explaining arm swings and weight shifts to left and right"
+    },
+    {
+     "t": "1:28",
+     "seconds": 88,
+     "segment": "breakdown",
+     "note": "Practicing turns and leg extensions with detailed counts"
+    },
+    {
+     "t": "1:37",
+     "seconds": 97,
+     "segment": "breakdown",
+     "note": "Continuing breakdown with silk scarves and counts"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Forked hand position",
+     "counts": "1-8",
+     "description": "Right hand in forked hand position with relaxed fingers"
+    },
+    {
+     "name": "Buddha hand",
+     "counts": "1-8",
+     "description": "Hands brought together and folded behind the head with wrist circles"
+    },
+    {
+     "name": "Fire juggler turn",
+     "counts": "1-8",
+     "description": "Arm swing and turn transitioning into Buddha reciting scripture"
+    }
+   ],
+   "cues": [
+    "Right hand in the nice forked hand position",
+    "Left hand has droopy fingers situation",
+    "Fold those up behind your head",
+    "Shift your weight into the left hip",
+    "Buddha hand, fold those up behind your head",
+    "Wrist circle into Buddha reciting scripture"
+   ],
+   "images": [
+    "droopy fingers situation",
+    "Buddha hand",
+    "Buddha reciting scripture",
+    "fire juggler"
+   ],
+   "teacher_style": "Ms Isabella breaks down Dunhuang choreography step-by-step with precise anatomical instructions. She clearly explains arm positions, weight shifts, and hand gestures while demonstrating the movements from the back.",
+   "distinctive_method": "Combining detailed verbal imagery (like 'droopy fingers situation' and 'fire juggler') with traditional Dunhuang hand mudras while teaching entirely from a backward-facing perspective.",
+   "what_works": [
+    "Clear verbal descriptions accompanying physical demonstrations",
+    "Counting aloud to help track rhythm"
+   ],
+   "what_hinders": [
+    "The teacher faces away from the camera, which can make hand and arm details harder to view"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher crouches on the floor facing away from the camera, talking through hand positions.",
+     "viewpoint": "back",
+     "cannot_infer": "exact finger articulation due to distance",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 40,
+     "end_s": 60,
+     "topic": "movement",
+     "observation": "Teacher swings arms and shifts weight while maintaining a low crouching stance.",
+     "viewpoint": "back",
+     "cannot_infer": "exact weight distribution on feet",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 128,
+     "end_s": 136,
+     "topic": "movement",
+     "observation": "Teacher rises to standing, executing a high leg extension and arm pose.",
+     "viewpoint": "back",
+     "cannot_infer": "muscle engagement in standing leg",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 137,
+     "end_s": 150,
+     "topic": "teaching",
+     "observation": "Teacher holds silk scarves, counting aloud while demonstrating arm movements.",
+     "viewpoint": "back",
+     "cannot_infer": "tension in the scarf fabric",
      "verification": "model_candidate"
     }
    ],
@@ -537,6 +664,6 @@
   "polished": false,
   "file": "episodes/dunhuang-dance.json"
  },
- "fingerprint": "80ad3a795ef0bd2c",
+ "fingerprint": "37214038cfbf0f2b",
  "updated": "2026-12-02"
 }

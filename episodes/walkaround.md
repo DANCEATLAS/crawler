@@ -328,9 +328,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 102 tutorial(s) of the street-urban family studied · videos studied: 102
+Source: 108 tutorial(s) of the street-urban family studied · videos studied: 108
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; step touch; one two three four; side to side; cross; one and two; let's go; lock your arms; heel toe; side step; slide to close; collect your legs
+Cues: 5-6-7-8; step touch; one two three four; bend your knees; side to side; cross; one and two; let's go; lock your arms; heel toe; side step; slide to close
 
 Sources (3): https://en.wikipedia.org/wiki/Walkaround; https://www.wikidata.org/wiki/Q7962157; https://fr.wikipedia.org/wiki/Walkaround

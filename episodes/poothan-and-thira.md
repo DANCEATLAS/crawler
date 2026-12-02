@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-02 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An authoritative hereditary practitioner or scholar of Valluvanad ritual art traditions who conveys deep respect for village temple customs.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Guardians of the Sacred Grove
 NARRATION: This is Poothan and Thira. Traditional / Ancient origins.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (2C6ZInIglfc)
 ON SCREEN: Title card: Poothan and Thira · India · Traditional / Ancient origins
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: The dance features high-energy movements, sharp gestures, and vocal s
 NARRATION: The performer portraying Poothan adopts wide-eyed expressions and projects an outstretched tongue while shaking gold trinkets and bangles attached to the costume.
 NARRATION: Performers navigate spatial paths while supporting heavy carved wooden headpieces, executing dramatic physical expressions that mirror the fierce nature of divine lieutenants.
 NARRATION: Watch for Kavil Kayaral Gesture.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (2C6ZInIglfc)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Processional house-to-house path ending in open spaces at sacred groves (kavus) or temple grounds
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -102,7 +102,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '2C6ZInIglfc', 'checked_by_vision_model': True, 'title': 'Poothan and thira kali - Muthuvara Maha Siva Temple | Thira traditional program| Kaavettam Nadan Kal'}
 Images: 1 licensed — Anoop.m at en.wikipedia / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Intricate yellow turmeric and white rice-flour face paint being applied, Massive semicircular carved wooden headpieces silhouetted against temple trees, Close-up of rattling gold-colored trinkets and traditional bangles during sudden movements
@@ -112,9 +112,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 28 tutorial(s) of the ritual-sacred family studied · videos studied: 28
+Source: 31 tutorial(s) of the ritual-sacred family studied · videos studied: 31
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag; scissors
+Cues: uno dos; 1-2-3-4; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag
 
 Sources (2): https://en.wikipedia.org/wiki/Poothan_and_Thira; https://www.wikidata.org/wiki/Q7228890

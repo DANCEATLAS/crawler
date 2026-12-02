@@ -96,9 +96,16 @@
   "safety": [],
   "steps_taught": [
    {
-    "name": "samba whisk",
-    "counts": "5-6-7-8 and 1-a-2",
-    "description": "Step to the side, cross behind, and replace weight while maintaining bounce action"
+    "name": "Samba Whisk",
+    "counts": "1-a-2",
+    "description": "Step right foot to the side, cross left foot behind right, replace weight onto right foot; Arms move to the side and then back to center",
+    "t": "0:32"
+   },
+   {
+    "name": "Footwork",
+    "counts": "1-a-2",
+    "description": "Step right foot to the side on ball-flat, cross left foot behind on ball, replace weight onto right foot on ball-flat; Bounce action in knees",
+    "t": "1:36"
    }
   ],
   "absorbability": {
@@ -148,7 +155,119 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Building the movement in strict layers: footwork directions first, foot articulation second, bounce action third, and pelvic tilt last."
+  "distinctive_method": "Building the movement in strict layers: footwork directions first, foot articulation second, bounce action third, and pelvic tilt last.",
+  "steps_first_study": [
+   {
+    "name": "samba whisk",
+    "counts": "5-6-7-8 and 1-a-2",
+    "description": "Step to the side, cross behind, and replace weight while maintaining bounce action"
+   }
+  ]
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-02T08:54:37Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-a-2 / 5-6-7-8",
+    "steps": [
+     {
+      "t": "0:32",
+      "name": "Side, Cross behind, Replace",
+      "counts": "1-a-2",
+      "feet": "Right foot to the side, left foot crosses behind, right foot replaces weight",
+      "body": "Facing front, arms relaxed at sides"
+     },
+     {
+      "t": "0:41",
+      "name": "Side, Cross behind, Replace (other side)",
+      "counts": "1-a-2",
+      "feet": "Left foot to the side, right foot crosses behind, left foot replaces weight",
+      "body": "Facing front, arms relaxed at sides"
+     },
+     {
+      "t": "1:36",
+      "name": "Whisk footwork",
+      "counts": "1-a-2",
+      "feet": "Right foot steps to side flat, left foot crosses behind on ball of foot, right foot replaces on ball of foot",
+      "body": "Knees slightly soft, arms relaxed"
+     },
+     {
+      "t": "5:31",
+      "name": "Whisk with bounce and pelvic tilt",
+      "counts": "1-a-2-a-3-a-4-a",
+      "feet": "Stepping side and crossing behind on balls of feet",
+      "body": "Bounce in knees with pelvic tilt reacting to the knees"
+     }
+    ],
+    "pattern": "Alternating side steps with cross behinds and replaces, traveling right and left, incorporating bounce and pelvic tilt.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-a-2-a-3-a-4-a-5-a-6-a-7-a-8",
+    "steps": [
+     {
+      "t": "0:32",
+      "name": "Samba Whisk",
+      "counts": "1-a-2",
+      "feet": "Step right foot to the side, cross left foot behind right, replace weight onto right foot",
+      "body": "Arms move to the side and then back to center"
+     },
+     {
+      "t": "0:41",
+      "name": "Samba Whisk",
+      "counts": "3-a-4",
+      "feet": "Step left foot to the side, cross right foot behind left, replace weight onto left foot",
+      "body": "Arms move to the side and then back to center"
+     },
+     {
+      "t": "1:36",
+      "name": "Footwork",
+      "counts": "1-a-2",
+      "feet": "Step right foot to the side on ball-flat, cross left foot behind on ball, replace weight onto right foot on ball-flat",
+      "body": "Bounce action in knees"
+     },
+     {
+      "t": "3:41",
+      "name": "Bounce Action",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Feet stay in place",
+      "body": "Bending and straightening of knees"
+     },
+     {
+      "t": "4:03",
+      "name": "Samba Whisk with Bounce",
+      "counts": "1-a-2",
+      "feet": "Step right foot to the side, cross left foot behind right, replace weight onto right foot",
+      "body": "Arms raise above head and then lower, bounce action in knees"
+     },
+     {
+      "t": "6:21",
+      "name": "Pelvic Tilt",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Feet stay in place",
+      "body": "Hips move forward when knees bend and backward when knees straighten"
+     }
+    ],
+    "pattern": "The Samba Whisk is a basic step that repeats by alternating sides, starting with the right foot and then the left foot.",
+    "cannot_tell": "The video is in English, which I can follow. The speed is moderate and the feet are clearly visible.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 0.5,
+  "agree": "same_moments"
+ }
 }

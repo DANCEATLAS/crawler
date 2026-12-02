@@ -126,6 +126,17 @@
   },
   "tutorials": [
    {
+    "youtube_id": "xa0U7CUOKGo",
+    "title": "Contact Improvisation Dance Tutorial: How to Surf (Beginner-Friendly)",
+    "channel": "Aalia - Contact Improvisation, Yoga & Qigong",
+    "level": "beginner",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "hlIRjfto7o0",
     "title": "Life Lessons Learned Through Contact Improvisation | Gregory Catellier & Kristin O'Neal | TEDxEmory",
     "channel": "TEDx Talks",
@@ -415,6 +426,92 @@
   }
  },
  "lessons": [
+  {
+   "youtube_id": "BKpu_pL-F3A",
+   "url": "https://www.youtube.com/watch?v=BKpu_pL-F3A",
+   "title": "How to do Contact Improvisation Dance #3 Leading and Following",
+   "channel": "Nando Raynolds",
+   "analysed_on": "2026-12-02",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "intro",
+     "note": "Instructors introduce themselves and the location"
+    },
+    {
+     "t": "0:38",
+     "seconds": 38,
+     "segment": "context",
+     "note": "Explanation of leading and following concepts in contact improvisation"
+    },
+    {
+     "t": "1:35",
+     "seconds": 95,
+     "segment": "other",
+     "note": "Demonstration of co-creating movement and shifting impetus"
+    },
+    {
+     "t": "2:28",
+     "seconds": 148,
+     "segment": "breakdown",
+     "note": "Demonstrating deliberate leading and following"
+    },
+    {
+     "t": "3:21",
+     "seconds": 201,
+     "segment": "other",
+     "note": "Partner shares her perspective and experiences with contact improvisation"
+    },
+    {
+     "t": "3:38",
+     "seconds": 218,
+     "segment": "recap",
+     "note": "Closing remarks and sign-off"
+    }
+   ],
+   "cues": [
+    "co-create the movement",
+    "deliberately lead",
+    "deliberately follow"
+   ],
+   "teacher_style": "The instructor explains concepts of leading and following in contact improvisation through discussion paired with live demonstrations alongside a partner. He emphasizes co-creation, shared weight, and expressive freedom rather than rigid choreography.",
+   "distinctive_method": "Focuses on the philosophical and relational dynamics of leading and following without fixed steps or counts.",
+   "what_works": [
+    "Clear verbal explanation of underlying philosophy",
+    "Live demonstration with a partner illustrating the points"
+   ],
+   "what_hinders": [
+    "Lack of structured step-by-step physical drills for learners to follow along"
+   ],
+   "evidence": [
+    {
+     "start_s": 4,
+     "end_s": 37,
+     "topic": "teaching",
+     "observation": "Two instructors stand side by side in a room, talking to the camera and introducing themselves.",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "any dance technique or movement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 137,
+     "end_s": 153,
+     "topic": "movement",
+     "observation": "Instructors demonstrate holding a point of contact while moving around each other in proximity.",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "exact weight transfer details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "LdJN7QwMxug",
    "url": "https://www.youtube.com/watch?v=LdJN7QwMxug",
@@ -815,6 +912,6 @@
   "polished": false,
   "file": "episodes/contact-improvisation.json"
  },
- "fingerprint": "69f14cb4a69f9c08",
+ "fingerprint": "68ebf0e6aac7605f",
  "updated": "2026-12-02"
 }

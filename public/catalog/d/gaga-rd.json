@@ -33,27 +33,27 @@
    "https://api.drum.lib.umd.edu/server/api/core/bitstreams/4270d6ed-1fbb-41d0-b208-66b5f673c4e5/content"
   ],
   "unesco": false,
-  "hero_video_youtube_id": "KhtMRaq34kg",
+  "hero_video_youtube_id": "eYeZz8nN0CA",
   "video_stack": [
    {
-    "youtube_id": "KhtMRaq34kg",
+    "youtube_id": "eYeZz8nN0CA",
     "role": "hero",
-    "title": "Lady Gaga / G.U.Y. / Original Choreography",
-    "channel": "DANCE IN THE DARK",
+    "title": "GAGA DEL BATEY ALTAGRACIA SEMANA SANTA 2021",
+    "channel": "El Gaga Es Arte Y Cultura",
     "hd": true
    },
    {
-    "youtube_id": "9YNSPPqj3Ao",
+    "youtube_id": "y7kIomlo4Mo",
     "role": "rendition",
-    "title": "LADY GAGA - Garden Of Eden | Kyle Hanagami Choreography",
-    "channel": "KYLE HANAGAMI",
+    "title": "Pasos del Gaga",
+    "channel": "Javiel Féliz",
     "hd": true
    },
    {
-    "youtube_id": "pZjwOMp6z10",
+    "youtube_id": "unO9egLkQRs",
     "role": "rendition",
-    "title": "Danyel Moulton Choreography to “Just Dance” by Lady Gaga at Offstage Dance Studio",
-    "channel": "Offstage Dance Studio",
+    "title": "El Gagá Música en la Republica Dominicana",
+    "channel": "Adam Taub",
     "hd": true
    }
   ],
@@ -64,13 +64,71 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-02T04:28:58Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-02T08:22:21Z",
    "soft_fail": []
   }
  },
- "fingerprint": "79448ff2a84d6cd4",
+ "performances": [
+  {
+   "youtube_id": "eYeZz8nN0CA",
+   "url": "https://www.youtube.com/watch?v=eYeZz8nN0CA",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "Outdoors, on a dirt road in a rural area, likely a batey, during a public celebration.",
+    "dancers": "A large group of mostly men, with some women visible in the crowd; several men take turns dancing in the center.",
+    "formation_and_space": "A dense circle of people surrounds the central dancers and musicians; the group is stationary but the energy is high.",
+    "posture": "Torso is often bent forward, knees are deeply flexed, and weight is low and grounded.",
+    "footwork": "Quick, rhythmic stepping and shuffling that syncs with the drum and trumpet beats; some high-knee steps and side-to-side shifts.",
+    "arms_and_hands": "Arms are used for balance, often held out to the sides or used to manipulate props like sticks and batons.",
+    "hips_and_torso": "Torso is active with rhythmic bends and shifts; hips move in coordination with the footwork.",
+    "partnering": "Dancers often face each other in pairs, mirroring movements or engaging in a playful, competitive exchange.",
+    "levels_jumps_turns": "Frequent changes in level from standing to deep squats; some small jumps and quick turns.",
+    "costume_and_props": "Casual modern clothing; many wear hats and sunglasses. Props include long, colorful bamboo or metal trumpets (vaksin), sticks, and batons.",
+    "cannot_infer": "The exact weight transfer and intricate footwork are sometimes difficult to see due to the crowd and camera movement.",
+    "music_heard": {
+     "instruments": [
+      "bamboo trumpets",
+      "drums",
+      "metal scrapers",
+      "whistles"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 38,
+      "end_s": 45,
+      "what": "A dancer in a white shirt uses a baton to rhythmically strike the ground and the trumpets while dancing."
+     },
+     {
+      "start_s": 128,
+      "end_s": 135,
+      "what": "Two dancers face each other, performing quick, synchronized footwork and stick movements."
+     },
+     {
+      "start_s": 185,
+      "end_s": 195,
+      "what": "A dancer in a baseball jersey performs a deep squat while continuing to move rhythmically to the beat."
+     },
+     {
+      "start_s": 215,
+      "end_s": 225,
+      "what": "Two dancers engage in a rhythmic 'duel' with their sticks, moving in and out of the center."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "a60b5318357b601b",
  "updated": "2026-12-02"
 }

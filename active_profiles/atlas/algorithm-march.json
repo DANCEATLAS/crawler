@@ -1,0 +1,151 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Over-stretching",
+          "Running or jumping"
+        ],
+        "counts": "Simplified 1-2-3-4 counts for each movement.",
+        "duration_minutes": "3-5 minutes",
+        "game_version": "Play as a 'follow-the-leader' game where the line moves through a room, adding one movement at a time."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep knee bends",
+          "Rapid changes in posture",
+          "Balance-challenging leans"
+        ],
+        "counts": "Use a slow 4-count for each movement.",
+        "seated_version": "Perform the arm and torso movements while seated in a stable chair, omitting the forward steps.",
+        "standing_version": "Perform the movements while holding onto a support for balance, reducing the depth of the knee bends.",
+        "tempo_and_range": "Reduced tempo to ensure comfort and stability."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Specific gestures including akimbo, horizon sweep, breaststroke, and pumping motions.",
+      "difficulty": "beginner",
+      "footwork": "Step forward after each movement.",
+      "formation_and_space": "Line formation with canon-style progression.",
+      "hips_and_torso": "Leaning back and bending forward.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Upright, transitioning into specific bends and leans.",
+      "signature_moves": [
+        {
+          "description": "Lean back with arms akimbo.",
+          "name": "Big Shot"
+        },
+        {
+          "description": "Bend down and pretend to pick up a chestnut from the ground.",
+          "name": "Chestnut Pick"
+        }
+      ],
+      "tempo_feel": "Steady and mechanical.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "mechanical",
+        "rhythmic",
+        "systematic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Bend knees and reach out straight with hands",
+        "Lean back with arms akimbo",
+        "Turn around and bow",
+        "Face right and perform a right hand horizon sweep",
+        "Bend knees and perform a breaststroke motion",
+        "Bend down and pretend to pick up a chestnut",
+        "Shake arms downwards like pumping a bicycle tire",
+        "Flap arms as though being inflated by a pump"
+      ],
+      "formation": "Line formation, moving in canon style.",
+      "level_notes": "The dance is accessible to beginners due to the simple, repetitive nature of the movements.",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "0806685546b76c7bba026dc6ce5c256247522642879c2a3a08dd766ff8df752d",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: what_to_avoid",
+      "music_structure: meter, rhythm_pattern, sound_description",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What is the specific musical structure or rhythm pattern used in the Algorithm March? Evidence needed: Musicological analysis of the PythagoraSwitch soundtrack."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:algorithm-march",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Algorithm March",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "4f175c95cc74f91e",
+      "next_evidence": "Musicological analysis of the PythagoraSwitch soundtrack.",
+      "question": "What is the specific musical structure or rhythm pattern used in the Algorithm March?",
+      "source": "https://en.wikipedia.org/wiki/Algorithm_March",
+      "status": "candidate_unreviewed",
+      "why_needed": "To allow for accurate musical recreation and teaching."
+    }
+  ],
+  "research_file": "research_results/algorithm-march.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "algorithm-march",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Algorithm_March",
+    "https://www.wikidata.org/wiki/Q4724356"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

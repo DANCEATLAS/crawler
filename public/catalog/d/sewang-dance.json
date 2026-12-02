@@ -46,8 +46,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-04",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -145,8 +145,6 @@
     "description": "Tari Gandrung sendiri merupakan tarian khas Banyuwangi yang telah ditetapkan sebagai Warisan Budaya Tak Benda Indonesia. Disebut Gandrung Sewu karena dibawakan oleh seribu lebih penari Gandrung. \nEvent ini masuk dalam \"10 Best Calendar of Event Wonderful Indonesia\" Kemenpar. Artinya, Gandrung Sewu dinilai layak menjadi satu dari 10 terbaik atraksi wisata Indonesia.\nPada saat ini Gandrung Sewu suda"
    }
   ],
-  "needs_eyes_on": true,
-  "sacred_note": "Pendet is not a sacred dance but has religious significance as a welcoming ritual; it is accessible to all performers without restriction.",
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -465,7 +463,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -475,22 +473,57 @@
    {
     "key": "signature_moves",
     "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "5qd2l_1Ol4E",
+   "url": "https://www.youtube.com/watch?v=5qd2l_1Ol4E",
+   "analysed_on": "2026-12-02",
+   "observation": {
+    "setting": "outdoor public gathering on grass near trees and a low stone wall where a crowd of spectators is standing behind a fence, with a seated traditional Indonesian gamelan ensemble on the right foreground",
+    "dancers": "three young women dancing in a line on the right side",
+    "formation_and_space": "a line of dancers performing on the grass parallel to the seated musicians and spectators",
+    "posture": "upright torso with deep knee bends and lowered center of gravity",
+    "footwork": "small stepping and shifting weight sideways on the beat; exact footwork is obscured by costumes and low-angle framing",
+    "arms_and_hands": "arms held out with expressive hand gestures and fingers flexing upward, holding small bowls or making offering gestures",
+    "hips_and_torso": "subtle torso sways and hip shifts matching the rhythm",
+    "partnering": "none",
+    "levels_jumps_turns": "low level with knees bent, maintaining a low stance throughout with no jumps or turns",
+    "costume_and_props": "traditional Balinese dance attire with ornate floral headdresses, colourful patterned sashes and skirts, holding small offering bowls",
+    "cannot_infer": "exact footwork details and precise weight shifts due to wide camera framing and long grass hiding feet",
+    "music_heard": {
+     "instruments": [
+      "gong",
+      "metallophone",
+      "drum"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 204,
+      "end_s": 232,
+      "what": "dancers rhythmically sway with arms extended outward, fingers fluttering and pointing upward in unison"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -500,6 +533,6 @@
   "polished": false,
   "file": "episodes/sewang-dance.json"
  },
- "fingerprint": "a671afa2b0c3edcd",
- "updated": "2026-11-21"
+ "fingerprint": "83b99afd278e17ef",
+ "updated": "2026-12-02"
 }

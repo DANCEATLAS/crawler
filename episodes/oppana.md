@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Form a circular path facing inward toward the seated focal person.
 NARRATION: Step rhythmically along the circle using simple footwork while maintaining the group ring.
-NARRATION: Count it: .
+NARRATION: Count it: 1-2-3-4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -105,7 +105,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4.
 NARRATION: Rhythm pattern: Rhythmic clapping patterns paired with percussion..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -118,15 +118,17 @@ NARRATION: Step 1: Form a circular path facing inward toward the seated focal pe
 NARRATION: Step 2: Step rhythmically along the circle using simple footwork while maintaining the group ring.
 NARRATION: Footwork from the sources: Simple stepping along a circular path.
 NARRATION: Drill: Practice moving in a smooth circle around a central point.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute synchronized hand claps matching the meter of the Mappilapaattu song (omitted in Oppana chayal style).
 NARRATION: Drill: Add simple rhythm hand claps synchronized with steady footsteps.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -138,13 +140,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Clapping hands during an Oppana chayal performance.
+NARRATION: Teachers of this dance warn against: incorrect positioning of the dancers
+NARRATION: Teachers of this dance warn against: lack of focus on the bride
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the rhythmic hand clapping patterns and chorus singing while seated in a circle surrounding a focal point. · For children: Children form a circle around a designated 'bride' or 'groom' on a chair, taking turns being lead singers and chorus clappers.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the rhythmic hand clapping patterns and chorus singing while seated in a circle surrounding a focal point. · For children: Children form a circle around a designated 'bride' or 'groom' on a chair, taking turns being lead singers and chorus clappers. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -173,7 +177,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4.
 NARRATION: Rhythm pattern: Rhythmic clapping patterns paired with percussion..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -185,9 +189,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Form a circular path facing inward toward the seated focal person.
 NARRATION: Step 2: Step rhythmically along the circle using simple footwork while maintaining the group ring.
 NARRATION: Drill: Sing chorus lines in response to a lead singer while maintaining step rhythm.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute synchronized hand claps matching the meter of the Mappilapaattu song (omitted in Oppana chayal style).
@@ -197,6 +202,7 @@ NARRATION: Drill: Practice switching between standard clapping and the non-clapp
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -208,13 +214,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Clapping hands during an Oppana chayal performance.
+NARRATION: Teachers of this dance warn against: incorrect positioning of the dancers
+NARRATION: Teachers of this dance warn against: lack of focus on the bride
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the rhythmic hand clapping patterns and chorus singing while seated in a circle surrounding a focal point. · For children: Children form a circle around a designated 'bride' or 'groom' on a chair, taking turns being lead singers and chorus clappers.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the rhythmic hand clapping patterns and chorus singing while seated in a circle surrounding a focal point. · For children: Children form a circle around a designated 'bride' or 'groom' on a chair, taking turns being lead singers and chorus clappers. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular formation centered around a seated individual on a peetam.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -242,7 +250,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4.
 NARRATION: Rhythm pattern: Rhythmic clapping patterns paired with percussion..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -253,9 +261,10 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step rhythmically along the circle using simple footwork while maintaining the group ring.
 NARRATION: Step 2: Execute synchronized hand claps matching the meter of the Mappilapaattu song (omitted in Oppana chayal style).
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Oppana chayal: A style of Oppana danced continuously without hand clapping.
@@ -263,6 +272,7 @@ NARRATION: Oppana murukkam: A style of Oppana featuring rhythmic hand clapping.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -274,13 +284,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Clapping hands during an Oppana chayal performance.
+NARRATION: Teachers of this dance warn against: incorrect positioning of the dancers
+NARRATION: Teachers of this dance warn against: lack of focus on the bride
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the rhythmic hand clapping patterns and chorus singing while seated in a circle surrounding a focal point. · For children: Children form a circle around a designated 'bride' or 'groom' on a chair, taking turns being lead singers and chorus clappers.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the rhythmic hand clapping patterns and chorus singing while seated in a circle surrounding a focal point. · For children: Children form a circle around a designated 'bride' or 'groom' on a chair, taking turns being lead singers and chorus clappers. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular formation centered around a seated individual on a peetam.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -317,9 +329,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 161 tutorial(s) of the folk-circle family studied · videos studied: 161
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; putar; atrs
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: thala ittu kodukka; chirikkana; manavattiye nokkuka
+Common mistakes the studied teachers name: incorrect positioning of the dancers; lack of focus on the bride
 
 Sources (2): https://en.wikipedia.org/wiki/Oppana; https://www.wikidata.org/wiki/Q7098537
