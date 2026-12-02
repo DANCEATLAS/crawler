@@ -29,7 +29,7 @@ def _env_int(k, d):
     except Exception:
         return d
 
-DAILY = ["bootstrap", "health", "audit", "discover", "research", "qc", "hero_qc", "build", "teaching", "pedagogy", "footage", "pictures", "episodes", "translate", "activation", "readiness", "door", "sync", "report"]
+DAILY = ["bootstrap", "health", "audit", "discover", "research", "qc", "hero_qc", "build", "teaching", "pedagogy", "footage", "pictures", "music", "episodes", "translate", "activation", "readiness", "door", "sync", "report"]
 
 
 def stages_of(stage):
@@ -91,6 +91,8 @@ def main(argv=None):
                 from . import footage; results[st] = footage.run(budget=_env_int("FOOTAGE_BUDGET", 150) if daily else _env_int("FOOTAGE_BACKLOG", 600), only=only)
             elif st == "pictures":   # beside the footage check: both read what a search by name brought, and both take only the waiting that is left
                 from . import pictures; results[st] = pictures.run(budget=_env_int("PICTURES_BUDGET", 60) if daily else _env_int("PICTURES_BACKLOG", 400), only=only)
+            elif st == "music":      # 2 December 2026: every recording a profile names is looked up in the open catalogue; what is found gets places to hear it
+                from . import music; results[st] = music.run(budget=_env_int("MUSIC_BUDGET", 150) if daily else _env_int("MUSIC_BACKLOG", 900), only=only)
             elif st == "episodes":
                 from . import episodes; results[st] = episodes.run(polish_budget=budget("EPISODE_POLISH", _env_int("EPISODE_POLISH", 0)), only=only)
             elif st == "translate":
