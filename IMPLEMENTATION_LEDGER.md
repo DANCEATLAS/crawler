@@ -688,3 +688,13 @@ Pull request 47 was merged at 07:27 UTC through the owner's browser (23 files, 2
 
 **Recorded, not built:** the pictures of the hidden part (open item 23), the daily search for what is missing (24), the watchdog that starts a missing night (25). The register counts the scene: ten elements moved from paper to a sketch by hand.
 
+## 2 December 2026, later — "we are not doing that now": the scene set aside; the music stage built
+
+**Owner.** On seeing the scene he said he had no idea what it was and that he is not dealing with the experience now; he sets out a vision, and wants everything that happens now to be the building of tools that cost nothing and build the information platforms. On music: the real music first, links sent to the learner on the service he listens on, knowledge of the most important music of each style and of how it is made; authenticity, because peoples are represented and can be hurt (`PRODUCT_VISION.md`, 2 December).
+
+**Read wrongly that morning.** "Make my vision happen, fully" was read as "build the experience". He meant the information. The scene is set aside (`LEDGER.md`, open item 22).
+
+**Built: `pipeline/music.py`** (open item 26), a stage of the night after `pictures`, with seven tests (250 in all, in two time zones). A rehearsal on a small copy with no network: the catalogue did not answer three times, the stage stopped and marked nothing. A count on the whole library with a catalogue that holds nothing: 608 recordings of 349 dances, 1,216 requests at the most. No model is asked; no key is needed.
+
+**Not yet true:** nothing was run on the real catalogue when this was written. The run by hand waits behind night 82 and is to be read.
+
