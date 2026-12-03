@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "alkayida",
  "name": "Alkayida",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GH"
@@ -12,11 +12,13 @@
   "name": "Alkayida",
   "country": "Ghana",
   "country_code": "GH",
+  "flag_emoji": "🇬🇭",
   "region": "West Africa",
+  "family": "street-urban",
   "era": "2010s street-dance craze (c. 2013-2014)",
-  "tagline": "Ghanaian Azonto-era street dance popularised by hiplife artist Guru",
-  "profile": "Alkayida (also spelt Akayida) is a Ghanaian street dance emphasizing side-to-side moves, upper-body gestures and footwork-heavy freestyling, encouraging group routines and individual competition (Wikipedia). It emerged from Accra youth styling around 2013 and was popularised by hiplife artist Guru's song 'Akayida (Boys Abre)' (Wikipedia; Red Bull). The name controversially echoes 'Al-Qaeda'; Guru and other proponents insist on the spelling 'Akayida' and disavow any link to the terrorist organization, with the parenthetical 'Boys Abre' meaning 'boys are tired' (Wikipedia; Grandmother Africa).",
-  "insight": "Afropop Worldwide noted that Alkayida tunes are markedly slower than Azonto with a pronounced one-two swing, distinguishing it from the earlier craze it was initially dismissed as an offshoot of (Afropop Worldwide).",
+  "tagline": "A Ghanaian street dance craze defined by relaxed, side-to-side body swaying and hiplife-inspired footwork.",
+  "profile": "Alkayida is a Ghanaian street dance characterized by a relaxed, free-form aesthetic that emphasizes side-to-side body swaying, intricate footwork, and expressive upper-body gestures. Emerging in the early 2010s, it became a cultural phenomenon through the music of hiplife artist Guru. The dance encourages both individual freestyle competition and group performance, often incorporating elements from the broader hiplife dance repertoire. Despite its controversial name, which proponents insist should be spelled 'Akayida', the dance remains a significant expression of Akan youth culture.",
+  "insight": "While initially associated with the 2014 World Cup, the dance's name—often misspelled 'Al Qaeda'—actually derives from the Ashanti Twi term 'Akayida', which hiplife artist Guru paired with the phrase 'boys abrɛ' (boys are tired).",
   "aliases": [
    "Akayida",
    "Alkaida",
@@ -30,7 +32,8 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Alkayida",
-   "https://afropop.org/articles/ghana-finally-slows-the-beat-down-alkayida"
+   "https://afropop.org/articles/ghana-finally-slows-the-beat-down-alkayida",
+   "https://www.wikidata.org/wiki/Q16208174"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Alkayida",
   "wikidata_qid": "Q16208174",
@@ -47,10 +50,25 @@
   ],
   "lat": 5.6037,
   "lng": -0.187,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.55,
+  "last_researched_at": "2026-12-03T12:36:16Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Alkayida, also known as Akayida or Alkaida, emerged in Ghana during the early 2010s as a prominent street dance style. It is deeply rooted in the hiplife music scene, a genre that blends hip-hop and highlife music. The dance is defined by its relaxed, fluid nature, contrasting with the more rigid or high-energy movements of its predecessor, Azonto. Practitioners emphasize a side-to-side swaying motion of the body, which is integrated with specific hand and shoulder gestures. The footwork is described as intensive and free-form, allowing dancers to incorporate a wide array of existing hiplife moves into their routines.\n\nThe origins of the name are a subject of significant cultural discourse. While the term is frequently associated with the terrorist organization Al-Qaeda due to phonetic similarities, proponents—most notably the hiplife artist Guru—advocate for the spelling 'Akayida'. In Guru's hit song 'Akayida (Boys Abrɛ)', the term is linked to the Ashanti Twi phrase 'boys abrɛ', meaning 'boys are tired'. This phrase became a catchphrase among the Akan youth, embedding the dance into the local vocabulary. The dance's evolution saw it transition from a slower, more deliberate pace to a faster, more colorful choreography that gained traction in street settings and social media.\n\nAlkayida's influence extended beyond Ghana's borders. In 2014, the dance gained a brief, minor popularity in Panama when dancehall artists Japanese and AlBeezy released the track 'La Caída', which utilized an instrumental similar to Guru's original song and featured the same dance moves. Domestically, the dance was highly visible, though sometimes confused with other styles; for instance, when the Ghanaian national football team, the Black Stars, performed a celebratory dance during the 2014 World Cup, it was widely misidentified as Alkayida, though it was actually an Azonto routine.\n\nTechnically, the dance is characterized by its emphasis on individual expression within a group context. Dancers often engage in competitive freestyling, showcasing their ability to manipulate the rhythm through body sways and shoulder movements. The dance is not restricted to a single set of steps but rather functions as a framework for improvisation. Its status as a living tradition is maintained through its continued presence in Ghanaian youth culture, where it serves as a medium for social commentary and artistic expression.",
+  "album_candidates": [
+   {
+    "title": "Akayida (Boys Abre)",
+    "artist": "Guru",
+    "source": "https://en.wikipedia.org/wiki/Alkayida",
+    "verified": false
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "tutorials": [
    {
     "youtube_id": "XJZZLDts1Rg",
@@ -71,6 +89,185 @@
    "azonto",
    "kpanlogo"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance emerged in Ghana around 2013, popularized by hiplife artist Guru. It is linked to the phrase 'boys abrɛ' (boys are tired) in the Ashanti language. The name is a point of contention, with proponents preferring 'Akayida' to distance it from the terrorist group Al-Qaeda.",
+   "how_it_is_danced": "The dance involves a relaxed, free-form approach. Key movements include side-to-side body swaying, shoulder movements, and hand gestures. It is highly footwork-intensive and incorporates various hiplife dance moves.",
+   "music_and_instruments": "The dance is set to hiplife music. The rhythm is characterized by a pulse that has evolved from a slower, deliberate tempo to faster, more energetic beats. The music often features vocal catchphrases.",
+   "costume_and_setting": "not described in sources",
+   "occasions_and_meaning": "It is a social dance used for individual competition and group routines. It serves as a form of cultural expression among the Akan youth.",
+   "notable_figures": "Guru (hiplife artist) is the primary figure associated with popularizing the dance.",
+   "regional_variants": "A variant or adaptation appeared in Panama under the name 'La Caída' in 2014.",
+   "lineage": "It is considered a successor or competitor to the Azonto dance craze."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Side-to-side body sway",
+    "Shoulder movement",
+    "Hand gesture integration",
+    "Free-form footwork"
+   ],
+   "rhythm": "not described in sources",
+   "formation": "Group routines or individual freestyle",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "Alkayida is a Ghanaian dance characterized by side-to-side moves and body gestures.",
+    "source": "https://en.wikipedia.org/wiki/Alkayida"
+   },
+   {
+    "text": "The dance is described as relaxed and free-form.",
+    "source": "https://en.wikipedia.org/wiki/Alkayida"
+   },
+   {
+    "text": "The name should be spelled 'Akayida' according to Guru.",
+    "source": "https://en.wikipedia.org/wiki/Alkayida"
+   },
+   {
+    "text": "The phrase 'boys abrɛ' means 'boys are tired' in Ashanti.",
+    "source": "https://en.wikipedia.org/wiki/Alkayida"
+   },
+   {
+    "text": "The dance was briefly popular in Panama under the name 'La Caída'.",
+    "source": "https://en.wikipedia.org/wiki/Alkayida"
+   },
+   {
+    "text": "The dance is a living tradition in Ghana.",
+    "source": "https://www.wikidata.org/wiki/Q16208174"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific tempo or meter information",
+   "Detailed breakdown of footwork counts",
+   "Cultural protocols for learning or performing the dance"
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [],
+   "vocal_style": "Includes catchphrases such as 'boys abrɛ'",
+   "musical_form": "Hiplife",
+   "mood_keywords": [
+    "relaxed",
+    "energetic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Akayida (Boys Abre)",
+     "artist": "Guru"
+    }
+   ],
+   "sound_description": "Hiplife music characterized by a rhythmic pulse that supports fluid, swaying dance movements."
+  },
+  "movement_profile": {
+   "posture": "Relaxed",
+   "footwork": "Intensive and free-form",
+   "arms_and_hands": "Hand and shoulder movements in a certain pattern",
+   "hips_and_torso": "Swaying of the body",
+   "formation_and_space": "Group routines and individual competition",
+   "partnering": "not described in sources",
+   "tempo_feel": "Intensively relaxed",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "not described in sources",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Dance of the Tired Boys",
+   "logline": "Explore the origins and controversy behind Ghana's 2013 Alkayida craze.",
+   "beats": [
+    "Introduction to the hiplife scene in Ghana",
+    "Guru's release of 'Akayida (Boys Abre)'",
+    "The controversy of the name and the 'Akayida' spelling",
+    "The dance's relaxed, swaying aesthetic",
+    "The 2014 World Cup confusion",
+    "International spread to Panama"
+   ],
+   "lesson_ladder": [],
+   "visual_motifs": [
+    "Street dance circles",
+    "Hiplife music videos"
+   ],
+   "instructor_persona": "not described in sources",
+   "music_cue": "Guru - Akayida (Boys Abre)"
+  },
+  "connections": [
+   {
+    "name": "Azonto",
+    "relation": "competitor",
+    "note": "Alkayida is often seen as vying to unseat the Azonto dance."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-03T12:36:16Z",
+  "qc_score": 9.55
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 8,
+  "of": 15,
+  "missing": [
+   {
+    "key": "story",
+    "label": "origins, meaning and occasions, dress and setting — written from sources"
+   },
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "sound",
+    "label": "the instruments and what the music sounds like"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "rhythm": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -164,6 +361,15 @@
    }
   }
  ],
- "fingerprint": "de1bbdd5645609f6",
- "updated": "2026-11-28"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 10,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/alkayida.json"
+ },
+ "fingerprint": "04b8ac360327234f",
+ "updated": "2026-12-03"
 }

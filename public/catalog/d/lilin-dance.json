@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "lilin-dance",
  "name": "Lilin dance",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -410,24 +410,146 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   }
-  ],
   "via": {
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "Dwo_AQO2Jo0",
+   "url": "https://www.youtube.com/watch?v=Dwo_AQO2Jo0",
+   "title": "TUTORIAL TARI LILIN (PART 1)",
+   "channel": "Trisya Maritaria",
+   "analysed_on": "2026-12-03",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:11",
+     "seconds": 11,
+     "segment": "intro",
+     "note": "Greeting and introduction to Tari Lilin from West Sumatra."
+    },
+    {
+     "t": "0:55",
+     "seconds": 55,
+     "segment": "breakdown",
+     "note": "Breakdown and demonstration of Gerakan 1."
+    },
+    {
+     "t": "1:38",
+     "seconds": 98,
+     "segment": "breakdown",
+     "note": "Breakdown and demonstration of Gerakan 2."
+    },
+    {
+     "t": "2:30",
+     "seconds": 150,
+     "segment": "breakdown",
+     "note": "Breakdown and demonstration of Gerakan 3."
+    },
+    {
+     "t": "3:25",
+     "seconds": 205,
+     "segment": "breakdown",
+     "note": "Breakdown and demonstration of Gerakan 4."
+    },
+    {
+     "t": "4:37",
+     "seconds": 277,
+     "segment": "breakdown",
+     "note": "Breakdown and demonstration of Gerakan 5."
+    },
+    {
+     "t": "5:28",
+     "seconds": 328,
+     "segment": "music_practice",
+     "note": "Full dance performance with traditional music accompaniment."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Gerakan 1",
+     "counts": "4x8",
+     "description": "Right hand at right waist, left hand raised high, stepping in place."
+    },
+    {
+     "name": "Gerakan 2",
+     "counts": "4x8",
+     "description": "Rotational hand movements while stepping in place."
+    },
+    {
+     "name": "Gerakan 3",
+     "counts": "4x8",
+     "description": "Plate rotation inward starting from the right hand."
+    },
+    {
+     "name": "Gerakan 4",
+     "counts": "4x8",
+     "description": "Footwork with stepping and crossing behind, hands opening and closing."
+    },
+    {
+     "name": "Gerakan 5",
+     "counts": "4x8",
+     "description": "Final rotational hand movements and body turns."
+    }
+   ],
+   "cues": [
+    "Putar",
+    "Tutup silang"
+   ],
+   "teacher_style": "The teacher demonstrates movements clearly while breaking down each of the five core sequences step by step. She speaks in an encouraging, friendly tone and uses verbal counts paired with on-screen text to guide learners.",
+   "distinctive_method": "Breaking down each sequence by separating upper body hand rotations from lower body stepping patterns before combining them.",
+   "what_works": [
+    "Clear step-by-step numbering on screen",
+    "Consistent counting accompaniment"
+   ],
+   "what_hinders": [
+    "Only demonstrates from a single front view angle"
+   ],
+   "evidence": [
+    {
+     "start_s": 57,
+     "end_s": 137,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates arm positions and footwork while counting aloud in place.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 140,
+     "end_s": 229,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates hand rotation sequences with plates.",
+     "viewpoint": "front",
+     "cannot_infer": "wrist tension and precise finger grip",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 327,
+     "end_s": 435,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates stepping and crossing footwork combined with arm movements.",
+     "viewpoint": "front",
+     "cannot_infer": "foot rolling mechanics",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "oRK2hTRfpi0",
@@ -487,6 +609,6 @@
   "polished": false,
   "file": "episodes/lilin-dance.json"
  },
- "fingerprint": "cf0bcedb780b83db",
- "updated": "2026-12-02"
+ "fingerprint": "36e6b970f7de4a38",
+ "updated": "2026-12-03"
 }

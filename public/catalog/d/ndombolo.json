@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "ndombolo",
  "name": "Ndombolo",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CD"
@@ -12,7 +12,9 @@
   "name": "Ndombolo",
   "country": "DR Congo",
   "country_code": "CD",
+  "flag_emoji": "🇨🇩",
   "region": "Central Africa",
+  "family": "african-diaspora",
   "era": "mid-1990s",
   "tagline": "Fast hip-swaying soukous offshoot that conquered Africa",
   "profile": "Ndombolo (or dombolo) is a Congolese (DR Congo) dance-music genre that emerged from soukous in the mid-1990s, defined by fast, hip-swaying movements over the high-energy sebene. Per Wikipedia, it features lead and backing vocals, electric guitars, drum kit and the atalaku's chants; it was pioneered by bands such as Wenge Musica and stars Koffi Olomide, JB Mpiana and Werrason. Its provocative moves drew bans in several countries even as it dominated dancefloors across central, eastern and western Africa.",
@@ -29,7 +31,10 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Ndombolo",
-   "https://www.africanmusiclibrary.org/genre/Ndombolo"
+   "https://www.africanmusiclibrary.org/genre/Ndombolo",
+   "https://www.wikidata.org/wiki/Q3337494",
+   "https://fr.wikipedia.org/wiki/Ndombolo",
+   "https://es.wikipedia.org/wiki/Ndombolo"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ndombolo",
   "wikidata_qid": "Q3337494",
@@ -122,6 +127,45 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-03T12:34:22Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Ndombolo is a vibrant and fast-paced dance genre that originated in Kinshasa, the capital of the Democratic Republic of the Congo, during the mid-1990s. As a distinct choreographic phenomenon, it transformed the visual and physical expression of Congolese rumba, particularly taking over the high-energy générique segments—the instrumental, dance-oriented climaxes of songs. The origins, etymology, and primary creators of ndombolo have been subjects of considerable debate among music critics and musicians alike. Etymologically, written documentation is scarce, but oral testimonies from Kinshasa's music scene offer compelling explanations. Guitarist Japonais Maladi suggests the word stems from slang for a potent variety of cannabis, while vocalist Alain Biongo traces the name to rehearsal sessions of the group Promise Musica, where the frantic energy of dancers humorously evoked a state induced by the substance. Historically, the emergence of ndombolo aligns with a period of continuous choreographic innovation in modern Congolese music, following predecessors like kwassa-kwassa, cavacha, and kitisela. Collective creation is widely acknowledged, with artists such as Bouro Mpela, Séguin Mignon, and Éric Ndombasi credited with shaping its foundational movements. Bouro Mpela is particularly famous for introducing the 'square' (équerre) posture, a geometric body shape resembling a table, inspired by the stances of judokas and macaque monkeys. Other iconic figures added 180-degree body rotations and undulating torso movements known as the 'snake'. A defining element of ndombolo is its integration with vocal interjections performed by an atalaku. Alain Biongo structured early animations around repetitions of the word ndombolo, while Tutu Callugi incorporated references to traditional dances like kebo and nzango. The dance's rapid diffusion into mainstream consciousness began when Tutu Callugi introduced his animated style to the group Wenge Musica in 1996. Soon, prominent bands across the region—including Defao's Big Stars, Zaïko Langa Langa, and Empire Bakuba—adopted the style. JB Mpiana's 1997 album Feux de l'amour, featuring the hit track 'Ndombolo', and Koffi Olomide's release of 'Loi' in late 1997 propelled the dance onto the international stage, transforming dancefloors across Central, East, and West Africa. This explosive popularity was accompanied by controversy. The dance's provocative pelvic movements drew severe criticism from authorities, leading to attempts to ban or censor ndombolo music videos and public broadcasts in countries such as Mali, Cameroon, Kenya, and the DRC itself. Despite these official crackdowns, or perhaps fueled by them, ndombolo permanently reshaped African urban dance culture and laid stylistic groundwork for subsequent genres like coupé-décalé.",
+  "albums": [
+   {
+    "title": "Feux De L'Amour",
+    "artist": "JB Mpiana",
+    "year": "1997",
+    "mbid": "f4e6aa7a-528a-4c70-8a00-66bf7cc10f63",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/f4e6aa7a-528a-4c70-8a00-66bf7cc10f63",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Ndombolo",
+    "verified": true
+   },
+   {
+    "title": "Loi",
+    "artist": "Koffi Olomidé",
+    "year": "1997",
+    "mbid": "407a1629-18a7-3697-b847-5994b28d8344",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/407a1629-18a7-3697-b847-5994b28d8344",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Ndombolo",
+    "verified": true
+   },
+   {
+    "title": "Backline Lesson One",
+    "artist": "Zaïko Langa Langa",
+    "year": "1997",
+    "mbid": "12420f20-543b-4d67-9ff4-190c06ad451b",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/12420f20-543b-4d67-9ff4-190c06ad451b",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Ndombolo",
+    "verified": true
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "tutorials": [
    {
     "youtube_id": "rz7x3j7UKCg",
@@ -143,6 +187,257 @@
    "kwassa-kwassa",
    "coupe-decale"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Ndombolo emerged in Kinshasa in the mid-1990s within a tradition of continuous choreographic renewal in Congolese rumba. Early development is attributed to members of the group Promise Musica, including Bouro Mpela, Séguin Mignon, and Éric Ndombasi. Its spread accelerated in 1996 when Tutu Callugi brought the style into Wenge Musica, followed by explosive international reach through Koffi Olomide's Quartier Latin and JB Mpiana.",
+   "how_it_is_danced": "The dance features rapid leg maneuvers, pronounced pelvic oscillations, and distinct postures such as the équerre (square) and the snake (undulating torso movements). Dancers perform these energetic sequences during the instrumental générique parts of songs, accompanied by the calls of an atalaku.",
+   "music_and_instruments": "Ndombolo music is built upon the high-energy sebene sections of Congolese rumba and soukous. Instrumentation includes electric guitars, a driving drum kit, and dynamic vocal animations delivered by lead and backing vocalists alongside the atalaku.",
+   "costume_and_setting": "Danced in clubs, concert stages, and television broadcasts across urban centers in Africa, performers typically wear dynamic stage attire designed to highlight rapid body rotations and footwork.",
+   "occasions_and_meaning": "Originally performed during the dance-oriented générique segments of modern Congolese music recordings and live concert sets, ndombolo became a dominant youth culture expression despite facing government censorship and bans due to its provocative choreography.",
+   "notable_figures": "Key figures include Bouro Mpela, Séguin Mignon, Éric Ndombasi, Alain Biongo, Tutu Callugi, Japonais Maladi, JB Mpiana, and Koffi Olomide.",
+   "regional_variants": "Each major Congolese orchestra developed its own unique adaptation of ndombolo, integrating the dance into their specific choreographic repertoires while spreading the style across Central, East, and West Africa.",
+   "lineage": "Ndombolo evolved directly from Congolese rumba and soukous, succeeding earlier popular dances like kwassa-kwassa and cavacha, and later influencing pan-African genres such as coupé-décalé."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Pelvic oscillations",
+    "Rapid leg maneuvers",
+    "Équerre (square) posture",
+    "180-degree body rotations",
+    "Snake undulating movements"
+   ],
+   "rhythm": "not described in sources",
+   "formation": "Group dance configurations and stage performances",
+   "level_notes": "Intermediate to advanced due to high physical energy and fast tempo."
+  },
+  "claims": [
+   {
+    "text": "Ndombolo is a Congolese dance that emerged in Kinshasa in the mid-1990s.",
+    "source": "https://en.wikipedia.org/wiki/Ndombolo"
+   },
+   {
+    "text": "According to guitarist Japonais Maladi, former member of Radja Kula's Station Japana, ndombolo is a slang term referring to a particularly potent variety of cannabis.",
+    "source": "https://en.wikipedia.org/wiki/Ndombolo"
+   },
+   {
+    "text": "the first forms of ndombolo were collectively developed by Bouro Mpela, Séguin Mignon and Éric Ndombasi.",
+    "source": "https://en.wikipedia.org/wiki/Ndombolo"
+   },
+   {
+    "text": "Bouro Mpela is frequently associated with the development of a figure known as the 'square' (équerre)",
+    "source": "https://en.wikipedia.org/wiki/Ndombolo"
+   },
+   {
+    "text": "Alain Biongo was among the first to structure an animation centered on the repetition of the word ndombolo",
+    "source": "https://en.wikipedia.org/wiki/Ndombolo"
+   },
+   {
+    "text": "The spread of ndombolo to the general public is associated with its introduction within the group Wenge Musica in 1996",
+    "source": "https://en.wikipedia.org/wiki/Ndombolo"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "Feux De L'Amour",
+    "artist": "JB Mpiana",
+    "year": "1997",
+    "mbid": "f4e6aa7a-528a-4c70-8a00-66bf7cc10f63",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/f4e6aa7a-528a-4c70-8a00-66bf7cc10f63",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Ndombolo",
+    "verified": true
+   },
+   {
+    "title": "Loi",
+    "artist": "Koffi Olomidé",
+    "year": "1997",
+    "mbid": "407a1629-18a7-3697-b847-5994b28d8344",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/407a1629-18a7-3697-b847-5994b28d8344",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Ndombolo",
+    "verified": true
+   },
+   {
+    "title": "Backline Lesson One",
+    "artist": "Zaïko Langa Langa",
+    "year": "1997",
+    "mbid": "12420f20-543b-4d67-9ff4-190c06ad451b",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/12420f20-543b-4d67-9ff4-190c06ad451b",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Ndombolo",
+    "verified": true
+   }
+  ],
+  "gaps": [
+   "Exact musical meter, tempo in BPM, and precise footwork step counts are not detailed in written sources."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "electric guitars",
+    "drum kit"
+   ],
+   "vocal_style": "lead and backing vocals, atalaku's animations",
+   "musical_form": "générique songs",
+   "mood_keywords": [
+    "high-energy",
+    "exuberant",
+    "fast-paced"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Ndombolo",
+     "artist": "JB Mpiana"
+    },
+    {
+     "title": "Loi",
+     "artist": "Koffi Olomide"
+    }
+   ],
+   "sound_description": "Driven by electric guitars, a driving drum kit, and the rhythmic vocal animations of the atalaku, creating an exuberant dance-oriented sebene segment."
+  },
+  "movement_profile": {
+   "posture": "upright with postures inspired by judokas and macaque monkeys",
+   "footwork": "rapid leg maneuvers, 180-degree body rotations",
+   "arms_and_hands": "various postures to enhance physical expressiveness, square équerre posture",
+   "hips_and_torso": "pronounced pelvic oscillations, undulating movements referred to as the snake",
+   "formation_and_space": "stage performances and group dance configurations in Kinshasa clubs",
+   "partnering": "not described in sources",
+   "tempo_feel": "fast-paced",
+   "signature_moves": [
+    {
+     "name": "Équerre (Square)",
+     "description": "A choreographic posture creating a specific geometric body shape resembling a table."
+    },
+    {
+     "name": "Snake",
+     "description": "Undulating body movements."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "obscene or overly provocative pelvic movements that drew government bans"
+  },
+  "episode_brief": {
+   "title_hook": "The Dance Craze That Banned Governments",
+   "logline": "Explore how ndombolo swept across Africa from Kinshasa clubs in the 1990s with explosive energy and controversial pelvic rhythms.",
+   "beats": [
+    "Introduction to Kinshasa's vibrant music scene in the mid-1990s.",
+    "The creative origins within Promise Musica and Wenge Musica.",
+    "The role of the atalaku and vocal animations like Alain Biongo's.",
+    "The international breakthrough with Koffi Olomide's 'Loi' and JB Mpiana.",
+    "The political backlash, bans, and lasting legacy on African street dance."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Understand basic posture and rhythm cues.",
+     "drills": [
+      "Upper body alignment drill",
+      "Basic weight shifting"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Execute the square posture and basic leg maneuvers.",
+     "drills": [
+      "Équerre geometry practice",
+      "Controlled leg isolation drills"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Integrate pelvic oscillations and 180-degree turns.",
+     "drills": [
+      "Rotation coordination drill",
+      "Full tempo sebene combination"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Electric guitars on a Kinshasa concert stage",
+    "Dancers holding the équerre posture",
+    "Archival footage of packed club dancefloors"
+   ],
+   "instructor_persona": "A knowledgeable Congolese dance historian and movement educator with roots in Kinshasa's contemporary dance scene.",
+   "music_cue": "Upbeat electric guitar sebene with energetic atalaku vocal shouts."
+  },
+  "connections": [
+   {
+    "name": "soukous",
+    "relation": "parent",
+    "note": "Ndombolo emerged from and transformed soukous practices."
+   },
+   {
+    "name": "Congolese rumba",
+    "relation": "parent",
+    "note": "Developed during the générique segments of Congolese rumba."
+   },
+   {
+    "name": "kwassa kwassa",
+    "relation": "sibling",
+    "note": "Predecessor dance style in modern Congolese music."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated upper-body version focusing on arm placements and torso undulations.",
+    "standing_version": "Supported standing version with reduced range of motion in hips and legs.",
+    "tempo_and_range": "Reduced tempo and gentle range of motion.",
+    "counts": "not described in sources",
+    "avoid": [
+     "rapid leg maneuvers",
+     "deep pelvic oscillations",
+     "180-degree body rotations"
+    ]
+   },
+   "children": {
+    "game_version": "A rhythm-following game focusing on geometric shapes like the square and playful animal-inspired postures.",
+    "duration_minutes": "15",
+    "counts": "not described in sources",
+    "avoid": [
+     "provocative pelvic movements"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-03T12:34:22Z",
+  "qc_score": 9.85
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "rhythm": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -277,6 +572,15 @@
    }
   }
  ],
- "fingerprint": "955f4ad0e94b3546",
- "updated": "2026-11-29"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/ndombolo.json"
+ },
+ "fingerprint": "ad628327f9f501d2",
+ "updated": "2026-12-03"
 }

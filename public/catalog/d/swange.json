@@ -60,8 +60,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-12-02",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -69,7 +69,19 @@
   "last_researched_at": "2026-12-02T03:45:31Z",
   "pipeline_version": "v3.3",
   "profile_long": "Swange emerged as a distinct cultural expression of the Tiv people in the mid-twentieth century, rooted in the urban centers of central Nigeria. Its development is traced through a lineage of earlier musical forms, including the satirical Ange songs of the late nineteenth century and the solo drumming of Mtswen Gbande, which Tyô Ulaga popularized starting in 1934. During the 1940s, women's fundraising gatherings known as 'gbanyi u mirin' provided a platform for the musician Yamuel Yashi to reorganize Tiv music and introduce new steps, leading to the style known as Gbanyi. By 1948, in the town of Gboko, this evolving form was christened Swange, a name derived from the Tiv phrase 'sange ishor'.\n\nThe dance is defined by its rhythmic versatility and physical fluidity. Performers engage in undulating movements that mimic the flow of water or wind, transitioning between slow, deliberate tempos and sudden bursts of speed. While it originated from village circle dances, the urban setting transformed Swange into a mixed-gender social activity, which was unusual for many traditional Tiv dances. A hallmark of a Swange performance is the climactic moment when a solo dancer breaks from the group to engage in a rhythmic dialogue with the lead drummer, improvising complex footwork and torso movements in response to the percussion.\n\nMusically, Swange is a study in cultural acculturation. It utilizes a percussive foundation of Tiv gbande drums and kwen gongs, but overlays these with the highlife rhythms that dominated West African urban life in the post-colonial era. The most recognizable sonic element is the algaita, a double-reed wind instrument adopted from Hausa culture, which provides a sustained, melodic horn line. This blend of instruments and rhythms creates a soundscape that is both traditionally Tiv and modernly Nigerian. The lyrics of Swange songs are rarely just for entertainment; they are a recognized medium for social commentary, used by composers to ridicule antisocial behavior or to voice political aspirations, such as the historical agitation for the creation of new states in Nigeria's Middle Belt.\n\nBeyond its social roots, Swange has been elevated to a professional stage art. The Benue State Council for Arts and Culture has developed a choreographed version of the dance that has represented Nigeria at international festivals, including the 2009 centenary celebrations in Tel Aviv-Jaffa. It is also a vital component of Kwagh-Hir, the elaborate Tiv puppet theater and masquerade tradition. Despite its popularity, the dance has faced periods of official scrutiny; for instance, the risqué Kpingi variant once faced disapproval from the Tiv Native Authority before later gaining public sanction. Today, Swange remains a living tradition, serving as a bridge between the rural heritage of the Benue River valley and the vibrant life of contemporary Nigerian cities.",
-  "needs_eyes_on": true,
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/IMG-20200915-WA0009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/10/IMG-20200915-WA0009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1080,
+    "height": 1080,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Annette Nabirye A. / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIMG-20200915-WA0009.jpg",
+    "description": "From my friend David in Nigeria  to me,\nOur tribe has the best dance in Nigeria. The dance is called Swange.\nOur tribe has the best dance in Nigeria. The dance is called Swange.\nIt involves twisting of the body and some vibrant gyration.\n\nOur traditional regalia is black and white cloth called Angerr"
+   }
+  ],
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -136,6 +148,23 @@
    "supported": 6,
    "rate": 1.0
   },
+  "images": [
+   {
+    "title": "File:IMG-20200915-WA0009.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/IMG-20200915-WA0009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/10/IMG-20200915-WA0009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1080,
+    "height": 1080,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Annette Nabirye A.",
+    "description": "From my friend David in Nigeria  to me,\nOur tribe has the best dance in Nigeria. The dance is called Swange.\nOur tribe has the best dance in Nigeria. The dance is called Swange.\nIt involves twisting of the body and some vibrant gyration.\n\nOur traditional regalia is black and white cloth called Angerr",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIMG-20200915-WA0009.jpg",
+    "attribution": "Annette Nabirye A. / Wikimedia Commons / CC BY-SA 4.0",
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "A woman in striped attire dancing with a whisk in hand."
+   }
+  ],
   "gaps": [
    "Specific BPM ranges for 'slow' and 'fast' tempos are not provided.",
    "Detailed footwork patterns (e.g., specific steps or counts) are not described.",
@@ -322,6 +351,6 @@
   "polished": false,
   "file": "episodes/swange.json"
  },
- "fingerprint": "6fadc80d4f7c84d3",
- "updated": "2026-12-02"
+ "fingerprint": "78aec31686b99f77",
+ "updated": "2026-12-03"
 }

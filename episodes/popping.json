@@ -1,0 +1,845 @@
+{
+ "slug": "popping",
+ "name": "Popping",
+ "pack_version": "e2",
+ "built_at": "2026-12-03T14:33:23Z",
+ "researched_at": "2026-12-03T12:46:06Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A grounded street dance veteran who emphasizes musical timing and precise muscle isolation.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Popping",
+   "ポップ (ダンス)",
+   "파핑",
+   "Поппинг",
+   "機械舞"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Popping",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Jolt of the Coast: Inside California's Popping Origin",
+     "This is Popping. 1970s."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (5CvwgC-WQlo)",
+     "Title card: Popping · United States · 1970s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Popping originated in California during the late 1960s and 1970s, evolving from the boogaloo cultural movement in Oakland and later developing in Fresno.",
+     "Regional variants included robottin' in Richmond, strutting in San Francisco and San Jose, and strikin' in Sacramento.",
+     "Pioneering groups such as the Black Messengers, Granny & the Robotroids, and later the Electric Boogaloos popularized the dance through local showcases and national television appearances in the mid-to-late 1970s."
+    ],
+    "on_screen": [
+     "Map: United States · North America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Popping is performed in social gatherings, talent shows, showcases, and competitive street battles where dancers improvise and interact with crowds and peers.",
+     "It serves as a medium for personal expression, visual storytelling, and community identity within street dance culture.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Popping is performed primarily standing up, utilizing muscle contractions (hits or pops), precise joint isolations, and geometric angles.",
+     "Dancers coordinate their muscle hits with the steady backbeat of funk music, incorporating footwork like the Fresno and walkout, as well as distinct sub-styles like the robot, waving, and tutting.",
+     "Watch for Fresno, Neck-o-flex."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (5CvwgC-WQlo)",
+     "Captions name each signature move as it appears",
+     "Formation: battles, freestyle circles, or individual stage performances"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Popping is traditionally danced to funk, disco, electro, and modern hip hop or electronic dance music.",
+     "Musicians and producers utilize drum machines, synthesizers, and heavy snare drums to establish a steady beat between 90 and 120 beats per minute with a 4/4 time signature, emphasizing the backbeat.",
+     "Listen for the snare drum, drum machine, synthesizers.",
+     "The pulse is 4/4 at about 105 beats a minute.",
+     "Heavy and regular beats from funk and disco tracks, featuring prominent drum machines, synthesizers, and a strong snare backbeat."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Boo-Ga-Loo — Tom and Jerry-O; The Smurf — Tyrone Brunson; The Boo-ga-loo Years — Tom & Jerry‐O (1996)",
+     "Waveform or rhythm-pattern graphic: straight and steady beat with a strong emphasis on the back beat normally by a snare drum or drum machine"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Poppers traditionally wear comfortable street clothing that allows for a full range of motion and showcases muscle isolations, ranging from casual athletic wear to customized stage outfits.",
+     "The dance is set in various environments, including street corners, talent shows, television studios, and competitive battle circles."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures in popping history include Boogaloo Sam (Sam Solomon), Boogaloo Shrimp (Michael Chambers), Popin' Pete, Nonstop, Mr. Wiggles, Suga Pop, Salah, Skeeter Rabbit, Slim Boogie, Mr. Animation, Poppin John, and Salah Benlemqawanssa.",
+     "Regional variants include robottin' in Richmond, California; strutting in San Francisco and San Jose; strikin' in the Oak Park community of Sacramento; and pop-locking in Los Angeles.",
+     "Popping developed directly from the Oakland boogaloo tradition and influenced subsequent street dance traditions, including hip-hop dance styles and turfing."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Popping is sibling of locking: shares funk style origins in California.",
+     "Popping is child of turfing: influenced by popping and related styles.",
+     "Popping is influence of hip-hop: popping developed before hip hop and helped influence its styles."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Neck-o-flex",
+     "Count it: boom / ca-ca-ca.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore the muscle contractions, robotic isolations, and funk rhythms that defined the street dance revolution.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Learn basic muscle contraction (hit)",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Learn basic muscle contraction (hit).",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A grounded street dance veteran who emphasizes musical timing and precise muscle isolation."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "performed predominantly in a standing position with controlled body alignment",
+      "arms isolate and contract; hands create geometric angles in tutting or fluid waves",
+      "boogaloo rolling of hips, chest, and shoulders; rib cage separated from the hips"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: boom / ca-ca-ca. The meter is 4/4.",
+      "Rhythm pattern: straight and steady beat with a strong emphasis on the back beat normally by a snare drum or drum machine.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 73 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Neck-o-flex",
+      "Footwork from the sources: includes steps like the Fresno, transferring body weight left to right by shifting heels like car windshield wipers",
+      "Drill: Isolate the chest pop"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "boom / ca-ca-ca",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Isolate arm hits to the snare"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "boom / ca-ca-ca",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Practice steady posture"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Teachers of this dance warn against: using shoulders or elbows instead of focusing energy in the wrist",
+      "Teachers of this dance warn against: breaking the wrist into a motorcycle motion",
+      "Teachers of this dance warn against: stressed fingers"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform upper body hits and arm isolations while seated in a chair · For children: Freeze-dance game mimicking a robot or animation stop-motion"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform upper body hits and arm isolations while seated in a chair",
+      "For children: Freeze-dance game mimicking a robot or animation stop-motion"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: boom / ca-ca-ca.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 105 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Learn basic muscle contraction (hit).",
+      "Popping is performed in social gatherings, talent shows, showcases, and competitive street battles where dancers improvise and interact with crowds and peers.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute the Fresno footwork",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute the Fresno footwork.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A grounded street dance veteran who emphasizes musical timing and precise muscle isolation."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "performed predominantly in a standing position with controlled body alignment",
+      "arms isolate and contract; hands create geometric angles in tutting or fluid waves",
+      "boogaloo rolling of hips, chest, and shoulders; rib cage separated from the hips"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: boom / ca-ca-ca. The meter is 4/4.",
+      "Rhythm pattern: straight and steady beat with a strong emphasis on the back beat normally by a snare drum or drum machine.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 73 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Neck-o-flex",
+      "Drill: Weight shift with heels"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "boom / ca-ca-ca",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Fresno: transferring body weight left to right by shifting heels in an offset motion",
+      "Neck-o-flex: turning the head and body separately in 180-degree increments",
+      "Drill: Combine Fresno with a chest hit"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "boom / ca-ca-ca",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Isolate head turns"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Teachers of this dance warn against: using shoulders or elbows instead of focusing energy in the wrist",
+      "Teachers of this dance warn against: breaking the wrist into a motorcycle motion",
+      "Teachers of this dance warn against: stressed fingers"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform upper body hits and arm isolations while seated in a chair · For children: Freeze-dance game mimicking a robot or animation stop-motion"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform upper body hits and arm isolations while seated in a chair",
+      "For children: Freeze-dance game mimicking a robot or animation stop-motion"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: boom / ca-ca-ca.",
+      "Full tempo, the whole sequence, twice. Formation: battles, freestyle circles, or individual stage performances"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 105 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the Fresno footwork.",
+      "Key figures in popping history include Boogaloo Sam (Sam Solomon), Boogaloo Shrimp (Michael Chambers), Popin' Pete, Nonstop, Mr. Wiggles, Suga Pop, Salah, Skeeter Rabbit, Slim Boogie, Mr. Animation, Poppin John, and Salah Benlemqawanssa.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Combine waving and tutting",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Combine waving and tutting.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A grounded street dance veteran who emphasizes musical timing and precise muscle isolation."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "performed predominantly in a standing position with controlled body alignment",
+      "arms isolate and contract; hands create geometric angles in tutting or fluid waves",
+      "boogaloo rolling of hips, chest, and shoulders; rib cage separated from the hips"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: boom / ca-ca-ca. The meter is 4/4.",
+      "Rhythm pattern: straight and steady beat with a strong emphasis on the back beat normally by a snare drum or drum machine.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 73 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Neck-o-flex",
+      "Drill: Geometric hand angles"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "boom / ca-ca-ca",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Fresno: transferring body weight left to right by shifting heels in an offset motion",
+      "Neck-o-flex: turning the head and body separately in 180-degree increments",
+      "Drill: Fluid arm waves"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "boom / ca-ca-ca",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Improvisational battle flow"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Teachers of this dance warn against: using shoulders or elbows instead of focusing energy in the wrist",
+      "Teachers of this dance warn against: breaking the wrist into a motorcycle motion",
+      "Teachers of this dance warn against: stressed fingers"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform upper body hits and arm isolations while seated in a chair · For children: Freeze-dance game mimicking a robot or animation stop-motion"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform upper body hits and arm isolations while seated in a chair",
+      "For children: Freeze-dance game mimicking a robot or animation stop-motion"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: boom / ca-ca-ca.",
+      "Full tempo, the whole sequence, twice. Formation: battles, freestyle circles, or individual stage performances"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 105 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Combine waving and tutting.",
+      "Popping developed directly from the Oakland boogaloo tradition and influenced subsequent street dance traditions, including hip-hop dance styles and turfing.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 105,
+  "meter": "4/4",
+  "rhythm_pattern": "straight and steady beat with a strong emphasis on the back beat normally by a snare drum or drum machine",
+  "instruments": [
+   "snare drum",
+   "drum machine",
+   "synthesizers"
+  ],
+  "vocal_style": null,
+  "musical_form": "funk, disco, electro, hip hop, and electronic dance music",
+  "mood": [
+   "steady",
+   "heavy beat",
+   "robotic",
+   "funk"
+  ],
+  "sound_description": "Heavy and regular beats from funk and disco tracks, featuring prominent drum machines, synthesizers, and a strong snare backbeat.",
+  "listen_before_composing": [
+   "Boo-Ga-Loo — Tom and Jerry-O",
+   "The Smurf — Tyrone Brunson",
+   "The Boo-ga-loo Years — Tom & Jerry‐O (1996)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Popping (United States). Meter 4/4. Tempo about 105 bpm. Rhythm pattern: straight and steady beat with a strong emphasis on the back beat normally by a snare drum or drum machine. Instruments: snare drum, drum machine, synthesizers. Form: funk, disco, electro, hip hop, and electronic dance music. Mood: steady, heavy beat, robotic, funk. It should sound like this: Heavy and regular beats from funk and disco tracks, featuring prominent drum machines, synthesizers, and a strong snare backbeat. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 73
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 105
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "5CvwgC-WQlo",
+   "checked_by_vision_model": false,
+   "title": "Dytto | FRONTROW | World of Dance Bay Area 2015 #WODBAY2015"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Poppers traditionally wear comfortable street clothing that allows for a full range of motion and showcases muscle isolations, ranging from casual athletic wear to customized stage outfits. The dance is set in various environments, including street corners, talent shows, television studios, and competitive battle circles.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3APopping.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AWilliam_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Popping.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/15/Popping.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Stefan Bootin / Wikimedia Commons / CC BY-SA 2.5",
+    "license": "CC BY-SA 2.5",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APopping.jpg",
+    "description": "From a popping performance choreographed and performed by Stefan Bootin."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "William H. Johnson / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWilliam_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg",
+    "description": "Artist: William H. Johnson, born Florence, SC 1901-died Central Islip, NY 1970\nType: Graphic Arts-Print\nDate: ca. 1941-1942\nTopic: Figure group\n     Ethnic\\African-American\n     Recreation\\dancing\n     Object\\musical instrument\\drum\n     Object\\musical instrument\\horn\nObject number: 1971.136\nMedium: serigraph on paper\nCredit Line: Smithsonian American Art Museum, Gift of Mrs. Douglas E. Younger\nPe"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Dancers snapping into sharp robotic poses under streetlights",
+   "Heels shifting in the Fresno step",
+   "Geometric hand formations of tutting"
+  ],
+  "costume_notes": "Poppers traditionally wear comfortable street clothing that allows for a full range of motion and showcases muscle isolations, ranging from casual athletic wear to customized stage outfits. The dance is set in various environments, including street corners, talent shows, television studios, and competitive battle circles.",
+  "setting_notes": "Popping is performed in social gatherings, talent shows, showcases, and competitive street battles where dancers improvise and interact with crowds and peers. It serves as a medium for personal expression, visual storytelling, and community identity within street dance culture.",
+  "map": {
+   "country": "United States",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "boom / ca-ca-ca",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, side, mirror",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "focus energy in your wrist",
+   "relax hands",
+   "control and focus where you want to pop",
+   "contract"
+  ],
+  "common_mistakes": [
+   "using shoulders or elbows instead of focusing energy in the wrist",
+   "breaking the wrist into a motorcycle motion",
+   "stressed fingers"
+  ],
+  "segment_order": [
+   "intro",
+   "breakdown"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Wrist pop",
+    "counts": "boom",
+    "description": "Hit an imaginary wall using wrist energy without shoulder or elbow movement"
+   },
+   {
+    "name": "Triceps pop",
+    "counts": "boom",
+    "description": "Isolate and contract the triceps muscle without turning arms"
+   },
+   {
+    "name": "Leg pop (back and front)",
+    "counts": "boom",
+    "description": "Contract quadriceps and glutes or heel push while keeping foot on the floor"
+   }
+  ]
+ },
+ "gaps": [
+  "the hero video's vision check",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "teaching steps written out"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Popping",
+  "https://www.wikidata.org/wiki/Q937440",
+  "https://es.wikipedia.org/wiki/Popping",
+  "https://fr.wikipedia.org/wiki/Popping",
+  "https://pt.wikipedia.org/wiki/Popping",
+  "https://de.wikipedia.org/wiki/Popping",
+  "https://archive.org/details/VR_19121001"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "9284fe360813f15a092fc6883d15aae6a9438b684fa45a496b7f7019e519cb89",
+ "hero_checked": null
+}

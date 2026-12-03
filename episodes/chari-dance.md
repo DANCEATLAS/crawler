@@ -1,6 +1,6 @@
 # Chari Dance — episode pack
 
-*Status: draft · built 2026-12-02 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-03 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; notable figures; lineage; two or more connections
 
@@ -306,7 +306,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 
 Demonstration: views used by most teachers: front; tempo progression: full
 Cues: two hands; hip and leg continuous

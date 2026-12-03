@@ -1,6 +1,6 @@
 # Kolo (dance) — episode pack
 
-*Status: draft · built 2026-12-02 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-03 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed reference footage
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Join hands, waists, or shoulders in a circle or open chain formation.
 NARRATION: Keep the upper body and torso upright with minimal motion above the waist.
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4 fast binary meter.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4 or 4/4 fast binary meter.
 NARRATION: Rhythm pattern: Driving, fast-paced binary pulses with syncopated step accents.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,10 +122,10 @@ NARRATION: Step 1: Join hands, waists, or shoulders in a circle or open chain fo
 NARRATION: Step 2: Keep the upper body and torso upright with minimal motion above the waist.
 NARRATION: Footwork from the sources: Quick side-steps, heel clicks, syncopated step-taps, and rhythmic foot stamping.
 NARRATION: Drill: Practice holding hands at waist height in a straight line
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step laterally along the circle with light, grounded foot taps.
@@ -133,7 +133,7 @@ NARRATION: Step 4: Incorporate rhythmic heel drops or syncopated accent steps ac
 NARRATION: Drill: Execute basic step-together-step patterns to a 2/4 accordion beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -152,7 +152,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Sit upright in a chair in a semicircle, holding hands or resting arms on thighs while performing simple side-to-side foot taps to the beat. · For children: Form a circle holding hands, playing a game where the group follows a leader who changes the chain direction on musical cues. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 140 bpm
@@ -183,7 +183,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4 fast binary meter.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4 or 4/4 fast binary meter.
 NARRATION: Rhythm pattern: Driving, fast-paced binary pulses with syncopated step accents.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -194,10 +194,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Join hands, waists, or shoulders in a circle or open chain formation.
 NARRATION: Step 2: Keep the upper body and torso upright with minimal motion above the waist.
 NARRATION: Drill: Add quick off-beat heel taps while moving in a circle
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step laterally along the circle with light, grounded foot taps.
@@ -208,7 +208,7 @@ NARRATION: Drill: Transition between hand hold, waist hold, and shoulder hold
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -227,7 +227,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Sit upright in a chair in a semicircle, holding hands or resting arms on thighs while performing simple side-to-side foot taps to the beat. · For children: Form a circle holding hands, playing a game where the group follows a leader who changes the chain direction on musical cues. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Closed circle, open chain moving laterally, spiral, or parallel lines.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 140 bpm
@@ -258,7 +258,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4 fast binary meter.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4 or 4/4 fast binary meter.
 NARRATION: Rhythm pattern: Driving, fast-paced binary pulses with syncopated step accents.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -269,10 +269,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step laterally along the circle with light, grounded foot taps.
 NARRATION: Step 2: Incorporate rhythmic heel drops or syncopated accent steps according to the musical tempo.
 NARRATION: Drill: Execute rapid micro-shaking steps (drmeš)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Drmeš shake: Rapid, subtle vertical shaking of the legs and body while maintaining step patterns.
@@ -281,7 +281,7 @@ NARRATION: Drill: Stamp complex rhythms cleanly without instrumental accompanime
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -299,7 +299,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Sit upright in a chair in a semicircle, holding hands or resting arms on thighs while performing simple side-to-side foot taps to the beat. · For children: Form a circle holding hands, playing a game where the group follows a leader who changes the chain direction on musical cues. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Closed circle, open chain moving laterally, spiral, or parallel lines.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 140 bpm
@@ -338,9 +338,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 178 tutorial(s) of the folk-circle family studied · videos studied: 178
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; 1-2-3-4-5-6-7-8; putar
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: back; tempo progression: slow → full
+Cues: hajmo zajedno; prvi drugi trei poskok; idemo jo jednom
 
 Sources (5): https://en.wikipedia.org/wiki/Kolo_(dance); https://www.wikidata.org/wiki/Q1076115; https://fr.wikipedia.org/wiki/Kolo_(danse); https://de.wikipedia.org/wiki/Kolo_(Tanz); https://it.wikipedia.org/wiki/Kolo_(danza)

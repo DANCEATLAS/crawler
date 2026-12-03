@@ -233,21 +233,6 @@
     "lesson_status": "in_review"
    },
    {
-    "youtube_id": "I0QsNpfl_Xk",
-    "title": "HOW TO DANCE TO REGGAETON MUSIC IN THE CLUB TUTORIAL (3 EASY MOVES)",
-    "channel": "Get Dance",
-    "level": "beginner",
-    "pos": 6,
-    "neg": 0,
-    "ratio": 6.0,
-    "evidence": [
-     "Thank you so much for this tutorial, Monika! This is exactly what I’ve been looking for. Reggaeton is not my type of music but here in Spain they play it a lot.",
-     "You're such a great teacher! You're a great dancer but you make it seem like I can learn these moves!",
-     "Amazing! Thank you so much!"
-    ],
-    "lesson_status": "in_review"
-   },
-   {
     "youtube_id": "D4_0HZ0UnGg",
     "title": "How to Do Easy Reggaeton Partner Moves | Latin Dance",
     "channel": "Howcast",
@@ -565,6 +550,103 @@
  },
  "lessons": [
   {
+   "youtube_id": "D4_0HZ0UnGg",
+   "url": "https://www.youtube.com/watch?v=D4_0HZ0UnGg",
+   "title": "How to Do Easy Reggaeton Partner Moves | Latin Dance",
+   "channel": "Howcast",
+   "analysed_on": "2026-12-03",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-and-4-and-5-6-7-and-8",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "Introduction of instructors and lesson topic on partner reggaeton moves."
+    },
+    {
+     "t": "0:17",
+     "seconds": 17,
+     "segment": "full_demo",
+     "note": "Demonstration of the first partner reggaeton move."
+    },
+    {
+     "t": "0:36",
+     "seconds": 36,
+     "segment": "full_demo",
+     "note": "Demonstration of the second partner reggaeton move."
+    },
+    {
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "breakdown",
+     "note": "Detailed breakdown and explanation of the first move."
+    },
+    {
+     "t": "2:34",
+     "seconds": 154,
+     "segment": "breakdown",
+     "note": "Explanation of the second move variations and positioning."
+    },
+    {
+     "t": "3:38",
+     "seconds": 218,
+     "segment": "music_practice",
+     "note": "Practicing the moves with music at normal and slow tempo."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Partner Close Position Move",
+     "counts": "1-2-3 and 4 and 5-6-7 and 8",
+     "description": "Partners stay in close contact while coordinating hip movements back and forth."
+    },
+    {
+     "name": "Back to Chest Position Move",
+     "counts": "1-2-3 and 4 and 5-6-7 and 8",
+     "description": "Partner stands behind and coordinates hip movements with the lead partner."
+    }
+   ],
+   "cues": [
+    "go back and forward and circle",
+    "stay close to each other",
+    "hold the lady so she can know"
+   ],
+   "images": [
+    "like a lay back dance"
+   ],
+   "common_mistakes": [
+    "Being right in front of each other making movement impossible",
+    "Not staying close enough for body connection"
+   ],
+   "teacher_style": "The instructors break down partner reggaeton moves step by step with a friendly and encouraging tone. They explain body positioning, hip connections, and posture while demonstrating variations.",
+   "distinctive_method": "Offering two distinct variations based on comfort level with partner contact (facing vs back-to-chest).",
+   "what_works": [
+    "Clear breakdown of body positioning and spacing",
+    "Showing both close contact and alternative opposition options"
+   ],
+   "what_hinders": [
+    "Rapid transitions between explanation and demonstration"
+   ],
+   "evidence": [
+    {
+     "start_s": 17,
+     "end_s": 34,
+     "topic": "movement",
+     "observation": "Couple demonstrating closed position reggaeton partner move.",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot placement",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "uw-cKzCdgwA",
    "url": "https://www.youtube.com/watch?v=uw-cKzCdgwA",
    "title": "5 EASY Latin DANCE STEPS You NEED [STEP BY STEP] Beginners",
@@ -746,6 +828,6 @@
   "polished": false,
   "file": "episodes/reggaeton.json"
  },
- "fingerprint": "b3dcf2989eb9adbf",
- "updated": "2026-12-02"
+ "fingerprint": "1799ebdcb5d6767d",
+ "updated": "2026-12-03"
 }

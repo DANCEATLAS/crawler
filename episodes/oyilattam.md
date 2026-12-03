@@ -1,6 +1,6 @@
 # Oyilattam — episode pack
 
-*Status: draft · built 2026-12-02 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-03 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; notable figures; two or more connections
 

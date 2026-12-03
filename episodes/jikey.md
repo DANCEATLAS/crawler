@@ -1,8 +1,8 @@
 # Jikey — episode pack
 
-*Status: draft · built 2026-12-02 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-03 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; notable figures; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; notable figures; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A cultural historian and theatre practitioner knowledgeable in traditional Malay theatrical forms.
@@ -21,7 +21,7 @@ MUSIC: theme (30 s)
 NARRATION: Jikey is a secular Malay dance drama popular in the northern Peninsular states of Kedah and Perlis, with related traditions extending into Satun and Phuket in Thailand, as well as Cambodia.
 NARRATION: It is believed to have developed after the late 19th century from the chanting of zikir, an Islamic devotional practice, before gradually evolving into a secular theatrical art form.
 ON SCREEN: Map: Malaysia · Southeast Asia
-ON SCREEN: Image 1 with attribution
+ON SCREEN: Image — MISSING
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -49,10 +49,10 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-ON SCREEN: Image gallery: 5 licensed images with attribution
+ON SCREEN: Images — MISSING
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
-NEEDS: costume_and_setting
+NEEDS: costume_and_setting, images
 
 ### 7. The people (60 s) · `people`
 NARRATION: Jikey forms part of a shared Southeast Asian theatrical tradition.
@@ -281,7 +281,7 @@ Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric onl
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'vcZBeM-3kmw', 'checked_by_vision_model': False, 'title': 'TEATER TRADISIONAL : JIKEY (PART 1)'}
-Images: 5 licensed — Siriwatv / Wikimedia Commons / Public domain (Public domain); kwanz / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); kwanz / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); kwanz / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); S Pakhrin from DC, USA / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
+Images: 0 licensed
 Footage: MISSING
 Motifs: Bamboo cerek stampers striking in rhythm, Rebana frame drums of varying sizes, Character entrances tied to distinct musical leitmotifs
 
@@ -290,9 +290,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 178 tutorial(s) of the folk-circle family studied · videos studied: 178
+Source: 196 tutorial(s) of the folk-circle family studied · videos studied: 196
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; 1-2-3-4-5-6-7-8; putar
+Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; putar; 1-2-3; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
 
 Sources (2): https://en.wikipedia.org/wiki/Jikey; https://www.wikidata.org/wiki/Q6192596

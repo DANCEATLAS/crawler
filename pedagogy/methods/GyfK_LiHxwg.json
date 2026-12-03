@@ -6,7 +6,7 @@
  "teacher": "Lau Dance",
  "teacher_key": "lau-dance",
  "teacher_score": 62.9,
- "analysed_at": "2026-11-19T20:44:52Z",
+ "analysed_at": "2026-12-03T13:22:49Z",
  "url": "https://www.youtube.com/watch?v=GyfK_LiHxwg",
  "comments_read": 60,
  "schema": 3,
@@ -17,15 +17,14 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher introduces different ways to count salsa and explain song structure. She plays popular salsa tracks to demonstrate listening for the repeating musical phrase to find the one. Then she guides learners to listen for specific percussion like the tumbadora to locate beats four and eight.",
-  "signature": "Using a phone to play real salsa tracks while explaining how to listen for specific instruments on screen.",
+  "teacher_system": "Lau introduces the different counts in salsa, plays specific songs to demonstrate listening for the repeating musical phrase or tumbadora, and encourages practicing regularly until counting is no longer needed.",
+  "signature": "Playing short excerpts of well-known salsa songs while overlaying visual color cues to guide the viewer on exactly where the 1 or tumbadora lands.",
   "screen": {
    "views": [
     "front"
    ],
    "on_screen": [
-    "captions",
-    "step_names"
+    "captions"
    ],
    "editing": []
   },
@@ -33,27 +32,7 @@
    {
     "tag": "counts_and_rhythm",
     "t": "2:25",
-    "what": "Listen to the song Tihuanaco to identify the repeating musical phrase that marks the one."
-   },
-   {
-    "tag": "counts_and_rhythm",
-    "t": "4:47",
-    "what": "Listen to Y no hago más na to identify the tumbadora double hit marking four and eight."
-   },
-   {
-    "tag": "counts_and_rhythm",
-    "t": "7:23",
-    "what": "Listen to Soledad by Sonora Ponceña to practice finding the beat in a different salsa track."
-   },
-   {
-    "tag": "counts_and_rhythm",
-    "t": "8:07",
-    "what": "Listen to Ojos chinos by Gran Combo to identify the bell accent marking odd numbers."
-   },
-   {
-    "tag": "counts_and_rhythm",
-    "t": "9:10",
-    "what": "Listen to Arroz con habichuelas to discuss the clave and how it relates to the beat."
+    "what": "Listen to the repeating musical phrase in 'Tihuanaco' to find the 1."
    }
   ],
   "adaptations": [],
@@ -63,8 +42,8 @@
   ],
   "pace": {
    "talk_vs_move": "mostly_talk",
-   "seconds_before_first_movement": 1,
-   "pieces_taught": 3
+   "seconds_before_first_movement": null,
+   "pieces_taught": null
   },
   "mentor": {
    "voice": [
@@ -78,6 +57,11 @@
     {
      "t": "0:33",
      "belief": "The teacher believes that learning is a process of sharing practical exercises that have worked for others.",
+     "about": "how_people_learn"
+    },
+    {
+     "t": "1:29",
+     "belief": "You don't need to be a musician to find the beat; you just need to listen for repeating musical phrases.",
      "about": "how_people_learn"
     },
     {
@@ -146,88 +130,48 @@
   "learner_voice": {
    "struggles": [
     {
-     "theme": "Struggling to find the rhythm for decades",
+     "theme": "Finding the rhythm and the 1 in salsa music",
      "tag": "other",
-     "count": 3
+     "count": 21
     },
     {
-     "theme": "Hearing the music in black and white without feeling the beat",
-     "tag": "other",
-     "count": 2
-    },
-    {
-     "theme": "Getting distracted by looking at the teacher instead of listening",
-     "tag": "other",
-     "count": 1
-    },
-    {
-     "theme": "Confusing which instrument marks the beats",
+     "theme": "Difficulty identifying the beat despite knowing basic steps",
      "tag": "other",
      "count": 2
-    },
-    {
-     "theme": "Having only one leg and needing to repeat the video many times",
-     "tag": "body_adaptation",
-     "count": 1
     }
    ],
    "clicked": [
     {
-     "theme": "Learning that the tumbadora marks four and eight instead of one and five",
+     "theme": "Learning about the tumbadora on 4 and 8",
      "tag": "other",
      "count": 3
     },
     {
-     "theme": "Finally understanding how to find time one when the musical phrase repeats",
+     "theme": "Simple explanations and music examples made it click",
      "tag": "other",
-     "count": 5
-    },
-    {
-     "theme": "The color dot editing on screen is extremely helpful",
-     "tag": "other",
-     "count": 3
+     "count": 10
     }
    ],
    "requests": [
     {
-     "theme": "Requesting a similar tutorial for bachata",
-     "tag": "other",
-     "count": 2
-    },
-    {
-     "theme": "Requesting a video where the teacher moves while explaining the rhythm",
-     "tag": "other",
-     "count": 1
-    },
-    {
-     "theme": "Wanting to hear about the debate between musicians and dancers regarding times",
+     "theme": "Similar video tutorials for bachata",
      "tag": "other",
      "count": 1
     }
    ],
    "meant": [
     {
-     "theme": "Providing the best explanation found after struggling for years",
+     "theme": "Gave hope and renewed confidence in finally learning to dance salsa",
      "tag": "other",
-     "count": 6
-    },
-    {
-     "theme": "Giving hope to finally be able to dance salsa",
-     "tag": "other",
-     "count": 4
-    },
-    {
-     "theme": "Unlocking a musical brain for salsa",
-     "tag": "other",
-     "count": 2
+     "count": 5
     }
    ]
   },
-  "limits": "The video is a seated talking-head tutorial focusing on listening to music samples rather than physical dance steps."
+  "limits": "The teacher remains seated throughout and does not demonstrate footwork or body movement for finding the beat."
  },
- "kind": "teacher_talk",
+ "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-19T20:52:10Z",
   "attempts": 1,

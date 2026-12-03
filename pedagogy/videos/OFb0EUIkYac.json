@@ -1,0 +1,223 @@
+{
+ "youtube_id": "OFb0EUIkYac",
+ "slug": "stepping",
+ "dance": "stepping",
+ "title": "How to Do a Simple Step for Beginners | Step Dance",
+ "channel": "Howcast",
+ "viewer_ratio": 2.5,
+ "analysed_at": "2026-12-03T13:26:01Z",
+ "url": "https://www.youtube.com/watch?v=OFb0EUIkYac",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher breaks down each combination count by count, demonstrating slow practice before linking the moves together. He combines verbal counting with clear physical orientation of arms and legs.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:05",
+    "segment": "intro",
+    "note": "Teacher introduces himself and the beginner step lesson"
+   },
+   {
+    "t": "0:14",
+    "segment": "breakdown",
+    "note": "Breaking down the initial stomp, clap, and thigh hit sequence"
+   },
+   {
+    "t": "0:48",
+    "segment": "breakdown",
+    "note": "Breaking down the stepping arms and leg stomps pattern"
+   },
+   {
+    "t": "1:09",
+    "segment": "slow_practice",
+    "note": "Practicing the combination slowly"
+   },
+   {
+    "t": "1:23",
+    "segment": "breakdown",
+    "note": "Breaking down the arm punch and cross-over move"
+   },
+   {
+    "t": "1:47",
+    "segment": "slow_practice",
+    "note": "Running through the complete beginner sequence slowly"
+   },
+   {
+    "t": "2:04",
+    "segment": "full_demo",
+    "note": "Demonstrating the full routine at full speed"
+   }
+  ],
+  "counting_scheme": "5-6-7-and",
+  "cues": [
+   "5-6-7 and",
+   "stomp clap hit"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Arm extensions",
+    "counts": "1-2-3-4",
+    "description": "Stomp left, then right, then left, then right; Extend arms to the right, left, upper right, and lower left",
+    "t": "0:49"
+   },
+   {
+    "name": "Arm punch",
+    "counts": "1-2-3-4-5",
+    "description": "Stomp left foot; Punch left arm over right, then extend left arm out",
+    "t": "1:28"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Segmenting the routine into smaller chunks",
+    "Counting out loud consistently"
+   ],
+   "what_hinders": [
+    "Lack of back or side angle demonstration for intricate arm positions"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:07",
+    "text": "I'm going to show you how to do a simple step for beginners."
+   },
+   {
+    "t": "0:14",
+    "text": "So we're going to stomp with our left, clap, and then hit our right thigh."
+   },
+   {
+    "t": "1:29",
+    "text": "And you see how my left hand came right over my right arm."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 5,
+    "end_s": 15,
+    "topic": "teaching",
+    "observation": "Teacher stands facing the camera in a bright studio, introducing the steps with hand gestures.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact foot placement details from wide shot",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 19,
+    "end_s": 25,
+    "topic": "movement",
+    "observation": "Demonstrating stomp, clap, and thigh slap with counting.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "weight transfer nuances",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Breaking down percussive rhythm patterns entirely through verbal count-ins paired with isolated body hits before adding footwork.",
+  "steps_first_study": [
+   {
+    "name": "Beginner Step Combination",
+    "counts": "5-6-7-and",
+    "description": "Stomp left foot, clap, hit right thigh, combined with arm extensions and stomps"
+   }
+  ]
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-03T13:33:38Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "5-6-7-8 / 1-2-3-4-5",
+    "steps": [
+     {
+      "t": "0:15",
+      "name": "stomp and clap",
+      "counts": "5-6-7-8",
+      "feet": "left stomp, right stomp with knee lift",
+      "body": "clap hands on beats"
+     },
+     {
+      "t": "0:49",
+      "name": "arm extensions",
+      "counts": "1-2-3-4",
+      "feet": "stomp left, stomp right, stomp left, stomp right",
+      "body": "arms extend right, left, upper right, lower left"
+     },
+     {
+      "t": "1:27",
+      "name": "arm cross and hold",
+      "counts": "1-2-3-4-5",
+      "feet": "stomp left",
+      "body": "left arm crosses over right, then arms open and hold 1 to 4, then bring fists together"
+     }
+    ],
+    "pattern": "a sequence of stomps, claps, and arm movements performed continuously and then repeated",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "5-6-7-8 / 1-2-3-4-5",
+    "steps": [
+     {
+      "t": "0:19",
+      "name": "Stomp and clap",
+      "counts": "1-2-3",
+      "feet": "Stomp left foot, then right foot",
+      "body": "Clap hands on the second count"
+     },
+     {
+      "t": "0:49",
+      "name": "Arm extensions",
+      "counts": "1-2-3-4",
+      "feet": "Stomp left, then right, then left, then right",
+      "body": "Extend arms to the right, left, upper right, and lower left"
+     },
+     {
+      "t": "1:28",
+      "name": "Arm punch",
+      "counts": "1-2-3-4-5",
+      "feet": "Stomp left foot",
+      "body": "Punch left arm over right, then extend left arm out"
+     }
+    ],
+    "pattern": "The steps are performed in a sequence that repeats.",
+    "cannot_tell": "The video is clear and the steps are easy to follow.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 0.67,
+  "agree": "same_moments"
+ }
+}

@@ -1,0 +1,157 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "over-extension of the elbows",
+          "loss of balance during the leg lift"
+        ],
+        "counts": "4 counts total (2 counts cross, 2 counts hit).",
+        "duration_minutes": "5",
+        "game_version": "A rhythm game where children freeze in the 'flexing hit' pose whenever the music pauses."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "one-legged balancing",
+          "sharp ballistic jerks"
+        ],
+        "counts": "Count 1-2 for arm crosses, count 3-4 for the inward hit.",
+        "seated_version": "Perform the arm crosses and U-shape movements while seated in a chair with upright posture.",
+        "standing_version": "Perform the upper body arm sequence while holding onto a stable support instead of lifting a leg.",
+        "tempo_and_range": "Reduced tempo with comfortable, moderate arm extension range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "crossing the arms twice, raising them in a 'U' shape, and bending them inwards toward the center of the body",
+      "difficulty": "beginner",
+      "footwork": "lifts one leg during the signature hit",
+      "formation_and_space": "group dance circle-style videos and solo camera framing",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "solo or group taking turns performing improvised routines",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Performer raises their arms, bends them inward toward the center of the body, and lifts one leg in a flexing pose synchronized to the beat.",
+          "name": "The Hit"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "energetic",
+        "viral",
+        "dynamic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "Bankroll Fresh",
+          "title": "Walked In"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Hip-hop and trap music tracks featuring heavy beats that allow the signature arm hit to land precisely on a marked musical accent.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Cross arms twice in front of the body",
+        "Raise arms in a 'U' shape",
+        "Bend arms inward toward the center of the body into a flexing pose",
+        "Lift one leg simultaneously with the inward arm bend on the specific beat"
+      ],
+      "formation": "Group dance circles or individual social media framing",
+      "level_notes": "Accessible movement sequence focused on arm coordination and timing rather than complex footwork",
+      "rhythm": "Synchronized with a specific beat in hip-hop or trap music"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "de84d9fd0740e837f6fa7f3eaf2c97c8927eaf4fd7ad869e38a255c5bf0f4dcb",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific rhythmic subdivisions govern the timing between the double arm cross and the signature hit? Evidence needed: Musicology or dance ethnography detailing Southern trap rhythm structures."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Can spatial tracking accurately distinguish the arm-crossing sequence from other contemporary 2015 dance trends like Hit the Quan? Evidence needed: Frame-by-frame instructional breakdown videos from original Atlanta creators."
+    ]
+  },
+  "id": "atlas:hit-dem-folks",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Hit Dem Folks",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "7bed4642439d918f",
+      "next_evidence": "Frame-by-frame instructional breakdown videos from original Atlanta creators.",
+      "question": "Can spatial tracking accurately distinguish the arm-crossing sequence from other contemporary 2015 dance trends like Hit the Quan?",
+      "source": "https://en.wikipedia.org/wiki/Hit_Dem_Folks",
+      "status": "candidate_unreviewed",
+      "why_needed": "Crucial for automated feedback tools in digital learning platforms."
+    },
+    {
+      "domain": "research",
+      "id": "6fac95793a5a000a",
+      "next_evidence": "Musicology or dance ethnography detailing Southern trap rhythm structures.",
+      "question": "What specific rhythmic subdivisions govern the timing between the double arm cross and the signature hit?",
+      "source": "https://en.wikipedia.org/wiki/Hit_Dem_Folks",
+      "status": "candidate_unreviewed",
+      "why_needed": "Enables precise musical alignment for interactive teaching units."
+    }
+  ],
+  "research_file": "research_results/hit-dem-folks.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "hit-dem-folks",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hit_Dem_Folks",
+    "https://www.wikidata.org/wiki/Q110921126"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

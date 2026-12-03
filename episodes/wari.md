@@ -1,6 +1,6 @@
 # Wari — episode pack
 
-*Status: withheld-chapters · built 2026-12-02 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-03 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Knights of Huari
 NARRATION: This is Wari. 16th century to present.
-ON SCREEN: Hero video, first 10 seconds (lmGLd_E2rIw)
+ON SCREEN: Hero video, first 10 seconds (Oslw7VJrcX8)
 ON SCREEN: Title card: Wari · Peru · 16th century to present
 MUSIC: theme (30 s)
 
@@ -33,7 +33,7 @@ MUSIC: underscore
 ### 4. Watch it (75 s) · `watch`
 NARRATION: The choreography features three main moments including circular spatial paths, rhythmic support on the fourth beat, a light step known as arrebato, and a powerful concluding zapateo or jaleo ending like a huayno escape.
 NARRATION: Watch for Arrebato, Jaleo or Zapateo.
-ON SCREEN: Hero video full screen, 30–45 s (lmGLd_E2rIw)
+ON SCREEN: Hero video full screen, 30–45 s (Oslw7VJrcX8)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 
@@ -96,7 +96,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'lmGLd_E2rIw', 'checked_by_vision_model': False, 'title': 'Dindi - wari - Ashadhi ekadashi - festival of Maharashtra folk dance performance'}
+Hero video: {'youtube_id': 'Oslw7VJrcX8', 'checked_by_vision_model': False, 'title': 'mai wari mai wari meri Samiye Song'}
 Images: 1 licensed — Ondando / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Pink mesh masks with painted features, Floral shawls and silver-headed batons, Knee pads with heavy cascading bells
@@ -106,9 +106,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 31 tutorial(s) of the ritual-sacred family studied · videos studied: 31
+Source: 34 tutorial(s) of the ritual-sacred family studied · videos studied: 34
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: uno dos; 1-2-3-4; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
+Cues: 1-2-3-4; uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag
 
 Sources (2): https://www.wikidata.org/wiki/Q30905489; https://es.wikipedia.org/wiki/Huaridanza

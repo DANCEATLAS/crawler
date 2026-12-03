@@ -1,0 +1,470 @@
+{
+ "slug": "kathak",
+ "name": "Kathak",
+ "pack_version": "e2",
+ "built_at": "2026-12-03T14:33:23Z",
+ "researched_at": "2026-12-03T12:47:21Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A rigorous, patient lineage-trained classical artist",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Kathak",
+   "Kathaka",
+   "Natwari Nritya",
+   "Kathak Nritya",
+   "Katthak"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Kathak",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Storyteller's Bells",
+     "This is Kathak. Ancient roots with medieval Mughal court evolution and 20th-century revival."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (cO6Cj-vOE7o)",
+     "Title card: Kathak · India · Ancient roots with medieval Mughal court evolution and 20th-century revival"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Kathak traces its origins to ancient northern Indian traveling bards known as Kathakaars who narrated epics through music and movement.",
+     "The tradition evolved during the Bhakti movement through devotional themes centered on Krishna and subsequently flourished in Mughal royal courts, where Persian elements were integrated.",
+     "During the 19th century, it experienced a golden age under Nawab Wajid Ali Shah before facing decline during the British Raj due to the anti-nautch movement."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally performed as a devotional vehicle in temples and sacred spaces to narrate Hindu epics, Kathak later functioned as aristocratic entertainment in Mughal palace durbars.",
+     "In modern contexts, it is presented as a classical stage performance, balancing spiritual themes of devotion with pure technical virtuosity.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Nahid- A Portrait, 7 min, 2001.webm (https://upload.wikimedia.org/wikipedia/commons/f/fb/Nahid-_A_Portrait%2C_7_min%2C_2001.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Kathak is characterized by straight legs and torso, standing in the Uttaptti position with feet in a V shape and arms horizontal with elbows bent.",
+     "The movement vocabulary combines rapid rhythmic footwork (tatkars) wearing ghungroo ankle bells, circular wrist and arm gestures, expressive facial movements, and rapid spins (chakkars).",
+     "Performances progress from a slow tempo (vilambit lay) through medium (madhya lay) to fast tempos (drut lay), balancing abstract technical mastery with expressive narrative storytelling.",
+     "Watch for Chakkar, Taatkar."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (cO6Cj-vOE7o)",
+     "Captions name each signature move as it appears",
+     "Formation: Solo or small group performances utilizing straight lines, diagonals, and stage corners."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Kathak performances are accompanied by Hindustani classical music.",
+     "Traditional instrumentation includes the tabla or pakhawaj for percussive rhythm, alongside melodic instruments such as the sitar, sarod, sarangi, tambura, and harmonium.",
+     "Listen for the tabla, pakhawaj, sitar, sarod.",
+     "Accompanied by Hindustani classical music featuring the percussive clarity of the tabla or pakhawaj, melodic string accompaniment from the sitar or sarangi, and the dancer's spoken rhythmic syllables."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Female and male dancers traditionally wear a long flared dress over churidar pants, designed to emphasize the visual sweep of rapid spins.",
+     "Ankle bells (ghungroo) are secured tightly around the lower legs.",
+     "Stages are typically bare and minimalist, featuring musicians seated downstage and, in Hindu performance contexts, devotional imagery such as Nataraja or Ganesha with burning incense."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historical and revival figures include Nawab Wajid Ali Shah, the last Nawab of Oudh who shaped the Lucknow gharana; Ishwari, a Bhakti movement devotee credited with founding the Lucknow lineage; Kalkaprasad Maharaj, who brought Kathak to wider audiences in the early 20th century; and Menaka, a pioneering dancer who created major Kathak ballets in the 1930s.",
+     "Kathak is divided into major gharanas named after the cities where they evolved: the Jaipur gharana, focused on technical expertise and fast footwork; the Lucknow gharana, emphasizing grace and emotional expression; the Banaras gharana, focusing on footwork and Krishna narratives; and the Raigarh gharana, which amalgamates elements of the major schools.",
+     "Kathak has survived primarily as an oral tradition passed down through family lineages and the guru-shishya system."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Kathak is sibling of Bharatanatyam: Shares classical Indian dance roots, postural stances, and hasta mudras.",
+     "Kathak is influence of Thumri: Musical and lyrical genre closely associated with expressive abhinaya in Kathak."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Traditionally involves devotional invocations (vandana) to Hindu deities or formal greetings (salami) in Islamic contexts, requiring respectful cultural observance from practitioners and observers."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore North India's classical dance of lightning-fast footwork, rapid spins, and ancient storytelling.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "tabla",
+   "pakhawaj",
+   "sitar",
+   "sarod",
+   "sarangi",
+   "tambura",
+   "harmonium"
+  ],
+  "vocal_style": "Hindustani vocal accompaniment and spoken rhythmic bol recitation (padhant)",
+  "musical_form": "Hindustani classical music structured around tala cycles",
+  "mood": [
+   "devotional",
+   "lyrical",
+   "energetic",
+   "dramatic"
+  ],
+  "sound_description": "Accompanied by Hindustani classical music featuring the percussive clarity of the tabla or pakhawaj, melodic string accompaniment from the sitar or sarangi, and the dancer's spoken rhythmic syllables.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Kathak (India). Instruments: tabla, pakhawaj, sitar, sarod, sarangi, tambura, harmonium. Vocal style: Hindustani vocal accompaniment and spoken rhythmic bol recitation (padhant). Form: Hindustani classical music structured around tala cycles. Mood: devotional, lyrical, energetic, dramatic. It should sound like this: Accompanied by Hindustani classical music featuring the percussive clarity of the tabla or pakhawaj, melodic string accompaniment from the sitar or sarangi, and the dancer's spoken rhythmic syllables. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "cO6Cj-vOE7o",
+   "checked_by_vision_model": false,
+   "title": "Taal se taal kathak semi classical dance performance by khyati Nayal"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Female and male dancers traditionally wear a long flared dress over churidar pants, designed to emphasize the visual sweep of rapid spins. Ankle bells (ghungroo) are secured tightly around the lower legs. Stages are typically bare and minimalist, featuring musicians seated downstage and, in Hindu performance contexts, devotional imagery such as Nataraja or Ganesha with burning incense.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AKathak_3511900193_986f6440f6_b_retouched.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AFlickr_-_dalbera_-_Henri_Tournier_%28spectacle_de_danse_Kathak%2C_mus%C3%A9e_Guimet%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AKathak_dance_India_November_2011.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Kathak_3511900193_986f6440f6_b_retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kathak_3511900193_986f6440f6_b_retouched.jpg/1280px-Kathak_3511900193_986f6440f6_b_retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "https://www.flickr.com/photos/payalam/ / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathak_3511900193_986f6440f6_b_retouched.jpg",
+    "description": "Kathak"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Flickr_-_dalbera_-_Henri_Tournier_%28spectacle_de_danse_Kathak%2C_mus%C3%A9e_Guimet%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flickr_-_dalbera_-_Henri_Tournier_%28spectacle_de_danse_Kathak%2C_mus%C3%A9e_Guimet%29.jpg/1280px-Flickr_-_dalbera_-_Henri_Tournier_%28spectacle_de_danse_Kathak%2C_mus%C3%A9e_Guimet%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Jean-Pierre Dalbéra from Paris, France / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFlickr_-_dalbera_-_Henri_Tournier_%28spectacle_de_danse_Kathak%2C_mus%C3%A9e_Guimet%29.jpg",
+    "description": "Henri Tournier jouant de la flûte Bansuri lors du spectacle d'Anurekha Ghosh de danse Kathak au Musée Guimet, le samedi 28 mars 2009\nhenritournier.free.fr/\nvoir aussi :\n\nwww.flickr.com/photos/dalbera/3102837243/"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Kathak_dance_India_November_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Kathak_dance_India_November_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Adarsh Upadhyay / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathak_dance_India_November_2011.jpg",
+    "description": "Kathak (Hindi: कथक) is one of the eight forms of Indian classical dances, originated from India. This dance form traces its origins to the nomadic bards of ancient northern India, known as Kathakars or storytellers. Its form today contains traces of temple and ritual dances, and the influence of the bhakti movement.\nThe name Kathak is derived from the Sanskrit word katha meaning story, and katthak"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Manisha.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Manisha.JPG/1280px-Manisha.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Thirak India Cultural Society / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AManisha.JPG",
+    "description": "'State of Sam' performed by Manisha Gulyani in her Kathak recital"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Kathak_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/48/Kathak_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Neel Ranjan Mukherjee / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathak_dance.jpg",
+    "description": "holding garland in kathak dance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Kathak_Duet_Performance_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Kathak_Duet_Performance_%285%29.jpg/1280px-Kathak_Duet_Performance_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathak_Duet_Performance_%285%29.jpg",
+    "description": "Kathak Duet Performance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Kathak_Facial_Expressions_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Kathak_Facial_Expressions_%2814%29.jpg/1280px-Kathak_Facial_Expressions_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathak_Facial_Expressions_%2814%29.jpg",
+    "description": "Kathak Facial Expressions"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Kathak_Rounds_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Kathak_Rounds_%2813%29.jpg/1280px-Kathak_Rounds_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathak_Rounds_%2813%29.jpg",
+    "description": "Kathak Facial Expressions"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Nahid- A Portrait, 7 min, 2001.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Nahid-_A_Portrait%2C_7_min%2C_2001.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "Beena Sarwar / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:Naheed ki katha, 20 min, May 2001.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Naheed_ki_katha%2C_20_min%2C_May_2001.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "Beena Sarwar / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:Rounds in Kathak.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Rounds_in_Kathak.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Kathak dance prior to starting of Barisha Rath Yatra 2018 during 300yrs celebration V 20180714 170446.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Kathak_dance_prior_to_starting_of_Barisha_Rath_Yatra_2018_during_300yrs_celebration_V_20180714_170446.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 3.0",
+    "attribution": "Sumita Roy Dutta / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Khajuraho Dance Festival 2025 02.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Khajuraho_Dance_Festival_2025_02.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "The open draft / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Khajuraho Dance Festival 2025 01.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Khajuraho_Dance_Festival_2025_01.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "The open draft / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "motifs": [
+   "Ankle bells (ghungru) tied around ankles",
+   "Flowing long dress flaring during spins",
+   "Expressive eyes and hand mudras"
+  ],
+  "costume_notes": "Female and male dancers traditionally wear a long flared dress over churidar pants, designed to emphasize the visual sweep of rapid spins. Ankle bells (ghungroo) are secured tightly around the lower legs. Stages are typically bare and minimalist, featuring musicians seated downstage and, in Hindu performance contexts, devotional imagery such as Nataraja or Ganesha with burning incense.",
+  "setting_notes": "Originally performed as a devotional vehicle in temples and sacred spaces to narrate Hindu epics, Kathak later functioned as aristocratic entertainment in Mughal palace durbars. In modern contexts, it is presented as a classical stage performance, balancing spiritual themes of devotion with pure technical virtuosity.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "ta-thai-thai-tat-aa-thai-thai-tat",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: slow → half → full"
+  ],
+  "cues": [
+   "ta-thai-thai-tat",
+   "aa-thai-thai-tat"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "breakdown"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Tatkaar",
+    "counts": "16",
+    "description": "Basic footwork in Teental rhythm."
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "the hero video's vision check"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kathak",
+  "https://www.wikidata.org/wiki/Q949256",
+  "https://es.wikipedia.org/wiki/Kathak",
+  "https://fr.wikipedia.org/wiki/Kathak",
+  "https://pt.wikipedia.org/wiki/Kathak",
+  "https://de.wikipedia.org/wiki/Kathak",
+  "https://archive.org/details/kathakdance00cent"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "cf1d57872c1dfe833604db6c09f66ac9599a3fad8ff18f8943ecfc8aa9cfe6c2",
+ "hero_checked": null
+}

@@ -1,0 +1,155 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex weight shifts",
+          "unforgiving fast pacing",
+          "closed embrace restrictions"
+        ],
+        "counts": "Simple 2/4 or 4-count walking rhythm.",
+        "duration_minutes": "3",
+        "game_version": "A rhythmic stepping game mimicking tiny animal walks and pauses to match the syncopated beat."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "rapid turns",
+          "traspié double-time weight shifts",
+          "jumps",
+          "jerky contortions"
+        ],
+        "counts": "8-count syncopated walking or 2/4 tapping.",
+        "seated_version": "Seated rhythmic tapping and upper body weight shifts following the syncopated 8-count beat.",
+        "standing_version": "Supported walking steps with reduced tempo and range of motion, avoiding fast footwork.",
+        "tempo_and_range": "Reduced tempo, restricted travel space."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "Rhythmic walking without complicated figures, stepping on every beat (milonga lisa) or executing double-time weight changes (milonga con traspié)",
+      "formation_and_space": "Danced together in a more compact space without needing to run fast",
+      "hips_and_torso": "Greater relaxation of legs and body compared to tango",
+      "levels_and_jumps": "Includes humorous jumps and exaggerated tiny steps around the partner",
+      "partnering": "Danced together as a pair",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Improvised, jerky, semi-athletic contortions",
+          "name": "Quebradas"
+        },
+        {
+          "description": "A suggestive pause or sudden break in the figures of the dance",
+          "name": "Cortes"
+        }
+      ],
+      "tempo_feel": "Faster pace than tango, with rarer pauses",
+      "what_to_avoid": "Mistakes or clumsiness, as the faster pace makes the dance unforgiving"
+    },
+    "music_profile": {
+      "instruments": [
+        "guitars",
+        "paper-combs",
+        "flutes",
+        "harps",
+        "violins",
+        "organ-grinders"
+      ],
+      "meter": "2/4 or 8-count syncopated meter",
+      "mood_keywords": [
+        "humorous",
+        "rustic",
+        "rapid",
+        "cheerful"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Syncopated beat with accents on 1st (or 2nd), 4th, 5th, and 7th counts",
+      "sound_description": "An excited habanera with a syncopated 8-count beat or a rapid 2/4 tempo, featuring a waltz-like tone where the strength of the first beat weakens the fourth.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Rhythmic walking step on every beat (milonga lisa)",
+        "Traspiés or contrapasos (weight changes from one foot to the other in double time or three steps in two beats)"
+      ],
+      "formation": "Partner dance",
+      "level_notes": "Difficulty is intermediate; the faster pace makes the dance unforgiving of mistakes or clumsiness.",
+      "rhythm": "Syncopated beat consisting of 8 counts with accents on the first (or second), fourth, fifth, and seventh counts; also described as a rapid 2/4 tempo."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "451dde8bdb8e2ac7ea1364a80005697a8a3e8ec3fae2a722c2c8157d3a3c10cb",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: posture",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific posture and upper body frame were historically taught during 19th-century Buenos Aires milongas? Evidence needed: Primary dance manuals from late 19th-century Argentina."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:milonga-dance",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Milonga (dance)",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "a749eab78ce89430",
+      "next_evidence": "Primary dance manuals from late 19th-century Argentina.",
+      "question": "What specific posture and upper body frame were historically taught during 19th-century Buenos Aires milongas?",
+      "source": "https://en.wikipedia.org/wiki/Milonga_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources note upper body relaxation compared to tango, but lack structural posture mechanics."
+    }
+  ],
+  "research_file": "research_results/milonga-dance.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "milonga-dance",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Milonga_(dance)",
+    "https://www.wikidata.org/wiki/Q6860415",
+    "https://fr.wikipedia.org/wiki/Milonga_(flamenco)"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

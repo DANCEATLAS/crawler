@@ -11,11 +11,11 @@
   "unanswered": 0,
   "owner_topics": 24,
   "owner_read": 18,
-  "papers": 34,
-  "papers_shown": 34,
-  "findings_checked": 332,
+  "papers": 36,
+  "papers_shown": 36,
+  "findings_checked": 336,
   "searches": 58,
-  "searches_asked": 22
+  "searches_asked": 23
  },
  "a_night": {
   "topics": 6,
@@ -4324,6 +4324,83 @@
  ],
  "papers": [
   {
+   "key": "paper-med-33229247",
+   "title": "Computerized Assessment of Motor Imitation as a Scalable Method for Distinguishing Children With Autism",
+   "on": "2026-12-03",
+   "tags": [
+    "self_check"
+   ],
+   "authors": "Tunçgenç B, Pacheco C, Rochowiak R, Nicholas R, Rengarajan S, Zou E, Messenger B, Vidal R, Mostofsky SH.",
+   "year": "2021",
+   "journal": "Biological psychiatry. Cognitive neuroscience and neuroimaging",
+   "url": "https://europepmc.org/article/MED/33229247",
+   "cited_by": 30,
+   "principle": "Computerized motion tracking can reliably evaluate motor imitation performance by measuring spatial and timing differences compared to a model.",
+   "for_the_teacher": [
+    "Track the learner's joint positions and timing automatically to evaluate spatial position and timing differences against the model."
+   ],
+   "findings": [
+    {
+     "finding": "An algorithm using metric learning and dynamic time warping automatically evaluates joint positions and timing between a user and a model.",
+     "quote": "We implemented an algorithm based on metric learning and dynamic time warping that automatically detects and evaluates the important joints and returns a score considering spatial position and timing differences between the child and the model.",
+     "source": "https://europepmc.org/article/MED/33229247"
+    },
+    {
+     "finding": "Comparing repeated movement trials demonstrates high test-retest reliability for computerized motor imitation assessment.",
+     "quote": "Finally, by comparing repeated movement trials, we demonstrated high test-retest reliability of CAMI (rs = .73-.86).",
+     "source": "https://europepmc.org/article/MED/33229247"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/33229247",
+     "title": "Computerized Assessment of Motor Imitation as a Scalable Method for Distinguishing Children With Autism",
+     "authors": "Tunçgenç B, Pacheco C, Rochowiak R, Nicholas R, Rengarajan S, Zou E, Messenger B, Vidal R, Mostofsky SH.",
+     "year": "2021",
+     "journal": "Biological psychiatry. Cognitive neuroscience and neuroimaging"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-26609704",
+   "title": "Fostering Social Cognition through an Imitation- and Synchronization-Based Dance/Movement Intervention in Adults with Autism Spectrum Disorder: A Controlled Proof-of-Concept Study",
+   "on": "2026-12-03",
+   "tags": [
+    "social_connection",
+    "repetition"
+   ],
+   "authors": "Koehne S, Behrends A, Fairhurst MT, Dziobek I.",
+   "year": "2016",
+   "journal": "Psychotherapy and psychosomatics",
+   "url": "https://europepmc.org/article/MED/26609704",
+   "cited_by": 53,
+   "principle": "Interpersonal movement imitation and synchronization interventions can improve social cognition and emotion inference.",
+   "for_the_teacher": [
+    "Include exercises that focus on interpersonal movement imitation and synchronizing movements together."
+   ],
+   "findings": [
+    {
+     "finding": "A dance and movement intervention focusing on interpersonal movement imitation and synchronization successfully improves emotion inference.",
+     "quote": "this study aimed at establishing the efficacy of a newly developed imitation- and synchronization-based dance/movement intervention (SI-DMI) in fostering emotion inference and empathic feelings",
+     "source": "https://europepmc.org/article/MED/26609704"
+    },
+    {
+     "finding": "Interpersonal movement imitation and synchronization practices increase synchronization skills and whole-body imitation.",
+     "quote": "SI-DMI increased synchronization skills and imitation tendencies, as well as whole-body imitation/synchronization and movement reciprocity/dialogue, compared to CMI.",
+     "source": "https://europepmc.org/article/MED/26609704"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/26609704",
+     "title": "Fostering Social Cognition through an Imitation- and Synchronization-Based Dance/Movement Intervention in Adults with Autism Spectrum Disorder: A Controlled Proof-of-Concept Study",
+     "authors": "Koehne S, Behrends A, Fairhurst MT, Dziobek I.",
+     "year": "2016",
+     "journal": "Psychotherapy and psychosomatics"
+    }
+   ]
+  },
+  {
    "key": "paper-med-28264664",
    "title": "Experience-dependent modulation of alpha and beta during action observation and motor imagery",
    "on": "2026-12-02",
@@ -5776,6 +5853,6 @@
    ]
   }
  ],
- "fingerprint": "3eb6a6b40536ef8e",
- "updated": "2026-12-02"
+ "fingerprint": "431d9a7e682ffdf8",
+ "updated": "2026-12-03"
 }

@@ -1,6 +1,6 @@
 # Tappa dance — episode pack
 
-*Status: draft · built 2026-12-02 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-03 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the costume & setting section; notable figures; two or more connections
 
@@ -317,9 +317,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 178 tutorial(s) of the folk-circle family studied · videos studied: 178
+Source: 196 tutorial(s) of the folk-circle family studied · videos studied: 196
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; 1-2-3-4-5-6-7-8; putar
+Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; putar; 1-2-3; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
 
 Sources (2): https://en.wikipedia.org/wiki/Tappa_dance; https://www.wikidata.org/wiki/Q136659448

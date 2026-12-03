@@ -244,25 +244,26 @@
  },
  "circassian-dance": {
   "version": 1,
-  "fingerprint": "fced503ebea08d21",
-  "asked_at": "2026-11-30T23:37:09Z",
+  "fingerprint": "bbd4f82ba6d71528",
+  "asked_at": "2026-12-03T12:49:09Z",
   "readings": [
    {
     "verdict": "open",
     "quotes": [
-     "Today, the dance remains a vital tool for cultural preservation, taught in schools and performed at national festivals to maintain identity across communities in Russia, Turkey, Jordan, Israel, and beyond."
+     "Circassians perform these dances at national festivals, weddings, and cultural celebrations.",
+     "In many diaspora enclaves, such as Adyghe communities in Israel, children receive formal instruction in these traditional movements from a young school age as part of their educational curriculum."
     ],
     "quotes_not_in_the_profile": 0,
-    "why": "The profile explicitly states that the dance is taught in schools and performed at festivals today.",
+    "why": "The profile describes the dance as a social, secular, and educational practice performed at festivals and weddings.",
     "model": "gemini-3.1-flash-lite"
    },
    {
     "verdict": "open",
     "quotes": [
-     "Today, the dance remains a vital tool for cultural preservation, taught in schools and performed at national festivals to maintain identity across communities in Russia, Turkey, Jordan, Israel, and beyond."
+     "In many diaspora enclaves, such as Adyghe communities in Israel, children receive formal instruction in these traditional movements from a young school age as part of their educational curriculum."
     ],
     "quotes_not_in_the_profile": 0,
-    "why": "The profile states that the dance is taught in schools and performed at national festivals today.",
+    "why": "The profile describes children receiving formal instruction in the dance in school, indicating it is open to be taught today.",
     "model": "gemini-3.5-flash-lite"
    }
   ],
@@ -1218,9 +1219,28 @@
  "egedege-dance": {
   "version": 1,
   "fingerprint": "dfd9a1dbf361bb62",
-  "asked_at": "2026-12-02T04:07:59Z",
-  "readings": [],
-  "verdict": "failed"
+  "asked_at": "2026-12-03T12:49:44Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Since the 1980s, the dance has transitioned from a local village pastime to a nationally recognized symbol of Igbo heritage, frequently appearing at high-profile cultural festivals, government functions, and significant life events such as marriage ceremonies and funerals."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a nationally recognized performance used for public events and festivals without any restrictions on participation.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Since the 1980s, the dance has transitioned from a local village pastime to a nationally recognized symbol of Igbo heritage, frequently appearing at high-profile cultural festivals, government functions, and significant life events such as marriage ceremonies and funerals."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as performed at festivals, weddings, and public events today without any restrictions.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
  },
  "entogoro": {
   "version": 1,
@@ -2431,9 +2451,29 @@
  "dhamal-sufi": {
   "version": 1,
   "fingerprint": "ee7e956a9e003faa",
-  "asked_at": "2026-12-02T08:00:30Z",
-  "readings": [],
-  "verdict": "failed"
+  "asked_at": "2026-12-03T12:53:22Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Dhamail is primarily performed by women during weddings and other auspicious occasions, where they move in a circle, clapping their hands in rhythm to songs that celebrate the divine love between Radha and Krishna.",
+     "The dance remains a living tradition in Bangladesh's Sylhet region."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a living tradition performed at weddings and communal events without any restrictions.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Dhamail is primarily performed by women during weddings and other auspicious occasions, where they move in a circle, clapping their hands in rhythm to songs that celebrate the divine love between Radha and Krishna."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile shows the dance being performed socially at weddings and auspicious occasions without mentioning any restrictions.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
  },
  "goseong-ogwangdae": {
   "version": 1,
@@ -3177,5 +3217,703 @@
    }
   ],
   "verdict": "open"
+ },
+ "abbots-bromley-horn-dance": {
+  "version": 1,
+  "fingerprint": "141ba23603125428",
+  "asked_at": "2026-12-03T12:48:00Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "the Horn Dance has continued unbroken since the eighteenth century, famously led across generations by the same local families.",
+     "the performers maintain a living link to medieval English rural life, strictly guarding their parish-bound antlers while sharing their tradition through regional exhibitions and national folk gatherings."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a living tradition that is shared through public exhibitions and gatherings.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Dressed today in green or red jackets with oak leaf patterned breeches—costumes standardized in mock-medieval styles during the late nineteenth and twentieth centuries—the performers maintain a living link to medieval English rural life, strictly guarding their parish-bound antlers while sharing their tradition through regional exhibitions and national folk gatherings."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as being shared through regional exhibitions and national folk gatherings rather than being restricted.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "attan": {
+  "version": 1,
+  "fingerprint": "02d63714a5ec88f5",
+  "asked_at": "2026-12-03T12:48:06Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Performed at formal and informal gatherings including weddings, picnics, cultural events, tribal meetings, birthdays, and Nowruz celebrations."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a widely performed social and cultural activity at various public and private events.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Performed at formal and informal gatherings including weddings, picnics, cultural events, tribal meetings, birthdays, and Nowruz celebrations."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile shows people dancing it socially and at various celebrations, and does not state it is restricted.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "danza-de-la-botella": {
+  "version": 1,
+  "fingerprint": "22e6c148577290b5",
+  "asked_at": "2026-12-03T12:49:21Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "The tradition maintains a secular profile centered on exhibition, display of balance, and cultural festivity rather than ritual or sacred observance.",
+     "Beyond traditional village settings, the dance has appeared in contemporary popular culture."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a secular folk performance featured in talent shows and reality television without any restrictions.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "The tradition maintains a secular profile centered on exhibition, display of balance, and cultural festivity rather than ritual or sacred observance."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a secular folk performance featured in talent shows and cultural festivities without any restrictions.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "punta": {
+  "version": 1,
+  "fingerprint": "5063f31a3b84bdb8",
+  "asked_at": "2026-12-03T12:49:39Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "While modern punta appears at holidays and community gatherings, traditional performances are notably central to all-night funeral wakes and ninth-night rituals to honor the dead and transmit history.",
+     "Punta is performed in varied settings including beaches, parks, community celebrations, and solemn contexts such as funeral wakes and ninth-night rituals (beluria)."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a social and festive expression performed in public settings like parks and community gatherings.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Across the Caribbean coast of Honduras, Belize, Guatemala, and Nicaragua—in cities like Tela, La Ceiba, and Dangriga—punta serves as both a festive social expression and a profound emblem of cultural endurance.",
+     "While it is featured at holidays and community gatherings, anthropologists such as Nancie Gonzales and Virginia Kearns documented its mandatory and central role in ninth-night funeral wakes (beluria)."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile shows the dance is performed at holidays and community gatherings and does not state it is restricted to outsiders or specific initiates.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "swange": {
+  "version": 1,
+  "fingerprint": "b186719216e90e3a",
+  "asked_at": "2026-12-03T12:54:24Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "While it originated from village circle dances, the urban setting transformed Swange into a mixed-gender social activity, which was unusual for many traditional Tiv dances.",
+     "Beyond its social roots, Swange has been elevated to a professional stage art."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes Swange as a social activity and a professional stage art performed at festivals and social functions.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "While it originated from village circle dances, the urban setting transformed Swange into a mixed-gender social activity, which was unusual for many traditional Tiv dances."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a social activity and stage art performed at festivals, with no restrictions mentioned.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "paiki-dance": {
+  "version": 1,
+  "fingerprint": "5794cb401f2ea5f3",
+  "asked_at": "2026-12-03T12:55:23Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Performances are staged primarily outdoors during weddings, community ceremonies, and cultural functions, where the mock-combat dances serve both as celebratory entertainment and as an assertion of collective community lineage and protective power."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a form of celebratory entertainment performed at public events like weddings and community functions.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Paiki is primarily performed at weddings and public or community functions.",
+     "Performances are staged primarily outdoors during weddings, community ceremonies, and cultural functions, where the mock-combat dances serve both as celebratory entertainment and as an assertion of collective community lineage and protective power."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The dance is performed at weddings and public functions as celebratory entertainment, and nothing in the profile restricts outsiders from learning or performing it.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "sipi-tau": {
+  "version": 1,
+  "fingerprint": "ebe909f515810335",
+  "asked_at": "2026-12-03T12:55:43Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "The Sipi Tau is a public cultural war dance chant performed by rugby teams and is not sacred or restricted.",
+     "It is a public, non-sacred cultural expression meant to intimidate opponents and display Tongan pride and identity."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile explicitly states that the dance is not sacred or restricted and is a public cultural expression.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "It is a public, non-sacred cultural expression meant to intimidate opponents and display Tongan pride and identity."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile explicitly states that the dance is public and non-sacred.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "sundanese-dance": {
+  "version": 1,
+  "fingerprint": "2bdf1f8790599e49",
+  "asked_at": "2026-12-03T12:55:47Z",
+  "readings": [],
+  "verdict": "failed"
+ },
+ "uzundara": {
+  "version": 1,
+  "fingerprint": "9433557ceae11084",
+  "asked_at": "2026-12-03T12:58:06Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "As a living tradition, Uzundara continues to be performed in both Armenia and Azerbaijan, serving as a testament to the shared cultural history of the South Caucasus.",
+     "Whether performed in a village setting or on a stage, Uzundara retains its character as a dance of the bride, a moment of beauty and melancholy that marks a significant life transition."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes Uzundara as a living tradition performed on stage and in village settings, with no restrictions against outsiders learning or performing it.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "verbunk": {
+  "version": 1,
+  "fingerprint": "d41e3eb8533a008b",
+  "asked_at": "2026-12-03T12:58:08Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, the dance is preserved through the global Táncház movement, ensuring that the 'itching soles' of the Hungarian tradition continue to perform these historical recruitment steps in a modern, celebratory context."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states the dance is preserved today through the global Táncház movement in a modern, celebratory context.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "wititi": {
+  "version": 1,
+  "fingerprint": "31ed9003aad906ca",
+  "asked_at": "2026-12-03T12:58:12Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "The dance is learned through direct observation, as youth and children watch their elders in school settings and at private family gatherings such as christenings, birthdays, and weddings.",
+     "Beyond the local context, the Wititi has gained recognition at the national level, where folk dance ensembles incorporate it into their repertoires."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states the dance is learned by youth in school settings and performed by folk dance ensembles, with no restrictions mentioned.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "dangdut": {
+  "version": 1,
+  "fingerprint": "73fffe7623aa7c59",
+  "asked_at": "2026-12-03T12:58:15Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Dangdut is an integral part of Indonesian daily life, appearing in karaoke sessions, family celebrations, government office exercise routines, and political campaign stages."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The dance is performed openly in everyday life at family celebrations and public events without restrictions on learning or participation.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "kete-akan": {
+  "version": 1,
+  "fingerprint": "6cb8eb0df7c64444",
+  "asked_at": "2026-12-03T12:58:22Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, the Kete tradition remains a living practice.",
+     "It has transitioned from being exclusively a royal court tradition to one that is integrated into the broader cultural life of Ghana, including being taught in educational institutions."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states that the dance has transitioned from a restricted royal court tradition into a living practice integrated into broader cultural life and taught in educational institutions.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "payung-dance": {
+  "version": 1,
+  "fingerprint": "8d1233341ae46d69",
+  "asked_at": "2026-12-03T12:58:23Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "It also serves as a staple of celebratory occasions, such as the opening of parties or wedding ceremonies among the Minangkabau people."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a staple of celebrations like parties and weddings, and mentions no restrictions.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "vannam": {
+  "version": 1,
+  "fingerprint": "c3109dac18d13663",
+  "asked_at": "2026-12-03T12:58:28Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, the Vannam continue to be performed in both traditional ritual contexts and modern cultural showcases, serving as a vital link to the agricultural and religious history of the Sinhalese people."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states the dance is performed on modern stages and in cultural showcases today, with no restrictions against outsiders.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "cadence-lypso": {
+  "version": 1,
+  "fingerprint": "aea4ad1f21412561",
+  "asked_at": "2026-12-03T12:58:32Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Cadence-lypso is a secular popular music and social dance genre developed for commercial dance halls, clubs, and public festivals."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes cadence-lypso as a secular social and popular dance meant for commercial dance halls, clubs, and public festivals.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "jikey": {
+  "version": 1,
+  "fingerprint": "a2fb64b5d914a12e",
+  "asked_at": "2026-12-03T12:58:36Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Jikey acts as popular community entertainment, drawing from local legends for its core repertoire.",
+     "It prioritizes comedic performance and slapstick humor to engage audiences, turning sacred devotional roots into accessible secular theatre."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes Jikey as accessible secular theatre and popular community entertainment without any restrictions on learning or performing it.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "kemusan": {
+  "version": 1,
+  "fingerprint": "6c236137c4105a7e",
+  "asked_at": "2026-12-03T12:58:41Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "As noted by media reports in outlets like Shanghai Daily, the phenomenon came to symbolize the three distinct life experiences associated with a native person from Guangxi: singing traditional folk songs as Subject One, slurping regional rice noodles as Subject Two, and performing this viral dance as Subject Three.",
+     "In November 2023, the popular restaurant chain Haidilao incorporated the dance into its service offerings.",
+     "On December 31, 2023, a major milestone was achieved in Shenyang, where a gathering of several hundred participants established a Guinness World Record for the highest number of people dancing Ke Mu San simultaneously both online and offline."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a viral internet phenomenon performed in public spaces, restaurants, and international events without any restrictions.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "mdundiko": {
+  "version": 1,
+  "fingerprint": "378c2c473eeb15ae",
+  "asked_at": "2026-12-03T12:58:46Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "The dance is typically performed in the Dar es Salaam area, often in public or communal spaces during processions for weddings or puberty ceremonies."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as being performed in public spaces during communal processions.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "yak-dance": {
+  "version": 1,
+  "fingerprint": "9d796e513eacc597",
+  "asked_at": "2026-12-03T12:58:49Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "The tradition continues to be a living practice, maintained by the communities of the Himalayan region as a vital link to their ancestral heritage and the mythical origins of their relationship with the yak."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a living folk pantomime without mentioning any restrictions on learning or performing it.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "ball-dels-cossiers": {
+  "version": 1,
+  "fingerprint": "a3e170e3ecc8f4fe",
+  "asked_at": "2026-12-03T12:58:53Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "The dance is performed during festivals, fiestas, and public events, historically linking to Corpus Christi processions and seasonal celebrations where dancers symbolically defend goodness represented by the Lady against the disruptive presence of a demon."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as performed at public festivals and fiestas without any restrictions against outsiders learning or performing it.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "bitti-harey": {
+  "version": 1,
+  "fingerprint": "a28719e52607cdd4",
+  "asked_at": "2026-12-03T12:58:58Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "While these instruments are part of the broader musical landscape of the region, including rituals related to spirit possession known as folley, the Bitti Harey itself is primarily characterized as a collective dance performed for social and celebratory gatherings."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes Bitti Harey as a collective social and celebratory dance rather than a restricted ritual.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "kushan-dance": {
+  "version": 1,
+  "fingerprint": "5feda593ae8133f6",
+  "asked_at": "2026-12-03T12:59:01Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "As a folk drama, the tradition serves to communicate the epic narratives of the Ramayan to the community in their local language, maintaining a connection to the historical and cultural heritage of the Koch dynasty era."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a folk drama tradition for the community and does not mention any restrictions on who may learn or perform it.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "long-sword-dance": {
+  "version": 1,
+  "fingerprint": "98d9b288e1444d19",
+  "asked_at": "2026-12-03T12:59:06Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, the Long Sword dance persists not only through local village teams but also through broader folk festivals, such as the Sidmouth Folk Festival and the Beverley Folk Festival.",
+     "The tradition has also seen international recognition, with events like the International Sword Spectacular, held in Whitby in 2004 and York in 2008, bringing together practitioners from across the globe."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile shows the dance being performed at broader folk festivals and international events today.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "mangaliba": {
+  "version": 1,
+  "fingerprint": "074a5f3655a3d721",
+  "asked_at": "2026-12-03T12:59:25Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "It is now performed by participants of all ages during major social events."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The dance is performed by people of all ages at social events and public holidays without restriction.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "monkey": {
+  "version": 1,
+  "fingerprint": "f142d036f2743f7e",
+  "asked_at": "2026-12-03T12:59:26Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "The monkey functioned as a lighthearted teenage novelty and fad dance, offering youth an accessible, entertaining way to participate in the burgeoning R&B and rock and roll dance craze boom of the early 1960s."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The dance functioned as a lighthearted teenage novelty and fad dance, which fits the criteria for an open dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "okayama": {
+  "version": 1,
+  "fingerprint": "bfe117e87eee5fe4",
+  "asked_at": "2026-12-03T12:59:30Z",
+  "readings": [
+   {
+    "verdict": "unclear",
+    "quotes": [
+     "Technique not described in sources."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile lacks information about whether the dance is currently taught or restricted today.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "phulpati-dance": {
+  "version": 1,
+  "fingerprint": "7260cfe608d1bd9a",
+  "asked_at": "2026-12-03T12:59:34Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Executed by groups of unmarried girls, the dance unfolds within public spaces during regional celebrations."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The dance is performed openly in public spaces during community celebrations and festivals.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "sardana-de-l-alcalde": {
+  "version": 1,
+  "fingerprint": "2b1c18d2057d990b",
+  "asked_at": "2026-12-03T12:59:40Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, the tradition remains active, with the repertoire unchanged, serving as a vital link to the town's civic and musical history."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as an active civic tradition performed at festivals without any restrictions on who may learn or dance it today.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "trata": {
+  "version": 1,
+  "fingerprint": "a43d77a5977cc0ef",
+  "asked_at": "2026-12-03T12:59:43Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "In the islands, the term refers to a variant of the Syrtos dance set specifically to the song Η τράτα μας η κουρελού.",
+     "Unlike the strictly timed biennial event in Megara, the island variant is performed at all types of social functions, celebrations, and community gatherings."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states that the dance is performed at all types of social functions, celebrations, and community gatherings.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "yangju-byeolsandae-nori": {
+  "version": 1,
+  "fingerprint": "3cd0f2467727e542",
+  "asked_at": "2026-12-03T12:59:47Z",
+  "readings": [
+   {
+    "verdict": "unclear",
+    "quotes": [],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile does not state whether the dance is currently taught to the general public or restricted.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "marchas-populares": {
+  "version": 1,
+  "fingerprint": "411c510148c1e59e",
+  "asked_at": "2026-12-03T12:59:51Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "The Marchas Populares represent the vibrant intersection of neighborhood rivalry, religious devotion, and theatrical performance in Portugal.",
+     "Beyond Lisbon, the tradition has spread to other Portuguese cities like Setúbal, though the Lisbon competition remains the definitive national standard."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The dance is performed as a competitive parade and neighborhood celebration with no restrictions mentioned.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "striptease": {
+  "version": 1,
+  "fingerprint": "c504e43282752113",
+  "asked_at": "2026-12-03T12:59:56Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Modern striptease operates across multiple distinct spheres.",
+     "Commercial exotic dance venues feature solo stage improvisations, pole acrobatics, and private dances, while the New Burlesque movement that emerged in the 1980s and 1990s reclaimed vintage aesthetics."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes striptease as an active commercial and performance tradition practiced publicly today without restrictions.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "adowa": {
+  "version": 1,
+  "fingerprint": "d9bd51742410901c",
+  "asked_at": "2026-12-03T13:00:04Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "In contemporary contexts, Adowa remains a vibrant fixture of public life in Ghana, appearing in cultural festivals, political gatherings, sports celebrations, and media events."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile shows the dance performed publicly today in festivals, celebrations, and media events without restriction.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "agwara-dance": {
+  "version": 1,
+  "fingerprint": "25af790c13e569b4",
+  "asked_at": "2026-12-03T13:00:05Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, it is recognized as a royal dance, traditionally performed in the presence of the Rwot, or king, marking it as a high-status cultural practice while remaining accessible to the broader community during social gatherings."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states that the dance is accessible to the broader community during social gatherings and lacks any restrictions for outsiders.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "anglaise-dance": {
+  "version": 1,
+  "fingerprint": "d8999bbc714b7ea4",
+  "asked_at": "2026-12-03T13:00:10Z",
+  "readings": [
+   {
+    "verdict": "unclear",
+    "quotes": [
+     "THE TRADITION TODAY: historical"
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile lists the tradition today as historical and discusses its 17th- and 18th-century practice, but does not provide details on whether it is taught to the general public today.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ },
+ "arkan-dance": {
+  "version": 1,
+  "fingerprint": "54e0434f43c9e4d4",
+  "asked_at": "2026-12-03T13:00:16Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "While it is no longer a legal requirement for adulthood, it remains a staple of Hutsul festivals and weddings.",
+     "In professional Ukrainian dance troupes, the Arkan has been codified into a spectacular stage piece, incorporating acrobatic leaps and complex formations that build upon the root step."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states that the dance is now performed at weddings, festivals, and by professional troupes, and no longer serves as a restricted initiation rite.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
  }
 }

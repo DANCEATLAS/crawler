@@ -1,0 +1,125 @@
+{
+ "youtube_id": "4nI935oX7oo",
+ "slug": "kuchipudi-india",
+ "dance": "Kuchipudi",
+ "title": "Kuchipudi dance steps | Step 1 Tutorial | Learn Kuchipudi with Abhinaya",
+ "channel": "Abhinaya Kosuru",
+ "viewer_ratio": 3.0,
+ "analysed_at": "2026-12-03T13:27:16Z",
+ "url": "https://www.youtube.com/watch?v=4nI935oX7oo",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher explains steps methodically with demonstrations at multiple speeds and detailed posture correction. She breaks down footwork, hand gestures, and body coordination step-by-step.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Greeting and introduction to the first step in Kuchipudi dance."
+   },
+   {
+    "t": "0:05",
+    "segment": "breakdown",
+    "note": "Explaining footwork and half-seated posture."
+   },
+   {
+    "t": "0:22",
+    "segment": "slow_practice",
+    "note": "Practicing footwork at three different speeds with counts."
+   },
+   {
+    "t": "1:10",
+    "segment": "breakdown",
+    "note": "Explaining hand movements (hastas) and coordination."
+   },
+   {
+    "t": "1:35",
+    "segment": "music_practice",
+    "note": "Combining hands and feet with traditional syllables."
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [
+   "Take a half-seated posture",
+   "Keep your back straight",
+   "Point your toe tip"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side"
+   ],
+   "tempo_progression": [
+    "slow",
+    "half",
+    "full"
+   ],
+   "repetitions_per_step": 8
+  },
+  "common_mistakes": [
+   "Standing and lifting instead of maintaining the half-seated posture"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "First Step Footwork",
+    "counts": "1 to 8",
+    "description": "Alternating foot taps with a half-seated posture and straight back."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear progression through three different speeds",
+    "Isolating footwork before adding hand movements"
+   ],
+   "what_hinders": []
+  },
+  "quotes": [
+   {
+    "t": "0:05",
+    "text": "Let's start with footwork, first take a half seated posture."
+   },
+   {
+    "t": "0:21",
+    "text": "Traditionally we have three speeds."
+   },
+   {
+    "t": "1:00",
+    "text": "It's important to understand pointing your toe tip."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 5,
+    "end_s": 12,
+    "topic": "movement",
+    "observation": "Teacher demonstrates half-seated posture and alternating foot taps.",
+    "viewpoint": "front",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 27,
+    "end_s": 42,
+    "topic": "teaching",
+    "observation": "Teacher counts aloud from 1 to 8 while demonstrating slow speed footwork.",
+    "viewpoint": "front",
+    "cannot_infer": "audio sync precision",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Progressive speed breakdown from slow to fast with separate focus on toe pointing."
+ },
+ "attempts": 1
+}

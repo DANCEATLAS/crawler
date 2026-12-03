@@ -1,13 +1,105 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "fast spiral contractions",
+          "overcrowded circles"
+        ],
+        "counts": "Simplified 4-count walking rhythm",
+        "duration_minutes": "5",
+        "game_version": "A playful playground circle game focusing on holding hands and matching rhythm."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "rapid turns",
+          "deep knee bends",
+          "balance strain"
+        ],
+        "counts": "4-count basic weight shift",
+        "seated_version": "Seated circle hand-holding or lap-tap version maintaining upper body rotation and rhythm.",
+        "standing_version": "Supported standing circle with reduced step range and slower tempo.",
+        "tempo_and_range": "Reduced tempo and shortened step extensions."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Dancers hold hands, interlock arms behind backs, or place hands on neighbors' shoulders",
+      "difficulty": "beginner",
+      "footwork": "Sequence of three steps forward and one step back, or diagonal steps advancing and retreating while circling",
+      "formation_and_space": "Large open or closed circles, concentric circles, or winding spiral formations filling the dance floor",
+      "hips_and_torso": "Natural torso alignment supporting lateral circular motion",
+      "levels_and_jumps": "Low to moderate floor level; continuous stepping without high aerial jumps in basic circle forms",
+      "partnering": "Collective group hold; in specific wedding traditions like Jewish horah, honorees are lifted on chairs holding a handkerchief",
+      "posture": "Upright, facing center in a circle or facing along the line of travel",
+      "signature_moves": [
+        {
+          "description": "Dancers join hands and rotate collectively counterclockwise or clockwise while executing step patterns.",
+          "name": "Circle Spin"
+        },
+        {
+          "description": "Bride, groom, or honorees are elevated on chairs while holding a handkerchief during wedding celebrations.",
+          "name": "Chair Raising"
+        }
+      ],
+      "tempo_feel": "Fast and cheerful in general circle dances; slow and limping in klezmer triple-meter horah",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "cymbalom",
+        "accordion",
+        "violin",
+        "viola",
+        "double bass",
+        "saxophone",
+        "trumpet",
+        "pan pipes",
+        "drums"
+      ],
+      "meter": "3/8 or mixed folk meter",
+      "mood_keywords": [
+        "joyful",
+        "festive",
+        "lively",
+        "melancholic"
+      ],
+      "musical_form": "Continuous melodic variations supporting a revolving dance circle",
+      "reference_recordings": [
+        {
+          "artist": "Traditional Romanian Folk",
+          "title": "Hora Unirii"
+        },
+        {
+          "artist": "Traditional Israeli Folk",
+          "title": "Hora Medura"
+        }
+      ],
+      "rhythm_pattern": "Limping gait in triple meter or steady pulse driving circular motion",
+      "sound_description": "A lively or limping acoustic texture driven by string and reed instruments like the violin, accordion, and cymbalom, often accompanied by group singing.",
+      "tempo_bpm": "0",
+      "vocal_style": "Participants singing lyrics of the song while accompanied by musicians"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step forward and to the left with the right foot",
+        "Follow with the left foot",
+        "Bring the right foot back",
+        "Bring the left foot back to complete the sequence"
+      ],
+      "formation": "Open or closed circle, or curving line with hands joined or arms interlocked",
+      "level_notes": "Simple versions can be learned in minutes, while regional variants require familiarity with specific step combinations and leader cues.",
+      "rhythm": "Triple meter (3/8) in klezmer horah or standard walking duple/triple folk meter"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "a3ba4c948d2af3c6d0d3cec797dcb4b78027b38c2e9769e9a8acd23a085757af",
+  "fingerprint": "515b981803acdd3e86a45c75b031c8c90ce9270da2574ad42d63cdc4ae762b0e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +107,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: what_to_avoid",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +124,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do regional variations in foot placement affect group synchronization in large festival circles? Evidence needed: Field recordings of Bulgarian horo and Romanian horă gatherings."
     ]
   },
   "id": "atlas:hora",
@@ -45,8 +136,18 @@
   ],
   "music_options": [],
   "name": "Hora",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "8f22ffc7e4de7d92",
+      "next_evidence": "Field recordings of Bulgarian horo and Romanian horă gatherings.",
+      "question": "How do regional variations in foot placement affect group synchronization in large festival circles?",
+      "source": "https://en.wikipedia.org/wiki/Hora_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To calibrate multi-camera tracking for varying regional step counts."
+    }
+  ],
+  "research_file": "research_results/hora.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +159,11 @@
   "slug": "hora",
   "sources": [
     "https://en.wikipedia.org/wiki/Hora_(dance)",
-    "Source: Hora (dance) on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Hora_(dance)"
+    "https://www.wikidata.org/wiki/Q653485",
+    "https://es.wikipedia.org/wiki/Hora_(baile)",
+    "https://fr.wikipedia.org/wiki/Hora_(danse)",
+    "https://de.wikipedia.org/wiki/Horo_(Tanz)",
+    "https://archive.org/details/lunariodeunsiglo00su"
   ],
   "state": "researching",
   "video_evidence": []

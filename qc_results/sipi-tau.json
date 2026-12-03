@@ -1,6 +1,6 @@
 {
  "slug": "sipi-tau",
- "qc_at": "2026-11-02T14:49:09Z",
+ "qc_at": "2026-12-03T13:00:26Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['sacred', 'ceremon', 'spirit']"
+   "detail": "sacred=False cues=['sacred', 'ceremon', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -104,10 +104,10 @@
  },
  "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=8.95",
-  "sacred"
+  "judge_score=8.95"
  ],
  "citation": {
   "claims": 15,

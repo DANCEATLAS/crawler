@@ -1,6 +1,6 @@
 # Affranchi — episode pack
 
-*Status: draft · built 2026-12-02 · judge 9.3 · 6/6 claims verified · narration polished by the model and verified*
+*Status: draft · built 2026-12-03 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -11,29 +11,30 @@
 ## Episode 1 · Meet Affranchi · 9 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: This is Affranchi, a dance of the free people of color.
-NARRATION: It spans from the colonial era to the present.
+NARRATION: Affranchi: Dance of the Free People of Color
+NARRATION: This is Affranchi. colonial era to present.
 ON SCREEN: Hero video — MISSING
 ON SCREEN: Title card: Affranchi · Haiti · colonial era to present
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: Affranchi originated in colonial Saint-Domingue among the affranchis, meaning manumitted.
-NARRATION: The term initially described free people of mixed French-African descent.
+NARRATION: Affranchi originated in colonial Saint-Domingue among free people of color called affranchis, meaning 'manumitted'.
+NARRATION: Initially, the term described free people of mixed French-African descent.
 NARRATION: After the Haitian Revolution, it referred to the light-skinned elite known as the Mulatto ascendancy.
 ON SCREEN: Map: Haiti · Caribbean
 ON SCREEN: Image — MISSING
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: Europeans and affranchis performed Affranchi for colonial entertainment, sometimes involving enslaved people dancing for guests.
-NARRATION: The dance is associated with African-descended Kings and Queens and carries regal connotations.
-NARRATION: Today, it is a living tradition performed at Haitian country festivals, Vodou services, and as a tourist attraction.
+NARRATION: Affranchi was performed for colonial entertainment by Europeans and affranchis and sometimes involved enslaved people dancing for guests.
+NARRATION: It is associated with African-descended Kings and Queens and carries regal connotations.
+NARRATION: Today, it is performed at Haitian country festivals, Vodou services, and as a tourist attraction.
+NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: Watch for French-style figures and African improvisation.
+NARRATION: Watch for French-style figures, African improvisation.
 ON SCREEN: Hero video — MISSING
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: line and square formations
@@ -41,10 +42,10 @@ MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced
 
 ### 5. Listen (70 s) · `music`
-NARRATION: String and woodwind instruments accompany the dance instead of drums, distinguishing it from many African-derived dances.
-NARRATION: Specific instruments, rhythm patterns, and tempo are not detailed in the sources.
-NARRATION: Listen for the string and woodwind instruments.
-NARRATION: The music features string and woodwind instruments, supporting formal French-style figures and African improvisation without drum rhythms.
+NARRATION: The dance is accompanied by string and woodwind instruments instead of drums, distinguishing it from many African-derived dances.
+NARRATION: The specific instruments, rhythm patterns, and tempo are not detailed in the sources.
+NARRATION: Listen for the string instruments, woodwind instruments.
+NARRATION: Music features string and woodwind instruments, supporting formal French-style figures and African improvisation without drum rhythms.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 
@@ -66,15 +67,15 @@ ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Affranchi is a sibling of tumba francesa, which shares African improvisation but uses drums and was developed in Cuba by Haitian refugees.
+NARRATION: Affranchi is sibling of tumba francesa: Shares African improvisation but uses drums; developed in Cuba by Haitian refugees.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
-NARRATION: Perform French-style figures with a straight back and held torso in line or square formation.
-NARRATION: Transition to African-styled improvisation in the final set.
-NARRATION: Count it.
+NARRATION: Before we go, one step. Perform French-style figures with a straight back and held torso in line or square formation
+NARRATION: Transition to African-styled improvisation in the final set
+NARRATION: Count it: .
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -82,7 +83,7 @@ MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Explore Affranchi, a Haitian dance blending French formality and African improvisation, revived in the 1950s with new rhythms.
-NARRATION: Two references are listed with the profile.
+NARRATION: Sources: 2 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
@@ -110,24 +111,24 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Perform French-style figures with a straight back and held torso in line or square formation.
-NARRATION: Step 2: Transition to African-styled improvisation in the final set.
-NARRATION: Drill: Practice straight-backed posture.
+NARRATION: Step 1: Perform French-style figures with a straight back and held torso in line or square formation
+NARRATION: Step 2: Transition to African-styled improvisation in the final set
+NARRATION: Drill: Practice straight-backed posture
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Perform basic line formation steps.
+NARRATION: Drill: Perform basic line formation steps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Perform Step A, then Step B, without stopping. Start slow.
+NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
-NARRATION: The instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Hold the torso steady during movements.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Drill: Hold torso steady during movements
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -176,26 +177,26 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Perform French-style figures with a straight back and held torso in line or square formation.
-NARRATION: Step 2: Transition to African-styled improvisation in the final set.
-NARRATION: Drill: Explore freer torso and hip movements.
+NARRATION: Step 1: Perform French-style figures with a straight back and held torso in line or square formation
+NARRATION: Step 2: Transition to African-styled improvisation in the final set
+NARRATION: Drill: Explore freer torso and hip movements
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: French-style figures are formal, upright movements with a held torso.
-NARRATION: African improvisation involves free, expressive movements in the final set.
-NARRATION: Drill: Practice transitioning from figures to improvisation.
+NARRATION: French-style figures: formal, upright movements with held torso
+NARRATION: African improvisation: free, expressive movements in the final set
+NARRATION: Drill: Practice transitioning from figures to improvisation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Perform Step A, then Step B, without stopping. Start slow.
+NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
-NARRATION: The instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Experiment with expressive arm gestures.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Drill: Experiment with expressive arm gestures
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -223,9 +224,9 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — Combine formality and improvisation fluidly · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3: Dancing it fully. Today, combine formality and improvisation fluidly.
-NARRATION: Level: advanced.
-NARRATION: Your instructor is a Haitian cultural historian and dance practitioner.
+NARRATION: Chapter 3 — Dancing it fully. Today: Combine formality and improvisation fluidly.
+NARRATION: Level: advanced. 
+NARRATION: Your instructor: A Haitian cultural historian and dance practitioner
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
@@ -244,26 +245,26 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: Perform French-style figures with a straight back and held torso in line or square formation.
-NARRATION: Step 2: Transition to African-styled improvisation in the final set.
-NARRATION: Drill: Refine timing with music.
+NARRATION: Step 1: Perform French-style figures with a straight back and held torso in line or square formation
+NARRATION: Step 2: Transition to African-styled improvisation in the final set
+NARRATION: Drill: Refine timing with music
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: French-style figures are formal, upright movements with a held torso.
-NARRATION: African improvisation involves free, expressive movements in the final set.
-NARRATION: Drill: Develop personal improvisational style.
+NARRATION: French-style figures: formal, upright movements with held torso
+NARRATION: African improvisation: free, expressive movements in the final set
+NARRATION: Drill: Develop personal improvisational style
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Perform Step A, then Step B, without stopping. Start slow.
+NARRATION: Step A, then Step B, without stopping. Slow first.
 NARRATION: Now half tempo. Now full tempo.
-NARRATION: The instructor faces you and mirrors, so your right is your right.
-NARRATION: Drill: Perform in square formations.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Drill: Perform in square formations
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -311,9 +312,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 178 tutorial(s) of the folk-circle family studied · videos studied: 178
+Source: 196 tutorial(s) of the folk-circle family studied · videos studied: 196
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; 1-2-3-4-5-6-7-8; putar
+Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; putar; 1-2-3; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
 
 Sources (2): https://en.wikipedia.org/wiki/Affranchi_(dance); https://www.wikidata.org/wiki/Q16147009

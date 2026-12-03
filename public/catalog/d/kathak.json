@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kathak",
  "name": "Kathak",
- "state": "listed",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -12,7 +12,9 @@
   "name": "Kathak",
   "country": "India",
   "country_code": "IN",
+  "flag_emoji": "🇮🇳",
   "region": "South Asia",
+  "family": "classical-court",
   "era": "Roots in ancient storytellers/bhakti movement; flourished in Mughal courts",
   "tagline": "North India's storytelling classical dance of footwork and spins",
   "profile": "Kathak is one of the major Indian classical dance forms, its name derived from Kathakars ('storytellers') - traveling bards of ancient northern India who narrated Hindu epics through dance, song and music (Wikipedia). Textual studies suggest it began in Banaras (Varanasi) and spread to Lucknow, Jaipur and other regions, developing distinct gharanas that vary in emphasis on footwork versus expression (Wikipedia). It is known for rhythmic footwork, rapid spins (chakkars), expressive abhinaya and the tabla; under Mughal patronage it incorporated Persian and Urdu elements, making it the only Indian classical dance to feature Persian influences (Wikipedia).",
@@ -20,7 +22,8 @@
   "aliases": [
    "Kathaka",
    "Natwari Nritya",
-   "Kathak Nritya"
+   "Kathak Nritya",
+   "Katthak"
   ],
   "related": [
    "Lucknow gharana",
@@ -30,7 +33,13 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Kathak",
-   "https://www.britannica.com/art/kathak"
+   "https://www.britannica.com/art/kathak",
+   "https://www.wikidata.org/wiki/Q949256",
+   "https://es.wikipedia.org/wiki/Kathak",
+   "https://fr.wikipedia.org/wiki/Kathak",
+   "https://pt.wikipedia.org/wiki/Kathak",
+   "https://de.wikipedia.org/wiki/Kathak",
+   "https://archive.org/details/kathakdance00cent"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Kathak",
   "wikidata_qid": "Q949256",
@@ -123,155 +132,348 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
-  "tutorials": [
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-03T12:47:21Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Kathak is one of the eight major forms of Indian classical dance, rooted in the traditions of northern India. Its name derives from the Sanskrit word katha, meaning story, and kathakaar, referring to the traveling bards who communicated tales from Hindu epics through dance, songs, and music. Historically, these bards operated as an oral tradition, passing down technical expertise and narrative mime from generation to generation. Over centuries, the art evolved significantly, absorbing regional variations and courtly refinements across northern India. During the Bhakti movement, Kathak repertoire centered heavily on the divine narratives of Krishna, Radha, and the gopis, transforming devotional themes into sophisticated theatrical presentations. With the rise of Mughal rule, the dance transitioned from temple courtyards to palace durbars, where emperors and nobles acted as prominent patrons. This courtly environment introduced Persian and Central Asian elements, including rapid whirling turns and refined courtly entertainment aesthetics, making Kathak the sole Indian classical dance to incorporate Persian influences. The nineteenth century marked a golden age under the patronage of Wajid Ali Shah, the last Nawab of Oudh, who established the Lucknow gharana with its strong emphasis on expressive grace and emotion. Concurrently, other schools or gharanas developed across northern India, notably the Jaipur gharana, known for its technical expertise, fast spins, and complex footwork, and the Banaras gharana, which emphasizes rhythmic footwork and storytelling. During the British colonial era, Kathak faced severe institutional and moral decline as missionaries and colonial officials condemned the dance through anti-nautch movements, associating performers with stigmatized courtly roles. Despite this marginalization, families preserved the art through private tutoring and oral transmission. Following Indian independence, a major cultural revival re-established Kathak as a symbol of national heritage, leading to its formal institutionalization in university departments and global stages. Structurally, a traditional Kathak performance progresses from an invocation and pure abstract dance (nritta) to expressive narrative dance (nritya). The pure dance segment features intricate rhythmic footwork called tatkars, executed while wearing ankle bells known as ghungroo, synchronized precisely with Hindustani musical accompaniment provided by instruments such as the sitar, tabla, and pakhawaj. The dancer stands with legs and torso generally straight in the Uttaptti position, utilizing fluid arm movements originating from the wrists, precise eye and eyebrow coordination, and rapid rotational spins known as chakkars. Through this synthesis of ancient storytelling, devotional expression, and technical virtuosity, Kathak survives as a living, dynamic tradition practiced by diverse communities across the world.",
+  "album_candidates": [
    {
-    "youtube_id": "kL_m-AnoC74",
-    "title": "Tatkaar (Footwork) Teental - Ekgun, Dugun and Chaugun | Kathak Basic Dance Steps | Lesson 16/222",
-    "channel": "Kathak by Guru Pali Chandra",
-    "level": "general",
-    "pos": 7,
-    "neg": 0,
-    "ratio": 7.0,
-    "evidence": [
-     "Thank You so much for this demonstration Gurumaa! I practised tatkaar today and realised that I need to practise a lot more to sink this in my muscle memory. I'",
-     "Thank you so much mam..u are an inspiration to learn Kathak :)...I have a doubt in Ekgun or Barabar, for every beat one bol and Dugun it is two bols in one beat",
-     "You are the....................................................................................................................................................."
-    ],
-    "lesson_status": "in_review"
+    "title": "Kathak Classical Dance Accompaniment",
+    "artist": "Traditional Hindustani Musicians",
+    "source": "https://en.wikipedia.org/wiki/Kathak",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Kathak_3511900193_986f6440f6_b_retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kathak_3511900193_986f6440f6_b_retouched.jpg/1280px-Kathak_3511900193_986f6440f6_b_retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2342,
+    "height": 2530,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "https://www.flickr.com/photos/payalam/ / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathak_3511900193_986f6440f6_b_retouched.jpg",
+    "description": "Kathak"
    },
    {
-    "youtube_id": "SDyXP6wLZEI",
-    "title": "Right Age For Learning Indian Classical Dance? Guru Pali Chandra Answers  | Learn Kathak Online",
-    "channel": "Kathak by Guru Pali Chandra",
-    "level": "general",
-    "pos": 7,
-    "neg": 1,
-    "ratio": 3.5,
-    "evidence": [
-     "Thank you so much for the inspiration..",
-     "Thank you so much Guruma...",
-     "Thank you so much Guru Maa, Need Your blessings for this beautiful journey. Thank you"
-    ],
-    "lesson_status": "in_review"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Flickr_-_dalbera_-_Henri_Tournier_%28spectacle_de_danse_Kathak%2C_mus%C3%A9e_Guimet%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flickr_-_dalbera_-_Henri_Tournier_%28spectacle_de_danse_Kathak%2C_mus%C3%A9e_Guimet%29.jpg/1280px-Flickr_-_dalbera_-_Henri_Tournier_%28spectacle_de_danse_Kathak%2C_mus%C3%A9e_Guimet%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1600,
+    "height": 1200,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Jean-Pierre Dalbéra from Paris, France / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFlickr_-_dalbera_-_Henri_Tournier_%28spectacle_de_danse_Kathak%2C_mus%C3%A9e_Guimet%29.jpg",
+    "description": "Henri Tournier jouant de la flûte Bansuri lors du spectacle d'Anurekha Ghosh de danse Kathak au Musée Guimet, le samedi 28 mars 2009\nhenritournier.free.fr/\nvoir aussi :\n\nwww.flickr.com/photos/dalbera/3102837243/"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Kathak_dance_India_November_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Kathak_dance_India_November_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 770,
+    "height": 1025,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Adarsh Upadhyay / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathak_dance_India_November_2011.jpg",
+    "description": "Kathak (Hindi: कथक) is one of the eight forms of Indian classical dances, originated from India. This dance form traces its origins to the nomadic bards of ancient northern India, known as Kathakars or storytellers. Its form today contains traces of temple and ritual dances, and the influence of the bhakti movement.\nThe name Kathak is derived from the Sanskrit word katha meaning story, and katthak"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Manisha.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Manisha.JPG/1280px-Manisha.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2640,
+    "height": 2252,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "Thirak India Cultural Society / Wikimedia Commons / CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AManisha.JPG",
+    "description": "'State of Sam' performed by Manisha Gulyani in her Kathak recital"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Kathak_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/48/Kathak_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 960,
+    "height": 640,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Neel Ranjan Mukherjee / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathak_dance.jpg",
+    "description": "holding garland in kathak dance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Kathak_Duet_Performance_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Kathak_Duet_Performance_%285%29.jpg/1280px-Kathak_Duet_Performance_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2000,
+    "height": 1333,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathak_Duet_Performance_%285%29.jpg",
+    "description": "Kathak Duet Performance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Kathak_Facial_Expressions_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Kathak_Facial_Expressions_%2814%29.jpg/1280px-Kathak_Facial_Expressions_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2000,
+    "height": 1333,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathak_Facial_Expressions_%2814%29.jpg",
+    "description": "Kathak Facial Expressions"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Kathak_Rounds_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Kathak_Rounds_%2813%29.jpg/1280px-Kathak_Rounds_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2000,
+    "height": 2000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathak_Rounds_%2813%29.jpg",
+    "description": "Kathak Facial Expressions"
    }
-  ]
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Traditionally involves devotional invocations (vandana) to Hindu deities or formal greetings (salami) in Islamic contexts, requiring respectful cultural observance from practitioners and observers.",
+  "movie_ready": true,
+  "tradition_status": "living"
  },
- "lessons": [
-  {
-   "youtube_id": "kL_m-AnoC74",
-   "url": "https://www.youtube.com/watch?v=kL_m-AnoC74",
-   "title": "Tatkaar (Footwork) Teental - Ekgun, Dugun and Chaugun | Kathak Basic Dance Steps | Lesson 16/222",
-   "channel": "Kathak by Guru Pali Chandra",
-   "analysed_on": "2026-11-22",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "ta-thai-thai-tat-aa-thai-thai-tat",
-   "parts": [
-    {
-     "t": "0:03",
-     "seconds": 3,
-     "segment": "intro",
-     "note": "The teacher introduces the topic of Tatkaar in Teental at different speeds."
-    },
-    {
-     "t": "0:28",
-     "seconds": 28,
-     "segment": "breakdown",
-     "note": "The teacher demonstrates Ekgun (single speed) with the students."
-    },
-    {
-     "t": "0:55",
-     "seconds": 55,
-     "segment": "breakdown",
-     "note": "The teacher demonstrates Dugun (double speed) with the students."
-    },
-    {
-     "t": "1:23",
-     "seconds": 83,
-     "segment": "breakdown",
-     "note": "The teacher demonstrates Tigun (triple speed) with the students."
-    },
-    {
-     "t": "1:51",
-     "seconds": 111,
-     "segment": "breakdown",
-     "note": "The teacher demonstrates Chaugun (quadruple speed) with the students."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Tatkaar",
-     "counts": "16",
-     "description": "Basic footwork in Teental rhythm."
-    }
-   ],
-   "cues": [
-    "Ta-Thai-Thai-Tat",
-    "Aa-Thai-Thai-Tat"
-   ],
-   "teacher_style": "The teacher leads a group of students in a structured, repetitive practice session. She provides clear, rhythmic verbal guidance while demonstrating the steps alongside her students.",
-   "distinctive_method": "The teacher uses a group of students to demonstrate the steps, which is a common practice in traditional dance training.",
-   "what_works": [
-    "The teacher uses a group of students to demonstrate the steps, which helps visualize the movement.",
-    "The rhythmic, repetitive nature of the practice makes it easy to follow along."
-   ],
-   "what_hinders": [
-    "The video lacks close-up shots of the footwork, making it difficult to see the precise movements."
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 10,
-     "topic": "teaching",
-     "observation": "The teacher stands in front of a group of students, all dressed in black, and introduces the lesson.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 28,
-     "end_s": 35,
-     "topic": "movement",
-     "observation": "The teacher and students perform the basic footwork in unison.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 55,
-     "end_s": 60,
-     "topic": "movement",
-     "observation": "The teacher and students perform the footwork at double speed.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 123,
-     "end_s": 130,
-     "topic": "movement",
-     "observation": "The teacher and students perform the footwork at triple speed.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 151,
-     "end_s": 158,
-     "topic": "movement",
-     "observation": "The teacher and students perform the footwork at quadruple speed.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
+ "profile": {
+  "sections": {
+   "origins_and_history": "Kathak traces its origins to ancient northern Indian traveling bards known as Kathakaars who narrated epics through music and movement. The tradition evolved during the Bhakti movement through devotional themes centered on Krishna and subsequently flourished in Mughal royal courts, where Persian elements were integrated. During the 19th century, it experienced a golden age under Nawab Wajid Ali Shah before facing decline during the British Raj due to the anti-nautch movement. Following Indian independence, the art form underwent a major cultural revival and was integrated into modern educational institutions.",
+   "how_it_is_danced": "Kathak is characterized by straight legs and torso, standing in the Uttaptti position with feet in a V shape and arms horizontal with elbows bent. The movement vocabulary combines rapid rhythmic footwork (tatkars) wearing ghungroo ankle bells, circular wrist and arm gestures, expressive facial movements, and rapid spins (chakkars). Performances progress from a slow tempo (vilambit lay) through medium (madhya lay) to fast tempos (drut lay), balancing abstract technical mastery with expressive narrative storytelling.",
+   "music_and_instruments": "Kathak performances are accompanied by Hindustani classical music. Traditional instrumentation includes the tabla or pakhawaj for percussive rhythm, alongside melodic instruments such as the sitar, sarod, sarangi, tambura, and harmonium. Performers also utilize spoken rhythmic syllables known as bol and vocal recitation called padhant to punctuate their technical compositions.",
+   "costume_and_setting": "Female and male dancers traditionally wear a long flared dress over churidar pants, designed to emphasize the visual sweep of rapid spins. Ankle bells (ghungroo) are secured tightly around the lower legs. Stages are typically bare and minimalist, featuring musicians seated downstage and, in Hindu performance contexts, devotional imagery such as Nataraja or Ganesha with burning incense.",
+   "occasions_and_meaning": "Originally performed as a devotional vehicle in temples and sacred spaces to narrate Hindu epics, Kathak later functioned as aristocratic entertainment in Mughal palace durbars. In modern contexts, it is presented as a classical stage performance, balancing spiritual themes of devotion with pure technical virtuosity.",
+   "notable_figures": "Key historical and revival figures include Nawab Wajid Ali Shah, the last Nawab of Oudh who shaped the Lucknow gharana; Ishwari, a Bhakti movement devotee credited with founding the Lucknow lineage; Kalkaprasad Maharaj, who brought Kathak to wider audiences in the early 20th century; and Menaka, a pioneering dancer who created major Kathak ballets in the 1930s.",
+   "regional_variants": "Kathak is divided into major gharanas named after the cities where they evolved: the Jaipur gharana, focused on technical expertise and fast footwork; the Lucknow gharana, emphasizing grace and emotional expression; the Banaras gharana, focusing on footwork and Krishna narratives; and the Raigarh gharana, which amalgamates elements of the major schools. Simplified regional variants include Bhavai and Thumri.",
+   "lineage": "Kathak has survived primarily as an oral tradition passed down through family lineages and the guru-shishya system. In the 20th century, formal academic training was established with the creation of dedicated university departments, such as the Kathak program at Indira Kala Sangeet University."
+  },
+  "claims": [
+   {
+    "text": "Kathak is one of the eight major forms of Indian classical dance.",
+    "source": "https://en.wikipedia.org/wiki/Kathak"
+   },
+   {
+    "text": "Its origin is attributed to the traveling bards in ancient northern India known as Kathakaar.",
+    "source": "https://en.wikipedia.org/wiki/Kathak"
+   },
+   {
+    "text": "Kathak evolved during the Bhakti movement, particularly by incorporating the childhood stories of the Hindu deity Krishna.",
+    "source": "https://en.wikipedia.org/wiki/Kathak"
+   },
+   {
+    "text": "Especially during the Mughal rule, the emperors were patrons of Kathak dance and actively promoted it in their royal courts.",
+    "source": "https://en.wikipedia.org/wiki/Kathak"
+   },
+   {
+    "text": "The Kathak dance form emphasizes rhythmic foot movements, with the ankles adorned with small bells.",
+    "source": "https://en.wikipedia.org/wiki/Kathak"
+   },
+   {
+    "text": "Kathak is mainly found in four styles or schools, called gharana, named after the cities where the Kathak dance tradition evolved.",
+    "source": "https://en.wikipedia.org/wiki/Kathak"
    }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Kathak 3511900193 986f6440f6 b retouched.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Kathak_3511900193_986f6440f6_b_retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kathak_3511900193_986f6440f6_b_retouched.jpg/1280px-Kathak_3511900193_986f6440f6_b_retouched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2342,
+    "height": 2530,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "https://www.flickr.com/photos/payalam/",
+    "description": "Kathak",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathak_3511900193_986f6440f6_b_retouched.jpg",
+    "attribution": "https://www.flickr.com/photos/payalam/ / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Flickr - dalbera - Henri Tournier (spectacle de danse Kathak, musée Guimet).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Flickr_-_dalbera_-_Henri_Tournier_%28spectacle_de_danse_Kathak%2C_mus%C3%A9e_Guimet%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flickr_-_dalbera_-_Henri_Tournier_%28spectacle_de_danse_Kathak%2C_mus%C3%A9e_Guimet%29.jpg/1280px-Flickr_-_dalbera_-_Henri_Tournier_%28spectacle_de_danse_Kathak%2C_mus%C3%A9e_Guimet%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1600,
+    "height": 1200,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Jean-Pierre Dalbéra from Paris, France",
+    "description": "Henri Tournier jouant de la flûte Bansuri lors du spectacle d'Anurekha Ghosh de danse Kathak au Musée Guimet, le samedi 28 mars 2009\nhenritournier.free.fr/\nvoir aussi :\n\nwww.flickr.com/photos/dalbera/3102837243/",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFlickr_-_dalbera_-_Henri_Tournier_%28spectacle_de_danse_Kathak%2C_mus%C3%A9e_Guimet%29.jpg",
+    "attribution": "Jean-Pierre Dalbéra from Paris, France / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Kathak dance India November 2011.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Kathak_dance_India_November_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Kathak_dance_India_November_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 770,
+    "height": 1025,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Adarsh Upadhyay",
+    "description": "Kathak (Hindi: कथक) is one of the eight forms of Indian classical dances, originated from India. This dance form traces its origins to the nomadic bards of ancient northern India, known as Kathakars or storytellers. Its form today contains traces of temple and ritual dances, and the influence of the bhakti movement.\nThe name Kathak is derived from the Sanskrit word katha meaning story, and katthak",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathak_dance_India_November_2011.jpg",
+    "attribution": "Adarsh Upadhyay / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Manisha.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Manisha.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Manisha.JPG/1280px-Manisha.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2640,
+    "height": 2252,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Thirak India Cultural Society",
+    "description": "'State of Sam' performed by Manisha Gulyani in her Kathak recital",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AManisha.JPG",
+    "attribution": "Thirak India Cultural Society / Wikimedia Commons / CC0"
+   },
+   {
+    "title": "File:Kathak dance.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Kathak_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/48/Kathak_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 960,
+    "height": 640,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Neel Ranjan Mukherjee",
+    "description": "holding garland in kathak dance",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathak_dance.jpg",
+    "attribution": "Neel Ranjan Mukherjee / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Kathak Duet Performance (5).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Kathak_Duet_Performance_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Kathak_Duet_Performance_%285%29.jpg/1280px-Kathak_Duet_Performance_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2000,
+    "height": 1333,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Suyash Dwivedi",
+    "description": "Kathak Duet Performance",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathak_Duet_Performance_%285%29.jpg",
+    "attribution": "Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Kathak Facial Expressions (14).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Kathak_Facial_Expressions_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Kathak_Facial_Expressions_%2814%29.jpg/1280px-Kathak_Facial_Expressions_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2000,
+    "height": 1333,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Suyash Dwivedi",
+    "description": "Kathak Facial Expressions",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathak_Facial_Expressions_%2814%29.jpg",
+    "attribution": "Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Kathak Rounds (13).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Kathak_Rounds_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Kathak_Rounds_%2813%29.jpg/1280px-Kathak_Rounds_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2000,
+    "height": 2000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Suyash Dwivedi",
+    "description": "Kathak Facial Expressions",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathak_Rounds_%2813%29.jpg",
+    "attribution": "Suyash Dwivedi / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "tabla",
+    "pakhawaj",
+    "sitar",
+    "sarod",
+    "sarangi",
+    "tambura",
+    "harmonium"
+   ],
+   "vocal_style": "Hindustani vocal accompaniment and spoken rhythmic bol recitation (padhant)",
+   "musical_form": "Hindustani classical music structured around tala cycles",
+   "mood_keywords": [
+    "devotional",
+    "lyrical",
+    "energetic",
+    "dramatic"
+   ],
+   "reference_recordings": [],
+   "sound_description": "Accompanied by Hindustani classical music featuring the percussive clarity of the tabla or pakhawaj, melodic string accompaniment from the sitar or sarangi, and the dancer's spoken rhythmic syllables."
+  },
+  "episode_brief": {
+   "title_hook": "The Storyteller's Bells",
+   "logline": "Explore North India's classical dance of lightning-fast footwork, rapid spins, and ancient storytelling.",
+   "beats": [
+    "Introduction of the Kathakaar bards and ancient epics",
+    "Demonstration of the Uttaptti posture and ghungroo ankle bells",
+    "Executing slow tatkar footwork and accelerating to drut lay tempo",
+    "Performing rapid chakkars (spins)",
+    "Expressive abhinaya and hand gestures for storytelling"
+   ],
+   "visual_motifs": [
+    "Ankle bells (ghungru) tied around ankles",
+    "Flowing long dress flaring during spins",
+    "Expressive eyes and hand mudras"
+   ],
+   "music_cue": "Opening tabla beats followed by sitar melody and spoken padhant"
+  },
+  "connections": [
+   {
+    "name": "Bharatanatyam",
+    "relation": "sibling",
+    "note": "Shares classical Indian dance roots, postural stances, and hasta mudras."
+   },
+   {
+    "name": "Thumri",
+    "relation": "influence",
+    "note": "Musical and lyrical genre closely associated with expressive abhinaya in Kathak."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-03T12:47:21Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 5,
+  "of": 6,
+  "missing": [
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   }
+  ],
+  "via": {
+   "rhythm": "lesson",
+   "study_video": "lesson"
   }
- ],
- "fingerprint": "a5f15a69e1bdb36c",
- "updated": "2026-11-22"
+ },
+ "teaching_withheld": "Traditionally involves devotional invocations (vandana) to Hindu deities or formal greetings (salami) in Islamic contexts, requiring respectful cultural observance from practitioners and observers.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 4,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/kathak.json"
+ },
+ "fingerprint": "476f8e25c0281b3e",
+ "updated": "2026-12-03"
 }

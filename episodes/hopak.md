@@ -1,8 +1,8 @@
 # Hopak — episode pack
 
-*Status: draft · built 2026-12-02 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-03 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; posture, arms and hands; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; posture, arms and hands
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A professional Ukrainian folk dance ensemble member
@@ -114,7 +114,7 @@ NARRATION: Step 1: Prysiadka (squatting kicks)
 NARRATION: Step 2: Strybky (acrobatic jumps)
 NARRATION: Footwork from the sources: Squatting sequences and quick steps
 NARRATION: Drill: Rhythmic stepping
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -136,11 +136,13 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: dancing with curved back
+NARRATION: Teachers of this dance warn against: looking down at feet
+NARRATION: Teachers of this dance warn against: blocking space between knees and stomach with hands
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rhythmic clapping and upper body swaying to 2/4 music. · For children: Circle dance game focusing on simple hopping and following a leader.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated rhythmic clapping and upper body swaying to 2/4 music. · For children: Circle dance game focusing on simple hopping and following a leader. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -183,7 +185,7 @@ NEEDS: tempo
 NARRATION: Step 1: Prysiadka (squatting kicks)
 NARRATION: Step 2: Strybky (acrobatic jumps)
 NARRATION: Drill: Pair movement
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -208,11 +210,13 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: dancing with curved back
+NARRATION: Teachers of this dance warn against: looking down at feet
+NARRATION: Teachers of this dance warn against: blocking space between knees and stomach with hands
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rhythmic clapping and upper body swaying to 2/4 music. · For children: Circle dance game focusing on simple hopping and following a leader.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated rhythmic clapping and upper body swaying to 2/4 music. · For children: Circle dance game focusing on simple hopping and following a leader. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -255,7 +259,7 @@ NEEDS: tempo
 NARRATION: Step 1: Strybky (acrobatic jumps)
 NARRATION: Step 2: Unison footwork for women
 NARRATION: Drill: Squatting mechanics
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -279,11 +283,13 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: dancing with curved back
+NARRATION: Teachers of this dance warn against: looking down at feet
+NARRATION: Teachers of this dance warn against: blocking space between knees and stomach with hands
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rhythmic clapping and upper body swaying to 2/4 music. · For children: Circle dance game focusing on simple hopping and following a leader.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated rhythmic clapping and upper body swaying to 2/4 music. · For children: Circle dance game focusing on simple hopping and following a leader. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -325,9 +331,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 178 tutorial(s) of the folk-circle family studied · videos studied: 178
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; 1-2-3-4-5-6-7-8; putar
+Demonstration: views used by most teachers: side, front; tempo progression: slow → full
+Cues: always straight back; always look in front of you
+Common mistakes the studied teachers name: dancing with curved back; looking down at feet; blocking space between knees and stomach with hands
 
 Sources (2): https://en.wikipedia.org/wiki/Hopak; https://archive.org/details/voropaj

@@ -134,5 +134,27 @@
   ],
   "distinctive_method": "Integrating traditional dance aerobic conditioning directly onto an outdoor sandy surface with no prior slow breakdown."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-03T13:47:50Z",
+  "window": {
+   "start_s": 6,
+   "end_s": 486,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "status": "no_counts"
+ }
 }

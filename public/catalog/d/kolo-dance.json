@@ -114,6 +114,33 @@
    "checked_at": "2026-12-02T08:20:41Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "HdcACqkWwg4",
+    "title": "Kolo Dance Lesson",
+    "channel": "SimplySlavic",
+    "level": "general",
+    "pos": 2,
+    "neg": 0,
+    "ratio": 2.0,
+    "evidence": [
+     "This is sooo good thank you so much!! I know the steps approximately but always start stumbling at some point, it really helped to hear the weight distribution",
+     "Thank you so much for sharing! Could you please let me know the name of the song? Many thanks"
+    ],
+    "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "NPUky7t8yE8",
+    "title": "Uzicko kolo koraci za pocetnike - NAUCI KOLO",
+    "channel": "Nauči Kolo",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "bulgarian-folk-dance",
    "pembe",
@@ -395,10 +422,98 @@
    }
   ],
   "via": {
-   "study_video": "performance"
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "beS6Kp2LT8I",
+   "url": "https://www.youtube.com/watch?v=beS6Kp2LT8I",
+   "title": "Vlasko kolo koraci za pocetnike - NAUCI KOLO",
+   "channel": "Nauči Kolo",
+   "analysed_on": "2026-12-03",
+   "level": "beginner",
+   "language": "sr",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Introduction to Vlasko kolo and its 8-beat structure"
+    },
+    {
+     "t": "0:17",
+     "seconds": 17,
+     "segment": "breakdown",
+     "note": "Breaking down the first three counts to the right with cross behind"
+    },
+    {
+     "t": "0:39",
+     "seconds": 39,
+     "segment": "breakdown",
+     "note": "Adding a hop at the end of the sequence"
+    },
+    {
+     "t": "1:00",
+     "seconds": 60,
+     "segment": "breakdown",
+     "note": "Adding front hop on the left foot"
+    },
+    {
+     "t": "3:02",
+     "seconds": 182,
+     "segment": "full_demo",
+     "note": "Demonstrating the entire 8-beat sequence combined"
+    },
+    {
+     "t": "4:29",
+     "seconds": 269,
+     "segment": "music_practice",
+     "note": "Practicing the steps to traditional accordion music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Vlasko kolo basic",
+     "counts": "1-8",
+     "description": "Three steps to the right with cross behinds, followed by hops and weight changes over 8 counts"
+    }
+   ],
+   "cues": [
+    "hajmo zajedno",
+    "prvi, drugi, treći, poskok",
+    "idemo još jednom"
+   ],
+   "teacher_style": "The instructor demonstrates footwork from behind, speaking calmly in Serbian while breaking down counts and steps. He systematically builds combinations through repetition and clear verbal prompting.",
+   "distinctive_method": "The instructor performs every step facing away from the camera in the same direction as the viewer, matching feet directly without mirror image confusion.",
+   "what_works": [
+    "Counting out loud continuously",
+    "Repeating each section multiple times",
+    "Practicing with actual music at the end"
+   ],
+   "what_hinders": [
+    "Lack of front-facing instruction or mirrored angles"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 5,
+     "topic": "movement",
+     "observation": "Instructor demonstrating footwork from behind in a studio",
+     "viewpoint": "back",
+     "cannot_infer": "facial expression or front view",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "HdcACqkWwg4",
@@ -458,6 +573,6 @@
   "polished": false,
   "file": "episodes/kolo-dance.json"
  },
- "fingerprint": "93f80e3692dc5cff",
- "updated": "2026-12-02"
+ "fingerprint": "1944d999e558d870",
+ "updated": "2026-12-03"
 }

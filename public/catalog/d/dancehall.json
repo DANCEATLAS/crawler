@@ -459,19 +459,16 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
   }
@@ -549,6 +546,136 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "CPFfZxM1bMY",
+   "url": "https://www.youtube.com/watch?v=CPFfZxM1bMY",
+   "title": "Learn 5 Dancehall Moves for Carnival (Needle Eye, Knock It, Shook It Up) | Chop Daily",
+   "channel": "Chop Daily",
+   "analysed_on": "2026-12-03",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Instructor introduces herself and the five dancehall steps for carnival."
+    },
+    {
+     "t": "0:11",
+     "seconds": 11,
+     "segment": "breakdown",
+     "note": "Detailed breakdown and practice of the first move, Needle Eye."
+    },
+    {
+     "t": "1:17",
+     "seconds": 77,
+     "segment": "music_practice",
+     "note": "Demonstration of Needle Eye with music."
+    },
+    {
+     "t": "2:41",
+     "seconds": 161,
+     "segment": "breakdown",
+     "note": "Detailed breakdown and practice of the second move, Knock It."
+    },
+    {
+     "t": "4:10",
+     "seconds": 250,
+     "segment": "music_practice",
+     "note": "Demonstration of Knock It with music."
+    },
+    {
+     "t": "5:32",
+     "seconds": 332,
+     "segment": "breakdown",
+     "note": "Detailed breakdown and practice of the third move, Out Deh."
+    },
+    {
+     "t": "6:44",
+     "seconds": 404,
+     "segment": "music_practice",
+     "note": "Demonstration of Out Deh with music."
+    },
+    {
+     "t": "7:26",
+     "seconds": 446,
+     "segment": "breakdown",
+     "note": "Detailed breakdown of the fourth move, All Season."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Needle Eye",
+     "counts": "1-2-3-4"
+    },
+    {
+     "name": "Knock It",
+     "counts": "1-2-3-4"
+    },
+    {
+     "name": "Out Deh",
+     "counts": "1-2-3-4"
+    },
+    {
+     "name": "All Season",
+     "counts": "1-2-3-4"
+    }
+   ],
+   "cues": [
+    "Move your legs like this",
+    "Take it from the foundation",
+    "Slowly again",
+    "Jump into it"
+   ],
+   "images": [
+    "like a balloon and pop pop"
+   ],
+   "teacher_style": "The instructor breaks down each Dancehall move step-by-step, starting slowly from the foundation and gradually building up tempo. She repeats explanations and encourages learners to practice at their own comfort level.",
+   "distinctive_method": "Breaking down intricate street dance steps into foundational leg placement before adding hip rolls and upper body styling.",
+   "what_works": [
+    "Clear verbal explanations paired with slow demonstrations from the back view",
+    "Gradual acceleration from slow practice to full speed with music"
+   ],
+   "what_hinders": [
+    "Lack of explicit verbal counts during some demonstrations"
+   ],
+   "evidence": [
+    {
+     "start_s": 18,
+     "end_s": 36,
+     "topic": "movement",
+     "observation": "Instructor demonstrates leg and waist movements facing away from the camera.",
+     "viewpoint": "back, unknown if mirrored",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 40,
+     "end_s": 55,
+     "topic": "teaching",
+     "observation": "Instructor repeats the movement slowly while providing verbal cues.",
+     "viewpoint": "back, unknown if mirrored",
+     "cannot_infer": "precise muscular tension",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 246,
+     "end_s": 253,
+     "topic": "movement",
+     "observation": "Instructor demonstrates a jumping and winding motion facing the front.",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "foot pressure on the wooden deck",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -560,6 +687,6 @@
   "polished": false,
   "file": "episodes/dancehall.json"
  },
- "fingerprint": "00bef92aab53890a",
- "updated": "2026-12-02"
+ "fingerprint": "7c588cf1ae080699",
+ "updated": "2026-12-03"
 }

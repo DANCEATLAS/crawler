@@ -1,13 +1,97 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "provocative pelvic movements"
+        ],
+        "counts": "not described in sources",
+        "duration_minutes": "15",
+        "game_version": "A rhythm-following game focusing on geometric shapes like the square and playful animal-inspired postures."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "rapid leg maneuvers",
+          "deep pelvic oscillations",
+          "180-degree body rotations"
+        ],
+        "counts": "not described in sources",
+        "seated_version": "Seated upper-body version focusing on arm placements and torso undulations.",
+        "standing_version": "Supported standing version with reduced range of motion in hips and legs.",
+        "tempo_and_range": "Reduced tempo and gentle range of motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "various postures to enhance physical expressiveness, square équerre posture",
+      "difficulty": "intermediate",
+      "footwork": "rapid leg maneuvers, 180-degree body rotations",
+      "formation_and_space": "stage performances and group dance configurations in Kinshasa clubs",
+      "hips_and_torso": "pronounced pelvic oscillations, undulating movements referred to as the snake",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "upright with postures inspired by judokas and macaque monkeys",
+      "signature_moves": [
+        {
+          "description": "A choreographic posture creating a specific geometric body shape resembling a table.",
+          "name": "Équerre (Square)"
+        },
+        {
+          "description": "Undulating body movements.",
+          "name": "Snake"
+        }
+      ],
+      "tempo_feel": "fast-paced",
+      "what_to_avoid": "obscene or overly provocative pelvic movements that drew government bans"
+    },
+    "music_profile": {
+      "instruments": [
+        "electric guitars",
+        "drum kit"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "high-energy",
+        "exuberant",
+        "fast-paced"
+      ],
+      "musical_form": "générique songs",
+      "reference_recordings": [
+        {
+          "artist": "JB Mpiana",
+          "title": "Ndombolo"
+        },
+        {
+          "artist": "Koffi Olomide",
+          "title": "Loi"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Driven by electric guitars, a driving drum kit, and the rhythmic vocal animations of the atalaku, creating an exuberant dance-oriented sebene segment.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "lead and backing vocals, atalaku's animations"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Pelvic oscillations",
+        "Rapid leg maneuvers",
+        "Équerre (square) posture",
+        "180-degree body rotations",
+        "Snake undulating movements"
+      ],
+      "formation": "Group dance configurations and stage performances",
+      "level_notes": "Intermediate to advanced due to high physical energy and fast tempo.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "030a772266986669167771d7c58e4e96a6001db9f70616e229cd33ee5ed298b5",
+  "fingerprint": "1e85b08f6e959b33e8f3c9644dfc81b3bcbf97a8763c828c03de0e9e104dd5f1",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +99,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "music_structure: meter, rhythm_pattern",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +116,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact counting structures used by dancers during the générique sebene sections? Evidence needed: Detailed masterclass video breakdowns or oral instruction transcriptions from Kinshasa choreographers."
     ]
   },
   "id": "atlas:ndombolo",
@@ -45,8 +128,18 @@
   ],
   "music_options": [],
   "name": "Ndombolo",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "885b1e3b70f0bdaa",
+      "next_evidence": "Detailed masterclass video breakdowns or oral instruction transcriptions from Kinshasa choreographers.",
+      "question": "What are the exact counting structures used by dancers during the générique sebene sections?",
+      "source": "https://en.wikipedia.org/wiki/Ndombolo",
+      "status": "candidate_unreviewed",
+      "why_needed": "Essential for precise interactive teaching units and step synchronization."
+    }
+  ],
+  "research_file": "research_results/ndombolo.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +151,9 @@
   "slug": "ndombolo",
   "sources": [
     "https://en.wikipedia.org/wiki/Ndombolo",
-    "https://www.africanmusiclibrary.org/genre/Ndombolo"
+    "https://www.wikidata.org/wiki/Q3337494",
+    "https://fr.wikipedia.org/wiki/Ndombolo",
+    "https://es.wikipedia.org/wiki/Ndombolo"
   ],
   "state": "researching",
   "video_evidence": [

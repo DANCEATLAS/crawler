@@ -1,6 +1,6 @@
 # Reggaeton — episode pack
 
-*Status: draft · built 2026-12-02 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-03 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed reference footage
 
@@ -146,6 +146,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid stiff upright posture; the dance requires fluid hip and lower back movement.
 NARRATION: Teachers of this dance warn against: stretching knees which blocks the body
 NARRATION: Teachers of this dance warn against: keeping arms stiff without movement
+NARRATION: Teachers of this dance warn against: being right in front of each other making movement impossible
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform hip circles and rhythmic torso sways while seated; use hands on thighs for stability. · For children: Musical Statues: Dance to the dembow beat and freeze when the 'kick' stops.
 MUSIC: silence
@@ -219,6 +220,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid stiff upright posture; the dance requires fluid hip and lower back movement.
 NARRATION: Teachers of this dance warn against: stretching knees which blocks the body
 NARRATION: Teachers of this dance warn against: keeping arms stiff without movement
+NARRATION: Teachers of this dance warn against: being right in front of each other making movement impossible
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform hip circles and rhythmic torso sways while seated; use hands on thighs for stability. · For children: Musical Statues: Dance to the dembow beat and freeze when the 'kick' stops.
 MUSIC: silence
@@ -293,6 +295,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Avoid stiff upright posture; the dance requires fluid hip and lower back movement.
 NARRATION: Teachers of this dance warn against: stretching knees which blocks the body
 NARRATION: Teachers of this dance warn against: keeping arms stiff without movement
+NARRATION: Teachers of this dance warn against: being right in front of each other making movement impossible
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform hip circles and rhythmic torso sways while seated; use hands on thighs for stability. · For children: Musical Statues: Dance to the dembow beat and freeze when the 'kick' stops.
 MUSIC: silence
@@ -338,10 +341,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4 / 5-6-7-8
 Demonstration: views used by most teachers: front, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: heels in  out; side to side; three side steps; forward  back; back steps
-Common mistakes the studied teachers name: stretching knees which blocks the body; keeping arms stiff without movement
+Cues: heels in  out; side to side; three side steps; forward  back; back steps; go back and forward and circle; stay close to each other; hold the lady so she can know
+Common mistakes the studied teachers name: stretching knees which blocks the body; keeping arms stiff without movement; being right in front of each other making movement impossible; not staying close enough for body connection
 
 Sources (6): https://en.wikipedia.org/wiki/Reggaeton; https://www.wikidata.org/wiki/Q202930; https://es.wikipedia.org/wiki/Reguetón; https://fr.wikipedia.org/wiki/Reggaeton; https://pt.wikipedia.org/wiki/Reggaeton; https://de.wikipedia.org/wiki/Reggaeton

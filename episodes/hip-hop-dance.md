@@ -1,8 +1,8 @@
 # Hip-Hop Dance — episode pack
 
-*Status: draft · built 2026-12-02 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-03 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A seasoned crew member grounded in street preservation and dance history
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Toprock standing footwork
 NARRATION: Drop from standing to floor
-NARRATION: Count it: .
+NARRATION: Count it: 5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 5-6-7-8.
 NARRATION: Rhythm pattern: A break beat formed by looping a rhythmic, musical interlude of a song to extend the instrumental solo..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,9 +121,10 @@ NARRATION: Step 1: Toprock standing footwork
 NARRATION: Step 2: Drop from standing to floor
 NARRATION: Footwork from the sources: Toprock standing steps, floor-oriented downrock footwork, gliding, and tiptoe balancing.
 NARRATION: Drill: Step-touch rhythms
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Basic floor downrock
@@ -131,6 +132,7 @@ NARRATION: Step 4: Upper-body popping hit
 NARRATION: Drill: Basic toprock standing footwork
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -142,14 +144,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: moving too fast
+NARRATION: Teachers of this dance warn against: not isolating the rib cage
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body waving, tutting, and arm-locking patterns performed to a reduced tempo. · For children: A call-and-response cypher game where children take turns executing short character freezes or social party steps.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body waving, tutting, and arm-locking patterns performed to a reduced tempo. · For children: A call-and-response cypher game where children take turns executing short character freezes or social party steps. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -180,7 +183,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 5-6-7-8.
 NARRATION: Rhythm pattern: A break beat formed by looping a rhythmic, musical interlude of a song to extend the instrumental solo..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -191,9 +194,10 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Locking pause and point
 NARRATION: Drill: Drop from standing to floor
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Toprock: Footwork-oriented steps performed while standing up.
@@ -202,6 +206,7 @@ NARRATION: Drill: Basic 6-step footwork
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -213,14 +218,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: moving too fast
+NARRATION: Teachers of this dance warn against: not isolating the rib cage
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body waving, tutting, and arm-locking patterns performed to a reduced tempo. · For children: A call-and-response cypher game where children take turns executing short character freezes or social party steps.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body waving, tutting, and arm-locking patterns performed to a reduced tempo. · For children: A call-and-response cypher game where children take turns executing short character freezes or social party steps. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular cyphers formed by spectators and linear Apache Line crew setups.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -251,7 +257,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 5-6-7-8.
 NARRATION: Rhythm pattern: A break beat formed by looping a rhythmic, musical interlude of a song to extend the instrumental solo..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -263,9 +269,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Upper-body popping hit
 NARRATION: Step 2: Locking pause and point
 NARRATION: Drill: Muscle contraction popping hits
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Freezes: Stylish poses done on your hands.
@@ -275,6 +282,7 @@ NARRATION: Drill: Locking points and pauses
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -286,14 +294,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: moving too fast
+NARRATION: Teachers of this dance warn against: not isolating the rib cage
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body waving, tutting, and arm-locking patterns performed to a reduced tempo. · For children: A call-and-response cypher game where children take turns executing short character freezes or social party steps.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body waving, tutting, and arm-locking patterns performed to a reduced tempo. · For children: A call-and-response cypher game where children take turns executing short character freezes or social party steps. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular cyphers formed by spectators and linear Apache Line crew setups.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -332,9 +341,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 108 tutorial(s) of the street-urban family studied · videos studied: 108
-Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; step touch; one two three four; bend your knees; side to side; cross; one and two; let's go; lock your arms; heel toe; side step; slide to close
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 5-6-7-8
+Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 2
+Cues: step out with your left foot; give me a cute criss-cross; pull it in; roll it on down; drive the car
+Common mistakes the studied teachers name: moving too fast; not isolating the rib cage
 
 Sources (7): https://en.wikipedia.org/wiki/Hip-hop_dance; https://www.wikidata.org/wiki/Q2071053; https://es.wikipedia.org/wiki/Hip-hop_(baile); https://fr.wikipedia.org/wiki/Danse_hip-hop; https://pt.wikipedia.org/wiki/Dança_hip-hop; https://it.wikipedia.org/wiki/Danza_hip_hop; https://archive.org/details/ERIC_EJ1068659

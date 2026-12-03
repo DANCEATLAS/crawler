@@ -211,6 +211,7 @@
   ],
   "related_slugs": [
    "raqs-sharqi",
+   "raqs-sharqi-egypt",
    "saidi",
    "tahtib"
   ]
@@ -572,6 +573,176 @@
  },
  "lessons": [
   {
+   "youtube_id": "6ur6ge5fvk0",
+   "url": "https://www.youtube.com/watch?v=6ur6ge5fvk0",
+   "title": "Belly Dance Tutorial For Beginners!! Lesson 1 | Posture and Chest Circles | Dance with Meher Malik",
+   "channel": "Studio Banjara",
+   "analysed_on": "2026-12-03",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "side-up-side-down",
+   "parts": [
+    {
+     "t": "0:07",
+     "seconds": 7,
+     "segment": "intro",
+     "note": "Introduction to the lesson on posture and chest circles"
+    },
+    {
+     "t": "0:24",
+     "seconds": 24,
+     "segment": "breakdown",
+     "note": "Explanation of posture point 1: shoulders and upper body"
+    },
+    {
+     "t": "1:01",
+     "seconds": 61,
+     "segment": "breakdown",
+     "note": "Explanation of hip and tailbone positioning"
+    },
+    {
+     "t": "1:48",
+     "seconds": 108,
+     "segment": "breakdown",
+     "note": "Explanation of knee and foot alignment"
+    },
+    {
+     "t": "2:26",
+     "seconds": 146,
+     "segment": "breakdown",
+     "note": "Explanation of chest circles components: lift, drop, and glide"
+    },
+    {
+     "t": "2:36",
+     "seconds": 156,
+     "segment": "breakdown",
+     "note": "Chest lift and drop breakdown"
+    },
+    {
+     "t": "3:40",
+     "seconds": 220,
+     "segment": "breakdown",
+     "note": "Chest glide breakdown"
+    },
+    {
+     "t": "4:46",
+     "seconds": 286,
+     "segment": "breakdown",
+     "note": "Putting chest lift/drop and chest glide together into chest circles"
+    },
+    {
+     "t": "6:40",
+     "seconds": 400,
+     "segment": "music_practice",
+     "note": "Practicing chest circles with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Posture",
+     "description": "Standing posture with neutral shoulders, tucked tailbone, and comfortable knees"
+    },
+    {
+     "name": "Chest Lift and Drop",
+     "counts": "up / down",
+     "description": "Isolating the upper abdomen and middle back to lift and drop the chest"
+    },
+    {
+     "name": "Chest Glide",
+     "counts": "side / side",
+     "description": "Moving the chest side to side using lat muscles without moving shoulders or hips"
+    },
+    {
+     "name": "Chest Circles",
+     "counts": "side-up-side-down",
+     "description": "Combining chest lift, drop, and glides into a continuous circular motion"
+    }
+   ],
+   "cues": [
+    "Shoulders up, push back, and drop down",
+    "Tailbone tucked under",
+    "Tailbone down, pelvic floor up",
+    "Chest lift and drop",
+    "Chest glide side to side"
+   ],
+   "images": [
+    "Drawing a stroke from one point to the next one"
+   ],
+   "common_mistakes": [
+    "Chest gets lifted during shoulder rolls",
+    "Overengaging glute muscles",
+    "Knees pointing outwards or dropping inwards",
+    "Moving shoulders or hips during chest lifts",
+    "Moving shoulders during chest glides"
+   ],
+   "safety": [
+    "Make sure you are standing in an absolutely comfortable position",
+    "Make sure you don't overengage your glute muscles"
+   ],
+   "teacher_style": "The teacher explains posture and isolation mechanics clearly, breaking down each torso movement into component parts. She alternates between front and side views to demonstrate correct alignment and muscle engagement.",
+   "distinctive_method": "Breaking down torso isolations into distinct anatomical regions (upper abdomen, middle back, lats) and prescribing specific muscle checks like two-finger tests on the sternum.",
+   "what_works": [
+    "Clear component breakdown of complex torso isolations",
+    "Demonstration from both front and side angles",
+    "Contrasting correct movement with common errors"
+   ],
+   "what_hinders": [
+    "Dense technical explanations without rhythm counts for beginners"
+   ],
+   "evidence": [
+    {
+     "start_s": 7,
+     "end_s": 24,
+     "topic": "teaching",
+     "observation": "Teacher stands facing front in instructional setting, introducing lesson topic.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "unknown",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 50,
+     "end_s": 60,
+     "topic": "movement",
+     "observation": "Teacher turns to side profile to demonstrate shoulder and upper body posture.",
+     "viewpoint": "side, unmirrored",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 101,
+     "end_s": 116,
+     "topic": "movement",
+     "observation": "Close-up on torso and hips from side angle showing tailbone tuck.",
+     "viewpoint": "side, unmirrored",
+     "cannot_infer": "pelvic floor muscle contraction details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 148,
+     "end_s": 160,
+     "topic": "movement",
+     "observation": "Camera pans down to show knee and foot alignment from front view.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "floor grip",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 236,
+     "end_s": 258,
+     "topic": "movement",
+     "observation": "Teacher demonstrates chest lift and drop using hand gestures on upper abdomen.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "internal muscle activation",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "EnA1R25vK_4",
    "url": "https://www.youtube.com/watch?v=EnA1R25vK_4",
    "title": "How to Do the Basic Egyptian | Belly Dancing",
@@ -855,6 +1026,6 @@
   "polished": false,
   "file": "episodes/belly-dance.json"
  },
- "fingerprint": "03e7b7aa0cf52fbc",
- "updated": "2026-12-02"
+ "fingerprint": "e1d061c9f730b9f2",
+ "updated": "2026-12-03"
 }

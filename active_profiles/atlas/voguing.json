@@ -1,0 +1,179 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Floor-level acrobatic dips",
+          "High-impact joint twists"
+        ],
+        "counts": "8-count phrasing for structured poses.",
+        "duration_minutes": "15",
+        "game_version": "A statuesque modeling freeze game mimicking fashion magazine covers on musical cues."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep floor dips",
+          "Knee-heavy duckwalking",
+          "Rapid joint contortions"
+        ],
+        "counts": "4/4 count matching steady moderate beats.",
+        "seated_version": "Seated upper-body hand performance and model pose styling from a stable chair.",
+        "standing_version": "Supported standing model poses without floor dips or deep squats.",
+        "tempo_and_range": "Reduced tempo with controlled arm extensions and modified range of motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Rigid linear arm placements, hand illusions, tutting, locking, and dramatic hand performance to throw shade.",
+      "difficulty": "advanced",
+      "footwork": "Precise steps including catwalking, duckwalking, and spins with dramatic floor dips.",
+      "formation_and_space": "Duels between rivals, linear formations, and runway-like walking paths across the ballroom floor.",
+      "hips_and_torso": "Exaggerated hip sashes, side-to-side thrusts, and torso twists mimicking fashion models.",
+      "levels_and_jumps": "Shifts from high standing poses and catwalking down to intricate floorwork and dramatic dips.",
+      "partnering": "Competitive duels where rivals pin each other or face off in structured categories.",
+      "posture": "Angular, linear, and rigid upper body contrasting with extreme fluidity in Vogue Femme.",
+      "signature_moves": [
+        {
+          "description": "A ground-level stunt executed by spiraling down, extending one leg, and landing on the beat.",
+          "name": "Dip"
+        },
+        {
+          "description": "Squatting on the heels and kicking the feet out while moving forward on the beat.",
+          "name": "Duckwalk"
+        }
+      ],
+      "tempo_feel": "Fast, punctuated by sharp musical accents and dynamic shifts between speed and control.",
+      "what_to_avoid": "Avoid placing excessive unprotected weight on knees during floor dips to prevent joint injury."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "extravagant",
+        "camp",
+        "energetic",
+        "fierce"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "Madonna",
+          "title": "Vogue"
+        },
+        {
+          "artist": "Malcolm McLaren",
+          "title": "Deep in Vogue"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Driven by pulsing house rhythms and punctuated by sharp metallic crashes and vocal prompts that accent rapid physical drops.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Hold static fashion magazine poses with angular arm placements",
+        "Execute a catwalk with crossed feet and side-to-side hip sashes",
+        "Perform a duckwalk by squatting on heels and kicking feet forward on the beat",
+        "Execute hand performance illusions to frame the face",
+        "Perform a floor spin and drop into a dip on the musical accent"
+      ],
+      "formation": "Individual head-to-head duels, runway walking paths, or structured circle formations during ball competitions",
+      "level_notes": "Beginners start with basic model poses and hand framing before progressing to catwalking and advanced floorwork or dips.",
+      "rhythm": "Driven by 4/4 electronic house beats with sharp accents on downbeats and metallic crashes"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "a97ed573a79e751652fdfc96a3ca77eba0302d7518016a5c571726dbc8f41efb",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific acoustic frequency markers that define the HA! sound cue across different house music subgenres? Evidence needed: Audio spectrographic analysis of classic ballroom tracks."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How can automated pose estimation capture the precise angular geometry of New Way arm contortions without losing fluid transitions? Evidence needed: Multi-camera motion capture data from professional ballroom practitioners."
+    ]
+  },
+  "id": "atlas:voguing",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Vogue",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "165b14f8fec70092",
+      "next_evidence": "Multi-camera motion capture data from professional ballroom practitioners.",
+      "question": "How can automated pose estimation capture the precise angular geometry of New Way arm contortions without losing fluid transitions?",
+      "source": "https://en.wikipedia.org/wiki/Vogue_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "New Way voguing involves rapid joint clicks and geometric illusions that standard 2D skeletal tracking frequently misinterprets."
+    },
+    {
+      "domain": "research",
+      "id": "04e88a0b8dbf6033",
+      "next_evidence": "Audio spectrographic analysis of classic ballroom tracks.",
+      "question": "What are the specific acoustic frequency markers that define the HA! sound cue across different house music subgenres?",
+      "source": "https://en.wikipedia.org/wiki/Vogue_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Accurate real-time feedback for dips requires precise synchronization with musical metallic crashes."
+    }
+  ],
+  "research_file": "research_results/voguing.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "voguing",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vogue_(dance)",
+    "https://www.wikidata.org/wiki/Q1112128",
+    "https://es.wikipedia.org/wiki/Vogue_(baile)",
+    "https://fr.wikipedia.org/wiki/Vogue_(danse)",
+    "https://pt.wikipedia.org/wiki/Vogue_(dança)",
+    "https://de.wikipedia.org/wiki/Vogue_(Tanz)",
+    "https://archive.org/details/MazesAndLabyrinths",
+    "https://archive.org/details/TheEarlyChristiansInRome",
+    "https://archive.org/details/AHistoryOfPenanceV2"
+  ],
+  "state": "researching",
+  "video_evidence": [
+    {
+      "file": "pedagogy/videos/pFB7otywSTc.json",
+      "status": "candidate_unreviewed",
+      "url": "https://www.youtube.com/watch?v=pFB7otywSTc"
+    }
+  ]
+}

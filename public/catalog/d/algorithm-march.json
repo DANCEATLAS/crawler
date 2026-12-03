@@ -29,6 +29,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Algorithm_March",
   "wikidata_qid": "Q4724356",
   "unesco": false,
+  "hero_video_youtube_id": "Vmek7LXahRs",
+  "video_stack": [
+   {
+    "youtube_id": "Vmek7LXahRs",
+    "role": "hero",
+    "title": "Algorithm March - Improv in Toronto",
+    "channel": "ImprovInToronto",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -49,7 +59,16 @@
    }
   ],
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-03T13:12:49Z",
+   "soft_fail": [
+    "hd",
+    "camera_ok"
+   ]
+  }
  },
  "profile": {
   "sections": {
@@ -212,7 +231,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -232,10 +251,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -249,11 +264,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/algorithm-march.json"
  },
- "fingerprint": "ab5f6191172c907c",
- "updated": "2026-12-02"
+ "fingerprint": "1ab0bdf3c76753a1",
+ "updated": "2026-12-03"
 }

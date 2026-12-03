@@ -1,0 +1,830 @@
+{
+ "slug": "milonga-dance",
+ "name": "Milonga (dance)",
+ "pack_version": "e2",
+ "built_at": "2026-12-03T14:33:23Z",
+ "researched_at": "2026-12-03T11:46:32Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A precise, historically grounded dance historian and tango instructor focusing on rustic phrasing and relaxation.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Milonga (dance)"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Milonga (dance)",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Fast, Rustic Roots of Milonga",
+     "This is Milonga (dance). 19th century."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Milonga (dance) · Argentina · 19th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Milonga has deep African roots, with the term originating from Kimbundu and Ki-Kongo words meaning \"argument\" or \"lines of dancers\".",
+     "Portuguese officials in Angola encountered the term around 1630.",
+     "In the 1870s-1900, milonga was danced by the lower classes of Buenos Aires, associated with markets, cart-driver wakes, and whorehouses."
+    ],
+    "on_screen": [
+     "Map: Argentina · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally associated with lower-class Buenos Aires society, cart-driver wakes, and marginalized groups like compadres and compadritos.",
+     "Associated with verbal rebellion and argument based on its linguistic roots, and heavily frowned upon by high society.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Milonga incorporates basic Argentine tango elements with greater bodily relaxation, faster movement, and fewer pauses.",
+     "It is divided into styles such as milonga lisa (stepping on every beat) and milonga con traspié (using double-time weight changes).",
+     "Movement includes syncopated rhythms across 8 counts, candombe-derived quebradas (jerky contortions), ironical tiny steps or jumps, and cortes (suggestive pauses).",
+     "Watch for Quebradas, Cortes."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Danced together in a more compact space without needing to run fast"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Milonga music features a syncopated beat across 8 counts with accents on the 1st (or 2nd), 4th, 5th, and 7th counts, or a rapid 2/4 tempo described as an excited habanera.",
+     "Historically played on guitars, paper-combs, flutes, harps, violins, and organ-grinders.",
+     "Listen for the guitars, paper-combs, flutes, harps.",
+     "The pulse is 2/4 or 8-count syncopated meter.",
+     "An excited habanera with a syncopated 8-count beat or a rapid 2/4 tempo, featuring a waltz-like tone where the strength of the first beat weakens the fourth."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Syncopated beat with accents on 1st (or 2nd), 4th, 5th, and 7th counts"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Historically danced in lower-class establishments in Buenos Aires, low-life clubs around markets, cart-driver wakes, and later in Parisian dinner clubs, English tourist spots, Atlantic City boardwalks, and train cars."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Robert Farris Thompson, Queen Nzinga, Ventura Lynch, José Gobello, Czar Nicholas II, Kaiser Wilhelm II.",
+     "Argentine milonga and a derivative composition of music and dance used in flamenco, which is rapid, cheerful, and founded on a 2/4 rhythm originating from the payada de contrapunto.",
+     "Derived from African traditions and payada de contrapunto, preceding Argentine tango and sharing connections with the habanera and candombe."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Milonga (dance) is parent of Argentine tango: Milonga is the dance preceding tango, sharing basic elements with greater body relaxation.",
+     "Milonga (dance) is sibling of Habanera: Milonga is described as an excited habanera with doubled time."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Rhythmic walking step on every beat (milonga lisa)",
+     "Traspiés or contrapasos (weight changes from one foot to the other in double time or three steps in two beats)",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how an African-rooted argument evolved into the fast, unforgiving predecessor of Argentine tango.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Execute basic rhythmic walking steps on every beat (milonga lisa).",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Execute basic rhythmic walking steps on every beat (milonga lisa)..",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A precise, historically grounded dance historian and tango instructor focusing on rustic phrasing and relaxation."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Greater relaxation of legs and body compared to tango"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 8-count syncopated meter.",
+      "Rhythm pattern: Syncopated beat with accents on 1st (or 2nd), 4th, 5th, and 7th counts.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Rhythmic walking step on every beat (milonga lisa)",
+      "Step 2: Traspiés or contrapasos (weight changes from one foot to the other in double time or three steps in two beats)",
+      "Footwork from the sources: Rhythmic walking without complicated figures, stepping on every beat (milonga lisa) or executing double-time weight changes (milonga con traspié)",
+      "Drill: Walk to a steady 2/4 or syncopated beat"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Practice relaxed upper body posture with partner connection"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintain continuous movement without pauses"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Mistakes or clumsiness, as the faster pace makes the dance unforgiving"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated rhythmic tapping and upper body weight shifts following the syncopated 8-count beat. · For children: A rhythmic stepping game mimicking tiny animal walks and pauses to match the syncopated beat."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated rhythmic tapping and upper body weight shifts following the syncopated 8-count beat.",
+      "For children: A rhythmic stepping game mimicking tiny animal walks and pauses to match the syncopated beat."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute basic rhythmic walking steps on every beat (milonga lisa)..",
+      "Originally associated with lower-class Buenos Aires society, cart-driver wakes, and marginalized groups like compadres and compadritos.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Master milonga con traspié with double-time weight changes.",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Master milonga con traspié with double-time weight changes..",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A precise, historically grounded dance historian and tango instructor focusing on rustic phrasing and relaxation."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Greater relaxation of legs and body compared to tango"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 8-count syncopated meter.",
+      "Rhythm pattern: Syncopated beat with accents on 1st (or 2nd), 4th, 5th, and 7th counts.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Rhythmic walking step on every beat (milonga lisa)",
+      "Step 2: Traspiés or contrapasos (weight changes from one foot to the other in double time or three steps in two beats)",
+      "Drill: Practice weight changes from one foot to the other in double time"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Quebradas: Improvised, jerky, semi-athletic contortions",
+      "Cortes: A suggestive pause or sudden break in the figures of the dance",
+      "Drill: Execute three steps in two beats"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Incorporate tiny exaggerated steps and playful directional shifts"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Mistakes or clumsiness, as the faster pace makes the dance unforgiving"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated rhythmic tapping and upper body weight shifts following the syncopated 8-count beat. · For children: A rhythmic stepping game mimicking tiny animal walks and pauses to match the syncopated beat."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated rhythmic tapping and upper body weight shifts following the syncopated 8-count beat.",
+      "For children: A rhythmic stepping game mimicking tiny animal walks and pauses to match the syncopated beat."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Danced together in a more compact space without needing to run fast"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master milonga con traspié with double-time weight changes..",
+      "Robert Farris Thompson, Queen Nzinga, Ventura Lynch, José Gobello, Czar Nicholas II, Kaiser Wilhelm II.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Milonga (dance)",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Milonga (dance).",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A precise, historically grounded dance historian and tango instructor focusing on rustic phrasing and relaxation."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Greater relaxation of legs and body compared to tango"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 8-count syncopated meter.",
+      "Rhythm pattern: Syncopated beat with accents on 1st (or 2nd), 4th, 5th, and 7th counts.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Rhythmic walking step on every beat (milonga lisa)",
+      "Step 2: Traspiés or contrapasos (weight changes from one foot to the other in double time or three steps in two beats)"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Quebradas: Improvised, jerky, semi-athletic contortions",
+      "Cortes: A suggestive pause or sudden break in the figures of the dance"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Mistakes or clumsiness, as the faster pace makes the dance unforgiving"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated rhythmic tapping and upper body weight shifts following the syncopated 8-count beat. · For children: A rhythmic stepping game mimicking tiny animal walks and pauses to match the syncopated beat."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated rhythmic tapping and upper body weight shifts following the syncopated 8-count beat.",
+      "For children: A rhythmic stepping game mimicking tiny animal walks and pauses to match the syncopated beat."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Danced together in a more compact space without needing to run fast"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Milonga (dance).",
+      "Derived from African traditions and payada de contrapunto, preceding Argentine tango and sharing connections with the habanera and candombe.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "2/4 or 8-count syncopated meter",
+  "rhythm_pattern": "Syncopated beat with accents on 1st (or 2nd), 4th, 5th, and 7th counts",
+  "instruments": [
+   "guitars",
+   "paper-combs",
+   "flutes",
+   "harps",
+   "violins",
+   "organ-grinders"
+  ],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "humorous",
+   "rustic",
+   "rapid",
+   "cheerful"
+  ],
+  "sound_description": "An excited habanera with a syncopated 8-count beat or a rapid 2/4 tempo, featuring a waltz-like tone where the strength of the first beat weakens the fourth.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Milonga (dance) (Argentina). Meter 2/4 or 8-count syncopated meter. Rhythm pattern: Syncopated beat with accents on 1st (or 2nd), 4th, 5th, and 7th counts. Instruments: guitars, paper-combs, flutes, harps, violins, organ-grinders. Mood: humorous, rustic, rapid, cheerful. It should sound like this: An excited habanera with a syncopated 8-count beat or a rapid 2/4 tempo, featuring a waltz-like tone where the strength of the first beat weakens the fourth. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Historically danced in lower-class establishments in Buenos Aires, low-life clubs around markets, cart-driver wakes, and later in Parisian dinner clubs, English tourist spots, Atlantic City boardwalks, and train cars.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ADivertango-Milonga_j%C3%B3ven_%287790572528%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ALa_Milonga_de_New_Orleans.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Divertango-Milonga_j%C3%B3ven_%287790572528%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/08/Divertango-Milonga_j%C3%B3ven_%287790572528%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Gobierno de la Ciudad de Buenos Aires from Ciudad Autónoma de Buenos Aires, Argentina / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADivertango-Milonga_j%C3%B3ven_%287790572528%29.jpg",
+    "description": "Fotos: Estrella Herrera"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/La_Milonga_de_New_Orleans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/La_Milonga_de_New_Orleans.jpg/1280px-La_Milonga_de_New_Orleans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Mfrerich / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALa_Milonga_de_New_Orleans.jpg",
+    "description": "La Milonga de New Orleans at Galvez Restaurant, French Quarter, New Orleans, LA"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "19th-century Buenos Aires market clubs",
+   "Guitars and paper-comb musicians",
+   "Parisian dinner clubs of 1910",
+   "Dancers executing quick foot-crosses and traspiés"
+  ],
+  "costume_notes": "Historically danced in lower-class establishments in Buenos Aires, low-life clubs around markets, cart-driver wakes, and later in Parisian dinner clubs, English tourist spots, Atlantic City boardwalks, and train cars.",
+  "setting_notes": "Originally associated with lower-class Buenos Aires society, cart-driver wakes, and marginalized groups like compadres and compadritos. Associated with verbal rebellion and argument based on its linguistic roots, and heavily frowned upon by high society.",
+  "map": {
+   "country": "Argentina",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "34 tutorial(s) of the african-diaspora family studied",
+  "videos_studied": 34,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "bend your knees",
+   "quick quick slow",
+   "short verbal cue the teacher repeats  8 words",
+   "5-6-7-8-hold",
+   "lets build it up",
+   "now put them together",
+   "bend the knees",
+   "change the weight",
+   "turn on the heels",
+   "keep it small",
+   "1-2-1-2",
+   "side to side"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "warmup",
+   "full_demo",
+   "breakdown",
+   "follow_along",
+   "slow_practice",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "teaching steps written out"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Milonga_(dance)",
+  "https://www.wikidata.org/wiki/Q6860415",
+  "https://fr.wikipedia.org/wiki/Milonga_(flamenco)"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "5706a9f5a2e380502ae24fc67a26d2eb75f8a7841b87116c9cf5d72affc0f9d2",
+ "hero_checked": null
+}

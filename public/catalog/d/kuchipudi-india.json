@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kuchipudi-india",
  "name": "Kuchipudi",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -572,22 +572,105 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "signature_moves": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "4nI935oX7oo",
+   "url": "https://www.youtube.com/watch?v=4nI935oX7oo",
+   "title": "Kuchipudi dance steps | Step 1 Tutorial | Learn Kuchipudi with Abhinaya",
+   "channel": "Abhinaya Kosuru",
+   "analysed_on": "2026-12-03",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Greeting and introduction to the first step in Kuchipudi dance."
+    },
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "breakdown",
+     "note": "Explaining footwork and half-seated posture."
+    },
+    {
+     "t": "0:22",
+     "seconds": 22,
+     "segment": "slow_practice",
+     "note": "Practicing footwork at three different speeds with counts."
+    },
+    {
+     "t": "1:10",
+     "seconds": 70,
+     "segment": "breakdown",
+     "note": "Explaining hand movements (hastas) and coordination."
+    },
+    {
+     "t": "1:35",
+     "seconds": 95,
+     "segment": "music_practice",
+     "note": "Combining hands and feet with traditional syllables."
+    }
+   ],
+   "steps": [
+    {
+     "name": "First Step Footwork",
+     "counts": "1 to 8",
+     "description": "Alternating foot taps with a half-seated posture and straight back."
+    }
+   ],
+   "cues": [
+    "Take a half-seated posture",
+    "Keep your back straight",
+    "Point your toe tip"
+   ],
+   "common_mistakes": [
+    "Standing and lifting instead of maintaining the half-seated posture"
+   ],
+   "teacher_style": "The teacher explains steps methodically with demonstrations at multiple speeds and detailed posture correction. She breaks down footwork, hand gestures, and body coordination step-by-step.",
+   "distinctive_method": "Progressive speed breakdown from slow to fast with separate focus on toe pointing.",
+   "what_works": [
+    "Clear progression through three different speeds",
+    "Isolating footwork before adding hand movements"
+   ],
+   "evidence": [
+    {
+     "start_s": 5,
+     "end_s": 12,
+     "topic": "movement",
+     "observation": "Teacher demonstrates half-seated posture and alternating foot taps.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 27,
+     "end_s": 42,
+     "topic": "teaching",
+     "observation": "Teacher counts aloud from 1 to 8 while demonstrating slow speed footwork.",
+     "viewpoint": "front",
+     "cannot_infer": "audio sync precision",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "X5to1XYHrxk",
    "url": "https://www.youtube.com/watch?v=X5to1XYHrxk",
@@ -981,11 +1064,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 3,
+  "gaps": 2,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/kuchipudi-india.json"
  },
- "fingerprint": "dacf744243bb9e7f",
- "updated": "2026-12-02"
+ "fingerprint": "47ca8f82db59ccb1",
+ "updated": "2026-12-03"
 }

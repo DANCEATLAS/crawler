@@ -2,7 +2,7 @@
  "slug": "belly-dance",
  "name": "Belly dance",
  "pack_version": "e2",
- "built_at": "2026-12-02T09:33:42Z",
+ "built_at": "2026-12-03T14:33:22Z",
  "researched_at": "2026-12-02T03:53:51Z",
  "qc_score": 9.65,
  "status": "draft",
@@ -868,8 +868,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "the teacher does not use a formal counting scheme, but rathe",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -884,13 +884,23 @@
    "keep that belly up",
    "bend the knees",
    "shoulders back",
-   "stretch"
+   "stretch",
+   "shoulders up push back and drop down",
+   "tailbone tucked under",
+   "tailbone down pelvic floor up",
+   "chest lift and drop",
+   "chest glide side to side"
   ],
   "common_mistakes": [
    "bouncing in space",
    "bending forward instead of keeping posture",
    "arching pelvis too far under or back",
-   "slanted side-to-side movement instead of pulling"
+   "slanted side-to-side movement instead of pulling",
+   "chest gets lifted during shoulder rolls",
+   "overengaging glute muscles",
+   "knees pointing outwards or dropping inwards",
+   "moving shoulders or hips during chest lifts",
+   "moving shoulders during chest glides"
   ],
   "segment_order": [
    "intro",
@@ -926,6 +936,26 @@
     "name": "Hip Shifts",
     "counts": "4-3-2-1",
     "description": "Shifting hips side to side outside regular alignment with chest still."
+   },
+   {
+    "name": "Posture",
+    "counts": "",
+    "description": "Standing posture with neutral shoulders, tucked tailbone, and comfortable knees"
+   },
+   {
+    "name": "Chest Lift and Drop",
+    "counts": "up / down",
+    "description": "Isolating the upper abdomen and middle back to lift and drop the chest"
+   },
+   {
+    "name": "Chest Glide",
+    "counts": "side / side",
+    "description": "Moving the chest side to side using lat muscles without moving shoulders or hips"
+   },
+   {
+    "name": "Chest Circles",
+    "counts": "side-up-side-down",
+    "description": "Combining chest lift, drop, and glides into a continuous circular motion"
    }
   ]
  },
@@ -943,6 +973,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "7663eb5b217b38bfde1ad818bdf8a7ea22d21d8bef891ac5ab8468261cd929ae",
+ "input_fingerprint": "564ff5cf610324cb6ce18716c689a1367150b1876e71b36fddf183eeff8c58c9",
  "hero_checked": null
 }

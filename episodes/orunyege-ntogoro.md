@@ -1,6 +1,6 @@
 # Orunyege-Ntogoro — episode pack
 
-*Status: draft · built 2026-12-02 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-03 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections
 
@@ -78,7 +78,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Fast rhythmic foot stamping to activate the ebinyege leg rattles in synchronization with the drum rhythm.
 NARRATION: Isolated rhythmic hip swaying and rotational shaking to move the entogoro waist ring.
-NARRATION: Count it: the rhythm is dictated by the drum beats rather than verbal .
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: the rhythm is dictated by the drum beats rather than verbal .
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -121,7 +121,7 @@ NARRATION: Drill: Practice rhythmic single-leg stamping without rattles to align
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: the rhythm is dictated by the drum beats rather than verbal  · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Synchronized circular and linear group travel following the calls of the omukama.
@@ -129,7 +129,7 @@ NARRATION: Step 4: Improvised individual solo displays featuring rapid spins and
 NARRATION: Drill: Strap rattles to calves and perform continuous alternate-foot stepping to achieve clear acoustic clarity.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: the rhythm is dictated by the drum beats rather than verbal  · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -142,13 +142,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid sluggish foot contact that mutes or mistimes the leg rattles; avoid rigid hip posture that prevents the natural movement of the waist rings.
+NARRATION: Teachers of this dance warn against: waist not moving correctly
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform seated rhythmic heel-and-toe taps to activate lighter handheld rattles, accompanied by gentle seated torso swaying and seated hip shifts. · For children: Play a suitor stamina freeze game: children stamp their feet with light shakers tied to their ankles, freezing instantly when the drum stops to see who maintains balance.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform seated rhythmic heel-and-toe taps to activate lighter handheld rattles, accompanied by gentle seated torso swaying and seated hip shifts. · For children: Play a suitor stamina freeze game: children stamp their feet with light shakers tied to their ankles, freezing instantly when the drum stops to see who maintains balance. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: the rhythm is dictated by the drum beats rather than verbal .
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -178,7 +179,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: the rhythm is dictated by the drum beats rather than verbal .
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -192,7 +193,7 @@ NARRATION: Drill: Execute isolated lateral hip shifts while maintaining grounded
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: the rhythm is dictated by the drum beats rather than verbal  · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Synchronized circular and linear group travel following the calls of the omukama.
@@ -203,7 +204,7 @@ NARRATION: Drill: Practice continuous pelvic figure-eight rotations in coordinat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: the rhythm is dictated by the drum beats rather than verbal  · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -216,13 +217,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid sluggish foot contact that mutes or mistimes the leg rattles; avoid rigid hip posture that prevents the natural movement of the waist rings.
+NARRATION: Teachers of this dance warn against: waist not moving correctly
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform seated rhythmic heel-and-toe taps to activate lighter handheld rattles, accompanied by gentle seated torso swaying and seated hip shifts. · For children: Play a suitor stamina freeze game: children stamp their feet with light shakers tied to their ankles, freezing instantly when the drum stops to see who maintains balance.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform seated rhythmic heel-and-toe taps to activate lighter handheld rattles, accompanied by gentle seated torso swaying and seated hip shifts. · For children: Play a suitor stamina freeze game: children stamp their feet with light shakers tied to their ankles, freezing instantly when the drum stops to see who maintains balance. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: the rhythm is dictated by the drum beats rather than verbal .
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Fluid transitions between circular processions, opposing lines of male and female dancers, and paired face-to-face courtship formations.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -252,7 +254,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: the rhythm is dictated by the drum beats rather than verbal .
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -266,7 +268,7 @@ NARRATION: Drill: Perform continuous 2-minute high-tempo stamping intervals to b
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: the rhythm is dictated by the drum beats rather than verbal  · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Courting Solo Jumps: High vertical leaps and rotational spins executed by male suitors to demonstrate strength, stamina, and agility.
@@ -274,7 +276,7 @@ NARRATION: Drill: Execute sudden vertical jumps and landing spins on specific dr
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: the rhythm is dictated by the drum beats rather than verbal  · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -287,13 +289,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid sluggish foot contact that mutes or mistimes the leg rattles; avoid rigid hip posture that prevents the natural movement of the waist rings.
+NARRATION: Teachers of this dance warn against: waist not moving correctly
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform seated rhythmic heel-and-toe taps to activate lighter handheld rattles, accompanied by gentle seated torso swaying and seated hip shifts. · For children: Play a suitor stamina freeze game: children stamp their feet with light shakers tied to their ankles, freezing instantly when the drum stops to see who maintains balance.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform seated rhythmic heel-and-toe taps to activate lighter handheld rattles, accompanied by gentle seated torso swaying and seated hip shifts. · For children: Play a suitor stamina freeze game: children stamp their feet with light shakers tied to their ankles, freezing instantly when the drum stops to see who maintains balance. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: the rhythm is dictated by the drum beats rather than verbal .
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Fluid transitions between circular processions, opposing lines of male and female dancers, and paired face-to-face courtship formations.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -330,9 +333,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: the rhythm is dictated by the drum beats rather than verbal 
-Demonstration: views used by most teachers: front; tempo progression: full
-Cues: follow the rhythm; watch my feet; keep moving
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, mirror; tempo progression: full
+Cues: check if your waist is moving; move your legs; let's go; follow the rhythm; watch my feet; keep moving
+Common mistakes the studied teachers name: waist not moving correctly
 
 Sources (2): https://en.wikipedia.org/wiki/Orunyege-Ntogoro; https://www.wikidata.org/wiki/Q124251084

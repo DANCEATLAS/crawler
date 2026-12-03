@@ -2,7 +2,7 @@
  "slug": "bachata-dance",
  "name": "Bachata (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-02T09:33:42Z",
+ "built_at": "2026-12-03T14:33:22Z",
  "researched_at": "2026-11-30T22:43:31Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -320,7 +320,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid rigid knees or stiff hips, over-straining the lower back during dips, and forcing non-consensual close body contact or unsafe partner leads.",
-      "Teachers of this dance warn against: having weight up instead of on the floor which restricts hip movement"
+      "Teachers of this dance warn against: having weight up instead of on the floor which restricts hip movement",
+      "Teachers of this dance warn against: levantar demasiado las piernas en el tap",
+      "Teachers of this dance warn against: mover el torso en vez de solo la cadera"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -471,7 +473,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid rigid knees or stiff hips, over-straining the lower back during dips, and forcing non-consensual close body contact or unsafe partner leads.",
-      "Teachers of this dance warn against: having weight up instead of on the floor which restricts hip movement"
+      "Teachers of this dance warn against: having weight up instead of on the floor which restricts hip movement",
+      "Teachers of this dance warn against: levantar demasiado las piernas en el tap",
+      "Teachers of this dance warn against: mover el torso en vez de solo la cadera"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -619,7 +623,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid rigid knees or stiff hips, over-straining the lower back during dips, and forcing non-consensual close body contact or unsafe partner leads.",
-      "Teachers of this dance warn against: having weight up instead of on the floor which restricts hip movement"
+      "Teachers of this dance warn against: having weight up instead of on the floor which restricts hip movement",
+      "Teachers of this dance warn against: levantar demasiado las piernas en el tap",
+      "Teachers of this dance warn against: mover el torso en vez de solo la cadera"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -807,13 +813,13 @@
   ]
  },
  "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "1-2-3-mark-5-6-7-mark",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front, back, side",
-   "tempo progression: full"
+   "tempo progression: slow → full"
   ],
   "cues": [
    "marcar",
@@ -822,15 +828,22 @@
    "el peso al suelo",
    "1 2 3 tap",
    "5 6 7 tap",
-   "figure 8 for the hips"
+   "figure 8 for the hips",
+   "abre cierra abre tap",
+   "ancho de tus hombros",
+   "lado a lado siempre"
   ],
   "common_mistakes": [
-   "having weight up instead of on the floor which restricts hip movement"
+   "having weight up instead of on the floor which restricts hip movement",
+   "levantar demasiado las piernas en el tap",
+   "mover el torso en vez de solo la cadera"
   ],
   "segment_order": [
    "intro",
-   "breakdown",
+   "context",
    "layering",
+   "mistakes",
+   "breakdown",
    "music_practice"
   ],
   "steps_as_taught": [
@@ -848,6 +861,16 @@
     "name": "Bachata Basic Side to Side",
     "counts": "1-2-3-tap, 5-6-7-tap",
     "description": "Three steps to one side followed by a tap with a hip check, then repeat to the other side."
+   },
+   {
+    "name": "Básico de bachata",
+    "counts": "1-2-3-4, 5-6-7-8",
+    "description": "Basic side-to-side step starting with the left foot moving left, followed by a tap."
+   },
+   {
+    "name": "Movimiento de cadera",
+    "counts": "1-2-3-4, 5-6-7-8",
+    "description": "Hip movement coordinating with steps and alternating sides."
    }
   ]
  },
@@ -865,6 +888,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "588728effdae2e89cabcc45dcf72a48c0a03561ce051992c5eab4d8e6245bc7d",
+ "input_fingerprint": "d6d9c4c371df04c3c6dc85cfe566afa16094d0eac459405871862c2175e41134",
  "hero_checked": null
 }

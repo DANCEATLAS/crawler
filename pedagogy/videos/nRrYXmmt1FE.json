@@ -1,0 +1,171 @@
+{
+ "youtube_id": "nRrYXmmt1FE",
+ "slug": "orunyege-ntogoro",
+ "dance": "Orunyege-Ntogoro",
+ "title": "Orunyege Ntogoro Dance Tutorial | Easy Steps for Beginners",
+ "channel": "ProLoveCreates",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-03T13:26:47Z",
+ "url": "https://www.youtube.com/watch?v=nRrYXmmt1FE",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor teaches in a studio with children assisting, breaking down steps clearly while dancing along. She uses verbal prompts and physical cues to guide alignment and rhythm.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:31",
+    "segment": "intro",
+    "note": "Welcome and introduction to Orunyege-Ntogoro dance"
+   },
+   {
+    "t": "0:43",
+    "segment": "breakdown",
+    "note": "Step-by-step breakdown of the movement and waist action"
+   },
+   {
+    "t": "1:28",
+    "segment": "follow_along",
+    "note": "Practicing the steps with music and counting"
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [
+   "Check if your waist is moving",
+   "Move your legs",
+   "Let's go"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Waist not moving correctly"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Basic Step",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Stepping and moving waist to the rhythm"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Repeating steps with assistants in the room",
+    "Clear counting and visual demonstration"
+   ],
+   "what_hinders": [
+    "Fast tempo without slow breakdown first"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:31",
+    "text": "Welcome guys, this is Orunyege Ntogoro dance of Western Uganda."
+   },
+   {
+    "t": "2:05",
+    "text": "Check your mirror if your waist is moving, that's me."
+   },
+   {
+    "t": "7:12",
+    "text": "Check yourself in the mirror, are you doing what I'm doing?"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "movement",
+    "observation": "Instructor dancing facing mirror with assistants",
+    "viewpoint": "front",
+    "cannot_infer": "exact foot placement",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Teaching traditional dance alongside young students in a home studio environment with mirror feedback."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-03T13:45:24Z",
+  "window": {
+   "start_s": 23,
+   "end_s": 503,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "0:38",
+      "name": "basic step",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "marching in place, alternating knees up",
+      "body": "arms bent, hands up, body upright"
+     },
+     {
+      "t": "1:30",
+      "name": "knee lifts",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "lifting alternate knees high while marching",
+      "body": "arms up, body swaying slightly"
+     },
+     {
+      "t": "2:25",
+      "name": "marching",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "marching in place",
+      "body": "arms relaxed, body facing forward"
+     },
+     {
+      "t": "3:03",
+      "name": "marching in place",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "marching with high knee lifts",
+      "body": "hands up, upper body moving with the rhythm"
+     },
+     {
+      "t": "4:47",
+      "name": "marching forward and back",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "marching while moving forward and backward",
+      "body": "arms raised, upper body moving"
+     },
+     {
+      "t": "7:41",
+      "name": "cool down march",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "gentle march in place",
+      "body": "arms lowered, relaxed posture"
+     }
+    ],
+    "pattern": "The dance consists of marching variations with high knee lifts and arm movements, repeated in cycles of eight counts.",
+    "cannot_tell": "exact tempo in beats per minute",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
+}

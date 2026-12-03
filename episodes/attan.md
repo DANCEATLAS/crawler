@@ -1,6 +1,6 @@
 # Attan — episode pack
 
-*Status: draft · built 2026-12-02 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-03 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
 
@@ -22,7 +22,7 @@ NARRATION: Most scholars believe the Attan has Zoroastrian roots, identifying th
 NARRATION: Zoroastrian folklore records King Yama celebrating Nowroz by performing an Attan with his warriors to build pre-battle confidence.
 NARRATION: Some theories also connect the dance to Ancient Greece and the Pyrrhic war dance during the time of Alexander.
 ON SCREEN: Map: Afghanistan · Central Asia
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -55,7 +55,7 @@ NEEDS: tempo, meter
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Men wear traditional turbans (Lungee or Patkya) indicating tribal affiliation, sometimes growing long hair that is flicked during spins, or wearing suits for formal occasions.
 NARRATION: Women wear bright, colorful traditional Firaq partug dresses embellished with tiny mirrors that reflect light during movement.
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 2 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Gather in a circle and take hands or prepare to revolve
 NARRATION: Step slowly in a circular path to the initial measured dohol beat
-NARRATION: Count it: 1-2-3.
+NARRATION: Count it: 3-2-1.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3.
+NARRATION: Count: 3-2-1.
 NARRATION: Rhythm pattern: Consistent percussive pulse that starts slow and accelerates progressively.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,7 +122,7 @@ NARRATION: Drill: Step in circle to slow dohol beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 3-2-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Bring hands outward and clap inside the circle on the drumbeat
@@ -130,7 +130,7 @@ NARRATION: Step 4: Accelerate step speed and transition into multi-clap routines
 NARRATION: Drill: Extend arms outward
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 3-2-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -143,13 +143,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Making errors in step sequences during high-tempo acceleration, which traditionally requires leaving the circle
+NARRATION: Teachers of this dance warn against: losing balance from too many spins
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated circle upper-body and arm clapping routine following the rhythm without fast footwork. · For children: A joyful circle-clapping game where children step to a slow drum beat and clap on cue.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated circle upper-body and arm clapping routine following the rhythm without fast footwork. · For children: A joyful circle-clapping game where children step to a slow drum beat and clap on cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 3-2-1.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -180,7 +181,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3.
+NARRATION: Count: 3-2-1.
 NARRATION: Rhythm pattern: Consistent percussive pulse that starts slow and accelerates progressively.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -195,7 +196,7 @@ NARRATION: Drill: Practice 2 to 5 step sequences
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 3-2-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Bring hands outward and clap inside the circle on the drumbeat
@@ -206,7 +207,7 @@ NARRATION: Drill: Speed up footwork as tempo rises
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 3-2-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -219,13 +220,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Making errors in step sequences during high-tempo acceleration, which traditionally requires leaving the circle
+NARRATION: Teachers of this dance warn against: losing balance from too many spins
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated circle upper-body and arm clapping routine following the rhythm without fast footwork. · For children: A joyful circle-clapping game where children step to a slow drum beat and clap on cue.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated circle upper-body and arm clapping routine following the rhythm without fast footwork. · For children: A joyful circle-clapping game where children step to a slow drum beat and clap on cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 3-2-1.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Large circle surrounding the musician, maintaining a continuous circular path
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -256,7 +258,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3.
+NARRATION: Count: 3-2-1.
 NARRATION: Rhythm pattern: Consistent percussive pulse that starts slow and accelerates progressively.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -271,7 +273,7 @@ NARRATION: Drill: Practice full twists in place
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 3-2-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Spotting and twisting: Rapid turns using spotting techniques, often accentuated with handkerchiefs.
@@ -279,7 +281,7 @@ NARRATION: Drill: Add head snaps and hair flicks
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 3-2-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -292,13 +294,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Making errors in step sequences during high-tempo acceleration, which traditionally requires leaving the circle
+NARRATION: Teachers of this dance warn against: losing balance from too many spins
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated circle upper-body and arm clapping routine following the rhythm without fast footwork. · For children: A joyful circle-clapping game where children step to a slow drum beat and clap on cue.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated circle upper-body and arm clapping routine following the rhythm without fast footwork. · For children: A joyful circle-clapping game where children step to a slow drum beat and clap on cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 3-2-1.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Large circle surrounding the musician, maintaining a continuous circular path
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -326,7 +329,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'oxSmdJlP4gI', 'checked_by_vision_model': False, 'title': 'Afghan Attan - Nazia Iqbal afghan music pashto song'}
-Images: 0 licensed
+Images: 2 licensed — Pfc. Christina Sinders / Wikimedia Commons / Public domain (Public domain); ARYANA / Wikimedia Commons / Public domain (Public domain)
 Footage: Gul Zaman Attan — https://archive.org/details/gul-zaman-attan
 Motifs: Double-headed dohol drum, Bright colorful dresses with tiny mirrors, Long hair whipping in circular motions, Traditional turbans (Lungee)
 Costume notes: Men wear traditional turbans (Lungee or Patkya) indicating tribal affiliation, sometimes growing long hair that is flicked during spins, or wearing suits for formal occasions. Women wear bright, colorful traditional Firaq partug dresses embellished with tiny mirrors that reflect light during movement.
@@ -335,9 +338,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3
-Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 3
-Cues: that's it; got it; now turn
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 3-2-1
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 3
+Cues: right left left right; focus on the legs; 3 2 1; that's it; got it; now turn
+Common mistakes the studied teachers name: losing balance from too many spins
 
 Sources (3): https://en.wikipedia.org/wiki/Attan; https://www.wikidata.org/wiki/Q176076; https://de.wikipedia.org/wiki/Atan

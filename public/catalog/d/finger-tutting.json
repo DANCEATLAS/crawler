@@ -386,19 +386,16 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   }
  },
@@ -620,6 +617,126 @@
    }
   },
   {
+   "youtube_id": "6xQWrMAA7Ok",
+   "url": "https://www.youtube.com/watch?v=6xQWrMAA7Ok",
+   "title": "Basic Finger Tutting For Beginners | LucyDrop Gloving Tutorial",
+   "channel": "Sergio Romero",
+   "analysed_on": "2026-12-03",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction and channel banner"
+    },
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "context",
+     "note": "What is finger tutting?"
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "breakdown",
+     "note": "Gestures"
+    },
+    {
+     "t": "1:11",
+     "seconds": 71,
+     "segment": "breakdown",
+     "note": "Rotating"
+    },
+    {
+     "t": "2:13",
+     "seconds": 133,
+     "segment": "breakdown",
+     "note": "Tracing"
+    },
+    {
+     "t": "3:06",
+     "seconds": 186,
+     "segment": "breakdown",
+     "note": "Hinging or pivoting"
+    },
+    {
+     "t": "4:20",
+     "seconds": 260,
+     "segment": "other",
+     "note": "Call to action and affiliate codes"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Gestures",
+     "counts": "free",
+     "description": "Creating static hand shapes like boxes and finger positions."
+    },
+    {
+     "name": "Rotating",
+     "counts": "1-2-3-4",
+     "description": "Rotating a finger tutting gesture 90 or 180 degrees on beat."
+    },
+    {
+     "name": "Tracing",
+     "counts": "free",
+     "description": "Tracing the outline of one hand gesture with the other hand."
+    },
+    {
+     "name": "Hinging or Pivoting",
+     "counts": "free",
+     "description": "Rotating one hand while keeping the other still, representing a door hinge."
+    }
+   ],
+   "cues": [
+    "start rotating your finger gesture on beat",
+    "take things slow"
+   ],
+   "images": [
+    "door hinge",
+    "tech vomit"
+   ],
+   "common_mistakes": [
+    "tech vomit"
+   ],
+   "teacher_style": "The instructor explains foundational concepts of finger tutting directly to the camera with verbal definitions and demonstrations. He breaks down terminology such as gestures, rotating, tracing, and hinging.",
+   "distinctive_method": "Categorizing finger tutting fundamentals into specific conceptual categories like gestures, rotating, tracing, and hinging with structural definitions for each.",
+   "what_works": [
+    "Clear breakdown of distinct concepts like gestures, rotating, tracing, and hinging."
+   ],
+   "what_hinders": [
+    "Demonstrations are only shown from a front-facing perspective without close-ups of hand joints."
+   ],
+   "evidence": [
+    {
+     "start_s": 31,
+     "end_s": 35,
+     "topic": "teaching",
+     "observation": "Instructor stands in front of a pool outdoors, gesturing with hands in a talking head format",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact hand joint articulation",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 151,
+     "end_s": 157,
+     "topic": "movement",
+     "observation": "Instructor holds index finger and thumb pointing forward and rotates wrist in increments with a click sound effect",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact finger tension and joint isolation",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "zJ9KOjUsmyw",
    "url": "https://www.youtube.com/watch?v=zJ9KOjUsmyw",
    "title": "Tutting Tutorial 🙌 Lesson 18 | Finger Tutting | Yashdeep Malhotra | Beginners Tutting Dance",
@@ -779,6 +896,6 @@
   "polished": false,
   "file": "episodes/finger-tutting.json"
  },
- "fingerprint": "9d1381411c519826",
- "updated": "2026-11-25"
+ "fingerprint": "cdb0c3d41868e480",
+ "updated": "2026-12-03"
 }

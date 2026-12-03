@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "romantic-ballet",
  "name": "Romantic ballet",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "FR"
@@ -103,6 +103,23 @@
    "checked_at": "2026-11-16T22:03:55Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "lNKyNfxLy4s",
+    "title": "Giselle Inspired Ballet Center Class | 20 Min Intermediate Advanced Romantic Ballet Workout",
+    "channel": "Kathryn Morgan",
+    "level": "advanced",
+    "pos": 8,
+    "neg": 0,
+    "ratio": 8.0,
+    "evidence": [
+     "This was the BEST Halloween gift you can ever give! Thank you, THANK YOU SO MUCH KATHRYN!! 😊❤️💙💖 The wait has ended! Love you sooooo much!!",
+     "Thank you so much for your positive energy throughout all of your classes❤",
+     "thank you so much for all your classes and sharing your detail and know-how. it is so appreciated. your airy flow is incredible!"
+    ],
+    "lesson_status": "in_review"
+   }
+  ],
   "related_slugs": [
    "classical-ballet"
   ]
@@ -307,27 +324,120 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "arms": "performance",
    "formation": "performance",
-   "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "lNKyNfxLy4s",
+   "url": "https://www.youtube.com/watch?v=lNKyNfxLy4s",
+   "title": "Giselle Inspired Ballet Center Class | 20 Min Intermediate Advanced Romantic Ballet Workout",
+   "channel": "Kathryn Morgan",
+   "analysed_on": "2026-12-03",
+   "level": "intermediate",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:07",
+     "seconds": 7,
+     "segment": "intro",
+     "note": "Introduction to the Giselle-themed center class"
+    },
+    {
+     "t": "0:34",
+     "seconds": 34,
+     "segment": "breakdown",
+     "note": "Breakdown of the port de bras combination"
+    },
+    {
+     "t": "1:32",
+     "seconds": 92,
+     "segment": "music_practice",
+     "note": "Port de bras combination with music"
+    },
+    {
+     "t": "3:04",
+     "seconds": 184,
+     "segment": "breakdown",
+     "note": "Breakdown of the second combination"
+    },
+    {
+     "t": "4:19",
+     "seconds": 259,
+     "segment": "music_practice",
+     "note": "Second combination with music"
+    },
+    {
+     "t": "5:19",
+     "seconds": 319,
+     "segment": "breakdown",
+     "note": "Grand adage breakdown in romantic tutu"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Port de bras",
+     "counts": "1-8",
+     "description": "Upper body movements with arms and torso bending"
+    },
+    {
+     "name": "Tendu",
+     "counts": "1-8",
+     "description": "Stretching the foot along the floor"
+    },
+    {
+     "name": "Grand Adage",
+     "counts": "1-8",
+     "description": "Slow, sustained movements including développés and promenades"
+    }
+   ],
+   "cues": [
+    "Add the legs",
+    "Use your back",
+    "Reach to the wall"
+   ],
+   "common_mistakes": [
+    "Going too high on port de bras",
+    "Not engaging the back"
+   ],
+   "teacher_style": "The teacher demonstrates choreography with clear spoken counts and stylistic corrections. She breaks down combinations slowly before adding full musicality and upper-body expression.",
+   "distinctive_method": "Combining historical romantic ballet aesthetics with detailed center practice breakdowns and costume changes mid-lesson.",
+   "what_works": [
+    "Clear counting and demonstration",
+    "Gradual addition of upper body and musicality"
+   ],
+   "what_hinders": [
+    "Quick transitions between exercises"
+   ],
+   "evidence": [
+    {
+     "start_s": 34,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "Instructor demonstrating slow port de bras with rounded arm movements facing front",
+     "viewpoint": "front, mirror unknown",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "p44uqVJ2fuo",
@@ -382,11 +492,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/romantic-ballet.json"
  },
- "fingerprint": "69c7523b87d725e6",
- "updated": "2026-12-02"
+ "fingerprint": "e64ff3a4fa0c7dd3",
+ "updated": "2026-12-03"
 }

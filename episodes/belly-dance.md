@@ -1,6 +1,6 @@
 # Belly dance — episode pack
 
-*Status: draft · built 2026-12-02 · judge 9.65 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-03 · judge 9.65 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check
 
@@ -340,10 +340,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: the teacher does not use a formal counting scheme, but rathe
 Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: keep the knees slightly bent; chest lifted lower abs in; push the hip up and release; keep that belly up; bend the knees; shoulders back; stretch
-Common mistakes the studied teachers name: bouncing in space; bending forward instead of keeping posture; arching pelvis too far under or back; slanted side-to-side movement instead of pulling
+Cues: keep the knees slightly bent; chest lifted lower abs in; push the hip up and release; keep that belly up; bend the knees; shoulders back; stretch; shoulders up push back and drop down; tailbone tucked under; tailbone down pelvic floor up; chest lift and drop; chest glide side to side
+Common mistakes the studied teachers name: bouncing in space; bending forward instead of keeping posture; arching pelvis too far under or back; slanted side-to-side movement instead of pulling; chest gets lifted during shoulder rolls; overengaging glute muscles; knees pointing outwards or dropping inwards; moving shoulders or hips during chest lifts; moving shoulders during chest glides
 
 Sources (6): https://en.wikipedia.org/wiki/Belly_dance; https://www.wikidata.org/wiki/Q182863; https://es.wikipedia.org/wiki/Danza_del_vientre; https://fr.wikipedia.org/wiki/Danse_orientale; https://pt.wikipedia.org/wiki/Dança_do_ventre; https://de.wikipedia.org/wiki/Orientalischer_Tanz

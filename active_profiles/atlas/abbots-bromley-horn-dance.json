@@ -3,24 +3,23 @@
     "adaptations": {
       "children": {
         "avoid": [
-          "Heavy 25-pound reindeer antlers",
-          "Full-day parish marching"
+          "heavy antlers",
+          "long walking routes"
         ],
-        "counts": "Basic 4/4 walking steps.",
-        "duration_minutes": "5",
-        "game_version": "A shorter circular procession game using lightweight cardboard antlers or props."
+        "counts": "4 counts per step",
+        "duration_minutes": "10",
+        "game_version": "Processional circle game using lightweight replica props"
       },
       "derived": true,
       "seniors": {
         "avoid": [
-          "Heavy reindeer antlers",
-          "Long-duration marching",
-          "Sudden turns"
+          "carrying heavy weight",
+          "rapid turns"
         ],
-        "counts": "Steady 4/4 walking counts.",
-        "seated_version": "Perform the upper body turns, arm lifts, and rhythmic steps while seated, using lightweight replica poles.",
-        "standing_version": "Execute the steady walking steps without heavy antlers, maintaining a reduced range of motion.",
-        "tempo_and_range": "Reduced tempo with a short, steady walking range."
+        "counts": "4/4 steady march",
+        "seated_version": "Seated upper-body rhythm marching to 4/4 accordion music",
+        "standing_version": "Supported stepping in place without heavy loads",
+        "tempo_and_range": "Reduced tempo, elimination of heavy antler props"
       }
     },
     "interaction_profile": {
@@ -30,61 +29,56 @@
       "social_formats": []
     },
     "movement_profile": {
-      "arms_and_hands": "Holding wooden poles mounted with reindeer antlers, bow and arrow, or supporting the hobby horse frame",
-      "difficulty": "beginner",
+      "arms_and_hands": "holding wooden poles mounted with heavy reindeer antlers",
+      "difficulty": "intermediate",
       "footwork": "not described in sources",
-      "formation_and_space": "Circular procession followed by two opposing rows that face off, dance together, and cross over",
+      "formation_and_space": "Circular procession and two opposing rows facing off and crossing over",
       "hips_and_torso": "not described in sources",
       "levels_and_jumps": "not described in sources",
-      "partnering": "Group interaction in circles and parallel rows",
-      "posture": "Upright, bearing the weight of large mounted reindeer antlers",
+      "partnering": "not described in sources",
+      "posture": "steady rhythmical plod",
       "signature_moves": [
         {
-          "description": "Dancers process around in a circle before turning and circling back.",
-          "name": "Horn Circle"
-        },
-        {
-          "description": "Dancers face off in two rows, dancing together and apart before crossing over and turning around.",
-          "name": "Row Cross-Over"
+          "description": "Dancers process in a circle carrying heavy reindeer antlers on wooden poles.",
+          "name": "Horn Carrier Circle"
         }
       ],
-      "tempo_feel": "Steady rhythmical plod",
-      "what_to_avoid": "According to tradition, the historic horns must not leave the parish."
+      "tempo_feel": "steady",
+      "what_to_avoid": "moving the authentic 11th-century horns outside the parish"
     },
     "music_profile": {
       "instruments": [
         "accordion",
         "triangle",
-        "jaw of hobby horse",
-        "bow and arrow percussion"
+        "hobby horse jaw (percussion)",
+        "bow and arrow (percussion)",
+        "violin (historical)"
       ],
       "meter": "4/4",
       "mood_keywords": [
+        "processional",
         "steady",
-        "rhythmical",
-        "solemn",
-        "traditional"
+        "rhythmical"
       ],
       "musical_form": "not described in sources",
       "reference_recordings": [],
       "rhythm_pattern": "not described in sources",
-      "sound_description": "A steady country-dance air played on an accordion accompanied by the sharp strike of a triangle and percussion from the hobby horse's jaw, maintaining a measured, plodding pulse.",
-      "tempo_bpm": "not described in sources",
+      "sound_description": "Accompanied by an accordion, a triangle, and the percussive clatter of a hobby horse's jaw and a bow and arrow marking time in a steady processional rhythm.",
+      "tempo_bpm": "",
       "vocal_style": "not described in sources"
     },
     "teaching": {
       "basic_steps": [
-        "Steady circular procession walk",
-        "Two-row face-off approach and retreat",
-        "Cross-over and turn sequence"
+        "Process in a circle and circle back",
+        "Face off in two rows, dancing together and apart, crossing over and turning around"
       ],
-      "formation": "Circle procession or two opposing rows",
-      "level_notes": "Beginner level focusing on steady endurance and group coordination.",
-      "rhythm": "4/4 steady march meter"
+      "formation": "Circular procession and double column rows",
+      "level_notes": "Steady rhythmical plod, carrying heavy antlers weighing up to 25.5 lbs.",
+      "rhythm": "4/4 meter"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "d2ae9fa93dd74fe0d21eb11e262abd2105c1011bc359642fcfc61500e626cca5",
+  "fingerprint": "37f6d9d57e1570ba5cce03e572333d89218e6243f2c382f1415874c76a805471",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -125,12 +119,12 @@
   "open_questions": [
     {
       "domain": "research",
-      "id": "aa08af53445b5501",
+      "id": "f4a0d0db618308a8",
       "next_evidence": "Detailed dance notations from EFDSS archives or field recordings.",
       "question": "What precise footwork counts accompany the historical Buckley tune recorded by Cecil Sharp?",
       "source": "https://en.wikipedia.org/wiki/Abbots_Bromley_Horn_Dance",
       "status": "candidate_unreviewed",
-      "why_needed": "Footwork is currently generalized as a plod in textual sources, requiring more granular data for instructional breakdown."
+      "why_needed": "Active teaching requires detailed footwork matching the specific 4/4 musical structure."
     }
   ],
   "research_file": "research_results/abbots-bromley-horn-dance.json",
@@ -148,6 +142,6 @@
     "https://www.wikidata.org/wiki/Q4664265",
     "https://fr.wikipedia.org/wiki/Abbots_Bromley_Horn_Dance"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

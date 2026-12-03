@@ -335,6 +335,110 @@
  },
  "lessons": [
   {
+   "youtube_id": "oZThrWsvkSY",
+   "url": "https://www.youtube.com/watch?v=oZThrWsvkSY",
+   "title": "【三線講座】特別編　沖縄の踊り♪カチャーシー講座！",
+   "channel": "せりえなチャンネル",
+   "analysed_on": "2026-12-03",
+   "level": "beginner",
+   "language": "Japanese",
+   "counting_scheme": "seeno start / 1-2-3-4",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "intro",
+     "note": "Teachers introduce themselves and the kachāshī lesson."
+    },
+    {
+     "t": "0:18",
+     "seconds": 18,
+     "segment": "context",
+     "note": "Explanation of when kachāshī is danced in Okinawa."
+    },
+    {
+     "t": "0:52",
+     "seconds": 52,
+     "segment": "context",
+     "note": "Etymological explanation of kachāshī meaning churning or stirring."
+    },
+    {
+     "t": "1:55",
+     "seconds": 115,
+     "segment": "breakdown",
+     "note": "Detailed instruction on male (fists) versus female (flat palms) hand positions."
+    },
+    {
+     "t": "4:48",
+     "seconds": 288,
+     "segment": "slow_practice",
+     "note": "Slow practice of the hand movements with music."
+    },
+    {
+     "t": "5:30",
+     "seconds": 330,
+     "segment": "music_practice",
+     "note": "Slightly faster tempo practice of kachāshī hand movements with music."
+    },
+    {
+     "t": "6:15",
+     "seconds": 375,
+     "segment": "recap",
+     "note": "Closing remarks and preview of the next sanshin/dance video."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Kachāshī Basic Hand Movement",
+     "counts": "free rhythm",
+     "description": "Elliptical churning hand motion with fists for men and flat palms for women."
+    }
+   ],
+   "cues": [
+    "男性はグー女性はパー",
+    "まずはゆっくり",
+    "少しテンポアップです"
+   ],
+   "images": [
+    "Men's fists represent bringing happiness home and not letting it go",
+    "Women's flat palms represent sharing happiness with others"
+   ],
+   "teacher_style": "Two friendly teachers demonstrate the dance movements while wearing traditional Okinawan garments and explaining the hand gestures with enthusiasm. They break down the differences between male and female hand forms with cheerful commentary and humor.",
+   "distinctive_method": "Explaining the cultural and symbolic meaning behind each hand shape (bringing happiness home vs. sharing happiness) before teaching the physical execution.",
+   "what_works": [
+    "Clear visual distinction between male and female hand forms",
+    "Step-by-step progression from slow to normal tempo"
+   ],
+   "what_hinders": [
+    "No footwork is shown because the teachers are seated from the waist up"
+   ],
+   "evidence": [
+    {
+     "start_s": 52,
+     "end_s": 60,
+     "topic": "teaching",
+     "observation": "Teacher on the right raises her fist to demonstrate the male hand shape while text overlay appears.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "full body posture and footwork",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 203,
+     "end_s": 209,
+     "topic": "movement",
+     "observation": "Both teachers demonstrate the contrasting hand shapes: fists on the right and flat palms on the left.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "lower body positioning",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "t0iBrkWbZHY",
    "url": "https://www.youtube.com/watch?v=t0iBrkWbZHY",
    "title": "［カチャーシー講座］ゆっくり 手首の返し方 沖縄手踊り",
@@ -542,6 +646,6 @@
   "polished": false,
   "file": "episodes/kachashi.json"
  },
- "fingerprint": "879a3261bb80fa8c",
- "updated": "2026-12-02"
+ "fingerprint": "41aea31f3feb06f2",
+ "updated": "2026-12-03"
 }

@@ -1,0 +1,130 @@
+{
+ "slug": "barong-mythology",
+ "qc_at": "2026-12-03T13:02:22Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "reject",
+ "qc_score": 7.85,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Barong (mythology)"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "84"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "135"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "In Bali, a priest throws holy water at the giant lion creature while male dancer"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "458"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "2442"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,costume_and_setting,occasions_and_meaning,regional_variants"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "6/6 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Indonesia"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Southeast Asia"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "3 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": false,
+   "detail": "{\"slug\": \"barongan\", \"score\": 1.0, \"via_alias\": \"Barongan\"}"
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=True cues=['ritual', 'sacred', 'ceremon', 'temple', 'trance', 'worship', 'spirit', 'purification', 'monk', 'priest'] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 8,
+  "respect": 10,
+  "specificity": 9,
+  "teaching_value": 2,
+  "is_a_dance": false,
+  "factual_doubt": [
+   "The profile identifies 'Barong' as a dance, but the name refers to the mythological creature/mask itself, not the dance form (which is typically Barong Dance or Barong and Rangda).",
+   "The claim that Barong is a 'legendary lion-like creature' is accurate, but the entry is titled 'Barong (mythology)' while describing a performance, creating a category error."
+  ],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": "Barong Dance",
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 6,
+  "verdict": "review",
+  "notes": "The entry describes a mythological figure rather than a dance style, leading to a category error. While the cultural context is handled with high respect and accuracy, it fails the 'is_a_dance' criteria as it describes a character/mask. It should be retitled to 'Barong Dance' to be eligible for the Atlas."
+ },
+ "judge_reused": false,
+ "duplicate_of": {
+  "slug": "barongan",
+  "score": 1.0,
+  "via_alias": "Barongan"
+ },
+ "is_sacred": true,
+ "restriction": null,
+ "reasons": [
+  "not_duplicate",
+  "judge_score=7.85",
+  "doubts=2",
+  "not_a_dance",
+  "sacred"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 6,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-03T11:46:14Z"
+}

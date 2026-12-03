@@ -1,0 +1,905 @@
+{
+ "slug": "raqs-sharqi-egypt",
+ "name": "Raqs Sharqi",
+ "pack_version": "e2",
+ "built_at": "2026-12-03T14:33:23Z",
+ "researched_at": "2026-12-03T12:41:50Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An experienced Egyptian dance archivist and stage performer emphasizing cultural history and precise posture.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Raqs Sharqi",
+   "Belly dance",
+   "Oriental dance",
+   "Raqs sharki",
+   "Raks sharki"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Raqs Sharqi",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Golden Age of Cairo Cabaret",
+     "This is Raqs Sharqi. First half of the 20th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (UKGc5o-QHAA)",
+     "Title card: Raqs Sharqi · Egypt · First half of the 20th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Raqs sharqi emerged during the first half of the 20th century as a stage and cabaret adaptation of traditional Egyptian social and folk dances, wedding entertainers, and elite court arts.",
+     "It was heavily popularized during the golden age of Egyptian cinema by stars like Taheyya Kariokka, Samia Gamal, and Naima Akef, performing at iconic venues such as Badia Masabni's Opera Casino opened in 1925."
+    ],
+    "on_screen": [
+     "Map: Egypt · Middle East",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Performed at weddings, special events, tourist nightclubs, and theatrical stages.",
+     "In Egypt, the profession occupies an ambiguous social standing; it is generally viewed with moral reservation by society yet heavily demanded for celebrations, and is subject to strict state supervision and registration by the moral police.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: dance scary video arabic dancer wave elections bellydance ny (https://archive.org/details/Danzaarabe-danceScaryVideoArabicDancerWaveElectionsBellydanceNy927)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance features internal torso and hip articulations, traveling or turning in circles and figure eights while standing on relevé, and interacting directly with the audience through spoken interludes or song.",
+     "Dancers traditionally perform barefoot or in shoes and high heels, moving across a stage or cabaret floor.",
+     "Watch for Relevé Turn / Circle, Veil Entrée."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (UKGc5o-QHAA)",
+     "Captions name each signature move as it appears",
+     "Formation: Solo performance utilizing stage sets, cabaret floors, and direct spatial engagement with the audience."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Performed primarily to live orchestras with vocals, incorporating western influences and new instruments.",
+     "Modernization was spearheaded by composers such as Farid el Atrache and Mohammed Abdel Wahab, who expanded the traditional orchestra while maintaining an authentic Egyptian character.",
+     "Listen for the tabla, nay, qanun, oud.",
+     "Richly orchestrated live Arabic music featuring traditional instruments like the oud, qanun, nay, and tabla, blending classical Egyptian character with expanded western orchestration and dynamic vocal integration."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Compositions for Raqs Sharqi — Farid el Atrache; Orchestral Oriental Works — Mohammed Abdel Wahab",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Since the 1950s, Egyptian law mandates covered midriffs and prohibits excessive skin.",
+     "Costumes typically feature figure-hugging lycra one-piece gowns with sheer flesh-coloured fabric inserts, embroidered skirts, and sheer body stockings.",
+     "In Lebanon, dancers traditionally wear high shoes, and a veil is used during the grand entrance before being discarded on stage."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historical and contemporary figures include Badia Masabni, Taheyya Kariokka, Samia Gamal, Naima Akef, Zeinat Olwi, Nelly Mazloum, Mahmoud Reda, Soheir Zaki, Nagwa Fouad, Fifi Abdou, Dalilah, Dina, Lucy, Farid el Atrache, and Mohammed Abdel Wahab.",
+     "While originating and anchored in Egypt, raqs sharqi is also performed and taught in Lebanon and across many other nations of the Arab world, with regional variations such as the wearing of high shoes in Lebanese performance styles.",
+     "Evolved from the folk art of raqs baladi and the refined artistry of historical court entertainers (awalim), subsequently absorbing ballet techniques through figures like Nelly Mazloum and Mahmoud Reda."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Raqs Sharqi is parent of Raqs Baladi: Raqs sharqi emerged as a stage and cabaret adaptation of traditional folk and social dances like raqs baladi.",
+     "Raqs Sharqi is sibling of Turkish cultural dance: Shared regional origins within Middle Eastern dance traditions."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Stand on relevé while traveling or turning",
+     "Execute figure-eight hip movements",
+     "Count it: 1-2-3-4.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore the cinematic history, theatrical evolution, and intricate technique of classical Egyptian Raqs Sharqi.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Establish posture, basic weight shifts, and arm framing.",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Establish posture, basic weight shifts, and arm framing..",
+      "Level: Beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: An experienced Egyptian dance archivist and stage performer emphasizing cultural history and precise posture."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright posture with internalized torso and hip articulations, frequently utilizing relevé.",
+      "Expressive framing of torso and face, often utilizing a veil during the initial entrance.",
+      "Internalized, dramatic torso and hip articulations including figure eights and circular travels; strict legal bans on floor work and certain pelvic movements in public Egyptian spaces."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Stand on relevé while traveling or turning",
+      "Step 2: Execute figure-eight hip movements",
+      "Footwork from the sources: Traveling and turning in circles and figure eights while standing on relevé; bare feet traditionally, or shoes and high shoes.",
+      "Drill: Posture alignment and soft knee standing"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Perform circular torso and hip travel paths",
+      "Drill: Basic arm positioning and framing"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Gentle weight transfers"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "In public Egyptian spaces, avoid floor work and uncovered midriff due to strict legal regulations.",
+      "Teachers of this dance warn against: collapsing forward during plié"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated torso isolations and arm framing while maintaining upright posture in a chair. · For children: A rhythmic following game mimicking gentle arm framing and slow circle traveling without complex isolations."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated torso isolations and arm framing while maintaining upright posture in a chair.",
+      "For children: A rhythmic following game mimicking gentle arm framing and slow circle traveling without complex isolations."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Establish posture, basic weight shifts, and arm framing..",
+      "Performed at weddings, special events, tourist nightclubs, and theatrical stages.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Introduce torso isolations and traveling figures.",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Introduce torso isolations and traveling figures..",
+      "Level: Intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: An experienced Egyptian dance archivist and stage performer emphasizing cultural history and precise posture."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright posture with internalized torso and hip articulations, frequently utilizing relevé.",
+      "Expressive framing of torso and face, often utilizing a veil during the initial entrance.",
+      "Internalized, dramatic torso and hip articulations including figure eights and circular travels; strict legal bans on floor work and certain pelvic movements in public Egyptian spaces."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Stand on relevé while traveling or turning",
+      "Step 2: Execute figure-eight hip movements",
+      "Drill: Figure-eight hip drills"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Perform circular torso and hip travel paths",
+      "Relevé Turn / Circle: Traveling or turning in a circle or figure eight while elevated on relevé.",
+      "Veil Entrée: Entering the stage holding a veil, which is ceremoniously discarded after a short duration.",
+      "Drill: Circle travels"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Basic relevé practice"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "In public Egyptian spaces, avoid floor work and uncovered midriff due to strict legal regulations.",
+      "Teachers of this dance warn against: collapsing forward during plié"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated torso isolations and arm framing while maintaining upright posture in a chair. · For children: A rhythmic following game mimicking gentle arm framing and slow circle traveling without complex isolations."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated torso isolations and arm framing while maintaining upright posture in a chair.",
+      "For children: A rhythmic following game mimicking gentle arm framing and slow circle traveling without complex isolations."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4.",
+      "Full tempo, the whole sequence, twice. Formation: Solo performance utilizing stage sets, cabaret floors, and direct spatial engagement with the audience."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Introduce torso isolations and traveling figures..",
+      "Key historical and contemporary figures include Badia Masabni, Taheyya Kariokka, Samia Gamal, Naima Akef, Zeinat Olwi, Nelly Mazloum, Mahmoud Reda, Soheir Zaki, Nagwa Fouad, Fifi Abdou, Dalilah, Dina, Lucy, Farid el Atrache, and Mohammed Abdel Wahab.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Master ballet-influenced turns and theatrical expression.",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Master ballet-influenced turns and theatrical expression..",
+      "Level: Advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: An experienced Egyptian dance archivist and stage performer emphasizing cultural history and precise posture."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright posture with internalized torso and hip articulations, frequently utilizing relevé.",
+      "Expressive framing of torso and face, often utilizing a veil during the initial entrance.",
+      "Internalized, dramatic torso and hip articulations including figure eights and circular travels; strict legal bans on floor work and certain pelvic movements in public Egyptian spaces."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Execute figure-eight hip movements",
+      "Step 2: Perform circular torso and hip travel paths",
+      "Drill: Relevé turns in circles"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Relevé Turn / Circle: Traveling or turning in a circle or figure eight while elevated on relevé.",
+      "Veil Entrée: Entering the stage holding a veil, which is ceremoniously discarded after a short duration.",
+      "Drill: Veil entry handling"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Audience interaction and musical phrasing sync"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "In public Egyptian spaces, avoid floor work and uncovered midriff due to strict legal regulations.",
+      "Teachers of this dance warn against: collapsing forward during plié"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated torso isolations and arm framing while maintaining upright posture in a chair. · For children: A rhythmic following game mimicking gentle arm framing and slow circle traveling without complex isolations."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated torso isolations and arm framing while maintaining upright posture in a chair.",
+      "For children: A rhythmic following game mimicking gentle arm framing and slow circle traveling without complex isolations."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4.",
+      "Full tempo, the whole sequence, twice. Formation: Solo performance utilizing stage sets, cabaret floors, and direct spatial engagement with the audience."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master ballet-influenced turns and theatrical expression..",
+      "Evolved from the folk art of raqs baladi and the refined artistry of historical court entertainers (awalim), subsequently absorbing ballet techniques through figures like Nelly Mazloum and Mahmoud Reda.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "tabla",
+   "nay",
+   "qanun",
+   "oud",
+   "violin"
+  ],
+  "vocal_style": "live orchestral accompaniment with vocal interludes and occasional singer interaction",
+  "musical_form": "live orchestral arrangements, modernised with western influences and expanded instrumentation",
+  "mood": [
+   "theatrical",
+   "expressive",
+   "dramatic",
+   "Egyptian character"
+  ],
+  "sound_description": "Richly orchestrated live Arabic music featuring traditional instruments like the oud, qanun, nay, and tabla, blending classical Egyptian character with expanded western orchestration and dynamic vocal integration.",
+  "listen_before_composing": [
+   "Compositions for Raqs Sharqi — Farid el Atrache",
+   "Orchestral Oriental Works — Mohammed Abdel Wahab"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Raqs Sharqi (Egypt). Instruments: tabla, nay, qanun, oud, violin. Vocal style: live orchestral accompaniment with vocal interludes and occasional singer interaction. Form: live orchestral arrangements, modernised with western influences and expanded instrumentation. Mood: theatrical, expressive, dramatic, Egyptian character. It should sound like this: Richly orchestrated live Arabic music featuring traditional instruments like the oud, qanun, nay, and tabla, blending classical Egyptian character with expanded western orchestration and dynamic vocal integration. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "UKGc5o-QHAA",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Since the 1950s, Egyptian law mandates covered midriffs and prohibits excessive skin. Costumes typically feature figure-hugging lycra one-piece gowns with sheer flesh-coloured fabric inserts, embroidered skirts, and sheer body stockings. In Lebanon, dancers traditionally wear high shoes, and a veil is used during the grand entrance before being discarded on stage. Performances take place in theatres, cabarets, nightclubs, and private celebrations.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AMaq%C4%81ma_21_%28fols._58v%E2%80%9359r%2C_double-page_spread_as_a_unit%29%2C_Maqamat_al-Harari%2C_1237.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AContemporary_raqs_sharqi_costume_worn_by_Layla_Taj.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Maq%C4%81ma_21_%28fols._58v%E2%80%9359r%2C_double-page_spread_as_a_unit%29%2C_Maqamat_al-Harari%2C_1237.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Maq%C4%81ma_21_%28fols._58v%E2%80%9359r%2C_double-page_spread_as_a_unit%29%2C_Maqamat_al-Harari%2C_1237.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "13th century artist / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMaq%C4%81ma_21_%28fols._58v%E2%80%9359r%2C_double-page_spread_as_a_unit%29%2C_Maqamat_al-Harari%2C_1237.jpg",
+    "description": "Maqāma 21 (fols. 58v–59r, double-page spread as a unit), Maqamat al-Harari, 1237Reference: (1 January 2010). \"The Schefer Ḥarīrī: A Study in Islamic Frontispiece Design\". Arab Painting: 118, note 10. DOI:10.1163/9789004236615_011."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Contemporary_raqs_sharqi_costume_worn_by_Layla_Taj.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Contemporary_raqs_sharqi_costume_worn_by_Layla_Taj.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Timeautoplay / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AContemporary_raqs_sharqi_costume_worn_by_Layla_Taj.jpg",
+    "description": "Contemporary raqs sharqi costume worn by Layla Taj"
+   }
+  ],
+  "footage": [
+   {
+    "title": "dance scary video arabic dancer wave elections bellydance ny",
+    "url": "https://archive.org/details/Danzaarabe-danceScaryVideoArabicDancerWaveElectionsBellydanceNy927",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Bauchtanz Technik kostenlose Online-Kurs Video Musik arab",
+    "url": "https://archive.org/details/Danzaarabe-BauchtanzTechnikKostenloseOnlineKursVideoMusikArab873",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "how to workout with dance dancing belly bellydance fat burning technique danza arabe del vientre ori",
+    "url": "https://archive.org/details/Danzaarabe-howToWorkoutWithDanceDancingBellyBellydanceFatBurningT341",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "clases danza arabe dance class hot xtreme girl halloween arab dancing",
+    "url": "https://archive.org/details/Danzaarabe-clasesDanzaArabeDanceClassHotXtremeGirlHalloweenArabDa679-3",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "clases danza arabe dance class hot xtreme girl halloween arab dancing",
+    "url": "https://archive.org/details/Danzaarabe-clasesDanzaArabeDanceClassHotXtremeGirlHalloweenArabDa679",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Bellydance grundlegenden Choreographie Bauchtanz basic musik",
+    "url": "https://archive.org/details/Danzaarabe-BellydanceGrundlegendenChoreographieBauchtanzBasicMusik157",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "File:German Belly Dancer Emily, TAF German National Bellydance Championship 2024.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/German_Belly_Dancer_Emily%2C_TAF_German_National_Bellydance_Championship_2024.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Shark1989z / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:German Belly Dancer Jana Scheiermann, Leverkusen, 9th November 2024.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/German_Belly_Dancer_Jana_Scheiermann%2C_Leverkusen%2C_9th_November_2024.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Irina Gordeeva / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "motifs": [
+   "Lycra one-piece gowns with sheer flesh-coloured mesh",
+   "Orchestral instruments (oud, qanun, tabla)",
+   "The stage of the Opera Casino in Cairo",
+   "Silk entry veils"
+  ],
+  "costume_notes": "Since the 1950s, Egyptian law mandates covered midriffs and prohibits excessive skin. Costumes typically feature figure-hugging lycra one-piece gowns with sheer flesh-coloured fabric inserts, embroidered skirts, and sheer body stockings. In Lebanon, dancers traditionally wear high shoes, and a veil is used during the grand entrance before being discarded on stage. Performances take place in theatres, cabarets, nightclubs, and private celebrations.",
+  "setting_notes": "Performed at weddings, special events, tourist nightclubs, and theatrical stages. In Egypt, the profession occupies an ambiguous social standing; it is generally viewed with moral reservation by society yet heavily demanded for celebrations, and is subject to strict state supervision and registration by the moral police.",
+  "map": {
+   "country": "Egypt",
+   "region": "Middle East",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "pull that belly button in",
+   "lift the chest",
+   "breathe inhale up",
+   "soft knees"
+  ],
+  "common_mistakes": [
+   "collapsing forward during plié"
+  ],
+  "segment_order": [
+   "intro",
+   "warmup"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Standing Cat and Cow",
+    "counts": "4 counts",
+    "description": "Spine roll down and up with bent knees."
+   },
+   {
+    "name": "Plié with Pelvic Rock",
+    "counts": "4 counts",
+    "description": "Wide stance squat with gentle lower abdominal tucks."
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Raqs_sharqi",
+  "https://www.wikidata.org/wiki/Q1744658",
+  "https://de.wikipedia.org/wiki/Klassisch-orientalischer_Tanz"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "cb28c3351d374ccea05bf8ea3ce86899475919b5e74790eadcb31e281742066b",
+ "hero_checked": "pass"
+}

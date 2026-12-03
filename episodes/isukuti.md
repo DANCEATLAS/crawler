@@ -1,6 +1,6 @@
 # Isukuti — episode pack
 
-*Status: draft · built 2026-12-02 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-03 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -51,7 +51,7 @@ NEEDS: tempo, meter
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Costumes worn by the dancers have evolved and modernized over time, driven by community discussions around maintaining modesty and cultural decency during performances.
 NARRATION: Performances take place across public gatherings, open spaces, or event grounds during community milestones.
-ON SCREEN: Image gallery: 5 licensed images with attribution
+ON SCREEN: Image gallery: 4 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 
@@ -277,7 +277,7 @@ Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric onl
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'KP11NBH9dkQ', 'checked_by_vision_model': True, 'title': None}
-Images: 5 licensed — Lebu Ayiga / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Lebu Ayiga / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Lebu Ayiga / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Lebu Ayiga / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Lebu Ayiga / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
+Images: 4 licensed — Lebu Ayiga / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Lebu Ayiga / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Lebu Ayiga / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Lebu Ayiga / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Set of three isukuti drums, Separate rows of dancers, Metal rattles and antelope horn
 Costume notes: Costumes worn by the dancers have evolved and modernized over time, driven by community discussions around maintaining modesty and cultural decency during performances. Performances take place across public gatherings, open spaces, or event grounds during community milestones.
@@ -286,9 +286,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 178 tutorial(s) of the folk-circle family studied · videos studied: 178
+Source: 196 tutorial(s) of the folk-circle family studied · videos studied: 196
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; 1-2-3-4-5-6-7-8; putar
+Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; putar; 1-2-3; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
 
 Sources (4): https://en.wikipedia.org/wiki/Idakho; https://www.wikidata.org/wiki/Q96213124; https://fr.wikipedia.org/wiki/Isukuti; https://ich.unesco.org/en/USL/00981

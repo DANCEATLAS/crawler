@@ -1,6 +1,6 @@
 # Hip Hop Dance — episode pack
 
-*Status: draft · built 2026-12-02 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-03 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check
 
@@ -338,10 +338,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → half → full; repetitions per step: about 8
-Cues: left right left left right; stretch bend parallel stretch; seven eight; keep the beat; stay on your toes; bend your knees
+Cues: left right left left right; stretch bend parallel stretch; seven eight; out and up down pull; step left boom reach together; toes heels toes lift; keep the beat; stay on your toes; bend your knees
 Common mistakes the studied teachers name: becoming very stiff; arms not knowing what to do; putting legs flat down on the ground instead of staying on toes
 
 Sources (9): https://en.wikipedia.org/wiki/Hip-hop_dance; https://www.wikidata.org/wiki/Q2071053; https://es.wikipedia.org/wiki/Hip-hop_(baile); https://fr.wikipedia.org/wiki/Danse_hip-hop; https://pt.wikipedia.org/wiki/Dança_hip-hop; https://it.wikipedia.org/wiki/Danza_hip_hop; https://archive.org/details/muzik019_december_1996; https://archive.org/details/muzik014_july_1996

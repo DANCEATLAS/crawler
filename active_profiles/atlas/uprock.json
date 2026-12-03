@@ -1,13 +1,97 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "aggressive posturing",
+          "sudden dropping",
+          "physical contact"
+        ],
+        "counts": "4-count basic shuffles",
+        "duration_minutes": "15",
+        "game_version": "A rhythm-based mirroring game mimicking harmless hand gestures across a line."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "deep drops",
+          "sudden torso jerks",
+          "rapid shifts of balance"
+        ],
+        "counts": "4-count rhythm matching",
+        "seated_version": "Seated foot shuffles and upper-body burn gestures.",
+        "standing_version": "Supported standing stance avoiding deep drops and quick jerks.",
+        "tempo_and_range": "Reduced tempo with limited range of motion in the torso."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "hand gestures called burns mimicking adversarial actions like bow-and-arrow or shotgun",
+      "difficulty": "intermediate",
+      "footwork": "foot shuffles, spins, turns, and drops",
+      "formation_and_space": "facing pairs or parallel rows (Apache line) without crossing into the opponent's physical space",
+      "hips_and_torso": "four-point sudden body movement called jerk",
+      "levels_and_jumps": "varied levels ranging from standing foot shuffles to floor drops",
+      "partnering": "adversarial solo execution facing an opponent without physical contact",
+      "posture": "upright, athletic stance facing an opponent",
+      "signature_moves": [
+        {
+          "description": "A four-point sudden body movement executed to the rhythm of the music.",
+          "name": "Jerk"
+        },
+        {
+          "description": "A symbolic hand gesture mimicking an action detrimental to the adversary, such as a shotgun or bow and arrow.",
+          "name": "Burn"
+        }
+      ],
+      "tempo_feel": "syncopated and driven by heavy drum breaks and percussion",
+      "what_to_avoid": "physical contact; touching the opponent is penalized and indicates inexperience or dysfunctional behavior"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "aggressive",
+        "competitive",
+        "rhythmic",
+        "energetic"
+      ],
+      "musical_form": "hybrid of rock, funk, and soul",
+      "reference_recordings": [
+        {
+          "artist": "Jimmy Castor",
+          "title": "It's Just Begun"
+        },
+        {
+          "artist": "Incredible Bongo Band",
+          "title": "Apache"
+        }
+      ],
+      "rhythm_pattern": "hard driving beat",
+      "sound_description": "Hard-driving beats mixing soul, rock, and funk elements that provide precise syncopated cues for physical jerks and symbolic burns.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Foot shuffles",
+        "Spins and turns",
+        "Drops",
+        "Four-point body jerk",
+        "Burn hand gestures"
+      ],
+      "formation": "Two opposing dancers or facing rows (Apache line)",
+      "level_notes": "Intermediate difficulty; requires strict adherence to musical timing and zero physical contact with opponents.",
+      "rhythm": "Hard-driving funk and soul beat"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "4c5d48df29f752d8264cec43ae8acdb75d4029392e65b09edcd44083289373b1",
+  "fingerprint": "bcf0324eec202d2dcb8ee931ad522374157f7fe9b2514ae4781e1fa147fa8359",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +99,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "music_structure: meter",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -33,7 +115,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do contemporary Brooklyn and Bronx practitioners visually distinguish their execution of the burn-and-jerk sequence? Evidence needed: Field interviews with active crew members from VII Gems and Dynasty Rockers."
     ]
   },
   "id": "atlas:uprock",
@@ -44,8 +127,18 @@
   ],
   "music_options": [],
   "name": "Uprock",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "0ce2d4500e0b7f7c",
+      "next_evidence": "Field interviews with active crew members from VII Gems and Dynasty Rockers.",
+      "question": "How do contemporary Brooklyn and Bronx practitioners visually distinguish their execution of the burn-and-jerk sequence?",
+      "source": "https://en.wikipedia.org/wiki/Uprock",
+      "status": "candidate_unreviewed",
+      "why_needed": "To refine interactive instructional modules for distinct regional lineages."
+    }
+  ],
+  "research_file": "research_results/uprock.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +150,9 @@
   "slug": "uprock",
   "sources": [
     "https://en.wikipedia.org/wiki/Uprock",
-    "Source: Uprock on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Uprock"
+    "https://www.wikidata.org/wiki/Q3743400",
+    "https://pt.wikipedia.org/wiki/Uprockin",
+    "https://it.wikipedia.org/wiki/Uprock"
   ],
   "state": "researching",
   "video_evidence": [

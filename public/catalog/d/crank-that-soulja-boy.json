@@ -325,22 +325,159 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "xIz_gN8-Jv0",
+   "url": "https://www.youtube.com/watch?v=xIz_gN8-Jv0",
+   "title": "HOW TO DO THE SOULJA BOY (CRANK DAT) TUTORIAL",
+   "channel": "The Confident Dancers",
+   "analysed_on": "2026-12-03",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction of teacher B-Girl Mel and the dance topic."
+    },
+    {
+     "t": "0:35",
+     "seconds": 35,
+     "segment": "breakdown",
+     "note": "Breakdown of the first footwork step."
+    },
+    {
+     "t": "1:15",
+     "seconds": 75,
+     "segment": "breakdown",
+     "note": "Breakdown of the second cranking step."
+    },
+    {
+     "t": "2:22",
+     "seconds": 142,
+     "segment": "breakdown",
+     "note": "Breakdown of the third tapping step."
+    },
+    {
+     "t": "2:57",
+     "seconds": 177,
+     "segment": "breakdown",
+     "note": "Breakdown of the Superman pose."
+    },
+    {
+     "t": "3:44",
+     "seconds": 224,
+     "segment": "slow_practice",
+     "note": "Putting the routine together slowly with counts and lyrics."
+    },
+    {
+     "t": "7:03",
+     "seconds": 423,
+     "segment": "music_practice",
+     "note": "Practicing the full routine to music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Soldier Boy Footwork",
+     "counts": "5-6-7-8",
+     "description": "Cross right leg in front, open, and tap heel."
+    },
+    {
+     "name": "Crank It",
+     "counts": "5-6-7-8",
+     "description": "Crank arms right, left, right while snapping."
+    },
+    {
+     "name": "Tap and Knee Touch",
+     "counts": "5-6-7-8",
+     "description": "Tap foot and touch knee with hand."
+    },
+    {
+     "name": "Superman Pose",
+     "counts": "5-6-7-8",
+     "description": "Lunge toward the side with arms extended like Superman."
+    }
+   ],
+   "cues": [
+    "Soldier boy up in it, oh",
+    "Watch me crank it, watch me roll",
+    "Superman",
+    "Watch me crank that soldier boy"
+   ],
+   "images": [
+    "riding a motorcycle",
+    "Superman"
+   ],
+   "teacher_style": "The teacher is encouraging and breaks down moves step by step, using verbal counts and song lyrics to guide learners. She maintains an energetic and friendly demeanor throughout the tutorial.",
+   "distinctive_method": "Alternates teaching sections using strict numeric counts first and then repeating the same section using the song's actual lyrics.",
+   "what_works": [
+    "Clear step-by-step breakdown",
+    "Repetition with both counts and song lyrics"
+   ],
+   "what_hinders": [
+    "Only demonstrates from a front-facing angle"
+   ],
+   "evidence": [
+    {
+     "start_s": 35,
+     "end_s": 50,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates foot cross and heel tap while facing the camera.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 120,
+     "end_s": 135,
+     "topic": "movement",
+     "observation": "Teacher demonstrates arm snapping motion while stepping.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "continuous motion",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 230,
+     "end_s": 245,
+     "topic": "movement",
+     "observation": "Teacher demonstrates leg taps and knee touch.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "occlusion",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 310,
+     "end_s": 325,
+     "topic": "movement",
+     "observation": "Teacher demonstrates Superman pose lunge.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "xIz_gN8-Jv0",
@@ -400,6 +537,6 @@
   "polished": false,
   "file": "episodes/crank-that-soulja-boy.json"
  },
- "fingerprint": "5be120d388a55235",
- "updated": "2026-12-02"
+ "fingerprint": "3b7d1b400dcbb724",
+ "updated": "2026-12-03"
 }

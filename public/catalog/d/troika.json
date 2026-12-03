@@ -268,21 +268,18 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
-   "signature_moves": "performance",
+   "signature_moves": "lesson",
    "rhythm": "lesson",
    "sound": "performance",
    "mistakes": "lesson",
@@ -328,6 +325,118 @@
      "observation": "Children dancing in circles holding hands while teacher pushes a child in a wheelchair",
      "viewpoint": "front",
      "cannot_infer": "specific footwork details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "Dzktau3-ftg",
+   "url": "https://www.youtube.com/watch?v=Dzktau3-ftg",
+   "title": "ПОЛЬКА ТРОЙКА. Детский танец. Бальный танец. Урок.",
+   "channel": "Наталия Колесниченко (Бабушка Ната Викторовна)",
+   "analysed_on": "2026-12-03",
+   "level": "beginner",
+   "language": "Russian",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:02",
+     "seconds": 2,
+     "segment": "intro",
+     "note": "The teacher greets the audience and introduces the topic of polka-troika"
+    },
+    {
+     "t": "0:41",
+     "seconds": 41,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the polka steps"
+    },
+    {
+     "t": "2:22",
+     "seconds": 142,
+     "segment": "breakdown",
+     "note": "The teacher explains trio formations and counterclockwise movement"
+    },
+    {
+     "t": "3:18",
+     "seconds": 198,
+     "segment": "slow_practice",
+     "note": "Students practice the dance routine slowly without music"
+    },
+    {
+     "t": "5:34",
+     "seconds": 334,
+     "segment": "music_practice",
+     "note": "Students dance polka-troika to music with the teacher"
+    },
+    {
+     "t": "6:31",
+     "seconds": 391,
+     "segment": "recap",
+     "note": "The teacher concludes the lesson and gives final remarks"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Шаг польки",
+     "counts": "1-2-3-4",
+     "description": "Polka step with alternating jumps and steps"
+    },
+    {
+     "name": "Каблук носок",
+     "counts": "1-2-3",
+     "description": "Heel touch followed by toe touch and steps"
+    },
+    {
+     "name": "Голубчики",
+     "counts": "1-2-3-4",
+     "description": "Gallop steps in trio formation"
+    }
+   ],
+   "cues": [
+    "Каблук, носок, раз, два, три",
+    "Раз, два, три, четыре, пять, шесть, седьмой, восьмой"
+   ],
+   "teacher_style": "The teacher explains and demonstrates movements step by step before practicing with a group of students. She combines verbal instructions with visual demonstrations from different angles.",
+   "distinctive_method": "Breaking down the trio movement into separate footwork components before combining them into circular formations.",
+   "what_works": [
+    "Clear step-by-step breakdown of individual movements",
+    "Demonstration from both front and back views"
+   ],
+   "what_hinders": [
+    "Rapid transition between different combinations"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 30,
+     "topic": "teaching",
+     "observation": "Teacher stands in front of the camera talking to the audience with students standing in the background.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "specific footwork details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 50,
+     "end_s": 70,
+     "topic": "movement",
+     "observation": "Teacher demonstrates polka steps facing away from the camera.",
+     "viewpoint": "back, not mirrored",
+     "cannot_infer": "exact weight distribution on shoes",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 315,
+     "end_s": 330,
+     "topic": "movement",
+     "observation": "Students practice the dance routine in groups of three without music.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "spatial limits of the room off-camera",
      "verification": "model_candidate"
     }
    ],
@@ -472,6 +581,6 @@
   "polished": false,
   "file": "episodes/troika.json"
  },
- "fingerprint": "df6bd263ddef3f03",
- "updated": "2026-12-01"
+ "fingerprint": "cb083a5386e31a3a",
+ "updated": "2026-12-03"
 }

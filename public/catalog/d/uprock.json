@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "uprock",
  "name": "Uprock",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -11,13 +11,20 @@
   "slug": "uprock",
   "name": "Uprock",
   "country": "United States",
+  "country_code": "US",
+  "flag_emoji": "🇺🇸",
   "region": "North America",
-  "tagline": "United States — Uprock, or Rocking, as it was referred to, also known as Bronx Rock, Rock Dance, Brooklyn Rock, Burning or …",
-  "profile": "Uprock, or Rocking, as it was referred to, also known as Bronx Rock, Rock Dance, Brooklyn Rock, Burning or Freestyle is a competitive urban street dance, performed to the beats and rhythms of soul, rock and funk music, but was mostly danced to a specific and exclusive collection of songs that contained a hard driving beat. An example of such a song is the Funk classic \"It's Just Begun\" by noted jazz musician Jimmy Castor. The dance consists of foot shuffles, spins, turns, drops, freestyle movements and more characteristically a four-point sudden body movement called \"jerk\".",
-  "insight": "However, the 2nd generation Rockers also came from Manhattan and Bronx referred to as Rock/UpRock/Bboys, such as Ken Swift and Doze Green of the Rock Steady Crew, also called used the term \"Uprock\" only they did a lot more floor moves, and innovated a different way of Uprocking.",
+  "family": "street-urban",
+  "era": "Late 20th century",
+  "tagline": "Competitive 1960s New York street dance featuring mock battles of jerks and burns.",
+  "profile": "Uprock, or Rocking, is a competitive urban street dance that emerged in New York City during the late 1960s. Danced primarily by two opposing individuals or teams, it uses rhythmic foot shuffles, spins, drops, and sudden body movements called jerks. Dancers engage in a sophisticated mock battle using hand gestures called burns to symbolically undermine their opponent without physical contact.",
+  "insight": "In October 1974, South Bronx rocking sessions at St. Mary's Recreation Center halted temporarily after dancer Rubberband was killed over a dollar.",
   "aliases": [
    "Bronx Rock",
-   "Rocking"
+   "Rocking",
+   "Brooklyn Rock",
+   "Burning",
+   "Freestyle"
   ],
   "related": [
    "azonto",
@@ -33,7 +40,10 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Uprock",
-   "Source: Uprock on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Uprock"
+   "Source: Uprock on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Uprock",
+   "https://www.wikidata.org/wiki/Q3743400",
+   "https://pt.wikipedia.org/wiki/Uprockin",
+   "https://it.wikipedia.org/wiki/Uprock"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Uprock",
   "wikidata_qid": "Q3743400",
@@ -48,7 +58,7 @@
     "viral_score": 0
    }
   ],
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "_albums": [
    {
     "title": "Uprock",
@@ -64,6 +74,26 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-03T12:23:48Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Uprock, also known historically as Rocking, Bronx Rock, Brooklyn Rock, Burning, or Freestyle, is a competitive urban street dance that developed within the Puerto Rican and African American communities of New York City during the late 1960s. Specifically rooted in boroughs like Brooklyn (notably Bushwick) and the Bronx, the dance was pioneered by early practitioners such as Rubber Band and Apache. Rather than relying on physical violence, early gang members and youth adapted street conflicts into a stylized, rhythmic competition. The core of Uprock centers on a mock battle where two dancers face each other, executing precise foot shuffles, spins, turns, and drops while adhering strictly to the beat of hard-driving soul, funk, and rock tracks.\n\nThe mechanics of Uprock are divided into two primary movement categories: jerks and burns. A jerk is a characteristic four-point sudden body movement performed in syncopation with the music. Burns are intricate hand gestures that mimic detrimental actions directed at an adversary, such as drawing a bow and arrow, firing a shotgun, or wielding cutting weapons. These movements require high-level spatial awareness and timing to ensure no physical contact occurs, as touching an opponent is strictly penalized as a sign of inexperience or undisciplined behavior. Dancers often form opposing rows known as Apache lines, where crew members take turns stepping forward to challenge rivals in a continuous give-and-take of rhythm and gesture.\n\nThroughout the 1970s, Uprock flourished at block parties, teen dances, and prominent Manhattan clubs like The Bon Sua and Starship Discovery, as well as city-wide contests hosted at venues like the Hoe Ave Boys Club in the Bronx. Competitions sometimes carried high stakes, with dancers occasionally wagering crew colors, jackets, or nicknames. Although its popularity waned in the mid-1980s as breaking and disco's Hustle gained mainstream dominance, Uprock survived through dedicated regional lineages—particularly in Brooklyn, which maintained its traditional burn-and-jerk format. A global revival in the late 1990s and 2000s, spearheaded by groups like the VII Gems Rock Division, Dynasty Rockers, and the Bronx Boys, ensured that Uprock remains an active, competitive global street dance culture today.",
+  "albums": [
+   {
+    "title": "It's Just Begun",
+    "artist": "Jimmy Castor",
+    "year": "1983",
+    "mbid": "61b65885-18b8-4734-b129-7c35ca32801c",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/61b65885-18b8-4734-b129-7c35ca32801c",
+    "type": "Single",
+    "source": "https://en.wikipedia.org/wiki/Uprock",
+    "verified": true
+   }
+  ],
+  "publish_gate": "publish",
+  "movie_ready": false,
+  "tradition_status": "living",
   "tutorials": [
    {
     "youtube_id": "iXtZbRy8Rzs",
@@ -92,6 +122,238 @@
    "john-wall-dance",
    "krumping"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Uprock evolved in New York City in the late 1960s, with origins debated between Brooklyn (specifically Bushwick) and the Bronx, created by early innovators like Rubber Band and Apache. It emerged from street and gang culture as a way to sublimate physical combat into rhythmic competition, later spreading to Manhattan clubs and city-wide contests in the 1970s.",
+   "how_it_is_danced": "The dance involves two opposing dancers or lines facing each other, performing rhythmic foot shuffles, spins, drops, and four-point body movements called jerks. Participants use symbolic hand gestures called burns to challenge their adversary in a mock battle strictly timed to the music, with physical contact strictly forbidden.",
+   "music_and_instruments": "Uprock is performed to soul, rock, and funk music featuring hard-driving beats. Central reference tracks include Jimmy Castor's funk classic 'It's Just Begun', the live version of James Brown's 'Sex Machine', and the Incredible Bongo Band's 'Apache'.",
+   "costume_and_setting": "Historically performed at block parties, teen dances, festive gatherings, and New York clubs like The Bon Sua, The Footsteps, Latin Times, and Starship Discovery. Dancers wore casual street clothing, and crews occasionally competed for their respective jackets or crew colors.",
+   "occasions_and_meaning": "Functioned as an alternative to gang rumbles, transforming street conflict into a sophisticated game of artistic skill and bravado. Winning a battle brought prestige, prize money, bragging rights, and crew standing.",
+   "notable_figures": "Key figures include Apache, Rubber Band, Hector Barrios, Pete Martinez, King Uprock (Ralph Casanova), Break Easy (Richard Santiago), Willie Marine Boy, Frank Rojas, and Enoch Torres, along with pioneering crews like the Latin Symbolics, Dynasty Rockers, and VII Gems Rock Division.",
+   "regional_variants": "Brooklyn maintained a localized style focused heavily on traditional 'burn and jerk' competitions and the Apache line formation. The Bronx style leaned further into freestyle movement, requiring more continuous dance execution.",
+   "lineage": "Uprock drew early inspiration from salsa, the Latin Hustle, and the stage movements of entertainers like Fred Astaire and Gene Kelly, later influencing the toprock phase of breaking before establishing its own independent global lineages."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Foot shuffles",
+    "Spins and turns",
+    "Drops",
+    "Four-point body jerk",
+    "Burn hand gestures"
+   ],
+   "rhythm": "Hard-driving funk and soul beat",
+   "formation": "Two opposing dancers or facing rows (Apache line)",
+   "level_notes": "Intermediate difficulty; requires strict adherence to musical timing and zero physical contact with opponents."
+  },
+  "claims": [
+   {
+    "text": "Rock dance evolved in New York in the late 1960s.",
+    "source": "https://en.wikipedia.org/wiki/Uprock"
+   },
+   {
+    "text": "The dance consists of foot shuffles, spins, turns, drops, and a four-point jerk.",
+    "source": "https://en.wikipedia.org/wiki/Uprock"
+   },
+   {
+    "text": "The underlying philosophy of Rocking was to undermine the opponent with hand gestures called burns.",
+    "source": "https://en.wikipedia.org/wiki/Uprock"
+   },
+   {
+    "text": "Although moves emulate fighting, physical contact is never allowed.",
+    "source": "https://en.wikipedia.org/wiki/Uprock"
+   },
+   {
+    "text": "Opposing dancers can face off in a line formation called the Apache Line.",
+    "source": "https://en.wikipedia.org/wiki/Uprock"
+   },
+   {
+    "text": "The dance was created by Rubber Band and Apache in Bushwick, Brooklyn.",
+    "source": "https://pt.wikipedia.org/wiki/Uprockin"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "It's Just Begun",
+    "artist": "Jimmy Castor",
+    "year": "1983",
+    "mbid": "61b65885-18b8-4734-b129-7c35ca32801c",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/61b65885-18b8-4734-b129-7c35ca32801c",
+    "type": "Single",
+    "source": "https://en.wikipedia.org/wiki/Uprock",
+    "verified": true
+   }
+  ],
+  "gaps": [
+   "Precise tempo markings (BPM) and standard musical meters are not documented in the sources.",
+   "Exact anatomical breakdown of footwork counts is missing."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "hard driving beat",
+   "instruments": [],
+   "vocal_style": "not described in sources",
+   "musical_form": "hybrid of rock, funk, and soul",
+   "mood_keywords": [
+    "aggressive",
+    "competitive",
+    "rhythmic",
+    "energetic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "It's Just Begun",
+     "artist": "Jimmy Castor"
+    },
+    {
+     "title": "Apache",
+     "artist": "Incredible Bongo Band"
+    }
+   ],
+   "sound_description": "Hard-driving beats mixing soul, rock, and funk elements that provide precise syncopated cues for physical jerks and symbolic burns."
+  },
+  "movement_profile": {
+   "posture": "upright, athletic stance facing an opponent",
+   "footwork": "foot shuffles, spins, turns, and drops",
+   "arms_and_hands": "hand gestures called burns mimicking adversarial actions like bow-and-arrow or shotgun",
+   "hips_and_torso": "four-point sudden body movement called jerk",
+   "formation_and_space": "facing pairs or parallel rows (Apache line) without crossing into the opponent's physical space",
+   "partnering": "adversarial solo execution facing an opponent without physical contact",
+   "tempo_feel": "syncopated and driven by heavy drum breaks and percussion",
+   "signature_moves": [
+    {
+     "name": "Jerk",
+     "description": "A four-point sudden body movement executed to the rhythm of the music."
+    },
+    {
+     "name": "Burn",
+     "description": "A symbolic hand gesture mimicking an action detrimental to the adversary, such as a shotgun or bow and arrow."
+    }
+   ],
+   "levels_and_jumps": "varied levels ranging from standing foot shuffles to floor drops",
+   "difficulty": "intermediate",
+   "what_to_avoid": "physical contact; touching the opponent is penalized and indicates inexperience or dysfunctional behavior"
+  },
+  "episode_brief": {
+   "title_hook": "The Battle Without Touch: The Origins of Uprock",
+   "logline": "Discover the intense New York street dance that transformed urban conflict into rhythmic battles of jerks and burns.",
+   "beats": [
+    "Introduction to 1960s Brooklyn and Bronx street culture",
+    "The philosophy of the mock battle and zero physical contact",
+    "Mastering foot shuffles and the four-point jerk",
+    "Executing hand gesture burns like the shotgun and bow-and-arrow",
+    "The Apache line formation and crew dynamics",
+    "Modern global persistence and digital preservation"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Learn basic foot shuffles and syncopated rhythm timing",
+     "drills": [
+      "Step-touch foot shuffles",
+      "Basic level shifts",
+      "Syncopated beat matching"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Execute the four-point jerk and basic burns safely",
+     "drills": [
+      "Four-point body jerk control",
+      "Bow-and-arrow arm gestures",
+      "Facing-line spatial awareness"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Improvise a complete mock battle sequence",
+     "drills": [
+      "Continuous burn-and-jerk transition",
+      "Call-and-response spatial shifts",
+      "Non-contact opponent reading"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Two dancers facing each other on urban pavement",
+    "Hands forming a symbolic shotgun or bow and arrow",
+    "Rapid foot shuffles kicking up asphalt dust"
+   ],
+   "instructor_persona": "A veteran street dance historian with direct ties to New York club culture.",
+   "music_cue": "Hard funk drum break starting with an isolated, driving bassline."
+  },
+  "connections": [
+   {
+    "name": "Breakdance",
+    "relation": "influence",
+    "note": "Uprock elements were incorporated into the toprock phase of breaking."
+   },
+   {
+    "name": "Capoeira",
+    "relation": "influence",
+    "note": "Shares the conceptual framework of a dance combining mock fighting without physical contact."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated foot shuffles and upper-body burn gestures.",
+    "standing_version": "Supported standing stance avoiding deep drops and quick jerks.",
+    "tempo_and_range": "Reduced tempo with limited range of motion in the torso.",
+    "counts": "4-count rhythm matching",
+    "avoid": [
+     "deep drops",
+     "sudden torso jerks",
+     "rapid shifts of balance"
+    ]
+   },
+   "children": {
+    "game_version": "A rhythm-based mirroring game mimicking harmless hand gestures across a line.",
+    "duration_minutes": "15",
+    "counts": "4-count basic shuffles",
+    "avoid": [
+     "aggressive posturing",
+     "sudden dropping",
+     "physical contact"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-03T12:23:48Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "sound",
+    "label": "the instruments and what the music sounds like"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -179,6 +441,15 @@
    }
   }
  ],
- "fingerprint": "ed79fa0886f3d301",
- "updated": "2026-11-29"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/uprock.json"
+ },
+ "fingerprint": "1dcd2964586c04ef",
+ "updated": "2026-12-03"
 }

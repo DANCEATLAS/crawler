@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kompa",
  "name": "Compas",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "HT"
@@ -11,7 +11,10 @@
   "slug": "kompa",
   "name": "Compas",
   "country": "Haiti",
+  "country_code": "HT",
+  "flag_emoji": "🇭🇹",
   "region": "Caribbean",
+  "family": "latin-caribbean",
   "era": "1950s Haitian / Nemours Jean-Baptiste codification",
   "tagline": "Haiti, 1955 — Nemours Jean-Baptiste's invention. The smoothest two-step in the Caribbean.",
   "profile": "Compas (French pronunciation: [kɔ̃pa]; Haitian Creole: konpa dirèk; French: compas direct), also known as konpa or kompa, is a modern méringue dance music genre of Haiti. The genre was created by Nemours Jean-Baptiste following the creation of Ensemble Aux Callebasses in 1955, which became Ensemble Nemours Jean-Baptiste in 1957. The frequent tours of the many Haitian bands have cemented the style in all the Caribbean. Therefore, compas is the main music of several countries such as Dominica and the French Antilles.",
@@ -21,7 +24,10 @@
    "Konpa dirèk",
    "Kompa (Musikrichtung)",
    "Compas (genre musical)",
-   "Kompa"
+   "Kompa",
+   "konpa",
+   "compas direct",
+   "compass"
   ],
   "related": [
    "son-cubano",
@@ -32,11 +38,17 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Compas",
-   "Source: Compas on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Compas"
+   "Source: Compas on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Compas",
+   "https://www.wikidata.org/wiki/Q2726026",
+   "https://fr.wikipedia.org/wiki/Compas_(genre_musical)",
+   "https://es.wikipedia.org/wiki/Konpa_dirèk",
+   "https://de.wikipedia.org/wiki/Kompa_(Musikrichtung)",
+   "https://ich.unesco.org/en/RL/02273",
+   "https://archive.org/details/lafleurdeschanso00munn"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Compas",
   "wikidata_qid": "Q2726026",
-  "unesco": false,
+  "unesco": true,
   "hero_video_youtube_id": "FKQaRCuek0M",
   "video_stack": [
    {
@@ -100,6 +112,26 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 8.9,
+  "last_researched_at": "2026-12-03T12:23:22Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Compas, officially known in Haitian Creole as konpa or konpa dirèk, emerged in Haiti during the mid-20th century as a modern evolution of traditional meringue and quadrille. The genre was established in 1955 by Nemours Jean-Baptiste following the creation of Ensemble Aux Callebasses in Port-au-Prince. Jean-Baptiste sought to modernize local musical forms by incorporating elements of Latin music and jazz, adding structured rhythms, harmonic arrangements, and electric instrumentation such as electric guitars, saxophones, and brass sections. Around the same time, saxophonist Webert Sicot collaborated with Jean-Baptiste before establishing a rival yet musically parallel style often referred to as cadence rampa. Throughout the late 1950s and 1960s, compas transcended social classes in Haiti, embraced by both working-class communities and the urban elite during the presidency of François Duvalier. The music's signature sound relies heavily on the steady, pulsating beat of the tanbou, a traditional Haitian drum, alongside congas, timbales, and electric guitars strummed in a rhythmic, grooving style. As Haitian bands toured extensively across the Caribbean, the genre took root in the French Antilles—particularly Martinique and Guadeloupe—where it heavily influenced the development of zouk. In the subsequent decades, international touring groups like Tabou Combo brought compas to global audiences, performing across North America, Europe, Africa, and South America. Within Haiti, the 1960s and 1970s saw the rise of the mini-jazz movement, featuring smaller neighborhood bands with paired electric guitars and compact percussion setups. By the mid-1980s, artists introduced digital synthesizers and drum machines, giving rise to konpa digital or nouvelle génération, which blended traditional rhythms with contemporary genres like hip-hop and R&B. The dance style accompanying compas is traditionally a smooth, flowing two-step known as carré, danced in close embrace by pairs. UNESCO recognized the cultural significance of the genre by inscribing Compas of Haiti onto the intangible cultural heritage list in December 2025, acknowledging its role as a powerful symbol of resilience, social cohesion, and shared identity.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Danse_compas_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Danse_compas_01.jpg/1280px-Danse_compas_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1351,
+    "height": 2000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Lëa-Kim Châteauneuf / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADanse_compas_01.jpg",
+    "description": "Mouvement de danse compas."
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -132,6 +164,210 @@
    "mambo",
    "cha-cha-cha"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Compas emerged in Haiti during the mid-20th century, created by Nemours Jean-Baptiste who founded Ensemble Aux Callebasses in 1955. Jean-Baptiste modernized traditional Haitian meringue by integrating elements of Latin music and jazz. In the 1960s, the mini-jazz movement introduced smaller, urban neighborhood bands with simplified setups, while the 1980s welcomed digital production and konpa digital.",
+   "how_it_is_danced": "Compas is danced in pairs in a smooth, flowing style that matches the music's rhythm. Introduced by Nemours Jean-Baptiste in 1962, the primary movement is a two-step dance called carré (square). Dancers maintain a close physical connection, utilizing gentle footwork, hip swaying, and pelvic movements.",
+   "music_and_instruments": "The music is driven by the steady, pulsating beat of the tanbou drum, supported by a drum set, congas, and timbales. Electric guitars provide central rhythmic strumming and melodies, while brass instruments such as saxophones and trumpets add bright harmonies. Modern ensembles also incorporate keyboards and synthesizers.",
+   "costume_and_setting": "Compas is performed at festive gatherings, weddings, nightclubs, concerts, and major cultural events such as Haitian Carnival. Dancers traditionally wear clean, elegant social attire suitable for close partner dancing.",
+   "occasions_and_meaning": "Compas serves as a vital element of celebrations, personal milestones, and community events in Haiti and its diaspora. It acts as a symbol of cultural resilience, social cohesion, and national identity, uniting people across generations.",
+   "notable_figures": "Key figures include Nemours Jean-Baptiste, creator of compas direct; Webert Sicot, pioneer of cadence rampa; and internationally renowned bands such as Tabou Combo, Les Frères Déjean, Shleu-Shleu, and modern innovators like Carimi and T-Vice.",
+   "regional_variants": "Regional expressions include cadence rampa in the French Antilles, mini-jazz in urban Haitian neighborhoods, and konpa digital originating in Miami. The genre also heavily influenced Antillean zouk and Cape Verdean coladeira.",
+   "lineage": "Compas descends from traditional Haitian meringue, quadrille, and twoubadou, incorporating elements of Cuban music and American jazz. In turn, it heavily influenced genres like Antillean zouk, Cape Verdean coladeira, and Dominican merengue."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Step side to side with alternating weight shifts",
+    "Execute the carré (square) two-step pattern",
+    "Incorporate gentle hip sways matching the tanbou beat"
+   ],
+   "rhythm": "Steady, syncopated quadruple meter driven by a pulsating tanbou drumbeat",
+   "formation": "Couples dancing in a closed embrace position",
+   "level_notes": "Beginners start with basic weight shifts and the square step before introducing close hip movement and subtle turns."
+  },
+  "claims": [
+   {
+    "text": "The genre was created by Nemours Jean-Baptiste in 1955.",
+    "source": "https://en.wikipedia.org/wiki/Compas"
+   },
+   {
+    "text": "Compas was recognized as intangible cultural heritage by UNESCO in 2025.",
+    "source": "https://en.wikipedia.org/wiki/Compas"
+   },
+   {
+    "text": "The tanbou drum gives the music its driving rhythm.",
+    "source": "https://en.wikipedia.org/wiki/Compas"
+   },
+   {
+    "text": "The Compas dance involves a physical connection, alternating steps, and pelvic movements.",
+    "source": "https://ich.unesco.org/en/RL/02273"
+   },
+   {
+    "text": "Frequent tours by Haitian bands cemented compas across the Caribbean.",
+    "source": "https://en.wikipedia.org/wiki/Compas"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 5,
+   "rate": 0.833
+  },
+  "images": [
+   {
+    "title": "File:Danse compas 01.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Danse_compas_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Danse_compas_01.jpg/1280px-Danse_compas_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1351,
+    "height": 2000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Lëa-Kim Châteauneuf",
+    "description": "Mouvement de danse compas.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADanse_compas_01.jpg",
+    "attribution": "Lëa-Kim Châteauneuf / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "steady pulsating tanbou beat with syncopated percussion",
+   "instruments": [
+    "tanbou drum",
+    "drum set",
+    "congas",
+    "timbales",
+    "electric guitars",
+    "saxophones",
+    "trumpets",
+    "keyboards"
+   ],
+   "vocal_style": "creole and French lyrical delivery ranging from romantic melodies to social commentary",
+   "musical_form": "verse-chorus structure with extended instrumental breaks and guitar grooves",
+   "mood_keywords": [
+    "upbeat",
+    "sensual",
+    "smooth",
+    "energetic",
+    "romantic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "dança ma mi Criola",
+     "artist": "Tito Paris"
+    }
+   ],
+   "sound_description": "A smooth, driving rhythm anchored by the pulsing tanbou drum and rhythmic electric guitar strumming, layered with bright brass lines and warm vocals."
+  },
+  "movement_profile": {
+   "posture": "Upright yet relaxed upper body with a soft, connected embrace",
+   "footwork": "alternating steps forming a square (carré) two-step pattern",
+   "arms_and_hands": "Closed partner hold with one hand linked and the other resting on the partner's back or waist",
+   "hips_and_torso": "Gentle hip swaying and pelvic movements coordinated with the rhythm",
+   "formation_and_space": "danced in pairs moving fluidly across the social dance floor",
+   "partnering": "close partner movements that emphasize connection and coordination, guided by subtle lead cues",
+   "tempo_feel": "smooth and flowing, matching the moderate to upbeat tempo of the music",
+   "signature_moves": [
+    {
+     "name": "Carré (Square Step)",
+     "description": "A foundational two-step pattern tracing a square shape on the floor."
+    }
+   ],
+   "levels_and_jumps": "grounded footwork with no aerial jumps or high levels",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "Haiti's Smooth Pulse: The Story of Compas",
+   "logline": "Explore the rhythm, history, and close partner steps of Haiti's iconic compas genre.",
+   "beats": [
+    "Introduction to Port-au-Prince and the 1955 origins under Nemours Jean-Baptiste.",
+    "Listening to the driving pulse of the tanbou drum and electric guitar strumming.",
+    "Breaking down the basic carré square step in pairs.",
+    "Exploring the global spread of compas through festival culture and the diaspora.",
+    "Celebrating the 2025 UNESCO recognition of Compas."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic weight transfer and square step",
+     "drills": [
+      "Side-to-side weight shift on count",
+      "Tracing the four corners of the carré step solo",
+      "Partner connection and frame holding"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "traditional tanbou drums",
+    "dancers in closed embrace",
+    "vibrant festival crowds",
+    "historic album art from the mini-jazz era"
+   ],
+   "instructor_persona": "A welcoming Haitian dance instructor emphasizing musical connection and fluid motion.",
+   "music_cue": "An upbeat compas track featuring a prominent electric guitar intro and steady tanbou beat."
+  },
+  "connections": [
+   {
+    "name": "Zouk",
+    "relation": "influence",
+    "note": "Compas heavily influenced the development of zouk music in the French Antilles."
+   },
+   {
+    "name": "Son-cubano",
+    "relation": "influence",
+    "note": "Early compas incorporated structural elements from Cuban musical genres."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated upper body sway and foot taps following the syncopated rhythm",
+    "standing_version": "Supported solo standing step using a chair for balance without complex turns",
+    "tempo_and_range": "Reduced tempo with minimized hip range and no fast weight transfers",
+    "counts": "Steady 4-count weight shift",
+    "avoid": [
+     "rapid turns",
+     "deep hip flexion",
+     "unsupported balance shifts"
+    ]
+   },
+   "children": {
+    "game_version": "A fun partner-matching circle game focusing on rhythm recognition and simple side-to-side steps",
+    "duration_minutes": "15",
+    "counts": "Simple 1-2, 1-2 step counts",
+    "avoid": [
+     "complex closed embrace holds",
+     "extended endurance routines"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-03T12:23:22Z",
+  "qc_score": 8.9
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
+  "via": {
+   "signature_moves": "performance",
+   "rhythm": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -275,6 +511,15 @@
    }
   }
  ],
- "fingerprint": "3c11c2caf28de00b",
- "updated": "2026-12-02"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/kompa.json"
+ },
+ "fingerprint": "d9bf2479904bb47c",
+ "updated": "2026-12-03"
 }

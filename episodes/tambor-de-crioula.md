@@ -1,6 +1,6 @@
 # Tambor de Crioula — episode pack
 
-*Status: withheld-chapters · built 2026-12-02 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-03 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); notable figures; two or more connections
 
@@ -112,9 +112,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 33 tutorial(s) of the african-diaspora family studied · videos studied: 33
+Source: 34 tutorial(s) of the african-diaspora family studied · videos studied: 34
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: quick quick slow; short verbal cue the teacher repeats  8 words; 5-6-7-8-hold; lets build it up; now put them together; bend the knees; change the weight; turn on the heels; keep it small; 1-2-1-2; side to side; forward and backward
+Cues: bend your knees; quick quick slow; short verbal cue the teacher repeats  8 words; 5-6-7-8-hold; lets build it up; now put them together; bend the knees; change the weight; turn on the heels; keep it small; 1-2-1-2; side to side
 
 Sources (5): https://en.wikipedia.org/wiki/Tambor_de_Crioula; https://www.wikidata.org/wiki/Q10378015; https://pt.wikipedia.org/wiki/Tambor_de_crioula; https://es.wikipedia.org/wiki/Tambor_de_crioula; https://fr.wikipedia.org/wiki/Tambour_de_crioula

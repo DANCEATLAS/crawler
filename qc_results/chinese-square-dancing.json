@@ -1,10 +1,10 @@
 {
  "slug": "chinese-square-dancing",
- "qc_at": "2026-11-17T20:49:49Z",
+ "qc_at": "2026-12-03T13:00:52Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "publish",
- "qc_score": 10.0,
+ "publish_gate": "reject",
+ "qc_score": 9.7,
  "gates": [
   {
    "gate": "has_name",
@@ -34,7 +34,7 @@
   {
    "gate": "profile_long_len",
    "ok": true,
-   "detail": "2622"
+   "detail": "2238"
   },
   {
    "gate": "sections_filled",
@@ -44,7 +44,7 @@
   {
    "gate": "citations",
    "ok": true,
-   "detail": "7/7 rate=1.0"
+   "detail": "6/6 rate=1.0"
   },
   {
    "gate": "sources",
@@ -74,7 +74,7 @@
   {
    "gate": "no_repetition",
    "ok": true,
-   "detail": "4 paras"
+   "detail": "1 paras"
   },
   {
    "gate": "not_duplicate",
@@ -84,35 +84,37 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=[]"
+   "detail": "sacred=False cues=['spirit'] read=None"
   }
  ],
  "judge": {
   "accuracy": 10,
   "respect": 10,
   "specificity": 10,
-  "teaching_value": 10,
-  "is_a_dance": true,
+  "teaching_value": 8,
+  "is_a_dance": false,
   "factual_doubt": [],
   "harm_or_disrespect": [],
   "duplicate_suspicion": null,
   "insight_ok": true,
   "album_doubt": [],
   "adaptations_safe": true,
-  "overall": 10,
-  "verdict": "publish",
-  "notes": "Comprehensive, highly accurate profile of Chinese square dancing (guangchangwu) backed entirely by evidence."
+  "overall": 9,
+  "verdict": "review",
+  "notes": "The profile is meticulously detailed and well-supported by evidence claims. However, 'is_a_dance' must be false because Chinese square dancing (guangchangwu) is a mass fitness phenomenon and activity category rather than a specific singular dance style or tradition."
  },
  "judge_reused": false,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": null,
  "reasons": [
-  "judge_score=10.0"
+  "judge_score=9.7",
+  "not_a_dance"
  ],
  "citation": {
-  "claims": 7,
-  "supported": 7,
+  "claims": 6,
+  "supported": 6,
   "rate": 1.0
  },
- "researched_at": "2026-11-17T18:41:04Z"
+ "researched_at": "2026-12-03T12:14:49Z"
 }

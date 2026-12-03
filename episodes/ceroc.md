@@ -1,8 +1,8 @@
 # Ceroc — episode pack
 
-*Status: draft · built 2026-11-24 · judge 9.2 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-03 · judge 9.2 · 5/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); posture, arms and hands; the costume & setting section
+**Gaps** (handed to the research queue): meter; instruments; a verified recording to listen to; a hero video; posture, arms and hands; the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced Ceroc teacher with a focus on accessibility and social connection.
@@ -21,7 +21,7 @@ MUSIC: theme (30 s)
 NARRATION: Founded by James Cronin in 1980 in London, the dance originated from French rock and roll influences.
 NARRATION: It was trademarked in the 1990s and expanded through a franchise model.
 ON SCREEN: Map: United Kingdom · Europe
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -52,10 +52,10 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 4 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
-NEEDS: costume_and_setting, images
+NEEDS: costume_and_setting
 
 ### 7. The people (60 s) · `people`
 NARRATION: James Cronin, Sylvia Coleman, Michel Ange Lau, Mike Ellard, Robert Thompson.
@@ -304,7 +304,7 @@ Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: MISSING
-Images: 0 licensed
+Images: 4 licensed — "DSC_0760" by Jive Addiction is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. Source: https://www.flickr.com/photos/45405935@N04/8066532200 (CC BY-SA 2.0); "DSC_0707" by Jive Addiction is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. Source: https://www.flickr.com/photos/45405935@N04/8066548255 (CC BY-SA 2.0); "DSC_0667" by Jive Addiction is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. Source: https://www.flickr.com/photos/45405935@N04/8066560714 (CC BY-SA 2.0); "DSC_0706" by Jive Addiction is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. Source: https://www.flickr.com/photos/45405935@N04/8066549328 (CC BY-SA 2.0)
 Footage: Ceroc Routine 3 — https://archive.org/details/Flickr-5150992093; Modern Jive intermediate dance lesson at the Octel Club. 10th November 2005. — https://archive.org/details/Modern_Jive_intermediate_dance_lesson_at_the_Octel_Club._10th_November_2005.; Modern Jive beginners lesson at Ellesmere Port British Legion, 3rd October 2005 — https://archive.org/details/Modern_Jive_beginners_lesson_at_Ellesmere_Port_British_Legion_3rd_October_2005; Modern Jive freestyle at Ellesmere Port British Legion, October 3rd 2005 — https://archive.org/details/Modern_Jive_freestyle_at_Ellesmere_Port_British_Legion_October_3rd_2005; Octel Club Jive Dancing 2005-09-20 — https://archive.org/details/Octel_Club_Jive_Dancing_20050920; Modern Jive dancing at the Octel Club: 2005-09-20 — https://archive.org/details/Modern_Jive_dancing_at_the_Octel_Club_20050920
 Motifs: Rows of dancers in a large hall, The constant movement of partners rotating, Close-ups of lead-follow connection
 

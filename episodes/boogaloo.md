@@ -1,6 +1,6 @@
 # Boogaloo — episode pack
 
-*Status: draft · built 2026-12-02 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-03 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed); two or more connections
 
@@ -22,7 +22,7 @@ NARRATION: Boogaloo emerged in New York City during the 1960s, forged by Puerto 
 NARRATION: The genre fused Afro-Cuban forms like son montuno, guaguancó, and mambo with American R&B, soul, and jazz.
 NARRATION: Early breakthroughs included Mongo Santamaría's cover of 'Watermelon Man' in 1963 and Ray Barretto's 'El Watusi'.
 ON SCREEN: Map: United States · North America
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -57,7 +57,7 @@ NEEDS: tempo
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Boogaloo was danced in urban clubs, community halls, and youth-oriented social spaces throughout New York City, such as the Palladium Ballroom before its closure in 1966.
 NARRATION: Attire reflected 1960s metropolitan fashion, ranging from casual streetwear to sharp club clothes suitable for energetic dancing.
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 2 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
@@ -324,7 +324,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'nyx7If4lM9s', 'checked_by_vision_model': False, 'title': "Ray SANTOS cindy's boogaloo"}
-Images: 0 licensed
+Images: 2 licensed — "File:CES 2012 - iWake Baby Boogaloo dance performance (6937868191).jpg" by The Conmunity - Pop Culture Geek from Los Angeles, CA, USA is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://commons.wikimedia.org/w/index.php?curid=33399190 (CC BY 2.0); "File:CES 2012 - iWake Baby Boogaloo dance performance (6937868257).jpg" by The Conmunity - Pop Culture Geek from Los Angeles, CA, USA is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://commons.wikimedia.org/w/index.php?curid=33399189 (CC BY 2.0)
 Footage: Soul Train -Season 9, Episode 24: Captain and Tennille / The Ritchie Family — https://archive.org/details/soul-train-season-9-episode-24-captain-and-tennille-the-ritchie-family; Bugalu Dance Studio - City of Pharr — https://archive.org/details/pharrtx-Bugalu_Dance_Studio_City_of_Pharr
 Motifs: Vintage 1960s vinyl records, Crowded dance floors in Spanish Harlem, Timbales and congas side by side
 Costume notes: Boogaloo was danced in urban clubs, community halls, and youth-oriented social spaces throughout New York City, such as the Palladium Ballroom before its closure in 1966. Attire reflected 1960s metropolitan fashion, ranging from casual streetwear to sharp club clothes suitable for energetic dancing.

@@ -1,10 +1,10 @@
 {
  "slug": "ula",
- "qc_at": "2026-12-02T08:14:58Z",
+ "qc_at": "2026-12-03T13:00:51Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
- "qc_score": 0.0,
+ "publish_gate": "publish",
+ "qc_score": 9.3,
  "gates": [
   {
    "gate": "has_name",
@@ -87,14 +87,29 @@
    "detail": "sacred=False cues=['ancestor'] read=None"
   }
  ],
- "judge": null,
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 9,
+  "teaching_value": 7,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 9,
+  "verdict": "publish",
+  "notes": "Well-supported profile detailing the historical evolution and spatial patterns of the Tongan ula dance."
+ },
  "judge_reused": false,
  "duplicate_of": null,
  "is_sacred": false,
  "restriction": null,
  "reasons": [
   "sections_filled",
-  "no_judge"
+  "judge_score=9.3"
  ],
  "citation": {
   "claims": 6,

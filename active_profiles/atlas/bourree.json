@@ -1,13 +1,98 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "pointe work",
+          "complex turns"
+        ],
+        "counts": "1-2-3 counts",
+        "duration_minutes": "3",
+        "game_version": "A quick-tempo walking and closing game following a quarter-bar pick-up musical cue."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "en pointe work",
+          "rapid jumps",
+          "sudden directional shifts"
+        ],
+        "counts": "1-2-3 counts matching weight changes.",
+        "seated_version": "Perform seated ankle extensions and gentle heel lifts mimicking the weight shifts of the pas de bourrée.",
+        "standing_version": "Standing support barre-assisted weight shifts with reduced range of motion.",
+        "tempo_and_range": "Reduced tempo with half-range foot movements."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "A quick, gliding step sequence often taken en pointe or demi-pointe, beginning with an extension of the first leg in demi-plié, closing to the second on relevé, opening the second leg, and closing in demi-plié.",
+      "formation_and_space": "Partner dances, circle dances, square dances, and line dances",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Performed en pointe or demi-pointe",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A quick sequence of movements ('behind side front') taken in preparation for a larger step.",
+          "name": "Pas de bourrée"
+        }
+      ],
+      "tempo_feel": "Somewhat quicker than a gavotte",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "lute",
+        "acoustic guitar",
+        "recorder",
+        "piano"
+      ],
+      "meter": "Double time (with triple time variants in lower Auvergne)",
+      "mood_keywords": [
+        "contentment",
+        "pleasant",
+        "carefree",
+        "relaxed",
+        "indolent",
+        "easygoing"
+      ],
+      "musical_form": "Binary form of classical dance movements, sometimes extended by a second bourrée in ternary A-A-B-A form",
+      "reference_recordings": [
+        {
+          "artist": "Johann Sebastian Bach",
+          "title": "Bourrée in E minor (Lute Suite BWV 996)"
+        },
+        {
+          "artist": "George Frideric Handel",
+          "title": "Water Music (Seventh Movement)"
+        }
+      ],
+      "rhythm_pattern": "Dactylic rhythm starting with a quarter-bar anacrusis or pick-up",
+      "sound_description": "Characterized by an upbeat, double-time meter featuring a dactylic rhythm and a quarter-bar anacrusis pick-up, projecting a relaxed, carefree, and pleasant demeanor.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Extension of the first leg while in demi-plié",
+        "Closing it to the second leg as both transition to relevé",
+        "Extending the second leg to an open position",
+        "Closing first to second leg in demi-plié"
+      ],
+      "formation": "Partner dances, circle dances, square dances, and line dances",
+      "level_notes": "not described in sources",
+      "rhythm": "Double time with a dactylic rhythm and a quarter-bar anacrusis pick-up"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "f71a8ef0823dc1b82a4e1ae97bdd2a244a2f72cd88367adcb57bfa230ecf4a84",
+  "fingerprint": "6bcf5ea52736e36dd18d85da5d5864635ed7e22cc1681e0eaa4b227a27e839f5",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +100,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: posture, what_to_avoid",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +117,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How are regional folk variations in Auvergne currently transmitted in bals folk? Evidence needed: Field recordings or ethnographic dance manuals of contemporary bals folk."
     ]
   },
   "id": "atlas:bourree",
@@ -45,8 +129,18 @@
   ],
   "music_options": [],
   "name": "Bourree",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "253b5a8c45b4a96f",
+      "next_evidence": "Field recordings or ethnographic dance manuals of contemporary bals folk.",
+      "question": "How are regional folk variations in Auvergne currently transmitted in bals folk?",
+      "source": "https://en.wikipedia.org/wiki/Bourr%C3%A9e",
+      "status": "candidate_unreviewed",
+      "why_needed": "Ensure accurate representation of living folk practice versus stage ballet forms."
+    }
+  ],
+  "research_file": "research_results/bourree.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +151,7 @@
   },
   "slug": "bourree",
   "sources": [
-    "https://en.wikipedia.org/wiki/Bourr%C3%A9e",
-    "https://www.britannica.com/art/bourree"
+    "https://en.wikipedia.org/wiki/Bourr%C3%A9e"
   ],
   "state": "researching",
   "video_evidence": [

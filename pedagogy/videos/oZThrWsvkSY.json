@@ -1,0 +1,162 @@
+{
+ "youtube_id": "oZThrWsvkSY",
+ "slug": "kachashi",
+ "dance": "kachāshī",
+ "title": "【三線講座】特別編　沖縄の踊り♪カチャーシー講座！",
+ "channel": "せりえなチャンネル",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-03T13:25:45Z",
+ "url": "https://www.youtube.com/watch?v=oZThrWsvkSY",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "Two friendly teachers demonstrate the dance movements while wearing traditional Okinawan garments and explaining the hand gestures with enthusiasm. They break down the differences between male and female hand forms with cheerful commentary and humor.",
+  "language": "Japanese",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:04",
+    "segment": "intro",
+    "note": "Teachers introduce themselves and the kachāshī lesson."
+   },
+   {
+    "t": "0:18",
+    "segment": "context",
+    "note": "Explanation of when kachāshī is danced in Okinawa."
+   },
+   {
+    "t": "0:52",
+    "segment": "context",
+    "note": "Etymological explanation of kachāshī meaning churning or stirring."
+   },
+   {
+    "t": "1:55",
+    "segment": "breakdown",
+    "note": "Detailed instruction on male (fists) versus female (flat palms) hand positions."
+   },
+   {
+    "t": "4:48",
+    "segment": "slow_practice",
+    "note": "Slow practice of the hand movements with music."
+   },
+   {
+    "t": "5:30",
+    "segment": "music_practice",
+    "note": "Slightly faster tempo practice of kachāshī hand movements with music."
+   },
+   {
+    "t": "6:15",
+    "segment": "recap",
+    "note": "Closing remarks and preview of the next sanshin/dance video."
+   }
+  ],
+  "counting_scheme": "seeno start / 1-2-3-4",
+  "cues": [
+   "男性はグー女性はパー",
+   "まずはゆっくり",
+   "少しテンポアップです"
+  ],
+  "metaphors": [
+   "Men's fists represent bringing happiness home and not letting it go",
+   "Women's flat palms represent sharing happiness with others"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Kachāshī Basic Hand Movement",
+    "counts": "free rhythm",
+    "description": "Elliptical churning hand motion with fists for men and flat palms for women."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear visual distinction between male and female hand forms",
+    "Step-by-step progression from slow to normal tempo"
+   ],
+   "what_hinders": [
+    "No footwork is shown because the teachers are seated from the waist up"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:52",
+    "text": "カチャーシーはかき混ぜるという意味があって"
+   },
+   {
+    "t": "2:11",
+    "text": "自分の家庭に幸せを持ち帰りその幸せを離さない"
+   },
+   {
+    "t": "2:33",
+    "text": "幸せを他人にもお裾分けをする"
+   },
+   {
+    "t": "5:16",
+    "text": "左右に揺らすだけでもOKです！"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 52,
+    "end_s": 60,
+    "topic": "teaching",
+    "observation": "Teacher on the right raises her fist to demonstrate the male hand shape while text overlay appears.",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "full body posture and footwork",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 203,
+    "end_s": 209,
+    "topic": "movement",
+    "observation": "Both teachers demonstrate the contrasting hand shapes: fists on the right and flat palms on the left.",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "lower body positioning",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Explaining the cultural and symbolic meaning behind each hand shape (bringing happiness home vs. sharing happiness) before teaching the physical execution."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-03T13:37:47Z",
+  "window": {
+   "start_s": 95,
+   "end_s": 575,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "right / left",
+    "steps": [],
+    "pattern": "Hands alternate moving right and left, waving or bouncing depending on male or female style",
+    "cannot_tell": "Feet are out of frame throughout the video",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "status": "no_counts"
+ }
+}

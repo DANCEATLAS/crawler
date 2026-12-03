@@ -1,13 +1,73 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hand and shoulder movements in a certain pattern",
+      "difficulty": "not described in sources",
+      "footwork": "Intensive and free-form",
+      "formation_and_space": "Group routines and individual competition",
+      "hips_and_torso": "Swaying of the body",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Relaxed",
+      "signature_moves": [],
+      "tempo_feel": "Intensively relaxed",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "relaxed",
+        "energetic"
+      ],
+      "musical_form": "Hiplife",
+      "reference_recordings": [
+        {
+          "artist": "Guru",
+          "title": "Akayida (Boys Abre)"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Hiplife music characterized by a rhythmic pulse that supports fluid, swaying dance movements.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Includes catchphrases such as 'boys abrɛ'"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Side-to-side body sway",
+        "Shoulder movement",
+        "Hand gesture integration",
+        "Free-form footwork"
+      ],
+      "formation": "Group routines or individual freestyle",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "5924cf3fbf8da1ae386e7c1706590269284cbb7d331e6aebbd0177d32544298c",
+  "fingerprint": "2388ac3fc08358642b65c338b736cdaf3ec5b4f92abeddf6fd6bfdc7ed9034eb",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +75,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic signatures that distinguish Alkayida from Azonto? Evidence needed: Musicological analysis of Guru's discography."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +105,18 @@
   ],
   "music_options": [],
   "name": "Alkayida",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "85c2f2c2cda621eb",
+      "next_evidence": "Musicological analysis of Guru's discography.",
+      "question": "What are the specific rhythmic signatures that distinguish Alkayida from Azonto?",
+      "source": "https://en.wikipedia.org/wiki/Alkayida",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention it is 'slower' but lack technical musical data for instruction."
+    }
+  ],
+  "research_file": "research_results/alkayida.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +128,7 @@
   "slug": "alkayida",
   "sources": [
     "https://en.wikipedia.org/wiki/Alkayida",
-    "https://afropop.org/articles/ghana-finally-slows-the-beat-down-alkayida"
+    "https://www.wikidata.org/wiki/Q16208174"
   ],
   "state": "researching",
   "video_evidence": [

@@ -477,24 +477,154 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
    "posture": "performance",
    "arms": "performance",
-   "study_video": "performance"
+   "mistakes": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "TwGMF58xriI",
+   "url": "https://www.youtube.com/watch?v=TwGMF58xriI",
+   "title": "How to dance Hopak BUT EASIER",
+   "channel": "Cesko",
+   "analysed_on": "2026-12-03",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title and introduction to useful tips"
+    },
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "warmup",
+     "note": "Tip 1: Warm-up stretches and knee preps"
+    },
+    {
+     "t": "2:30",
+     "seconds": 150,
+     "segment": "breakdown",
+     "note": "Tip 2: Straight back posture demonstration"
+    },
+    {
+     "t": "3:32",
+     "seconds": 212,
+     "segment": "breakdown",
+     "note": "Tip 3: The right view and head/eye direction"
+    },
+    {
+     "t": "4:45",
+     "seconds": 285,
+     "segment": "breakdown",
+     "note": "Tip 4: Correct hand positions"
+    },
+    {
+     "t": "5:19",
+     "seconds": 319,
+     "segment": "breakdown",
+     "note": "Tip 5: How to kick properly in squatting sequence"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Warm-up lunges",
+     "description": "Half lunges and knee preparation exercises"
+    },
+    {
+     "name": "Cossack squat",
+     "description": "Squatting with leg extension to the side for stretching"
+    }
+   ],
+   "cues": [
+    "Always straight back!",
+    "Always look in front of you!"
+   ],
+   "common_mistakes": [
+    "Dancing with curved back",
+    "Looking down at feet",
+    "Blocking space between knees and stomach with hands"
+   ],
+   "safety": [
+    "This is good for your knees to prepare for the load",
+    "If you dance like that, expect a huge pain in your spine"
+   ],
+   "teacher_style": "The instructor uses on-screen text overlays to guide the viewer through 5 tips for improving hopak performance. He demonstrates each tip outdoors on a paved road beside a yellow field.",
+   "distinctive_method": "Use of split-screen comparison to directly contrast correct posture and eye-line against common mistakes.",
+   "what_works": [
+    "Clear numbered tips on screen",
+    "Side-by-side comparative demonstrations of correct versus incorrect form"
+   ],
+   "what_hinders": [
+    "No spoken audio instruction, relying entirely on text overlays"
+   ],
+   "evidence": [
+    {
+     "start_s": 8,
+     "end_s": 14,
+     "topic": "movement",
+     "observation": "Dancer performs squat kicks outdoors on asphalt next to a yellow field",
+     "viewpoint": "side, unknown",
+     "cannot_infer": "exact muscle engagement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 19,
+     "end_s": 30,
+     "topic": "teaching",
+     "observation": "Dancer demonstrates forward bending warm-up with hands on knees",
+     "viewpoint": "side, unknown",
+     "cannot_infer": "breathing technique",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 142,
+     "end_s": 154,
+     "topic": "movement",
+     "observation": "Dancer demonstrates side squat stretch with one leg extended",
+     "viewpoint": "side, unknown",
+     "cannot_infer": "weight distribution across feet",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 241,
+     "end_s": 248,
+     "topic": "movement",
+     "observation": "Dancer kneels on ground showing straight back posture",
+     "viewpoint": "side, unknown",
+     "cannot_infer": "spinal tension",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 325,
+     "end_s": 329,
+     "topic": "movement",
+     "observation": "Split screen comparing curved back versus straight back squat kick",
+     "viewpoint": "side, unknown",
+     "cannot_infer": "impact on joints",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "Mo0OPKOWibk",
@@ -545,11 +675,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/hopak.json"
  },
- "fingerprint": "f9e7541e9539f270",
- "updated": "2026-12-02"
+ "fingerprint": "c94d23990b59f8f8",
+ "updated": "2026-12-03"
 }

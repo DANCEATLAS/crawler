@@ -126,6 +126,19 @@
     "hd"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "vgm6HOkS5hA",
+    "title": "Learn Runyege Moves with Us!",
+    "channel": "Bumu Cultural Performers ",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "bakisimba"
   ]
@@ -425,6 +438,76 @@
  },
  "lessons": [
   {
+   "youtube_id": "nRrYXmmt1FE",
+   "url": "https://www.youtube.com/watch?v=nRrYXmmt1FE",
+   "title": "Orunyege Ntogoro Dance Tutorial | Easy Steps for Beginners",
+   "channel": "ProLoveCreates",
+   "analysed_on": "2026-12-03",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:31",
+     "seconds": 31,
+     "segment": "intro",
+     "note": "Welcome and introduction to Orunyege-Ntogoro dance"
+    },
+    {
+     "t": "0:43",
+     "seconds": 43,
+     "segment": "breakdown",
+     "note": "Step-by-step breakdown of the movement and waist action"
+    },
+    {
+     "t": "1:28",
+     "seconds": 88,
+     "segment": "follow_along",
+     "note": "Practicing the steps with music and counting"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Step",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Stepping and moving waist to the rhythm"
+    }
+   ],
+   "cues": [
+    "Check if your waist is moving",
+    "Move your legs",
+    "Let's go"
+   ],
+   "common_mistakes": [
+    "Waist not moving correctly"
+   ],
+   "teacher_style": "The instructor teaches in a studio with children assisting, breaking down steps clearly while dancing along. She uses verbal prompts and physical cues to guide alignment and rhythm.",
+   "distinctive_method": "Teaching traditional dance alongside young students in a home studio environment with mirror feedback.",
+   "what_works": [
+    "Repeating steps with assistants in the room",
+    "Clear counting and visual demonstration"
+   ],
+   "what_hinders": [
+    "Fast tempo without slow breakdown first"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "Instructor dancing facing mirror with assistants",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot placement",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "vgm6HOkS5hA",
    "url": "https://www.youtube.com/watch?v=vgm6HOkS5hA",
    "title": "Learn Runyege Moves with Us!",
@@ -556,6 +639,6 @@
   "polished": false,
   "file": "episodes/orunyege-ntogoro.json"
  },
- "fingerprint": "9fa67260a287c873",
- "updated": "2026-12-02"
+ "fingerprint": "06ad3eacbfdc6caf",
+ "updated": "2026-12-03"
 }

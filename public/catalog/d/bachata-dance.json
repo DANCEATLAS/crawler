@@ -114,6 +114,17 @@
      "oh wow thanks i learned so much i am on video 34 :)\n"
     ],
     "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "DcgSb1aYUO0",
+    "title": "1. Pasos básicos de BACHATA | Como bailar bachata en pareja | Aprende a bailar con Alfonso y Mónica",
+    "channel": "Alfonso Y Monica Oficial",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -675,6 +686,144 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "wVWLsoBN0YA",
+   "url": "https://www.youtube.com/watch?v=wVWLsoBN0YA",
+   "title": "Cómo bailar BACHATA SOLA | (paso básico, cadera y brazos) en 2026 🔥",
+   "channel": "Lau Dance",
+   "analysed_on": "2026-12-03",
+   "level": "beginner",
+   "language": "es",
+   "counting_scheme": "5-6-7-8 / 1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction and welcome by Lau."
+    },
+    {
+     "t": "0:27",
+     "seconds": 27,
+     "segment": "context",
+     "note": "Explanation of mirror orientation for the class."
+    },
+    {
+     "t": "0:44",
+     "seconds": 44,
+     "segment": "breakdown",
+     "note": "Breakdown of the basic step (footwork)."
+    },
+    {
+     "t": "2:01",
+     "seconds": 121,
+     "segment": "mistakes",
+     "note": "Common mistakes warning about lifting legs too high."
+    },
+    {
+     "t": "3:09",
+     "seconds": 189,
+     "segment": "music_practice",
+     "note": "Practicing basic footwork with music at various tempos."
+    },
+    {
+     "t": "4:21",
+     "seconds": 261,
+     "segment": "breakdown",
+     "note": "Breakdown of hip movement (cadera) side to side."
+    },
+    {
+     "t": "5:43",
+     "seconds": 343,
+     "segment": "music_practice",
+     "note": "Practicing hip movements with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Básico de bachata",
+     "counts": "1-2-3-4, 5-6-7-8",
+     "description": "Basic side-to-side step starting with the left foot moving left, followed by a tap."
+    },
+    {
+     "name": "Movimiento de cadera",
+     "counts": "1-2-3-4, 5-6-7-8",
+     "description": "Hip movement coordinating with steps and alternating sides."
+    }
+   ],
+   "cues": [
+    "Abre, cierra, abre, tap",
+    "Ancho de tus hombros",
+    "Lado a lado siempre"
+   ],
+   "common_mistakes": [
+    "Levantar demasiado las piernas en el tap",
+    "Mover el torso en vez de solo la cadera"
+   ],
+   "safety": [
+    "Cuidado con las rodillas",
+    "No levantes demasiado las piernas"
+   ],
+   "teacher_style": "The teacher is encouraging, upbeat, and structured, breaking down movements clearly. She demonstrates step-by-step from front and back angles while explaining common pitfalls.",
+   "distinctive_method": "Emphasizing lower-body hip isolation specifically without torso movement by maintaining knee flexion.",
+   "what_works": [
+    "Clear verbal explanations",
+    "Demonstrations from both front and back views",
+    "Progressive tempo increase with music"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher greeting the audience and introducing the lesson topic.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 44,
+     "end_s": 65,
+     "topic": "movement",
+     "observation": "Demonstrating the basic footwork moving left and right.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 120,
+     "end_s": 130,
+     "topic": "movement",
+     "observation": "Close-up of foot placement showing the metatarsal tap.",
+     "viewpoint": "side",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 255,
+     "end_s": 265,
+     "topic": "movement",
+     "observation": "Demonstrating the basic step facing backwards.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 445,
+     "end_s": 460,
+     "topic": "movement",
+     "observation": "Isolating hip movement while keeping knees slightly flexed.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -686,6 +835,6 @@
   "polished": false,
   "file": "episodes/bachata-dance.json"
  },
- "fingerprint": "305bbe09297af28b",
- "updated": "2026-12-02"
+ "fingerprint": "6e08eee633da8f4f",
+ "updated": "2026-12-03"
 }

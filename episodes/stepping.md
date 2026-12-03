@@ -1,6 +1,6 @@
 # stepping — episode pack
 
-*Status: draft · built 2026-12-02 · judge 9.5 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-03 · judge 9.5 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Stomp right foot heavily onto floor to create bass beat
 NARRATION: Clap both hands crisply in front of chest
-NARRATION: Count it: count the Polyrhythmic acapella meter bar out loud, then in pairs of bars.
+NARRATION: Count it: 5-6-7-and.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Polyrhythmic acapella meter bar out loud, then in pairs of bars. The meter is Polyrhythmic acapella meter.
+NARRATION: Count: 5-6-7-and. The meter is Polyrhythmic acapella meter.
 NARRATION: Rhythm pattern: Interlocking body strikes, hand claps, foot stomps, and call-and-response vocal chants.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,10 +123,10 @@ NARRATION: Step 1: Stomp right foot heavily onto floor to create bass beat
 NARRATION: Step 2: Clap both hands crisply in front of chest
 NARRATION: Footwork from the sources: Heavy foot stomps, walking in circles, marching steps, and percussive heel-toe strikes.
 NARRATION: Drill: Practice alternating heavy right and left foot stomps on a 4-count beat.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Polyrhythmic acapella meter bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 5-6-7-and · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Slap right thigh with open palm
@@ -134,7 +134,7 @@ NARRATION: Step 4: Stomp left foot firmly while chanting organizational cadence
 NARRATION: Drill: Add crisp chest-level hand claps on counts 2 and 4.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the Polyrhythmic acapella meter bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 5-6-7-and · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -153,7 +153,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform hand claps, chest pats, and alternating seated foot stomps on a firm chair. · For children: Call-and-response clapping game where kids echo the leader's rhythmic body-strikes and vocal chants. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Polyrhythmic acapella meter bar out loud, then in pairs of bars.
+NARRATION: Count-in: 5-6-7-and.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -184,7 +184,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Polyrhythmic acapella meter bar out loud, then in pairs of bars. The meter is Polyrhythmic acapella meter.
+NARRATION: Count: 5-6-7-and. The meter is Polyrhythmic acapella meter.
 NARRATION: Rhythm pattern: Interlocking body strikes, hand claps, foot stomps, and call-and-response vocal chants.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -196,10 +196,10 @@ NEEDS: tempo
 NARRATION: Step 1: Stomp right foot heavily onto floor to create bass beat
 NARRATION: Step 2: Clap both hands crisply in front of chest
 NARRATION: Drill: Recite a call-and-response chant while maintaining steady foot stomps.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Polyrhythmic acapella meter bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 5-6-7-and · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Slap right thigh with open palm
@@ -210,7 +210,7 @@ NARRATION: Drill: Execute synchronized turning steps in a 4-person line formatio
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the Polyrhythmic acapella meter bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 5-6-7-and · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -228,7 +228,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform hand claps, chest pats, and alternating seated foot stomps on a firm chair. · For children: Call-and-response clapping game where kids echo the leader's rhythmic body-strikes and vocal chants. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Polyrhythmic acapella meter bar out loud, then in pairs of bars.
+NARRATION: Count-in: 5-6-7-and.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear rows, grids, or circles executed in tight close-order military formations.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -259,7 +259,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Polyrhythmic acapella meter bar out loud, then in pairs of bars. The meter is Polyrhythmic acapella meter.
+NARRATION: Count: 5-6-7-and. The meter is Polyrhythmic acapella meter.
 NARRATION: Rhythm pattern: Interlocking body strikes, hand claps, foot stomps, and call-and-response vocal chants.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -271,10 +271,10 @@ NEEDS: tempo
 NARRATION: Step 1: Slap right thigh with open palm
 NARRATION: Step 2: Stomp left foot firmly while chanting organizational cadence
 NARRATION: Drill: Perform close-order drill shifts while maintaining percussive clapping.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Polyrhythmic acapella meter bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 5-6-7-and · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Nut Cracker: Signature percussive routine move unique to Phi Beta Sigma fraternity.
@@ -284,7 +284,7 @@ NARRATION: Drill: Run a continuous acapella step sequence with a squad leader ca
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the Polyrhythmic acapella meter bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 5-6-7-and · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -302,7 +302,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform hand claps, chest pats, and alternating seated foot stomps on a firm chair. · For children: Call-and-response clapping game where kids echo the leader's rhythmic body-strikes and vocal chants. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Polyrhythmic acapella meter bar out loud, then in pairs of bars.
+NARRATION: Count-in: 5-6-7-and.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear rows, grids, or circles executed in tight close-order military formations.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -341,9 +341,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 108 tutorial(s) of the street-urban family studied · videos studied: 108
-Counting: count the Polyrhythmic acapella meter bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; step touch; one two three four; bend your knees; side to side; cross; one and two; let's go; lock your arms; heel toe; side step; slide to close
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 5-6-7-and
+Demonstration: views used by most teachers: front; tempo progression: slow → full
+Cues: 5-6-7 and; stomp clap hit
 
 Sources (4): https://en.wikipedia.org/wiki/Stepping_(African-American); https://www.wikidata.org/wiki/Q7611114; https://fr.wikipedia.org/wiki/Stepping_(danse); https://archive.org/details/smash-hits-1980-06-12

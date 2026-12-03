@@ -1,6 +1,6 @@
 # Mangaliba — episode pack
 
-*Status: draft · built 2026-12-02 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-03 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Moonlit Competitions of Anosy
 NARRATION: This is Mangaliba. Traditional (documented through 21st century).
-ON SCREEN: Hero video, first 10 seconds (ffvaFRm7ihU)
+ON SCREEN: Hero video, first 10 seconds (WUXBUu-Z5r4)
 ON SCREEN: Title card: Mangaliba · Madagascar · Traditional (documented through 21st century)
 MUSIC: theme (30 s)
 
@@ -33,7 +33,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video full screen, 30–45 s (ffvaFRm7ihU)
+ON SCREEN: Hero video full screen, 30–45 s (WUXBUu-Z5r4)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Historically performed in village squares during full-moon nights; often organized as competitions.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -288,7 +288,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'ffvaFRm7ihU', 'checked_by_vision_model': False, 'title': 'RABAZA - Eh Rabaza [[MANGALIBA]]'}
+Hero video: {'youtube_id': 'WUXBUu-Z5r4', 'checked_by_vision_model': False, 'title': "ARY'HILALA - Ampela gasy ( nouveauté 2026 mangaliba 2026 , hira  Malagasy 2026 )"}
 Images: 0 licensed
 Footage: MISSING
 Motifs: The full moon, Village squares, The landscape of the Anosy region, Traditional ceremonial attire
@@ -298,9 +298,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 178 tutorial(s) of the folk-circle family studied · videos studied: 178
+Source: 196 tutorial(s) of the folk-circle family studied · videos studied: 196
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; 1-2-3; step together step; up knee; 1 2 3 4 5 6; shoulders back; opa; 1-2-3-4-5-6-7-8; putar
+Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; putar; 1-2-3; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
 
 Sources (2): https://en.wikipedia.org/wiki/Mangaliba; https://www.wikidata.org/wiki/Q137785844

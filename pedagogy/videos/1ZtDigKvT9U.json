@@ -105,5 +105,27 @@
   ],
   "distinctive_method": "Pure follow-along cardio format without verbal step breakdowns, relying entirely on visual replication and music cues."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-03T13:47:38Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a dance workout routine without breaking down any steps or counting aloud.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "status": "no_counts"
+ }
 }

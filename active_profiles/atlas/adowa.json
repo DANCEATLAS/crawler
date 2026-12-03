@@ -1,13 +1,86 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "overexertion"
+        ],
+        "counts": "not described in sources",
+        "duration_minutes": "10",
+        "game_version": "Practice basic hand gestures and white cloth waving in a rhythm game."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "rapid turns",
+          "heavy jumps"
+        ],
+        "counts": "not described in sources",
+        "seated_version": "Perform seated hand gestures and white cloth waving while seated.",
+        "standing_version": "Stand and practice gentle right foot forward pressure steps.",
+        "tempo_and_range": "Reduce range of torso and arm movements."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Symbolic hand movements telling a story, accentuated by a white cloth held in hand",
+      "difficulty": "intermediate",
+      "footwork": "Performer applies pressure and moves the right foot forward",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "Movements of the torso alongside hands and feet",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Interaction with the drummer that is not obvious",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Performer applies pressure and moves the right foot forward while interacting with the drummer.",
+          "name": "Right foot forward step"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "dawure",
+        "atoke",
+        "atumpan",
+        "apentemma",
+        "petia",
+        "brenko",
+        "donno",
+        "gourd rattles"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "joy",
+        "mourning",
+        "respect",
+        "solemnity"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "An ensemble featuring middle-aged women singing and clapping, accompanied by double and single bells, gourd rattles, and percussion instruments including atumpan and apentemma drums.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Lead singer and chorus of middle-aged women"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Apply pressure and move the right foot forward"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "811f19465e282d397f87a7db295290baffa1653641e4ba40dd0e2162352ff99f",
+  "fingerprint": "c3586908cc8ca1afe20561b18a5a88aaedbfa0dda0f772475733a6bb348e370d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +88,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture, formation_and_space, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific metric structures and drum patterns used in Adowa ensembles? Evidence needed: Ethnomusicological field recordings and drum notation."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +118,18 @@
   ],
   "music_options": [],
   "name": "Adowa",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "e8f3e4831cea8df2",
+      "next_evidence": "Ethnomusicological field recordings and drum notation.",
+      "question": "What are the specific metric structures and drum patterns used in Adowa ensembles?",
+      "source": "https://en.wikipedia.org/wiki/Adowa_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To understand the exact rhythmic interplay between dancers and percussionists."
+    }
+  ],
+  "research_file": "research_results/adowa.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +140,13 @@
   },
   "slug": "adowa",
   "sources": [
-    "https://music.africamuseum.be/instruments/english/ghana/ashanti/adowa.html",
-    "https://ijhss.thebrpi.org/journals/Vol_4_No_10_August_2014/15.pdf"
+    "https://en.wikipedia.org/wiki/Adowa_dance",
+    "https://www.wikidata.org/wiki/Q18209056",
+    "https://fr.wikipedia.org/wiki/Danse_Adowa",
+    "https://archive.org/details/NPDP19351014",
+    "https://archive.org/details/NPCM19351008",
+    "https://archive.org/details/NPSH19410406"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

@@ -1,13 +1,106 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Pushing from behind",
+          "Sudden stops that cause collisions"
+        ],
+        "counts": "1-2-3-KICK!",
+        "duration_minutes": "10",
+        "game_version": "Snake Leader Game: Form a line behind a leader who navigates around obstacles while everyone completes the 1-2-3-kick step."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumping",
+          "High lateral leg lifts",
+          "Physical tugging between participants"
+        ],
+        "counts": "1-2-3-tap (4)",
+        "seated_version": "Tap feet forward alternating left-right-left on counts 1-2-3, then extend right leg out to the side on count 4 while seated.",
+        "standing_version": "Hold onto a stationary bar or wall while stepping forward 1-2-3 and tapping the heel to the side on count 4.",
+        "tempo_and_range": "Reduce tempo to 90 BPM; restrict side kick to a low toe tap."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Perform basic conga march sequence (1-2-3-Kick).",
+          "source": "https://en.wikipedia.org/wiki/Conga_line"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands placed firmly on the waist or shoulders of the person in front.",
+      "difficulty": "beginner",
+      "footwork": "Three forward shuffle steps starting on the left foot, followed by a lateral side kick on the fourth count.",
+      "formation_and_space": "Single-file line moving in a winding zig-zag or open serpentine circle through space.",
+      "hips_and_torso": "Rhythmic torso marking on each beat with natural pelvic oscillation during the forward march.",
+      "levels_and_jumps": "Ground-level forward walking interspersed with small low lateral leg lifts.",
+      "partnering": "Linear chain connection via waist or shoulder placement; paired partner figure also exists.",
+      "posture": "Upright marching stance, leaning slightly forward while maintaining connection with the person ahead.",
+      "signature_moves": [
+        {
+          "description": "Three forward march steps followed by a lateral leg kick on count four.",
+          "name": "One-Two-Three-Kick"
+        },
+        {
+          "description": "Winding or rolling serpentine group march navigating tight spaces.",
+          "name": "Arrollado"
+        }
+      ],
+      "tempo_feel": "Driving, steady march with an accented bump/kick dynamic.",
+      "what_to_avoid": "Pulling backwards or breaking contact with the person directly ahead in the chain."
+    },
+    "music_profile": {
+      "instruments": [
+        "tumbadora (conga drum)",
+        "quinto",
+        "bombo (bass drum)",
+        "cencerro (cowbell)",
+        "sartenes (frying pans)"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "festive",
+        "energetic",
+        "staccato",
+        "joyful"
+      ],
+      "musical_form": "Continuous driving processional march",
+      "reference_recordings": [
+        {
+          "artist": "Miami Sound Machine",
+          "title": "Conga"
+        },
+        {
+          "artist": "Black Lace",
+          "title": "Do the Conga"
+        }
+      ],
+      "rhythm_pattern": "Staccato binary march rhythm with heavy syncopation and accented fourth-beat kick anticipation",
+      "sound_description": "A high-energy, syncopated binary march built on staccato conga drums, metallic cowbell clangs, and bass drum thuds driving a celebratory processional forward.",
+      "tempo_bpm": "110-130",
+      "vocal_style": "Call-and-response group shouting or festive party singing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step forward on left foot (count 1)",
+        "Step forward on right foot (count 2)",
+        "Step forward on left foot (count 3)",
+        "Kick right leg laterally to the side (count 4)"
+      ],
+      "formation": "Single-file line or serpentine circle",
+      "level_notes": "Accessible to absolute beginners; requires basic forward rhythmic walking and lateral leg lifts.",
+      "rhythm": "2/4 or 4/4 binary time with staccato percussive beat"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "3c4f5ea2c9fb9bd9a019b100ec3328bc77432cb6f169d0a2eab0757d2d98bce1",
+  "fingerprint": "1af6f9c8a45a7003f53e172fe6e85384a86edd70b26c8940aaf31d7b2fe34c4c",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +108,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific comparsa footwork variations distinguish Santiago de Cuba conga from Havana style? Evidence needed: Field research or archival video from Santiago de Cuba carnival."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,8 +135,18 @@
   ],
   "music_options": [],
   "name": "Conga line",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "bb8b9bb8dbac7c30",
+      "next_evidence": "Field research or archival video from Santiago de Cuba carnival.",
+      "question": "What specific comparsa footwork variations distinguish Santiago de Cuba conga from Havana style?",
+      "source": "https://en.wikipedia.org/wiki/Conga_line",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure accurate instructional differentiation for regional Afro-Cuban processional forms."
+    }
+  ],
+  "research_file": "research_results/conga-line.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +158,10 @@
   "slug": "conga-line",
   "sources": [
     "https://en.wikipedia.org/wiki/Conga_line",
-    "https://revista.drclas.harvard.edu/la-conga/"
+    "https://www.wikidata.org/wiki/Q1474245",
+    "https://es.wikipedia.org/wiki/Conga_(baile)",
+    "https://de.wikipedia.org/wiki/Conga_(Tanz)",
+    "https://it.wikipedia.org/wiki/Conga_(danza)"
   ],
   "state": "researching",
   "video_evidence": [

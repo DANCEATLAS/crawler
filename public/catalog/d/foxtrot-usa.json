@@ -44,7 +44,7 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Foxtrot",
   "wikidata_qid": "Q245418",
   "unesco": false,
-  "hero_video_youtube_id": "J3LWNcwvC-8",
+  "hero_video_youtube_id": "Oo9nLGzw5hQ",
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -79,13 +79,11 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
-   "checked_at": "2026-11-08T17:20:52Z",
-   "soft_fail": [
-    "named"
-   ]
+   "checked_at": "2026-12-03T13:10:31Z",
+   "soft_fail": null
   },
   "tutorials": [
    {
@@ -677,6 +675,116 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "uQl2tBdZlZc",
+   "url": "https://www.youtube.com/watch?v=uQl2tBdZlZc",
+   "title": "Foxtrot dance steps - Ballroom dance for beginners",
+   "channel": "Passion4dancing",
+   "analysed_on": "2026-12-03",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "slow-slow-quick-quick",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "full_demo",
+     "note": "Demonstration of the foxtrot basic step with music"
+    },
+    {
+     "t": "0:24",
+     "seconds": 24,
+     "segment": "intro",
+     "note": "Introduction of instructors and lesson overview"
+    },
+    {
+     "t": "0:47",
+     "seconds": 47,
+     "segment": "count_in",
+     "note": "Demonstration with counting out loud"
+    },
+    {
+     "t": "1:11",
+     "seconds": 71,
+     "segment": "breakdown",
+     "note": "Breakdown of man's steps"
+    },
+    {
+     "t": "1:43",
+     "seconds": 103,
+     "segment": "breakdown",
+     "note": "Breakdown of lady's steps"
+    },
+    {
+     "t": "2:19",
+     "seconds": 139,
+     "segment": "other",
+     "note": "Explanation of lead and follow mechanics"
+    },
+    {
+     "t": "3:27",
+     "seconds": 207,
+     "segment": "other",
+     "note": "Technique focus on smooth transitions and foot rolling"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic step",
+     "counts": "slow slow quick quick",
+     "description": "Forward, forward, side, close for man; back, back, side, close for lady"
+    }
+   ],
+   "cues": [
+    "Slow",
+    "Quick quick",
+    "Walk forward",
+    "Apply pressure"
+   ],
+   "common_mistakes": [
+    "Stepping and stopping instead of maintaining continuous motion"
+   ],
+   "teacher_style": "The lead instructor speaks clearly and demonstrates with a partner while addressing both roles separately. He breaks down the lesson into structured segments covering counts, individual footwork, lead and follow, and smoothing technique.",
+   "distinctive_method": "Structuring the entire tutorial into a numbered five-part lesson format displayed on screen.",
+   "what_works": [
+    "Separating instruction into man's steps and lady's steps",
+    "Showing multiple camera angles for demonstrations"
+   ],
+   "evidence": [
+    {
+     "start_s": 47,
+     "end_s": 58,
+     "topic": "movement",
+     "observation": "Couple dancing the basic step while instructor counts slow-slow-quick-quick",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 111,
+     "end_s": 130,
+     "topic": "teaching",
+     "observation": "Male instructor demonstrating man's solo footwork facing away",
+     "viewpoint": "back",
+     "cannot_infer": "upper body frame nuance",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 144,
+     "end_s": 157,
+     "topic": "teaching",
+     "observation": "Female instructor demonstrating lady's solo footwork facing sideways",
+     "viewpoint": "side",
+     "cannot_infer": "partner connection",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -688,6 +796,6 @@
   "polished": false,
   "file": "episodes/foxtrot-usa.json"
  },
- "fingerprint": "cc1eef7b6a037247",
- "updated": "2026-12-02"
+ "fingerprint": "6a3a12041f24c364",
+ "updated": "2026-12-03"
 }

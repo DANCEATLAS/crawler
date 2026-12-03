@@ -1,0 +1,124 @@
+{
+ "slug": "electric-boogaloo-dance",
+ "qc_at": "2026-12-03T13:04:10Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "review",
+ "qc_score": 9.7,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Electric boogaloo (dance)"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "88"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "159"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "Developed around 1975 in Fresno, California and New York, electric boogaloo feat"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "448"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "2949"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "6/6 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "United States"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "North America"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": "foundational"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "4 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": false,
+   "detail": "{\"slug\": \"electric-boogaloo\", \"score\": 1.0, \"via_alias\": \"electric boogie\"}"
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=[] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 10,
+  "teaching_value": 8,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 9,
+  "verdict": "publish",
+  "notes": "Extremely thorough, highly specific, well-supported profile detailing electric boogaloo's history, key figures, foundational movements, and safely designed adaptations."
+ },
+ "judge_reused": false,
+ "duplicate_of": {
+  "slug": "electric-boogaloo",
+  "score": 1.0,
+  "via_alias": "electric boogie"
+ },
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "not_duplicate",
+  "judge_score=9.7"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 6,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-03T11:56:26Z"
+}

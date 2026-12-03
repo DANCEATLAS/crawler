@@ -1,0 +1,836 @@
+{
+ "slug": "kompa",
+ "name": "Compas",
+ "pack_version": "e2",
+ "built_at": "2026-12-03T14:33:23Z",
+ "researched_at": "2026-12-03T12:23:22Z",
+ "qc_score": 8.9,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A welcoming Haitian dance instructor emphasizing musical connection and fluid motion.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Compas",
+   "konpa",
+   "kompa",
+   "konpa dirèk",
+   "compas direct"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Compas",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Haiti's Smooth Pulse: The Story of Compas",
+     "This is Compas. 1950s."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (FKQaRCuek0M)",
+     "Title card: Compas · Haiti · 1950s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Compas emerged in Haiti during the mid-20th century, created by Nemours Jean-Baptiste who founded Ensemble Aux Callebasses in 1955.",
+     "Jean-Baptiste modernized traditional Haitian meringue by integrating elements of Latin music and jazz.",
+     "In the 1960s, the mini-jazz movement introduced smaller, urban neighborhood bands with simplified setups, while the 1980s welcomed digital production and konpa digital."
+    ],
+    "on_screen": [
+     "Map: Haiti · Caribbean",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Compas serves as a vital element of celebrations, personal milestones, and community events in Haiti and its diaspora.",
+     "It acts as a symbol of cultural resilience, social cohesion, and national identity, uniting people across generations.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Compas is danced in pairs in a smooth, flowing style that matches the music's rhythm.",
+     "Introduced by Nemours Jean-Baptiste in 1962, the primary movement is a two-step dance called carré (square).",
+     "Dancers maintain a close physical connection, utilizing gentle footwork, hip swaying, and pelvic movements.",
+     "Watch for Carré (Square Step)."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (FKQaRCuek0M)",
+     "Captions name each signature move as it appears",
+     "Formation: danced in pairs moving fluidly across the social dance floor"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is driven by the steady, pulsating beat of the tanbou drum, supported by a drum set, congas, and timbales.",
+     "Electric guitars provide central rhythmic strumming and melodies, while brass instruments such as saxophones and trumpets add bright harmonies.",
+     "Listen for the tanbou drum, drum set, congas, timbales.",
+     "A smooth, driving rhythm anchored by the pulsing tanbou drum and rhythmic electric guitar strumming, layered with bright brass lines and warm vocals."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: dança ma mi Criola — Tito Paris; Dança ma mi criola — Tito Paris (1994)",
+     "Waveform or rhythm-pattern graphic: steady pulsating tanbou beat with syncopated percussion"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Compas is performed at festive gatherings, weddings, nightclubs, concerts, and major cultural events such as Haitian Carnival.",
+     "Dancers traditionally wear clean, elegant social attire suitable for close partner dancing."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures include Nemours Jean-Baptiste, creator of compas direct; Webert Sicot, pioneer of cadence rampa; and internationally renowned bands such as Tabou Combo, Les Frères Déjean, Shleu-Shleu, and modern innovators like Carimi and T-Vice.",
+     "Regional expressions include cadence rampa in the French Antilles, mini-jazz in urban Haitian neighborhoods, and konpa digital originating in Miami.",
+     "Compas descends from traditional Haitian meringue, quadrille, and twoubadou, incorporating elements of Cuban music and American jazz."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Compas is influence of Zouk: Compas heavily influenced the development of zouk music in the French Antilles.",
+     "Compas is influence of Son-cubano: Early compas incorporated structural elements from Cuban musical genres."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Step side to side with alternating weight shifts",
+     "Execute the carré (square) two-step pattern",
+     "Count it: 1-2-3.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore the rhythm, history, and close partner steps of Haiti's iconic compas genre.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic weight transfer and square step",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic weight transfer and square step.",
+      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Your instructor: A welcoming Haitian dance instructor emphasizing musical connection and fluid motion."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright yet relaxed upper body with a soft, connected embrace",
+      "Closed partner hold with one hand linked and the other resting on the partner's back or waist",
+      "Gentle hip swaying and pelvic movements coordinated with the rhythm"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3.",
+      "Rhythm pattern: steady pulsating tanbou beat with syncopated percussion.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step side to side with alternating weight shifts",
+      "Step 2: Execute the carré (square) two-step pattern",
+      "Footwork from the sources: alternating steps forming a square (carré) two-step pattern",
+      "Drill: Side-to-side weight shift on count"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Incorporate gentle hip sways matching the tanbou beat",
+      "Drill: Tracing the four corners of the carré step solo"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Partner connection and frame holding"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Seated upper body sway and foot taps following the syncopated rhythm · For children: A fun partner-matching circle game focusing on rhythm recognition and simple side-to-side steps"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper body sway and foot taps following the syncopated rhythm",
+      "For children: A fun partner-matching circle game focusing on rhythm recognition and simple side-to-side steps"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic weight transfer and square step.",
+      "Compas serves as a vital element of celebrations, personal milestones, and community events in Haiti and its diaspora.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Compas",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Compas.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
+      "Your instructor: A welcoming Haitian dance instructor emphasizing musical connection and fluid motion."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright yet relaxed upper body with a soft, connected embrace",
+      "Closed partner hold with one hand linked and the other resting on the partner's back or waist",
+      "Gentle hip swaying and pelvic movements coordinated with the rhythm"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3.",
+      "Rhythm pattern: steady pulsating tanbou beat with syncopated percussion.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step side to side with alternating weight shifts",
+      "Step 2: Execute the carré (square) two-step pattern"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Incorporate gentle hip sways matching the tanbou beat",
+      "Carré (Square Step): A foundational two-step pattern tracing a square shape on the floor."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Seated upper body sway and foot taps following the syncopated rhythm · For children: A fun partner-matching circle game focusing on rhythm recognition and simple side-to-side steps"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper body sway and foot taps following the syncopated rhythm",
+      "For children: A fun partner-matching circle game focusing on rhythm recognition and simple side-to-side steps"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3.",
+      "Full tempo, the whole sequence, twice. Formation: danced in pairs moving fluidly across the social dance floor"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Compas.",
+      "Key figures include Nemours Jean-Baptiste, creator of compas direct; Webert Sicot, pioneer of cadence rampa; and internationally renowned bands such as Tabou Combo, Les Frères Déjean, Shleu-Shleu, and modern innovators like Carimi and T-Vice.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Compas",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Compas.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
+      "Your instructor: A welcoming Haitian dance instructor emphasizing musical connection and fluid motion."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright yet relaxed upper body with a soft, connected embrace",
+      "Closed partner hold with one hand linked and the other resting on the partner's back or waist",
+      "Gentle hip swaying and pelvic movements coordinated with the rhythm"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3.",
+      "Rhythm pattern: steady pulsating tanbou beat with syncopated percussion.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Execute the carré (square) two-step pattern",
+      "Step 2: Incorporate gentle hip sways matching the tanbou beat"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Carré (Square Step): A foundational two-step pattern tracing a square shape on the floor."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Seated upper body sway and foot taps following the syncopated rhythm · For children: A fun partner-matching circle game focusing on rhythm recognition and simple side-to-side steps"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper body sway and foot taps following the syncopated rhythm",
+      "For children: A fun partner-matching circle game focusing on rhythm recognition and simple side-to-side steps"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3.",
+      "Full tempo, the whole sequence, twice. Formation: danced in pairs moving fluidly across the social dance floor"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Compas.",
+      "Compas descends from traditional Haitian meringue, quadrille, and twoubadou, incorporating elements of Cuban music and American jazz.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "steady pulsating tanbou beat with syncopated percussion",
+  "instruments": [
+   "tanbou drum",
+   "drum set",
+   "congas",
+   "timbales",
+   "electric guitars",
+   "saxophones",
+   "trumpets",
+   "keyboards"
+  ],
+  "vocal_style": "creole and French lyrical delivery ranging from romantic melodies to social commentary",
+  "musical_form": "verse-chorus structure with extended instrumental breaks and guitar grooves",
+  "mood": [
+   "upbeat",
+   "sensual",
+   "smooth",
+   "energetic",
+   "romantic"
+  ],
+  "sound_description": "A smooth, driving rhythm anchored by the pulsing tanbou drum and rhythmic electric guitar strumming, layered with bright brass lines and warm vocals.",
+  "listen_before_composing": [
+   "dança ma mi Criola — Tito Paris",
+   "Dança ma mi criola — Tito Paris (1994)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Compas (Haiti). Rhythm pattern: steady pulsating tanbou beat with syncopated percussion. Instruments: tanbou drum, drum set, congas, timbales, electric guitars, saxophones, trumpets, keyboards. Vocal style: creole and French lyrical delivery ranging from romantic melodies to social commentary. Form: verse-chorus structure with extended instrumental breaks and guitar grooves. Mood: upbeat, sensual, smooth, energetic, romantic. It should sound like this: A smooth, driving rhythm anchored by the pulsing tanbou drum and rhythmic electric guitar strumming, layered with bright brass lines and warm vocals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "FKQaRCuek0M",
+   "checked_by_vision_model": true,
+   "title": "KOMPA DANCE LADIES STYLING, WITH CONFIDENCE .... JAMAICA & HAITI --- CLAUDEL #COMPAS #KONPA"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Compas is performed at festive gatherings, weddings, nightclubs, concerts, and major cultural events such as Haitian Carnival. Dancers traditionally wear clean, elegant social attire suitable for close partner dancing.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ADanse_compas_01.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Danse_compas_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Danse_compas_01.jpg/1280px-Danse_compas_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Lëa-Kim Châteauneuf / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADanse_compas_01.jpg",
+    "description": "Mouvement de danse compas."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "traditional tanbou drums",
+   "dancers in closed embrace",
+   "vibrant festival crowds",
+   "historic album art from the mini-jazz era"
+  ],
+  "costume_notes": "Compas is performed at festive gatherings, weddings, nightclubs, concerts, and major cultural events such as Haitian Carnival. Dancers traditionally wear clean, elegant social attire suitable for close partner dancing.",
+  "setting_notes": "Compas serves as a vital element of celebrations, personal milestones, and community events in Haiti and its diaspora. It acts as a symbol of cultural resilience, social cohesion, and national identity, uniting people across generations.",
+  "map": {
+   "country": "Haiti",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "keep 50 weight on each leg",
+   "kick your foot back on toes",
+   "tilt outwards"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "breakdown",
+   "layering"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Toe Compas (Grapevine)",
+    "counts": "1-2-3",
+    "description": "Balancing on toes and tilting feet outwards while moving"
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Compas",
+  "https://www.wikidata.org/wiki/Q2726026",
+  "https://fr.wikipedia.org/wiki/Compas_(genre_musical)",
+  "https://es.wikipedia.org/wiki/Konpa_dirèk",
+  "https://de.wikipedia.org/wiki/Kompa_(Musikrichtung)",
+  "https://ich.unesco.org/en/RL/02273",
+  "https://archive.org/details/lafleurdeschanso00munn"
+ ],
+ "claims_verified": 5,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "0b1e2460cfa71c6b75a1cb03eac7d9b4679340a21c41bfd174a1183ab2f61685",
+ "hero_checked": "pass"
+}

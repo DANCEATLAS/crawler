@@ -1,0 +1,179 @@
+{
+ "youtube_id": "beS6Kp2LT8I",
+ "slug": "kolo-dance",
+ "dance": "Kolo (dance)",
+ "title": "Vlasko kolo koraci za pocetnike - NAUCI KOLO",
+ "channel": "Nauči Kolo",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-03T13:26:12Z",
+ "url": "https://www.youtube.com/watch?v=beS6Kp2LT8I",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor demonstrates footwork from behind, speaking calmly in Serbian while breaking down counts and steps. He systematically builds combinations through repetition and clear verbal prompting.",
+  "language": "sr",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:06",
+    "segment": "intro",
+    "note": "Introduction to Vlasko kolo and its 8-beat structure"
+   },
+   {
+    "t": "0:17",
+    "segment": "breakdown",
+    "note": "Breaking down the first three counts to the right with cross behind"
+   },
+   {
+    "t": "0:39",
+    "segment": "breakdown",
+    "note": "Adding a hop at the end of the sequence"
+   },
+   {
+    "t": "1:00",
+    "segment": "breakdown",
+    "note": "Adding front hop on the left foot"
+   },
+   {
+    "t": "3:02",
+    "segment": "full_demo",
+    "note": "Demonstrating the entire 8-beat sequence combined"
+   },
+   {
+    "t": "4:29",
+    "segment": "music_practice",
+    "note": "Practicing the steps to traditional accordion music"
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [
+   "hajmo zajedno",
+   "prvi, drugi, treći, poskok",
+   "idemo još jednom"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "back"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Vlasko kolo basic",
+    "counts": "1-8",
+    "description": "Three steps to the right with cross behinds, followed by hops and weight changes over 8 counts"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Counting out loud continuously",
+    "Repeating each section multiple times",
+    "Practicing with actual music at the end"
+   ],
+   "what_hinders": [
+    "Lack of front-facing instruction or mirrored angles"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:07",
+    "text": "Vlasko kolo, ovo je varijanta stare Vlajne."
+   },
+   {
+    "t": "0:25",
+    "text": "prvi, drugi, treći"
+   },
+   {
+    "t": "0:44",
+    "text": "poskok"
+   },
+   {
+    "t": "1:10",
+    "text": "hajmo zajedno"
+   },
+   {
+    "t": "5:21",
+    "text": "Komentarišite takođe ako biste kolo naredno želeli"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "topic": "movement",
+    "observation": "Instructor demonstrating footwork from behind in a studio",
+    "viewpoint": "back",
+    "cannot_infer": "facial expression or front view",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The instructor performs every step facing away from the camera in the same direction as the viewer, matching feet directly without mirror image confusion."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-03T13:37:58Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-poskok",
+    "steps": [
+     {
+      "t": "0:25",
+      "name": "three steps with crossing behind",
+      "counts": "1-2-3",
+      "feet": "Three steps moving right, crossing behind",
+      "body": "Hands on hips, body facing forward"
+     },
+     {
+      "t": "0:44",
+      "name": "three steps and poskok",
+      "counts": "1-2-3-poskok",
+      "feet": "Three steps moving right, followed by a poskok (hop on left foot)",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "1:12",
+      "name": "three steps and two poskoks",
+      "counts": "1-2-3-poskok-poskok",
+      "feet": "Three steps right, followed by two poskoks",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "2:05",
+      "name": "moving right and left",
+      "counts": "1-2-3-poskok-poskok-poskok",
+      "feet": "Three steps right, three poskoks right, then returning left with poskoks",
+      "body": "Hands on hips"
+     }
+    ],
+    "pattern": "The basic pattern consists of traveling steps with crosses and hops (poskoks) alternating direction.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
+}

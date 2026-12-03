@@ -1,13 +1,98 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex closed embraces",
+          "crowded floor navigation"
+        ],
+        "counts": "1-2 beat walking steps",
+        "duration_minutes": "5",
+        "game_version": "A rhythmic matching game walking to the upbeat guitar pulse."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "balance",
+          "rapid turns",
+          "syncopated traspié footwork"
+        ],
+        "counts": "1-2 basic walking pulse",
+        "seated_version": "Seated upper-body weight shifts and foot-tapping matching the 2/4 milonga rhythm.",
+        "standing_version": "Supported walking steps in place without traveling along the line of dance.",
+        "tempo_and_range": "Reduced tempo and shortened step range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "connected partner embrace guiding movement along the line of dance",
+      "difficulty": "intermediate",
+      "footwork": "continuous walking on beats or rapid syncopated double steps (traspié)",
+      "formation_and_space": "couples moving in a counter-clockwise circle (ronda) respecting surrounding traffic",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "grounded footwork with no jumps",
+      "partnering": "lead and follow framework based on gentle pressure and shared weight",
+      "posture": "relaxed posture with a close or open embrace, less rigid than standard tango",
+      "signature_moves": [
+        {
+          "description": "Stepping steadily on every beat utilizing full walking strides across the floor.",
+          "name": "Milonga lisa"
+        },
+        {
+          "description": "Executing compact, rapid, syncopated double steps within a restricted space.",
+          "name": "Milonga con traspié"
+        }
+      ],
+      "tempo_feel": "faster, more alert, and lighthearted compared to tango",
+      "what_to_avoid": "dangerous sudden moves like boleos that collide with neighboring couples in a crowded ronda"
+    },
+    "music_profile": {
+      "instruments": [
+        "guitar",
+        "bandoneón",
+        "piano",
+        "percussion"
+      ],
+      "meter": "2/4 or 4/4",
+      "mood_keywords": [
+        "joyous",
+        "picaresque",
+        "syncopated",
+        "lively"
+      ],
+      "musical_form": "strophic song form or instrumental tango orchestra arrangement",
+      "reference_recordings": [
+        {
+          "artist": "Francisco Canaro",
+          "title": "Milonga sentimental"
+        },
+        {
+          "artist": "Juan D'Arienzo",
+          "title": "Silueta porteña"
+        }
+      ],
+      "rhythm_pattern": "3 + 3 + 2 across eight rhythmic figures",
+      "sound_description": "An upbeat, double-time rhythmic pulse with a waltz-like accentuation on the earlier beats, driven by crisp guitar strumming or rhythmic bandoneon staccato.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "expressive narrative singing, often conversational or payada-derived"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Walking forward and backward in time with the 2/4 beat (milonga lisa)",
+        "Executing rapid, syncopated double steps in tight spaces (milonga con traspié)"
+      ],
+      "formation": "Couples traveling counter-clockwise in a shared circular path (ronda)",
+      "level_notes": "Slow milongas provide an accessible entry point for beginners, while fast traspié variants require advanced footwork control.",
+      "rhythm": "2/4 meter with rhythmic groupings distributed in 3 + 3 + 2"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "714cc1e3570b126d732f87608ff211f862ff40c0cb1d1a77059bb7af0223757e",
+  "fingerprint": "fa08cbf044cab333722d07e0461ce8109e0557407ffff48c38def5ea3a6a300e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +100,6 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +116,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific kinematic markers distinguish foot placement in milonga lisa versus milonga con traspié on slippery dance surfaces? Evidence needed: Detailed motion-capture datasets of professional milongueros executing traspié."
     ]
   },
   "id": "atlas:milonga",
@@ -45,8 +128,18 @@
   ],
   "music_options": [],
   "name": "Milonga",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "1bd4b790bc597e54",
+      "next_evidence": "Detailed motion-capture datasets of professional milongueros executing traspié.",
+      "question": "What specific kinematic markers distinguish foot placement in milonga lisa versus milonga con traspié on slippery dance surfaces?",
+      "source": "https://fr.wikipedia.org/wiki/Milonga_pampeana",
+      "status": "candidate_unreviewed",
+      "why_needed": "Precise biomechanical tracking data is required for automated camera feedback in interactive learning units."
+    }
+  ],
+  "research_file": "research_results/milonga.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +151,14 @@
   "slug": "milonga",
   "sources": [
     "https://en.wikipedia.org/wiki/Milonga_(music)",
-    "https://en.wikipedia.org/wiki/Milonga_(dance)"
+    "https://www.wikidata.org/wiki/Q942955",
+    "https://es.wikipedia.org/wiki/Milonga_(música)",
+    "https://pt.wikipedia.org/wiki/Milonga",
+    "https://fr.wikipedia.org/wiki/Milonga_pampeana",
+    "https://de.wikipedia.org/wiki/Milonga",
+    "https://archive.org/details/modernmusicmusic05newy",
+    "https://archive.org/details/tangolessons00unse",
+    "https://archive.org/details/nationalpatrioti06unse"
   ],
   "state": "researching",
   "video_evidence": []

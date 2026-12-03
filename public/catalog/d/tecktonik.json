@@ -415,7 +415,7 @@
    "url": "https://www.youtube.com/watch?v=gKUNfdaoOXU",
    "title": "Tecktonik tutorial # 1(ENGLISH)",
    "channel": "BeatAmplified",
-   "analysed_on": "2026-11-03",
+   "analysed_on": "2026-12-03",
    "level": "beginner",
    "language": "English",
    "counting_scheme": "1-2-3-4-5-6",
@@ -429,82 +429,81 @@
     {
      "t": "0:59",
      "seconds": 59,
-     "segment": "full_demo",
-     "note": "Demonstration of the first move"
-    },
-    {
-     "t": "1:07",
-     "seconds": 67,
      "segment": "breakdown",
-     "note": "Step-by-step breakdown of move number one"
+     "note": "Breakdown of move number one"
     },
     {
      "t": "2:22",
      "seconds": 142,
      "segment": "music_practice",
-     "note": "Practicing move one to music"
+     "note": "Move one to beat"
     },
     {
-     "t": "2:29",
-     "seconds": 149,
+     "t": "2:40",
+     "seconds": 160,
      "segment": "breakdown",
-     "note": "Demonstration and breakdown of simple arm spins"
-    },
-    {
-     "t": "3:41",
-     "seconds": 221,
-     "segment": "music_practice",
-     "note": "Practicing arm spins to music"
+     "note": "Breakdown of arm spin variation"
     },
     {
      "t": "4:02",
      "seconds": 242,
      "segment": "breakdown",
-     "note": "Breakdown of the third move using one hand"
-    },
-    {
-     "t": "7:36",
-     "seconds": 456,
-     "segment": "music_practice",
-     "note": "Practicing the third move with music"
+     "note": "Breakdown of second move variation with one hand behind back"
     }
    ],
    "steps": [
     {
-     "name": "<Move Number One>",
-     "counts": "<1 to 6>",
-     "description": "<Circular arm movement with head tilt and pivot>"
+     "name": "Move 1 Head Circle and Arm Punch",
+     "counts": "1-6",
+     "description": "Circle right hand over head, punch to side, and repeat with arm extensions and turns."
     },
     {
-     "name": "<Simple Arm Spin>",
-     "counts": "<4 times>",
-     "description": "<Spinning arms crossing over body>"
+     "name": "Simple Arm Spin",
+     "counts": "1-4",
+     "description": "Bring arms together and spin around body."
     },
     {
-     "name": "<One Hand Move>",
-     "counts": "<1 to 6>",
-     "description": "<One hand behind back and pointer finger pointing and pulling>"
+     "name": "One-Hand Point and Pull",
+     "counts": "1-6",
+     "description": "One hand behind back while other points, pulls back, and circles head."
     }
    ],
    "cues": [
-    "<punch to the side>",
-    "<pull your head down>",
-    "<pivot them on your elbows>"
+    "punch to the side",
+    "circle your head",
+    "pull your arm straight through"
    ],
    "images": [
-    "<like you're pulling a string>"
+    "pull like you're pulling a string",
+    "like your paper hand"
    ],
    "common_mistakes": [
-    "<not moving your head with the arm movement>"
+    "not following the line of your arm up to your neck"
    ],
-   "teacher_style": "The instructor explains moves step-by-step with descriptive arm and head directions, alternating between breakdown and practicing with music. He maintains an encouraging, informal tone while demonstrating key Tecktonik movements.",
+   "teacher_style": "The teacher breaks down Tecktonik moves step-by-step with verbal guidance and frequent repetitions. He demonstrates moves slowly before showing them to a beat.",
+   "distinctive_method": "Breaking down intricate glowsticking arm paths by referencing parts of the body like neck and head as guiding rails.",
    "what_works": [
-    "<detailed descriptions of arm and head coordination>"
+    "slow walk-through of arm positions",
+    "repetition of counts with music"
    ],
    "what_hinders": [
-    "<some camera angles are distant>"
+    "camera angle stays static at front view",
+    "cluttered background"
+   ],
+   "evidence": [
+    {
+     "start_s": 110,
+     "end_s": 140,
+     "topic": "teaching",
+     "observation": "Instructor demonstrates arm circular motion around the head in front of the camera.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
    ],
    "seen": {
+    "from_s": 0,
+    "to_s": 480,
     "checked_by_a_person": false
    }
   }
@@ -584,6 +583,6 @@
   "polished": false,
   "file": "episodes/tecktonik.json"
  },
- "fingerprint": "afbe1e38a0a7cd07",
- "updated": "2026-11-25"
+ "fingerprint": "2d302ab047ac6142",
+ "updated": "2026-12-03"
 }

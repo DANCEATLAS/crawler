@@ -1,0 +1,159 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Colliding with others in the grid",
+          "Turning the wrong direction"
+        ],
+        "counts": "Simplified 4-count blocks matching the lyrics.",
+        "duration_minutes": "3",
+        "game_version": "Follow the Leader: The 'caller' adds a funny arm movement to the 'walk it out' section that everyone must copy."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Large lateral lunges",
+          "Rapid pivoting",
+          "Unsupported weight shifts"
+        ],
+        "counts": "1-2-3-4 (Right), 5-6-7-8 (Left), 1-2-3-4 (Heels), 5-6-7-8 (March).",
+        "seated_version": "Perform side-taps with feet while seated; use heel touches in front; march in place for the turn without rotating the chair.",
+        "standing_version": "Use a chair for balance during side steps; reduce the 90-degree turn to a simple step-in-place if dizzy.",
+        "tempo_and_range": "Maintain original tempo but keep steps small and close to the center of gravity."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Natural swing or stylistic 'walking' motions",
+      "difficulty": "beginner",
+      "footwork": "Side-steps (grapevine or simple steps), heel digs, and a rhythmic march",
+      "formation_and_space": "Dancers stand in rows, moving laterally and then rotating to face a new wall",
+      "hips_and_torso": "Rhythmic swaying or 'walking' motion during the turn",
+      "levels_and_jumps": "None",
+      "partnering": "None; performed individually in a group",
+      "posture": "Upright and relaxed social posture",
+      "signature_moves": [
+        {
+          "description": "Four steps to the right, often ending with a touch",
+          "name": "To the Right"
+        },
+        {
+          "description": "Alternating heel digs in front of the body",
+          "name": "Heel Touch"
+        },
+        {
+          "description": "A rhythmic 8-count turn to the left",
+          "name": "Walk it Out"
+        }
+      ],
+      "tempo_feel": "Steady and accessible",
+      "what_to_avoid": "Over-complicating the steps; the goal is group synchronization"
+    },
+    "music_profile": {
+      "instruments": [
+        "Synthesizer",
+        "Electronic drums",
+        "Vocals"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "Celebratory",
+        "Upbeat",
+        "Social",
+        "Instructional"
+      ],
+      "musical_form": "Verse-chorus with instructional bridge",
+      "reference_recordings": [
+        {
+          "artist": "Cupid",
+          "title": "Cupid Shuffle"
+        }
+      ],
+      "rhythm_pattern": "Steady four-on-the-floor R&B beat",
+      "sound_description": "A mid-tempo R&B track characterized by a prominent electronic beat and the artist's voice giving direct instructions for the dance steps.",
+      "tempo_bpm": "120",
+      "vocal_style": "Melodic R&B with instructional 'calling'"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step to the right four times",
+        "Step to the left four times",
+        "Alternate heel touches in place four times",
+        "Turn 90 degrees to the left while 'walking it out'"
+      ],
+      "formation": "Line dance (grid formation)",
+      "level_notes": "Beginner level; the song provides the instructions.",
+      "rhythm": "4/4 time, following the lyrical cues"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "518082ee0012ef921f25dded905450172b06dd30e6ddbba13d55618dd36c7612",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there variations in the 'walk it out' section between different US regions? Evidence needed: https://en.wikipedia.org/wiki/Cupid_Shuffle"
+    ]
+  },
+  "id": "atlas:cupid-shuffle",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Cupid Shuffle",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "a6376d7e1e1961e9",
+      "next_evidence": "https://en.wikipedia.org/wiki/Cupid_Shuffle",
+      "question": "Are there variations in the 'walk it out' section between different US regions?",
+      "source": "https://en.wikipedia.org/wiki/Cupid_Shuffle",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate styling options for learners in the movement_profile."
+    }
+  ],
+  "research_file": "research_results/cupid-shuffle.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "cupid-shuffle",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cupid_Shuffle",
+    "https://www.wikidata.org/wiki/Q5194509"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

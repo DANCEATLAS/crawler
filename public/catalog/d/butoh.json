@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "butoh",
  "name": "Butoh",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "JP"
@@ -12,7 +12,9 @@
   "name": "Butoh",
   "country": "Japan",
   "country_code": "JP",
+  "flag_emoji": "🇯🇵",
   "region": "Japan",
+  "family": "stage-contemporary",
   "era": "Founded 1959 (post-WWII avant-garde)",
   "tagline": "Avant-garde 'dance of darkness' born in post-war Japan",
   "profile": "Butoh is a form of Japanese dance theatre that arose in 1959 through the collaboration of its two founders, Tatsumi Hijikata and Kazuo Ohno (Wikipedia, Butoh). Originally called Ankoku Butoh ('dance of utter darkness'), it features playful and grotesque imagery, taboo subjects, extreme or absurd environments, and is traditionally performed in white body makeup with slow, hyper-controlled motion. The first piece, Kinjiki (Forbidden Colors) by Hijikata - based on Yukio Mishima's novel - premiered at a 1959 dance festival and caused a scandal that established Hijikata as an iconoclast.",
@@ -33,7 +35,12 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Butoh",
-   "https://en.wikipedia.org/wiki/Tatsumi_Hijikata"
+   "https://en.wikipedia.org/wiki/Tatsumi_Hijikata",
+   "https://www.wikidata.org/wiki/Q1018001",
+   "https://es.wikipedia.org/wiki/Butō",
+   "https://fr.wikipedia.org/wiki/Butō",
+   "https://pt.wikipedia.org/wiki/Butoh",
+   "https://de.wikipedia.org/wiki/Butoh"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Butoh",
   "wikidata_qid": "Q1018001",
@@ -112,21 +119,316 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
-  "tutorials": [
+  "research_gate": "publish",
+  "qc_score": 9.55,
+  "last_researched_at": "2026-12-03T12:35:57Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Butoh is a diverse form of Japanese dance theatre that emerged in post-World War II Japan during 1959. Developed through the close collaboration of Tatsumi Hijikata and Kazuo Ohno, the art form is known to resist fixity and defies rigid definitions. A primary impetus for its creation was a fierce reaction against the contemporary Japanese dance scene, which Hijikata felt was overly derivative of Western ballet, modern dance, and traditional styles like Noh. Seeking a new aesthetic rooted in the local experience, Hijikata embraced a squat, earthbound physique and the natural movements of common folk. This gave rise to ankoku butō, translating to the 'dance of darkness', built upon a vocabulary of crude physical gestures that directly assaulted traditional Japanese values of refinement and understatement.\n\nThe foundational performance of this movement was Kinjiki (Forbidden Colors), choreographed by Hijikata in 1959 based on Yukio Mishima's novel. Exploring the taboo of homosexuality, the piece concluded with a live chicken held between the legs of Kazuo Ohno's son, Yoshito Ohno, after which Hijikata chased Yoshito off stage in darkness. The resulting audience outrage and subsequent festival ban established Hijikata as an iconoclast. Over the following decades, both founders developed distinct philosophical and pedagogical paths. Nourit Masson-Sékiné and Jean Viala famously characterized Ohno as 'the soul of butoh' and Hijikata as 'the architect of butoh'. While Ohno leaned toward a nurturing, natural, and spiritual individual expression where form emerges from content, Hijikata acted as a rigorous technician of the nervous system, developing poetic and surreal choreographic notations known as butoh-fu.\n\nTechnically, butoh exercises frequently employ visualization and image work, encouraging the body to feel as though it is being moved by internal or external sources rather than consciously manipulating limbs. The aesthetic is traditionally characterized by white body makeup, shaved heads, near or complete nudity, grotesque costumes, and slow, hyper-controlled motion. Dancers delve into themes of decay, existential anxiety, social critique, and the transmutation of the human body into animal or elemental states. Although early forms rejected codified techniques, subsequent generations and groups established distinct styles and international presence.\n\nDuring the 1980s, butoh experienced a major renaissance as troupes began performing internationally. Ensembles like Sankai Juku brought the art form to global prominence through striking outdoor performances, such as hanging upside down from buildings. Other influential groups and practitioners, including Dairakudakan, Minako Seki, and international companies in Europe and the Americas, further expanded butoh's vocabulary. Today, butoh exists less as a uniform codified system and more as a global tendency and philosophy of movement, prompting dancers worldwide to explore the dormant life within their own bodies.",
+  "images": [
    {
-    "youtube_id": "64sjo_jYuSE",
-    "title": "Learn Butoh | Episode 0: Introduction | Lessons in Dark Dance",
-    "channel": "shadowbody",
-    "level": "general",
-    "pos": 2,
-    "neg": 0,
-    "ratio": 2.0,
-    "evidence": [
-     "Thank you so much for these lessons!!! You are a great teacher! You should put your videos on Udemy!!! Love & Kisses. Cassandra"
-    ],
-    "lesson_status": "in_review"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Kazuo_Ohno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/af/Kazuo_Ohno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 784,
+    "height": 620,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "Wikimedia Commons / CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKazuo_Ohno.jpg",
+    "description": "Kazuo Ohno"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Sankai_Juku.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Sankai_Juku.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 800,
+    "height": 561,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Carlos de las Piedras / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASankai_Juku.jpg",
+    "description": "Espectáculo presentado en el Festival Cervantino llamada Kagemi: Más allá de la metáfora de los espejos, Sankai juku pertenece a la segunda generación de los grupos de la danza Butoh, movimiento que emergió en los años setenta como una expresión crítica de la conciencia humana."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Jay_Hirabayashi_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Jay_Hirabayashi_07.jpg/1280px-Jay_Hirabayashi_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4288,
+    "height": 2848,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Joe Mabel / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJay_Hirabayashi_07.jpg",
+    "description": "Jay Hirabayashi, son of Gordon and Esther Hirabayashi presents a butoh performance in memory of his parents. With his wife Barbara Bourget, he founded the butoh dance company Kokoro Dance. Photographed at Courage in Action: the Life and Legacy of Gordon K. Hirabayashi, a symposium on the occasion of the presentation of Jay's father Gordon K. Hirabayashi's Medal of Freedom to the the University of "
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Mitski_-_51932297073_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Mitski_-_51932297073_%28cropped%29.jpg/1280px-Mitski_-_51932297073_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2396,
+    "height": 3044,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "David Lee from Redmond, WA, USA / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMitski_-_51932297073_%28cropped%29.jpg",
+    "description": ""
    }
-  ]
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "not described in sources",
+  "movie_ready": false,
+  "tradition_status": "living"
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Butoh arose in post-World War II Japan in 1959 through the collaboration of Tatsumi Hijikata and Kazuo Ohno. Emerging in the avant-garde shadow of the 1950s and 1960s, it rejected Western dance imitation and traditional Japanese forms like Noh. The first piece, Kinjiki (Forbidden Colors), premiered in 1959 and caused a massive public scandal. In the 1980s, troupes like Sankai Juku brought butoh to international audiences.",
+   "how_it_is_danced": "Butoh features slow, hyper-controlled motion, improvisation, and image work. Dancers often utilize visualization techniques to engage the nervous system directly. The body is treated as being moved from an internal or external source rather than through conscious muscular manipulation.",
+   "music_and_instruments": "not described in sources",
+   "costume_and_setting": "Traditionally performed with white body makeup, shaved heads, near or complete nudity, and grotesque costumes. Settings range from conventional stages to extreme environments such as caves, city streets, remote cemeteries, and skyscrapers.",
+   "occasions_and_meaning": "Butoh serves as an exploration of existential darkness, taboos, postwar identity, and universal human truths. It acts as a subversive reflection on society and an unclassifiable form of theatrical expression.",
+   "notable_figures": "Tatsumi Hijikata, Kazuo Ohno, Yoshito Ohno, Sankai Juku, Ushio Amagatsu, Akaji Maro, Iwana Masaki, Minako Seki, Carlotta Ikeda.",
+   "regional_variants": "Butoh has expanded globally, with prominent groups and schools established in North America, South America (Chile and Argentina), and Europe (such as the New Butoh School in Italy and various companies in France, Germany, Sweden, and the UK).",
+   "lineage": "Influenced by German expressionism (Mary Wigman), French surrealism and literature (Genet, Sade, Mishima, Artauad), as well as traditional Japanese theatre forms including Noh and Kabuki."
+  },
+  "teaching": {
+   "basic_steps": [
+    "not described in sources"
+   ],
+   "rhythm": "not described in sources",
+   "formation": "not described in sources",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "Following World War II, butoh arose in 1959 through collaborations between its two key founders, Tatsumi Hijikata and Kazuo Ohno.",
+    "source": "https://en.wikipedia.org/wiki/Butoh"
+   },
+   {
+    "text": "The term means 'dance of darkness', and the form was built on a vocabulary of 'crude physical gestures and uncouth habits...'",
+    "source": "https://en.wikipedia.org/wiki/Butoh"
+   },
+   {
+    "text": "Ohno is regarded as 'the soul of butoh', while Hijikata is seen as 'the architect of butoh'.",
+    "source": "https://en.wikipedia.org/wiki/Butoh"
+   },
+   {
+    "text": "Le butō est fondé par Tatsumi Hijikata, avec lequel collabora Kazuo Ōno.",
+    "source": "https://fr.wikipedia.org/wiki/Butō"
+   },
+   {
+    "text": "El ankoku butō es el nombre original que le dio Tatsumi Hijikata a mediados del siglo XX.",
+    "source": "https://es.wikipedia.org/wiki/Butō"
+   },
+   {
+    "text": "Butoh (japanisch 舞踏, butō), eigentlich: Ankoku Butō, ist ein Tanztheater ohne feste Form, das nach dem Zweiten Weltkrieg in Japan entstand.",
+    "source": "https://de.wikipedia.org/wiki/Butoh"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Kazuo Ohno.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Kazuo_Ohno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/af/Kazuo_Ohno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 784,
+    "height": 620,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "",
+    "description": "Kazuo Ohno",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKazuo_Ohno.jpg",
+    "attribution": "Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:Sankai Juku.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Sankai_Juku.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Sankai_Juku.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 800,
+    "height": 561,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Carlos de las Piedras",
+    "description": "Espectáculo presentado en el Festival Cervantino llamada Kagemi: Más allá de la metáfora de los espejos, Sankai juku pertenece a la segunda generación de los grupos de la danza Butoh, movimiento que emergió en los años setenta como una expresión crítica de la conciencia humana.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASankai_Juku.jpg",
+    "attribution": "Carlos de las Piedras / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Jay Hirabayashi 07.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Jay_Hirabayashi_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Jay_Hirabayashi_07.jpg/1280px-Jay_Hirabayashi_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4288,
+    "height": 2848,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Joe Mabel",
+    "description": "Jay Hirabayashi, son of Gordon and Esther Hirabayashi presents a butoh performance in memory of his parents. With his wife Barbara Bourget, he founded the butoh dance company Kokoro Dance. Photographed at Courage in Action: the Life and Legacy of Gordon K. Hirabayashi, a symposium on the occasion of the presentation of Jay's father Gordon K. Hirabayashi's Medal of Freedom to the the University of ",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJay_Hirabayashi_07.jpg",
+    "attribution": "Joe Mabel / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Mitski - 51932297073 (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Mitski_-_51932297073_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Mitski_-_51932297073_%28cropped%29.jpg/1280px-Mitski_-_51932297073_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2396,
+    "height": 3044,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "David Lee from Redmond, WA, USA",
+    "description": "",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMitski_-_51932297073_%28cropped%29.jpg",
+    "attribution": "David Lee from Redmond, WA, USA / Wikimedia Commons / CC BY 2.0"
+   }
+  ],
+  "gaps": [
+   "Specific musical instruments and standard audio accompaniment details",
+   "Detailed step-by-step teaching methodology or footwork counts"
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "dark",
+    "grotesque",
+    "surreal",
+    "minimal"
+   ],
+   "reference_recordings": [],
+   "sound_description": "not described in sources"
+  },
+  "movement_profile": {
+   "posture": "squat, earthbound physique",
+   "footwork": "not described in sources",
+   "arms_and_hands": "clawed hands",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "not described in sources",
+   "partnering": "not described in sources",
+   "tempo_feel": "slow hyper-controlled motion",
+   "signature_moves": [
+    {
+     "name": "Silent screams",
+     "description": "Mouth opened wide in a silent scream with rolled-up eyes."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "advanced",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Dance of Darkness",
+   "logline": "Explore the revolutionary post-war Japanese avant-garde theatre form known as butoh.",
+   "beats": [
+    "Introduction to post-war Tokyo origins",
+    "The controversy of Kinjiki",
+    "Hijikata and Ohno philosophies",
+    "Global expansion through international tours"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "beginner",
+     "goal": "Understand internal imagery",
+     "drills": [
+      "not described in sources"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "White body makeup",
+    "Shaved heads",
+    "Grotesque postures"
+   ],
+   "instructor_persona": "An experienced practitioner of contemporary avant-garde dance theatre.",
+   "music_cue": "Silence or sparse ambient sound."
+  },
+  "connections": [
+   {
+    "name": "Noh",
+    "relation": "influence",
+    "note": "Traditional Japanese form against which early butoh reacted."
+   },
+   {
+    "name": "German Expressionism",
+    "relation": "influence",
+    "note": "Influenced by pre-war German modern dance figures like Mary Wigman."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": [
+     "not derivable yet"
+    ]
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "0",
+    "counts": "not derivable yet",
+    "avoid": [
+     "not derivable yet"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-03T12:35:57Z",
+  "qc_score": 9.55
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 6,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "formation",
+    "label": "formation and use of space"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
+    "key": "sound",
+    "label": "the instruments and what the music sounds like"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   }
+  ],
+  "via": {
+   "study_video": "lesson"
+  },
+  "ritual_context": true
  },
  "lessons": [
   {
@@ -200,6 +502,15 @@
    }
   }
  ],
- "fingerprint": "927ef2b3d1176458",
- "updated": "2026-11-28"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 8,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/butoh.json"
+ },
+ "fingerprint": "6ea8155162dd3355",
+ "updated": "2026-12-03"
 }

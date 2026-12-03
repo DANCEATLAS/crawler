@@ -1,6 +1,6 @@
 # Bar — episode pack
 
-*Status: draft · built 2026-12-02 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-03 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the occasions & meaning section; signature moves; notable figures; lineage; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Rhythms of the East: Unlocking the Bar
 NARRATION: This is Bar. Traditional.
-ON SCREEN: Hero video, first 10 seconds (rKrJHN5n6pE)
+ON SCREEN: Hero video, first 10 seconds (Pb38iyy6NI0)
 ON SCREEN: Title card: Bar · Turkey · Traditional
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ NEEDS: occasions_and_meaning
 NARRATION: Dancers perform in groups in open spaces, standing side-by-side.
 NARRATION: The formation involves linking hands, shoulders, or arms.
 NARRATION: Men and women perform different versions of the dance.
-ON SCREEN: Hero video full screen, 30–45 s (rKrJHN5n6pE)
+ON SCREEN: Hero video full screen, 30–45 s (Pb38iyy6NI0)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Side-by-side group formation in open spaces.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -284,7 +284,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance is performed in open-air settings.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'rKrJHN5n6pE', 'checked_by_vision_model': False, 'title': 'One tree hill Nathan and Taylor bar dance'}
+Hero video: {'youtube_id': 'Pb38iyy6NI0', 'checked_by_vision_model': False, 'title': '🔥 Bollywood Dance In foreign❤️ Hookah Bar Song Khiladi 786 | Akshay Kumar | Easy steps Vietnam'}
 Images: 1 licensed — Maximilian Dörrbecker (Chumwa) / Wikimedia Commons / CC BY-SA 2.5 (CC BY-SA 2.5)
 Footage: MISSING
 Motifs: Open-air landscapes of Eastern Anatolia, Close-up of davul and zurna, Side-by-side dancers linking arms

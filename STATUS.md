@@ -1,33 +1,33 @@
 # Dancing Atlas pipeline status
-_Generated 2026-12-02T09:37:36Z · pipeline v3.3_
+_Generated 2026-12-03T14:43:22Z · pipeline v3.3_
 
 ## The starting line
-- **Active-ready profiles: 97** · one item short: 110 · two short: 97 · published: 838 · in the atlas: 1493. See ACTIVE_READY.md.
-- Writing engine: on. Last research run wrote 66 profiles (2026-12-02).
+- **Active-ready profiles: 108** · one item short: 111 · two short: 93 · published: 866 · in the atlas: 1504. See ACTIVE_READY.md.
+- Writing engine: on. Last research run wrote 67 profiles (2026-12-03).
 
 ## Teaching research (for the Best Dance Friend)
-- Teachers ranked by learners' words: 900 · method studied: 195 lessons of 179 teachers · research notes with checked quotes: 77 of 90 topics and 34 papers · practices with two or more kinds of evidence: 36. See BDF_TEACHING_SYSTEM.md.
+- Teachers ranked by learners' words: 928 · method studied: 204 lessons of 188 teachers · research notes with checked quotes: 77 of 90 topics and 36 papers · practices with two or more kinds of evidence: 36. See BDF_TEACHING_SYSTEM.md.
 
 ## Catalogue (Supabase)
-- Dances: **1733** · with hero video: **1256** · content_ready: 0 · publish gate: 0 · sacred: 0 · UNESCO refs: 24
+- Dances: **1762** · with hero video: **1258** · content_ready: 0 · publish gate: 0 · sacred: 0 · UNESCO refs: 24
 - Viral challenges: 154
 
 ## Catalogue audit
 - Retired/merged: 137 · judged: 919 of 1014
 
 ## Crawler
-- Hero results on file: 1520 · statuses: {'qc_replaced': 273, 'crowd_wisdom_confident': 967, 'qc_failed_pending_recrawl': 167, 'crowd_wisdom_weak': 112, 'restored': 1}
-- Hero QC verdicts: {'pass': 1353, 'fail': 167} (checked 1520)
+- Hero results on file: 1521 · statuses: {'qc_replaced': 275, 'crowd_wisdom_confident': 968, 'qc_failed_pending_recrawl': 164, 'crowd_wisdom_weak': 113, 'restored': 1}
+- Hero QC verdicts: {'pass': 1357, 'fail': 164} (checked 1521)
 
 ## Discovery → research → QC
-- Candidates: {'researched': 1055, 'duplicate_of': 21, 'no_sources': 2, 'screened_out': 41, 'queued': 684}
-- Research index: {'researched': 1502, 'no_sources': 78, 'llm_failed': 7}
-- Legacy presentation fields complete (not interactive readiness): 375 of 1502 researched
-- What classes still lack most (count of researched pages missing it): footwork_with_counts 1398, recordings 1285, images 1108, tempo_or_meter 984, lesson_ladder 957, posture 869, footage 780, arms_and_hands 753
-- QC gates: {'reject': 348, 'publish': 849, 'review': 312}
-- Active Profile dossiers: 1676; ready for activation: 0; runtime active: 0. See ACTIVE_PROFILE_REPORT.md.
+- Candidates: {'researched': 1092, 'duplicate_of': 21, 'no_sources': 3, 'screened_out': 43, 'queued': 650}
+- Research index: {'researched': 1559, 'no_sources': 79, 'llm_failed': 6}
+- Legacy presentation fields complete (not interactive readiness): 389 of 1559 researched
+- What classes still lack most (count of researched pages missing it): footwork_with_counts 1456, recordings 1325, images 1153, tempo_or_meter 1022, lesson_ladder 998, posture 901, footage 807, arms_and_hands 782
+- QC gates: {'reject': 370, 'publish': 877, 'review': 319}
+- Active Profile dossiers: 1687; ready for activation: 0; runtime active: 0. See ACTIVE_PROFILE_REPORT.md.
 - Editor notes open: 0 · pages with editor-added sources: 6
-- Presentation assets: episode packs 846 (1 complete, 9 polished) · translations 6 across 12 languages · teaching playbook from 546 lessons (`ULTIMATE_TEACHER.md`, `MOVIE_PHASE.md`)
+- Presentation assets: episode packs 874 (1 complete, 6 polished) · translations 2 across 12 languages · teaching playbook from 573 lessons (`ULTIMATE_TEACHER.md`, `MOVIE_PHASE.md`)
 
 ## Closest to legacy presentation completeness (for the weekly editor pass: find the missing items, add sources to pipeline_state/sources_extra.json)
 
@@ -47,14 +47,14 @@ _Generated 2026-12-02T09:37:36Z · pipeline v3.3_
 - oleg (15/18): missing footwork_with_counts, tempo_or_meter, recordings
 - partner-dance (15/18): missing lesson_ladder, hooks, recordings
 
-- Tradition status (schema 5 records): {'living': 1211, 'unknown': 95, 'historical': 92, 'revived': 36} · pages with reference footage links: 625
+- Tradition status (schema 5 records): {'living': 1261, 'unknown': 95, 'historical': 99, 'revived': 36} · pages with reference footage links: 656
 
 ## Last runs
-- **audit** 2026-12-02T07:01:26Z · {"retired_or_merged_total": 137}
-- **discover** 2026-12-02T07:01:56Z · {"harvested": 3632, "already_known": 2385, "dup_qid": 117, "dup_name": 137, "not_dance_like": 10, "queued_new": 1}
-- **research** 2026-12-02T07:56:22Z · {"researched_researched": 66, "researched_llm_failed": 4, "llm_calls": 122, "llm_failures": 60, "llm_requests": 64, "llm_unanswered": 2}
-- **qc** 2026-12-02T08:19:06Z · {"restriction_open": 37, "restriction_unclear": 1, "restriction_failed": 1, "restriction_restricted": 1, "gate_publish": 63, "gate_review": 5, "gate_reject": 31, "llm_calls": 152, "llm_failures": 15, "llm_requests": 138, "llm_unanswered": 2, "llm_unserved": 2}
-- **hero_qc** 2026-12-02T08:22:32Z · {"new_video_requeued": 20, "videos_fetched": 58, "verdict_fail": 17, "evicted_for_recrawl": 15, "replaced": 2, "verdict_pass": 10, "llm_calls": 49, "llm_failures": 0, "llm_requests": 48, "llm_unanswered": 0}
-- **build** 2026-12-02T08:23:18Z · {"retired_by_audit": 122, "new_rejected_hidden": 284, "new_publish": 601, "existing_research_rejected": 64, "existing_reject": 64, "existing_publish": 237, "new_review_hidden": 208, "existing_review": 94, "country_corrected": 20, "region_corrected": 13}
-- **sync** 2026-12-02T09:37:34Z · {"patched": 52, "patch_nomatch": 2, "skipped_reject_new": 31, "inserted_publish": 11, "inserted_review": 3}
-- **report** 2026-12-02T05:15:42Z · {"review_items": 624}
+- **audit** 2026-12-03T11:43:39Z · {"retired_or_merged_total": 137}
+- **discover** 2026-12-03T11:44:15Z · {"harvested": 3636, "dup_qid": 117, "already_known": 2385, "dup_name": 137, "not_dance_like": 9, "queued_new": 6}
+- **research** 2026-12-03T12:48:00Z · {"screened_out_move": 2, "researched_researched": 67, "researched_no_sources": 1, "researched_llm_failed": 2, "llm_calls": 136, "llm_failures": 72, "llm_requests": 64, "llm_unanswered": 0}
+- **qc** 2026-12-03T13:10:05Z · {"restriction_open": 10, "restriction_failed": 1, "restriction_one_reading": 29, "tradition_one_reading": 1, "gate_publish": 40, "gate_review": 8, "gate_reject": 22, "llm_calls": 131, "llm_failures": 18, "llm_requests": 114, "llm_unanswered": 2, "llm_unserved": 2}
+- **hero_qc** 2026-12-03T13:14:44Z · {"new_video_requeued": 12, "gone_film_requeued": 2, "videos_fetched": 28, "verdict_fail": 12, "evicted_for_recrawl": 10, "replaced": 2, "verdict_pass": 3, "llm_calls": 35, "llm_failures": 8, "llm_requests": 26, "llm_unanswered": 0}
+- **build** 2026-12-03T13:15:28Z · {"retired_by_audit": 122, "new_rejected_hidden": 306, "new_publish": 612, "existing_research_rejected": 64, "existing_reject": 64, "existing_publish": 254, "new_review_hidden": 214, "existing_review": 95, "country_corrected": 21, "region_corrected": 13}
+- **sync** 2026-12-03T14:43:20Z · {"patched": 17, "patch_nomatch": 3, "skipped_reject_new": 21, "inserted_publish": 23, "inserted_review": 6}
+- **report** 2026-12-02T09:37:36Z · {"review_items": 660}

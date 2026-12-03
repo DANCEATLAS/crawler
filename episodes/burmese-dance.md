@@ -1,6 +1,6 @@
 # Burmese dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-02 · judge 10.0 · 6/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-03 · judge 10.0 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage
 
@@ -107,9 +107,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 31 tutorial(s) of the classical-court family studied · videos studied: 31
+Source: 34 tutorial(s) of the classical-court family studied · videos studied: 34
 Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: one two; shoulders down; 1; 2; 3; 4; 5; 6; neutralize your pelvis; shoulders are dropped; squeeze your abs; keep your eyes locked
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
+Cues: one two; shoulders down; 1; 2; 3; 4; 5; 6; add the legs; use your back; reach to the wall; neutralize your pelvis
 
 Sources (2): https://en.wikipedia.org/wiki/Burmese_dance; https://www.wikidata.org/wiki/Q4999431

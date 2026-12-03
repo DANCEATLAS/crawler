@@ -419,24 +419,124 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
+   "mistakes": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "7WRJt0byxyw",
+   "url": "https://www.youtube.com/watch?v=7WRJt0byxyw",
+   "title": "Azerbaijani Dance Tutorial – Part 6 | Learn Azerbaijani Folk Dance",
+   "channel": "Anisdance studio",
+   "analysed_on": "2026-12-03",
+   "level": "beginner",
+   "language": "Azerbaijani",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction and overview of the lesson on the suzmeh move"
+    },
+    {
+     "t": "0:22",
+     "seconds": 22,
+     "segment": "breakdown",
+     "note": "Demonstration and counting of foot movements"
+    },
+    {
+     "t": "0:35",
+     "seconds": 35,
+     "segment": "breakdown",
+     "note": "Explanation of arm movements with storytelling analogy"
+    },
+    {
+     "t": "1:26",
+     "seconds": 86,
+     "segment": "layering",
+     "note": "Combining arm and leg movements"
+    },
+    {
+     "t": "1:48",
+     "seconds": 108,
+     "segment": "music_practice",
+     "note": "Practicing the movement with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "suzmeh",
+     "counts": "1-2",
+     "description": "Footwork combined with expressive arm movements and wrist rotations"
+    }
+   ],
+   "cues": [
+    "Repeat after me",
+    "one two"
+   ],
+   "images": [
+    "For instance, when we want to grasp an object, we open our hands",
+    "Elə bil küsübsünüz (as if you are sulking)"
+   ],
+   "common_mistakes": [
+    "Make sure your right hand is resting against your face, as if you are sulking."
+   ],
+   "teacher_style": "The teacher breaks down complex hand and arm movements step-by-step and demonstrates them from different angles. She connects technique directly to storytelling imagery before combining footwork and upper body.",
+   "distinctive_method": "Uses narrative emotional cues like 'making a request' and 'sulking' to guide hand positioning and facial expression.",
+   "what_works": [
+    "Clear separation of footwork and arm movements before combining them",
+    "Visual storytelling cues for hand positions"
+   ],
+   "what_hinders": [
+    "Rapid transition between explanation and execution"
+   ],
+   "evidence": [
+    {
+     "start_s": 24,
+     "end_s": 34,
+     "topic": "movement",
+     "observation": "Teacher demonstrates footwork facing away from the camera, then turns back to front",
+     "viewpoint": "back and front, unknown",
+     "cannot_infer": "exact weight distribution in soft shoes",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 37,
+     "end_s": 61,
+     "topic": "teaching",
+     "observation": "Teacher explains arm positioning and wrist movements with verbal narrative",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "subtle finger tension",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 129,
+     "end_s": 147,
+     "topic": "movement",
+     "observation": "Teacher combines arm and leg movements while turning around",
+     "viewpoint": "front and back, unknown",
+     "cannot_infer": "balance mechanics during turn",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "fyKAk8A8wxk",
    "url": "https://www.youtube.com/watch?v=fyKAk8A8wxk",
@@ -528,11 +628,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/azerbaijani-folk-dance.json"
  },
- "fingerprint": "3a092a50edf8d1d1",
- "updated": "2026-12-02"
+ "fingerprint": "1e2123b87eef2059",
+ "updated": "2026-12-03"
 }

@@ -1,13 +1,118 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Acrobatic air steps",
+          "Fast competitive heats",
+          "Complex closed-position framing"
+        ],
+        "counts": "Simplified 4-count or 8-count stepping to slow swing beats.",
+        "duration_minutes": "15",
+        "game_version": "Snowball freeze game where couples invite new partners on cue."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "High-impact jumps",
+          "Rapid twists on the knees",
+          "Extreme spinal rotation"
+        ],
+        "counts": "8-count basic simplified to steady weight transfers.",
+        "seated_version": "Seated rhythmic bounce matching the swing tempo with arm extensions and weight shifts.",
+        "standing_version": "Supported solo practice of the rock-step and triple-step without high-impact pivots.",
+        "tempo_and_range": "Reduced tempo and minimized vertical bounce range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Visual check on open vs closed frame connection during swingouts",
+          "source": "https://en.wikipedia.org/wiki/Lindy_Hop"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Basic 8-count swingout rhythm focusing on rock step and triple step weight transfer",
+          "source": "https://en.wikipedia.org/wiki/Lindy_Hop"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Ability to maintain a steady downward bounce and rhythm connection with a partner",
+          "source": "https://en.wikipedia.org/wiki/Lindy_Hop"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Partnered social dance, jam circles, and linear showcase formations",
+          "source": "https://en.wikipedia.org/wiki/Lindy_Hop"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hand-to-hand connection in open position, embrace and handhold in closed position",
+      "difficulty": "intermediate",
+      "footwork": "Rock step and triple step, eight-count basic structure",
+      "formation_and_space": "Circular, rotating style on a rectangular and elongated axis, with jam circles for exhibition",
+      "hips_and_torso": "Subtle downward bounce at the pelvis with torso engaged in guiding and leading",
+      "levels_and_jumps": "Floor steps and advanced aerials/air steps",
+      "partnering": "Connected lead and follow with small pushes and pulls, allowing follower improvisation",
+      "posture": "Pronounced downwards bounce with heels slightly raised and weight transferred through the body",
+      "signature_moves": [
+        {
+          "description": "Defining move alternating open and closed positions with a rectangular axis.",
+          "name": "swingout"
+        },
+        {
+          "description": "A dramatic, acrobatic dance move where at least one partner leaves the ground in time with the music.",
+          "name": "air step"
+        }
+      ],
+      "tempo_feel": "Swung, rounded, high energy",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "big band instruments",
+        "brass",
+        "percussion"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "high energy",
+        "swinging",
+        "improvisational"
+      ],
+      "musical_form": "swing jazz",
+      "reference_recordings": [
+        {
+          "artist": "Te Roy Williams and His Orchestra",
+          "title": "Lindbergh Hop"
+        },
+        {
+          "artist": "Memphis Jug Band",
+          "title": "Lindberg Hop- Overseas stomp"
+        }
+      ],
+      "rhythm_pattern": "chassé step and triple step / rock step",
+      "sound_description": "Big-band swing jazz with a swinging, rounded tempo, characterized by driving rhythms and wailing horns that inspire dancers to bounce and improvise.",
+      "tempo_bpm": "20 to 70 measures per minute",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "rock step",
+        "triple step",
+        "breakaway swingout"
+      ],
+      "formation": "Open or closed partner positions, circle or jam formations",
+      "level_notes": "Ranges from basic social floor steps to advanced aerials",
+      "rhythm": "Eight-count structure with a downward bounce and swingout pattern"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "5d50746906936f21ed537156132968489efbdcccde75c5341e51b8e33e90e786",
+  "fingerprint": "c656929c4d910ab7c6cb86fa4d6c564a02acd628989afd78935c32cd5f90147f",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +120,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "music_structure: meter",
+      "Investigate: What are the precise footwork weight distribution counts for early 1928 Savoy floor steps versus 1930s Hollywood adaptations? Evidence needed: Primary oral history transcripts from Savoy dance veterans."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +149,18 @@
   ],
   "music_options": [],
   "name": "Lindy Hop",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "efdff5eb3f45b327",
+      "next_evidence": "Primary oral history transcripts from Savoy dance veterans.",
+      "question": "What are the precise footwork weight distribution counts for early 1928 Savoy floor steps versus 1930s Hollywood adaptations?",
+      "source": "https://en.wikipedia.org/wiki/Lindy_Hop",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate pedagogical breakdowns for modern learners."
+    }
+  ],
+  "research_file": "research_results/lindy-hop.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +172,12 @@
   "slug": "lindy-hop",
   "sources": [
     "https://en.wikipedia.org/wiki/Lindy_Hop",
-    "Source: Lindy Hop on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Lindy_Hop"
+    "https://www.wikidata.org/wiki/Q1134329",
+    "https://es.wikipedia.org/wiki/Lindy_hop",
+    "https://fr.wikipedia.org/wiki/Lindy_hop",
+    "https://pt.wikipedia.org/wiki/Lindy_Hop",
+    "https://de.wikipedia.org/wiki/Lindy_Hop"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

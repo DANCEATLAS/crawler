@@ -1,13 +1,75 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms and upper body move with circular, fluid gestures originating from the wrists, using mudras.",
+      "difficulty": "advanced",
+      "footwork": "Rhythmic foot movements called tatkars, striking the floor with ankle bells (ghungru) matching musical beats.",
+      "formation_and_space": "Solo or small group performances utilizing straight lines, diagonals, and stage corners.",
+      "hips_and_torso": "The bust is generally static with minimal movement, occasionally featuring minor inflections or the tribhangi posture.",
+      "levels_and_jumps": "Vertical posture with structured footwork and rapid spins; no major athletic jumps highlighted.",
+      "partnering": "Typically performed as a solo, duo, or ensemble without physical contact partnering.",
+      "posture": "The legs and torso are generally straight, standing in the Uttaptti position with feet in a V shape and arms horizontal with elbows bent.",
+      "signature_moves": [
+        {
+          "description": "Rapid rotational spins executed with velocity, potentially influenced by Sufi and Persian dervish turns.",
+          "name": "Chakkar"
+        },
+        {
+          "description": "Rhythmic footwork patterns punctuated by the sound of ankle bells.",
+          "name": "Taatkar"
+        }
+      ],
+      "tempo_feel": "Progresses from slow (vilambit lay) through medium (madhya lay) to fast (drut lay).",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "tabla",
+        "pakhawaj",
+        "sitar",
+        "sarod",
+        "sarangi",
+        "tambura",
+        "harmonium"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "devotional",
+        "lyrical",
+        "energetic",
+        "dramatic"
+      ],
+      "musical_form": "Hindustani classical music structured around tala cycles",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Accompanied by Hindustani classical music featuring the percussive clarity of the tabla or pakhawaj, melodic string accompaniment from the sitar or sarangi, and the dancer's spoken rhythmic syllables.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Hindustani vocal accompaniment and spoken rhythmic bol recitation (padhant)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Uttaptti standing posture with feet in a V shape and arms horizontal",
+        "Taatkar flat-foot rhythmic striking with ankle bells",
+        "Circular arm and wrist movements following eye gaze",
+        "Slow to fast tempo acceleration ending on sam"
+      ],
+      "formation": "Solo, duo, or ensemble performance using straight lines, diagonals, and corners",
+      "level_notes": "Beginners start with basic posture and slow ghungroo footwork, advancing to complex bol recitations and rapid chakkar spins.",
+      "rhythm": "Hindustani tala cycles progressing from vilambit lay (slow) to madhya lay (medium) and drut lay (fast)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "c2bd20b7db5230db094751c9783179ae2f3b5e54b572872052d39a4edb444e8e",
+  "fingerprint": "77ee921772c4950dc1b878c19bd020f3ee632a5f9a7790bdc2de3a713a21726b",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +77,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -33,7 +94,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do contemporary digital motion capture systems track micro-variations of foot strikes in ghungroo bells versus flat floor impacts? Evidence needed: Technical biomechanical studies on Indian classical dance footwork."
     ]
   },
   "id": "atlas:kathak",
@@ -44,8 +106,18 @@
   ],
   "music_options": [],
   "name": "Kathak",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "4bfbfc1ebd6a3830",
+      "next_evidence": "Technical biomechanical studies on Indian classical dance footwork.",
+      "question": "How do contemporary digital motion capture systems track micro-variations of foot strikes in ghungroo bells versus flat floor impacts?",
+      "source": "https://en.wikipedia.org/wiki/Kathak",
+      "status": "candidate_unreviewed",
+      "why_needed": "Crucial for automated technical feedback in interactive teaching applications."
+    }
+  ],
+  "research_file": "research_results/kathak.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +129,14 @@
   "slug": "kathak",
   "sources": [
     "https://en.wikipedia.org/wiki/Kathak",
-    "https://www.britannica.com/art/kathak"
+    "https://www.wikidata.org/wiki/Q949256",
+    "https://es.wikipedia.org/wiki/Kathak",
+    "https://fr.wikipedia.org/wiki/Kathak",
+    "https://pt.wikipedia.org/wiki/Kathak",
+    "https://de.wikipedia.org/wiki/Kathak",
+    "https://archive.org/details/kathakdance00cent"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/kL_m-AnoC74.json",

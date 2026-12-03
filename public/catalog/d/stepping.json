@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "stepping",
  "name": "stepping",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -379,19 +379,136 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "OFb0EUIkYac",
+   "url": "https://www.youtube.com/watch?v=OFb0EUIkYac",
+   "title": "How to Do a Simple Step for Beginners | Step Dance",
+   "channel": "Howcast",
+   "analysed_on": "2026-12-03",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-and",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "Teacher introduces himself and the beginner step lesson"
+    },
+    {
+     "t": "0:14",
+     "seconds": 14,
+     "segment": "breakdown",
+     "note": "Breaking down the initial stomp, clap, and thigh hit sequence"
+    },
+    {
+     "t": "0:48",
+     "seconds": 48,
+     "segment": "breakdown",
+     "note": "Breaking down the stepping arms and leg stomps pattern"
+    },
+    {
+     "t": "1:09",
+     "seconds": 69,
+     "segment": "slow_practice",
+     "note": "Practicing the combination slowly"
+    },
+    {
+     "t": "1:23",
+     "seconds": 83,
+     "segment": "breakdown",
+     "note": "Breaking down the arm punch and cross-over move"
+    },
+    {
+     "t": "1:47",
+     "seconds": 107,
+     "segment": "slow_practice",
+     "note": "Running through the complete beginner sequence slowly"
+    },
+    {
+     "t": "2:04",
+     "seconds": 124,
+     "segment": "full_demo",
+     "note": "Demonstrating the full routine at full speed"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Arm extensions",
+     "counts": "1-2-3-4",
+     "description": "Stomp left, then right, then left, then right; Extend arms to the right, left, upper right, and lower left",
+     "t": "0:49",
+     "seconds": 49
+    },
+    {
+     "name": "Arm punch",
+     "counts": "1-2-3-4-5",
+     "description": "Stomp left foot; Punch left arm over right, then extend left arm out",
+     "t": "1:28",
+     "seconds": 88
+    }
+   ],
+   "cues": [
+    "5-6-7 and",
+    "stomp clap hit"
+   ],
+   "teacher_style": "The teacher breaks down each combination count by count, demonstrating slow practice before linking the moves together. He combines verbal counting with clear physical orientation of arms and legs.",
+   "distinctive_method": "Breaking down percussive rhythm patterns entirely through verbal count-ins paired with isolated body hits before adding footwork.",
+   "what_works": [
+    "Segmenting the routine into smaller chunks",
+    "Counting out loud consistently"
+   ],
+   "what_hinders": [
+    "Lack of back or side angle demonstration for intricate arm positions"
+   ],
+   "evidence": [
+    {
+     "start_s": 5,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher stands facing the camera in a bright studio, introducing the steps with hand gestures.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact foot placement details from wide shot",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 19,
+     "end_s": 25,
+     "topic": "movement",
+     "observation": "Demonstrating stomp, clap, and thigh slap with counting.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "weight transfer nuances",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.67,
+    "from_s": 0,
+    "to_s": 480,
+    "asked_on": "2026-12-03",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "Z-zVeznVRNY",
@@ -449,6 +566,6 @@
   "polished": false,
   "file": "episodes/stepping.json"
  },
- "fingerprint": "237e2b459187cdfc",
- "updated": "2026-12-02"
+ "fingerprint": "abeab53490b1d00e",
+ "updated": "2026-12-03"
 }

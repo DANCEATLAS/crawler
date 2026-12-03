@@ -1,13 +1,96 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex closed embrace holds",
+          "extended endurance routines"
+        ],
+        "counts": "Simple 1-2, 1-2 step counts",
+        "duration_minutes": "15",
+        "game_version": "A fun partner-matching circle game focusing on rhythm recognition and simple side-to-side steps"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "rapid turns",
+          "deep hip flexion",
+          "unsupported balance shifts"
+        ],
+        "counts": "Steady 4-count weight shift",
+        "seated_version": "Seated upper body sway and foot taps following the syncopated rhythm",
+        "standing_version": "Supported solo standing step using a chair for balance without complex turns",
+        "tempo_and_range": "Reduced tempo with minimized hip range and no fast weight transfers"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Closed partner hold with one hand linked and the other resting on the partner's back or waist",
+      "difficulty": "beginner",
+      "footwork": "alternating steps forming a square (carré) two-step pattern",
+      "formation_and_space": "danced in pairs moving fluidly across the social dance floor",
+      "hips_and_torso": "Gentle hip swaying and pelvic movements coordinated with the rhythm",
+      "levels_and_jumps": "grounded footwork with no aerial jumps or high levels",
+      "partnering": "close partner movements that emphasize connection and coordination, guided by subtle lead cues",
+      "posture": "Upright yet relaxed upper body with a soft, connected embrace",
+      "signature_moves": [
+        {
+          "description": "A foundational two-step pattern tracing a square shape on the floor.",
+          "name": "Carré (Square Step)"
+        }
+      ],
+      "tempo_feel": "smooth and flowing, matching the moderate to upbeat tempo of the music",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "tanbou drum",
+        "drum set",
+        "congas",
+        "timbales",
+        "electric guitars",
+        "saxophones",
+        "trumpets",
+        "keyboards"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "upbeat",
+        "sensual",
+        "smooth",
+        "energetic",
+        "romantic"
+      ],
+      "musical_form": "verse-chorus structure with extended instrumental breaks and guitar grooves",
+      "reference_recordings": [
+        {
+          "artist": "Tito Paris",
+          "title": "dança ma mi Criola"
+        }
+      ],
+      "rhythm_pattern": "steady pulsating tanbou beat with syncopated percussion",
+      "sound_description": "A smooth, driving rhythm anchored by the pulsing tanbou drum and rhythmic electric guitar strumming, layered with bright brass lines and warm vocals.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "creole and French lyrical delivery ranging from romantic melodies to social commentary"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step side to side with alternating weight shifts",
+        "Execute the carré (square) two-step pattern",
+        "Incorporate gentle hip sways matching the tanbou beat"
+      ],
+      "formation": "Couples dancing in a closed embrace position",
+      "level_notes": "Beginners start with basic weight shifts and the square step before introducing close hip movement and subtle turns.",
+      "rhythm": "Steady, syncopated quadruple meter driven by a pulsating tanbou drumbeat"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "4a22e60c2e13f3a16dace9c0188974a99b8c1bb30015dbe03a75a45cfc4593dc",
+  "fingerprint": "e9b80767a38cf4c69556768e2c8803a178e2e0ba98f8e6a7f6307d1ac7ede304",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +98,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: what_to_avoid",
+      "music_structure: meter",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -33,7 +115,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What precise weight-shift mechanics distinguish the spatial execution of the carré step in live fieldwork vs staged instruction? Evidence needed: Detailed choreographic fieldwork footage from Port-au-Prince dance schools."
     ]
   },
   "id": "atlas:kompa",
@@ -44,8 +127,18 @@
   ],
   "music_options": [],
   "name": "Compas",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "f8d1d413b3d3784a",
+      "next_evidence": "Detailed choreographic fieldwork footage from Port-au-Prince dance schools.",
+      "question": "What precise weight-shift mechanics distinguish the spatial execution of the carré step in live fieldwork vs staged instruction?",
+      "source": "https://en.wikipedia.org/wiki/Compas",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure accurate digital coaching of partner footwork patterns."
+    }
+  ],
+  "research_file": "research_results/kompa.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +150,12 @@
   "slug": "kompa",
   "sources": [
     "https://en.wikipedia.org/wiki/Compas",
-    "Source: Compas on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Compas"
+    "https://www.wikidata.org/wiki/Q2726026",
+    "https://fr.wikipedia.org/wiki/Compas_(genre_musical)",
+    "https://es.wikipedia.org/wiki/Konpa_dirèk",
+    "https://de.wikipedia.org/wiki/Kompa_(Musikrichtung)",
+    "https://ich.unesco.org/en/RL/02273",
+    "https://archive.org/details/lafleurdeschanso00munn"
   ],
   "state": "researching",
   "video_evidence": [

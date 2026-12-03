@@ -1,10 +1,10 @@
 {
  "slug": "abbots-bromley-horn-dance",
- "qc_at": "2026-11-24T01:45:11Z",
+ "qc_at": "2026-12-03T13:01:18Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
- "qc_score": 9.85,
+ "qc_score": 10.0,
  "gates": [
   {
    "gate": "has_name",
@@ -14,27 +14,27 @@
   {
    "gate": "tagline_len",
    "ok": true,
-   "detail": "77"
+   "detail": "76"
   },
   {
    "gate": "insight_len",
    "ok": true,
-   "detail": "163"
+   "detail": "142"
   },
   {
    "gate": "insight_concrete",
    "ok": true,
-   "detail": "Radiocarbon dating has shown that at least one of the reindeer horns dates to th"
+   "detail": "Radiocarbon dating revealed that at least one of the reindeer horns dates to 106"
   },
   {
    "gate": "profile_len",
    "ok": true,
-   "detail": "574"
+   "detail": "488"
   },
   {
    "gate": "profile_long_len",
    "ok": true,
-   "detail": "3204"
+   "detail": "3199"
   },
   {
    "gate": "sections_filled",
@@ -44,7 +44,7 @@
   {
    "gate": "citations",
    "ok": true,
-   "detail": "8/8 rate=1.0"
+   "detail": "6/6 rate=1.0"
   },
   {
    "gate": "sources",
@@ -74,7 +74,7 @@
   {
    "gate": "no_repetition",
    "ok": true,
-   "detail": "5 paras"
+   "detail": "1 paras"
   },
   {
    "gate": "not_duplicate",
@@ -84,14 +84,14 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=False cues=['ritual']"
+   "detail": "sacred=False cues=['ritual', 'offering'] read=open"
   }
  ],
  "judge": {
   "accuracy": 10,
   "respect": 10,
   "specificity": 10,
-  "teaching_value": 9,
+  "teaching_value": 10,
   "is_a_dance": true,
   "factual_doubt": [],
   "harm_or_disrespect": [],
@@ -101,18 +101,19 @@
   "adaptations_safe": true,
   "overall": 10,
   "verdict": "publish",
-  "notes": "An exemplary profile. It is historically grounded, culturally sensitive, and provides clear, actionable teaching information while respecting the tradition's specific local constraints."
+  "notes": "Comprehensive, accurate profile of the Abbots Bromley Horn Dance with precise historical and choreographic details."
  },
  "judge_reused": false,
  "duplicate_of": null,
  "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.85"
+  "judge_score=10.0"
  ],
  "citation": {
-  "claims": 8,
-  "supported": 8,
+  "claims": 6,
+  "supported": 6,
   "rate": 1.0
  },
- "researched_at": "2026-11-24T00:12:59Z"
+ "researched_at": "2026-12-03T12:21:17Z"
 }

@@ -1,13 +1,117 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "high leaps",
+          "complex acrobatic slaps",
+          "heavy boot stamping"
+        ],
+        "counts": "4-count or 8-count simple meter",
+        "duration_minutes": "3",
+        "game_version": "Simplified circle game with clapping and gentle foot stomps"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "balance",
+          "knees",
+          "spine",
+          "jumps"
+        ],
+        "counts": "8-count phrases",
+        "seated_version": "Seated arm swinging and thigh tapping to reduced tempo music",
+        "standing_version": "Standing supported side-steps without leaps or deep knee bends",
+        "tempo_and_range": "Slower tempo, reduced range of motion"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Check that flat hands strike the inner sole or thigh precisely on the 5th eighth note beat.",
+          "source": "https://archive.org/details/ERIC_ED286362"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Execute opening arm swinging (Armschwingen) in an open circle holding hands.",
+          "source": "https://archive.org/details/ERIC_ED286362"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Basic cardiovascular endurance and lower body agility for jumping and squatting.",
+          "source": "https://en.wikipedia.org/wiki/Schuhplattler"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Paired in a circle or performed in rows of male dancers (Burschenplattler).",
+          "source": "https://en.wikipedia.org/wiki/Schuhplattler"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "flat hands striking thighs, knees, and shoe soles, arms swinging in open hold",
+      "difficulty": "intermediate",
+      "footwork": "stomping, leaping, hopping on left or right foot, and sole striking",
+      "formation_and_space": "circle, square, line, or paired couples moving in line of dance",
+      "hips_and_torso": "leaning back slightly or turning on axis, torso movement during waltz",
+      "levels_and_jumps": "high leaps, balancing on partner's shoulders, stamping on ceilings historically",
+      "partnering": "open hold, closed waltz hold, spinning partner",
+      "posture": "upright with energetic bouncing and leaping",
+      "signature_moves": [
+        {
+          "description": "Striking thighs, knees, and shoe soles with flat hands while jumping or turning.",
+          "name": "Platteln"
+        },
+        {
+          "description": "Closed-hold waltz rotation around the room or stage.",
+          "name": "Walzerrundtanz"
+        }
+      ],
+      "tempo_feel": "lively and bouncy",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "zither",
+        "guitar",
+        "accordion",
+        "concertina",
+        "steirische Ziehharmonika"
+      ],
+      "meter": "3/4 time and 2/4 time",
+      "mood_keywords": [
+        "joyful",
+        "lively",
+        "festive"
+      ],
+      "musical_form": "polka, march, and ländler forms",
+      "reference_recordings": [
+        {
+          "artist": "various folk ensembles",
+          "title": "Tiroler Holzhacker Marsch"
+        }
+      ],
+      "rhythm_pattern": "ternary and binary dance rhythms",
+      "sound_description": "Brass and accordion melodies in 3/4 or 2/4 time, punctuated by sharp percussive slaps, boots stamping on wooden stages, and bursts of joyful yodels.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "yodel and folk singing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Armschwingen (arm swinging while stepping)",
+        "Walzerrundtanz (waltz turn)",
+        "Platteln (striking thighs, knees, and shoe soles)"
+      ],
+      "formation": "Circle or pairs",
+      "level_notes": "Arranged in order of difficulty starting with basic arm movements and waltz steps.",
+      "rhythm": "3/4 time (Ländler) and 2/4 time"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "4382a1f88ac10e0fae390e5ccd55cf4e203d0963a099f05ef0605453225fe478",
+  "fingerprint": "892b2828fc9d180e0e5bff9353fc68288394afbdba51a544f6296a63da990505",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +119,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +134,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do modern competition judges verify the exact execution of footwork angles in rapid Plattler sequences? Evidence needed: Detailed judging criteria from Preisplatteln rulebooks."
     ]
   },
   "id": "atlas:schuhplattler",
@@ -44,8 +146,18 @@
   ],
   "music_options": [],
   "name": "Schuhplattler",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "92b9af614df38ed8",
+      "next_evidence": "Detailed judging criteria from Preisplatteln rulebooks.",
+      "question": "How do modern competition judges verify the exact execution of footwork angles in rapid Plattler sequences?",
+      "source": "https://de.wikipedia.org/wiki/Schuhplattler",
+      "status": "candidate_unreviewed",
+      "why_needed": "Ensures precise technical assessment in digital teaching tools."
+    }
+  ],
+  "research_file": "research_results/schuhplattler.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +169,12 @@
   "slug": "schuhplattler",
   "sources": [
     "https://en.wikipedia.org/wiki/Schuhplattler",
-    "https://www.britannica.com/art/Schuhplattler"
+    "https://www.wikidata.org/wiki/Q254866",
+    "https://de.wikipedia.org/wiki/Schuhplattler",
+    "https://es.wikipedia.org/wiki/Schuhplattler",
+    "https://fr.wikipedia.org/wiki/Schuhplattler",
+    "https://it.wikipedia.org/wiki/Schuhplattler",
+    "https://archive.org/details/ERIC_ED286362"
   ],
   "state": "researching",
   "video_evidence": [

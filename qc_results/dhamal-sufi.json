@@ -1,6 +1,6 @@
 {
  "slug": "dhamal-sufi",
- "qc_at": "2026-11-09T21:22:47Z",
+ "qc_at": "2026-12-03T13:00:26Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ritual', 'spirit', 'devotional']"
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'spirit', 'devotional'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,12 @@
   "verdict": "publish",
   "notes": "Extremely well-sourced profile with excellent fidelity to the evidence claims. Teaching value is slightly constrained due to missing posture and footwork details in the source text, but it's handled honestly."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "sacred_handled",
-  "judge_score=9.55",
-  "sacred"
+  "judge_score=9.55"
  ],
  "citation": {
   "claims": 9,

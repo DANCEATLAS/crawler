@@ -1,8 +1,8 @@
 # Algorithm March — episode pack
 
-*Status: draft · built 2026-12-02 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-03 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the music & instruments section; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A precise, encouraging guide who emphasizes the logic and sequence of the dance.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Logic of Movement: The Algorithm March
 NARRATION: This is Algorithm March. 21st century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (Vmek7LXahRs)
 ON SCREEN: Title card: Algorithm March · Japan · 21st century
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 NARRATION: The dance is performed in a line, moving in a canon style.
 NARRATION: The sequence consists of: bending knees and reaching out, leaning back with arms akimbo, turning and bowing, right hand horizon sweep, breaststroke motion, picking up a chestnut, pumping arms downward, and flapping arms as if being inflated.
 NARRATION: Watch for Big Shot, Chestnut Pick.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (Vmek7LXahRs)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Line formation with canon-style progression.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -301,7 +301,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performers wear their own professional or group attire, such as firefighter uniforms, soccer kits, or traditional clothing, depending on the specific group participating in the segment.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'Vmek7LXahRs', 'checked_by_vision_model': True, 'title': 'Algorithm March - Improv in Toronto'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Mechanical gears and pulleys, Line of diverse people in uniform, Step-by-step instructional diagrams
@@ -311,9 +311,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 108 tutorial(s) of the street-urban family studied · videos studied: 108
+Source: 119 tutorial(s) of the street-urban family studied · videos studied: 119
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; step touch; one two three four; bend your knees; side to side; cross; one and two; let's go; lock your arms; heel toe; side step; slide to close
+Cues: 5-6-7-8; step touch; drop; one two three four; bend your knees; side to side; cross; one and two; let's go; lock your arms; heel toe; side step
 
 Sources (2): https://en.wikipedia.org/wiki/Algorithm_March; https://www.wikidata.org/wiki/Q4724356

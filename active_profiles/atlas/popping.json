@@ -1,13 +1,99 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "excessive muscle tension strain",
+          "complex joint isolations"
+        ],
+        "counts": "Simple 4/4 beat counts for basic hits",
+        "duration_minutes": "15",
+        "game_version": "Freeze-dance game mimicking a robot or animation stop-motion"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "balance strain",
+          "sudden knee turns",
+          "spine twisting",
+          "jumps"
+        ],
+        "counts": "4/4 steady counts at a slower BPM",
+        "seated_version": "Perform upper body hits and arm isolations while seated in a chair",
+        "standing_version": "Stand with wall or chair support, reducing range of motion",
+        "tempo_and_range": "Reduced tempo and smaller muscle contractions"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "arms isolate and contract; hands create geometric angles in tutting or fluid waves",
+      "difficulty": "intermediate",
+      "footwork": "includes steps like the Fresno, transferring body weight left to right by shifting heels like car windshield wipers",
+      "formation_and_space": "battles, freestyle circles, or individual stage performances",
+      "hips_and_torso": "boogaloo rolling of hips, chest, and shoulders; rib cage separated from the hips",
+      "levels_and_jumps": "executed standing upright; utilizes visual illusions of weightlessness rather than high jumps",
+      "partnering": "typically solo improvisational dancing, occasionally in groups",
+      "posture": "performed predominantly in a standing position with controlled body alignment",
+      "signature_moves": [
+        {
+          "description": "transferring body weight left to right by shifting heels in an offset motion",
+          "name": "Fresno"
+        },
+        {
+          "description": "turning the head and body separately in 180-degree increments",
+          "name": "Neck-o-flex"
+        }
+      ],
+      "tempo_feel": "timed to the steady beat of the music or freely to melody",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "snare drum",
+        "drum machine",
+        "synthesizers"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "steady",
+        "heavy beat",
+        "robotic",
+        "funk"
+      ],
+      "musical_form": "funk, disco, electro, hip hop, and electronic dance music",
+      "reference_recordings": [
+        {
+          "artist": "Tom and Jerry-O",
+          "title": "Boo-Ga-Loo"
+        },
+        {
+          "artist": "Tyrone Brunson",
+          "title": "The Smurf"
+        }
+      ],
+      "rhythm_pattern": "straight and steady beat with a strong emphasis on the back beat normally by a snare drum or drum machine",
+      "sound_description": "Heavy and regular beats from funk and disco tracks, featuring prominent drum machines, synthesizers, and a strong snare backbeat.",
+      "tempo_bpm": "90-120",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Fresno",
+        "Walkout",
+        "Neck-o-flex"
+      ],
+      "formation": "Performed individually in freestyle circles, battles, or staged formations",
+      "level_notes": "Beginners start by learning basic muscle contractions (hits) and body isolations to a slow, steady funk beat.",
+      "rhythm": "Straight and steady beat of 90-120 beats per minute with a 4/4 time signature"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "ec4ceebf2ea6975d748bc28b6c1f05f0b72c9970922681dcc0af483993a9122d",
+  "fingerprint": "e70aefc4bc806bf9910a869d92c95696f00bf1615f8c5b2be30a46f024506691",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +101,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific regional footwork variations besides the Fresno and walkout are documented in primary accounts? Evidence needed: Oral history archives from Bay Area street dancers of the 1970s."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,8 +129,18 @@
   ],
   "music_options": [],
   "name": "Popping",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "a7139e117a910e4b",
+      "next_evidence": "Oral history archives from Bay Area street dancers of the 1970s.",
+      "question": "What specific regional footwork variations besides the Fresno and walkout are documented in primary accounts?",
+      "source": "https://en.wikipedia.org/wiki/Popping",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide deeper technique granularity for the movement profile."
+    }
+  ],
+  "research_file": "research_results/popping.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +152,12 @@
   "slug": "popping",
   "sources": [
     "https://en.wikipedia.org/wiki/Popping",
-    "Source: Popping on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Popping"
+    "https://www.wikidata.org/wiki/Q937440",
+    "https://es.wikipedia.org/wiki/Popping",
+    "https://fr.wikipedia.org/wiki/Popping",
+    "https://pt.wikipedia.org/wiki/Popping",
+    "https://de.wikipedia.org/wiki/Popping",
+    "https://archive.org/details/VR_19121001"
   ],
   "state": "researching",
   "video_evidence": [

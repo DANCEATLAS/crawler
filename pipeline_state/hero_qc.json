@@ -312,10 +312,12 @@
   "history": []
  },
  "goli": {
-  "checked_at": "2026-12-02T08:21:02Z",
-  "hero": "n5hNAGgav8w",
+  "checked_at": "2026-12-03T13:10:12Z",
+  "hero": "nRlKO3hLumA",
   "verdict": "fail",
   "hard_fail": [
+   "dance_visible",
+   "not_poster",
    "looks_like_dance"
   ],
   "soft_fail": [],
@@ -328,28 +330,28 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": true,
+   "dance_visible": false,
    "not_talking_head": true,
-   "not_poster": true,
+   "not_poster": false,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 6
+   "vision_quality": 7
   },
   "vision": {
-   "dance_visible": true,
-   "people_count": 1,
+   "dance_visible": false,
+   "people_count": 10,
    "talking_head": false,
-   "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": false,
+   "text_poster_or_graphic": true,
+   "music_video_or_concert_crowd": true,
    "vertical_phone_video": false,
-   "camera_quality": "steady_amateur",
+   "camera_quality": "professional",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 6,
-   "reason": "Name collision with Haryanvi pop song video."
+   "quality": 7,
+   "reason": "Title and thumbnail show an Indian stage show/music video, unrelated to the Ivory Coast Goli masquerade."
   },
   "history": [],
   "remove_from_db": false
@@ -5775,16 +5777,13 @@
   "history": []
  },
  "angelica": {
-  "checked_at": "2026-12-02T08:21:14Z",
-  "hero": "jEFxi_fOe_A",
+  "checked_at": "2026-12-03T13:13:01Z",
+  "hero": "RY-Etp7pdKI",
   "verdict": "fail",
   "hard_fail": [
-   "dance_visible",
    "looks_like_dance"
   ],
-  "soft_fail": [
-   "not_talking_head"
-  ],
+  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -5794,19 +5793,19 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": false,
-   "not_talking_head": false,
+   "dance_visible": true,
+   "not_talking_head": true,
    "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 2
+   "vision_quality": 7
   },
   "vision": {
-   "dance_visible": false,
+   "dance_visible": true,
    "people_count": 1,
-   "talking_head": true,
+   "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
@@ -5814,8 +5813,8 @@
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 2,
-   "reason": "Video features a young singer, not related to the ancient Greek dance Angelica."
+   "quality": 7,
+   "reason": "Pole dance performance sharing the name Angelica, unrelated to the ancient Greek dance."
   },
   "history": [],
   "remove_from_db": false
@@ -6006,11 +6005,10 @@
   "replaced_from": "oFcraniRJH0"
  },
  "arcan": {
-  "checked_at": "2026-12-02T08:21:23Z",
-  "hero": "bixadlWlUUY",
+  "checked_at": "2026-12-03T13:13:07Z",
+  "hero": "9luLOKkvwtg",
   "verdict": "fail",
   "hard_fail": [
-   "dance_visible",
    "looks_like_dance"
   ],
   "soft_fail": [],
@@ -6023,28 +6021,28 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": false,
+   "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 8
+   "vision_quality": 5
   },
   "vision": {
-   "dance_visible": false,
-   "people_count": 1,
+   "dance_visible": true,
+   "people_count": 6,
    "talking_head": false,
    "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": false,
+   "music_video_or_concert_crowd": true,
    "vertical_phone_video": false,
-   "camera_quality": "professional",
+   "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 8,
-   "reason": "Thumbnail shows animated characters from Arcane, a name collision with the Romanian dance Arcan."
+   "quality": 5,
+   "reason": "Shows a cosplay stage dance performance, unrelated to the Romanian traditional folk dance."
   },
   "history": [],
   "remove_from_db": false
@@ -6428,8 +6426,8 @@
   "history": []
  },
  "ballo": {
-  "checked_at": "2026-12-02T08:19:29Z",
-  "hero": "0DO63oS7GGY",
+  "checked_at": "2026-12-03T13:10:18Z",
+  "hero": "Mw9LHfuqL3o",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
@@ -6451,21 +6449,21 @@
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 6
+   "vision_quality": 7
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 21,
+   "people_count": 4,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "steady_amateur",
+   "camera_quality": "professional",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 6,
-   "reason": "Shows a group dance class for a modern Italian pop song, not 15th-century court ballo."
+   "quality": 7,
+   "reason": "Thumbnail shows Bachatango, not the 15th-century Italian court dance Ballo."
   },
   "history": [],
   "remove_from_db": false
@@ -6641,15 +6639,13 @@
   "history": []
  },
  "bar": {
-  "checked_at": "2026-12-02T08:19:34Z",
-  "hero": "rKrJHN5n6pE",
+  "checked_at": "2026-12-03T13:10:20Z",
+  "hero": "Pb38iyy6NI0",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
   ],
-  "soft_fail": [
-   "camera_ok"
-  ],
+  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -6663,24 +6659,24 @@
    "not_talking_head": true,
    "not_poster": true,
    "not_vertical": true,
-   "camera_ok": false,
+   "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 3
+   "vision_quality": 6
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 2,
+   "people_count": 8,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "shaky_or_blurry",
+   "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 3,
-   "reason": "Shows a scene from a TV show/movie set in a bar, not the Turkish Bar folk dance."
+   "quality": 6,
+   "reason": "Thumbnail shows Bollywood dance practice, not the Turkish Bar folk dance."
   },
   "history": [],
   "remove_from_db": false
@@ -17959,7 +17955,7 @@
   "history": []
  },
  "chang-lo": {
-  "checked_at": "2026-11-04T19:04:06Z",
+  "checked_at": "2026-12-03T13:13:11Z",
   "hero": "Dv891aFg8rw",
   "verdict": "fail",
   "hard_fail": null,
@@ -20191,20 +20187,18 @@
   "history": []
  },
  "kita": {
-  "checked_at": "2026-12-02T08:21:56Z",
-  "hero": "BnHWzIdVnbY",
+  "checked_at": "2026-12-03T13:13:16Z",
+  "hero": "EkK1YPaPmew",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
   ],
-  "soft_fail": [
-   "hd"
-  ],
+  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
    "duration_ok": true,
-   "hd": false,
+   "hd": true,
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
@@ -20216,21 +20210,21 @@
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 5
+   "vision_quality": 6
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 1,
+   "people_count": 7,
    "talking_head": false,
    "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": true,
+   "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 5,
-   "reason": "Title and video show a Mujra dance from Pakistan, unrelated to the Haitian dance Kita."
+   "quality": 6,
+   "reason": "Name collision: South Asian stage dance sharing the name Kita, not the Haitian Petwo dance."
   },
   "history": [],
   "remove_from_db": false
@@ -20278,13 +20272,10 @@
   "history": []
  },
  "rada": {
-  "checked_at": "2026-12-02T08:22:16Z",
-  "hero": "zw6L8al_yxg",
-  "verdict": "fail",
-  "hard_fail": [
-   "not_poster",
-   "looks_like_dance"
-  ],
+  "checked_at": "2026-12-03T13:13:36Z",
+  "hero": "XrIqtv0UZYQ",
+  "verdict": "pass",
+  "hard_fail": [],
   "soft_fail": [],
   "checks": {
    "exists": true,
@@ -20297,29 +20288,28 @@
    "named": true,
    "dance_visible": true,
    "not_talking_head": true,
-   "not_poster": false,
+   "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
-   "looks_like_dance": false,
+   "looks_like_dance": true,
    "vision_quality": 8
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 50,
+   "people_count": 15,
    "talking_head": false,
-   "text_poster_or_graphic": true,
+   "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "professional",
-   "traditional_or_authentic_context": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "no",
+   "looks_like_named_dance": "yes",
    "quality": 8,
-   "reason": "The video shows a waacking dance battle, not Haitian Rada dance."
+   "reason": "Dancer in a workshop setting performing traditional Haitian dance movement."
   },
-  "history": [],
-  "remove_from_db": false
+  "history": []
  },
  "gaga-rd": {
   "checked_at": "2026-12-02T08:22:21Z",
@@ -20448,12 +20438,10 @@
   "remove_from_db": false
  },
  "danza-pr": {
-  "checked_at": "2026-12-02T08:22:24Z",
-  "hero": "Q_5JRE7aEX0",
-  "verdict": "fail",
-  "hard_fail": [
-   "looks_like_dance"
-  ],
+  "checked_at": "2026-12-03T13:14:44Z",
+  "hero": "Tm9hh9xundI",
+  "verdict": "pass",
+  "hard_fail": [],
   "soft_fail": [],
   "checks": {
    "exists": true,
@@ -20470,25 +20458,24 @@
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
-   "looks_like_dance": false,
-   "vision_quality": 8
+   "looks_like_dance": true,
+   "vision_quality": 7
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 2,
+   "people_count": 4,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "professional",
-   "traditional_or_authentic_context": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "no",
-   "quality": 8,
-   "reason": "Shows television ballroom dancers performing a salsa routine, not Puerto Rican danza."
+   "looks_like_named_dance": "yes",
+   "quality": 7,
+   "reason": "Dancers in traditional Puerto Rican danza formal attire with fans."
   },
-  "history": [],
-  "remove_from_db": false
+  "history": []
  },
  "yuka": {
   "checked_at": "2026-12-01T00:00:19Z",
@@ -28623,13 +28610,11 @@
   "history": []
  },
  "foxtrot-usa": {
-  "checked_at": "2026-11-08T17:20:52Z",
-  "hero": "J3LWNcwvC-8",
+  "checked_at": "2026-12-03T13:10:31Z",
+  "hero": "Oo9nLGzw5hQ",
   "verdict": "pass",
-  "hard_fail": [],
-  "soft_fail": [
-   "named"
-  ],
+  "hard_fail": null,
+  "soft_fail": null,
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -28638,7 +28623,7 @@
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
-   "named": false,
+   "named": true,
    "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
@@ -28646,7 +28631,7 @@
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": true,
-   "vision_quality": 10
+   "vision_quality": 8
   },
   "vision": {
    "dance_visible": true,
@@ -28656,13 +28641,21 @@
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "professional",
-   "traditional_or_authentic_context": true,
+   "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "yes",
-   "quality": 10,
-   "reason": "Professional shot of a couple performing a ballroom dance on a stage."
+   "quality": 8,
+   "reason": "Professional ballroom performance on Dancing with the Stars."
   },
-  "history": []
+  "history": [
+   {
+    "replaced": "J3LWNcwvC-8",
+    "with": "Oo9nLGzw5hQ",
+    "at": "2026-12-03T13:10:36Z",
+    "reason": null
+   }
+  ],
+  "replaced_from": "J3LWNcwvC-8"
  },
  "french-cancan": {
   "checked_at": "2026-11-08T17:20:55Z",
@@ -52127,18 +52120,20 @@
   "history": []
  },
  "wari": {
-  "checked_at": "2026-12-02T08:19:47Z",
-  "hero": "lmGLd_E2rIw",
+  "checked_at": "2026-12-03T13:10:40Z",
+  "hero": "Oslw7VJrcX8",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
   ],
-  "soft_fail": [],
+  "soft_fail": [
+   "hd"
+  ],
   "checks": {
    "exists": true,
    "embeddable": true,
    "duration_ok": true,
-   "hd": true,
+   "hd": false,
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
@@ -52150,7 +52145,7 @@
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 6
+   "vision_quality": 4
   },
   "vision": {
    "dance_visible": true,
@@ -52160,11 +52155,11 @@
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "steady_amateur",
-   "traditional_or_authentic_context": true,
+   "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 6,
-   "reason": "Title and dance are Indian Maharashtra folk dance, not Peruvian Wari."
+   "quality": 4,
+   "reason": "Shows an Indian school dance performance, unrelated to the Peruvian Wari dance."
   },
   "history": [],
   "remove_from_db": false
@@ -54466,15 +54461,11 @@
   "history": []
  },
  "nagila": {
-  "checked_at": "2026-12-02T08:19:55Z",
-  "hero": "0AQLu3z_z1I",
-  "verdict": "fail",
-  "hard_fail": [
-   "looks_like_dance"
-  ],
-  "soft_fail": [
-   "not_vertical"
-  ],
+  "checked_at": "2026-12-03T13:10:49Z",
+  "hero": "xhML3yjhZDI",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -54487,28 +54478,27 @@
    "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
-   "not_vertical": false,
+   "not_vertical": true,
    "camera_ok": true,
    "safe": true,
-   "looks_like_dance": false,
-   "vision_quality": 4
+   "looks_like_dance": true,
+   "vision_quality": 7
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 1,
+   "people_count": 10,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
-   "vertical_phone_video": true,
+   "vertical_phone_video": false,
    "camera_quality": "steady_amateur",
-   "traditional_or_authentic_context": false,
+   "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "no",
-   "quality": 4,
-   "reason": "Title indicates Hava Nagila, which conflicts with the traditional Ghanaian Nagila dance."
+   "looks_like_named_dance": "yes",
+   "quality": 7,
+   "reason": "Shows traditional Kassena cultural dance performance outdoors."
   },
-  "history": [],
-  "remove_from_db": false
+  "history": []
  },
  "nepalese-dance": {
   "checked_at": "2026-11-17T21:05:51Z",
@@ -60894,16 +60884,13 @@
   "remove_from_db": false
  },
  "oleg": {
-  "checked_at": "2026-12-02T08:19:59Z",
-  "hero": "DH7qot31ljY",
+  "checked_at": "2026-12-03T13:10:54Z",
+  "hero": "u0oggGCS28g",
   "verdict": "fail",
   "hard_fail": [
-   "dance_visible",
    "looks_like_dance"
   ],
-  "soft_fail": [
-   "not_talking_head"
-  ],
+  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
@@ -60913,19 +60900,19 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": false,
-   "not_talking_head": false,
+   "dance_visible": true,
+   "not_talking_head": true,
    "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 5
+   "vision_quality": 8
   },
   "vision": {
-   "dance_visible": false,
-   "people_count": 1,
-   "talking_head": true,
+   "dance_visible": true,
+   "people_count": 2,
+   "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
@@ -60933,8 +60920,8 @@
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 5,
-   "reason": "The video is an audition from France's Got Talent, unrelated to the Balinese Oleg dance."
+   "quality": 8,
+   "reason": "Shows ballroom dance instructors, not the traditional Balinese Oleg dance."
   },
   "history": [],
   "remove_from_db": false
@@ -66048,21 +66035,19 @@
   "history": []
  },
  "mangaliba": {
-  "checked_at": "2026-12-02T08:20:45Z",
-  "hero": "ffvaFRm7ihU",
+  "checked_at": "2026-12-03T13:12:45Z",
+  "hero": "WUXBUu-Z5r4",
   "verdict": "fail",
   "hard_fail": [
-   "dance_visible"
+   "dance_visible",
+   "looks_like_dance"
   ],
-  "soft_fail": [
-   "hd",
-   "camera_ok"
-  ],
+  "soft_fail": [],
   "checks": {
    "exists": true,
    "embeddable": true,
    "duration_ok": true,
-   "hd": false,
+   "hd": true,
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
@@ -66071,24 +66056,24 @@
    "not_talking_head": true,
    "not_poster": true,
    "not_vertical": true,
-   "camera_ok": false,
+   "camera_ok": true,
    "safe": true,
-   "looks_like_dance": true,
-   "vision_quality": 3
+   "looks_like_dance": false,
+   "vision_quality": 5
   },
   "vision": {
    "dance_visible": false,
-   "people_count": 3,
+   "people_count": 1,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": true,
    "vertical_phone_video": false,
-   "camera_quality": "shaky_or_blurry",
-   "traditional_or_authentic_context": true,
+   "camera_quality": "professional",
+   "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "unsure",
-   "quality": 3,
-   "reason": "Three men sitting outdoors with drums, no clear dance pose visible."
+   "looks_like_named_dance": "no",
+   "quality": 5,
+   "reason": "Music video thumbnail showing a singer rather than the Mangaliba dance."
   },
   "history": [],
   "remove_from_db": false
@@ -66212,5 +66197,59 @@
    "reason": "Tiv Swange dancers in traditional attire performing outdoors in Nigeria."
   },
   "history": []
+ },
+ "algorithm-march": {
+  "checked_at": "2026-12-03T13:12:49Z",
+  "hero": "Vmek7LXahRs",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [
+   "hd",
+   "camera_ok"
+  ],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 6
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 15,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": false,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 6,
+   "reason": "Shows a person doing the Algorithm March in a Toronto street market."
+  },
+  "history": [
+   {
+    "replaced": "h8zW2Je3SGk",
+    "with": "Vmek7LXahRs",
+    "at": "2026-12-03T13:12:54Z",
+    "reason": [
+     "hd",
+     "camera_ok"
+    ]
+   }
+  ],
+  "replaced_from": "h8zW2Je3SGk"
  }
 }

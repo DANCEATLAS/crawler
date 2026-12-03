@@ -1,0 +1,131 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "First arms up, then left and right",
+      "difficulty": "beginner",
+      "footwork": "two-step",
+      "formation_and_space": "solo or group improvisation on any block",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "solo",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A gesture instructing to get out of sight like Michael Jackson",
+          "name": "MJ get out my sight"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "piano",
+        "heavy bass"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "heavy bass",
+        "piano-based"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "2 Milly",
+          "title": "Milly Rock"
+        }
+      ],
+      "rhythm_pattern": "trap rhythm with heavy bass",
+      "sound_description": "A piano-based trap instrumental featuring heavy bass supporting repeated verses about daily life in New York City.",
+      "tempo_bpm": "0",
+      "vocal_style": "rap"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Raise arms up",
+        "Step left and right",
+        "Perform the MJ get-out-my-sight gesture"
+      ],
+      "formation": "solo or group improvisation",
+      "level_notes": "not described in sources",
+      "rhythm": "two-step"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "2f3f61851e0de1e17ec3536a2a3f06417818800ebcaf6aa6fafdecec0e2a9313",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: posture, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:milly-rock",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Milly Rock",
+  "open_questions": [],
+  "research_file": "research_results/milly-rock.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "milly-rock",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Milly_Rock",
+    "https://www.wikidata.org/wiki/Q136963595"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

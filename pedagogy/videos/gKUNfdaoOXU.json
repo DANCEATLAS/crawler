@@ -1,15 +1,24 @@
 {
  "youtube_id": "gKUNfdaoOXU",
  "slug": "tecktonik",
- "dance": "tecktonik",
+ "dance": "Tecktonik",
  "title": "Tecktonik tutorial # 1(ENGLISH)",
  "channel": "BeatAmplified",
  "viewer_ratio": 2.0,
- "analysed_at": "2026-11-03T18:39:27Z",
+ "analysed_at": "2026-12-03T13:28:03Z",
  "url": "https://www.youtube.com/watch?v=gKUNfdaoOXU",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The instructor explains moves step-by-step with descriptive arm and head directions, alternating between breakdown and practicing with music. He maintains an encouraging, informal tone while demonstrating key Tecktonik movements.",
+  "teacher_style": "The teacher breaks down Tecktonik moves step-by-step with verbal guidance and frequent repetitions. He demonstrates moves slowly before showing them to a beat.",
   "language": "English",
   "level": "beginner",
   "lesson_structure": [
@@ -20,48 +29,34 @@
    },
    {
     "t": "0:59",
-    "segment": "full_demo",
-    "note": "Demonstration of the first move"
-   },
-   {
-    "t": "1:07",
     "segment": "breakdown",
-    "note": "Step-by-step breakdown of move number one"
+    "note": "Breakdown of move number one"
    },
    {
     "t": "2:22",
     "segment": "music_practice",
-    "note": "Practicing move one to music"
+    "note": "Move one to beat"
    },
    {
-    "t": "2:29",
+    "t": "2:40",
     "segment": "breakdown",
-    "note": "Demonstration and breakdown of simple arm spins"
-   },
-   {
-    "t": "3:41",
-    "segment": "music_practice",
-    "note": "Practicing arm spins to music"
+    "note": "Breakdown of arm spin variation"
    },
    {
     "t": "4:02",
     "segment": "breakdown",
-    "note": "Breakdown of the third move using one hand"
-   },
-   {
-    "t": "7:36",
-    "segment": "music_practice",
-    "note": "Practicing the third move with music"
+    "note": "Breakdown of second move variation with one hand behind back"
    }
   ],
   "counting_scheme": "1-2-3-4-5-6",
   "cues": [
-   "<punch to the side>",
-   "<pull your head down>",
-   "<pivot them on your elbows>"
+   "punch to the side",
+   "circle your head",
+   "pull your arm straight through"
   ],
   "metaphors": [
-   "<like you're pulling a string>"
+   "pull like you're pulling a string",
+   "like your paper hand"
   ],
   "demonstration": {
    "angles": [
@@ -74,60 +69,66 @@
    "repetitions_per_step": null
   },
   "common_mistakes": [
-   "<not moving your head with the arm movement>"
+   "not following the line of your arm up to your neck"
   ],
   "safety": [],
   "steps_taught": [
    {
-    "name": "<Move Number One>",
-    "counts": "<1 to 6>",
-    "description": "<Circular arm movement with head tilt and pivot>"
+    "name": "Move 1 Head Circle and Arm Punch",
+    "counts": "1-6",
+    "description": "Circle right hand over head, punch to side, and repeat with arm extensions and turns."
    },
    {
-    "name": "<Simple Arm Spin>",
-    "counts": "<4 times>",
-    "description": "<Spinning arms crossing over body>"
+    "name": "Simple Arm Spin",
+    "counts": "1-4",
+    "description": "Bring arms together and spin around body."
    },
    {
-    "name": "<One Hand Move>",
-    "counts": "<1 to 6>",
-    "description": "<One hand behind back and pointer finger pointing and pulling>"
+    "name": "One-Hand Point and Pull",
+    "counts": "1-6",
+    "description": "One hand behind back while other points, pulls back, and circles head."
    }
   ],
   "absorbability": {
    "what_works": [
-    "<detailed descriptions of arm and head coordination>"
+    "slow walk-through of arm positions",
+    "repetition of counts with music"
    ],
    "what_hinders": [
-    "<some camera angles are distant>"
+    "camera angle stays static at front view",
+    "cluttered background"
    ]
   },
   "quotes": [
    {
-    "t": "0:03",
-    "text": "So let's start with a Tecktonik tutorial."
+    "t": "0:02",
+    "text": "All right, so, let's start first with Tecktonik tutorial."
    },
    {
-    "t": "1:09",
-    "text": "We're going to start out with this being move number one."
+    "t": "1:10",
+    "text": "So the first thing that you're going to do is with your right hand, you're going to circle your head."
    },
    {
     "t": "4:06",
     "text": "Everyone's been asking me how you do that move."
-   }
-  ]
- },
- "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T04:22:18Z",
-  "readings": [
+   },
    {
-    "verdict": "this_dance",
-    "shows": "A tutorial teaching basic Tecktonik arm movements and spins.",
-    "why": "The video teaches specific arm-focused movements characteristic of Tecktonik, matching the style's emphasis on geometric arm work and glowsticking-derived techniques.",
-    "model": "gemini-3.1-flash-lite"
+    "t": "4:08",
+    "text": "Richie has put it that it's the sickest, easiest move in the world."
    }
   ],
-  "verdict": "this_dance"
- }
+  "evidence_segments": [
+   {
+    "start_s": 110,
+    "end_s": 140,
+    "topic": "teaching",
+    "observation": "Instructor demonstrates arm circular motion around the head in front of the camera.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Breaking down intricate glowsticking arm paths by referencing parts of the body like neck and head as guiding rails."
+ },
+ "attempts": 2
 }

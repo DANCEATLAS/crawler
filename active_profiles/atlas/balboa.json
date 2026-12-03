@@ -1,13 +1,108 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Tight closed embrace if uncomfortable",
+          "High-speed tempo"
+        ],
+        "counts": "4-count simplified.",
+        "duration_minutes": "15 minutes.",
+        "game_version": "Mirroring game focusing on rhythmic shuffling."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Rapid turns",
+          "Balance-heavy movements"
+        ],
+        "counts": "8-count simplified.",
+        "seated_version": "Perform rhythmic weight shifts and upper body connection while seated.",
+        "standing_version": "Maintain closed position with a partner, reducing tempo and eliminating high-speed footwork.",
+        "tempo_and_range": "Slowed tempo, reduced range of motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Closed position, lead's right side connection",
+      "difficulty": "intermediate",
+      "footwork": "Shuffle or slide, 8-count structure",
+      "formation_and_space": "Stationary or drifting, minimal floor space required",
+      "hips_and_torso": "Close contact, torso-to-torso connection",
+      "levels_and_jumps": "Low level, feet stay close to the floor",
+      "partnering": "Closed embrace, lead and follow",
+      "posture": "Upright with forward intent",
+      "signature_moves": [
+        {
+          "description": "Transition from closed to open position",
+          "name": "Throwout"
+        },
+        {
+          "description": "Rotational movement in closed position",
+          "name": "Come around"
+        },
+        {
+          "description": "Stationary weight shifts around a standing leg",
+          "name": "Paddles"
+        }
+      ],
+      "tempo_feel": "Fast, agile",
+      "what_to_avoid": "Wide, expansive kicks or movements that require large amounts of floor space"
+    },
+    "music_profile": {
+      "instruments": [
+        "Brass",
+        "Woodwinds",
+        "Piano",
+        "Double Bass",
+        "Drums"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "Energetic",
+        "Driving",
+        "Rhythmic"
+      ],
+      "musical_form": "Swing jazz",
+      "reference_recordings": [
+        {
+          "artist": "Benny Goodman",
+          "title": "Not specified"
+        },
+        {
+          "artist": "Count Basie",
+          "title": "Not specified"
+        },
+        {
+          "artist": "Duke Ellington",
+          "title": "Not specified"
+        }
+      ],
+      "rhythm_pattern": "Swing rhythm with a driving pulse",
+      "sound_description": "Characterized by a steady, driving swing beat that supports high-tempo movement, emphasizing the rhythm section's pulse.",
+      "tempo_bpm": "180-250",
+      "vocal_style": "Not specific"
+    },
+    "teaching": {
+      "basic_steps": [
+        "1-2: Weight shift back and side",
+        "3-4: Tap or hold",
+        "5-6: Weight shift forward",
+        "7-8: Tap or hold"
+      ],
+      "formation": "Closed position partner dance",
+      "level_notes": "Beginners should focus on maintaining the closed embrace and the shuffle footwork before attempting rotational Bal-Swing figures.",
+      "rhythm": "8-count"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "5d54e290fd320841dd757cf9d0ff4062b5eb953d2348381f9e9c15843f412423",
+  "fingerprint": "43316742678c6e74e517d083da8475f20ba2dc9a114d45b63fdb69682955e9c7",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +110,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific, non-swing musical genres currently used in modern Balboa scenes? Evidence needed: Interviews with contemporary Balboa instructors."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,8 +137,18 @@
   ],
   "music_options": [],
   "name": "Balboa",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "e52d3e767808181a",
+      "next_evidence": "Interviews with contemporary Balboa instructors.",
+      "question": "Are there specific, non-swing musical genres currently used in modern Balboa scenes?",
+      "source": "https://en.wikipedia.org/wiki/Balboa_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources focus on 1930s/40s swing, but modern scenes often experiment with other genres."
+    }
+  ],
+  "research_file": "research_results/balboa.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +160,13 @@
   "slug": "balboa",
   "sources": [
     "https://en.wikipedia.org/wiki/Balboa_(dance)",
-    "Source: Balboa (dance) on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Balboa_(dance)"
+    "https://www.wikidata.org/wiki/Q804690",
+    "https://es.wikipedia.org/wiki/Balboa_(baile)",
+    "https://fr.wikipedia.org/wiki/Balboa_(danse)",
+    "https://pt.wikipedia.org/wiki/Balboa_(dança)",
+    "https://de.wikipedia.org/wiki/Balboa_(Tanz)",
+    "https://archive.org/details/stankentonthisis00spar",
+    "https://archive.org/details/NPTG19360929"
   ],
   "state": "researching",
   "video_evidence": [

@@ -334,6 +334,123 @@
  },
  "lessons": [
   {
+   "youtube_id": "3kUsROum2TQ",
+   "url": "https://www.youtube.com/watch?v=3kUsROum2TQ",
+   "title": "Basic Sokkie Turns | Beginner Sokkie Dance Tutorial",
+   "channel": "Sokkie Soutie",
+   "analysed_on": "2026-12-03",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "Matthew introduces himself and the Sokkie Soutie channel"
+    },
+    {
+     "t": "0:15",
+     "seconds": 15,
+     "segment": "context",
+     "note": "Explains that they will cover basic turns: inside turns and outside turns"
+    },
+    {
+     "t": "0:24",
+     "seconds": 24,
+     "segment": "breakdown",
+     "note": "Demonstrates inside turn preparation and execution"
+    },
+    {
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "breakdown",
+     "note": "Demonstrates outside turn mechanics"
+    },
+    {
+     "t": "1:21",
+     "seconds": 81,
+     "segment": "slow_practice",
+     "note": "Combines inside and outside turns at a slow pace with partner"
+    },
+    {
+     "t": "1:50",
+     "seconds": 110,
+     "segment": "layering",
+     "note": "Shows multiple consecutive turns and chaining turns together"
+    },
+    {
+     "t": "2:13",
+     "seconds": 133,
+     "segment": "recap",
+     "note": "Provides leader tips regarding turn frequency and partner dizziness"
+    },
+    {
+     "t": "2:28",
+     "seconds": 148,
+     "segment": "recap",
+     "note": "Provides follower tips on maintaining rhythm, arm tension, and avoiding stiffness"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Inside Turn",
+     "description": "Leader lets go with right hand, lifts left hand, and guides partner across on an inside turn"
+    },
+    {
+     "name": "Outside Turn",
+     "description": "Leader pushes partner out and guides her under the arm on an outside turn"
+    }
+   ],
+   "cues": [
+    "Keep shuffling",
+    "Push your partner out",
+    "Send your partner out",
+    "Keep maintaining that same rhythm"
+   ],
+   "images": [
+    "some people call it a nose-wipe turn"
+   ],
+   "common_mistakes": [
+    "Follower is too floppy and has to catch up with her arm",
+    "Partner is too stiff with a stiff arm",
+    "Partner feels like yanking each other"
+   ],
+   "teacher_style": "Matthew teaches with a friendly, casual demeanor accompanied by a partner who demonstrates alongside him. He breaks down turn mechanics clearly by addressing both leader and follower perspectives.",
+   "distinctive_method": "Dedicated advice segments specifically addressed to followers regarding arm tension and rhythm maintenance during turns.",
+   "what_works": [
+    "Clear separation of tips for leaders versus followers",
+    "Demonstrating both single turns and chained turns"
+   ],
+   "what_hinders": [
+    "Lack of explicit counting or musical breakdown"
+   ],
+   "evidence": [
+    {
+     "start_s": 24,
+     "end_s": 43,
+     "topic": "movement",
+     "observation": "Teacher demonstrates inside turn technique with a partner while explaining hand placement",
+     "viewpoint": "front",
+     "cannot_infer": "exact footwork details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 59,
+     "end_s": 110,
+     "topic": "movement",
+     "observation": "Teacher demonstrates outside turn technique and explains arm movements",
+     "viewpoint": "front",
+     "cannot_infer": "weight transfer specifics",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "Gq0rq4URf4Q",
    "url": "https://www.youtube.com/watch?v=Gq0rq4URf4Q",
    "title": "How to Sokkie | Basic Sokkie Shuffle for Beginners",
@@ -598,6 +715,6 @@
   "polished": false,
   "file": "episodes/sokkie.json"
  },
- "fingerprint": "bad278b9529e619d",
- "updated": "2026-11-30"
+ "fingerprint": "f376baea7106bf0e",
+ "updated": "2026-12-03"
 }

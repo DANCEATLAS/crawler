@@ -1,6 +1,6 @@
 # Foxtrot — episode pack
 
-*Status: draft · built 2026-12-02 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-03 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed)
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Trot that Took Over the World
 NARRATION: This is Foxtrot. 20th century.
-ON SCREEN: Hero video, first 10 seconds (J3LWNcwvC-8)
+ON SCREEN: Hero video, first 10 seconds (Oo9nLGzw5hQ)
 ON SCREEN: Title card: Foxtrot · United States · 20th century
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: The dance is progressive, moving counter-clockwise around the floor.
 NARRATION: It uses a 4/4 time signature with a basic rhythm of slow-quick-quick.
 NARRATION: Feet are either closed (Social) or passed (Continuity/International).
 NARRATION: Watch for Feather Step, Three Step.
-ON SCREEN: Hero video full screen, 30–45 s (J3LWNcwvC-8)
+ON SCREEN: Hero video full screen, 30–45 s (Oo9nLGzw5hQ)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Progressive, counter-clockwise
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -146,6 +146,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Bouncing or 'up-and-down' movement of the head.
 NARRATION: Teachers of this dance warn against: followers leaning on the leader
 NARRATION: Teachers of this dance warn against: turning our shoulders instead of using hand pressure
+NARRATION: Teachers of this dance warn against: stepping and stopping instead of maintaining continuous motion
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated box step variations focusing on arm movement and torso rotation. · For children: Follow-the-leader walking game to big band music.
 MUSIC: silence
@@ -221,6 +222,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Bouncing or 'up-and-down' movement of the head.
 NARRATION: Teachers of this dance warn against: followers leaning on the leader
 NARRATION: Teachers of this dance warn against: turning our shoulders instead of using hand pressure
+NARRATION: Teachers of this dance warn against: stepping and stopping instead of maintaining continuous motion
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated box step variations focusing on arm movement and torso rotation. · For children: Follow-the-leader walking game to big band music.
 MUSIC: silence
@@ -294,6 +296,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: Bouncing or 'up-and-down' movement of the head.
 NARRATION: Teachers of this dance warn against: followers leaning on the leader
 NARRATION: Teachers of this dance warn against: turning our shoulders instead of using hand pressure
+NARRATION: Teachers of this dance warn against: stepping and stopping instead of maintaining continuous motion
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated box step variations focusing on arm movement and torso rotation. · For children: Follow-the-leader walking game to big band music.
 MUSIC: silence
@@ -329,7 +332,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Typically performed in ballroom settings. No specific costume is mandated by the sources, though it is associated with formal ballroom attire.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'J3LWNcwvC-8', 'checked_by_vision_model': True, 'title': None}
+Hero video: {'youtube_id': 'Oo9nLGzw5hQ', 'checked_by_vision_model': True, 'title': None}
 Images: 1 licensed — F. J. A. Forster / Wikimedia Commons / Public domain (Public domain)
 Footage: File:Nederlandse danskampioenschappen voor professionals.webm — https://upload.wikimedia.org/wikipedia/commons/4/47/Nederlandse_danskampioenschappen_voor_professionals.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; Shall We Dance: Foxtrot — https://archive.org/details/shallwedance8; Shall We Dance #17 Foxtrot — https://archive.org/details/SHALLWEDANCE17; 1990s VHS • Wedding Day Dancing 60 FPS — https://archive.org/details/TheVistaGroup-WeddingDayDancing1990s_TVG_; 1987 VHS • Swingtime Dance Instruction 60 FPS — https://archive.org/details/TheVistaGroup-SwingtimeDanceInstruction1987
 Motifs: Archive footage of Vernon and Irene Castle, Smooth, continuous floor movement, Big band orchestra
@@ -339,10 +342,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: slow-slow-quick-quick
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: slow slow quick quick; heel heel ball ball flat; side together; forward forward side close; back back side close
-Common mistakes the studied teachers name: followers leaning on the leader; turning our shoulders instead of using hand pressure
+Cues: slow slow quick quick; heel heel ball ball flat; side together; slow; quick quick; walk forward; apply pressure; forward forward side close; back back side close
+Common mistakes the studied teachers name: followers leaning on the leader; turning our shoulders instead of using hand pressure; stepping and stopping instead of maintaining continuous motion
 
 Sources (7): https://en.wikipedia.org/wiki/Foxtrot; https://www.wikidata.org/wiki/Q245418; https://es.wikipedia.org/wiki/Foxtrot_(baile); https://fr.wikipedia.org/wiki/Slow_fox; https://pt.wikipedia.org/wiki/Foxtrote; https://de.wikipedia.org/wiki/Foxtrott; https://archive.org/details/ERIC_ED146720

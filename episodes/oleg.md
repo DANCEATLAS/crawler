@@ -1,6 +1,6 @@
 # Oleg — episode pack
 
-*Status: draft · built 2026-12-02 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-03 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; the music & instruments section
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Bumblebee's Courtship: Bali's 1952 Kebyar Revolution
 NARRATION: This is Oleg. 1952.
-ON SCREEN: Hero video, first 10 seconds (DH7qot31ljY)
+ON SCREEN: Hero video, first 10 seconds (u0oggGCS28g)
 ON SCREEN: Title card: Oleg · Indonesia · 1952
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: The dance dramatises a garden encounter between two bumblebees.
 NARRATION: The female dancer enters first, executing complex, agile movements to depict fluttering around flowers and gathering nectar.
 NARRATION: The male dancer enters with a fan and pursues her with insistent flirtation.
 NARRATION: Watch for Wing Flight Scarf Motion, Fan Pursuit.
-ON SCREEN: Hero video full screen, 30–45 s (DH7qot31ljY)
+ON SCREEN: Hero video full screen, 30–45 s (u0oggGCS28g)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Duet dynamic; male dancer pursues female dancer across an open performance floor
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -313,7 +313,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The female dancer wears traditional prada fabric embellished with gold paint, a long sheer scarf serving as bee wings, and a large bouquet of flowers on her head. The male dancer wears prada fabric wrapped to trail behind him like a tail, an udeng headpiece, and carries a fan throughout the performance.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'DH7qot31ljY', 'checked_by_vision_model': False, 'title': "Oleg Tatarynov - FRANCE'S GOT TALENT | Audition"}
+Hero video: {'youtube_id': 'u0oggGCS28g', 'checked_by_vision_model': False, 'title': '💥9 DANCES in 12 MINUTES💥Learn in this Ballroom Dance Course more then in your Entire Life! BASICS'}
 Images: 7 licensed — Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Crisco 1492 / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Crisco 1492 / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Haridi123 / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Goverment of Jakarta Special Capital Region / Wikimedia Commons / Public domain (Public domain)
 Footage: GunungSari | PuriAgungPliatan | OLEG TAMULILINGAN — https://archive.org/details/20150822GunungSariPuriPliatanOlegTamulilinganDayuAloHD720p
 Motifs: Gold prada fabric glistening under stage lights, Sheer scarf fluttering like insect wings, Male fan opening and closing during courtship chase, Head bouquet of fresh flowers
@@ -323,7 +323,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 17 tutorial(s) of the stage-contemporary family studied · videos studied: 17
+Source: 18 tutorial(s) of the stage-contemporary family studied · videos studied: 18
 Counting: 
 Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → half → full; repetitions per step: about 3
 Cues: split your legs; reach out; through the pli; relax the chest; push three and four; up seven down eight; roll six up seven; keep your feet pointed; use your core; lean your body back; pick up one foot; weight is going to transfer

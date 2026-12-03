@@ -1,13 +1,88 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "heavy acrobatics",
+          "deep sentadillas",
+          "complex stage choreography"
+        ],
+        "counts": "Simple repetitive counts matching children's song rhythms.",
+        "duration_minutes": "15",
+        "game_version": "Playful circle game based on traditional pantomime-illustrative khorovody like Zaienka or Perépilka."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "squats",
+          "jumps",
+          "acrobatic agility",
+          "fast turns"
+        ],
+        "counts": "Simplified 4/4 counts.",
+        "seated_version": "Seated upper-body gesture and hand-placement drills mimicking traditional postures.",
+        "standing_version": "Supported standing balance exercises using basic steps without squats or jumps.",
+        "tempo_and_range": "Reduced tempo and limited range of motion focusing on upper body and arm placements."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "one hand on the waist and another over the head",
+      "difficulty": "advanced",
+      "footwork": "steps, sentadillas (squats), turns, jumps, golubtsi, trópaky, bihunets, tynok",
+      "formation_and_space": "circle dance ... set on a stage (with the audience seated at the front, two wings, and a backdrop)",
+      "hips_and_torso": "contorsions of the body",
+      "levels_and_jumps": "jumps, squats, half-sentadilla, acrobatic agility",
+      "partnering": "pair dances, of a chiefly courting and pantomimic character of love recognition",
+      "posture": "half-sentadilla with legs open and hands on hips",
+      "signature_moves": [
+        {
+          "description": "Originally a men's solo dance of improvisation and competition featuring acrobatic agility and jumps.",
+          "name": "Hopak"
+        },
+        {
+          "description": "A ritual warrior dance of the Hutsuls serving as physical and spiritual preparation for battle.",
+          "name": "Arkan"
+        }
+      ],
+      "tempo_feel": "fast tempos",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "energetic",
+        "colourful",
+        "fast tempos"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Music features fast tempos and dynamic accompaniment that drives dramatic storylines and energetic dancing.",
+      "tempo_bpm": "",
+      "vocal_style": "accompaniment without song in social dances; songs accompanying khorovody and spring rites"
+    },
+    "teaching": {
+      "basic_steps": [
+        "bihunets",
+        "tynok",
+        "steps, squats, turns, and jumps",
+        "golubtsi",
+        "trópaky"
+      ],
+      "formation": "circle dance, pair dances, and solo dances, set on a stage with audience at the front, two wings, and a backdrop",
+      "level_notes": "Dancers are required to display energetic and acrobatic agility, showmanship, and act out characters or storylines.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "dcfeca389a3741c1766538529248a24aae7b92cb2c3af9331632d778e0984189",
+  "fingerprint": "bad64430ab7f47d22c8c54cbfcf3a46166f59d0b6ed62a118f9c915fba254ae6",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +90,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific musical time signatures and instrumental ensembles accompany each regional variant? Evidence needed: Ethnomusicological field recordings and score archives from Ukrainian folk collections."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +109,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How are the complex acrobatic jumps in Hopak safely taught to non-professional dancers? Evidence needed: Instructional masterclasses by certified Virsky or Shumka school instructors."
     ]
   },
   "id": "atlas:ukrainian-dance",
@@ -45,8 +121,27 @@
   ],
   "music_options": [],
   "name": "Ukrainian dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "aa19d150232ab514",
+      "next_evidence": "Ethnomusicological field recordings and score archives from Ukrainian folk collections.",
+      "question": "What specific musical time signatures and instrumental ensembles accompany each regional variant?",
+      "source": "https://en.wikipedia.org/wiki/Ukrainian_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Musical profiles currently lack precise meter and instrument data as sources only provide general descriptions."
+    },
+    {
+      "domain": "video",
+      "id": "a128c58575aba4d8",
+      "next_evidence": "Instructional masterclasses by certified Virsky or Shumka school instructors.",
+      "question": "How are the complex acrobatic jumps in Hopak safely taught to non-professional dancers?",
+      "source": "https://archive.org/details/GAT_2012022901",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profiles note advanced jumps and squats but lack pedagogical breakdown for digital learners."
+    }
+  ],
+  "research_file": "research_results/ukrainian-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,9 +153,14 @@
   "slug": "ukrainian-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Ukrainian_dance",
-    "Source: Ukrainian dance on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Ukrainian_dance"
+    "https://www.wikidata.org/wiki/Q7878536",
+    "https://es.wikipedia.org/wiki/Danza_ucraniana",
+    "https://fr.wikipedia.org/wiki/Danse_en_Ukraine",
+    "https://archive.org/details/GAT_2012022901",
+    "https://archive.org/details/SGE_1977060101",
+    "https://archive.org/details/SGE_1977051801"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/p4MDkNvJvnQ.json",

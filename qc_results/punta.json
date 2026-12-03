@@ -1,6 +1,6 @@
 {
  "slug": "punta",
- "qc_at": "2026-12-02T08:18:58Z",
+ "qc_at": "2026-12-03T13:02:22Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'funeral'] read=None"
+   "detail": "sacred=False cues=['ritual', 'funeral'] read=open"
   }
  ],
  "judge": {
@@ -105,13 +105,12 @@
   "verdict": "publish",
   "notes": "Profile is exceptionally well-researched, historically accurate, and respects cultural context. Banda Blanca's 'Sopa De Caracol' is commercial pop-merengue/punta fusion, making it a peripheral album choice, but the rest of the metadata is flawless."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
- "restriction": null,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=10.0",
-  "sacred"
+  "judge_score=10.0"
  ],
  "citation": {
   "claims": 6,

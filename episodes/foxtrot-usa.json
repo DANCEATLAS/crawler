@@ -2,7 +2,7 @@
  "slug": "foxtrot-usa",
  "name": "Foxtrot",
  "pack_version": "e2",
- "built_at": "2026-12-02T09:33:42Z",
+ "built_at": "2026-12-03T14:33:23Z",
  "researched_at": "2026-12-02T04:03:29Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -68,7 +68,7 @@
      "This is Foxtrot. 20th century."
     ],
     "on_screen": [
-     "Hero video, first 10 seconds (J3LWNcwvC-8)",
+     "Hero video, first 10 seconds (Oo9nLGzw5hQ)",
      "Title card: Foxtrot · United States · 20th century"
     ],
     "music": "theme (30 s)"
@@ -112,7 +112,7 @@
      "Watch for Feather Step, Three Step."
     ],
     "on_screen": [
-     "Hero video full screen, 30–45 s (J3LWNcwvC-8)",
+     "Hero video full screen, 30–45 s (Oo9nLGzw5hQ)",
      "Captions name each signature move as it appears",
      "Formation: Progressive, counter-clockwise"
     ],
@@ -326,7 +326,8 @@
      "narration": [
       "Bouncing or 'up-and-down' movement of the head.",
       "Teachers of this dance warn against: followers leaning on the leader",
-      "Teachers of this dance warn against: turning our shoulders instead of using hand pressure"
+      "Teachers of this dance warn against: turning our shoulders instead of using hand pressure",
+      "Teachers of this dance warn against: stepping and stopping instead of maintaining continuous motion"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -478,7 +479,8 @@
      "narration": [
       "Bouncing or 'up-and-down' movement of the head.",
       "Teachers of this dance warn against: followers leaning on the leader",
-      "Teachers of this dance warn against: turning our shoulders instead of using hand pressure"
+      "Teachers of this dance warn against: turning our shoulders instead of using hand pressure",
+      "Teachers of this dance warn against: stepping and stopping instead of maintaining continuous motion"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -628,7 +630,8 @@
      "narration": [
       "Bouncing or 'up-and-down' movement of the head.",
       "Teachers of this dance warn against: followers leaning on the leader",
-      "Teachers of this dance warn against: turning our shoulders instead of using hand pressure"
+      "Teachers of this dance warn against: turning our shoulders instead of using hand pressure",
+      "Teachers of this dance warn against: stepping and stopping instead of maintaining continuous motion"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -730,7 +733,7 @@
  },
  "visual_brief": {
   "hero_video": {
-   "youtube_id": "J3LWNcwvC-8",
+   "youtube_id": "Oo9nLGzw5hQ",
    "checked_by_vision_model": true,
    "title": null
   },
@@ -815,8 +818,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "slow-slow-quick-quick",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -827,17 +830,23 @@
    "slow slow quick quick",
    "heel heel ball ball flat",
    "side together",
+   "slow",
+   "quick quick",
+   "walk forward",
+   "apply pressure",
    "forward forward side close",
    "back back side close"
   ],
   "common_mistakes": [
    "followers leaning on the leader",
-   "turning our shoulders instead of using hand pressure"
+   "turning our shoulders instead of using hand pressure",
+   "stepping and stopping instead of maintaining continuous motion"
   ],
   "segment_order": [
+   "full_demo",
    "intro",
    "context",
-   "full_demo",
+   "count_in",
    "breakdown",
    "music_practice"
   ],
@@ -856,6 +865,11 @@
     "name": "Promenade with an Underarm Turn",
     "counts": "slow-slow-quick-quick",
     "description": "Promenade basic incorporating an underarm turn for the follower."
+   },
+   {
+    "name": "Basic step",
+    "counts": "slow slow quick quick",
+    "description": "Forward, forward, side, close for man; back, back, side, close for lady"
    },
    {
     "name": "Quarter Turn to Right and Quarter Turn to Left",
@@ -895,6 +909,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "a3c72081079214ed9ca64ac05c730b0d9cf34748a6dee992b25ead4043243ca4",
+ "input_fingerprint": "83c55765ba31bd0a8f436c1eca6f9f66ebd75beb7d93c7168977ceb5c4c51bd2",
  "hero_checked": "pass"
 }

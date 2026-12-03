@@ -2,19 +2,26 @@
  "contract": "da_dance_v1",
  "slug": "ukrainian-dance",
  "name": "Ukrainian dance",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
-  "RO"
+  "UA"
  ],
  "card": {
   "slug": "ukrainian-dance",
   "name": "Ukrainian dance",
-  "country": "Romania",
+  "country": "Ukraine",
+  "country_code": "UA",
+  "flag_emoji": "🇺🇦",
   "region": "Europe",
-  "tagline": "Romania — Ukrainian dance (Ukrainian: український тaнeць, romanized: ukrainskyi tanets') mostly refers to the traditiona",
-  "profile": "Ukrainian dance (Ukrainian: український тaнeць, romanized: ukrainskyi tanets') mostly refers to the traditional folk dances of the Ukrainians as an ethnic group, but may also refer to dances originating from the multiple other ethnic groups within Ukraine. A household folk dance is a folk dance that is done in a particular territory and is traditionally done under common circumstances like weddings or festivals, with characteristic movements, rhythms, costumes, etc.",
-  "insight": "His landmark book which he based upon this research, Theory of Ukrainian Folk Dance (Teopiя Українського Hapoднoго Taнкa) (1919), brought together for the first time the various steps and terminology now recognized by all contemporary students of Ukrainian dance.",
+  "family": "folk-circle",
+  "era": "Pre-historic to modern",
+  "tagline": "Traditional folk and staged dances of Ukraine and its diaspora communities.",
+  "profile": "Ukrainian dance encompasses the traditional folk dances of Ukrainians and other ethnic groups residing within Ukraine, alongside highly developed theatrical stage forms. Rooted in ancient pagan rituals, spring ceremonies, and Kozak social practices, the tradition evolved through pioneering researchers like Vasyl Verkhovynets and Vasyl Avramenko. Today, it thrives globally through professional and amateur ensembles that blend traditional vocabularies with dramatic storylines and energetic choreography.",
+  "insight": "In 1919, Vasyl Verkhovynets published 'Theory of Ukrainian Folk Dance,' establishing the first standardized steps and stage methods.",
+  "aliases": [
+   "ukrainskyi tanets'"
+  ],
   "related": [
    "acro-dance",
    "african-dance",
@@ -29,7 +36,13 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Ukrainian_dance",
-   "Source: Ukrainian dance on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Ukrainian_dance"
+   "Source: Ukrainian dance on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Ukrainian_dance",
+   "https://www.wikidata.org/wiki/Q7878536",
+   "https://es.wikipedia.org/wiki/Danza_ucraniana",
+   "https://fr.wikipedia.org/wiki/Danse_en_Ukraine",
+   "https://archive.org/details/GAT_2012022901",
+   "https://archive.org/details/SGE_1977060101",
+   "https://archive.org/details/SGE_1977051801"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ukrainian_dance",
   "wikidata_qid": "Q7878536",
@@ -44,7 +57,7 @@
     "viral_score": 0
    }
   ],
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "_albums": [
    {
     "title": "Yamala",
@@ -60,22 +73,97 @@
    }
   ],
   "_is_sacred": false,
-  "tutorials": [
+  "country_before_research": "Romania",
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-03T12:31:11Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Ukrainian dance represents a rich tapestry of cultural expression, evolving from ancient ritual practices into a globally recognized art form. Judging by figures depicted in motion on Trypillian clay vessels, dance has been performed in the lands of present-day Ukraine since at least the third millennium BC. Prior to the introduction of Christianity in Kyivan Rus in 988, dance served an essential ritual function closely intertwined with music, poetry, and song. Remnants of these pre-Christian religious rites survive in spring dances known as Vesnianky, Hahilky, or Hayivky, as well as the pre-harvest Kupalo festival. Christian missionaries incorporated Christian themes into these enduring traditions, allowing ancient steps and choreographic forms to pass down through generations.\n\nDuring the era of the Kozak uprisings, social dances gained immense popularity. Ukrainian social dances, or Pobutovi tantsi, distinguished themselves from earlier ritual dances through the prevalence of musical accompaniment without song and an increased emphasis on improvisation. The early Hopak and Kozachok developed around the Dnieper River, while the Hutsulka and Kolomyjka emerged in the Carpathian Mountains. Thematic or story dances, known as Siuzhetni tantsi, also developed before the modern era, incorporating sophisticated pantomime to mimic labor activities such as tailoring, blacksmithing, and reaping. By the turn of the eighteenth century, these traditional dances found a place in serf and peasant theaters.\n\nModern Ukrainian folk-stage dance was fundamentally shaped by Vasyl Verkhovynets, an actor, choirmaster, and amateur musicologist. His landmark 1919 book, 'Theory of Ukrainian Folk Dance,' brought together for the first time the various steps, terminology, and staging methods now recognized by all contemporary students. Following the Russian Revolution, the art form developed along two parallel paths: within Ukraine under masters like Pavlo Virsky, Mykola Bolotov, and Hryhoriy Veryovka, and abroad in the Ukrainian diaspora largely through the tireless missionary work of Vasyl Avramenko. Avramenko established numerous schools across Canada, the United States, and Australia, earning the moniker 'Father of Ukrainian Dance.'\n\nRegional styles vary across Ukraine's diverse ethnocultural landscapes, encompassing circle dances or khorovody, pair dances like the Kolomyika and Polka, and solo or competitive dances like the Hopak and Arkan. While early field research primarily focused on central Ukraine, subsequent scholars and diaspora leaders expanded the repertoire to include western ethnographic traditions. Today, contemporary diaspora companies like Shumka in Edmonton and Chaban in Regina continue to innovate, merging traditional steps, stories, and costumes with fast tempos, dense choreography, classical ballet training, and dramatic theatrical narratives.",
+  "images": [
    {
-    "youtube_id": "p4MDkNvJvnQ",
-    "title": "Ukrainian Dance Tutorial: Master the Povzunets Trick Step-by-Step",
-    "channel": "USDANCER",
-    "level": "general",
-    "pos": 2,
-    "neg": 0,
-    "ratio": 2.0,
-    "evidence": [
-     "Thank you so much! For me, it was the most difficult (just like that other move they call \"Spider\").",
-     "Thank you so much for those tutorials, i am Brazilian and I love ucraine culture and dances. I am trying to learn those moves and your channel is helping me a l"
-    ],
-    "lesson_status": "in_review"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ukrainian_dance_at_Soyuzivka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Ukrainian_dance_at_Soyuzivka.jpg/1280px-Ukrainian_dance_at_Soyuzivka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3008,
+    "height": 2000,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Bruin from Columbus, Ohio, U.S.A. / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AUkrainian_dance_at_Soyuzivka.jpg",
+    "description": "DSC_6307"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/2_%D0%91%D1%83%D0%BA%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0._Bukovina_1899.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/2_%D0%91%D1%83%D0%BA%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0._Bukovina_1899.jpg/1280px-2_%D0%91%D1%83%D0%BA%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0._Bukovina_1899.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1600,
+    "height": 1063,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "unknown   Postcard / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A2_%D0%91%D1%83%D0%BA%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0._Bukovina_1899.jpg",
+    "description": "Postcard"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D0%BE%D0%BF%D0%B5%D1%80%D1%8B_%D0%B8_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D0%B0._%D0%97%D0%B0%D0%BB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D0%BE%D0%BF%D0%B5%D1%80%D1%8B_%D0%B8_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D0%B0._%D0%97%D0%B0%D0%BB.jpg/1280px-%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D0%BE%D0%BF%D0%B5%D1%80%D1%8B_%D0%B8_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D0%B0._%D0%97%D0%B0%D0%BB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3717,
+    "height": 3808,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Alex Levitsky &amp; Dmitry Shamatazhi / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D0%BE%D0%BF%D0%B5%D1%80%D1%8B_%D0%B8_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D0%B0._%D0%97%D0%B0%D0%BB.jpg",
+    "description": "Audience hall of Odesa Opera and Ballet Theatre (1887, Büro Fellner &amp; Helmer, architectural monument of the national significance №549). Odesa, Ukraine"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Rapid_Trident_2014_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Rapid_Trident_2014_06.jpg/1280px-Rapid_Trident_2014_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3792,
+    "height": 2155,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "U.S. Army Europe Images / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARapid_Trident_2014_06.jpg",
+    "description": "YAVORIV, Ukraine -- A Soldier from the Ukrainian military stands in formation during Exercise Rapid Trident’s opening ceremony here Sept. 15. Rapid Trident is an annual U.S. Army Europe conducted, Ukrainian led multinational exercise designed to enhance interoperability with allied and partner nations while promoting regional stability and security. (U.S. Army photo by Spc. Joshua Leonard)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Ukrainian_Arkan_dancers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Ukrainian_Arkan_dancers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 600,
+    "height": 400,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Freshkernels / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AUkrainian_Arkan_dancers.jpg",
+    "description": "Аркан"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/02016_Die_lemkische_Folklore-Tanzgruppe-Ensemble_Kyczera_aus_Liegnitz%2C_2._%22Zjazd_Karpacki%22%2C_Sanok.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/02016_Die_lemkische_Folklore-Tanzgruppe-Ensemble_Kyczera_aus_Liegnitz%2C_2._%22Zjazd_Karpacki%22%2C_Sanok.jpg/1280px-02016_Die_lemkische_Folklore-Tanzgruppe-Ensemble_Kyczera_aus_Liegnitz%2C_2._%22Zjazd_Karpacki%22%2C_Sanok.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4888,
+    "height": 3263,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Silar / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A02016_Die_lemkische_Folklore-Tanzgruppe-Ensemble_Kyczera_aus_Liegnitz%2C_2._%22Zjazd_Karpacki%22%2C_Sanok.jpg",
+    "description": "Die lemkische Folklore-Tanzgruppe-Ensemble Kyczera aus Legnitz"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Crimean_tatar_men_are_dancing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Crimean_tatar_men_are_dancing.jpg/1280px-Crimean_tatar_men_are_dancing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5760,
+    "height": 3840,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Beyé Shevkiyeva / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACrimean_tatar_men_are_dancing.jpg",
+    "description": "Crimean tatars have tradition of preparing to wedding. These clothes was weared by crimean tatars in 18-19 century."
    }
   ],
+  "publish_gate": "publish",
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Certain pre-Christian spring and harvest rituals like Vesnianky and Kupalo had sacred functions, but the modern tradition is primarily social and theatrical.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "related_slugs": [
    "acro-dance",
    "armenian-dance",
@@ -87,6 +175,319 @@
    "boston",
    "burmese-dance"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Dance has been performed in Ukraine since at least the third millennium BC, as evidenced by motion figures on Trypillian clay vessels. Pre-Christian rituals combined dance with music and poetry, surviving today in spring Vesnianky and the Kupalo festival. During the Kozak uprisings, social dances featuring instrumental accompaniment and improvisation emerged around the Dnieper River and the Carpathian Mountains. Thematic story dances mimicking labor also flourished, leading into serf theater performances and twentieth-century codification by Vasyl Verkhovynets.",
+   "how_it_is_danced": "The tradition is divided into circle dances (khorovody), pair dances focused on courtship, and solo or competitive dances. Basic movements include steps, sentadillas (squats), turns, jumps, golubtsi, trópaky, bihunets, and tynok. Performances range from participatory community folk dances to highly athletic, choreographed stage presentations featuring acrobatic agility and complex spatial formations.",
+   "music_and_instruments": "Early social dances feature musical accompaniment without song and a high degree of improvisation. Ritual dances such as khorovody and spring rites are traditionally accompanied by singing and poetry. Modern stage productions utilize fast-tempo folk ensembles and dynamic instrumental arrangements.",
+   "costume_and_setting": "Costumes vary significantly by ethnocultural region, reflecting distinct regional embroidery, colors, and garments. Staged presentations utilize traditional theater settings with the audience seated at the front, two wings, and a backdrop, as established by early twentieth-century choreographic standards.",
+   "occasions_and_meaning": "Traditional dances were performed during common community circumstances such as weddings, calendar rites, seasonal festivals, and pre-harvest celebrations. Ritual dances originally served magical, religious, and protective functions, while modern performances celebrate agrarian ideals, historical narratives, and cultural identity.",
+   "notable_figures": "Key figures include Vasyl Verkhovynets, author of the foundational 1919 textbook; Vasyl Avramenko, who spread the art across North America and the diaspora; Pavlo Virsky and Mykola Bolotov, founders of the State Folk Dance Ensemble of the Ukrainian SSR; Hryhoriy Veryovka, choir director; Yaroslav Chuperchuk; Kim Vasylenko; Anatoliy Krivokhyzha; Roma Pryma-Bohachevsky; and modern diaspora directors like Dave Ganert and John Pichlyk.",
+   "regional_variants": "Ethnocultural regions possess distinct music, dialects, dress, and dance steps. Central Ukrainian villages formed the basis of early scholarship, while western Carpathian regions developed unique forms such as the Hutsulka, Kolomyjka, and Arkan. Diaspora communities have further adapted these regional vocabularies into progressive stage works.",
+   "lineage": "Rooted in ancient Slavic folk traditions and ritual practices, Ukrainian dance absorbed influences from neighboring cultures and foreign social dances like the polka and quadrille, subsequently branching into codified folk-stage arts and contemporary theatrical dance."
+  },
+  "teaching": {
+   "basic_steps": [
+    "bihunets",
+    "tynok",
+    "steps, squats, turns, and jumps",
+    "golubtsi",
+    "trópaky"
+   ],
+   "rhythm": "not described in sources",
+   "formation": "circle dance, pair dances, and solo dances, set on a stage with audience at the front, two wings, and a backdrop",
+   "level_notes": "Dancers are required to display energetic and acrobatic agility, showmanship, and act out characters or storylines."
+  },
+  "claims": [
+   {
+    "text": "Ukrainian dance primarily refers to traditional folk dances of Ukrainians as an ethnic group as well as dances of other ethnic groups within Ukraine.",
+    "source": "https://en.wikipedia.org/wiki/Ukrainian_dance"
+   },
+   {
+    "text": "Dance has been performed in present-day Ukraine since at least the third millennium BC based on Trypillian clay vessel depictions.",
+    "source": "https://en.wikipedia.org/wiki/Ukrainian_dance"
+   },
+   {
+    "text": "Vasyl Verkhovynets published Theory of Ukrainian Folk Dance in 1919, establishing standardized steps and stage methodologies.",
+    "source": "https://en.wikipedia.org/wiki/Ukrainian_dance"
+   },
+   {
+    "text": "Pavlo Virsky and Mykola Bolotov founded the State Folk Dance Ensemble of the Ukrainian SSR in 1937.",
+    "source": "https://en.wikipedia.org/wiki/Ukrainian_dance"
+   },
+   {
+    "text": "The Hopak is the most representative Ukrainian dance, originating as an improvised solo male dance of competition.",
+    "source": "https://es.wikipedia.org/wiki/Danza_ucraniana"
+   },
+   {
+    "text": "The Edmonton-based company Shumka reflects Ukrainian-Canadian identity through the art of Ukrainian dance.",
+    "source": "https://archive.org/details/GAT_2012022901"
+   },
+   {
+    "text": "The Chaban Ukrainian Dance Ensemble of Regina brought its varied repertoire of traditional and folk dance to Edmonton.",
+    "source": "https://archive.org/details/SGE_1977051801"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Ukrainian dance at Soyuzivka.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ukrainian_dance_at_Soyuzivka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Ukrainian_dance_at_Soyuzivka.jpg/1280px-Ukrainian_dance_at_Soyuzivka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3008,
+    "height": 2000,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Bruin from Columbus, Ohio, U.S.A.",
+    "description": "DSC_6307",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AUkrainian_dance_at_Soyuzivka.jpg",
+    "attribution": "Bruin from Columbus, Ohio, U.S.A. / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:2 Буковина. Bukovina 1899.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/2_%D0%91%D1%83%D0%BA%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0._Bukovina_1899.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/2_%D0%91%D1%83%D0%BA%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0._Bukovina_1899.jpg/1280px-2_%D0%91%D1%83%D0%BA%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0._Bukovina_1899.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1600,
+    "height": 1063,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "unknown   Postcard",
+    "description": "Postcard",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A2_%D0%91%D1%83%D0%BA%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0._Bukovina_1899.jpg",
+    "attribution": "unknown   Postcard / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Театр оперы и балета. Зал.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D0%BE%D0%BF%D0%B5%D1%80%D1%8B_%D0%B8_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D0%B0._%D0%97%D0%B0%D0%BB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D0%BE%D0%BF%D0%B5%D1%80%D1%8B_%D0%B8_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D0%B0._%D0%97%D0%B0%D0%BB.jpg/1280px-%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D0%BE%D0%BF%D0%B5%D1%80%D1%8B_%D0%B8_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D0%B0._%D0%97%D0%B0%D0%BB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3717,
+    "height": 3808,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Alex Levitsky &amp; Dmitry Shamatazhi",
+    "description": "Audience hall of Odesa Opera and Ballet Theatre (1887, Büro Fellner &amp; Helmer, architectural monument of the national significance №549). Odesa, Ukraine",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%D0%A2%D0%B5%D0%B0%D1%82%D1%80_%D0%BE%D0%BF%D0%B5%D1%80%D1%8B_%D0%B8_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D0%B0._%D0%97%D0%B0%D0%BB.jpg",
+    "attribution": "Alex Levitsky &amp; Dmitry Shamatazhi / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Rapid Trident 2014 06.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Rapid_Trident_2014_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Rapid_Trident_2014_06.jpg/1280px-Rapid_Trident_2014_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3792,
+    "height": 2155,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "U.S. Army Europe Images",
+    "description": "YAVORIV, Ukraine -- A Soldier from the Ukrainian military stands in formation during Exercise Rapid Trident’s opening ceremony here Sept. 15. Rapid Trident is an annual U.S. Army Europe conducted, Ukrainian led multinational exercise designed to enhance interoperability with allied and partner nations while promoting regional stability and security. (U.S. Army photo by Spc. Joshua Leonard)",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARapid_Trident_2014_06.jpg",
+    "attribution": "U.S. Army Europe Images / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Ukrainian Arkan dancers.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Ukrainian_Arkan_dancers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Ukrainian_Arkan_dancers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 600,
+    "height": 400,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Freshkernels",
+    "description": "Аркан",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AUkrainian_Arkan_dancers.jpg",
+    "attribution": "Freshkernels / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:02016 Die lemkische Folklore-Tanzgruppe-Ensemble Kyczera aus Liegnitz, 2. \"Zjazd Karpacki\", Sanok.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/02016_Die_lemkische_Folklore-Tanzgruppe-Ensemble_Kyczera_aus_Liegnitz%2C_2._%22Zjazd_Karpacki%22%2C_Sanok.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/02016_Die_lemkische_Folklore-Tanzgruppe-Ensemble_Kyczera_aus_Liegnitz%2C_2._%22Zjazd_Karpacki%22%2C_Sanok.jpg/1280px-02016_Die_lemkische_Folklore-Tanzgruppe-Ensemble_Kyczera_aus_Liegnitz%2C_2._%22Zjazd_Karpacki%22%2C_Sanok.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4888,
+    "height": 3263,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Silar",
+    "description": "Die lemkische Folklore-Tanzgruppe-Ensemble Kyczera aus Legnitz",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A02016_Die_lemkische_Folklore-Tanzgruppe-Ensemble_Kyczera_aus_Liegnitz%2C_2._%22Zjazd_Karpacki%22%2C_Sanok.jpg",
+    "attribution": "Silar / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Crimean tatar men are dancing.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Crimean_tatar_men_are_dancing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Crimean_tatar_men_are_dancing.jpg/1280px-Crimean_tatar_men_are_dancing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5760,
+    "height": 3840,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Beyé Shevkiyeva",
+    "description": "Crimean tatars have tradition of preparing to wedding. These clothes was weared by crimean tatars in 18-19 century.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACrimean_tatar_men_are_dancing.jpg",
+    "attribution": "Beyé Shevkiyeva / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Exact musical meters and tempos in beats per minute are not detailed in the sources.",
+   "Specific costume descriptions per region are mentioned broadly but lack granular tailoring details in the text."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [],
+   "vocal_style": "accompaniment without song in social dances; songs accompanying khorovody and spring rites",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "energetic",
+    "colourful",
+    "fast tempos"
+   ],
+   "reference_recordings": [],
+   "sound_description": "Music features fast tempos and dynamic accompaniment that drives dramatic storylines and energetic dancing."
+  },
+  "movement_profile": {
+   "posture": "half-sentadilla with legs open and hands on hips",
+   "footwork": "steps, sentadillas (squats), turns, jumps, golubtsi, trópaky, bihunets, tynok",
+   "arms_and_hands": "one hand on the waist and another over the head",
+   "hips_and_torso": "contorsions of the body",
+   "formation_and_space": "circle dance ... set on a stage (with the audience seated at the front, two wings, and a backdrop)",
+   "partnering": "pair dances, of a chiefly courting and pantomimic character of love recognition",
+   "tempo_feel": "fast tempos",
+   "signature_moves": [
+    {
+     "name": "Hopak",
+     "description": "Originally a men's solo dance of improvisation and competition featuring acrobatic agility and jumps."
+    },
+    {
+     "name": "Arkan",
+     "description": "A ritual warrior dance of the Hutsuls serving as physical and spiritual preparation for battle."
+    }
+   ],
+   "levels_and_jumps": "jumps, squats, half-sentadilla, acrobatic agility",
+   "difficulty": "advanced",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Leaping Soul of Ukraine",
+   "logline": "Explore how ancient ritual dances evolved into the explosive theatricality of modern Ukrainian stage dance.",
+   "beats": [
+    "Discovering ancient figures on Trypillian clay vessels from the third millennium BC",
+    "The transition from pre-Christian spring Vesnianky to Kozak social dances",
+    "Vasyl Verkhovynets revolutionizing the dance in 1919 with his foundational textbook",
+    "Pavlo Virsky and the rise of state folk-stage ensembles",
+    "Vasyl Avramenko spreading the tradition across North America and the globe",
+    "Modern adaptations by diaspora companies like Shumka and Chaban"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Learn basic folk steps like bihunets and tynok",
+     "drills": [
+      "Basic step practice",
+      "Simple circle formation walking",
+      "Posture alignment with hands on hips"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Incorporate pair dances and traditional pantomime",
+     "drills": [
+      "Courting pantomime drills",
+      "Polka and kolomyika basic steps",
+      "Partner synchronization"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Execute energetic jumps and squat sequences",
+     "drills": [
+      "Half-sentadilla conditioning",
+      "Acrobatic jump execution",
+      "Stage spatial patterns"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Trypillian clay vessel figures",
+    "Colorful regional costumes",
+    "Jumping hopak dancers on a theatrical stage",
+    "Circle formations in spring meadows"
+   ],
+   "instructor_persona": "A rigorous folk-stage director steeped in the Verkhovynets-Virsky tradition, emphasizing theatrical storytelling and technical precision.",
+   "music_cue": "Dynamic, fast-tempo folk ensemble music featuring driving rhythms without vocals, shifting to choral arrangements for khorovody."
+  },
+  "connections": [
+   {
+    "name": "Polka",
+    "relation": "influence",
+    "note": "Social dance of foreign extraction that gained popularity and developed distinct local variations."
+   },
+   {
+    "name": "Quadrille",
+    "relation": "influence",
+    "note": "Foreign social dance adopted and adapted by native dancers."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated upper-body gesture and hand-placement drills mimicking traditional postures.",
+    "standing_version": "Supported standing balance exercises using basic steps without squats or jumps.",
+    "tempo_and_range": "Reduced tempo and limited range of motion focusing on upper body and arm placements.",
+    "counts": "Simplified 4/4 counts.",
+    "avoid": [
+     "squats",
+     "jumps",
+     "acrobatic agility",
+     "fast turns"
+    ]
+   },
+   "children": {
+    "game_version": "Playful circle game based on traditional pantomime-illustrative khorovody like Zaienka or Perépilka.",
+    "duration_minutes": "15",
+    "counts": "Simple repetitive counts matching children's song rhythms.",
+    "avoid": [
+     "heavy acrobatics",
+     "deep sentadillas",
+     "complex stage choreography"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-03T12:31:11Z",
+  "qc_score": 9.85
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
+    "key": "sound",
+    "label": "the instruments and what the music sounds like"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   }
+  ],
+  "via": {
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  },
+  "ritual_context": true
  },
  "lessons": [
   {
@@ -178,6 +579,15 @@
    }
   }
  ],
- "fingerprint": "c36510004fe97e8e",
- "updated": "2026-11-29"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 6,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/ukrainian-dance.json"
+ },
+ "fingerprint": "b5a81d999c716f0b",
+ "updated": "2026-12-03"
 }

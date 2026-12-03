@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "milonga",
  "name": "Milonga",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AR"
@@ -12,16 +12,19 @@
   "name": "Milonga",
   "country": "Argentina",
   "country_code": "AR",
+  "flag_emoji": "🇦🇷",
   "region": "South America",
+  "family": "latin-caribbean",
   "era": "c. 1870s, Río de la Plata",
-  "tagline": "Fast, syncopated precursor and cousin of tango.",
-  "profile": "Milonga is a music genre and partner dance that originated in the Río de la Plata around the 1870s, derived from the payada de contrapunto and an 'excited habanera,' with strong Afro-Argentine candombe influence. The dance uses the same elements as tango but is faster, more relaxed and humorous, with rhythmic walking; styles include milonga lisa (step on every beat) and milonga con traspié (syncopated double steps) (English Wikipedia). It is considered a precursor of tango.",
-  "insight": "Milonga is a foundational root of tango and a living part of the tango tradition; the word derives from an African (Kimbundu/Ki-Kongo) term, reflecting tango's Afro-Argentine origins (English Wikipedia; Robert Farris Thompson).",
+  "tagline": "Fast, syncopated precursor and joyous sister of the Argentine tango.",
+  "profile": "Milonga is a vibrant musical genre and partner dance originating in the Río de la Plata region around the 1870s. Merging Afro-Argentine candombe rhythms with the Cuban habanera, it functions as both a historical precursor and the faster, more lighthearted sister of tango. Danced socially at events also called milongas, it features continuous walking and two main stylistic variations: smooth milonga lisa and syncopated milonga con traspié.",
+  "insight": "In 1872, the word milonga was cemented in Argentine literature by Martín Fierro, capturing a dance floor where footsteps outpaced the sorrow of tango.",
   "aliases": [
    "Milonga ciudadana",
    "Milonga campera",
    "Milonga lisa",
-   "Milonga con traspié"
+   "Milonga con traspié",
+   "habanera pobre"
   ],
   "related": [
    "Tango",
@@ -31,7 +34,15 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Milonga_(music)",
-   "https://en.wikipedia.org/wiki/Milonga_(dance)"
+   "https://en.wikipedia.org/wiki/Milonga_(dance)",
+   "https://www.wikidata.org/wiki/Q942955",
+   "https://es.wikipedia.org/wiki/Milonga_(música)",
+   "https://pt.wikipedia.org/wiki/Milonga",
+   "https://fr.wikipedia.org/wiki/Milonga_pampeana",
+   "https://de.wikipedia.org/wiki/Milonga",
+   "https://archive.org/details/modernmusicmusic05newy",
+   "https://archive.org/details/tangolessons00unse",
+   "https://archive.org/details/nationalpatrioti06unse"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Milonga_(music)",
   "wikidata_qid": "Q942955",
@@ -84,7 +95,7 @@
   },
   "lat": -34.61,
   "lng": -58.38,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_albums": [
    {
@@ -110,6 +121,38 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-03T12:28:44Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Milonga is a musical genre and partner dance deeply rooted in the Río de la Plata regions of Argentina, Uruguay, and the Brazilian state of Rio Grande do Sul. Etymologically, the term derives from the Kimbundu word 'mulonga' meaning 'words' or 'speech', initially used by Brazilian soldiers and local populations to describe the repetitive, spoken verses of payadores. Over time, the genre evolved through a transatlantic exchange connecting Spanish Andalusian traditions, Cuban guajiras, and Afro-Argentine candombe rhythms. By the 1870s and 1880s, guitarists in the Argentine pampas adapted syncopated 6/8 rhythms into a steady 2/4 time, transforming the rural song form into a lively social dance. This early rural iteration is known as the milonga campera, pampeana, or surera. By the early 20th century, urban composers like Sebastián Piana—who composed 'Milonga sentimental' in 1931—helped establish the urban city variant known as milonga ciudadana or porteña. In contrast to the heavy melancholy and rigid posture often associated with tango, milonga is celebrated as its faster, more humorous, and lighthearted sister, where dancers embrace a relaxed posture and smiling expressions. The dance is structured around continuous walking and traveling in a counter-clockwise circle, known as the ronda, on crowded social dance floors. Dancers generally utilize two primary technical styles: milonga lisa, where dancers step on every beat using long, sweeping strides, and milonga con traspié, characterized by tight spaces, rapid weight changes, and syncopated double steps. Within modern tango culture, a milonga also refers to the dance venue or event itself, where music is organized into sets called tandas separated by short non-dance interludes called cortinas. The musical foundation relies on a distinct rhythmic pattern distributed across 3 + 3 + 2 groupings, accompanied by guitars, bandoneons, and occasionally percussion. Renowned composers and orchestras, from early figures like Gabino Ezeiza and Francisco Canaro to Golden Age maestros like Juan D'Arienzo and Aníbal Troilo, cemented its permanent place in rioplatense folklore.",
+  "albums": [
+   {
+    "title": "Santa Milonga",
+    "artist": "Daniel Melingo",
+    "year": "2004",
+    "mbid": "4b492aca-7b32-3535-bcfc-40816d01c0ec",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/4b492aca-7b32-3535-bcfc-40816d01c0ec",
+    "type": "Album",
+    "source": "https://fr.wikipedia.org/wiki/Milonga_pampeana",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Milonga%2C_Buenos_Aires.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Milonga%2C_Buenos_Aires.JPG/1280px-Milonga%2C_Buenos_Aires.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3456,
+    "height": 2304,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Ilan Costica / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMilonga%2C_Buenos_Aires.JPG",
+    "description": "Tango music from Buenos Aires, Argentine."
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -137,6 +180,247 @@
    "candombe",
    "peruvian-waltz"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Milonga emerged in the mid-to-late 19th century in the Río de la Plata basin, drawing from Afro-Argentine candombe, the Cuban habanera, and Andalusian-influenced guajiras. Originally a sung rural form performed by payadores, it transitioned into an instrumental dance genre in the 1870s and 1880s when guitarists adapted complex 6/8 rhythms into a more accessible 2/4 tempo. Its urban evolution solidified in 1931 with Sebastián Piana's composition 'Milonga sentimental'.",
+   "how_it_is_danced": "Danced as a partner dance based fundamentally on walking, participants navigate the floor in a counter-clockwise line of direction called the ronda. It relies on two main styles: milonga lisa, featuring long strides on every beat, and milonga con traspié, utilizing tight spaces and rapid, syncopated double steps. Dancers maintain a relaxed posture and a playful, conversational connection.",
+   "music_and_instruments": "Milonga music is played in a 2/4 or 4/4 meter with a characteristic rhythmic distribution of 3 + 3 + 2 across eight rhythmic figures. Instrumentation typically includes guitars, bandoneons, and pianos, with some regional variants incorporating percussion akin to candombe. It features a double-time, waltz-like feel that distinguishes its tempo from the slower habanera.",
+   "costume_and_setting": "The dance takes place at social gatherings also called milongas. Participants dress in traditional or contemporary social evening attire suitable for partner dancing. The event structure features tandas of milongas alternating with tangos and vals, separated by cortinas, with invitations traditionally extended via the non-verbal cabeceo.",
+   "occasions_and_meaning": "Milonga serves as a joyful counterpoint to tango's sorrowful reputation, encapsulated by the poetic sentiment 'Yo canto pa' no llorar' (I sing so as not to cry). It functions as a living social connector in community clubs across Argentina, Uruguay, and Rio Grande do Sul.",
+   "notable_figures": "Key historical and Golden Age figures include payador and composer Gabino Ezeiza, Sebastián Piana (pioneer of the urban milonga), orchestra leaders Francisco Canaro and Juan D'Arienzo, and writers and cultural commentators like Jorge Luis Borges and Robert Farris Thompson.",
+   "regional_variants": "Major variants include the rural milonga campera, pampeana, or surera found in the pampas; the urban milonga ciudadana or porteña of Buenos Aires and Montevideo; and the distinct regional milonga of Rio Grande do Sul in Brazil, performed by gaucho interpreters like Renato Borghetti and José Cláudio Machado.",
+   "lineage": "Milonga developed as a hybrid of Afro-Argentine candombe, Cuban habanera, and Spanish-Cuban guajira roots, ultimately serving as the direct rhythmic and kinetic precursor to the Argentine tango."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Walking forward and backward in time with the 2/4 beat (milonga lisa)",
+    "Executing rapid, syncopated double steps in tight spaces (milonga con traspié)"
+   ],
+   "rhythm": "2/4 meter with rhythmic groupings distributed in 3 + 3 + 2",
+   "formation": "Couples traveling counter-clockwise in a shared circular path (ronda)",
+   "level_notes": "Slow milongas provide an accessible entry point for beginners, while fast traspié variants require advanced footwork control."
+  },
+  "claims": [
+   {
+    "text": "Milonga is a musical genre originating in the Río de la Plata region and acts as a precursor to tango.",
+    "source": "https://en.wikipedia.org/wiki/Milonga_(music)"
+   },
+   {
+    "text": "The term milonga derives from the Kimbundu word meaning word or gossip.",
+    "source": "https://es.wikipedia.org/wiki/Milonga_(música)"
+   },
+   {
+    "text": "Milonga is characterized as a happier, more picaresque sister of tango.",
+    "source": "https://de.wikipedia.org/wiki/Milonga"
+   },
+   {
+    "text": "Technically danced like tango but with a faster, livelier rhythm.",
+    "source": "https://fr.wikipedia.org/wiki/Milonga_pampeana"
+   },
+   {
+    "text": "Robert Farris Thompson calls milonga the conscience of tango.",
+    "source": "https://archive.org/details/tangolessons00unse"
+   },
+   {
+    "text": "Sebastián Piana composed Milonga sentimental as the first widely diffused urban milonga.",
+    "source": "https://es.wikipedia.org/wiki/Milonga_(música)"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "Santa Milonga",
+    "artist": "Daniel Melingo",
+    "year": "2004",
+    "mbid": "4b492aca-7b32-3535-bcfc-40816d01c0ec",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/4b492aca-7b32-3535-bcfc-40816d01c0ec",
+    "type": "Album",
+    "source": "https://fr.wikipedia.org/wiki/Milonga_pampeana",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "title": "File:Milonga, Buenos Aires.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Milonga%2C_Buenos_Aires.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Milonga%2C_Buenos_Aires.JPG/1280px-Milonga%2C_Buenos_Aires.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3456,
+    "height": 2304,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Ilan Costica",
+    "description": "Tango music from Buenos Aires, Argentine.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMilonga%2C_Buenos_Aires.JPG",
+    "attribution": "Ilan Costica / Wikimedia Commons / CC BY-SA 3.0"
+   }
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "2/4 or 4/4",
+   "rhythm_pattern": "3 + 3 + 2 across eight rhythmic figures",
+   "instruments": [
+    "guitar",
+    "bandoneón",
+    "piano",
+    "percussion"
+   ],
+   "vocal_style": "expressive narrative singing, often conversational or payada-derived",
+   "musical_form": "strophic song form or instrumental tango orchestra arrangement",
+   "mood_keywords": [
+    "joyous",
+    "picaresque",
+    "syncopated",
+    "lively"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Milonga sentimental",
+     "artist": "Francisco Canaro"
+    },
+    {
+     "title": "Silueta porteña",
+     "artist": "Juan D'Arienzo"
+    }
+   ],
+   "sound_description": "An upbeat, double-time rhythmic pulse with a waltz-like accentuation on the earlier beats, driven by crisp guitar strumming or rhythmic bandoneon staccato."
+  },
+  "movement_profile": {
+   "posture": "relaxed posture with a close or open embrace, less rigid than standard tango",
+   "footwork": "continuous walking on beats or rapid syncopated double steps (traspié)",
+   "arms_and_hands": "connected partner embrace guiding movement along the line of dance",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "couples moving in a counter-clockwise circle (ronda) respecting surrounding traffic",
+   "partnering": "lead and follow framework based on gentle pressure and shared weight",
+   "tempo_feel": "faster, more alert, and lighthearted compared to tango",
+   "signature_moves": [
+    {
+     "name": "Milonga lisa",
+     "description": "Stepping steadily on every beat utilizing full walking strides across the floor."
+    },
+    {
+     "name": "Milonga con traspié",
+     "description": "Executing compact, rapid, syncopated double steps within a restricted space."
+    }
+   ],
+   "levels_and_jumps": "grounded footwork with no jumps",
+   "difficulty": "intermediate",
+   "what_to_avoid": "dangerous sudden moves like boleos that collide with neighboring couples in a crowded ronda"
+  },
+  "episode_brief": {
+   "title_hook": "The Joyful Spark Behind Tango",
+   "logline": "Discover milonga, the faster, syncopated cousin of tango that keeps the dance floor moving.",
+   "beats": [
+    "Introduction to the Río de la Plata origins and the Afro-Argentine roots of the dance.",
+    "Exploring the etymology of 'milonga' from Kimbundu roots.",
+    "Listening to the transition from rural payadas to urban milonga ciudadana.",
+    "Demonstrating the difference between milonga lisa and milonga con traspié.",
+    "Observing the social code of the milonga event, including the ronda and cabeceo."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master basic walking steps to a slow milonga rhythm.",
+     "drills": [
+      "Walking to the 2/4 beat in a straight line",
+      "Partner connection and shared weight transfer",
+      "Basic milonga lisa forward and backward steps"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Incorporate milonga lisa spatial travel along the ronda.",
+     "drills": [
+      "Navigating counter-clockwise traffic safely",
+      "Transitions between slow walking and brisk pacing"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Execute clean syncopations in tight spaces.",
+     "drills": [
+      "Milonga con traspié double-step weight shifts",
+      "Improvisational mixing of lisa and traspié styles"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Dancers circulating counter-clockwise in a packed Buenos Aires milonga",
+    "Close-up of guitar and bandoneon players",
+    "Smiling expressions and relaxed upper-body posture"
+   ],
+   "instructor_persona": "A seasoned milonguero with deep knowledge of rioplatense culture and social floor etiquette.",
+   "music_cue": "The opening crisp staccato chords of Francisco Canaro's 'Milonga sentimental'."
+  },
+  "connections": [
+   {
+    "name": "Tango",
+    "relation": "parent",
+    "note": "Milonga is a direct historical and rhythmic precursor to the Argentine tango."
+   },
+   {
+    "name": "Candombe",
+    "relation": "influence",
+    "note": "Contributed essential Afro-Argentine rhythmic elements to the formation of milonga."
+   },
+   {
+    "name": "Habanera",
+    "relation": "influence",
+    "note": "Provided foundational habanera pulse structures that accelerated into milonga."
+   },
+   {
+    "name": "Vals criollo",
+    "relation": "sibling",
+    "note": "Forms one of the three core musical pillars played at standard rioplatense dance events."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated upper-body weight shifts and foot-tapping matching the 2/4 milonga rhythm.",
+    "standing_version": "Supported walking steps in place without traveling along the line of dance.",
+    "tempo_and_range": "Reduced tempo and shortened step range.",
+    "counts": "1-2 basic walking pulse",
+    "avoid": [
+     "balance",
+     "rapid turns",
+     "syncopated traspié footwork"
+    ]
+   },
+   "children": {
+    "game_version": "A rhythmic matching game walking to the upbeat guitar pulse.",
+    "duration_minutes": "5",
+    "counts": "1-2 beat walking steps",
+    "avoid": [
+     "complex closed embraces",
+     "crowded floor navigation"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-03T12:28:44Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
+  "via": {
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -186,6 +470,15 @@
    }
   }
  ],
- "fingerprint": "ed09e96416f48c57",
- "updated": "2026-12-01"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 3,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/milonga.json"
+ },
+ "fingerprint": "9973fb0d9f29087a",
+ "updated": "2026-12-03"
 }

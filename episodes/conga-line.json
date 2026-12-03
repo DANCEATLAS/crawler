@@ -1,0 +1,862 @@
+{
+ "slug": "conga-line",
+ "name": "Conga line",
+ "pack_version": "e2",
+ "built_at": "2026-12-03T14:33:22Z",
+ "researched_at": "2026-12-03T12:37:03Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic percussionist and dance historian who combines carnival enthusiasm with rhythmic clarity.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Conga line",
+   "comparsa",
+   "conga",
+   "conga santiaguera",
+   "chenille"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Conga line",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Rhythmic Snake: How a Cuban Street Parade Conquered the World",
+     "This is Conga line. 20th century (1930s craze)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (UTjAqxmEUfA)",
+     "Title card: Conga line · Cuba · 20th century (1930s craze)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The conga dance originated in Cuba during the colonial era, created by enslaved Africans during permitted holiday celebrations such as the Feast of Kings (Día de Reyes), Sundays, and Corpus Christi.",
+     "Rooted in Afro-Cuban comparsas (street bands), the musical style featured drums constructed from barrels and single-headed percussive instruments.",
+     "During the early Cuban republic, politicians appropriated the energetic conga rhythm during pre-election campaigns to rally supporters in the streets."
+    ],
+    "on_screen": [
+     "Map: Cuba · Caribbean",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Initial colonial performances provided a rare public release for enslaved Afro-Cubans, creating a vibrant social contrast to bourgeois ballroom dances.",
+     "During the 20th century, the conga line acquired additional civic and political meanings, serving as an instrument for campaign mobilization before evolving into a popular ballroom novelty.",
+     "Globally, it functions as a celebratory group line dance at weddings, festivals, office parties, and charity events.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:NärCon Sommar 2025 - conga line of furries.webm (https://upload.wikimedia.org/wikipedia/commons/0/01/N%C3%A4rCon_Sommar_2025_-_conga_line_of_furries.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is executed in a marching single-file line or open circular serpentine chain.",
+     "Participants place their hands on the shoulders or waist of the person directly ahead.",
+     "Dancers advance in a binary 4/4 meter using three rhythmic shuffle steps on the beat, followed by an accented lateral leg lift or side kick on the fourth count (notated musically as a sixteenth note anticipating the fourth beat).",
+     "Watch for One-Two-Three-Kick, Arrollado."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (UTjAqxmEUfA)",
+     "Captions name each signature move as it appears",
+     "Formation: Single-file line moving in a winding zig-zag or open serpentine circle through space."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Conga music relies on a staccato percussive foundation dominated by syncopated drum beats.",
+     "The traditional instrumentation incorporates various drums including single-headed tumbadoras (congas) and quintos, along with bass drums (bombo), iron cowbells (cencerros), frying pans (sartenes), and other scrap metal objects.",
+     "Listen for the tumbadora (conga drum), quinto, bombo (bass drum), cencerro (cowbell).",
+     "The pulse is 4/4 at about 120 beats a minute.",
+     "A high-energy, syncopated binary march built on staccato conga drums, metallic cowbell clangs, and bass drum thuds driving a celebratory processional forward."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Conga — Miami Sound Machine; Do the Conga — Black Lace",
+     "Waveform or rhythm-pattern graphic: Staccato binary march rhythm with heavy syncopation and accented fourth-beat kick anticipation"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The conga originated as an open-air street processional performed during carnival season, Corpus Christi, and Sunday gatherings.",
+     "Dancers historically dressed in vibrant comparsa festival attire.",
+     "Following its introduction to New York by Eliseo Grenet in 1936 and its staging at Manhattan's La Conga nightclub on Broadway and 51st Street around 1929, the conga moved into indoor ballrooms, nightclubs, and private social events worldwide."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Musician Eliseo Grenet and Julio Cueva's band introduced the conga dance to Paris in 1934 and New York in 1936.",
+     "Bandleader Xavier Cugat featured the conga in his performances, providing a platform for Desi Arnaz.",
+     "In Cuba, single-file processional dancing remains the primary traditional form.",
+     "The conga line developed directly out of Afro-Cuban carnival comparsas and traditional street processions (arrollado)."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Conga line is variant of Letkajenkka: Finnish line dance shareable in format and popular during the 1960s.",
+     "Conga line is variant of Polonaise: German/Dutch carnival line dance sharing similar single-file structures."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Step forward on left foot (count 1)",
+     "Step forward on right foot (count 2)",
+     "Count it: 1-2-3-4 5&6 7-8.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Trace the conga line from Afro-Cuban carnival comparsas through political street rallies to global ballroom stardom.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic 1-2-3-kick count.",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic 1-2-3-kick count..",
+      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Your instructor: An energetic percussionist and dance historian who combines carnival enthusiasm with rhythmic clarity."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright marching stance, leaning slightly forward while maintaining connection with the person ahead.",
+      "Hands placed firmly on the waist or shoulders of the person in front.",
+      "Rhythmic torso marking on each beat with natural pelvic oscillation during the forward march."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 5&6 7-8. The meter is 4/4.",
+      "Rhythm pattern: Staccato binary march rhythm with heavy syncopation and accented fourth-beat kick anticipation.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step forward on left foot (count 1)",
+      "Step 2: Step forward on right foot (count 2)",
+      "Footwork from the sources: Three forward shuffle steps starting on the left foot, followed by a lateral side kick on the fourth count.",
+      "Drill: Practice forward march steps on counts 1, 2, and 3."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 5&6 7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step forward on left foot (count 3)",
+      "Step 4: Kick right leg laterally to the side (count 4)",
+      "Drill: Add the lateral right leg kick on count 4."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 5&6 7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Repeat the sequence starting with the opposite foot."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Pulling backwards or breaking contact with the person directly ahead in the chain."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Tap feet forward alternating left-right-left on counts 1-2-3, then extend right leg out to the side on count 4 while seated. · For children: Snake Leader Game: Form a line behind a leader who navigates around obstacles while everyone completes the 1-2-3-kick step."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Tap feet forward alternating left-right-left on counts 1-2-3, then extend right leg out to the side on count 4 while seated.",
+      "For children: Snake Leader Game: Form a line behind a leader who navigates around obstacles while everyone completes the 1-2-3-kick step."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 5&6 7-8.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic 1-2-3-kick count..",
+      "Initial colonial performances provided a rare public release for enslaved Afro-Cubans, creating a vibrant social contrast to bourgeois ballroom dances.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Conga line",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Conga line.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
+      "Your instructor: An energetic percussionist and dance historian who combines carnival enthusiasm with rhythmic clarity."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright marching stance, leaning slightly forward while maintaining connection with the person ahead.",
+      "Hands placed firmly on the waist or shoulders of the person in front.",
+      "Rhythmic torso marking on each beat with natural pelvic oscillation during the forward march."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 5&6 7-8. The meter is 4/4.",
+      "Rhythm pattern: Staccato binary march rhythm with heavy syncopation and accented fourth-beat kick anticipation.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step forward on left foot (count 1)",
+      "Step 2: Step forward on right foot (count 2)"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 5&6 7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step forward on left foot (count 3)",
+      "Step 4: Kick right leg laterally to the side (count 4)",
+      "One-Two-Three-Kick: Three forward march steps followed by a lateral leg kick on count four.",
+      "Arrollado: Winding or rolling serpentine group march navigating tight spaces."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 5&6 7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Pulling backwards or breaking contact with the person directly ahead in the chain."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Tap feet forward alternating left-right-left on counts 1-2-3, then extend right leg out to the side on count 4 while seated. · For children: Snake Leader Game: Form a line behind a leader who navigates around obstacles while everyone completes the 1-2-3-kick step."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Tap feet forward alternating left-right-left on counts 1-2-3, then extend right leg out to the side on count 4 while seated.",
+      "For children: Snake Leader Game: Form a line behind a leader who navigates around obstacles while everyone completes the 1-2-3-kick step."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 5&6 7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Single-file line moving in a winding zig-zag or open serpentine circle through space."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Conga line.",
+      "Musician Eliseo Grenet and Julio Cueva's band introduced the conga dance to Paris in 1934 and New York in 1936.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Conga line",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Conga line.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
+      "Your instructor: An energetic percussionist and dance historian who combines carnival enthusiasm with rhythmic clarity."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright marching stance, leaning slightly forward while maintaining connection with the person ahead.",
+      "Hands placed firmly on the waist or shoulders of the person in front.",
+      "Rhythmic torso marking on each beat with natural pelvic oscillation during the forward march."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 5&6 7-8. The meter is 4/4.",
+      "Rhythm pattern: Staccato binary march rhythm with heavy syncopation and accented fourth-beat kick anticipation.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step forward on left foot (count 3)",
+      "Step 2: Kick right leg laterally to the side (count 4)"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 5&6 7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "One-Two-Three-Kick: Three forward march steps followed by a lateral leg kick on count four.",
+      "Arrollado: Winding or rolling serpentine group march navigating tight spaces."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 5&6 7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Pulling backwards or breaking contact with the person directly ahead in the chain."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Tap feet forward alternating left-right-left on counts 1-2-3, then extend right leg out to the side on count 4 while seated. · For children: Snake Leader Game: Form a line behind a leader who navigates around obstacles while everyone completes the 1-2-3-kick step."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Tap feet forward alternating left-right-left on counts 1-2-3, then extend right leg out to the side on count 4 while seated.",
+      "For children: Snake Leader Game: Form a line behind a leader who navigates around obstacles while everyone completes the 1-2-3-kick step."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 5&6 7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Single-file line moving in a winding zig-zag or open serpentine circle through space."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Conga line.",
+      "The conga line developed directly out of Afro-Cuban carnival comparsas and traditional street processions (arrollado).",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 120,
+  "meter": "4/4",
+  "rhythm_pattern": "Staccato binary march rhythm with heavy syncopation and accented fourth-beat kick anticipation",
+  "instruments": [
+   "tumbadora (conga drum)",
+   "quinto",
+   "bombo (bass drum)",
+   "cencerro (cowbell)",
+   "sartenes (frying pans)"
+  ],
+  "vocal_style": "Call-and-response group shouting or festive party singing",
+  "musical_form": "Continuous driving processional march",
+  "mood": [
+   "festive",
+   "energetic",
+   "staccato",
+   "joyful"
+  ],
+  "sound_description": "A high-energy, syncopated binary march built on staccato conga drums, metallic cowbell clangs, and bass drum thuds driving a celebratory processional forward.",
+  "listen_before_composing": [
+   "Conga — Miami Sound Machine",
+   "Do the Conga — Black Lace"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Conga line (Cuba). Meter 4/4. Tempo about 120 bpm. Rhythm pattern: Staccato binary march rhythm with heavy syncopation and accented fourth-beat kick anticipation. Instruments: tumbadora (conga drum), quinto, bombo (bass drum), cencerro (cowbell), sartenes (frying pans). Vocal style: Call-and-response group shouting or festive party singing. Form: Continuous driving processional march. Mood: festive, energetic, staccato, joyful. It should sound like this: A high-energy, syncopated binary march built on staccato conga drums, metallic cowbell clangs, and bass drum thuds driving a celebratory processional forward. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 84
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 120
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "UTjAqxmEUfA",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "The conga originated as an open-air street processional performed during carnival season, Corpus Christi, and Sunday gatherings. Dancers historically dressed in vibrant comparsa festival attire. Following its introduction to New York by Eliseo Grenet in 1936 and its staging at Manhattan's La Conga nightclub on Broadway and 51st Street around 1929, the conga moved into indoor ballrooms, nightclubs, and private social events worldwide.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AUS_Navy_081203-N-7446H-004_Sailors_from_various_Yokosuka_commands_form_a_conga_line_with_students_and_members_of_the_Yokosuka_Social_Welfare_Center.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AAlltagsmenschenFulda2.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/US_Navy_081203-N-7446H-004_Sailors_from_various_Yokosuka_commands_form_a_conga_line_with_students_and_members_of_the_Yokosuka_Social_Welfare_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/US_Navy_081203-N-7446H-004_Sailors_from_various_Yokosuka_commands_form_a_conga_line_with_students_and_members_of_the_Yokosuka_Social_Welfare_Center.jpg/1280px-US_Navy_081203-N-7446H-004_Sailors_from_various_Yokosuka_commands_form_a_conga_line_with_students_and_members_of_the_Yokosuka_Social_Welfare_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "U.S. Navy photo by Mass Communication Specialist 2nd Class Derek J. Hurder / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AUS_Navy_081203-N-7446H-004_Sailors_from_various_Yokosuka_commands_form_a_conga_line_with_students_and_members_of_the_Yokosuka_Social_Welfare_Center.jpg",
+    "description": "YOKOSUKA, Japan (Dec. 3, 2008) Sailors from various Yokosuka commands form a conga line with students and members of the Yokosuka Social Welfare Center during a \"Disco Dance Party.\" The holiday community relations project attracted more than 50 Sailors who spent time with local disabled citizens. (U.S. Navy photo by Mass Communication Specialist 2nd Class Derek J. Hurder/Released)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/AlltagsmenschenFulda2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/AlltagsmenschenFulda2.jpg/1280px-AlltagsmenschenFulda2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Stefan Oemisch / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAlltagsmenschenFulda2.jpg",
+    "description": "\"Alltagsmenschen\"-Skulptur \"Polonaise\"von Christel Lechner - vom 22. März – 29. Oktober 2023 in Fulda. Ein Platz in der Mitte ist frei und kann durch eine/n Passanten/in ausgefüllt werden."
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:NärCon Sommar 2025 - conga line of furries.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/N%C3%A4rCon_Sommar_2025_-_conga_line_of_furries.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Rose Abrams / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Comparsa en Carnaval de Veracruz 2020.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Comparsa_en_Carnaval_de_Veracruz_2020.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Isaacvp / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Comparsa cantando, bailando y tocando en el Carnaval de Villa Rivero.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Comparsa_cantando%2C_bailando_y_tocando_en_el_Carnaval_de_Villa_Rivero.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Erejota99 / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "motifs": [
+   "Serpentine line moving through crowds",
+   "Close-ups of syncopated conga drum hands",
+   "Vintage Hollywood dance film reels"
+  ],
+  "costume_notes": "The conga originated as an open-air street processional performed during carnival season, Corpus Christi, and Sunday gatherings. Dancers historically dressed in vibrant comparsa festival attire. Following its introduction to New York by Eliseo Grenet in 1936 and its staging at Manhattan's La Conga nightclub on Broadway and 51st Street around 1929, the conga moved into indoor ballrooms, nightclubs, and private social events worldwide.",
+  "setting_notes": "Initial colonial performances provided a rare public release for enslaved Afro-Cubans, creating a vibrant social contrast to bourgeois ballroom dances. During the 20th century, the conga line acquired additional civic and political meanings, serving as an instrument for campaign mobilization before evolving into a popular ballroom novelty. Globally, it functions as a celebratory group line dance at weddings, festivals, office parties, and charity events.",
+  "map": {
+   "country": "Cuba",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4 5&6 7-8",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: back",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "say the count before the move",
+   "name the body part, then the direction",
+   "one correction at a time"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "breakdown",
+   "count_in",
+   "full_demo"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Walk, Walk, Point fwd, Point R, Shuffle, Step Pivot 1/2R",
+    "counts": "1-2-3-4 5&6 7-8",
+    "description": "Walk forward right, left, point right forward, point right to side, shuffle forward right, step left forward, pivot 1/2 right."
+   },
+   {
+    "name": "Walk, Walk, Point fwd, Point L, Shuffle, Mambo 1/4R",
+    "counts": "1-2-3-4 5&6 7&8",
+    "description": "Walk forward left, right, point left forward, point left to side, shuffle forward left, mambo right forward with 1/4 turn right."
+   },
+   {
+    "name": "Cross, Point, Step, Kick, Coaster Step, Step Pivot 1/2 L",
+    "counts": "1-2-3-4 5&6 7-8",
+    "description": "Cross left over right, point right to side, step right forward, kick left forward, left coaster step, step right forward, pivot 1/2 left."
+   },
+   {
+    "name": "Hip Bump, Hip Bump, Jazz Box",
+    "counts": "1&2 3&4 5-6-7-8",
+    "description": "Right diagonal forward hip bumps, left diagonal forward hip bumps, right jazz box cross over and step back."
+   }
+  ]
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Conga_line",
+  "https://www.wikidata.org/wiki/Q1474245",
+  "https://es.wikipedia.org/wiki/Conga_(baile)",
+  "https://de.wikipedia.org/wiki/Conga_(Tanz)",
+  "https://it.wikipedia.org/wiki/Conga_(danza)"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "3fe85296cd01d7109b6a46f9bd2ece0a038ccff3d7da3c6f2ceaf13614ea9b1b",
+ "hero_checked": "pass"
+}

@@ -1,0 +1,145 @@
+{
+ "youtube_id": "uQl2tBdZlZc",
+ "slug": "foxtrot-usa",
+ "dance": "Foxtrot",
+ "title": "Foxtrot dance steps - Ballroom dance for beginners",
+ "channel": "Passion4dancing",
+ "viewer_ratio": 2.0,
+ "analysed_at": "2026-12-03T13:29:13Z",
+ "url": "https://www.youtube.com/watch?v=uQl2tBdZlZc",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The lead instructor speaks clearly and demonstrates with a partner while addressing both roles separately. He breaks down the lesson into structured segments covering counts, individual footwork, lead and follow, and smoothing technique.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:05",
+    "segment": "full_demo",
+    "note": "Demonstration of the foxtrot basic step with music"
+   },
+   {
+    "t": "0:24",
+    "segment": "intro",
+    "note": "Introduction of instructors and lesson overview"
+   },
+   {
+    "t": "0:47",
+    "segment": "count_in",
+    "note": "Demonstration with counting out loud"
+   },
+   {
+    "t": "1:11",
+    "segment": "breakdown",
+    "note": "Breakdown of man's steps"
+   },
+   {
+    "t": "1:43",
+    "segment": "breakdown",
+    "note": "Breakdown of lady's steps"
+   },
+   {
+    "t": "2:19",
+    "segment": "other",
+    "note": "Explanation of lead and follow mechanics"
+   },
+   {
+    "t": "3:27",
+    "segment": "other",
+    "note": "Technique focus on smooth transitions and foot rolling"
+   }
+  ],
+  "counting_scheme": "slow-slow-quick-quick",
+  "cues": [
+   "Slow",
+   "Quick quick",
+   "Walk forward",
+   "Apply pressure"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back",
+    "side"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Stepping and stopping instead of maintaining continuous motion"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Basic step",
+    "counts": "slow slow quick quick",
+    "description": "Forward, forward, side, close for man; back, back, side, close for lady"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Separating instruction into man's steps and lady's steps",
+    "Showing multiple camera angles for demonstrations"
+   ],
+   "what_hinders": []
+  },
+  "quotes": [
+   {
+    "t": "0:30",
+    "text": "Today we're going to be teaching you the basic step of the foxtrot."
+   },
+   {
+    "t": "2:25",
+    "text": "All you have to do, guys, is apply pressure from your frame."
+   },
+   {
+    "t": "3:33",
+    "text": "The foxtrot is a very smooth dance."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 47,
+    "end_s": 58,
+    "topic": "movement",
+    "observation": "Couple dancing the basic step while instructor counts slow-slow-quick-quick",
+    "viewpoint": "front",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 111,
+    "end_s": 130,
+    "topic": "teaching",
+    "observation": "Male instructor demonstrating man's solo footwork facing away",
+    "viewpoint": "back",
+    "cannot_infer": "upper body frame nuance",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 144,
+    "end_s": 157,
+    "topic": "teaching",
+    "observation": "Female instructor demonstrating lady's solo footwork facing sideways",
+    "viewpoint": "side",
+    "cannot_infer": "partner connection",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Structuring the entire tutorial into a numbered five-part lesson format displayed on screen."
+ },
+ "attempts": 1
+}
