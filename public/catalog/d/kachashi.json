@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kachashi",
  "name": "kachāshī",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "JP"
@@ -92,6 +92,17 @@
    "soft_fail": []
   },
   "tutorials": [
+   {
+    "youtube_id": "oZThrWsvkSY",
+    "title": "【三線講座】特別編　沖縄の踊り♪カチャーシー講座！",
+    "channel": "せりえなチャンネル",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
    {
     "youtube_id": "t0iBrkWbZHY",
     "title": "［カチャーシー講座］ゆっくり 手首の返し方 沖縄手踊り",
@@ -319,21 +330,134 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
-   "signature_moves": "performance",
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "lIIpCwpv2UI",
+   "url": "https://www.youtube.com/watch?v=lIIpCwpv2UI",
+   "title": "琉球舞踊カチャーシー講座/舞踊団飛琉HARU宮城恵子琉舞道場",
+   "channel": "HARUちゅーぶ",
+   "analysed_on": "2026-12-04",
+   "level": "beginner",
+   "language": "Japanese",
+   "counting_scheme": "1-2-3-4 / 1-2 / right-left",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher greets the audience and introduces the topic of kachashi."
+    },
+    {
+     "t": "0:21",
+     "seconds": 21,
+     "segment": "context",
+     "note": "Explains the meaning and cultural context of kachashi representing happiness and joy."
+    },
+    {
+     "t": "0:43",
+     "seconds": 43,
+     "segment": "breakdown",
+     "note": "Teaches the hand movements and pushing motions in the air."
+    },
+    {
+     "t": "1:13",
+     "seconds": 73,
+     "segment": "breakdown",
+     "note": "Teaches the sideways hand variations."
+    },
+    {
+     "t": "1:51",
+     "seconds": 111,
+     "segment": "breakdown",
+     "note": "Teaches the footwork rhythm."
+    },
+    {
+     "t": "2:26",
+     "seconds": 146,
+     "segment": "music_practice",
+     "note": "Practices the full dance with music and footwork combined."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Kachashi Hand Movement (Upward)",
+     "counts": "1-2-3",
+     "description": "Raising arms and pushing in an elliptical motion with middle and thumbs connected."
+    },
+    {
+     "name": "Kachashi Hand Movement (Sideways)",
+     "counts": "1-2-3-4",
+     "description": "Extending arms to the side, rolling and pushing outward."
+    },
+    {
+     "name": "Kachashi Footwork",
+     "counts": "1-2",
+     "description": "Rhythmic stepping up and down with the feet."
+    }
+   ],
+   "cues": [
+    "同じ方向に押します",
+    "横手！横手！",
+    "足元をリズム良く",
+    "首はしっかり曲げます"
+   ],
+   "images": [
+    "happiness and joy mixed together",
+    "forming a 'ku' character shape with the hands"
+   ],
+   "teacher_style": "The teacher is encouraging, cheerful, and uses a gentle, methodical breakdown of arms and footwork. She incorporates friendly verbal emphasis and smiles frequently to demonstrate the joyful nature of the dance.",
+   "distinctive_method": "Integrating cultural explanation of the dance's meaning of 'mixing happiness' directly into the arm movement instructions.",
+   "what_works": [
+    "clear segmenting of upper body and footwork",
+    "onscreen text and count aids"
+   ],
+   "what_hinders": [
+    "fast transitions between different hand variations"
+   ],
+   "evidence": [
+    {
+     "start_s": 21,
+     "end_s": 42,
+     "topic": "teaching",
+     "observation": "Teacher stands facing front in traditional attire explaining cultural context with hand gestures.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 43,
+     "end_s": 70,
+     "topic": "movement",
+     "observation": "Demonstrating overhead arm pushes with finger formations.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact muscle tension in fingers",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 151,
+     "end_s": 175,
+     "topic": "movement",
+     "observation": "Demonstrating rhythmic stepping in place.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "weight distribution details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "oZThrWsvkSY",
    "url": "https://www.youtube.com/watch?v=oZThrWsvkSY",
@@ -646,6 +770,6 @@
   "polished": false,
   "file": "episodes/kachashi.json"
  },
- "fingerprint": "41aea31f3feb06f2",
- "updated": "2026-12-03"
+ "fingerprint": "209a3b1be4175084",
+ "updated": "2026-12-04"
 }

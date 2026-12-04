@@ -232,91 +232,47 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 6,
   "of": 15,
   "missing": [
    {
+    "key": "story",
+    "label": "origins, meaning and occasions, dress and setting — written from sources"
+   },
+   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
+   },
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
+    "key": "sound",
+    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
    },
    {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ],
-  "via": {
-   "posture": "performance",
-   "signature_moves": "performance",
-   "rhythm": "performance",
-   "sound": "performance",
-   "study_video": "performance"
-  }
+  ]
  },
- "performances": [
-  {
-   "youtube_id": "GEKkZa6yJDQ",
-   "url": "https://www.youtube.com/watch?v=GEKkZa6yJDQ",
-   "analysed_on": "2026-11-26",
-   "observation": {
-    "setting": "indoor stage performance with a seated audience watching a cultural show",
-    "dancers": "four men, group",
-    "formation_and_space": "line formation across the stage, occasional kneeling or dropping to the floor",
-    "posture": "upright torso with deep knee bends, wide stance",
-    "footwork": "fast stepping and stomping in place, shifting weight from side to side in time with the beat",
-    "arms_and_hands": "arms outstretched, raised overhead, or making expressive hand gestures while moving with the upper body",
-    "hips_and_torso": "energetic hip shimmies and swaying coordinated with the footwork and knee bends",
-    "partnering": "none, solo choreography performed in unison",
-    "levels_jumps_turns": "standing and kneeling levels, rapid stomping and small foot lifts, no major jumps or turns",
-    "costume_and_props": "bare chests with red and white patterned wraps or skirts tied around the waist with decorative fringe",
-    "cannot_infer": "exact foot placement on the ground is partially obscured by stage lighting and low camera angle",
-    "music_heard": {
-     "instruments": [
-      "percussion",
-      "synthesizer"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 38,
-      "end_s": 44,
-      "what": "four dancers stomp in unison while clapping their hands in front of their chests"
-     },
-     {
-      "start_s": 56,
-      "end_s": 60,
-      "what": "dancers squat low with wide knees while rapidly shaking their hips and moving arms"
-     },
-     {
-      "start_s": 109,
-      "end_s": 115,
-      "what": "dancers raise one arm high while kneeling on one knee and sweeping the other hand"
-     },
-     {
-      "start_s": 139,
-      "end_s": 145,
-      "what": "group steps side to side in a line with arms extended outward, fingers flicking"
-     },
-     {
-      "start_s": 218,
-      "end_s": 225,
-      "what": "dancers face slightly sideways, stamping feet rapidly with closed fists near shoulders"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -326,6 +282,6 @@
   "polished": false,
   "file": "episodes/mak-sa-moa.json"
  },
- "fingerprint": "5395fc2c3fde0e4e",
- "updated": "2026-11-26"
+ "fingerprint": "662965fec39dd9c2",
+ "updated": "2026-12-04"
 }

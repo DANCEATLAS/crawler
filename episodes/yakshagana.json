@@ -1,0 +1,942 @@
+{
+ "slug": "yakshagana",
+ "name": "Yakshagana",
+ "pack_version": "e2",
+ "built_at": "2026-12-04T21:12:58Z",
+ "researched_at": "2026-12-04T19:06:14Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A veteran bhagavata who emphasizes that the heart of the dance is the 'song of the spirit'.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Yakshagana",
+   "aata",
+   "bayalata",
+   "yaksagana",
+   "dashavatara aata"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Yakshagana",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Night of the Spirits",
+     "This is Yakshagana. 16th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (6mqhlGmUn6Q)",
+     "Title card: Yakshagana · India · 16th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Yakshagana evolved from proto-classical music and Sanskrit theatre during the Bhakti movement, with origins placed between the 11th and 16th centuries.",
+     "The first written record is a 1556 CE temple inscription mentioning land grants for performers.",
+     "It was influenced by Vaishnava traditions and the Bhuta-kola rituals of the Billava caste."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Performances are traditionally dusk-to-dawn events held during the dry season (October to April).",
+     "They serve to instruct the masses in Indian culture, philosophy, and Dharma through the enactment of 'Prasangas' (epic stories).",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Yakshagana, Karnataka & Kerala.webm (https://upload.wikimedia.org/wikipedia/commons/5/52/Yakshagana%2C_Karnataka_%26_Kerala.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is characterized by 'virility and vigour,' featuring complex footwork and set choreographic pieces.",
+     "In the Tenkutittu style, dancers perform 'dhiginas' (jumping spins) and may spin hundreds of times.",
+     "The movement is closely tied to the 'tala' (rhythm) provided by the percussionists.",
+     "Watch for Dhigina, Guttu."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (6mqhlGmUn6Q)",
+     "Captions name each signature move as it appears",
+     "Formation: Open stage (bayalata) or modern proscenium; movement is often circular or linear across the stage."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music (himmela) is led by the bhagavata (singer) using a 'jaagate' (gong) or 'tala' (cymbals).",
+     "Instruments include the 'maddale' (double-headed drum), 'chande' (loud cylindrical drum), and harmonium.",
+     "Listen for the maddale, chande, jaagate, harmonium.",
+     "The pulse is Determined by the poetry style called Yakshagana Padya..",
+     "A loud, driving percussion-heavy sound dominated by the sharp crack of the chande drum and the melodic narrative of the bhagavata."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Rathnavathi Kalyana — Muddana",
+     "Waveform or rhythm-pattern graphic: Specific patterns known as mattu."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performers wear resplendent costumes, elaborate head-dresses (kirita), and heavy jewelry.",
+     "Face paint is categorized into sets like Raajabanna and Kaatbanna.",
+     "Traditionally performed in open-air 'bayalata' settings, modern shows often occur in 'tent' theaters with tickets."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures include the poet Parthi Subba (c. 1600), often called the father of Yakshagana; Keremane Shivarama Hegde, the first artist to receive the Rashtrapati Award; and Dr. Kota Shivaram Karanth, who modernized the form.",
+     "The two main styles are Tenkutittu (Southern style, influenced by Carnatic music) and Badagutittu (Northern style, focused on expression and dialogue).",
+     "Yakshagana belongs to a family of traditional Indian theaters including Kathakali (Kerala), Terukoothu (Tamil Nadu), and Veedhinatakam (Andhra Pradesh), though it maintains a distinct musical and linguistic identity."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Yakshagana is sibling of Kathakali: Shares similar elaborate costumes and epic themes but differs in its use of improvised dialogue.",
+     "Yakshagana is influence of Bhuta Kola: Yakshagana drew elements of costume and ritual from these spirit-worship ceremonies.",
+     "Yakshagana is parent of Tala Maddale: A sitting version of the art that focuses on singing and dialogue without dance or costume."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Initial beating of the drums (abbara or peetike) for up to an hour",
+     "Entry of the characters onto the stage in full costume",
+     "Count it: 1-2-3-4 / thatto-dimmi-tat-dimmi-thatto.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Witness the transformation of mortal men into gods and demons through the all-night improvised spectacle of Yakshagana.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Mastering the basic tala",
+   "level": "beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Mastering the basic tala.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: A veteran bhagavata who emphasizes that the heart of the dance is the 'song of the spirit'."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Vigorous and upright, often involving wide stances for heroic characters.",
+      "Stylized gestures (mudras) used to interpret the sung verses.",
+      "Dynamic movement used to convey character emotion and power."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 / thatto-dimmi-tat-dimmi-thatto. The meter is Determined by the poetry style called Yakshagana Padya..",
+      "Rhythm pattern: Specific patterns known as mattu..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Initial beating of the drums (abbara or peetike) for up to an hour",
+      "Step 2: Entry of the characters onto the stage in full costume",
+      "Footwork from the sources: Intricate steps following the tala; includes high-flying jumps and spins.",
+      "Drill: Stepping in time with the maddale beat"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 / thatto-dimmi-tat-dimmi-thatto",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Rhythmic footwork following the maddale and chande beats",
+      "Step 4: Dhigina (jumping spins in the air) for vigorous characters",
+      "Drill: Basic hand gestures for 'yes' and 'no' in character"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 / thatto-dimmi-tat-dimmi-thatto",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Learning the rhythm of the jaagate gong"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Falling out of character during improvised debates; ignoring the bhagavata's cues.",
+      "Teachers of this dance warn against: bending knees too much like bharatanatyam",
+      "Teachers of this dance warn against: tilting head down and losing focus",
+      "Teachers of this dance warn against: letting feet go too far apart causing loss of balance"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform as 'Tala Maddale', focusing on the sung verses and hand gestures while seated. · For children: A 'call and response' game where the teacher sings a cue and the child must improvise a movement."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform as 'Tala Maddale', focusing on the sung verses and hand gestures while seated.",
+      "For children: A 'call and response' game where the teacher sings a cue and the child must improvise a movement."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 / thatto-dimmi-tat-dimmi-thatto.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Mastering the basic tala.",
+      "Performances are traditionally dusk-to-dawn events held during the dry season (October to April).",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Character movement",
+   "level": "intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Character movement.",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: A veteran bhagavata who emphasizes that the heart of the dance is the 'song of the spirit'."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Vigorous and upright, often involving wide stances for heroic characters.",
+      "Stylized gestures (mudras) used to interpret the sung verses.",
+      "Dynamic movement used to convey character emotion and power."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 / thatto-dimmi-tat-dimmi-thatto. The meter is Determined by the poetry style called Yakshagana Padya..",
+      "Rhythm pattern: Specific patterns known as mattu..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Extempore dialogue delivery in response to the bhagavata's song",
+      "Drill: Practicing the wide stance of the 'hero' role"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 / thatto-dimmi-tat-dimmi-thatto",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Dhigina: Jumping spins in the air, often performed continuously.",
+      "Guttu: A specific dance element characteristic of the Tenkutittu style.",
+      "Drill: Coordinating footwork with the chande's rapid tempo"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 / thatto-dimmi-tat-dimmi-thatto",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Basic spin techniques"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Falling out of character during improvised debates; ignoring the bhagavata's cues.",
+      "Teachers of this dance warn against: bending knees too much like bharatanatyam",
+      "Teachers of this dance warn against: tilting head down and losing focus",
+      "Teachers of this dance warn against: letting feet go too far apart causing loss of balance"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform as 'Tala Maddale', focusing on the sung verses and hand gestures while seated. · For children: A 'call and response' game where the teacher sings a cue and the child must improvise a movement."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform as 'Tala Maddale', focusing on the sung verses and hand gestures while seated.",
+      "For children: A 'call and response' game where the teacher sings a cue and the child must improvise a movement."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 / thatto-dimmi-tat-dimmi-thatto.",
+      "Full tempo, the whole sequence, twice. Formation: Open stage (bayalata) or modern proscenium; movement is often circular or linear across the stage."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Character movement.",
+      "Key figures include the poet Parthi Subba (c. 1600), often called the father of Yakshagana; Keremane Shivarama Hegde, the first artist to receive the Rashtrapati Award; and Dr. Kota Shivaram Karanth, who modernized the form.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "The Dhigina and Dialogue",
+   "level": "advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: The Dhigina and Dialogue.",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: A veteran bhagavata who emphasizes that the heart of the dance is the 'song of the spirit'."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Vigorous and upright, often involving wide stances for heroic characters.",
+      "Stylized gestures (mudras) used to interpret the sung verses.",
+      "Dynamic movement used to convey character emotion and power."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 / thatto-dimmi-tat-dimmi-thatto. The meter is Determined by the poetry style called Yakshagana Padya..",
+      "Rhythm pattern: Specific patterns known as mattu..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Dhigina (jumping spins in the air) for vigorous characters",
+      "Step 2: Extempore dialogue delivery in response to the bhagavata's song",
+      "Drill: Executing jumping spins (dhiginas) in sequence"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 / thatto-dimmi-tat-dimmi-thatto",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Dhigina: Jumping spins in the air, often performed continuously.",
+      "Guttu: A specific dance element characteristic of the Tenkutittu style.",
+      "Drill: Improvising responses to sung story cues"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 / thatto-dimmi-tat-dimmi-thatto",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintaining character posture for extended durations"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Falling out of character during improvised debates; ignoring the bhagavata's cues.",
+      "Teachers of this dance warn against: bending knees too much like bharatanatyam",
+      "Teachers of this dance warn against: tilting head down and losing focus",
+      "Teachers of this dance warn against: letting feet go too far apart causing loss of balance"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform as 'Tala Maddale', focusing on the sung verses and hand gestures while seated. · For children: A 'call and response' game where the teacher sings a cue and the child must improvise a movement."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform as 'Tala Maddale', focusing on the sung verses and hand gestures while seated.",
+      "For children: A 'call and response' game where the teacher sings a cue and the child must improvise a movement."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 / thatto-dimmi-tat-dimmi-thatto.",
+      "Full tempo, the whole sequence, twice. Formation: Open stage (bayalata) or modern proscenium; movement is often circular or linear across the stage."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Dhigina and Dialogue.",
+      "Yakshagana belongs to a family of traditional Indian theaters including Kathakali (Kerala), Terukoothu (Tamil Nadu), and Veedhinatakam (Andhra Pradesh), though it maintains a distinct musical and linguistic identity.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "Determined by the poetry style called Yakshagana Padya.",
+  "rhythm_pattern": "Specific patterns known as mattu.",
+  "instruments": [
+   "maddale",
+   "chande",
+   "jaagate",
+   "harmonium",
+   "pungi",
+   "chakrataala"
+  ],
+  "vocal_style": "High-pitched narrative singing by the bhagavata.",
+  "musical_form": "A collection of poems (Prasanga) set to ragas and talas.",
+  "mood": [
+   "vigorous",
+   "delicate",
+   "symphonic",
+   "dramatic"
+  ],
+  "sound_description": "A loud, driving percussion-heavy sound dominated by the sharp crack of the chande drum and the melodic narrative of the bhagavata.",
+  "listen_before_composing": [
+   "Rathnavathi Kalyana — Muddana"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Yakshagana (India). Meter Determined by the poetry style called Yakshagana Padya.. Rhythm pattern: Specific patterns known as mattu.. Instruments: maddale, chande, jaagate, harmonium, pungi, chakrataala. Vocal style: High-pitched narrative singing by the bhagavata.. Form: A collection of poems (Prasanga) set to ragas and talas.. Mood: vigorous, delicate, symphonic, dramatic. It should sound like this: A loud, driving percussion-heavy sound dominated by the sharp crack of the chande drum and the melodic narrative of the bhagavata. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "6mqhlGmUn6Q",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Performers wear resplendent costumes, elaborate head-dresses (kirita), and heavy jewelry. Face paint is categorized into sets like Raajabanna and Kaatbanna. Traditionally performed in open-air 'bayalata' settings, modern shows often occur in 'tent' theaters with tickets.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AFace_of_Parvati_dancer.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AChowki.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AHanumantha_ready_to_get_on_stage.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Face_of_Parvati_dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Face_of_Parvati_dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Vivek Kondur / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFace_of_Parvati_dancer.jpg",
+    "description": "Face of a female Yakshagana dancer. She is wearing elaborate jewellery and makeup, including a vibhuti on the forehead."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Chowki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Chowki.jpg/1280px-Chowki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Ananth BS / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChowki.jpg",
+    "description": "The Place wher the yakshagna artistes put their makeup on...Chowki"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Hanumantha_ready_to_get_on_stage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Hanumantha_ready_to_get_on_stage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Ananth BS / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHanumantha_ready_to_get_on_stage.jpg",
+    "description": "Face of Yakshagana dancer who plays Hanuman(tha) or Anjaneya's father KesariKesari- All Ready to get on Stage"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Hanumantha_in_the_making.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/15/Hanumantha_in_the_making.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Ananth BS / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHanumantha_in_the_making.jpg",
+    "description": "Yakshagana dancer applying makeup in order to appear as Hanuman."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Akrura3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Akrura3.jpg/1280px-Akrura3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Hegades / Wikimedia Commons / CC BY 3.0",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAkrura3.jpg",
+    "description": "yakshagana \"Kausa vade\" played at Havyaka convention.\nSreepada Hegade as Akrura"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Akrura2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/13/Akrura2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Hegades / Wikimedia Commons / CC BY 3.0",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAkrura2.jpg",
+    "description": "yakshagana \"Kausa vade\" played at Havyaka convention.\nSreepada Hegade as Akrura"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Akrura1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Akrura1.jpg/1280px-Akrura1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Hegades / Wikimedia Commons / CC BY 3.0",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAkrura1.jpg",
+    "description": "yakshagana \"Kausa vade\" played at Havyaka convention.\nSreepada Hegade as Akrura"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Badagu_vesha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Badagu_vesha.jpg/1280px-Badagu_vesha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Hegades / Wikimedia Commons / CC BY 3.0",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABadagu_vesha.jpg",
+    "description": "yakshagana Vesha Badagu tittu"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Yakshagana, Karnataka & Kerala.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Yakshagana%2C_Karnataka_%26_Kerala.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Ninja Agriculturists / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Introduction about solo performance in Yakshagana.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Introduction_about_solo_performance_in_Yakshagana.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "Sanchi Foundation / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:Yakshadarpana - solo performance in Yakshagana, ಯಕ್ಷದರ್ಪಣ - ಏಕವ್ಯಕ್ತಿಯಕ್ಷಗಾನ.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Yakshadarpana_-_solo_performance_in_Yakshagana%2C_%E0%B2%AF%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B2%A6%E0%B2%B0%E0%B3%8D%E0%B2%AA%E0%B2%A3_-_%E0%B2%8F%E0%B2%95%E0%B2%B5%E0%B3%8D%E0%B2%AF%E0%B2%95%E0%B3%8D%E0%B2%A4%E0%B2%BF%E0%B2%AF%E0%B2%95%E0%B3%8D%E0%B2%B7%E0%B2%97%E0%B2%BE%E0%B2%A8.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "Sanchi Foundation / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:Yakshagana - Patla Sathish Shetty - Sudarshana Vijaya - Masyada Rekkeyol, kurmana Chippinol.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Yakshagana_-_Patla_Sathish_Shetty_-_Sudarshana_Vijaya_-_Masyada_Rekkeyol%2C_kurmana_Chippinol.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "SUDHAJYOTHI KALAAPRATISTANA / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:Yakshagana - Rakshasa Vesha - Sri Idagunji Mahaganapati Yakshagana Mandali, Keremane.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Yakshagana_-_Rakshasa_Vesha_-_Sri_Idagunji_Mahaganapati_Yakshagana_Mandali%2C_Keremane.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "Shaale / Wikimedia Commons / CC BY 3.0"
+   }
+  ],
+  "motifs": [
+   "The towering 'kirita' headgear against the night sky",
+   "The rhythmic striking of the jaagate gong",
+   "Close-ups of intricate face paint patterns",
+   "The dust rising from the stage during a dhigina"
+  ],
+  "costume_notes": "Performers wear resplendent costumes, elaborate head-dresses (kirita), and heavy jewelry. Face paint is categorized into sets like Raajabanna and Kaatbanna. Traditionally performed in open-air 'bayalata' settings, modern shows often occur in 'tent' theaters with tickets.",
+  "setting_notes": "Performances are traditionally dusk-to-dawn events held during the dry season (October to April). They serve to instruct the masses in Indian culture, philosophy, and Dharma through the enactment of 'Prasangas' (epic stories).",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4 / thatto-dimmi-tat-dimmi-thatto",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "thatto dimmi tat dimmi thatto",
+   "1-2-3-4"
+  ],
+  "common_mistakes": [
+   "bending knees too much like bharatanatyam",
+   "tilting head down and losing focus",
+   "letting feet go too far apart causing loss of balance"
+  ],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "mistakes",
+   "slow_practice",
+   "full_demo",
+   "recap"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Yaksha Stithi",
+    "counts": "",
+    "description": "Basic Yakshagana stance with heels joined and toes opened"
+   },
+   {
+    "name": "First Hejje (Speed 1)",
+    "counts": "1-2-3-4",
+    "description": "Very slow first step with thatto dimmi counts"
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Yakshagana",
+  "https://www.wikidata.org/wiki/Q1584013",
+  "https://de.wikipedia.org/wiki/Yakshagana",
+  "https://archive.org/details/Yakshagana"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "c6dd6c0477cbeaa1fd07c39ecfbacef7301f5736cfa14f5a71c6941e79bcb715",
+ "hero_checked": "pass"
+}

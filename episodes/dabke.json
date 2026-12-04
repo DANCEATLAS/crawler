@@ -1,0 +1,910 @@
+{
+ "slug": "dabke",
+ "name": "Dabke",
+ "pack_version": "e2",
+ "built_at": "2026-12-04T21:12:57Z",
+ "researched_at": "2026-12-04T19:00:50Z",
+ "qc_score": 9.5,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A charismatic village elder or a professional troupe leader who emphasizes both precision and the 'spirit' of the community.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Dabke",
+   "Dabka",
+   "Dabkeh",
+   "Debke",
+   "Dubki"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Dabke",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Rhythm of the Roof",
+     "This is Dabke. Ancient origins to the present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (j5hR4OZZIBQ)",
+     "Title card: Dabke · Lebanon, Palestine, Jordan, Syria, Iraq · Ancient origins to the present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance is theorized to have originated from the communal repair of mud roofs in Levantine villages, where neighbors stomped clay to seal cracks.",
+     "Historian Youssef Ibrahim Yazbec suggests roots in Phoenician dances, while others point to Canaanite fertility rituals for crop protection."
+    ],
+    "on_screen": [
+     "Map: Lebanon, Palestine, Jordan, Syria, Iraq · Middle East",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "It is a staple of joyous occasions such as weddings, circumcisions, and the return of travelers.",
+     "It serves as a symbol of national identity and communal solidarity, particularly for Palestinian and Syrian communities.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Druze Dabke at As Swaida-YouTube sharing.webmsd.webm (https://upload.wikimedia.org/wikipedia/commons/d/d4/Druze_Dabke_at_As_Swaida-YouTube_sharing.webmsd.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers form a line or semicircle, linking hands or shoulders, and move from right to left.",
+     "A leader called the lawweeh directs the group, alternating between leading the line and performing solo improvisations.",
+     "The footwork involves synchronized steps, stomps, and jumps, often following a six-measure phrase.",
+     "Watch for Lawweeh Solo, The Stomp."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (j5hR4OZZIBQ)",
+     "Captions name each signature move as it appears",
+     "Formation: A line or semicircle that travels laterally, usually from right to left."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Traditional accompaniment includes the mijwiz (double-reed clarinet), tablah (hand drum), and oud.",
+     "Songs are often in the maqam Bayati mode.",
+     "Listen for the Mijwiz, Tablah, Oud, Daff.",
+     "The pulse is 4/4 or 2/4 at about 120 beats a minute.",
+     "A piercing, nasal melody from the mijwiz or arghul floats over a sharp, driving beat from the tablah. The sound is punctuated by rhythmic handclaps and vocal shouts."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Dal Ouna — Traditional",
+     "Waveform or rhythm-pattern graphic: Driving, syncopated percussive beats with heavy emphasis on the 'one'."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dabke is performed at weddings, festivals, and national holidays.",
+     "While often performed in modern festive attire, traditional costumes may include the 'sirwal' (baggy trousers).",
+     "The leader often carries a 'masbaha' (beads) or a silk handkerchief."
+    ],
+    "on_screen": [
+     "Image gallery: 5 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The 'lawweeh' or 'ras' is the central figure, responsible for leading the rhythm and improvising.",
+     "Troupes like 'La Troupe Folklorique Les Chevaliers du Liban' and 'El-Funoon' are recognized for professionalizing the form.",
+     "Variants include Al-Shamaliyya (the most popular wedding form), Al-Sha’rawiyya (men-only with heavy stomps), Al-Karaadiyya (fast rhythm, no leader), and Al-Ghazal (characterized by three strong stomps).",
+     "Dabke is related to other regional line dances such as the Turkish Halay, the Greek Sirtaki, and the Iraqi Chobi."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Dabke is sibling of Halay: A similar line dance tradition found in Turkey and among Kurdish communities.",
+     "Dabke is variant of Chobi: The Iraqi version of the dance, often performed with distinct rhythmic variations."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Cross the left foot in front of the right foot.",
+     "Bring the right foot to the side of the left foot, slightly apart.",
+     "Count it: 1-2-3-4-5-6.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a communal chore of stomping mud roofs became the Levant's most powerful symbol of unity and celebration.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic 6-count step",
+   "level": "1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic 6-count step.",
+      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A charismatic village elder or a professional troupe leader who emphasizes both precision and the 'spirit' of the community."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and proud, with shoulders back; dancers are closely linked to maintain a solid line.",
+      "Hands are held firmly or arms are draped over neighbors' shoulders. The leader (lawweeh) uses one free hand to twirl a handkerchief or beads.",
+      "The torso remains relatively stable to emphasize the power of the legs and feet."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6. The meter is 4/4 or 2/4.",
+      "Rhythm pattern: Driving, syncopated percussive beats with heavy emphasis on the 'one'..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Cross the left foot in front of the right foot.",
+      "Step 2: Bring the right foot to the side of the left foot, slightly apart.",
+      "Footwork from the sources: A combination of crossing steps, side steps, and heavy stomps. The 'stomp' is the defining characteristic.",
+      "Drill: Side-step and cross-step in slow motion."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Repeat the cross-step with the left foot.",
+      "Step 4: Lift the left knee to a 90-degree angle (thigh and calf at a right angle).",
+      "Drill: Practice the knee lift and stomp on the 6th count."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintain a steady rhythm without music."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid leaning forward or breaking the grip with neighbors, which disrupts the line's unity."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the cross-steps and stomps while seated, focusing on the rhythmic movement of the feet and clapping. · For children: The 'Follow the Leader' game where children must mimic the lawweeh's silly movements or jumps."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the cross-steps and stomps while seated, focusing on the rhythmic movement of the feet and clapping.",
+      "For children: The 'Follow the Leader' game where children must mimic the lawweeh's silly movements or jumps."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic 6-count step.",
+      "It is a staple of joyous occasions such as weddings, circumcisions, and the return of travelers.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Sync with the line",
+   "level": "2",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Sync with the line.",
+      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A charismatic village elder or a professional troupe leader who emphasizes both precision and the 'spirit' of the community."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and proud, with shoulders back; dancers are closely linked to maintain a solid line.",
+      "Hands are held firmly or arms are draped over neighbors' shoulders. The leader (lawweeh) uses one free hand to twirl a handkerchief or beads.",
+      "The torso remains relatively stable to emphasize the power of the legs and feet."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6. The meter is 4/4 or 2/4.",
+      "Rhythm pattern: Driving, syncopated percussive beats with heavy emphasis on the 'one'..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Stomp the left foot firmly on the ground.",
+      "Drill: Linking arms and moving laterally as a group."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Lawweeh Solo: The leader breaks from the line to perform jumps, turns, and intricate footwork.",
+      "The Stomp: A heavy, synchronized strike of the foot on the ground to mark the rhythm.",
+      "Drill: Matching the stomp intensity of the leader."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Responding to the 'shout' cues."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid leaning forward or breaking the grip with neighbors, which disrupts the line's unity."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the cross-steps and stomps while seated, focusing on the rhythmic movement of the feet and clapping. · For children: The 'Follow the Leader' game where children must mimic the lawweeh's silly movements or jumps."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the cross-steps and stomps while seated, focusing on the rhythmic movement of the feet and clapping.",
+      "For children: The 'Follow the Leader' game where children must mimic the lawweeh's silly movements or jumps."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6.",
+      "Full tempo, the whole sequence, twice. Formation: A line or semicircle that travels laterally, usually from right to left."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Sync with the line.",
+      "The 'lawweeh' or 'ras' is the central figure, responsible for leading the rhythm and improvising.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Lawweeh basics",
+   "level": "3",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Lawweeh basics.",
+      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A charismatic village elder or a professional troupe leader who emphasizes both precision and the 'spirit' of the community."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and proud, with shoulders back; dancers are closely linked to maintain a solid line.",
+      "Hands are held firmly or arms are draped over neighbors' shoulders. The leader (lawweeh) uses one free hand to twirl a handkerchief or beads.",
+      "The torso remains relatively stable to emphasize the power of the legs and feet."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6. The meter is 4/4 or 2/4.",
+      "Rhythm pattern: Driving, syncopated percussive beats with heavy emphasis on the 'one'..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Lift the left knee to a 90-degree angle (thigh and calf at a right angle).",
+      "Step 2: Stomp the left foot firmly on the ground.",
+      "Drill: Twirling a handkerchief while maintaining footwork."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Lawweeh Solo: The leader breaks from the line to perform jumps, turns, and intricate footwork.",
+      "The Stomp: A heavy, synchronized strike of the foot on the ground to mark the rhythm.",
+      "Drill: Leading a transition from a slow to a fast tempo."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Performing a basic jump-turn while the line continues."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid leaning forward or breaking the grip with neighbors, which disrupts the line's unity."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the cross-steps and stomps while seated, focusing on the rhythmic movement of the feet and clapping. · For children: The 'Follow the Leader' game where children must mimic the lawweeh's silly movements or jumps."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the cross-steps and stomps while seated, focusing on the rhythmic movement of the feet and clapping.",
+      "For children: The 'Follow the Leader' game where children must mimic the lawweeh's silly movements or jumps."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6.",
+      "Full tempo, the whole sequence, twice. Formation: A line or semicircle that travels laterally, usually from right to left."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Lawweeh basics.",
+      "Dabke is related to other regional line dances such as the Turkish Halay, the Greek Sirtaki, and the Iraqi Chobi.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 120,
+  "meter": "4/4 or 2/4",
+  "rhythm_pattern": "Driving, syncopated percussive beats with heavy emphasis on the 'one'.",
+  "instruments": [
+   "Mijwiz",
+   "Tablah",
+   "Oud",
+   "Daff",
+   "Arghul",
+   "Shubabeh"
+  ],
+  "vocal_style": "High-energy sung poetry, often featuring call-and-response or long melodic 'Dal Ouna' refrains.",
+  "musical_form": "Strophic folk songs in maqam Bayati mode.",
+  "mood": [
+   "energetic",
+   "celebratory",
+   "communal",
+   "rhythmic"
+  ],
+  "sound_description": "A piercing, nasal melody from the mijwiz or arghul floats over a sharp, driving beat from the tablah. The sound is punctuated by rhythmic handclaps and vocal shouts.",
+  "listen_before_composing": [
+   "Dal Ouna — Traditional"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Dabke (Lebanon, Palestine, Jordan, Syria, Iraq). Meter 4/4 or 2/4. Tempo about 120 bpm. Rhythm pattern: Driving, syncopated percussive beats with heavy emphasis on the 'one'.. Instruments: Mijwiz, Tablah, Oud, Daff, Arghul, Shubabeh. Vocal style: High-energy sung poetry, often featuring call-and-response or long melodic 'Dal Ouna' refrains.. Form: Strophic folk songs in maqam Bayati mode.. Mood: energetic, celebratory, communal, rhythmic. It should sound like this: A piercing, nasal melody from the mijwiz or arghul floats over a sharp, driving beat from the tablah. The sound is punctuated by rhythmic handclaps and vocal shouts. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 84
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 120
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "j5hR4OZZIBQ",
+   "checked_by_vision_model": true,
+   "title": "الله اكبر على هيك بنت اللبنانية🇱🇧 مسكة الاول مع اسد الدبكة🔥👑GIRL DABKIi"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Dabke is performed at weddings, festivals, and national holidays. While often performed in modern festive attire, traditional costumes may include the 'sirwal' (baggy trousers). The leader often carries a 'masbaha' (beads) or a silk handkerchief.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AAlawites_Dance._1880.jpg",
+    "https://commons.wikimedia.org/wiki/File%3APalestinian_Dabke.jpg",
+    "https://commons.wikimedia.org/wiki/File%3APalestinian_girls_dancing_traditional_Dabke.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Alawites_Dance._1880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Alawites_Dance._1880.jpg/1280px-Alawites_Dance._1880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "F. Régamey after a photo by Leon Cahun / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAlawites_Dance._1880.jpg",
+    "description": "Alawites dancing dabke. Les danse des Ansariés."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Palestinian_Dabke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/69/Palestinian_Dabke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Sarah Canbel / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APalestinian_Dabke.jpg",
+    "description": "Palestinian Dabke"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Palestinian_girls_dancing_traditional_Dabke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Palestinian_girls_dancing_traditional_Dabke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Sarah Canbel / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APalestinian_girls_dancing_traditional_Dabke.jpg",
+    "description": "Palestinian girls dancing traditional Dabke"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Limestone_Phoenician_dancers_Cyprus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/59/Limestone_Phoenician_dancers_Cyprus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "John Gardner Wilkinson / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALimestone_Phoenician_dancers_Cyprus.png",
+    "description": "Recreation of limestone statues of Phoenician dancers from Cyprus. 6½ in"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Phoenician_patera_Idalium.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Phoenician_patera_Idalium.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "John Gardner Wilkinson / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APhoenician_patera_Idalium.png",
+    "description": "Recreation of a patera from Idalium, Cyprus of a Phoenician ritual dance"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Druze Dabke at As Swaida-YouTube sharing.webmsd.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Druze_Dabke_at_As_Swaida-YouTube_sharing.webmsd.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 3.0",
+    "attribution": "Rahulkepapa / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Dabke Dancing in UNESCO Theater Lebanon - Mar 28, 2007.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Dabke_Dancing_in_UNESCO_Theater_Lebanon_-_Mar_28%2C_2007.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "Public domain",
+    "attribution": "loulwa kalash / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Dabke in Leeds.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Dabke_in_Leeds.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Lajmmoore / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "We have exciting news on the way-we trust you're aware of what's coming! We are working around the clock to provide everyone with Kufiyas ❤️ The dance featured in this video, performed by @ghaliajum3a",
+    "url": "https://archive.org/details/TikTok-7342231275773775111",
+    "year": 2024,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Eye on Palestine - The Dabke they master is not just a dance but a tool of resistance against the occupation. It is our cultural heritage, proudly passed down from generation to generation, presented ",
+    "url": "https://archive.org/details/twitter-1860356626781245514",
+    "year": 2024,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Afro Dabke",
+    "url": "https://archive.org/details/DarZaid_Sharaf--Afro_Dabke",
+    "year": 2020,
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Palestinian Wedding dance Amazing music and dance Arabic Folk dance (Dabke).mp4\"",
+    "url": "https://archive.org/details/palestinian-wedding-dance-amazing-music-and-dance-arabic-folk-dance-dabke",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Dust rising from the floor during a stomp",
+   "The spinning masbaha beads in the leader's hand",
+   "Interlocked hands gripping tightly",
+   "The double pipes of the mijwiz"
+  ],
+  "costume_notes": "Dabke is performed at weddings, festivals, and national holidays. While often performed in modern festive attire, traditional costumes may include the 'sirwal' (baggy trousers). The leader often carries a 'masbaha' (beads) or a silk handkerchief.",
+  "setting_notes": "It is a staple of joyous occasions such as weddings, circumcisions, and the return of travelers. It serves as a symbol of national identity and communal solidarity, particularly for Palestinian and Syrian communities.",
+  "map": {
+   "country": "Lebanon, Palestine, Jordan, Syria, Iraq",
+   "region": "Middle East",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4-5-6",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, side, mirror",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "kick with right slide back with left",
+   "step kick and slide right left and stomp",
+   "hop with your left and your right knee goes up"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Basic Dabke Steps",
+    "counts": "1-2-3-4-5-6",
+    "description": "Six steps walking to the right ending with a kick and stomp."
+   },
+   {
+    "name": "Sab'a",
+    "counts": "7 counts",
+    "description": "Seven steps each featuring a hop and a kick-slide."
+   },
+   {
+    "name": "Midwaz",
+    "counts": "multiple",
+    "description": "Faster continuous dabke style with leg crossovers and knee lifts."
+   }
+  ]
+ },
+ "gaps": [
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dabke",
+  "https://www.wikidata.org/wiki/Q1156570",
+  "https://es.wikipedia.org/wiki/Dabke",
+  "https://fr.wikipedia.org/wiki/Dabkeh",
+  "https://pt.wikipedia.org/wiki/Dabke",
+  "https://de.wikipedia.org/wiki/Dabke"
+ ],
+ "claims_verified": 6,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "bb315f066e27089d6799d2bb7edd3fbf6ae2b19616454ef368868a220a0faa3b",
+ "hero_checked": "pass"
+}

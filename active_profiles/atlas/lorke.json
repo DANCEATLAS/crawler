@@ -1,0 +1,138 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Collective circle dance (shurjpar) performed collectively during weddings, flower collections at Vardavar, or pilgrimages.",
+          "source": "https://en.wikipedia.org/wiki/Lorke"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Collective circle formation (shurjpar)",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Collective group dancing",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "ritual",
+        "festive",
+        "nuptial",
+        "communal"
+      ],
+      "musical_form": "Song-dance",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A traditional Armenian folk song-dance characterized by communal singing accompanying collective circular dancing, sung during weddings, flower collections at Vardavar, and pilgrimages.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Folk song-dance with collective communal singing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Collective circle dance (shurjpar)",
+      "level_notes": "technique not described in sources",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "8088782ca98bb6daf73c954b2b61107d0282b03c95589052480a88632974607d",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What are the specific step patterns, arm holds, and rhythmic meters of the Talin and Shatakh versions of Lorke? Evidence needed: Ethnochoreological documentation or field recordings of Armenian circle dances (shurjpar) specifically surveying Lorke variants."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:lorke",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Lorke",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "28df7b406b76d43c",
+      "next_evidence": "Ethnochoreological documentation or field recordings of Armenian circle dances (shurjpar) specifically surveying Lorke variants.",
+      "question": "What are the specific step patterns, arm holds, and rhythmic meters of the Talin and Shatakh versions of Lorke?",
+      "source": "https://en.wikipedia.org/wiki/Lorke",
+      "status": "candidate_unreviewed",
+      "why_needed": "Without documented footwork counts or formations beyond 'circle dance', movement teaching cannot be structured."
+    }
+  ],
+  "research_file": "research_results/lorke.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "lorke",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lorke",
+    "https://www.wikidata.org/wiki/Q111915164"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

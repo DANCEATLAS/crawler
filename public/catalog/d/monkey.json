@@ -50,8 +50,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-25",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -86,7 +86,6 @@
     "description": "For documentary purposes the German Federal Archive often retained the original image captions, which may be erroneous, biased, obsolete or politically extreme. Zentralbild/Hochneder\n17.5.1964\nSonderdienst Deutschlandtreffen\nTanz am Pfingstsonnabendabend.\n\nEifrig wurde auf den Tanzflächen von der Karl-Marx-Allee bis Unter den Linden getwistet."
    }
   ],
-  "needs_eyes_on": true,
   "movie_ready": false,
   "tradition_status": "historical",
   "hero_source": "crawler:qc_replaced",
@@ -279,40 +278,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 12,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -321,14 +292,80 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "cwub1m1pg0c",
+   "url": "https://www.youtube.com/watch?v=cwub1m1pg0c",
+   "analysed_on": "2026-12-04",
+   "observation": {
+    "setting": "a studio with wooden floor, vertical light tubes and theatrical smoke",
+    "dancers": "one female solo dancer initially, later joined by small groups of female dancers",
+    "formation_and_space": "individual solo or small group formation facing front, switching between solo and trio formations",
+    "posture": "upright torso with soft knees, transitioning into deep squatting postures",
+    "footwork": "weight shifts on balls of feet, heel drops, steps and crosses in high-heeled boots",
+    "arms_and_hands": "arms move dynamically with hands on hips, reaching overhead, and framing the body",
+    "hips_and_torso": "hip rolls, body rolls, torso bends, and vigorous shaking in squats",
+    "partnering": "none",
+    "levels_jumps_turns": "deep squats, turns on the spot, and level changes between standing and squatting",
+    "costume_and_props": "cropped tops, tight trousers or shorts, and heeled boots; no props",
+    "cannot_infer": "rapid footwork detail is obscured by low frame-rate sampling",
+    "music_heard": {
+     "instruments": [
+      "synthesizer",
+      "electronic drums"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 5,
+      "end_s": 8,
+      "what": "dropping into a deep squat while shaking shoulders and torso"
+     },
+     {
+      "start_s": 12,
+      "end_s": 15,
+      "what": "turning with one arm raised overhead and one hand on hip"
+     },
+     {
+      "start_s": 22,
+      "end_s": 25,
+      "what": "sweeping arm over head while rolling torso"
+     },
+     {
+      "start_s": 32,
+      "end_s": 35,
+      "what": "stepping crosswise behind with arms framing the body"
+     },
+     {
+      "start_s": 46,
+      "end_s": 49,
+      "what": "pumping arms up and down while maintaining a wide stance"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -338,6 +375,6 @@
   "polished": false,
   "file": "episodes/monkey.json"
  },
- "fingerprint": "ee563e12a4bf2dcb",
- "updated": "2026-11-27"
+ "fingerprint": "3ba86fa73e42f0a7",
+ "updated": "2026-12-04"
 }

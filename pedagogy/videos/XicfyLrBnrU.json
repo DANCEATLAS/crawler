@@ -1,0 +1,185 @@
+{
+ "youtube_id": "XicfyLrBnrU",
+ "slug": "tsyganochka",
+ "dance": "Tsyganochka",
+ "title": "Видео урок Цыганочка с выходом",
+ "channel": "SergeyKuzovchikov",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-04T19:58:17Z",
+ "url": "https://www.youtube.com/watch?v=XicfyLrBnrU",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor explains steps clearly with spoken instructions and demonstrates them facing the camera. He breaks down movements into simple counts and adds musical accompaniment.",
+  "language": "Russian",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:02",
+    "segment": "intro",
+    "note": "Introduction of the teacher and the dance name"
+   },
+   {
+    "t": "0:28",
+    "segment": "breakdown",
+    "note": "Counting up to four demonstration"
+   },
+   {
+    "t": "0:39",
+    "segment": "breakdown",
+    "note": "First step breakdown without music"
+   },
+   {
+    "t": "1:03",
+    "segment": "music_practice",
+    "note": "First step practice with music"
+   },
+   {
+    "t": "1:39",
+    "segment": "breakdown",
+    "note": "Second step breakdown without music"
+   },
+   {
+    "t": "1:51",
+    "segment": "music_practice",
+    "note": "Second step practice with music"
+   },
+   {
+    "t": "2:16",
+    "segment": "breakdown",
+    "note": "Third step breakdown without music"
+   },
+   {
+    "t": "2:49",
+    "segment": "music_practice",
+    "note": "Third step practice with music"
+   },
+   {
+    "t": "4:20",
+    "segment": "recap",
+    "note": "Review of previous lesson and combining steps with music"
+   }
+  ],
+  "counting_scheme": "1-2-3-4",
+  "cues": [
+   "Раз, два, три, четыре"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": 4
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Основной шаг",
+    "counts": "1-2-3-4",
+    "description": "Stepping and tapping heels with arm movements"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear counting",
+    "Step-by-step breakdown without music before practicing with music"
+   ],
+   "what_hinders": [
+    "Limited camera angles"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:09",
+    "text": "Мы с вами попробуем выучить очень популярный танец"
+   },
+   {
+    "t": "0:25",
+    "text": "Самое сложное — это считать до четырех"
+   },
+   {
+    "t": "0:58",
+    "text": "Попробуем его сделать под музыку"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 29,
+    "end_s": 37,
+    "topic": "teaching",
+    "observation": "Teacher demonstrates counting aloud from one to four with hand gestures",
+    "viewpoint": "front",
+    "cannot_infer": "exact foot weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 44,
+    "end_s": 55,
+    "topic": "movement",
+    "observation": "Teacher performs steps with arm extensions and heel taps",
+    "viewpoint": "front",
+    "cannot_infer": "full lower body mechanics due to framing",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Breaking down counts separately from the music before combining steps with musical accompaniment."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-04T20:17:34Z",
+  "window": {
+   "start_s": 8,
+   "end_s": 488,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "0:29",
+      "name": "Basic step",
+      "counts": "1-2-3-4",
+      "feet": "Step right, step left, step right, tap left heel",
+      "body": "Arms extend to the side and move with the rhythm"
+     },
+     {
+      "t": "1:40",
+      "name": "Clapping step",
+      "counts": "1-2-3-4",
+      "feet": "Step right, step left, step right, tap left heel",
+      "body": "Clap hands in front of the chest"
+     },
+     {
+      "t": "2:16",
+      "name": "Jump step",
+      "counts": "1-2-3-4",
+      "feet": "Step right, step left, jump on both feet, lift right leg",
+      "body": "Hands on hips, then arms extend to the side"
+     }
+    ],
+    "pattern": "The steps are performed in a sequence and repeated.",
+    "cannot_tell": "The video is in Russian, but the steps are clear.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
+}

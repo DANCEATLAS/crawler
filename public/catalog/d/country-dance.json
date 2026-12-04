@@ -444,7 +444,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -452,172 +452,19 @@
     "label": "the steps with their counts"
    },
    {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   }
-  ],
-  "via": {
-   "posture": "performance",
-   "study_video": "lesson"
-  }
- },
- "lessons": [
-  {
-   "youtube_id": "gpVwcpFDbAA",
-   "url": "https://www.youtube.com/watch?v=gpVwcpFDbAA",
-   "title": "COUNTRY DANCE: Beginners Start Here!",
-   "channel": "Country Dance X",
-   "analysed_on": "2026-11-19",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "quick-quick-slow-slow",
-   "parts": [
-    {
-     "t": "0:11",
-     "seconds": 11,
-     "segment": "intro",
-     "note": "Anthony and Rose introduce themselves and the video topic"
-    },
-    {
-     "t": "0:50",
-     "seconds": 50,
-     "segment": "context",
-     "note": "Explanation and overview of Two Step"
-    },
-    {
-     "t": "2:19",
-     "seconds": 139,
-     "segment": "context",
-     "note": "Explanation and overview of Country Swing"
-    },
-    {
-     "t": "3:57",
-     "seconds": 237,
-     "segment": "context",
-     "note": "Explanation and overview of Country Line Dance"
-    },
-    {
-     "t": "5:16",
-     "seconds": 316,
-     "segment": "context",
-     "note": "Explanation and overview of West Coast Swing"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Two Step",
-     "counts": "quick-quick-slow-slow",
-     "description": "Progressive dance with two quick steps and two slow steps."
-    },
-    {
-     "name": "Country Swing",
-     "description": "Spot dance with circular turns, dips, and lifts."
-    },
-    {
-     "name": "Country Line Dance",
-     "description": "Choreographed steps danced in a line without a partner."
-    },
-    {
-     "name": "West Coast Swing",
-     "description": "Spot dance danced in a slot with smooth styling."
-    }
-   ],
-   "cues": [
-    "quick quick slow slow"
-   ],
-   "images": [
-    "travels around the room like a race track",
-    "get on that train right now"
-   ],
-   "teacher_style": "The male and female instructors present information through a series of spoken segments while cutting to B-roll footage of dancers in country venues. They break down definitions, rhythms, and styles of various country dances in an enthusiastic and informative manner.",
-   "distinctive_method": "Explaining multiple distinct country dance styles (Two Step, Country Swing, Line Dance, West Coast Swing) in a single introductory video overview using B-roll clip illustrations.",
-   "what_works": [
-    "Clear verbal definitions contrasting each dance style",
-    "Visual examples of dancers in country bars"
-   ],
-   "what_hinders": [
-    "Lacks step-by-step physical breakdown of footwork in the tutorial segment"
-   ],
-   "evidence": [
-    {
-     "start_s": 11,
-     "end_s": 15,
-     "topic": "teaching",
-     "observation": "Two instructors standing side by side in a living room setting, talking to the camera with hand gestures.",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "exact footwork or weight distribution",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "vOKpizJ_9RE",
-   "url": "https://www.youtube.com/watch?v=vOKpizJ_9RE",
-   "analysed_on": "2026-11-19",
-   "observation": {
-    "setting": "stage with blue backdrop, likely a dance recital",
-    "dancers": "10 young girls",
-    "formation_and_space": "lines, circle, and scattered formation",
-    "posture": "upright, knees slightly bent",
-    "footwork": "stepping, kicking, and hopping; precise footwork is difficult to see due to low resolution",
-    "arms_and_hands": "arms held at sides, on hips, or raised; hands often on hats",
-    "hips_and_torso": "some hip movement, generally upright",
-    "partnering": "some brief holding of hands in a circle and in pairs",
-    "levels_jumps_turns": "jumps, hops, and floor work",
-    "costume_and_props": "white leotards, blue sequined skirts, red bandanas, brown cowboy hats, and brown wrist cuffs",
-    "cannot_infer": "precise footwork and weight transfer are difficult to see due to low resolution",
-    "music_heard": {
-     "instruments": [
-      "fiddle",
-      "banjo",
-      "guitar"
-     ],
-     "vocals": "solo",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 14,
-      "end_s": 16,
-      "what": "hopping on one leg while the other leg is bent at the knee"
-     },
-     {
-      "start_s": 53,
-      "end_s": 55,
-      "what": "hopping on one leg while the other leg is extended forward"
-     },
-     {
-      "start_s": 122,
-      "end_s": 124,
-      "what": "holding hands in a circle and hopping"
-     },
-     {
-      "start_s": 146,
-      "end_s": 148,
-      "what": "dancers dropping to the floor and then standing back up"
-     },
-     {
-      "start_s": 206,
-      "end_s": 208,
-      "what": "dancers forming a tight circle and holding hands in the center"
-     }
-    ]
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  }
- ],
+  ]
+ },
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -627,6 +474,6 @@
   "polished": false,
   "file": "episodes/country-dance.json"
  },
- "fingerprint": "76814c371e8ab1f0",
- "updated": "2026-11-30"
+ "fingerprint": "a88cb3b21f347ff0",
+ "updated": "2026-12-04"
 }

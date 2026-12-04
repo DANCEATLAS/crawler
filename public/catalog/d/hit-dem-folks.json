@@ -35,6 +35,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hit_Dem_Folks",
   "wikidata_qid": "Q110921126",
   "unesco": false,
+  "hero_video_youtube_id": "jJuCAez-7PA",
+  "video_stack": [
+   {
+    "youtube_id": "jJuCAez-7PA",
+    "role": "hero",
+    "title": "Shuicide Holla - Hit Dem Folks @AspectZavi_",
+    "channel": "Zavi",
+    "hd": true
+   },
+   {
+    "youtube_id": "JjjioZ3AG-I",
+    "role": "rendition",
+    "title": "@thats.kj and @6ix.kie Hit Dem Folks To ANYTHING😈",
+    "channel": "KRK0",
+    "hd": true
+   },
+   {
+    "youtube_id": "lJVX3L_7Dko",
+    "role": "rendition",
+    "title": "21 Savage - Oh Ok | Hit Dem Folks | King Imprint",
+    "channel": "King Imprint",
+    "hd": true
+   },
+   {
+    "youtube_id": "KCcoGHrnruk",
+    "role": "rendition",
+    "title": "HIT DEM FOLKS Challenge pt.2-@shmateo_ ||Ayo and Teo||",
+    "channel": "Teo Mateo",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -60,6 +91,12 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-04T19:35:27Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "dougie",
    "milly-rock"
@@ -261,7 +298,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -269,48 +306,92 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "jJuCAez-7PA",
+   "url": "https://www.youtube.com/watch?v=jJuCAez-7PA",
+   "analysed_on": "2026-12-04",
+   "observation": {
+    "setting": "A residential street and a gas station at night, appearing to be casual, informal settings.",
+    "dancers": "One to three young men, appearing as soloists or in small groups.",
+    "formation_and_space": "The dancers perform in open space, moving freely within the frame.",
+    "posture": "The torso is upright or slightly hunched, with knees bent and weight shifted between legs.",
+    "footwork": "The footwork is rhythmic, involving stepping, hopping, and lifting one leg in time with the beat.",
+    "arms_and_hands": "The arms perform sharp, repetitive movements, including crossing the chest, raising them in a 'U' shape, and bending them inward.",
+    "hips_and_torso": "The torso and hips move with the rhythm, often involving slight bounces or isolations.",
+    "partnering": "None; the dancers perform individually or side-by-side without physical contact.",
+    "levels_jumps_turns": "The dancers perform jumps, squats, and occasional floor work, such as a handstand.",
+    "costume_and_props": "Casual street clothing, including jeans, t-shirts, and sneakers.",
+    "cannot_infer": "The video is a compilation of multiple clips with varying lighting and camera angles, making it difficult to determine the exact weight transfer or footwork in some segments.",
+    "music_heard": {
+     "instruments": [
+      "electronic drums",
+      "synthesizer"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "The dancer crosses their arms twice, then raises them in a 'U' shape while lifting one leg."
+     },
+     {
+      "start_s": 45,
+      "end_s": 50,
+      "what": "Two dancers perform the arm-crossing and 'hit' pose in synchronization."
+     },
+     {
+      "start_s": 115,
+      "end_s": 120,
+      "what": "A dancer performs a back-hand motion followed by a sharp arm cross."
+     },
+     {
+      "start_s": 227,
+      "end_s": 232,
+      "what": "A dancer performs a handstand, then immediately transitions into the 'hit' arm sequence."
+     },
+     {
+      "start_s": 257,
+      "end_s": 262,
+      "what": "Two dancers at a gas station perform the 'hit' pose with high energy."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/hit-dem-folks.json"
  },
- "fingerprint": "e79e66a46da3c2c1",
- "updated": "2026-12-03"
+ "fingerprint": "7c5f4a4296b4bec1",
+ "updated": "2026-12-04"
 }

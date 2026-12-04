@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The teacher demonstrates movement exercises step-by-step in front of a mirror while explaining technique. He combines spoken instruction with counts and musical accompaniment to guide students through posture and movement.",
   "language": "en",
@@ -122,15 +122,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:34:42Z",
+  "asked_at": "2026-12-04T20:37:34Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "a technical dance fitness or ballet-based warm-up class",
     "why": "Tanztheater is an expressive, non-codified theatrical form; this video teaches structured, counted technical exercises, which contradicts the core philosophy of the genre.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A ballet or contemporary dance technique class",
+    "why": "The video shows a technical class with counts, foot pointing, pliés, and mirror work, which does not reflect the dramatic improvisational nature of Tanztheater.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
- }
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "azerbaijani-folk-dance",
  "name": "Azerbaijani folk dance",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AZ"
@@ -140,6 +140,17 @@
     "youtube_id": "fyKAk8A8wxk",
     "title": "Azerbaijani Folk Dance classes in NYC",
     "channel": "Elya Os",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "7WRJt0byxyw",
+    "title": "Azerbaijani Dance Tutorial – Part 6 | Learn Azerbaijani Folk Dance",
+    "channel": "Anisdance studio",
     "level": "general",
     "pos": 0,
     "neg": 0,
@@ -419,15 +430,10 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
   },
@@ -477,9 +483,18 @@
    ],
    "steps": [
     {
-     "name": "suzmeh",
+     "name": "Suzmeh leg movement",
+     "counts": "1-2-3-4",
+     "description": "Step right, step left, step right, step left in place, traveling or turning slightly; Arms relaxed by sides",
+     "t": "0:25",
+     "seconds": 25
+    },
+    {
+     "name": "Suzmeh full movement to the right",
      "counts": "1-2",
-     "description": "Footwork combined with expressive arm movements and wrist rotations"
+     "description": "Step right and left; Right hand in front of chest palm up, left arm extended; then right arm raised and bent in front of face, left hand extended side",
+     "t": "1:29",
+     "seconds": 89
     }
    ],
    "cues": [
@@ -531,6 +546,18 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.67,
+    "from_s": 2,
+    "to_s": 482,
+    "asked_on": "2026-12-04",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -633,6 +660,6 @@
   "polished": false,
   "file": "episodes/azerbaijani-folk-dance.json"
  },
- "fingerprint": "1e2123b87eef2059",
- "updated": "2026-12-03"
+ "fingerprint": "d6b295722f234a97",
+ "updated": "2026-12-04"
 }

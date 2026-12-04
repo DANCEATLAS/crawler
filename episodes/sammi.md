@@ -1,8 +1,8 @@
 # Sammi — episode pack
 
-*Status: draft · built 2026-12-02 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; notable figures; teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; notable figures; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -125,10 +125,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: not keeping legs back
-NARRATION: Teachers of this dance warn against: confusing count with claps
-ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Correction withheld until evidence is available
 MUSIC: silence
+NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -191,10 +190,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: not keeping legs back
-NARRATION: Teachers of this dance warn against: confusing count with claps
-ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Correction withheld until evidence is available
 MUSIC: silence
+NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -256,10 +254,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: not keeping legs back
-NARRATION: Teachers of this dance warn against: confusing count with claps
-ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Correction withheld until evidence is available
 MUSIC: silence
+NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4.
@@ -299,10 +296,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3-4; here we go; one more time; turn up the energy; 1 2 3 and 4
-Common mistakes the studied teachers name: not keeping legs back; confusing count with claps
+Cues: 1-2-3-4
 
 Sources (2): https://en.wikipedia.org/wiki/Sammi_(dance); https://www.wikidata.org/wiki/Q7409668

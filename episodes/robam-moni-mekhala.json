@@ -1,0 +1,386 @@
+{
+ "slug": "robam-moni-mekhala",
+ "name": "Robam Moni Mekhala",
+ "pack_version": "e2",
+ "built_at": "2026-12-04T21:12:57Z",
+ "researched_at": "2026-12-04T18:08:41Z",
+ "qc_score": 9.7,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A master artist from the Royal University of Fine Arts or Royal Ballet of Cambodia dedicated to classical ritual preservation.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Robam Moni Mekhala",
+   "Robam Moni Mekhala and Reamso",
+   "Moni Mekhala Dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Robam Moni Mekhala",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Summoning the Monsoons of Angkor",
+     "This is Robam Moni Mekhala. 7th century to present."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Robam Moni Mekhala · Cambodia · 7th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Dance in Cambodia has been documented since the 7th century, when performances were conducted as funeral rites for kings, later evolving into ritual temple dances during the Angkor period.",
+     "Robam Moni Mekhala developed within this classical lineage, drawing upon Buddhist mythology to explain the natural cycle of storms and seasonal agriculture.",
+     "The dance has been enacted for centuries, central to the buong suong propitiation ceremonies at royal shrines."
+    ],
+    "on_screen": [
+     "Map: Cambodia · Southeast Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The dance is performed during mid-April for Cambodian New Year and at annual buong suong propitiation rituals marking the onset of the spring planting cycle.",
+     "Cambodians understand the performance as an enactment of the origins of thunder, lightning, and rain at the height of the dry season.",
+     "Dancers serve as intermediaries conveying appeals between the monarch and divine entities to ensure rainfall, agricultural fertility, and communal health.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed as a dramatic confrontation between Moni Mekhala and Reamso, sometimes accompanied by pairs of devata celestial beings.",
+     "Moni Mekhala executes evasive maneuvers and counter-movements, reacting with composed compassion rather than terror while dodging the demon's attacks.",
+     "As Reamso strikes with his axe, she ducks the blows and casts her crystal ball into the air to blind him.",
+     "Watch for Crystal ball toss, Axe strike and evasion."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Duel pairing across an open floor, moving between aggressive pursuit, dynamic dodges, and skyward flight projections"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music is provided by the classical pinpeat orchestra, consisting of various types of xylophones, drums, oboes, and gongs.",
+     "A vocal chorus of several singers performs narrative poetry interspersed with stylized particles such as eu, eung, and euy.",
+     "Listen for the xylophones, drums, oboes, gongs.",
+     "A traditional pinpeat orchestral sound marked by the percussive interplay of xylophones, gongs, double-headed drums, and reed oboes, contrasted with unaccompanied vocal interludes chanting poetic verse punctuated by resonant syllables."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Moni Mekhala wears a gold mokut ksatrei crown with ear ornaments (chor trajeak) and flowers, an embroidered collar (srang kar), a diagonally draped beaded sbai shawl, and a sampot sarabap sari secured by a metal belt.",
+     "Unlike other female roles, she wears a blue short-sleeved av lakoan silk shirt that exposes her arms, and holds the keo moni crystal ball."
+    ],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The narrative features three students of the hermit Lok Ta Moni Eisei: the earth prince Vorachhun, the sea goddess Moni Mekhala, and the storm demon Reamso.",
+     "The core piece is danced either as a direct duel between Moni Mekhala and Reamso, or in elaborate royal formats featuring multiple pairs of accompanying devata figures.",
+     "Traces back to 7th-century royal funerary dance traditions and Angkor-era temple rituals, continuing through the Royal Ballet of Cambodia and related classical dance drama traditions such as Khol."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Robam Moni Mekhala is sibling of Robam Sovann Machha: A fellow classical dance piece within the classical Royal Ballet of Cambodia repertory.",
+     "Robam Moni Mekhala is variant of Khol: Shares the traditional yaksha demon costume construction and masked characterization seen in Reamso's role."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Performs a direct sacred propitiation role (buong suong) where dancers act as messengers between the monarch and deities to petition for rainfall and fertility."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Inside the royal court ritual where dancers become divine messengers, summoning lightning, thunder, and rain to fertilize a parched kingdom.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "xylophones",
+   "drums",
+   "oboes",
+   "gongs"
+  ],
+  "vocal_style": "Poetic verse sung by a chorus of several singers interspersed with vocal particles eu, eung, and euy, mainly performed in the absence of instruments",
+  "musical_form": "Alternating instrumental pinpeat passages and unaccompanied choral poetry",
+  "mood": [
+   "dramatic",
+   "sacred",
+   "ritual",
+   "mythic"
+  ],
+  "sound_description": "A traditional pinpeat orchestral sound marked by the percussive interplay of xylophones, gongs, double-headed drums, and reed oboes, contrasted with unaccompanied vocal interludes chanting poetic verse punctuated by resonant syllables.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Robam Moni Mekhala (Cambodia). Instruments: xylophones, drums, oboes, gongs. Vocal style: Poetic verse sung by a chorus of several singers interspersed with vocal particles eu, eung, and euy, mainly performed in the absence of instruments. Form: Alternating instrumental pinpeat passages and unaccompanied choral poetry. Mood: dramatic, sacred, ritual, mythic. It should sound like this: A traditional pinpeat orchestral sound marked by the percussive interplay of xylophones, gongs, double-headed drums, and reed oboes, contrasted with unaccompanied vocal interludes chanting poetic verse punctuated by resonant syllables. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Moni Mekhala wears a gold mokut ksatrei crown with ear ornaments (chor trajeak) and flowers, an embroidered collar (srang kar), a diagonally draped beaded sbai shawl, and a sampot sarabap sari secured by a metal belt. Unlike other female roles, she wears a blue short-sleeved av lakoan silk shirt that exposes her arms, and holds the keo moni crystal ball. Reamso wears a yaksha demon mask with a hamsa-tail crown, an embroidered long-sleeved shirt with upward-curving inthanu epaulettes, front and side waist banners (robang muk and cheay kraeng), and a sampot tucked between the legs in chang kben style over embroidered trousers, brandishing a magic axe. Traditional settings include the Throne Hall and Silver Pagoda of the Royal Palace, as well as the Chenla Theatre and Royal University of Fine Arts.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ACambodia%27s_rice_fields.jpg",
+    "https://commons.wikimedia.org/wiki/File%3A%22Amazon_Angkor_-_Sep_2019.jpg%22.jpg",
+    "https://commons.wikimedia.org/wiki/File%3A%22Amazon_Angkor_-_Jul_2016.jpg%22.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Cambodia%27s_rice_fields.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Cambodia%27s_rice_fields.jpg/1280px-Cambodia%27s_rice_fields.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Dmitry A. Mottl / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACambodia%27s_rice_fields.jpg",
+    "description": "Cambodia's rice fields near Siem Reap"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/%22Amazon_Angkor_-_Sep_2019.jpg%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fd/%22Amazon_Angkor_-_Sep_2019.jpg%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Alf Ouan / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%22Amazon_Angkor_-_Sep_2019.jpg%22.jpg",
+    "description": "Traditional dance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/%22Amazon_Angkor_-_Jul_2016.jpg%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c3/%22Amazon_Angkor_-_Jul_2016.jpg%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Alf Ouan / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%22Amazon_Angkor_-_Jul_2016.jpg%22.jpg",
+    "description": "Traditional"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Glittering keo moni crystal ball reflecting stage light",
+   "Upward-swept inthanu epaulettes and carved demon mask of Reamso",
+   "Golden mokut ksatrei crown adorned with fresh flowers",
+   "Dewdrops trickling from a silk handkerchief into a glass vessel"
+  ],
+  "costume_notes": "Moni Mekhala wears a gold mokut ksatrei crown with ear ornaments (chor trajeak) and flowers, an embroidered collar (srang kar), a diagonally draped beaded sbai shawl, and a sampot sarabap sari secured by a metal belt. Unlike other female roles, she wears a blue short-sleeved av lakoan silk shirt that exposes her arms, and holds the keo moni crystal ball. Reamso wears a yaksha demon mask with a hamsa-tail crown, an embroidered long-sleeved shirt with upward-curving inthanu epaulettes, front and side waist banners (robang muk and cheay kraeng), and a sampot tucked between the legs in chang kben style over embroidered trousers, brandishing a magic axe. Traditional settings include the Throne Hall and Silver Pagoda of the Royal Palace, as well as the Chenla Theatre and Royal University of Fine Arts.",
+  "setting_notes": "The dance is performed during mid-April for Cambodian New Year and at annual buong suong propitiation rituals marking the onset of the spring planting cycle. Cambodians understand the performance as an enactment of the origins of thunder, lightning, and rain at the height of the dry season. Dancers serve as intermediaries conveying appeals between the monarch and divine entities to ensure rainfall, agricultural fertility, and communal health.",
+  "map": {
+   "country": "Cambodia",
+   "region": "Southeast Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "35 tutorial(s) of the classical-court family studied",
+  "videos_studied": 35,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "one two",
+   "shoulders down",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "add the legs",
+   "use your back",
+   "reach to the wall",
+   "neutralize your pelvis"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "warmup",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "slow_practice",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Robam_Moni_Mekhala",
+  "https://www.wikidata.org/wiki/Q96402134"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "e3361636983421557019f469336608fe82dc88a813fe87779eb3e9b7705ee4c4",
+ "hero_checked": null
+}

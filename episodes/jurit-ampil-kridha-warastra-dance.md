@@ -1,6 +1,6 @@
 # Jurit Ampil Kridha Warastra Dance — episode pack
 
-*Status: draft · built 2026-12-03 · judge 9.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 9.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; posture, arms and hands; signature moves; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -287,7 +287,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 34 tutorial(s) of the classical-court family studied · videos studied: 34
+Source: 35 tutorial(s) of the classical-court family studied · videos studied: 35
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: one two; shoulders down; 1; 2; 3; 4; 5; 6; add the legs; use your back; reach to the wall; neutralize your pelvis

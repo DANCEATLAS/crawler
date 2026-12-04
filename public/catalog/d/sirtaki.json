@@ -391,7 +391,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -399,19 +399,63 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "signature_moves": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "7_kele6tedo",
+   "url": "https://www.youtube.com/watch?v=7_kele6tedo",
+   "analysed_on": "2026-12-04",
+   "observation": {
+    "setting": "A formal indoor event, likely a wedding reception, with guests seated at tables and a live band on a stage.",
+    "dancers": "A group of five men, initially in a line, later joined by others.",
+    "formation_and_space": "A line formation, with dancers holding each other's shoulders, moving across the dance floor.",
+    "posture": "Upright torso, with knees slightly bent during the faster, hopping sections.",
+    "footwork": "Starts with slow, rhythmic steps, transitioning into faster, hopping, and kicking steps that align with the accelerating music tempo.",
+    "arms_and_hands": "Dancers have their arms extended and hands resting on the shoulders of the person next to them.",
+    "hips_and_torso": "The torso remains relatively stable, with some slight swaying and leaning during the faster movements.",
+    "partnering": "The dancers are connected in a line by holding each other's shoulders.",
+    "levels_jumps_turns": "The dance includes hops, small leaps, and occasional deeper knee bends.",
+    "costume_and_props": "The men are wearing formal attire, including dress shirts, vests, and dress pants.",
+    "cannot_infer": "The exact foot placement and weight transfer are difficult to determine due to the camera angles and the speed of the movements.",
+    "music_heard": {
+     "instruments": [
+      "bouzouki",
+      "guitar",
+      "drums",
+      "keyboard"
+     ],
+     "vocals": "none",
+     "tempo_feel": "accelerating",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 12,
+      "end_s": 20,
+      "what": "The transition from slow, rhythmic steps to faster, more energetic hopping and kicking."
+     },
+     {
+      "start_s": 240,
+      "end_s": 250,
+      "what": "Dancers perform a series of synchronized hops and kicks while maintaining their shoulder-to-shoulder hold."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -421,6 +465,6 @@
   "polished": false,
   "file": "episodes/sirtaki.json"
  },
- "fingerprint": "ea376a5396e9675b",
- "updated": "2026-12-02"
+ "fingerprint": "32ed6450b6d2d666",
+ "updated": "2026-12-04"
 }

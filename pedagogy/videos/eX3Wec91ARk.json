@@ -147,16 +147,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:35:11Z",
+  "asked_at": "2026-12-04T20:42:31Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "a modern line dance routine",
     "why": "The steps described, such as scuff turns and side taps, are characteristic of modern line dancing, not the 1950s social promenade known as The Stroll.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A vintage line dance with side taps and scuff turns",
+    "why": "The video teaches a solo line dance with side taps and scuff turns, not the two-facing-lines couple promenade of The Stroll.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
+  "verdict": "another"
  },
  "status_before_identity": "ok"
 }

@@ -3,7 +3,7 @@
  "slug": "greek-dance",
  "dance": "Greek dance",
  "kind": "performance",
- "analysed_at": "2026-12-02T09:06:13Z",
+ "analysed_at": "2026-12-04T20:25:20Z",
  "url": "https://www.youtube.com/watch?v=t6-89Y1G56Q",
  "identity_card": true,
  "observation_window": {
@@ -13,6 +13,36 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "failed",
- "attempts": 1
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor street festival in a city, with spectators and live musicians",
+  "dancers": "large group of men and women of various ages, dancing in a long line",
+  "formation_and_space": "a long, winding line that travels along the street",
+  "posture": "upright torso, relaxed knees, weight shifts with the steps",
+  "footwork": "a repetitive stepping pattern involving a step, a cross-step, and a lift or kick, performed in a steady rhythm",
+  "arms_and_hands": "dancers hold hands or link arms with their neighbors, keeping arms extended at shoulder height",
+  "hips_and_torso": "minimal hip movement, torso remains relatively stable while the line moves",
+  "partnering": "dancers are connected in a line, holding hands or arms",
+  "levels_jumps_turns": "the group periodically performs a synchronized squat or dip, then rises back up",
+  "costume_and_props": "casual street clothing",
+  "cannot_infer": "the exact footwork is difficult to see due to the distance and the number of dancers in the line",
+  "music_heard": {
+   "instruments": [
+    "guitar",
+    "bouzouki"
+   ],
+   "vocals": "none",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 255,
+    "end_s": 258,
+    "what": "the entire line of dancers performs a synchronized deep squat while continuing to hold hands"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 2
 }

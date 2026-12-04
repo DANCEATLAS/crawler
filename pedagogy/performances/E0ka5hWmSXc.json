@@ -3,7 +3,7 @@
  "slug": "southern-straight-dance",
  "dance": "Southern Straight Dance",
  "kind": "performance",
- "analysed_at": "2026-12-02T04:59:51Z",
+ "analysed_at": "2026-12-04T20:32:08Z",
  "url": "https://www.youtube.com/watch?v=E0ka5hWmSXc",
  "identity_card": true,
  "observation_window": {
@@ -13,6 +13,40 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "failed",
- "attempts": 1
+ "status": "ok",
+ "observation": {
+  "setting": "indoor arena or large hall with tiered seating filled with spectators, brightly lit arena floor with decorative star design in the center",
+  "dancers": "group of men of various ages",
+  "formation_and_space": "large circular group moving around the arena floor",
+  "posture": "upright torso, knees flexing with each step, weight shifting between feet",
+  "footwork": "alternating stepping on each beat with knee lifts and slight heel drops synchronized with the drum",
+  "arms_and_hands": "holding fans, sticks, or staffs in one hand, moving rhythmically up and down or held steady",
+  "hips_and_torso": "minimal torso movement, slight bouncing from knee flexion",
+  "partnering": "none",
+  "levels_jumps_turns": "upright standing level throughout, occasional low dips or crouching postures while stepping",
+  "costume_and_props": "elaborate regalia including feathered headdresses, fringed outfits, decorated aprons or panels, breastplates, and trailing otter or animal pelts hanging from the back",
+  "cannot_infer": "exact foot placement details like toe-heel nuances are obscured by long fringes and distance; speed of subtle foot taps cannot be determined precisely from video frame rate",
+  "music_heard": {
+   "instruments": [
+    "drum"
+   ],
+   "vocals": "chorus",
+   "tempo_feel": "moderate",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 14,
+    "end_s": 25,
+    "what": "dancers circle the arena in unison, stepping rhythmically to the heavy drumbeats while swaying feathered regalia"
+   },
+   {
+    "start_s": 126,
+    "end_s": 136,
+    "what": "dancers alternate stepping and flexing knees while keeping staffs or fans poised in hand"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 2
 }

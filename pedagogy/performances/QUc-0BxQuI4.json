@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-04T20:53:04Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Tswana dance featuring male dancers with leg rattles and stamping.",
+    "why": "The description of male dancers in traditional attire, leg rattles, stamping, and high knee lifts aligns with the characteristics of Tswana dance styles like Phathisi.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

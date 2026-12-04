@@ -176,16 +176,22 @@
  },
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:38:00Z",
+  "asked_at": "2026-12-04T20:37:44Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "Pop music choreography inspired by Beyonce's song Formation",
     "why": "The video teaches pop choreography to a song, not the competitive ballroom formation dance style involving teams of couples.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Beyonce song choreography and pop dance moves",
+    "why": "The video teaches pop song choreography to Beyoncé's 'Formation' rather than competitive ballroom formation dancing.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
+  "verdict": "another"
  },
  "status_before_identity": "ok"
 }

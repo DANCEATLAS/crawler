@@ -1,0 +1,163 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Long endurance sessions (Kwaya style)",
+          "Heavy ankle bells that might cause tripping"
+        ],
+        "counts": "Simple 4-count rhythm",
+        "duration_minutes": "5",
+        "game_version": "A 'building the house' game where children mimic smearing mud before breaking into dance."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid twisting",
+          "Heavy stomping",
+          "Unsupported balance"
+        ],
+        "counts": "Simple 1-2-3-4 pulse",
+        "seated_version": "Perform the waist twisting and arm movements while seated in a sturdy chair.",
+        "standing_version": "Hold onto a rail or chair back while performing gentle leg twists.",
+        "tempo_and_range": "Reduce the speed of the drums and limit the range of the waist twist to avoid strain."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Linear and circular formations for group performance.",
+          "source": "https://en.wikipedia.org/wiki/Agwara_(dance)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "Twisting of the legs emphasized by ankle bells",
+      "formation_and_space": "Linear and circular formations",
+      "hips_and_torso": "Twisting of the waist",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "None",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A movement derived from the historical action of smearing mud on house walls.",
+          "name": "Mud-smearing twist"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Agwara horns (long trumpets)",
+        "Drums",
+        "Ankle bells"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "royal",
+        "celebratory",
+        "rhythmic",
+        "communal"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "The sound is dominated by the unique, long-form calls of the agwara trumpets, supported by a steady percussive base of drums and the constant metallic jingling of dancers' ankle bells.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand in a linear or circular formation",
+        "Begin rhythmic twisting of the waist",
+        "Incorporate leg twisting while maintaining balance",
+        "Stomp or step to activate ankle bells in time with the drums"
+      ],
+      "formation": "Linear and circular",
+      "level_notes": "Requires significant core and lower body flexibility for the twisting movements.",
+      "rhythm": "Driven by long trumpets and drums with metallic accents from ankle bells"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "674be3736f808c89844a05b800e02b47b1e9f02957172a3af6a7924823ac60db",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What are the specific rhythmic patterns played by the drums that synchronize with the ankle bells? Evidence needed: https://en.wikipedia.org/wiki/Agwara_(dance)"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What is the specific range of motion for the 'waist twisting' in a royal context versus a thanksgiving context? Evidence needed: https://en.wikipedia.org/wiki/Agwara_(dance)"
+    ]
+  },
+  "id": "atlas:agwara-dance",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Agwara",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "88bdfaa7dbac15ff",
+      "next_evidence": "https://en.wikipedia.org/wiki/Agwara_(dance)",
+      "question": "What is the specific range of motion for the 'waist twisting' in a royal context versus a thanksgiving context?",
+      "source": "https://en.wikipedia.org/wiki/Agwara_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate visual feedback to learners on the intensity of the core movement."
+    },
+    {
+      "domain": "research",
+      "id": "0fbfe497881362bf",
+      "next_evidence": "https://en.wikipedia.org/wiki/Agwara_(dance)",
+      "question": "What are the specific rhythmic patterns played by the drums that synchronize with the ankle bells?",
+      "source": "https://en.wikipedia.org/wiki/Agwara_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To create a functional music profile for interactive practice."
+    }
+  ],
+  "research_file": "research_results/agwara-dance.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "agwara-dance",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Agwara_(dance)",
+    "https://www.wikidata.org/wiki/Q124485431"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

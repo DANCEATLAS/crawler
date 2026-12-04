@@ -1,6 +1,6 @@
 # Hand dancing — episode pack
 
-*Status: draft · built 2026-12-03 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); the how-it-is-danced section; the music & instruments section; the costume & setting section; teaching steps written out
 
@@ -68,7 +68,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Gliding footwork pattern across the floor
 NARRATION: Continuous hand-to-hand connection with partner
-NARRATION: Count it: .
+NARRATION: Count it: 5-6-7-8 / and-1-and-2.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -95,7 +95,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 5-6-7-8 / and-1-and-2.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -110,11 +110,13 @@ NARRATION: Drill: Maintain light, steady hand-to-hand contact while stationary
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 5-6-7-8 / and-1-and-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Drill: Practice smooth weight transfers without dropping hand contact
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 5-6-7-8 / and-1-and-2 · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -127,13 +129,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking continuous hand connection with the partner.
+NARRATION: Teachers of this dance warn against: using only numbers makes you appear as if you are marching
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform hand-to-hand communication exercises and rhythmic arm connection with a partner while seated. · For children: Partner mirror game focusing on continuous hand contact and smooth sliding foot movements.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform hand-to-hand communication exercises and rhythmic arm connection with a partner while seated. · For children: Partner mirror game focusing on continuous hand contact and smooth sliding foot movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 5-6-7-8 / and-1-and-2.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -162,7 +165,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 5-6-7-8 / and-1-and-2.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -176,6 +179,7 @@ NARRATION: Drill: Execute smooth glides across the floor in partner alignment
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 5-6-7-8 / and-1-and-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Gliding footwork: Smooth movement across the floor characteristic of D.C. hand dancing.
@@ -183,6 +187,7 @@ NARRATION: Drill: Maintain hand communication while traversing space
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 5-6-7-8 / and-1-and-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -194,13 +199,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking continuous hand connection with the partner.
+NARRATION: Teachers of this dance warn against: using only numbers makes you appear as if you are marching
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform hand-to-hand communication exercises and rhythmic arm connection with a partner while seated. · For children: Partner mirror game focusing on continuous hand contact and smooth sliding foot movements.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform hand-to-hand communication exercises and rhythmic arm connection with a partner while seated. · For children: Partner mirror game focusing on continuous hand contact and smooth sliding foot movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 5-6-7-8 / and-1-and-2.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -229,7 +235,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 5-6-7-8 / and-1-and-2.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -242,12 +248,14 @@ NARRATION: Step 2: Continuous hand-to-hand connection with partner
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 5-6-7-8 / and-1-and-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Gliding footwork: Smooth movement across the floor characteristic of D.C. hand dancing.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 5-6-7-8 / and-1-and-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -259,13 +267,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Breaking continuous hand connection with the partner.
+NARRATION: Teachers of this dance warn against: using only numbers makes you appear as if you are marching
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform hand-to-hand communication exercises and rhythmic arm connection with a partner while seated. · For children: Partner mirror game focusing on continuous hand contact and smooth sliding foot movements.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform hand-to-hand communication exercises and rhythmic arm connection with a partner while seated. · For children: Partner mirror game focusing on continuous hand contact and smooth sliding foot movements. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 5-6-7-8 / and-1-and-2.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -302,9 +311,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 29 tutorial(s) of the ballroom-partner family studied · videos studied: 29
-Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
-Cues: slow slow quick quick; walk walk; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; step point; side by side; quick quick slow; 1 2 3
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 5-6-7-8 / and-1-and-2
+Demonstration: views used by most teachers: front, back; tempo progression: slow; repetitions per step: about 3
+Cues: touch step step; step three times; and a one and a two
+Common mistakes the studied teachers name: using only numbers makes you appear as if you are marching
 
 Sources (2): https://en.wikipedia.org/wiki/Hand_dancing; https://www.wikidata.org/wiki/Q5647143

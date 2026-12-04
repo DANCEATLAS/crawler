@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor demonstrates line dance choreography step-by-step with synchronized text overlays for section names and counts. She performs silently while on-screen text and audio cues guide the viewer through each movement breakdown.",
   "language": "Korean",
@@ -140,5 +140,25 @@
   ],
   "distinctive_method": "Silent demonstration accompanied by detailed on-screen text overlays for both step names and counts."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-04T20:46:51Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "Line dance choreography",
+    "why": "The video teaches a specific line dance choreography with jazz boxes and pivots, which is distinct from the traditional Cuban Conga line.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "country-western style line dance",
+    "why": "The video teaches modern country-western line dance choreography with counts, rather than the Cuban carnival conga line.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

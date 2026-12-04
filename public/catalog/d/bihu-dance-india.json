@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bihu-dance-india",
  "name": "Bihu Dance",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -377,24 +377,142 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
-   "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "DkQ2_NciOhU",
+   "url": "https://www.youtube.com/watch?v=DkQ2_NciOhU",
+   "title": "Bihu Tutorial | 10 Basic Bhongimas (Bihu Dance Steps) | Episode-2 with English Subtitles",
+   "channel": "Nilakshi Buragohain",
+   "analysed_on": "2026-12-04",
+   "level": "beginner",
+   "language": "Assamese",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the lesson on Bihu dance steps."
+    },
+    {
+     "t": "1:32",
+     "seconds": 92,
+     "segment": "breakdown",
+     "note": "The teacher breaks down 10 basic Bihu dance steps."
+    },
+    {
+     "t": "7:14",
+     "seconds": 434,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the footwork for the Bihu dance."
+    },
+    {
+     "t": "7:37",
+     "seconds": 457,
+     "segment": "recap",
+     "note": "The teacher summarizes the lesson and encourages viewers to practice."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Bihu Step",
+     "counts": "1-2-3-4",
+     "description": "Swaying hips with hands on the waist."
+    },
+    {
+     "name": "Hand Movement",
+     "counts": "1-2-3-4",
+     "description": "Moving hands in a rhythmic motion."
+    }
+   ],
+   "cues": [
+    "Keep hands on waist",
+    "Sway to the rhythm",
+    "Keep legs slightly apart"
+   ],
+   "images": [
+    "inverted triangular shape"
+   ],
+   "common_mistakes": [
+    "Incorrect hand placement",
+    "Incorrect posture"
+   ],
+   "safety": [
+    "Stay safe at home"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions for each Bihu dance movement. She demonstrates the steps from both front and back angles to ensure the viewer understands the body positioning.",
+   "distinctive_method": "The teacher uses a specific numbering system for each of the 10 basic Bihu dance steps to help students follow along.",
+   "what_works": [
+    "Clear demonstrations",
+    "Step-by-step breakdown"
+   ],
+   "what_hinders": [
+    "Language barrier for non-Assamese speakers"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of the camera and speaks to the audience.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 147,
+     "end_s": 155,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the first step with hands on her waist.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 221,
+     "end_s": 230,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the second step with one hand on her waist and the other moving.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 308,
+     "end_s": 315,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the fourth step with hands above her head.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 433,
+     "end_s": 440,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the seventh step with hands joined.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "CRQzRYEhkAo",
@@ -457,11 +575,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/bihu-dance-india.json"
  },
- "fingerprint": "d3a6d4400210734b",
- "updated": "2026-12-02"
+ "fingerprint": "5ed8b9149bb03901",
+ "updated": "2026-12-04"
 }

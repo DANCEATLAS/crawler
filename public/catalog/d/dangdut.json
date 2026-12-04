@@ -46,8 +46,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-03",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -189,8 +189,6 @@
     "description": "A dangdut band in Yogyakarta, Indonesia"
    }
   ],
-  "needs_eyes_on": true,
-  "sacred_note": "Not applicable, though some variants are 'spiritual dangdut' used for religious preaching.",
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
@@ -471,32 +469,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 12,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
    },
    {
     "key": "lesson_plan",
@@ -505,14 +483,84 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "iXM4jg2MaA0",
+   "url": "https://www.youtube.com/watch?v=iXM4jg2MaA0",
+   "analysed_on": "2026-12-04",
+   "observation": {
+    "setting": "outdoors, in a rural area with a dirt path and grassy field, likely a casual or community event",
+    "dancers": "five women, dressed in matching outfits",
+    "formation_and_space": "a single line, facing the camera, moving in unison",
+    "posture": "upright torso, knees slightly bent, weight shifting between feet",
+    "footwork": "rhythmic stepping, side-to-side, and forward-backward movements, keeping time with the beat",
+    "arms_and_hands": "arms are extended, bent at the elbows, and moved in various patterns, often with hands open or gesturing",
+    "hips_and_torso": "subtle hip sways and torso movements, following the rhythm of the music",
+    "partnering": "none, the dancers perform in unison",
+    "levels_jumps_turns": "mostly standing, with some slight knee bends and occasional small jumps or turns",
+    "costume_and_props": "matching black long-sleeved shirts, long black skirts, white headscarves, and white caps",
+    "cannot_infer": "the exact footwork is difficult to see due to the long skirts and the camera angle, and the fast pace of the dance makes it hard to distinguish individual steps",
+    "music_heard": {
+     "instruments": [
+      "synthesizer",
+      "drums",
+      "percussion"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "the dancers perform a synchronized side-to-side step with arms extended and hands gesturing"
+     },
+     {
+      "start_s": 15,
+      "end_s": 20,
+      "what": "the dancers perform a synchronized forward-backward step with arms extended and hands gesturing"
+     },
+     {
+      "start_s": 30,
+      "end_s": 35,
+      "what": "the dancers perform a synchronized side-to-side step with arms extended and hands gesturing"
+     },
+     {
+      "start_s": 45,
+      "end_s": 50,
+      "what": "the dancers perform a synchronized forward-backward step with arms extended and hands gesturing"
+     },
+     {
+      "start_s": 60,
+      "end_s": 65,
+      "what": "the dancers perform a synchronized side-to-side step with arms extended and hands gesturing"
+     },
+     {
+      "start_s": 75,
+      "end_s": 80,
+      "what": "the dancers perform a synchronized forward-backward step with arms extended and hands gesturing"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -522,6 +570,6 @@
   "polished": false,
   "file": "episodes/dangdut.json"
  },
- "fingerprint": "bdfbe2bcee59c33d",
- "updated": "2026-11-24"
+ "fingerprint": "7097dcc0af8313de",
+ "updated": "2026-12-04"
 }

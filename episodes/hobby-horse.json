@@ -1,0 +1,887 @@
+{
+ "slug": "hobby-horse",
+ "name": "Hobby horse",
+ "pack_version": "e2",
+ "built_at": "2026-12-04T21:12:57Z",
+ "researched_at": "2026-12-04T18:46:37Z",
+ "qc_score": 9.1,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic folk historian and traditional processional dancer who emphasizes physical weight, frame control, and communal festivity.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Hobby horse",
+   "'Obby 'Oss",
+   "Mari Lwyd",
+   "Hooden Horse",
+   "Poor Old Horse"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Hobby horse",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Beasts of May and Midwinter: The Snapping Jaw of the Hobby Horse",
+     "This is Hobby horse. attested from 14th century to present."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Hobby horse · United Kingdom · attested from 14th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "In folklore, a hobby horse is a costumed character representing an equine figure used in seasonal customs, processions, and folk observances.",
+     "The term derives from the Middle English *hobyn*, attested from the 14th century to denote an ambling or pacing horse, linked to the familiar name Hobin or Hobby.",
+     "By the sixteenth and seventeenth centuries, historical records establish a clear link between hobby horses and English ritual performances."
+    ],
+    "on_screen": [
+     "Map: United Kingdom · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Hobby horse observances mark key points in the seasonal calendar, split primarily between spring fertility rites and midwinter luck-bringing rituals.",
+     "May Day celebrations in Padstow and Minehead welcome the return of spring, with the horses' visits traditionally believed to bring good luck to the community.",
+     "In Minehead, horses salute the sunrise at town crossroads on May Day morning and take part in \"The Bootie\" ceremony in the Cher district on 3 May.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance of the hobby horse varies according to frame construction and ritual purpose.",
+     "In the tourney horse format—such as the May Day 'Obby 'Oss of Padstow—the performer carries a circular framework tightly covered in black material with a head and snapping jaw protruding in front and a horsehair tail behind.",
+     "Driven by a \"Teaser\" who waves a padded club, the 'Oss spins, lunges, and sways through the streets, occasionally swooping low to capture onlookers under its wide, knee-length skirt.",
+     "Watch for Skirt Swoop, Jaw Snap."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Linear processional path down narrow town streets or door-to-door house entries"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical accompaniment relies heavily on regional traditional instruments that deliver steady, portable rhythms for street movement.",
+     "In Padstow, the 'Obby 'Oss dances to a lively band of melodeons, accordions, and drums playing the traditional Padstow May Song.",
+     "Listen for the melodeon, accordion, drums, fiddle.",
+     "The pulse is 2/4 or 4/4 processional march.",
+     "A driving street soundscape dominated by rhythmic drum beats, melodeons, and accordions playing repetitive folk marches, punctuated by the sharp wooden clatter of snapping horse jaws and vocal cheers."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Driving processional pulse with accents matching jaw snaps and lunges"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The hobby horse disguise alters the human figure to obscure the dancer's identity completely.",
+     "The Padstow Old 'Oss and Blue Ribbon 'Oss feature tall, pointed hats attached to grotesque black masks, concealing the head of the dancer carrying the broad circular shoulder frame."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Beyond the dominant tourney, mast, and sieve typologies of the British Isles, hobby horse traditions exist across Europe and Indonesia.",
+     "Historical connection to English Morris dance recorded in 16th- and 17th-century iconography, including the Betley Hall window and Cambridge Fitzwilliam painting, alongside mummers' play customs."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Hobby horse is influence of Morris dance: Historically associated in 16th- and 17th-century performances; reincorporated by modern revival sides.",
+     "Hobby horse is variant of Abbots Bromley Horn Dance: Features a tourney-style hobby horse alongside horn dancers."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Stomping processional step holding frame steady",
+     "Spinning turn guided by teaser",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore the vibrant history, giant frames, and snapping wooden jaw designs of Britain's ancient processional horse customs.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master basic processional weight transfer and frame balance",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master basic processional weight transfer and frame balance.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic folk historian and traditional processional dancer who emphasizes physical weight, frame control, and communal festivity."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright while supporting shoulder frames, or bent forward/crouched when operating mast poles under sheets",
+      "Hands hold interior frame bars or operate jaw strings on mast sticks",
+      "Torso rotates to swing broad circular frames; back flexes to dip head low"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4 processional march.",
+      "Rhythm pattern: Driving processional pulse with accents matching jaw snaps and lunges.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Stomping processional step holding frame steady",
+      "Step 2: Spinning turn guided by teaser",
+      "Footwork from the sources: Heavy processional marching steps, quick pivot spins, short chasing sprints, and grounding weight transfers",
+      "Drill: Rhythmic marching step in place keeping shoulders level"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Low lunge and skirt sweep",
+      "Step 4: Jaw snap mechanism pulling string on beats",
+      "Drill: 180-degree pivot turns maintaining forward torso control"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid losing control of wide wooden frames in tight crowds or dropping the mast stick while crouching."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated performers hold a lightweight wooden horse head on a short hand stick, operating snapping jaws in time with melodeon music. · For children: A tagging game where one child plays the horse with a lightweight card head, guided by a teaser waving a soft club to tag players."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated performers hold a lightweight wooden horse head on a short hand stick, operating snapping jaws in time with melodeon music.",
+      "For children: A tagging game where one child plays the horse with a lightweight card head, guided by a teaser waving a soft club to tag players."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master basic processional weight transfer and frame balance.",
+      "Hobby horse observances mark key points in the seasonal calendar, split primarily between spring fertility rites and midwinter luck-bringing rituals.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Integrate teaser interaction and jaw snapping",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Integrate teaser interaction and jaw snapping.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic folk historian and traditional processional dancer who emphasizes physical weight, frame control, and communal festivity."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright while supporting shoulder frames, or bent forward/crouched when operating mast poles under sheets",
+      "Hands hold interior frame bars or operate jaw strings on mast sticks",
+      "Torso rotates to swing broad circular frames; back flexes to dip head low"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4 processional march.",
+      "Rhythm pattern: Driving processional pulse with accents matching jaw snaps and lunges.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Stomping processional step holding frame steady",
+      "Step 2: Spinning turn guided by teaser",
+      "Drill: Pulling jaw string on count 1 of processional steps"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Low lunge and skirt sweep",
+      "Step 4: Jaw snap mechanism pulling string on beats",
+      "Skirt Swoop: The dancer swoops low, spreading the circular frame skirt to trap an onlooker beneath.",
+      "Jaw Snap: Operating a interior string to snap hinged wooden jaws in time with musical phrases.",
+      "Drill: Following a teaser's club movements with low lunges"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid losing control of wide wooden frames in tight crowds or dropping the mast stick while crouching."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated performers hold a lightweight wooden horse head on a short hand stick, operating snapping jaws in time with melodeon music. · For children: A tagging game where one child plays the horse with a lightweight card head, guided by a teaser waving a soft club to tag players."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated performers hold a lightweight wooden horse head on a short hand stick, operating snapping jaws in time with melodeon music.",
+      "For children: A tagging game where one child plays the horse with a lightweight card head, guided by a teaser waving a soft club to tag players."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Linear processional path down narrow town streets or door-to-door house entries"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Integrate teaser interaction and jaw snapping.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute full processional performance with frame spins and swoops",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute full processional performance with frame spins and swoops.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic folk historian and traditional processional dancer who emphasizes physical weight, frame control, and communal festivity."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright while supporting shoulder frames, or bent forward/crouched when operating mast poles under sheets",
+      "Hands hold interior frame bars or operate jaw strings on mast sticks",
+      "Torso rotates to swing broad circular frames; back flexes to dip head low"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4 processional march.",
+      "Rhythm pattern: Driving processional pulse with accents matching jaw snaps and lunges.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Low lunge and skirt sweep",
+      "Step 2: Jaw snap mechanism pulling string on beats",
+      "Drill: Continuous 360-degree frame spinning while marching"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Skirt Swoop: The dancer swoops low, spreading the circular frame skirt to trap an onlooker beneath.",
+      "Jaw Snap: Operating a interior string to snap hinged wooden jaws in time with musical phrases.",
+      "Drill: Executing low skirt swoops safely around static targets"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid losing control of wide wooden frames in tight crowds or dropping the mast stick while crouching."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated performers hold a lightweight wooden horse head on a short hand stick, operating snapping jaws in time with melodeon music. · For children: A tagging game where one child plays the horse with a lightweight card head, guided by a teaser waving a soft club to tag players."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated performers hold a lightweight wooden horse head on a short hand stick, operating snapping jaws in time with melodeon music.",
+      "For children: A tagging game where one child plays the horse with a lightweight card head, guided by a teaser waving a soft club to tag players."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Linear processional path down narrow town streets or door-to-door house entries"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute full processional performance with frame spins and swoops.",
+      "Historical connection to English Morris dance recorded in 16th- and 17th-century iconography, including the Betley Hall window and Cambridge Fitzwilliam painting, alongside mummers' play customs.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "2/4 or 4/4 processional march",
+  "rhythm_pattern": "Driving processional pulse with accents matching jaw snaps and lunges",
+  "instruments": [
+   "melodeon",
+   "accordion",
+   "drums",
+   "fiddle",
+   "hunting horn"
+  ],
+  "vocal_style": "Shouted processional songs, traditional verse singing, and door-to-door chant exchanges",
+  "musical_form": "Strophic folk songs and repetitive march tunes",
+  "mood": [
+   "lively",
+   "boisterous",
+   "festive",
+   "dramatic"
+  ],
+  "sound_description": "A driving street soundscape dominated by rhythmic drum beats, melodeons, and accordions playing repetitive folk marches, punctuated by the sharp wooden clatter of snapping horse jaws and vocal cheers.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Hobby horse (United Kingdom). Meter 2/4 or 4/4 processional march. Rhythm pattern: Driving processional pulse with accents matching jaw snaps and lunges. Instruments: melodeon, accordion, drums, fiddle, hunting horn. Vocal style: Shouted processional songs, traditional verse singing, and door-to-door chant exchanges. Form: Strophic folk songs and repetitive march tunes. Mood: lively, boisterous, festive, dramatic. It should sound like this: A driving street soundscape dominated by rhythmic drum beats, melodeons, and accordions playing repetitive folk marches, punctuated by the sharp wooden clatter of snapping horse jaws and vocal cheers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The hobby horse disguise alters the human figure to obscure the dancer's identity completely. The Padstow Old 'Oss and Blue Ribbon 'Oss feature tall, pointed hats attached to grotesque black masks, concealing the head of the dancer carrying the broad circular shoulder frame. Minehead's rival horses—the Original Sailor's Horse, Traditional Sailor's Horse, and Town Horse—utilize boat-shaped wooden frames covered in ribbons and fabric strips, with long trailing skirts painted with rows of multicoloured roundels and tails measuring up to 7 feet (2.2 metres) long.\n\nMast-style disguises rely on natural or carved materials wrapped in fabric. The Mari Lwyd uses a horse's skull mounted on a one-metre pole covered by a long white sheet that conceals the crouched performer, often decorated with ribbons and glass eyes. The Hooden Horse of Kent utilizes a wooden head set with nails for teeth attached to a stable blanket or sacking. Settings are overwhelmingly outdoors and processional, taking place across town streets, crossroads at sunrise, house doorsteps, and village greens.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ADantzari3.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AEls_Caballets_of_Olot_2008.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AGeorge_Cruikshank_-_Tristram_Shandy%2C_Plate_V._My_Uncle_Toby_on_his_Hobby-horse.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Dantzari3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Dantzari3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Patricio Lorente / Wikimedia Commons / CC BY-SA 2.5",
+    "license": "CC BY-SA 2.5",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADantzari3.jpg",
+    "description": "Imagen de un dantzari"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Els_Caballets_of_Olot_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Els_Caballets_of_Olot_2008.jpg/1280px-Els_Caballets_of_Olot_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Wamito / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEls_Caballets_of_Olot_2008.jpg",
+    "description": "Els Cavallets (little horses) during the dance of the giants at 07.09.2008 (Great festival of Olot 2008 at the Placa Major)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/George_Cruikshank_-_Tristram_Shandy%2C_Plate_V._My_Uncle_Toby_on_his_Hobby-horse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/George_Cruikshank_-_Tristram_Shandy%2C_Plate_V._My_Uncle_Toby_on_his_Hobby-horse.jpg/1280px-George_Cruikshank_-_Tristram_Shandy%2C_Plate_V._My_Uncle_Toby_on_his_Hobby-horse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "George Cruikshank (1792–1878) / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGeorge_Cruikshank_-_Tristram_Shandy%2C_Plate_V._My_Uncle_Toby_on_his_Hobby-horse.jpg",
+    "description": "From George Cruikshank's illustrations to Laurence Sterne's Tristram Shandy.  Plate V: My Uncle Toby on his Hobby-horse.\n\nHobby-horse, in this case, refers to a particular obsession of a person. In this case, Toby and Trim get caught up with discussions of the military, to the point of acting it out. (Book IV, Chapter XVIII)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Ane_de_Bessan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Ane_de_Bessan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "anthrax5474 / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAne_de_Bessan.jpg",
+    "description": "animal totémique du village de Bessan"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Kuda_Lumping_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/62/Kuda_Lumping_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Gunawan Kartapranata / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKuda_Lumping_1.jpg",
+    "description": "Kuda Lumping also called \"Jaran Kepang\", is a traditional Javanese dance depicting a group of troops riding horses. The dance employs horse made from woven bamboo. This dance was performed on Malioboro street, Yogyakarta, during a festival."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/COLLECTIE_TROPENMUSEUM_Eerste_bedrijf_uit_een_dansvoorstelling_waarin_een_draak_met_vier_ruiters_wordt_opgevoerd_TMnr_10004817.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8b/COLLECTIE_TROPENMUSEUM_Eerste_bedrijf_uit_een_dansvoorstelling_waarin_een_draak_met_vier_ruiters_wordt_opgevoerd_TMnr_10004817.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Eerste_bedrijf_uit_een_dansvoorstelling_waarin_een_draak_met_vier_ruiters_wordt_opgevoerd_TMnr_10004817.jpg",
+    "description": "Repronegatif. Pertunjukan reog di Ponorogo pada sekitar tahun 1920-an. Penari bujangganong berdiri di sebelah kiri. Reog (atau Rajawana, \"raja hutan\") dimainkan oleh dua orang. Beberapa penari kuda kepang juga menyertai, lengkap dengan adegan kesurupan. Versi modern reog (rajawana) Ponorogo dimainkan oleh satu orang."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Abbots_Bromley_original_hobby_horse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/01/Abbots_Bromley_original_hobby_horse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "SiGarb / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAbbots_Bromley_original_hobby_horse.jpg",
+    "description": "A scan from a print of a 35mm transparency which I took at the Abbots Bromley Horn Dance in Abbots Bromley, Staffordshire, England in the mid 1970s. It shows the original medieval hobby horse (sitting down to take a rest in the early evening after a full day's dancing). Soon after this, a new hobby horse was carved, with a more \"realistic\" head."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Antrobus_Soul_Cakers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Antrobus_Soul_Cakers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "SiGarb / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAntrobus_Soul_Cakers.jpg",
+    "description": "A scan from a print of a 35mm transparency which I took of the Antrobus Soul Cakers at the end of a performance in a village hall in or near Antrobus, Cheshire, England in the mid 1970s. The Soul Cakers are a traditional group of mummers, who perform around All Soul's Day (October 31st, Hallowe'en) each year. The characters are (left to right) Beelzebub, Doctor, Black Prince, Letter-In, Dairy Doub"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Black fabric skirts whirling in narrow paved lanes",
+   "Wooden jaws snapping closed against bright ribbons",
+   "White Mari Lwyd sheet moving past doorstep lanterns",
+   "Teaser waving a padded club above moving crowds"
+  ],
+  "costume_notes": "The hobby horse disguise alters the human figure to obscure the dancer's identity completely. The Padstow Old 'Oss and Blue Ribbon 'Oss feature tall, pointed hats attached to grotesque black masks, concealing the head of the dancer carrying the broad circular shoulder frame. Minehead's rival horses—the Original Sailor's Horse, Traditional Sailor's Horse, and Town Horse—utilize boat-shaped wooden frames covered in ribbons and fabric strips, with long trailing skirts painted with rows of multicoloured roundels and tails measuring up to 7 feet (2.2 metres) long.\n\nMast-style disguises rely on natural or carved materials wrapped in fabric. The Mari Lwyd uses a horse's skull mounted on a one-metre pole covered by a long white sheet that conceals the crouched performer, often decorated with ribbons and glass eyes. The Hooden Horse of Kent utilizes a wooden head set with nails for teeth attached to a stable blanket or sacking. Settings are overwhelmingly outdoors and processional, taking place across town streets, crossroads at sunrise, house doorsteps, and village greens.",
+  "setting_notes": "Hobby horse observances mark key points in the seasonal calendar, split primarily between spring fertility rites and midwinter luck-bringing rituals. May Day celebrations in Padstow and Minehead welcome the return of spring, with the horses' visits traditionally believed to bring good luck to the community. In Minehead, horses salute the sunrise at town crossroads on May Day morning and take part in \"The Bootie\" ceremony in the Cher district on 3 May.\n\nMidwinter customs—including Soul-caking in Cheshire, Hoodening in Kent, and the Mari Lwyd in Wales—operate as luck-bringing, door-to-door visitations around Christmas, New Year, and All Souls' Day. The dramatic death and resurrection pattern, as seen in the Poor Old Horse ritual at Richmond or the restored *Hunting of the Earl of Rone* custom in Combe Martin, enacts symbolic death, rebirth, and communal purification. Modern festivals like Penzance's Mazey Eve have adapted historic figures such as Penglaz to midsummer celebrations.",
+  "map": {
+   "country": "United Kingdom",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "40 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 40,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "uno dos",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "follow_along",
+   "full_demo",
+   "slow_practice",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed reference footage",
+  "notable figures"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hobby_horse",
+  "https://www.wikidata.org/wiki/Q5874964"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "9ef0efc89920244bc09a051742fbed0852a7fe8cabefaf0713288d88b51259b5",
+ "hero_checked": null
+}

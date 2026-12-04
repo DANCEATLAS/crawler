@@ -353,284 +353,31 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 11,
   "of": 15,
   "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
-   "footwork_counts": "lesson",
-   "signature_moves": "lesson",
    "sound": "performance",
-   "mistakes": "lesson",
-   "study_video": "lesson"
+   "study_video": "performance"
   }
  },
- "lessons": [
-  {
-   "youtube_id": "fMEBZ59AQLk",
-   "url": "https://www.youtube.com/watch?v=fMEBZ59AQLk",
-   "title": "How to do The Reject Step (Hip Hop Dance Moves Tutorial) | Mihran Kirakosian",
-   "channel": "MihranTV",
-   "analysed_on": "2026-11-11",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "5-6-7-8",
-   "parts": [
-    {
-     "t": "0:04",
-     "seconds": 4,
-     "segment": "intro",
-     "note": "The teacher introduces himself and the dance step."
-    },
-    {
-     "t": "0:21",
-     "seconds": 21,
-     "segment": "full_demo",
-     "note": "The teacher performs the full step with music."
-    },
-    {
-     "t": "0:27",
-     "seconds": 27,
-     "segment": "breakdown",
-     "note": "The teacher breaks down the step into two parts, starting with the left leg."
-    },
-    {
-     "t": "4:07",
-     "seconds": 247,
-     "segment": "music_practice",
-     "note": "The teacher practices the step with music at different tempos."
-    }
-   ],
-   "steps": [
-    {
-     "name": "The Reject",
-     "counts": "1-2",
-     "description": "A hop-based step involving alternating leg kicks and jumps."
-    }
-   ],
-   "cues": [
-    "jump back on the left leg",
-    "kick the right leg up",
-    "take the right leg back",
-    "hop forward with the left leg"
-   ],
-   "images": [
-    "jumping within yourself"
-   ],
-   "teacher_style": "The teacher uses a direct, instructional approach, focusing on breaking down the movement into simple, repeatable segments. He maintains a consistent, encouraging tone throughout the tutorial, emphasizing the importance of rhythm and body momentum.",
-   "distinctive_method": "The teacher uses a mirrored video format throughout the entire tutorial to facilitate easier learning for the viewer.",
-   "what_works": [
-    "The video is mirrored, which makes it easier to follow along.",
-    "The teacher breaks the movement down into two distinct parts.",
-    "The teacher repeats the steps multiple times."
-   ],
-   "what_hinders": [
-    "The lack of verbal cues for the upper body movement."
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 10,
-     "topic": "teaching",
-     "observation": "The teacher stands in a studio and speaks directly to the camera.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 21,
-     "end_s": 26,
-     "topic": "movement",
-     "observation": "The teacher performs the step while moving across the floor.",
-     "viewpoint": "side",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 34,
-     "end_s": 36,
-     "topic": "movement",
-     "observation": "The teacher jumps back on his left leg and kicks his right leg forward.",
-     "viewpoint": "mirror",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 103,
-     "end_s": 105,
-     "topic": "movement",
-     "observation": "Close-up of the teacher's feet performing the step.",
-     "viewpoint": "mirror",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 313,
-     "end_s": 315,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the full body movement of the step.",
-     "viewpoint": "mirror",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 407,
-     "end_s": 410,
-     "topic": "teaching",
-     "observation": "The teacher prepares to practice the step with music.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "tysp6EmbyUg",
-   "url": "https://www.youtube.com/watch?v=tysp6EmbyUg",
-   "title": "How to Jerk in 2021 | Dance Tutorial",
-   "channel": "Lord Hec",
-   "analysed_on": "2026-11-16",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "5-6-7-8 / and-1-and-2",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "full_demo",
-     "note": "Teacher performs a high-energy Jerk routine with various steps."
-    },
-    {
-     "t": "0:07",
-     "seconds": 7,
-     "segment": "intro",
-     "note": "Teacher introduces himself and the goal of the tutorial."
-    },
-    {
-     "t": "0:24",
-     "seconds": 24,
-     "segment": "breakdown",
-     "note": "Introduction of the three main moves, starting with the Reject."
-    },
-    {
-     "t": "1:06",
-     "seconds": 66,
-     "segment": "slow_practice",
-     "note": "Practicing the Reject step with counts."
-    },
-    {
-     "t": "4:25",
-     "seconds": 265,
-     "segment": "breakdown",
-     "note": "Introduction and breakdown of the Pin Drop."
-    },
-    {
-     "t": "7:01",
-     "seconds": 421,
-     "segment": "breakdown",
-     "note": "Introduction and breakdown of the Sway."
-    }
-   ],
-   "steps": [
-    {
-     "name": "The Reject",
-     "counts": "and-1-and-2",
-     "description": "A backward-moving step where one leg kicks back while the other hops forward."
-    },
-    {
-     "name": "The Pin Drop",
-     "counts": "1-2",
-     "description": "A descent to the floor where one leg tucks behind the other knee, followed by a spin back up."
-    },
-    {
-     "name": "The Sway",
-     "counts": "1-2-3-4",
-     "description": "A rhythmic rocking motion involving opening and closing the knees while descending."
-    }
-   ],
-   "cues": [
-    "and-1",
-    "swap",
-    "around town",
-    "spin up",
-    "rock with me"
-   ],
-   "images": [
-    "reverse running man",
-    "clean bean recipe",
-    "around town"
-   ],
-   "common_mistakes": [
-    "leaning forward or diagonal during the pin drop instead of to the side",
-    "landing flat on the foot during the pin drop before building ankle strength"
-   ],
-   "safety": [
-    "Advice to tap the floor for support during the pin drop if ankle strength is not yet developed."
-   ],
-   "teacher_style": "The teacher uses a high-energy, enthusiastic approach with frequent verbal encouragement and sound effects. He breaks down complex movements into simple components before demonstrating them at full speed.",
-   "distinctive_method": "The teacher uses a 'reverse running man' comparison to explain the mechanics of the Reject, helping students relate a new move to a familiar one.",
-   "what_works": [
-    "Clear breakdown of weight transfer and foot placement.",
-    "Use of multiple camera angles to show the back and side views of complex moves."
-   ],
-   "what_hinders": [
-    "High-speed transitions between talking and dancing can be distracting.",
-    "Frequent use of slang and sound effects might obscure technical instructions for some learners."
-   ],
-   "evidence": [
-    {
-     "start_s": 32,
-     "end_s": 45,
-     "topic": "teaching",
-     "observation": "Teacher demonstrates the Reject at full speed then breaks it down to the 'and' count.",
-     "viewpoint": "front",
-     "cannot_infer": "exact weight distribution during the hop",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 118,
-     "end_s": 135,
-     "topic": "movement",
-     "observation": "Teacher shows the foot swap transition in the Reject step.",
-     "viewpoint": "front",
-     "cannot_infer": "pressure on the back foot",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 342,
-     "end_s": 358,
-     "topic": "teaching",
-     "observation": "Teacher compares the Reject to the Running Man to illustrate the rhythm.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 435,
-     "end_s": 455,
-     "topic": "movement",
-     "observation": "Teacher demonstrates the leg tuck and side lean for the Pin Drop.",
-     "viewpoint": "front and side",
-     "cannot_infer": "knee strain level",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
  "performances": [
   {
    "youtube_id": "TZdvihA7Y1A",
@@ -671,11 +418,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/the-jerk.json"
  },
- "fingerprint": "ba27a3ae2218167e",
- "updated": "2026-11-25"
+ "fingerprint": "b34d21223a1accf8",
+ "updated": "2026-12-04"
 }

@@ -50,5 +50,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-04T20:52:31Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group of men performing a traditional Slovak Odzemek dance.",
+    "why": "The video features men in traditional attire using shepherd's axes, performing characteristic leaps, squats, and footwork consistent with the Odzemek dance style.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

@@ -1,0 +1,119 @@
+{
+ "youtube_id": "vySNZKVK2xY",
+ "slug": "voguing",
+ "dance": "Vogue",
+ "title": "Vogue fem basic pt.1",
+ "channel": "Koppi Mizrahi",
+ "viewer_ratio": 9.0,
+ "analysed_at": "2026-12-04T20:06:08Z",
+ "url": "https://www.youtube.com/watch?v=vySNZKVK2xY",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher provides clear, step-by-step instructions for basic hand movements. She maintains a friendly and encouraging tone throughout the tutorial.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "The teacher introduces herself and the purpose of the video."
+   },
+   {
+    "t": "0:13",
+    "segment": "breakdown",
+    "note": "The teacher breaks down the basic hand movements."
+   },
+   {
+    "t": "1:38",
+    "segment": "follow_along",
+    "note": "The teacher performs the full sequence of hand movements."
+   }
+  ],
+  "counting_scheme": "1-2-3-4",
+  "cues": [
+   "Relax your hands",
+   "Keep open your fingers",
+   "Make your hands look bigger",
+   "Don't hide your face"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Hiding the face with hands"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Hand movements",
+    "counts": "1-2-3-4",
+    "description": "A series of hand movements involving crossing and opening the arms."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear verbal instructions",
+    "Slow demonstration of movements"
+   ],
+   "what_hinders": [
+    "Lack of music"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:16",
+    "text": "Relax your hand, make your hand really relaxed."
+   },
+   {
+    "t": "0:20",
+    "text": "Keep open your fingers like this to make your hand look bigger."
+   },
+   {
+    "t": "0:33",
+    "text": "Make sure your hands go around your face, don't hide your face like this."
+   },
+   {
+    "t": "1:50",
+    "text": "Isn't it easy?"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "The teacher speaks directly to the camera, explaining the lesson.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 13,
+    "end_s": 30,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the hand movements, crossing and opening her arms.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher focuses exclusively on hand movements, emphasizing the importance of hand placement relative to the face."
+ },
+ "attempts": 1
+}

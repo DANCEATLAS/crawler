@@ -167,5 +167,66 @@
   ],
   "distinctive_method": "Use of split-screen comparison to directly contrast correct posture and eye-line against common mistakes."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-04T20:10:10Z",
+  "window": {
+   "start_s": 130,
+   "end_s": 610,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The video provides tips on posture, gaze, hand positions, and leg extension for Hopak dancing rather than teaching a full sequence of steps.",
+    "cannot_tell": "none",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "02:15",
+      "name": "Squat prep",
+      "counts": "",
+      "feet": "Feet shoulder-width apart, knees bent into a deep squat",
+      "body": "Back straight, hands on knees"
+     },
+     {
+      "t": "02:20",
+      "name": "Squat jump",
+      "counts": "",
+      "feet": "Jump from a deep squat position",
+      "body": "Arms extended forward"
+     },
+     {
+      "t": "03:14",
+      "name": "Squat kick",
+      "counts": "",
+      "feet": "From a deep squat, extend one leg forward, then the other",
+      "body": "Back straight, arms crossed in front of chest"
+     },
+     {
+      "t": "05:50",
+      "name": "Squat kick with stretched legs",
+      "counts": "",
+      "feet": "From a deep squat, extend one leg forward, then the other, keeping legs straight",
+      "body": "Back straight, arms crossed in front of chest"
+     }
+    ],
+    "pattern": "The dance consists of a series of squat-based movements, including jumps and kicks, performed with a straight back and specific arm positions.",
+    "cannot_tell": "The video does not provide specific counts or a rhythmic breakdown, and the teacher does not count aloud.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

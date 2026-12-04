@@ -300,10 +300,122 @@
   ],
   "via": {
    "signature_moves": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "XicfyLrBnrU",
+   "url": "https://www.youtube.com/watch?v=XicfyLrBnrU",
+   "title": "Видео урок Цыганочка с выходом",
+   "channel": "SergeyKuzovchikov",
+   "analysed_on": "2026-12-04",
+   "level": "beginner",
+   "language": "Russian",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:02",
+     "seconds": 2,
+     "segment": "intro",
+     "note": "Introduction of the teacher and the dance name"
+    },
+    {
+     "t": "0:28",
+     "seconds": 28,
+     "segment": "breakdown",
+     "note": "Counting up to four demonstration"
+    },
+    {
+     "t": "0:39",
+     "seconds": 39,
+     "segment": "breakdown",
+     "note": "First step breakdown without music"
+    },
+    {
+     "t": "1:03",
+     "seconds": 63,
+     "segment": "music_practice",
+     "note": "First step practice with music"
+    },
+    {
+     "t": "1:39",
+     "seconds": 99,
+     "segment": "breakdown",
+     "note": "Second step breakdown without music"
+    },
+    {
+     "t": "1:51",
+     "seconds": 111,
+     "segment": "music_practice",
+     "note": "Second step practice with music"
+    },
+    {
+     "t": "2:16",
+     "seconds": 136,
+     "segment": "breakdown",
+     "note": "Third step breakdown without music"
+    },
+    {
+     "t": "2:49",
+     "seconds": 169,
+     "segment": "music_practice",
+     "note": "Third step practice with music"
+    },
+    {
+     "t": "4:20",
+     "seconds": 260,
+     "segment": "recap",
+     "note": "Review of previous lesson and combining steps with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Основной шаг",
+     "counts": "1-2-3-4",
+     "description": "Stepping and tapping heels with arm movements"
+    }
+   ],
+   "cues": [
+    "Раз, два, три, четыре"
+   ],
+   "teacher_style": "The instructor explains steps clearly with spoken instructions and demonstrates them facing the camera. He breaks down movements into simple counts and adds musical accompaniment.",
+   "distinctive_method": "Breaking down counts separately from the music before combining steps with musical accompaniment.",
+   "what_works": [
+    "Clear counting",
+    "Step-by-step breakdown without music before practicing with music"
+   ],
+   "what_hinders": [
+    "Limited camera angles"
+   ],
+   "evidence": [
+    {
+     "start_s": 29,
+     "end_s": 37,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates counting aloud from one to four with hand gestures",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 44,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "Teacher performs steps with arm extensions and heel taps",
+     "viewpoint": "front",
+     "cannot_infer": "full lower body mechanics due to framing",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "pu9d8aqZsXc",
@@ -363,6 +475,6 @@
   "polished": false,
   "file": "episodes/tsyganochka.json"
  },
- "fingerprint": "b2ba21e1ab0c80da",
- "updated": "2026-12-02"
+ "fingerprint": "6fa081d9fe05d9c0",
+ "updated": "2026-12-04"
 }

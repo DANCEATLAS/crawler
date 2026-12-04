@@ -179,5 +179,87 @@
   ],
   "distinctive_method": "The teacher uses the 'rule of opposition' as a core principle for teaching the coordination of arms and legs."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-04T20:11:45Z",
+  "window": {
+   "start_s": 31,
+   "end_s": 511,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "3:12",
+      "name": "Walk",
+      "counts": "",
+      "feet": "Step in a straight line, one foot directly in front of the other on toes.",
+      "body": "Keep hips engaged with slight foot twist, avoiding wide stances."
+     }
+    ],
+    "pattern": "Basic catwalk pattern combines level, hip swings, opposition arms, and straight-line toe-walking, repeating across counts.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "3:45",
+      "name": "Basic Catwalk",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Step one foot in front of the other on toes, in a straight line",
+      "body": "Arms move in opposition to the feet, hips sway to the sides"
+     },
+     {
+      "t": "4:36",
+      "name": "Slow Catwalk",
+      "counts": "1-2-3-4",
+      "feet": "Step on every other beat",
+      "body": "Draw out the movement to make it smooth and flowy"
+     },
+     {
+      "t": "5:06",
+      "name": "Fast Catwalk",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Step on every beat",
+      "body": "Arms move in opposition to the feet"
+     },
+     {
+      "t": "5:21",
+      "name": "In-place Catwalk",
+      "counts": "1-2-3-4",
+      "feet": "Step in the same position, not switching feet",
+      "body": "Arms move in opposition to the feet"
+     }
+    ],
+    "pattern": "The basic catwalk is a straight line of steps, which can be varied by changing the speed or the arm movements.",
+    "cannot_tell": "The exact tempo of the music is not provided.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ },
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-04T20:50:02Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a tutorial on the catwalk element of Vogue Femme",
+    "why": "The catwalk is one of the five core elements of Vogue Femme, a recognized style of the dance described.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

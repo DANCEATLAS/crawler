@@ -1,6 +1,6 @@
 {
  "slug": "bitti-harey",
- "qc_at": "2026-11-15T17:54:27Z",
+ "qc_at": "2026-12-04T19:30:16Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'ceremon', 'possession', 'spirit']"
+   "detail": "sacred=False cues=['ritual', 'ceremon', 'possession', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,13 @@
   "verdict": "publish",
   "notes": "The profile is highly accurate and well-sourced. It correctly identifies the dance as a living tradition while being transparent about the lack of documented choreographic detail, which is preferable to inventing steps. It maintains cultural sensitivity by distinguishing between social dance and ritual contexts."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "sections_filled",
-  "judge_score=8.55",
-  "sacred"
+  "judge_score=8.55"
  ],
  "citation": {
   "claims": 7,

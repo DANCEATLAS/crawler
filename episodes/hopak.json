@@ -2,7 +2,7 @@
  "slug": "hopak",
  "name": "Hopak",
  "pack_version": "e2",
- "built_at": "2026-12-03T14:33:23Z",
+ "built_at": "2026-12-04T21:12:57Z",
  "researched_at": "2026-12-02T07:51:50Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -272,7 +272,7 @@
       "Drill: Rhythmic stepping"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 10",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -315,9 +315,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Teachers of this dance warn against: the teacher warns against training on hard surfaces to prevent broken ankles",
       "Teachers of this dance warn against: dancing with curved back",
-      "Teachers of this dance warn against: looking down at feet",
-      "Teachers of this dance warn against: blocking space between knees and stomach with hands"
+      "Teachers of this dance warn against: looking down at feet"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -421,7 +421,7 @@
       "Drill: Pair movement"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 10",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -467,9 +467,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Teachers of this dance warn against: the teacher warns against training on hard surfaces to prevent broken ankles",
       "Teachers of this dance warn against: dancing with curved back",
-      "Teachers of this dance warn against: looking down at feet",
-      "Teachers of this dance warn against: blocking space between knees and stomach with hands"
+      "Teachers of this dance warn against: looking down at feet"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -573,7 +573,7 @@
       "Drill: Squatting mechanics"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 10",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -618,9 +618,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Teachers of this dance warn against: the teacher warns against training on hard surfaces to prevent broken ankles",
       "Teachers of this dance warn against: dancing with curved back",
-      "Teachers of this dance warn against: looking down at feet",
-      "Teachers of this dance warn against: blocking space between knees and stomach with hands"
+      "Teachers of this dance warn against: looking down at feet"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -800,19 +800,24 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
-   "views used by most teachers: side, front",
-   "tempo progression: slow → full"
+   "views used by most teachers: front, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 10"
   ],
   "cues": [
+   "kick to the side",
+   "move your left foot",
+   "squat like you normally would",
    "always straight back",
    "always look in front of you"
   ],
   "common_mistakes": [
+   "the teacher warns against training on hard surfaces to prevent broken ankles",
    "dancing with curved back",
    "looking down at feet",
    "blocking space between knees and stomach with hands"
@@ -820,9 +825,20 @@
   "segment_order": [
    "intro",
    "warmup",
-   "breakdown"
+   "breakdown",
+   "layering"
   ],
   "steps_as_taught": [
+   {
+    "name": "Cossack squat",
+    "counts": "",
+    "description": "A squatting movement where one leg is extended to the side."
+   },
+   {
+    "name": "Side kick",
+    "counts": "",
+    "description": "A kick performed from a squatting position with the heel on the ground."
+   },
    {
     "name": "Warm-up lunges",
     "counts": "",
@@ -848,6 +864,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "e6dfe1bd981548c844b1ebeb1e3c785056c443f004a6d433b42dbfec8d5c9968",
+ "input_fingerprint": "c481cda65c48a5d37ac91fe80c1bcb76df97566dfc5be06fcf8a5b3567e40671",
  "hero_checked": "pass"
 }

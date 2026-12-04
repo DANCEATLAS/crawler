@@ -303,281 +303,51 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 5,
   "of": 15,
   "missing": [
    {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "formation",
+    "label": "formation and use of space"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
+    "key": "sound",
+    "label": "the instruments and what the music sounds like"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   }
-  ],
-  "via": {
-   "footwork_counts": "lesson",
-   "posture": "performance",
-   "arms": "performance",
-   "formation": "performance",
-   "signature_moves": "lesson",
-   "rhythm": "lesson",
-   "sound": "performance",
-   "lesson_plan": "lesson",
-   "study_video": "lesson"
-  }
- },
- "lessons": [
-  {
-   "youtube_id": "0-zNYiHo8TE",
-   "url": "https://www.youtube.com/watch?v=0-zNYiHo8TE",
-   "title": "10-Minute Salsa Pop Fusion Dance Workout With Luis Cervantes | POPSUGAR FITNESS",
-   "channel": "PS Fit ",
-   "analysed_on": "2026-11-22",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "5-6-7-8",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "intro",
-     "note": "The teacher introduces himself and his two assistants."
-    },
-    {
-     "t": "0:16",
-     "seconds": 16,
-     "segment": "breakdown",
-     "note": "The teacher breaks down the first salsa-inspired steps."
-    },
-    {
-     "t": "0:34",
-     "seconds": 34,
-     "segment": "slow_practice",
-     "note": "The teacher leads the class through the steps at a slower tempo."
-    },
-    {
-     "t": "1:01",
-     "seconds": 61,
-     "segment": "music_practice",
-     "note": "The class practices the steps with music."
-    },
-    {
-     "t": "3:13",
-     "seconds": 193,
-     "segment": "breakdown",
-     "note": "The teacher introduces and breaks down a new step, the grapevine."
-    },
-    {
-     "t": "7:27",
-     "seconds": 447,
-     "segment": "breakdown",
-     "note": "The teacher introduces the final step, a 'party' arm movement."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Salsa basic",
-     "counts": "1-2-3-4-5-6-7-8",
-     "description": "A basic step involving rocking the hips and stepping side to side."
-    },
-    {
-     "name": "Grapevine",
-     "counts": "1-2-3-4",
-     "description": "A step involving stepping back and popping the leg."
-    },
-    {
-     "name": "Party arms",
-     "counts": "1-2-3-4",
-     "description": "An arm movement involving pumping the arms in a party-like motion."
-    }
-   ],
-   "cues": [
-    "Rock those hips",
-    "Let it feel good",
-    "Pick it up",
-    "Double time",
-    "Drop it down",
-    "Keep it working"
-   ],
-   "images": [
-    "Sometimes I think I'm a rapper or something"
-   ],
-   "teacher_style": "The teacher is high-energy and encouraging, frequently praising his students and emphasizing the importance of having fun. He uses a mix of verbal cues and physical demonstrations to guide the class through the choreography.",
-   "distinctive_method": "The teacher frequently uses the phrase 'make it yours' to encourage students to add their own personal flair to the movements.",
-   "what_works": [
-    "The teacher breaks down the steps clearly and uses simple, repetitive movements.",
-    "The teacher's high energy and positive attitude make the lesson engaging and easy to follow."
-   ],
-   "what_hinders": [
-    "The fast pace of the music and the quick transitions between steps might be challenging for some beginners."
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 10,
-     "topic": "teaching",
-     "observation": "The teacher introduces himself and his assistants, setting a welcoming tone.",
-     "viewpoint": "front",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 16,
-     "end_s": 26,
-     "topic": "movement",
-     "observation": "The teacher demonstrates the basic salsa step, emphasizing hip movement.",
-     "viewpoint": "front",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 34,
-     "end_s": 44,
-     "topic": "teaching",
-     "observation": "The teacher leads the class through the steps at a slower tempo, providing verbal cues.",
-     "viewpoint": "front",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 101,
-     "end_s": 111,
-     "topic": "movement",
-     "observation": "The class practices the steps with music, showing the full choreography.",
-     "viewpoint": "front",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 193,
-     "end_s": 203,
-     "topic": "teaching",
-     "observation": "The teacher breaks down a new step, the grapevine, and demonstrates it.",
-     "viewpoint": "front",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 447,
-     "end_s": 457,
-     "topic": "teaching",
-     "observation": "The teacher introduces the final step, a 'party' arm movement, and demonstrates it.",
-     "viewpoint": "front",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "4hB5m2ErOTo",
-   "url": "https://www.youtube.com/watch?v=4hB5m2ErOTo",
-   "title": "Online Jazz Fusion Dance Class! (LEARN COMBO AT HOME) Beginner/Int. Ava Chappell Choreography",
-   "channel": "avamayvibes",
-   "analysed_on": "2026-11-21",
-   "level": "intermediate",
-   "language": "English",
-   "counting_scheme": "5-6-7-8",
-   "parts": [
-    {
-     "t": "0:09",
-     "seconds": 9,
-     "segment": "intro",
-     "note": "welcoming viewers back and introducing the combination"
-    },
-    {
-     "t": "2:12",
-     "seconds": 132,
-     "segment": "breakdown",
-     "note": "breaking down the starting position and first movements"
-    },
-    {
-     "t": "7:02",
-     "seconds": 422,
-     "segment": "music_practice",
-     "note": "practicing the combination with music"
-    }
-   ],
-   "steps": [
-    {
-     "name": "jazz fusion opening combo",
-     "counts": "5-6-7-8",
-     "description": "starting with feet apart and head down, moving into upper body and arm accents"
-    }
-   ],
-   "cues": [
-    "down, down, baby",
-    "hit, hit",
-    "squeeze your butt"
-   ],
-   "teacher_style": "The instructor guides students step by step through jazz fusion choreography, emphasizing musicality and emotional expression. She demonstrates the moves clearly while breaking down counts and accents.",
-   "distinctive_method": "frequent use of song lyrics as direct counts for the choreography",
-   "what_works": [
-    "breaking down movements slowly before adding music",
-    "repeating sections multiple times"
-   ],
-   "what_hinders": [
-    "the pace is quite fast for beginners"
-   ],
-   "evidence": [
-    {
-     "start_s": 211,
-     "end_s": 220,
-     "topic": "teaching",
-     "observation": "teacher explaining starting posture and feet placement facing forward",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "exact weight distribution",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "82R915KChps",
-   "url": "https://www.youtube.com/watch?v=82R915KChps",
-   "analysed_on": "2026-11-21",
-   "observation": {
-    "setting": "Outdoor paved courtyard with grass and trees in the background, with seated audience members watching a school or community event",
-    "dancers": "A group of young female dancers, mostly teenagers or older children",
-    "formation_and_space": "Initially standing in lines, later shifting into smaller groups and circles; they travel across the courtyard area",
-    "posture": "Upright torso, slightly bent knees with body weight shifting between feet",
-    "footwork": "Stepping side to side, gentle heel digs, and small steps timed to the beat; exact weight transfer cannot be fully verified due to video resolution",
-    "arms_and_hands": "Arms held near the chest or extended out to the sides, hands clapping or holding small round flat props (plates/cymbals)",
-    "hips_and_torso": "Torso remains relatively upright with minimal isolated hip movement",
-    "partnering": "None in lines; brief hand-holding in small circles",
-    "levels_jumps_turns": "Dancers lower into a crouch/squat position briefly and perform circular turns",
-    "costume_and_props": "Red long-sleeved tops, draped cream or yellow garments/saris with red and black borders, patterned skirts, beaded necklaces, and some wear elaborate headdresses; holding small round metallic plates or cymbals",
-    "cannot_infer": "Exact foot placement subtleties and weight shifts are partially obscured by long garments and low-resolution video sampling",
-    "music_heard": {
-     "instruments": [
-      "percussion",
-      "synthesizer"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 17,
-      "end_s": 25,
-      "what": "Dancers clap their hands rhythmically while holding arms up near their chest in a lined formation"
-     },
-     {
-      "start_s": 42,
-      "end_s": 49,
-      "what": "Dancers lower themselves into a low crouch while keeping their arms raised high above their heads"
-     }
-    ]
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  }
- ],
+  ]
+ },
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -587,6 +357,6 @@
   "polished": false,
   "file": "episodes/fusion-dance.json"
  },
- "fingerprint": "d377f5c3ff5c8a2a",
- "updated": "2026-11-24"
+ "fingerprint": "f9369e8f6fd83e9d",
+ "updated": "2026-12-04"
 }

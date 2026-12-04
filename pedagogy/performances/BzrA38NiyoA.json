@@ -56,16 +56,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:34:00Z",
+  "asked_at": "2026-12-04T20:36:20Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "a line dance fitness or party routine",
     "why": "The Hustle is a partner dance, whereas this video shows a line dance with no physical contact between dancers.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A 1970s line dance or disco party routine",
+    "why": "The video shows four people dancing in a single line without touching or partnering, which contradicts the core partner nature of Hustle.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
+  "verdict": "another"
  },
  "status_before_identity": "ok"
 }

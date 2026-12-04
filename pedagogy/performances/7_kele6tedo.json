@@ -3,7 +3,7 @@
  "slug": "sirtaki",
  "dance": "Sirtaki",
  "kind": "performance",
- "analysed_at": "2026-12-02T04:59:51Z",
+ "analysed_at": "2026-12-04T20:24:39Z",
  "url": "https://www.youtube.com/watch?v=7_kele6tedo",
  "identity_card": true,
  "observation_window": {
@@ -13,6 +13,43 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "failed",
- "attempts": 1
+ "status": "ok",
+ "observation": {
+  "setting": "A formal indoor event, likely a wedding reception, with guests seated at tables and a live band on a stage.",
+  "dancers": "A group of five men, initially in a line, later joined by others.",
+  "formation_and_space": "A line formation, with dancers holding each other's shoulders, moving across the dance floor.",
+  "posture": "Upright torso, with knees slightly bent during the faster, hopping sections.",
+  "footwork": "Starts with slow, rhythmic steps, transitioning into faster, hopping, and kicking steps that align with the accelerating music tempo.",
+  "arms_and_hands": "Dancers have their arms extended and hands resting on the shoulders of the person next to them.",
+  "hips_and_torso": "The torso remains relatively stable, with some slight swaying and leaning during the faster movements.",
+  "partnering": "The dancers are connected in a line by holding each other's shoulders.",
+  "levels_jumps_turns": "The dance includes hops, small leaps, and occasional deeper knee bends.",
+  "costume_and_props": "The men are wearing formal attire, including dress shirts, vests, and dress pants.",
+  "cannot_infer": "The exact foot placement and weight transfer are difficult to determine due to the camera angles and the speed of the movements.",
+  "music_heard": {
+   "instruments": [
+    "bouzouki",
+    "guitar",
+    "drums",
+    "keyboard"
+   ],
+   "vocals": "none",
+   "tempo_feel": "accelerating",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 12,
+    "end_s": 20,
+    "what": "The transition from slow, rhythmic steps to faster, more energetic hopping and kicking."
+   },
+   {
+    "start_s": 240,
+    "end_s": 250,
+    "what": "Dancers perform a series of synchronized hops and kicks while maintaining their shoulder-to-shoulder hold."
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 2
 }

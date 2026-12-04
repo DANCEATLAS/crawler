@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "foxtrot-usa",
  "name": "Foxtrot",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -132,6 +132,7 @@
    }
   ],
   "related_slugs": [
+   "quickstep-england",
    "waltz",
    "tango",
    "lindy-hop",
@@ -384,16 +385,11 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "posture",
-    "label": "posture"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
+   "posture": "performance",
    "study_video": "lesson"
   }
  },
@@ -787,6 +783,64 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "Oo9nLGzw5hQ",
+   "url": "https://www.youtube.com/watch?v=Oo9nLGzw5hQ",
+   "analysed_on": "2026-12-04",
+   "observation": {
+    "setting": "A large polished wooden dance floor on a stage with a live audience seated around the perimeter, red lighting, and a large red circular backdrop resembling a sun or moon.",
+    "dancers": "One couple: a man and a woman",
+    "formation_and_space": "Couples dancing together, moving progressively counter-clockwise and around the stage floor.",
+    "posture": "Erect, upright ballroom posture with extended spines and engaged torso.",
+    "footwork": "Gliding, progressive steps traveling across the floor, incorporating heel and toe leads as typical in ballroom movement; rapid footwork obscured by long dresses and camera angles.",
+    "arms_and_hands": "Standard ballroom hold with arms extended and curved, occasionally opening into separate hand holds or single-hand extensions.",
+    "hips_and_torso": "Controlled torso with subtle swaying and shaping, maintaining frame while bending or turning.",
+    "partnering": "Paired in closed and open ballroom holds, with continuous contact, lead-follow dynamics, and cooperative turns and dips.",
+    "levels_jumps_turns": "Frequent spins, turns, and occasional dips or lifts.",
+    "costume_and_props": "The woman wears a black sequined dress with fringe and long black gloves; the man wears a black tuxedo with bow tie.",
+    "cannot_infer": "Exact foot placement details and ankle articulation are obscured by camera angles, lighting shadows, and the woman's long dress.",
+    "music_heard": {
+     "instruments": [
+      "vocals",
+      "piano",
+      "horns",
+      "percussion"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 17,
+      "end_s": 22,
+      "what": "Gliding progressive step in closed ballroom hold moving across the floor"
+     },
+     {
+      "start_s": 50,
+      "end_s": 54,
+      "what": "Continuous circular turn together in closed frame"
+     },
+     {
+      "start_s": 109,
+      "end_s": 115,
+      "what": "Separated shadow positioning with parallel arm and body styling"
+     },
+     {
+      "start_s": 119,
+      "end_s": 125,
+      "what": "Final dramatic high leg extension dip pose held statically"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -796,6 +850,6 @@
   "polished": false,
   "file": "episodes/foxtrot-usa.json"
  },
- "fingerprint": "6a3a12041f24c364",
- "updated": "2026-12-03"
+ "fingerprint": "62793588ffb6d3f3",
+ "updated": "2026-12-04"
 }

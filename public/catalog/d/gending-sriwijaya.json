@@ -423,10 +423,65 @@
   ],
   "via": {
    "rhythm": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "o3khvkbDV3Y",
+   "url": "https://www.youtube.com/watch?v=o3khvkbDV3Y",
+   "title": "TARI GENDING SRIWIJAYA (Palembang) | TUTORIAL TARI TRADISIONAL",
+   "channel": "Kamubisatari",
+   "analysed_on": "2026-12-04",
+   "level": "beginner",
+   "language": "id",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title screen for Gending Sriwijaya Palembang"
+    },
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "full_demo",
+     "note": "Full demonstration of the dance choreography to traditional music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Gending Sriwijaya routine",
+     "description": "Traditional Palembang welcoming dance featuring intricate hand gestures and graceful footwork."
+    }
+   ],
+   "teacher_style": "The instructor performs the Gending Sriwijaya dance choreography step by step in a continuous demonstration without spoken instructions or voiceovers. The video relies purely on visual execution of traditional hand and foot movements.",
+   "distinctive_method": "Silent tutorial video featuring only demonstration of the dance choreography without any spoken breakdown or verbal instruction.",
+   "what_works": [
+    "Clear, unobstructed view of the full body against a neutral background"
+   ],
+   "what_hinders": [
+    "Complete lack of spoken breakdown, counting, or verbal instruction"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 12,
+     "topic": "movement",
+     "observation": "Dancer in white t-shirt and traditional patterned sarong performs hand gestures and footwork facing front",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact foot placement details due to camera distance",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "1BQM836-e84",
@@ -480,6 +535,6 @@
   "polished": false,
   "file": "episodes/gending-sriwijaya.json"
  },
- "fingerprint": "0494fcf2a3a33e31",
- "updated": "2026-12-02"
+ "fingerprint": "7bc6dd71868bbcbe",
+ "updated": "2026-12-04"
 }

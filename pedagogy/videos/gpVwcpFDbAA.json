@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The male and female instructors present information through a series of spoken segments while cutting to B-roll footage of dancers in country venues. They break down definitions, rhythms, and styles of various country dances in an enthusiastic and informative manner.",
   "language": "English",
@@ -165,15 +165,22 @@
  },
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:41:29Z",
+  "asked_at": "2026-12-04T20:43:08Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "Modern country-western partner and line dancing styles",
     "why": "The video teaches country-western dance styles like Two Step and West Coast Swing, which are distinct from the historical English country dance tradition.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "modern country-western partner and line dances",
+    "why": "The video teaches modern country-western dances like Two Step, Country Swing, and West Coast Swing, not the traditional British Isles country dance.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
- }
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

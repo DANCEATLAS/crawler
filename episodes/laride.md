@@ -1,6 +1,6 @@
 # Laridé — episode pack
 
-*Status: draft · built 2026-12-03 · judge 8.55 · 4/4 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 8.55 · 4/4 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the how-it-is-danced section; signature moves; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -291,7 +291,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 196 tutorial(s) of the folk-circle family studied · videos studied: 196
+Source: 200 tutorial(s) of the folk-circle family studied · videos studied: 200
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; putar; 1-2-3; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go

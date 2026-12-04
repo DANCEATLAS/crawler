@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "A cluttered indoor bedroom with a bed, desk, and personal items visible.",
   "dancers": "Four people in full-body spandex suits and masks (one black suit with a mask, one red superhero suit, one white suit, one pink suit); mixed group.",
@@ -51,15 +51,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:38:39Z",
+  "asked_at": "2026-12-04T20:36:13Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "the 2013 internet meme dance",
     "why": "The description matches the 2013 viral meme characterized by chaotic, erratic movement and costumes, distinct from the 1981 hip-hop dance.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "The 2013 internet meme viral video",
+    "why": "The video features full-body spandex suits and the characteristic drop with chaotic flailing, matching the 2013 meme rather than the 1981 hip-hop dance.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
- }
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

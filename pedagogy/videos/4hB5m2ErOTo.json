@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor guides students step by step through jazz fusion choreography, emphasizing musicality and emotional expression. She demonstrates the moves clearly while breaking down counts and accents.",
   "language": "English",
@@ -102,15 +102,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:33:48Z",
+  "asked_at": "2026-12-04T20:38:01Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "Jazz fusion choreography for a solo performance",
     "why": "The video teaches a set jazz choreography, whereas Fusion dance is an improvised social partner dance based on lead-follow dynamics.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "jazz fusion solo choreography tutorial",
+    "why": "The video teaches a solo jazz fusion choreography, whereas the library dance is an improvised social partner dance.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
- }
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

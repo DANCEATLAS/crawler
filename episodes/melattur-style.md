@@ -1,6 +1,6 @@
 # Melattur style — episode pack
 
-*Status: withheld-chapters · built 2026-12-03 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-04 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
 
@@ -115,7 +115,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 34 tutorial(s) of the classical-court family studied · videos studied: 34
+Source: 35 tutorial(s) of the classical-court family studied · videos studied: 35
 Counting: count the Complex (extensive use of pancha nadais) bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: one two; shoulders down; 1; 2; 3; 4; 5; 6; add the legs; use your back; reach to the wall; neutralize your pelvis

@@ -1,6 +1,6 @@
 {
  "slug": "mangaliba",
- "qc_at": "2026-12-02T04:21:14Z",
+ "qc_at": "2026-12-04T19:30:20Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ritual', 'ceremon'] read=None"
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'ceremon'] read=open"
   }
  ],
  "judge": {
@@ -103,14 +103,12 @@
   "verdict": "publish",
   "notes": "Accurate and respectful profile based on evidence. Teaching values and movement profile are limited due to source constraints, but correctly transparent about it. Adaptations are minimal and safe."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
- "restriction": null,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "sacred_handled",
-  "judge_score=8.7",
-  "sacred"
+  "judge_score=8.7"
  ],
  "citation": {
   "claims": 6,

@@ -1,0 +1,151 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Accelerating footwork pattern responding to thudi drum tempo changes",
+          "source": "https://en.wikipedia.org/wiki/Poothamkali"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "High physical body flexibility",
+          "source": "https://en.wikipedia.org/wiki/Poothamkali"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Trio ensemble performance by three dancers in temple settings",
+          "source": "https://archive.org/details/celebrationoflif0000pani"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "One hand holds a shield; arms adjust to dynamic footsteps and wrist/shoulder bangles",
+      "difficulty": "advanced",
+      "footwork": "Various footsteps starting very slow and gradually accelerating",
+      "formation_and_space": "Performed by three dancers in Bhagavathy temple settings",
+      "hips_and_torso": "Flexible movement supporting heavy headgear and wooden mask",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Trio ensemble dancing synchronously to percussion",
+      "posture": "Requires high body flexibility, upright dynamic stance bearing wooden mask and crown",
+      "signature_moves": [
+        {
+          "description": "Footsteps that begin very slowly and steadily increase in speed according to the thudi drum beats.",
+          "name": "Accelerating footwork"
+        }
+      ],
+      "tempo_feel": "Gradual building of speed from slow deliberation to high tempo",
+      "what_to_avoid": "Avoid moving out of sync with the accelerating thudi drum rhythm or misbalancing heavy wooden masks."
+    },
+    "music_profile": {
+      "instruments": [
+        "thudi"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "ritual",
+        "intense",
+        "sacred",
+        "energetic"
+      ],
+      "musical_form": "Rhythmic acceleration accompanying dance movement",
+      "reference_recordings": [],
+      "rhythm_pattern": "Starts very slow and steadily accelerates in pace",
+      "sound_description": "The soundscape features the rhythmic drumming of the thudi instrument, accelerating progressively from slow beats to a fast tempo, accompanied by the metallic chiming of chilanka anklets worn by the dancers.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Initial slow footwork synchronized to the thudi rhythm",
+        "Accelerating footwork steps increasing in speed",
+        "Shield-bearing posture movement while maintaining balance under headgear"
+      ],
+      "formation": "Group of three dancers performing in temple spaces",
+      "level_notes": "Requires significant body flexibility and stamina to move under heavy masks and costumes.",
+      "rhythm": "Accelerating meter starting very slow and increasing to a fast tempo"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "b178360f6269102922cac829b14797a7891751025d4ad3960238be895b11fa69",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "music_structure: meter",
+      "interaction: feedback_rules",
+      "Investigate: What specific rhythmic talas or beat patterns are played on the thudi drum during Poothamkali? Evidence needed: Ethnomusicological field recordings and analysis of Mannan community thudi drumming."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact footwork counts and step patterns executed during the accelerating tempo phases of Poothamkali? Evidence needed: Video documentation of a full Poothamkali performance in Malappuram district temples."
+    ]
+  },
+  "id": "atlas:poothamkali",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Poothamkali",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "bd589cd5ff84216e",
+      "next_evidence": "Video documentation of a full Poothamkali performance in Malappuram district temples.",
+      "question": "What are the exact footwork counts and step patterns executed during the accelerating tempo phases of Poothamkali?",
+      "source": "https://en.wikipedia.org/wiki/Poothamkali",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to build precise interactive motion-analysis models for teaching the dance."
+    },
+    {
+      "domain": "research",
+      "id": "af35bf0d87b55b2d",
+      "next_evidence": "Ethnomusicological field recordings and analysis of Mannan community thudi drumming.",
+      "question": "What specific rhythmic talas or beat patterns are played on the thudi drum during Poothamkali?",
+      "source": "https://en.wikipedia.org/wiki/Poothamkali",
+      "status": "candidate_unreviewed",
+      "why_needed": "Essential for precise audio synthesis and music profile accuracy beyond general tempo descriptions."
+    }
+  ],
+  "research_file": "research_results/poothamkali.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "poothamkali",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Poothamkali",
+    "https://www.wikidata.org/wiki/Q16135714",
+    "https://archive.org/details/celebrationoflif0000pani"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

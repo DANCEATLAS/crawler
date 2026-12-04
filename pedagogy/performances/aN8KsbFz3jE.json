@@ -42,5 +42,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-04T20:52:17Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A couple dancing a slow, closed-embrace ballroom style to acoustic guitar music.",
+    "why": "The video shows a couple in a closed embrace performing slow, rhythmic movements to acoustic guitar, consistent with the ballroom nature of Cape Verdean morna.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

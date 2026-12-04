@@ -129,16 +129,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:34:34Z",
+  "asked_at": "2026-12-04T20:36:38Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "a modern dance or hip-hop footwork routine",
     "why": "The video teaches a specific footwork drill for a modern dance style, unrelated to the traditional Mauritian Sega dance described.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Hip-hop or dance footwork tutorial",
+    "why": "The video title and tutorial style ('Cancun Sega Genesis', counting 5-6-7-8, kick and slide) refer to a modern dance or footwork style, not Mauritian Sega.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
+  "verdict": "another"
  },
  "status_before_identity": "ok"
 }

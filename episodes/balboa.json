@@ -2,7 +2,7 @@
  "slug": "balboa",
  "name": "Balboa",
  "pack_version": "e2",
- "built_at": "2026-12-03T14:33:22Z",
+ "built_at": "2026-12-04T21:12:56Z",
  "researched_at": "2026-12-03T12:25:14Z",
  "qc_score": 9.65,
  "status": "draft",
@@ -83,7 +83,7 @@
     ],
     "on_screen": [
      "Map: United States · North America",
-     "Image — MISSING"
+     "Image 1 with attribution"
     ],
     "music": "underscore"
    },
@@ -145,7 +145,7 @@
      "No specific costume is required, but the dance was traditionally performed in the social attire of the 1930s and 1940s."
     ],
     "on_screen": [
-     "Images — MISSING",
+     "Image gallery: 2 licensed images with attribution",
      "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
     ],
     "music": "underscore",
@@ -319,7 +319,9 @@
      "duration_s": 60,
      "narration": [
       "Wide, expansive kicks or movements that require large amounts of floor space",
-      "Teachers of this dance warn against: doing large steps"
+      "Teachers of this dance warn against: doing large steps",
+      "Teachers of this dance warn against: not starting the direction change with the hold step",
+      "Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -469,7 +471,9 @@
      "duration_s": 60,
      "narration": [
       "Wide, expansive kicks or movements that require large amounts of floor space",
-      "Teachers of this dance warn against: doing large steps"
+      "Teachers of this dance warn against: doing large steps",
+      "Teachers of this dance warn against: not starting the direction change with the hold step",
+      "Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -616,7 +620,9 @@
      "duration_s": 60,
      "narration": [
       "Wide, expansive kicks or movements that require large amounts of floor space",
-      "Teachers of this dance warn against: doing large steps"
+      "Teachers of this dance warn against: doing large steps",
+      "Teachers of this dance warn against: not starting the direction change with the hold step",
+      "Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -731,7 +737,10 @@
    "dress_the_narrator": true,
    "restricted_attire": false,
    "from_sources": "Historically, the dance was performed in ballrooms with waxed wooden floors. No specific costume is required, but the dance was traditionally performed in the social attire of the 1930s and 1940s.",
-   "reference_images": [],
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ACalBal_2025_open_classic_finals_all-skate_%28still%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AGreat_Lakes_Balboa_Escape_2024.jpg"
+   ],
    "care": [
     "every element traceable to the costume notes or a licensed image; nothing added for effect",
     "no caricature, no exaggeration, no mixing of regions or eras",
@@ -739,7 +748,24 @@
     "credits name the tradition and the sources of the reconstruction"
    ]
   },
-  "images": [],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/CalBal_2025_open_classic_finals_all-skate_%28still%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/CalBal_2025_open_classic_finals_all-skate_%28still%29.jpg/1280px-CalBal_2025_open_classic_finals_all-skate_%28still%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Sdkb / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACalBal_2025_open_classic_finals_all-skate_%28still%29.jpg",
+    "description": "The Open Classic competition finals all-skate at the 2025 California Balboa Classic."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Great_Lakes_Balboa_Escape_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Great_Lakes_Balboa_Escape_2024.jpg/1280px-Great_Lakes_Balboa_Escape_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Sdkb / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGreat_Lakes_Balboa_Escape_2024.jpg",
+    "description": "The Friday night dance at the 2024 Great Lakes Balboa Escape, a Balboa dance exchange event held at the Irish American Heritage Center in Chicago."
+   }
+  ],
   "footage": [
    {
     "title": "File:Balboa competition finals at Lindy Focus 2023.webm",
@@ -782,22 +808,29 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "5-6-7-8 / quick-quick-slow",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
+   "views used by most teachers: front, back",
    "tempo progression: slow → full"
   ],
   "cues": [
    "quick-quick-slow",
-   "5-6-7-8"
+   "5-6-7-8",
+   "rock step hold step",
+   "step step hold step",
+   "hold step",
+   "7-8 foot always left ladies right guys"
   ],
   "common_mistakes": [
-   "doing large steps"
+   "doing large steps",
+   "not starting the direction change with the hold step",
+   "starting walking with feet instead of leaning with the upper body/head"
   ],
   "segment_order": [
+   "intro",
    "context",
    "full_demo",
    "breakdown",
@@ -809,6 +842,16 @@
     "name": "basic step",
     "counts": "8",
     "description": "An 8-count step with quick-quick-slow rhythm"
+   },
+   {
+    "name": "Basic Rhythm",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Rock step, hold step, step, step, hold step, step, step, hold."
+   },
+   {
+    "name": "Walks",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Repeating middle steps and holds to travel between direction changes."
    }
   ]
  },
@@ -830,6 +873,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "83e6630f582ec67cc197dedbf6b7e7f2f3ed9af476754c2f1b3ca3885b601043",
+ "input_fingerprint": "5a6f5089a60f1433cee8c60e86723f3d78e4510d04fca167b07f170dac66a46a",
  "hero_checked": null
 }

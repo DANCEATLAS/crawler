@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "hand-dancing",
  "name": "Hand dancing",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -309,27 +309,178 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "formation": "performance",
-   "signature_moves": "performance",
-   "rhythm": "performance",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
    "sound": "performance",
-   "study_video": "performance"
+   "lesson_plan": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "o2Rl4Z_kyAo",
+   "url": "https://www.youtube.com/watch?v=o2Rl4Z_kyAo",
+   "title": "\"Basic Lessons in Hand Dance\" Presented by The National Hand Dance Association & THEARC Theater",
+   "channel": "THEARC Theater",
+   "analysed_on": "2026-12-04",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8 / and-1-and-2",
+   "parts": [
+    {
+     "t": "0:03",
+     "seconds": 3,
+     "segment": "intro",
+     "note": "Jacque Ballard introduces the series and the instructors."
+    },
+    {
+     "t": "0:45",
+     "seconds": 45,
+     "segment": "context",
+     "note": "Marion Ennis introduces himself and Linda Taylor, and explains the goal of the lessons."
+    },
+    {
+     "t": "1:43",
+     "seconds": 103,
+     "segment": "other",
+     "note": "The instructors demonstrate the dance to music to show the rhythm."
+    },
+    {
+     "t": "2:24",
+     "seconds": 144,
+     "segment": "breakdown",
+     "note": "Marion explains the basic step and the counting scheme."
+    },
+    {
+     "t": "2:55",
+     "seconds": 175,
+     "segment": "slow_practice",
+     "note": "The instructors break down the basic touch step."
+    },
+    {
+     "t": "3:35",
+     "seconds": 215,
+     "segment": "breakdown",
+     "note": "Marion introduces the triple step."
+    },
+    {
+     "t": "4:06",
+     "seconds": 246,
+     "segment": "slow_practice",
+     "note": "The instructors combine the touch step and triple steps."
+    },
+    {
+     "t": "4:34",
+     "seconds": 274,
+     "segment": "other",
+     "note": "The instructors turn their backs to the camera to show the steps from the rear."
+    },
+    {
+     "t": "5:50",
+     "seconds": 350,
+     "segment": "layering",
+     "note": "Marion introduces the 'rolling count' using 'and-a' counts."
+    },
+    {
+     "t": "7:04",
+     "seconds": 424,
+     "segment": "other",
+     "note": "The instructors demonstrate the steps facing each other."
+    },
+    {
+     "t": "7:44",
+     "seconds": 464,
+     "segment": "other",
+     "note": "The instructors demonstrate the hand connection."
+    }
+   ],
+   "steps": [
+    {
+     "name": "touch step",
+     "counts": "1-2-3",
+     "description": "a basic step starting with a touch"
+    },
+    {
+     "name": "triple step",
+     "counts": "1-2-3",
+     "description": "a step performed three times, alternating weight"
+    }
+   ],
+   "cues": [
+    "touch step step",
+    "step three times",
+    "and a one and a two"
+   ],
+   "images": [
+    "the 'rolling count' allows your body to move",
+    "if you just count and use numbers, it makes you appear as you're marching"
+   ],
+   "common_mistakes": [
+    "using only numbers makes you appear as if you are marching"
+   ],
+   "safety": [
+    "bend slightly at the knee"
+   ],
+   "teacher_style": "The teachers use a clear, step-by-step approach, breaking down complex movements into manageable parts. They emphasize the importance of rhythm and connection, using both verbal cues and physical demonstrations to guide students.",
+   "distinctive_method": "the use of 'andas' to introduce a 'rolling count' to avoid the appearance of marching",
+   "what_works": [
+    "the instructors break down the steps into small, manageable parts",
+    "the use of both front and back views helps with understanding the footwork"
+   ],
+   "what_hinders": [
+    "the lack of music during the breakdown makes it harder to feel the rhythm"
+   ],
+   "evidence": [
+    {
+     "start_s": 209,
+     "end_s": 218,
+     "topic": "movement",
+     "observation": "the instructors perform the basic step in place, showing the weight transfer and foot placement",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 309,
+     "end_s": 318,
+     "topic": "movement",
+     "observation": "the instructors perform the touch step, emphasizing the knee bend and foot touch",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 417,
+     "end_s": 427,
+     "topic": "movement",
+     "observation": "the instructors combine the touch step and triple steps, demonstrating the full sequence",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 449,
+     "end_s": 458,
+     "topic": "movement",
+     "observation": "the instructors perform the touch step from the back view",
+     "viewpoint": "back, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "75tnqcpSHy0",
@@ -406,6 +557,6 @@
   "polished": false,
   "file": "episodes/hand-dancing.json"
  },
- "fingerprint": "1066899ed589d838",
- "updated": "2026-12-03"
+ "fingerprint": "78a0926d268b5d7f",
+ "updated": "2026-12-04"
 }

@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "stage with blue backdrop, likely a dance recital",
   "dancers": "10 young girls",
@@ -67,15 +67,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:41:32Z",
+  "asked_at": "2026-12-04T20:43:12Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "a country-western themed dance routine",
     "why": "The video shows a choreographed country-western performance to 'Cotton Eye Joe', which is distinct from the traditional English country dance social form.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "country line dance to Cotton Eye Joe",
+    "why": "The video shows a choreographed country-western line dance to the specific pop song Cotton Eye Joe, not historical English country dance.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
- }
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

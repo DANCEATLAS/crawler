@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "A minimalist studio with plain white walls and a white floor, resembling a performance or art video backdrop.",
   "dancers": "A group of multiple dancers, appearing mixed or indeterminate due to full-body costumes.",
@@ -57,15 +57,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:33:56Z",
+  "asked_at": "2026-12-04T20:38:10Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "a contemporary experimental or avant-garde performance piece",
     "why": "The video features modern electronic music and abstract contemporary choreography, which does not match the 18th-century theatrical dance style described.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A contemporary music video or performance art piece with electronic music.",
+    "why": "The video features electronic music, synthesizer, vocals, and contemporary art choreography in dark bodysuits, unrelated to 18th-century grotesque ballet.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
- }
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

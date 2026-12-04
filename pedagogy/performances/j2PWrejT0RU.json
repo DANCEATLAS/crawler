@@ -3,7 +3,7 @@
  "slug": "mukuji",
  "dance": "Mukudj",
  "kind": "performance",
- "analysed_at": "2026-12-02T09:16:04Z",
+ "analysed_at": "2026-12-04T20:33:47Z",
  "url": "https://www.youtube.com/watch?v=j2PWrejT0RU",
  "identity_card": true,
  "observation_window": {
@@ -13,6 +13,61 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "failed",
- "attempts": 1
+ "status": "ok",
+ "observation": {
+  "setting": "outdoor, dirt ground, public gathering with a large audience",
+  "dancers": "one stilt dancer, multiple male dancers in yellow shirts",
+  "formation_and_space": "the stilt dancer moves in the center of a circle formed by the other dancers",
+  "posture": "the stilt dancer maintains an upright, rigid torso while balancing on stilts; the other dancers have slightly bent knees and forward-leaning torsos",
+  "footwork": "the stilt dancer takes small, deliberate steps to maintain balance; the other dancers perform rhythmic, shuffling steps",
+  "arms_and_hands": "the stilt dancer holds two small sticks, moving them rhythmically; the other dancers hold sticks or bundles of twigs, waving them in the air",
+  "hips_and_torso": "the stilt dancer's torso remains relatively still; the other dancers exhibit rhythmic torso movement",
+  "partnering": "none",
+  "levels_jumps_turns": "the stilt dancer performs small, controlled jumps and turns while on stilts",
+  "costume_and_props": "the stilt dancer wears a white mask, a long, textured, light-colored garment, and tall stilts; the other dancers wear yellow shirts, patterned skirts, and headbands",
+  "cannot_infer": "the exact nature of the stilt dancer's footwork is obscured by the long garment; the speed of the dance makes it difficult to discern specific weight transfers",
+  "music_heard": {
+   "instruments": [
+    "drums",
+    "rattles"
+   ],
+   "vocals": "call and response",
+   "tempo_feel": "fast",
+   "meter_feel": "duple"
+  },
+  "signature_moments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "what": "the stilt dancer performs a series of small, controlled jumps while balancing on stilts"
+   },
+   {
+    "start_s": 10,
+    "end_s": 15,
+    "what": "the stilt dancer extends their arms, holding sticks, and moves them in a rhythmic, circular motion"
+   },
+   {
+    "start_s": 20,
+    "end_s": 25,
+    "what": "the stilt dancer performs a turn while maintaining balance on the stilts"
+   },
+   {
+    "start_s": 35,
+    "end_s": 40,
+    "what": "the stilt dancer moves in a small circle while the other dancers move around them"
+   },
+   {
+    "start_s": 50,
+    "end_s": 55,
+    "what": "the stilt dancer performs a series of small, rhythmic steps while the other dancers clap and move in unison"
+   },
+   {
+    "start_s": 65,
+    "end_s": 70,
+    "what": "the stilt dancer performs a final, dramatic pose with arms extended"
+   }
+  ]
+ },
+ "verification": "model_candidate",
+ "attempts": 2
 }

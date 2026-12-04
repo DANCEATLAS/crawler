@@ -366,10 +366,100 @@
   "via": {
    "arms": "performance",
    "signature_moves": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "AkvA5pdFJxM",
+   "url": "https://www.youtube.com/watch?v=AkvA5pdFJxM",
+   "title": "Ritmo Flamenco master class siguiriyas",
+   "channel": "Anjelica Scannura",
+   "analysed_on": "2026-12-04",
+   "level": "intermediate",
+   "language": "English",
+   "counting_scheme": "1-2-1-2-1-2-3-1-2-3-1",
+   "parts": [
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "intro",
+     "note": "Teacher introduces the material from a master class at Ritmo Flamenco"
+    },
+    {
+     "t": "0:25",
+     "seconds": 25,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates compas and footwork sequences counting aloud"
+    },
+    {
+     "t": "2:30",
+     "seconds": 150,
+     "segment": "breakdown",
+     "note": "Teacher adjusts pants and breaks down footwork phrase facing front and back"
+    },
+    {
+     "t": "4:50",
+     "seconds": 290,
+     "segment": "slow_practice",
+     "note": "Teacher reviews the full phrase of footwork slowly"
+    },
+    {
+     "t": "5:37",
+     "seconds": 337,
+     "segment": "recap",
+     "note": "Closing remarks and encouragement for practice"
+    }
+   ],
+   "steps": [
+    {
+     "name": "plantas",
+     "counts": "1-2-1-2-1-2-3-1-2-3-1",
+     "description": "Flamenco footwork pattern starting on the left leg"
+    }
+   ],
+   "cues": [
+    "Left leg starts",
+    "These are plantas",
+    "Flick down and flip and back"
+   ],
+   "teacher_style": "The teacher breaks down flamenco footwork and counts slowly for students without music. She demonstrates combinations from multiple angles, including front and back views.",
+   "distinctive_method": "Counting the complex 12-beat compás verbally without musical accompaniment while performing complex footwork variations.",
+   "what_works": [
+    "Counting out loud helps follow the rhythm without music",
+    "Showing the footwork from both front and back angles"
+   ],
+   "what_hinders": [
+    "Lack of background music makes timing harder to internalize"
+   ],
+   "evidence": [
+    {
+     "start_s": 25,
+     "end_s": 40,
+     "topic": "movement",
+     "observation": "Teacher demonstrates footwork sequence facing sideways and front in a studio",
+     "viewpoint": "front and side, unknown if mirrored",
+     "cannot_infer": "exact weight transfer details in soft shoes",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 230,
+     "end_s": 250,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates intricate footwork facing forward with hands on hips",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "sound dynamics without direct audio feedback",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "xumQS4tDDdk",
@@ -430,6 +520,6 @@
   "polished": false,
   "file": "episodes/siguiriyas.json"
  },
- "fingerprint": "292242e5ad19f76d",
- "updated": "2026-12-02"
+ "fingerprint": "8141f2484f6d49b3",
+ "updated": "2026-12-04"
 }

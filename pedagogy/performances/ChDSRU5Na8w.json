@@ -43,5 +43,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-04T20:47:04Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Cuban rumba (guaguancó) performed in a community setting",
+    "why": "The video features percussion, vocals, and dancers using scarves and hip movements, which are characteristic of the Cuban rumba guaguancó style.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

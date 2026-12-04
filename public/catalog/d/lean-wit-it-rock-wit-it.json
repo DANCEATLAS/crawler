@@ -33,6 +33,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Lean_wit_It,_Rock_wit_It",
   "wikidata_qid": "Q6509477",
   "unesco": false,
+  "hero_video_youtube_id": "shLleIDTDCw",
+  "video_stack": [
+   {
+    "youtube_id": "shLleIDTDCw",
+    "role": "hero",
+    "title": "Jabbawockeez ABDC - Week 3 \"Lean Wit It, Rock Wit It\"",
+    "channel": "fredettefrenzy",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -57,7 +67,13 @@
    }
   ],
   "movie_ready": true,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-04T19:35:57Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -267,32 +283,78 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "shLleIDTDCw",
+   "url": "https://www.youtube.com/watch?v=shLleIDTDCw",
+   "analysed_on": "2026-12-04",
+   "observation": {
+    "setting": "A television studio stage with a circular floor, during a dance competition show.",
+    "dancers": "5 men, performing as a group.",
+    "formation_and_space": "The dancers move in unison, often in a line or a tight cluster, utilizing the circular stage.",
+    "posture": "The torso is often slightly hunched or relaxed, with knees bent and weight shifted to facilitate rhythmic swaying.",
+    "footwork": "The footwork is minimal, consisting of rhythmic steps and shifts in weight that align with the beat; the fast, intricate movements are difficult to discern due to camera cuts and the speed of the performance.",
+    "arms_and_hands": "The arms and hands are used for rhythmic gestures, including snapping fingers on the backbeat and coordinated movements that emphasize the 'lean' and 'rock'.",
+    "hips_and_torso": "The torso sways rhythmically, with the 'lean' being a core movement that involves a controlled shift of the upper body.",
+    "partnering": "None; the dancers perform as a synchronized group without physical contact between them.",
+    "levels_jumps_turns": "The dance includes floor work, such as kneeling and sliding, as well as jumps and coordinated turns.",
+    "costume_and_props": "The dancers wear matching grey hoodies, tan cargo pants, black beanies, and white masks covering their faces.",
+    "cannot_infer": "The fast-paced nature of the performance and frequent camera cuts make it difficult to analyze the precise footwork and weight transfer.",
+    "music_heard": {
+     "instruments": [
+      "synthesizer",
+      "drum machine"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 49,
+      "end_s": 54,
+      "what": "The dancers perform a synchronized 'lean' and 'rock' while in a low, crouched position, emphasizing the rhythmic sway of the torso."
+     },
+     {
+      "start_s": 107,
+      "end_s": 112,
+      "what": "The dancers execute a series of coordinated arm movements and rhythmic torso sways, snapping their fingers in time with the beat."
+     },
+     {
+      "start_s": 146,
+      "end_s": 154,
+      "what": "The dancers perform a synchronized sequence while kneeling, incorporating arm gestures and head movements that emphasize the beat."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 3,
+  "gaps": 2,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/lean-wit-it-rock-wit-it.json"
  },
- "fingerprint": "4d2d5d38f435c73e",
- "updated": "2026-12-03"
+ "fingerprint": "4b01d00cc51a9949",
+ "updated": "2026-12-04"
 }

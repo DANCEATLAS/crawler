@@ -1,6 +1,6 @@
 # Schuhplattler — episode pack
 
-*Status: draft · built 2026-12-03 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; what to avoid / common mistakes
 
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Armschwingen (arm swinging while stepping)
 NARRATION: Walzerrundtanz (waltz turn)
-NARRATION: Count it: 1-2-3-4-5-6.
+NARRATION: Count it: 1-2 / 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6. The meter is 3/4 time and 2/4 time.
+NARRATION: Count: 1-2 / 1-2-3. The meter is 3/4 time and 2/4 time.
 NARRATION: Rhythm pattern: ternary and binary dance rhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,14 +122,14 @@ NARRATION: Drill: Armschwingen in open circle
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6 · repetitions: 3
+COUNTS: 1-2 / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Platteln (striking thighs, knees, and shoe soles)
 NARRATION: Drill: Basic waltz step in pairs
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6 · repetitions: 3
+COUNTS: 1-2 / 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -147,7 +147,7 @@ OPTIONS: Seated or supported option: Seated arm swinging and thigh tapping to re
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6.
+NARRATION: Count-in: 1-2 / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -178,7 +178,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6. The meter is 3/4 time and 2/4 time.
+NARRATION: Count: 1-2 / 1-2-3. The meter is 3/4 time and 2/4 time.
 NARRATION: Rhythm pattern: ternary and binary dance rhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -193,7 +193,7 @@ NARRATION: Drill: Stomping and flat-hand thigh slaps on beats
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6 · repetitions: 3
+COUNTS: 1-2 / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Platteln (striking thighs, knees, and shoe soles)
@@ -203,7 +203,7 @@ NARRATION: Drill: Sole striking behind the back
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6 · repetitions: 3
+COUNTS: 1-2 / 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -221,7 +221,7 @@ OPTIONS: Seated or supported option: Seated arm swinging and thigh tapping to re
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6.
+NARRATION: Count-in: 1-2 / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: circle, square, line, or paired couples moving in line of dance
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -252,7 +252,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6. The meter is 3/4 time and 2/4 time.
+NARRATION: Count: 1-2 / 1-2-3. The meter is 3/4 time and 2/4 time.
 NARRATION: Rhythm pattern: ternary and binary dance rhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -267,7 +267,7 @@ NARRATION: Drill: Leaping turns with synchronized slaps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6 · repetitions: 3
+COUNTS: 1-2 / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Platteln: Striking thighs, knees, and shoe soles with flat hands while jumping or turning.
@@ -276,7 +276,7 @@ NARRATION: Drill: Rapid transition between Ländler and Plattler
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6 · repetitions: 3
+COUNTS: 1-2 / 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -294,7 +294,7 @@ OPTIONS: Seated or supported option: Seated arm swinging and thigh tapping to re
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6.
+NARRATION: Count-in: 1-2 / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: circle, square, line, or paired couples moving in line of dance
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3-4-5-6
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2 / 1-2-3
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: thigh's and feet only; if you still don't know how to do it repeat the video
+Cues: lembrando que batida no p  sempre na sola do p; thigh's and feet only; if you still don't know how to do it repeat the video
 
 Sources (7): https://en.wikipedia.org/wiki/Schuhplattler; https://www.wikidata.org/wiki/Q254866; https://de.wikipedia.org/wiki/Schuhplattler; https://es.wikipedia.org/wiki/Schuhplattler; https://fr.wikipedia.org/wiki/Schuhplattler; https://it.wikipedia.org/wiki/Schuhplattler; https://archive.org/details/ERIC_ED286362

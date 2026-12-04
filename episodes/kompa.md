@@ -1,6 +1,6 @@
 # Compas — episode pack
 
-*Status: draft · built 2026-12-03 · judge 8.9 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 8.9 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; licensed images (3 needed); licensed reference footage; what to avoid / common mistakes
 
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step side to side with alternating weight shifts
 NARRATION: Execute the carré (square) two-step pattern
-NARRATION: Count it: 1-2-3.
+NARRATION: Count it: .
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3.
+NARRATION: Count: .
 NARRATION: Rhythm pattern: steady pulsating tanbou beat with syncopated percussion.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -120,17 +120,15 @@ NARRATION: Step 1: Step side to side with alternating weight shifts
 NARRATION: Step 2: Execute the carré (square) two-step pattern
 NARRATION: Footwork from the sources: alternating steps forming a square (carré) two-step pattern
 NARRATION: Drill: Side-to-side weight shift on count
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Incorporate gentle hip sways matching the tanbou beat
 NARRATION: Drill: Tracing the four corners of the carré step solo
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -149,7 +147,7 @@ OPTIONS: Seated or supported option: Seated upper body sway and foot taps follow
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: .
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -180,7 +178,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3.
+NARRATION: Count: .
 NARRATION: Rhythm pattern: steady pulsating tanbou beat with syncopated percussion.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -191,10 +189,9 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step side to side with alternating weight shifts
 NARRATION: Step 2: Execute the carré (square) two-step pattern
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Incorporate gentle hip sways matching the tanbou beat
@@ -202,7 +199,6 @@ NARRATION: Carré (Square Step): A foundational two-step pattern tracing a squar
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -220,7 +216,7 @@ OPTIONS: Seated or supported option: Seated upper body sway and foot taps follow
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: .
 NARRATION: Full tempo, the whole sequence, twice. Formation: danced in pairs moving fluidly across the social dance floor
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -251,7 +247,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3.
+NARRATION: Count: .
 NARRATION: Rhythm pattern: steady pulsating tanbou beat with syncopated percussion.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -262,17 +258,15 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute the carré (square) two-step pattern
 NARRATION: Step 2: Incorporate gentle hip sways matching the tanbou beat
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Carré (Square Step): A foundational two-step pattern tracing a square shape on the floor.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -290,7 +284,7 @@ OPTIONS: Seated or supported option: Seated upper body sway and foot taps follow
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: .
 NARRATION: Full tempo, the whole sequence, twice. Formation: danced in pairs moving fluidly across the social dance floor
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -329,9 +323,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: keep 50 weight on each leg; kick your foot back on toes; tilt outwards
+Source: 16 tutorial(s) of the latin-caribbean family studied · videos studied: 16
+Counting: 
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
+Cues: change your weight; change the angle; one two three five six seven; forward on one back on five; march on the spot; walk forward; do it again; to the side; turn; mujeres; exhibela; abajo
 
 Sources (7): https://en.wikipedia.org/wiki/Compas; https://www.wikidata.org/wiki/Q2726026; https://fr.wikipedia.org/wiki/Compas_(genre_musical); https://es.wikipedia.org/wiki/Konpa_dirèk; https://de.wikipedia.org/wiki/Kompa_(Musikrichtung); https://ich.unesco.org/en/RL/02273; https://archive.org/details/lafleurdeschanso00munn

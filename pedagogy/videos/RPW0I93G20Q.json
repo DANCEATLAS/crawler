@@ -344,15 +344,21 @@
  },
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:43:50Z",
+  "asked_at": "2026-12-04T20:38:15Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "A tutorial teaching various street dance moves including the Melbourne Shuffle.",
     "why": "The video teaches the Melbourne Shuffle and other generic footwork moves, which are distinct from the specific Jerkin' style described.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "this_dance",
+    "shows": "Jerkin' footwork tutorial",
+    "why": "The video teaches foundational jerkin' moves like the reject and combines them into sequences, matching the library description of the dance.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
+  "verdict": "unsure"
  }
 }

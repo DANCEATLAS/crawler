@@ -1,0 +1,147 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Heavy instruments that might be dropped"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "5",
+        "game_version": "A call-and-response game where children mimic the 'plucking' sounds with their bodies."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid weight shifts",
+          "Complex polyrhythmic footwork if balance is an issue"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "Focus on the hand movements and thumb-plucking rhythms while seated.",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "Reduced tempo to focus on the coordination between hands and feet."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands are occupied playing the akogo lamellaphone while dancing",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Often performed as a soloist leading an ensemble or within a group",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "none",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "Upbeat and rhythmic",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "akogo (lamellaphone)",
+        "engoma (drums)",
+        "endingidi (tube fiddle)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "rhythmic",
+        "percussive",
+        "melodic",
+        "traditional"
+      ],
+      "musical_form": "Traditional Ugandan ensemble",
+      "reference_recordings": [
+        {
+          "artist": "James Makubuya",
+          "title": "Watik, Watik: Music from Uganda"
+        },
+        {
+          "artist": "James Makubuya",
+          "title": "The Uganda Tropical Beat I"
+        }
+      ],
+      "rhythm_pattern": "Interlocking thumb-plucked rhythms",
+      "sound_description": "A metallic, percussive melody produced by plucking metal tongues, often layered with the deep resonance of Ugandan drums and the sharp pull of tube fiddles.",
+      "tempo_bpm": "",
+      "vocal_style": "Solo or ensemble singing by the dancer-instrumentalist"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "Requires simultaneous instrumental play, singing, and movement.",
+      "rhythm": "Polyrhythmic patterns driven by thumb-plucked metal lamellae"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "713b8eb0d655e3cf6c7842b8f8a80b5ce1c7345f28b0e033dc710eba060fe5e4",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns used by Akogo dancers in the Teso region? Evidence needed: https://en.wikipedia.org/wiki/James_Makubuya"
+    ]
+  },
+  "id": "atlas:akogo",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Akogo",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "63822e890713c569",
+      "next_evidence": "https://en.wikipedia.org/wiki/James_Makubuya",
+      "question": "What are the specific footwork patterns used by Akogo dancers in the Teso region?",
+      "source": "https://en.wikipedia.org/wiki/James_Makubuya",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources describe the performer as a 'dancer' but do not detail the lower body mechanics necessary for teaching."
+    }
+  ],
+  "research_file": "research_results/akogo.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "akogo",
+  "sources": [
+    "https://en.wikipedia.org/wiki/James_Makubuya",
+    "https://www.wikidata.org/wiki/Q16212968"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

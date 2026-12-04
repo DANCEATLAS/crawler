@@ -1,13 +1,99 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex syncopation",
+          "Long periods of high-intensity stomping"
+        ],
+        "counts": "Simplified 1-2-3-stomp pattern.",
+        "duration_minutes": "10",
+        "game_version": "The 'Follow the Leader' game where children must mimic the lawweeh's silly movements or jumps."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Rapid turns",
+          "Heavy impact on knees"
+        ],
+        "counts": "Focus on a simple 4-count march if 6-count is too complex.",
+        "seated_version": "Perform the cross-steps and stomps while seated, focusing on the rhythmic movement of the feet and clapping.",
+        "standing_version": "Use a chair or barre for balance while performing the lateral steps; reduce the force of the stomp.",
+        "tempo_and_range": "Slow the music tempo; limit the height of the knee lift."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands are held firmly or arms are draped over neighbors' shoulders. The leader (lawweeh) uses one free hand to twirl a handkerchief or beads.",
+      "difficulty": "intermediate",
+      "footwork": "A combination of crossing steps, side steps, and heavy stomps. The 'stomp' is the defining characteristic.",
+      "formation_and_space": "A line or semicircle that travels laterally, usually from right to left.",
+      "hips_and_torso": "The torso remains relatively stable to emphasize the power of the legs and feet.",
+      "levels_and_jumps": "Occasional high jumps and knee lifts, particularly in the 'Al-Farah' style.",
+      "partnering": "Communal linking; the entire line acts as a single unit.",
+      "posture": "Upright and proud, with shoulders back; dancers are closely linked to maintain a solid line.",
+      "signature_moves": [
+        {
+          "description": "The leader breaks from the line to perform jumps, turns, and intricate footwork.",
+          "name": "Lawweeh Solo"
+        },
+        {
+          "description": "A heavy, synchronized strike of the foot on the ground to mark the rhythm.",
+          "name": "The Stomp"
+        }
+      ],
+      "tempo_feel": "Strong and grounded, with an emphasis on collective timing.",
+      "what_to_avoid": "Avoid leaning forward or breaking the grip with neighbors, which disrupts the line's unity."
+    },
+    "music_profile": {
+      "instruments": [
+        "Mijwiz",
+        "Tablah",
+        "Oud",
+        "Daff",
+        "Arghul",
+        "Shubabeh"
+      ],
+      "meter": "4/4 or 2/4",
+      "mood_keywords": [
+        "energetic",
+        "celebratory",
+        "communal",
+        "rhythmic"
+      ],
+      "musical_form": "Strophic folk songs in maqam Bayati mode.",
+      "reference_recordings": [
+        {
+          "artist": "Traditional",
+          "title": "Dal Ouna"
+        }
+      ],
+      "rhythm_pattern": "Driving, syncopated percussive beats with heavy emphasis on the 'one'.",
+      "sound_description": "A piercing, nasal melody from the mijwiz or arghul floats over a sharp, driving beat from the tablah. The sound is punctuated by rhythmic handclaps and vocal shouts.",
+      "tempo_bpm": "Variable, typically 110-130 BPM",
+      "vocal_style": "High-energy sung poetry, often featuring call-and-response or long melodic 'Dal Ouna' refrains."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Cross the left foot in front of the right foot.",
+        "Bring the right foot to the side of the left foot, slightly apart.",
+        "Repeat the cross-step with the left foot.",
+        "Lift the left knee to a 90-degree angle (thigh and calf at a right angle).",
+        "Stomp the left foot firmly on the ground."
+      ],
+      "formation": "A line or semicircle moving from right to left, dancers holding hands or shoulders.",
+      "level_notes": "Beginners should focus on the synchronization of the stomp with the group before attempting the lawweeh's improvisations.",
+      "rhythm": "Typically six-measure phrases, though some variants use four or eight."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "31623c60984393c6b4305f7458ecb2f1a92c953d2679cee0203b7d83faa0678f",
+  "fingerprint": "80bf90429df6b5eea2a6a0da2f809914861a19a7abf384881ad9587f56bc1674",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +101,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific footwork differences between the 'Al-Shamaliyya' and 'Al-Sha’rawiyya' variants? Evidence needed: https://en.wikipedia.org/wiki/Dabke"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +118,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific visual cues the lawweeh uses to signal a change in rhythm to the line? Evidence needed: https://en.wikipedia.org/wiki/Dabke"
     ]
   },
   "id": "atlas:dabke",
@@ -45,8 +130,27 @@
   ],
   "music_options": [],
   "name": "Dabke",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "365d29906a12453d",
+      "next_evidence": "https://en.wikipedia.org/wiki/Dabke",
+      "question": "What are the specific visual cues the lawweeh uses to signal a change in rhythm to the line?",
+      "source": "https://en.wikipedia.org/wiki/Dabke",
+      "status": "candidate_unreviewed",
+      "why_needed": "To teach the transition mechanics in an interactive environment."
+    },
+    {
+      "domain": "research",
+      "id": "6dc2188780a1e848",
+      "next_evidence": "https://en.wikipedia.org/wiki/Dabke",
+      "question": "What are the specific footwork differences between the 'Al-Shamaliyya' and 'Al-Sha’rawiyya' variants?",
+      "source": "https://en.wikipedia.org/wiki/Dabke",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention they are different but do not provide step-by-step breakdowns for both."
+    }
+  ],
+  "research_file": "research_results/dabke.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,9 +162,13 @@
   "slug": "dabke",
   "sources": [
     "https://en.wikipedia.org/wiki/Dabke",
-    "https://www.iheritage.eu/featured_item/al-dabkeh-al-lubananieh/"
+    "https://www.wikidata.org/wiki/Q1156570",
+    "https://es.wikipedia.org/wiki/Dabke",
+    "https://fr.wikipedia.org/wiki/Dabkeh",
+    "https://pt.wikipedia.org/wiki/Dabke",
+    "https://de.wikipedia.org/wiki/Dabke"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/Xeo3DHnsdxc.json",

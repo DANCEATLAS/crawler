@@ -1,6 +1,6 @@
 {
  "slug": "bagurumba",
- "qc_at": "2026-12-03T13:08:58Z",
+ "qc_at": "2026-12-04T19:30:44Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ceremon', 'worship'] read=None"
+   "detail": "sacred=False cues=['ceremon', 'worship'] read=open"
   }
  ],
  "judge": {
@@ -103,14 +103,13 @@
   "verdict": "publish",
   "notes": "Accurate and respectful profile of Bagurumba with solid supporting evidence. Teaching value is slightly limited due to lack of specific footwork details in the sources, but overall the profile is strong and well-structured."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
- "restriction": null,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "banned_phrasing",
-  "judge_score=9.0",
-  "sacred"
+  "judge_score=9.0"
  ],
  "citation": {
   "claims": 7,

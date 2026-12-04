@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The teacher is energetic and uses a friendly, encouraging tone to guide her students. She breaks down the choreography into small, manageable segments, often using verbal cues to help students follow along.",
   "language": "Portuguese",
@@ -191,15 +191,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:34:09Z",
+  "asked_at": "2026-12-04T20:38:31Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "a modern Brazilian fitness dance choreography to a pop song",
     "why": "The video teaches a contemporary fitness routine to a pop song, which is unrelated to the 18th-century French Baroque theatrical dance.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "a FitDance fitness choreography to a modern Brazilian song",
+    "why": "The video title and description show a modern fitness dance tutorial (FitDance) to a contemporary song, completely unrelated to the French Baroque loure.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
- }
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

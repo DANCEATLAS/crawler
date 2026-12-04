@@ -1,6 +1,6 @@
 {
  "slug": "yangju-byeolsandae-nori",
- "qc_at": "2026-11-06T18:38:04Z",
+ "qc_at": "2026-12-04T19:30:11Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'ceremon', 'shaman', 'offering', 'monk']"
+   "detail": "sacred=True cues=['ritual', 'ceremon', 'shaman', 'offering', 'monk'] read=None"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "publish",
   "notes": "Comprehensive, highly specific, and entirely supported by evidence claims. Fully accurate to Korean traditional mask drama traditions."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": true,
+ "restriction": null,
  "reasons": [
   "judge_score=9.55",
   "sacred"

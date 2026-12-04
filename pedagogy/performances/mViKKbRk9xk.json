@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "not_the_dance",
+ "status": "ok",
  "observation": {
   "setting": "indoor living room with tiled floor, white walls, and sheer curtains",
   "dancers": "one adult woman, solo",
@@ -57,16 +57,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:34:13Z",
+  "asked_at": "2026-12-04T20:36:36Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "a solo folk-style dance performance without the signature earthen pot balancing",
     "why": "The video lacks the essential element of balancing earthen pots (matki) on the head, which defines the Matki dance.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "this_dance",
+    "shows": "Matki dance solo with footwork and hand gestures",
+    "why": "The video shows a solo female dancer performing traditional steps, arm gestures, and dholak percussion matching the Malwa region style, although pots are missing.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
- },
- "status_before_identity": "ok"
+  "verdict": "unsure",
+  "restored": true
+ }
 }

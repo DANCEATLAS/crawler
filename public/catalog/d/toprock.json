@@ -37,6 +37,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Toprock",
   "wikidata_qid": "Q3993542",
   "unesco": false,
+  "hero_video_youtube_id": "FCF1DUq1kUg",
+  "video_stack": [
+   {
+    "youtube_id": "FCF1DUq1kUg",
+    "role": "hero",
+    "title": "How To Toprock Breaking Tutorial with B-Girl AT | Break Advice: The Fundamentals",
+    "channel": "Red Bull BC One",
+    "hd": true
+   },
+   {
+    "youtube_id": "P2bS_s55Xz4",
+    "role": "rendition",
+    "title": "Toprock Choreography | Volume 1 | Simply Swagg Dance Studio",
+    "channel": "Simply Swagg Dance Studio aka FreshFactory Toronto",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -58,6 +75,58 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-04T19:36:35Z",
+   "soft_fail": []
+  },
+  "tutorials": [
+   {
+    "youtube_id": "XZHszfU65Es",
+    "title": "B.yu Toprock Tutorial Pt.1 (Guide Only)",
+    "channel": "Barom Yu",
+    "level": "general",
+    "pos": 2,
+    "neg": 0,
+    "ratio": 2.0,
+    "evidence": [
+     "I hope you know how worthy you are and how valuable your impact to the world. Thank you so much for all that you are (I mean it). I really hope that one day I c",
+     "dude i learned so much off of this, you're pretty much flat out amazing, thanks for these vids!"
+    ],
+    "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "TDwSu2nfSXw",
+    "title": "How to Breakdance | Indian Step | Top Rock Basics",
+    "channel": "VincaniTV",
+    "level": "beginner",
+    "pos": 3,
+    "neg": 1,
+    "ratio": 1.5,
+    "evidence": [
+     "This is indeed one of the best tutorial of the Indian Step, you made it simple and easy for me to follow. I've learned this in just a few hours and I've incorpo",
+     "ohmygod, thank you so much. I know how to do it already after trying for 5mins.",
+     "@VincaniTV thank you so much ur my idol.\ncan you do a tutorial on hand hops? thanks again i love learning from you even though im 10"
+    ],
+    "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "0iTG3H54nvg",
+    "title": "How To Toprock - Hip Twists (Indian Step) - FULL Beginners Tutorial",
+    "channel": "pigmie",
+    "level": "beginner",
+    "pos": 4,
+    "neg": 2,
+    "ratio": 1.33,
+    "evidence": [
+     "This is literally so muxh more useful than any other vid i watched,, this is legitimately like a genuine dance school tutorial,, thank you so much!!!!!",
+     "could you make more toprock tutorials? they are amazing and your explanation is spot on and easy to follow",
+     "i like the totorial...its teaching step by step,thank you so much..."
+    ],
+    "lesson_status": "in_review"
+   }
+  ],
   "related_slugs": [
    "uprock",
    "breaking"
@@ -247,56 +316,99 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 12,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "arms": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "FCF1DUq1kUg",
+   "url": "https://www.youtube.com/watch?v=FCF1DUq1kUg",
+   "analysed_on": "2026-12-04",
+   "observation": {
+    "setting": "A spacious dance studio with white walls, dark flooring, large windows with red curtains on the left, and a Red Bull speaker on the floor.",
+    "dancers": "One female solo dancer.",
+    "formation_and_space": "Solo dancer moving within a fixed frontal space.",
+    "posture": "Upright torso with slightly bent knees and shifting weight across the feet.",
+    "footwork": "Intricate standing footwork including kicks, step-changes, and crosses on the beat.",
+    "arms_and_hands": "Arms swing, cross, and extend outward in coordination with the footwork.",
+    "hips_and_torso": "Fluid body shifts and turns with slight torso leans and bounces.",
+    "partnering": "None",
+    "levels_jumps_turns": "Standing level with low bounce and swift foot transitions, no floor work or high jumps.",
+    "costume_and_props": "Black T-shirt, camouflage cargo trousers, white sneakers, and a black bucket hat; a speaker box is visible in the background.",
+    "cannot_infer": "Exact weight distribution and rapid foot subtleties due to video frame rate and camera angles.",
+    "music_heard": {
+     "instruments": [
+      "electronic beat",
+      "synthesizer"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 16,
+      "end_s": 41,
+      "what": "Continuous standing footwork sequence with alternating kicks and arm sweeps"
+     },
+     {
+      "start_s": 47,
+      "end_s": 61,
+      "what": "Indian step involving alternating side kicks and crossed arm movements"
+     },
+     {
+      "start_s": 105,
+      "end_s": 122,
+      "what": "Cross-over step with a kick-change and whip-like arm movement"
+     },
+     {
+      "start_s": 142,
+      "end_s": 159,
+      "what": "Salsa step variation with quick foot placement and rhythmic arm swings"
+     },
+     {
+      "start_s": 210,
+      "end_s": 235,
+      "what": "Combined toprock routine blending multiple footwork variations and energetic arm gestures"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 9,
+  "gaps": 8,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/toprock.json"
  },
- "fingerprint": "614e95efefa10be1",
- "updated": "2026-12-03"
+ "fingerprint": "7f2149f3ebc351d5",
+ "updated": "2026-12-04"
 }

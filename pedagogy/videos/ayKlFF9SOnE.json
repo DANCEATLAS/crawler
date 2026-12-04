@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The teacher uses an energetic and structured approach tailored for physical education classes. He combines upbeat music with verbal counting and intermittent locomotor movement breaks.",
   "language": "English",
@@ -138,15 +138,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:34:55Z",
+  "asked_at": "2026-12-04T20:42:14Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "a children's PE exercise routine based on the Chicken Dance song",
     "why": "The video teaches the European 'Chicken Dance' (Der Ententanz) for children, which is a different dance than the 1950s American R&B 'Chicken' novelty step.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "The European Chicken Dance",
+    "why": "The video teaches the European Chicken Dance with beaks, wings, tail feathers, and claps, which is a different dance than the American 1950s R&B novelty step.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
- }
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

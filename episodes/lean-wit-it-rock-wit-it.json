@@ -2,7 +2,7 @@
  "slug": "lean-wit-it-rock-wit-it",
  "name": "Lean wit It, Rock wit It",
  "pack_version": "e2",
- "built_at": "2026-12-03T14:33:23Z",
+ "built_at": "2026-12-04T21:12:57Z",
  "researched_at": "2026-12-03T12:11:42Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Lean wit It, Rock wit It. 2006."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (shLleIDTDCw)",
      "Title card: Lean wit It, Rock wit It · USA · 2006"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for The Lean, The Snap."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (shLleIDTDCw)",
      "Captions name each signature move as it appears",
      "Formation: Small footprint; suitable for crowded social spaces."
     ],
@@ -714,7 +714,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "shLleIDTDCw",
+   "checked_by_vision_model": true,
+   "title": "Jabbawockeez ABDC - Week 3 \"Lean Wit It, Rock Wit It\""
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -750,8 +754,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "119 tutorial(s) of the street-urban family studied",
-  "videos_studied": 119,
+  "source": "117 tutorial(s) of the street-urban family studied",
+  "videos_studied": 117,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -765,13 +769,13 @@
    "drop",
    "one two three four",
    "bend your knees",
-   "side to side",
    "cross",
    "one and two",
    "let's go",
    "lock your arms",
-   "heel toe",
-   "side step"
+   "side step",
+   "slide to close",
+   "collect your legs"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -787,7 +791,6 @@
   "steps_as_taught": []
  },
  "gaps": [
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -798,6 +801,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "bc5fc1491961571268f90eb88bc099fad4261c62d05c33b87bfda7985d83f0cc",
- "hero_checked": null
+ "input_fingerprint": "dc6de4dbfc578bf77c4eff9dc50c25ba4d95354178caf968969c4f4622831280",
+ "hero_checked": "pass"
 }

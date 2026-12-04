@@ -57,15 +57,21 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:36:25Z",
+  "asked_at": "2026-12-04T20:42:36Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "A large group folk dance performance by a children's ensemble.",
     "why": "Trojak is a specific trio dance for one man and two women; this video shows a large group performing general folk choreography.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "this_dance",
+    "shows": "Children performing the Polish traditional folk dance Trojak on stage",
+    "why": "The video features children performing the traditional Polish folk dance Trojak in folk costumes with accordion and violin music.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
+  "verdict": "unsure"
  }
 }

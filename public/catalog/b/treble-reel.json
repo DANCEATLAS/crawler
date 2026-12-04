@@ -28,16 +28,6 @@
   "tempo": "85-120",
   "counted_steps_from_lessons": [
    {
-    "name": "Beginner Treble Reel First Step",
-    "counts": "2-3 and",
-    "from_lesson": "2qrvnEkSFTA"
-   },
-   {
-    "name": "Combined treble reel routine",
-    "counts": "7-2-3-and-8-2-3",
-    "from_lesson": "z7paUfZNaXA"
-   },
-   {
     "name": "Treble hop back",
     "counts": "7-2-3 and 8-2-3",
     "from_lesson": "pae0tBZg1v8"
@@ -46,25 +36,35 @@
     "name": "Treble step in",
     "counts": "7-2-3 and 8-2-3",
     "from_lesson": "pae0tBZg1v8"
+   },
+   {
+    "name": "Beginner Treble Reel First Step",
+    "counts": "2-3 and",
+    "from_lesson": "2qrvnEkSFTA"
+   },
+   {
+    "name": "Combined treble reel routine",
+    "counts": "7-2-3-and-8-2-3",
+    "from_lesson": "z7paUfZNaXA"
    }
   ],
   "avoid": "Excessive arm movement, torso swaying, or falling behind the steady 2/2 pulse."
  },
  "teach": {
   "what_goes_wrong": [
-   "dropping heels and creating extra sounds that muddy the rhythm",
-   "Knees going out instead of staying together and turned out"
+   "Knees going out instead of staying together and turned out",
+   "dropping heels and creating extra sounds that muddy the rhythm"
   ],
   "what_teachers_say": [
-   "bang",
-   "step",
-   "treble",
-   "hop back"
+   "7-2-3 and 8-2-3",
+   "Treble hop back",
+   "Treble step in",
+   "bang"
   ],
   "pictures_teachers_use": [
+   "Brain fart",
    "like a broom",
-   "thread the needle",
-   "visual spice to the dance"
+   "thread the needle"
   ],
   "care": [],
   "from": "the lessons studied for this dance, as a machine read them"
@@ -72,12 +72,12 @@
  "show": [
   {
    "what": "breakdown",
-   "youtube_id": "2qrvnEkSFTA",
-   "start": 180,
-   "end": 220,
-   "note": "Tyler explains the starting third position and foot placement.",
+   "youtube_id": "pae0tBZg1v8",
+   "start": 158,
+   "end": 198,
+   "note": "Demonstrates flipping combinations from the first step and starting with a treble.",
    "from": "the lesson study",
-   "part_ends": 227
+   "part_ends": 212
   },
   {
    "what": "slow",
@@ -102,6 +102,21 @@
   "film": "woLSpd61sC0",
   "film_published": "2018-08-12",
   "lessons": [
+   {
+    "youtube_id": "pae0tBZg1v8",
+    "title": "BEGINNER TREBLE REEL (Part 2) 〡 Tyler Teaches 〡 Learn Irish Dance Tricks & Steps",
+    "level": "beginner",
+    "published": "2021-02-22",
+    "minutes": 15,
+    "counting": "7-2-3-and-8-2-3",
+    "works": "Clear verbal breakdown of foot placement",
+    "hinders": "Pace is a bit faster than part one",
+    "learners": {
+     "comments_read": 9,
+     "say_they_are_stuck": 0,
+     "say_it_fell_into_place": 0
+    }
+   },
    {
     "youtube_id": "2qrvnEkSFTA",
     "title": "BEGINNER TREBLE REEL 〡 Tyler Teaches Irish Dance Tricks & Steps",
@@ -131,26 +146,19 @@
      "say_they_are_stuck": 0,
      "say_it_fell_into_place": 0
     }
-   },
-   {
-    "youtube_id": "pae0tBZg1v8",
-    "title": "BEGINNER TREBLE REEL (Part 2) 〡 Tyler Teaches 〡 Learn Irish Dance Tricks & Steps",
-    "level": "beginner",
-    "counting": "7-2-3-and-8-2-3",
-    "works": "Clear verbal breakdown of foot placement",
-    "hinders": "Pace is a bit faster than part one"
    }
   ]
  },
  "hear": [],
  "next": {
   "entry": {
-   "score": 65,
+   "score": 75,
    "because": [
     "its profile says of its difficulty: advanced",
     "no partner is needed",
     "its music can be as slow as 85 beats a minute",
     "a lesson was found",
+    "three lessons or more were found",
     "a lesson is made for beginners",
     "its steps are on record with counts",
     "its page holds everything on the starting line"
@@ -158,6 +166,26 @@
    "measure": "a first rule of thumb; not tested with learners"
   },
   "near": [
+   {
+    "slug": "jig-ireland",
+    "name": "Jig",
+    "ready": true,
+    "why": [
+     "siblings: they grew from one root",
+     "same country",
+     "same family of dances"
+    ]
+   },
+   {
+    "slug": "hornpipe-britain",
+    "name": "Hornpipe",
+    "ready": true,
+    "why": [
+     "siblings: they grew from one root",
+     "same region",
+     "same family of dances"
+    ]
+   },
    {
     "slug": "jig",
     "name": "Jig",
@@ -187,26 +215,6 @@
      "same family of dances",
      "shared instruments: accordion, bodhran, fiddle, flute"
     ]
-   },
-   {
-    "slug": "irish-dance",
-    "name": "Irish dance",
-    "ready": true,
-    "why": [
-     "same country",
-     "same family of dances",
-     "shared instruments: bodhran, concertina, fiddle, flute"
-    ]
-   },
-   {
-    "slug": "sean-nos-dance",
-    "name": "Sean-nós dance",
-    "ready": true,
-    "why": [
-     "same country",
-     "same family of dances",
-     "shared instruments: accordion, fiddle"
-    ]
    }
   ]
  },
@@ -221,7 +229,7 @@
    "oldest_since": "2026-12-02"
   },
   "lesson": {
-   "held": 2,
+   "held": 3,
    "oldest_since": "2026-12-02"
   },
   "picture": {
@@ -235,5 +243,5 @@
   "clock_started": "2026-12-02"
  },
  "more": "d/treble-reel.json",
- "updated": "2026-12-03"
+ "updated": "2026-12-04"
 }

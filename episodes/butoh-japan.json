@@ -1,0 +1,900 @@
+{
+ "slug": "butoh-japan",
+ "name": "Butoh",
+ "pack_version": "e2",
+ "built_at": "2026-12-04T21:12:56Z",
+ "researched_at": "2026-12-04T19:15:13Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A practitioner with experience in both Japanese and international butoh lineages.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Butoh",
+   "ankoku butō",
+   "Ankoku buyo",
+   "dance of darkness",
+   "Japanese contemporary dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Butoh",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Dance of Darkness: Unmasking Butoh",
+     "This is Butoh. 1959 to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (9ms7MGs2Nh8)",
+     "Title card: Butoh · Japan · 1959 to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Founded in 1959 by Tatsumi Hijikata and Kazuo Ohno, butoh arose as a reaction against the Japanese dance scene's imitation of Western styles.",
+     "It was deeply influenced by post-war trauma and avant-garde literature, including works by Yukio Mishima and Antonin Artaud.",
+     "The form gained international recognition in the 1980s through touring groups like Sankai Juku."
+    ],
+    "on_screen": [
+     "Map: Japan · East Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Butoh is a 'dance of darkness' that explores the human condition, taboo topics, and the transmutation of the body.",
+     "It serves as a critique of modern society and a search for the 'pure life' dormant within the body.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Am Bach.webm (https://upload.wikimedia.org/wikipedia/commons/9/91/Am_Bach.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Butoh is not codified.",
+     "It relies on 'butoh-fu' (notation/cues) to trigger movement through visualization.",
+     "Dancers often work with slow, hyper-controlled motion, focusing on the body as being moved by external or internal forces.",
+     "Watch for Butoh-fu."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (9ms7MGs2Nh8)",
+     "Captions name each signature move as it appears",
+     "Formation: Varies; often utilizes extreme or unconventional environments."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "music_and_instruments",
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Common features include full-body white paint, near or complete nudity, shaved heads, and grotesque costumes.",
+     "It is performed in diverse settings, including theaters, caves, cemeteries, and urban environments."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Tatsumi Hijikata (founder), Kazuo Ohno (founder), Yoshito Ohno, Sankai Juku, Koichi Tamano, Hiroko Tamano, Minako Seki, Carlotta Ikeda, and Marie-Gabrielle Rotie.",
+     "While rooted in Japan, butoh has become a global practice with groups in Europe, North America, and Latin America.",
+     "The lineage stems from Hijikata and Ohno, branching into various schools and groups like Dairakudakan, Sankai Juku, and the New Butoh School in Italy."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Butoh is influence of Noh: Butoh emerged as a reaction against the refinement of traditional forms like Noh.",
+     "Butoh is influence of Kabuki: Butoh incorporates and subverts elements of traditional Japanese theater."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Visualization of internal or external forces to trigger movement.",
+     "Slow-motion control of limbs and facial expressions.",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore the radical origins and transformative power of Japan's avant-garde butoh dance.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Introduction to slow-motion awareness.",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Introduction to slow-motion awareness..",
+      "Level: Beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: A practitioner with experience in both Japanese and international butoh lineages."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Often earthbound, squat, or contorted.",
+      "Clawed hands, slow-motion gestures."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Visualization of internal or external forces to trigger movement.",
+      "Step 2: Slow-motion control of limbs and facial expressions.",
+      "Drill: Slow-motion walking"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Focusing on breath"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Stillness exercises"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Focus on upper body and facial expression cues. · For children: Animal transformation game using butoh-fu imagery."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on upper body and facial expression cues.",
+      "For children: Animal transformation game using butoh-fu imagery."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Introduction to slow-motion awareness..",
+      "Butoh is a 'dance of darkness' that explores the human condition, taboo topics, and the transmutation of the body.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Butoh",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Butoh.",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: A practitioner with experience in both Japanese and international butoh lineages."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Often earthbound, squat, or contorted.",
+      "Clawed hands, slow-motion gestures."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Visualization of internal or external forces to trigger movement.",
+      "Step 2: Slow-motion control of limbs and facial expressions."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Butoh-fu: A system of poetic notation and cues used to transform the dancer's body."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Focus on upper body and facial expression cues. · For children: Animal transformation game using butoh-fu imagery."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on upper body and facial expression cues.",
+      "For children: Animal transformation game using butoh-fu imagery."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Varies; often utilizes extreme or unconventional environments."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Butoh.",
+      "Tatsumi Hijikata (founder), Kazuo Ohno (founder), Yoshito Ohno, Sankai Juku, Koichi Tamano, Hiroko Tamano, Minako Seki, Carlotta Ikeda, and Marie-Gabrielle Rotie.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Butoh",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Butoh.",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: A practitioner with experience in both Japanese and international butoh lineages."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Often earthbound, squat, or contorted.",
+      "Clawed hands, slow-motion gestures."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Visualization of internal or external forces to trigger movement.",
+      "Step 2: Slow-motion control of limbs and facial expressions."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Butoh-fu: A system of poetic notation and cues used to transform the dancer's body."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Focus on upper body and facial expression cues. · For children: Animal transformation game using butoh-fu imagery."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on upper body and facial expression cues.",
+      "For children: Animal transformation game using butoh-fu imagery."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Varies; often utilizes extreme or unconventional environments."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Butoh.",
+      "The lineage stems from Hijikata and Ohno, branching into various schools and groups like Dairakudakan, Sankai Juku, and the New Butoh School in Italy.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "dark",
+   "absurd",
+   "grotesque"
+  ],
+  "sound_description": null,
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Butoh (Japan). Mood: dark, absurd, grotesque. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "9ms7MGs2Nh8",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Common features include full-body white paint, near or complete nudity, shaved heads, and grotesque costumes. It is performed in diverse settings, including theaters, caves, cemeteries, and urban environments.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AKazuo_Ohno.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ASankai_Juku.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AJay_Hirabayashi_07.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Kazuo_Ohno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/af/Kazuo_Ohno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Wikimedia Commons / CC BY 3.0",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKazuo_Ohno.jpg",
+    "description": "Kazuo Ohno"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Sankai_Juku.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Sankai_Juku.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Carlos de las Piedras / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASankai_Juku.jpg",
+    "description": "Espectáculo presentado en el Festival Cervantino llamada Kagemi: Más allá de la metáfora de los espejos, Sankai juku pertenece a la segunda generación de los grupos de la danza Butoh, movimiento que emergió en los años setenta como una expresión crítica de la conciencia humana."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Jay_Hirabayashi_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Jay_Hirabayashi_07.jpg/1280px-Jay_Hirabayashi_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Joe Mabel / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJay_Hirabayashi_07.jpg",
+    "description": "Jay Hirabayashi, son of Gordon and Esther Hirabayashi presents a butoh performance in memory of his parents. With his wife Barbara Bourget, he founded the butoh dance company Kokoro Dance. Photographed at Courage in Action: the Life and Legacy of Gordon K. Hirabayashi, a symposium on the occasion of the presentation of Jay's father Gordon K. Hirabayashi's Medal of Freedom to the the University of "
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Mitski_-_51932297073_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Mitski_-_51932297073_%28cropped%29.jpg/1280px-Mitski_-_51932297073_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "David Lee from Redmond, WA, USA / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMitski_-_51932297073_%28cropped%29.jpg",
+    "description": ""
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Am Bach.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Am_Bach.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "Artmor / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:Supreme Beings Butoh performances.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Supreme_Beings_Butoh_performances.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "Ilanio Project / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:Demostración de danza Butoh - MNCM.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Demostraci%C3%B3n_de_danza_Butoh_-_MNCM.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "Museo Nacional de las Culturas del Mundo INAH / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:IMPROABEND - Makiko Tominaga (Butoh Tanz); Marcel Schmid (Saxophon); Celia Mehnert, Paola Telesca (Projektionen);.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/IMPROABEND_-_Makiko_Tominaga_%28Butoh_Tanz%29%3B_Marcel_Schmid_%28Saxophon%29%3B_Celia_Mehnert%2C_Paola_Telesca_%28Projektionen%29%3B.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "Paola Telesca / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "Rubbing Deep Intimate Skin of Tribal Love - Complete Performance (NSFW)",
+    "url": "https://archive.org/details/rubbing-deep-intimate-skin-complete-050104",
+    "year": 2004,
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "“Rubbing Deep Intimate Skin of Tribal Love” (NSFW)",
+    "url": "https://archive.org/details/rubbing-deep-intimate-skin-wildcat-050104",
+    "year": 2004,
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "The Most Erotic Butoh Dance By Maki Wanatabe",
+    "url": "https://archive.org/details/the-most-erotic-butoh-dance-by-maki-wanatabe_202407",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Dead Fever Subbody Butoh Rhizome Lee",
+    "url": "https://archive.org/details/DeadFeverSubbodyButohRhizomeLee",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "White body paint",
+   "Shaved heads",
+   "Extreme, desolate landscapes"
+  ],
+  "costume_notes": "Common features include full-body white paint, near or complete nudity, shaved heads, and grotesque costumes. It is performed in diverse settings, including theaters, caves, cemeteries, and urban environments.",
+  "setting_notes": "Butoh is a 'dance of darkness' that explores the human condition, taboo topics, and the transmutation of the body. It serves as a critique of modern society and a search for the 'pure life' dormant within the body.",
+  "map": {
+   "country": "Japan",
+   "region": "East Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "15 tutorial(s) of the stage-contemporary family studied",
+  "videos_studied": 15,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, side, mirror",
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "split your legs",
+   "push three and four",
+   "up seven down eight",
+   "roll six up seven",
+   "keep your feet pointed",
+   "use your core",
+   "lean your body back",
+   "reach with your hands",
+   "co-create the movement",
+   "deliberately lead",
+   "deliberately follow",
+   "make sure that you're grounded"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "warmup",
+   "full_demo",
+   "context",
+   "breakdown",
+   "follow_along",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "instruments",
+  "a verified recording to listen to",
+  "the music & instruments section",
+  "teaching steps written out",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Butoh",
+  "https://www.wikidata.org/wiki/Q1018001",
+  "https://es.wikipedia.org/wiki/Butō",
+  "https://fr.wikipedia.org/wiki/Butō",
+  "https://pt.wikipedia.org/wiki/Butoh",
+  "https://de.wikipedia.org/wiki/Butoh"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "2c053047c024038a923becd7676c22246ea4d43fbf67c490706e04b8e165a134",
+ "hero_checked": "pass"
+}

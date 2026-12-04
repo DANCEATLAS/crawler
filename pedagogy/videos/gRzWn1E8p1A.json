@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor provides step-by-step roller skate tutorials using on-screen text and in-video demonstrations. He progresses from basic balance exercises to full movements with props like a chair.",
   "language": "English",
@@ -126,5 +126,69 @@
   ],
   "distinctive_method": "Using a household chair as a stability prop to safely learn toe balance and foot rotation on roller skates."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-04T20:13:30Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3",
+    "steps": [
+     {
+      "t": "0:56",
+      "name": "Kick your foot back on toes",
+      "counts": "",
+      "feet": "Right foot on toe, left foot on heel",
+      "body": "Holding a chair for balance"
+     },
+     {
+      "t": "1:02",
+      "name": "Tilt outwards",
+      "counts": "",
+      "feet": "Right foot on toe, left foot on heel, both tilted outward",
+      "body": "Holding a chair for balance"
+     },
+     {
+      "t": "1:11",
+      "name": "Toe Compas",
+      "counts": "1-2-3",
+      "feet": "Right foot on toe, left foot on heel, alternating weight",
+      "body": "Holding a chair for balance, then without"
+     }
+    ],
+    "pattern": "The steps are a continuous, rhythmic weight transfer between the toe of one skate and the heel of the other, creating a circular, grapevine-like motion.",
+    "cannot_tell": "The exact speed of the music or the specific tempo of the counts.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ },
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-04T20:49:47Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a roller skating trick called Toe Compas",
+    "why": "The video teaches a roller skating move involving toe balance and spinning, not the Haitian social dance Compas.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A roller skating tutorial with a grapevine move",
+    "why": "The video is a roller skating tutorial for a trick called toe compas, not the Haitian couple dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

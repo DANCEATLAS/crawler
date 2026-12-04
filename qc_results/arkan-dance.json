@@ -1,9 +1,9 @@
 {
  "slug": "arkan-dance",
- "qc_at": "2026-11-30T23:44:14Z",
+ "qc_at": "2026-12-04T19:30:20Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
+ "publish_gate": "publish",
  "qc_score": 10.0,
  "gates": [
   {
@@ -78,13 +78,13 @@
   },
   {
    "gate": "not_duplicate",
-   "ok": false,
-   "detail": "{\"slug\": \"arcan\", \"score\": 1.0}"
+   "ok": true,
+   "detail": ""
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ritual', 'initiation', 'spirit'] read=None"
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'initiation', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -105,19 +105,13 @@
   "verdict": "publish",
   "notes": "Comprehensive, highly accurate profile of the Hutsul Arkan. Album doubt flagged because Respublika is a folk-punk fusion album rather than a traditional field recording or central folk music document, but overall data is exceptional."
  },
- "judge_reused": false,
- "duplicate_of": {
-  "slug": "arcan",
-  "score": 1.0
- },
- "is_sacred": true,
- "restriction": null,
+ "judge_reused": true,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "not_duplicate",
   "banned_phrasing",
-  "sacred_handled",
-  "judge_score=10.0",
-  "sacred"
+  "judge_score=10.0"
  ],
  "citation": {
   "claims": 8,

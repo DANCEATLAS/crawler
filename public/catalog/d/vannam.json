@@ -121,9 +121,6 @@
     "description": "මණ්ඩිය හරි විදියට"
    }
   ],
-  "is_sacred": true,
-  "needs_eyes_on": true,
-  "sacred_note": "While the Vannam are not inherently sacred in the same way as the Kohomba Kankariya ritual, they are deeply embedded in the sacred and courtly traditions of the Kandyan dance form.",
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -341,32 +338,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -375,14 +352,73 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "wv5qKYpeqJc",
+   "url": "https://www.youtube.com/watch?v=wv5qKYpeqJc",
+   "analysed_on": "2026-12-04",
+   "observation": {
+    "setting": "Indoor room with tiled floor and curtained background, likely a dance studio or practice space",
+    "dancers": "One solo female dancer, accompanied by one seated male musician",
+    "formation_and_space": "Solo dancer performing in a stationary spot in front of curtains with a seated musician to her left",
+    "posture": "Low wide squat with deep knee bend, torso upright and slightly leaning, weight distributed across lowered stance",
+    "footwork": "Bouncing stepping in deep plie, lifting one knee or extending legs to the side in rhythm with the drum beats",
+    "arms_and_hands": "Arms bent at elbows with hands held near shoulders or extended outward with curled fingers",
+    "hips_and_torso": "Torso remains upright and stable while maintaining a deep knee bend stance with subtle lateral shifts",
+    "partnering": "none",
+    "levels_jumps_turns": "Low level maintained through deep knee bends with occasional leg extensions and subtle pivots",
+    "costume_and_props": "Dark blue short-sleeved t-shirt with light print and black leggings",
+    "cannot_infer": "Exact foot placement and fast weight shifts are partially obscured by low resolution and lighting conditions",
+    "music_heard": {
+     "instruments": [
+      "drum"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 16,
+      "end_s": 30,
+      "what": "Low squatting stance with arms bent at elbows, hands fluttering near shoulders while bouncing to drumbeat"
+     },
+     {
+      "start_s": 40,
+      "end_s": 55,
+      "what": "Deep plie position while lifting one knee to the side and extending arms horizontally"
+     },
+     {
+      "start_s": 140,
+      "end_s": 155,
+      "what": "Rapid leg extension and high knee lift while maintaining a low squat posture on the supporting leg"
+     },
+     {
+      "start_s": 225,
+      "end_s": 240,
+      "what": "Dynamic leg kicks to the side while keeping arms bent and hands gesturing near shoulders"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -392,6 +428,6 @@
   "polished": false,
   "file": "episodes/vannam.json"
  },
- "fingerprint": "74e081e09eb20a1b",
- "updated": "2026-12-01"
+ "fingerprint": "af9ede6148cf821c",
+ "updated": "2026-12-04"
 }

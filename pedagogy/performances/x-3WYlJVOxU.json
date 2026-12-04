@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "underground parking garage with concrete pillars and painted parking stalls",
   "dancers": "seven dancers, mixed group of men and women",
@@ -57,15 +57,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:50:36Z",
+  "asked_at": "2026-12-04T20:44:56Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "modern percussive dance choreography to electronic music",
     "why": "The video features modern percussive choreography in a parking garage to electronic music, not the traditional Irish Sliabh Luachra group set dance.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "modern tap dance or commercial choreography by a company named Slide",
+    "why": "The video features a tap dance company performing to electronic music in a parking garage, not the traditional Irish set dance.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
- }
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

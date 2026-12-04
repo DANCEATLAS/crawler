@@ -351,6 +351,38 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "File:Balboa competition finals at Lindy Focus 2023.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Balboa_competition_finals_at_Lindy_Focus_2023.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Sdkb / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "The balboa competition finals at Lindy Focus 2023, with Jonathan Stout's band playing the music of Charlie Christian.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABalboa_competition_finals_at_Lindy_Focus_2023.webm",
+    "source": "commons"
+   },
+   {
+    "title": "File:Balboa social dancing at CalBal 2025.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Balboa_social_dancing_at_CalBal_2025.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Sdkb / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "Balboa social dancing at the 2025 California Balboa Classic to music by Keenan McKenzie and the Riffers",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABalboa_social_dancing_at_CalBal_2025.webm",
+    "source": "commons"
+   },
+   {
+    "title": "Fred & Meghan Performance Montreal Balboa Revue 2011",
+    "url": "https://archive.org/details/FredMeghanPerformanceMontrealBalboaRevue2011",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Fred Barbe and Meghan Gilmore perform a routine into the Montreal Balboa Revue 2011 show. swingconnexion.com/mbr/ www.swingdancemontreal.com",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-03T12:25:14Z",
   "qc_score": 9.65
  },
@@ -494,6 +526,131 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "dt3x4uHfQps",
+   "url": "https://www.youtube.com/watch?v=dt3x4uHfQps",
+   "title": "Erik & Sylvia Skylar - Balboa lesson #1",
+   "channel": "leadpan",
+   "analysed_on": "2026-12-04",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:02",
+     "seconds": 2,
+     "segment": "intro",
+     "note": "Teachers introduce themselves and the beginning Balboa lesson."
+    },
+    {
+     "t": "0:19",
+     "seconds": 19,
+     "segment": "breakdown",
+     "note": "Teachers turn around facing away from camera to demonstrate basic footwork."
+    },
+    {
+     "t": "1:15",
+     "seconds": 75,
+     "segment": "context",
+     "note": "Teachers explain the history and style of Balboa swing versus pure balboa."
+    },
+    {
+     "t": "2:20",
+     "seconds": 140,
+     "segment": "breakdown",
+     "note": "Demonstration of closed position and footwork with partner."
+    },
+    {
+     "t": "3:06",
+     "seconds": 186,
+     "segment": "breakdown",
+     "note": "Breakdown specifically for followers regarding direction changes."
+    },
+    {
+     "t": "3:33",
+     "seconds": 213,
+     "segment": "breakdown",
+     "note": "Breakdown specifically for leaders regarding momentum and body lean."
+    },
+    {
+     "t": "7:02",
+     "seconds": 422,
+     "segment": "music_practice",
+     "note": "Demonstration of basic steps and variations with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Rhythm",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Rock step, hold step, step, step, hold step, step, step, hold."
+    },
+    {
+     "name": "Walks",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Repeating middle steps and holds to travel between direction changes."
+    }
+   ],
+   "cues": [
+    "Rock step hold step",
+    "Step step hold step",
+    "Hold step",
+    "7-8 foot always left ladies right guys"
+   ],
+   "common_mistakes": [
+    "Not starting the direction change with the hold step",
+    "Starting walking with feet instead of leaning with the upper body/head"
+   ],
+   "teacher_style": "The teachers explain the concepts clearly with enthusiastic instruction, breaking down footwork step by step while facing backwards for easy following. They combine verbal explanations with visual demonstrations in closed position to highlight leading and following dynamics.",
+   "distinctive_method": "Teaching the basic pattern primarily as an endless sequence of walking steps connected by holds that dictate direction changes rather than a fixed closed pattern.",
+   "what_works": [
+    "Turning around to face away from the camera allows viewers to mimic footwork easily",
+    "Separating instructions for leaders and followers"
+   ],
+   "evidence": [
+    {
+     "start_s": 19,
+     "end_s": 36,
+     "topic": "movement",
+     "observation": "Both teachers turn around facing the back and demonstrate the basic 8-count footwork in place.",
+     "viewpoint": "back",
+     "cannot_infer": "weight transfer nuances",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 220,
+     "end_s": 250,
+     "topic": "teaching",
+     "observation": "Teachers demonstrate the basic pattern in closed partner position, showing body contact and foot positioning.",
+     "viewpoint": "front",
+     "cannot_infer": "internal tension",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 308,
+     "end_s": 332,
+     "topic": "teaching",
+     "observation": "Female teacher demonstrates solo footwork and body orientation specifically addressing followers.",
+     "viewpoint": "front",
+     "cannot_infer": "connection to leader",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 333,
+     "end_s": 350,
+     "topic": "teaching",
+     "observation": "Male teacher demonstrates solo footwork and body orientation specifically addressing leaders.",
+     "viewpoint": "front",
+     "cannot_infer": "leader frame details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -505,6 +662,6 @@
   "polished": false,
   "file": "episodes/balboa.json"
  },
- "fingerprint": "3eaef53fc024bdbc",
- "updated": "2026-12-03"
+ "fingerprint": "117b80493c675669",
+ "updated": "2026-12-04"
 }

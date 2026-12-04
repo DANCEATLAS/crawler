@@ -1,5 +1,5 @@
 # QC review queue
-_Generated 2026-12-03T14:43:22Z_
+_Generated 2026-12-04T21:15:29Z_
 
 | slug | gate | score | reasons | duplicate of |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ _Generated 2026-12-03T14:43:22Z_
 | tarantas | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | dancing-mania | reject | 10.0 | judge_score=10.0, not_a_dance, sacred |  |
 | hadra-sufism | reject | 10.0 | judge_score=10.0, not_a_dance, sacred |  |
+| green-corn-ceremony | reject | 10.0 | judge_score=10.0, not_a_dance, sacred |  |
 | eurythmy | reject | 9.85 | insight_concrete, judge_score=9.85, not_a_dance, sacred |  |
 | feather-step | reject | 9.85 | citations, country, region, judge_score=9.85, not_a_dance |  |
 | fleckerl | reject | 9.85 | judge_score=9.85, not_a_dance |  |
@@ -29,6 +30,7 @@ _Generated 2026-12-03T14:43:22Z_
 | dance-in-zimbabwe | reject | 9.85 | judge_score=9.85, not_a_dance, sacred |  |
 | moon-water-dance | reject | 9.85 | not_duplicate, sacred_handled, judge_score=9.85, not_a_dance, sacred | moon-water |
 | dance-in-australia | reject | 9.85 | not_duplicate, judge_score=9.85, not_a_dance, sacred | bush-dance |
+| joint-morris-organisation | reject | 9.85 | not_duplicate, judge_score=9.85, not_a_dance | morris-dance |
 | partido-alto | reject | 9.7 | banned_phrasing, judge_score=9.7, not_a_dance, sacred |  |
 | vranjanka | reject | 9.7 | judge_score=9.7, not_a_dance |  |
 | tandava | reject | 9.7 | citations, country, region, sacred_handled, judge_score=9.7, not_a_dance, sacred |  |
@@ -48,6 +50,8 @@ _Generated 2026-12-03T14:43:22Z_
 | world-tango-dance-tournament | reject | 9.7 | judge_score=9.7, not_a_dance |  |
 | beat-the-world | reject | 9.7 | sacred_handled, judge_score=9.7, not_a_dance, sacred |  |
 | chicago-dance-crash | reject | 9.7 | judge_score=9.7, not_a_dance |  |
+| dorset-ooser | reject | 9.7 | sacred_handled, judge_score=9.7, not_a_dance, sacred |  |
+| tommy-and-betty | reject | 9.7 | sacred_handled, judge_score=9.7, not_a_dance, sacred |  |
 | right-and-left-grand | reject | 9.65 | insight_concrete, sacred_handled, judge_score=9.65, doubts=1, not_a_dance, sacred |  |
 | grapevine | reject | 9.6 | country, sections_filled, judge_score=9.6, not_a_dance |  |
 | coaster-step | reject | 9.6 | insight_concrete, banned_phrasing, judge_score=9.6, not_a_dance |  |
@@ -67,6 +71,8 @@ _Generated 2026-12-03T14:43:22Z_
 | european-tournament-for-dancing-students | reject | 9.55 | sections_filled, judge_score=9.55, not_a_dance |  |
 | karana-dance | reject | 9.55 | judge_score=9.55, not_a_dance, sacred |  |
 | nine-songs-contemporary-dance | reject | 9.55 | sacred_handled, judge_score=9.55, not_a_dance, sacred |  |
+| kempes-nine-daies-wonder | reject | 9.55 | judge_score=9.55, not_a_dance |  |
+| morris-ring | reject | 9.55 | judge_score=9.55, not_a_dance |  |
 | cheerleading | reject | 9.5 | judge_score=9.5, not_a_dance |  |
 | cheerleading-in-australia | reject | 9.5 | judge_score=9.5, not_a_dance |  |
 | anchor-step | reject | 9.45 | country, insight_concrete, sections_filled, judge_score=9.45, not_a_dance |  |
@@ -80,7 +86,12 @@ _Generated 2026-12-03T14:43:22Z_
 | circle-dance | reject | 9.45 | country, judge_score=9.45, not_a_dance, sacred |  |
 | money-dance | reject | 9.45 | country, sacred_handled, judge_score=9.45, not_a_dance, sacred |  |
 | carol-music | reject | 9.45 | judge_score=9.45, not_a_dance, sacred |  |
+| classical-indian-dance | reject | 9.45 | banned_phrasing, judge_score=9.45, not_a_dance, sacred |  |
 | bodenwieser-ballet | reject | 9.4 | not_duplicate, judge_score=9.4, not_a_dance | expressionist-dance |
+| dartington-morris | reject | 9.4 | judge_score=9.4, not_a_dance |  |
+| icknield-way-morris-men | reject | 9.4 | judge_score=9.4, not_a_dance |  |
+| you-got-served | reject | 9.35 | judge_score=9.35, not_a_dance |  |
+| winster-guisers | reject | 9.35 | sections_filled, sacred_handled, judge_score=9.35, not_a_dance, sacred |  |
 | postmodern-dance | reject | 9.3 | insight_concrete, judge_score=9.3, not_a_dance |  |
 | austrian-folk-dance | reject | 9.3 | judge_score=9.3, not_a_dance |  |
 | tyrolienne | reject | 9.3 | sections_filled, judge_score=9.3, not_a_dance |  |
@@ -97,11 +108,16 @@ _Generated 2026-12-03T14:43:22Z_
 | ngesti-pandawa | reject | 9.25 | judge_score=9.25, not_a_dance |  |
 | toneel | reject | 9.25 | sections_filled, judge_score=9.25, not_a_dance |  |
 | swango-musical | reject | 9.25 | judge_score=9.25, not_a_dance |  |
+| the-hand-clap | reject | 9.25 | country, judge_score=9.25, not_a_dance, sacred |  |
+| tony-barrand | reject | 9.25 | judge_score=9.25, not_a_dance |  |
+| blackface-and-morris-dancing | reject | 9.25 | judge_score=9.25, not_a_dance |  |
+| roy-dommett | reject | 9.25 | judge_score=9.25, not_a_dance, sacred |  |
 | duckwalk | reject | 9.1 | judge_score=9.1, doubts=1, not_a_dance |  |
 | rada | reject | 9.1 | judge_score=9.1, not_a_dance, sacred |  |
 | japanese-traditional-dance | reject | 9.1 | judge_score=9.1, not_a_dance, sacred |  |
 | soviet-ballroom-dances | reject | 9.1 | judge_score=9.1, not_a_dance |  |
 | african-american-dance | reject | 9.1 | sacred_handled, judge_score=9.1, not_a_dance, sacred |  |
+| stomp-the-yard | reject | 9.1 | not_duplicate, judge_score=9.1, doubts=1, not_a_dance | chicago-stepping |
 | dip | reject | 9.05 | country, insight_concrete, judge_score=9.05, not_a_dance |  |
 | lock-step | reject | 9.05 | citations, country, insight_concrete, sections_filled, judge_score=9.05, not_a_dance |  |
 | minuet-step | reject | 9.05 | banned_phrasing, judge_score=9.05, not_a_dance |  |
@@ -133,6 +149,8 @@ _Generated 2026-12-03T14:43:22Z_
 | victory-dance | reject | 8.8 | country, judge_score=8.8, not_a_dance |  |
 | longa | reject | 8.8 | judge_score=8.8, not_a_dance |  |
 | pop-lock-drop-it | reject | 8.8 | judge_score=8.8, not_a_dance |  |
+| wandance | reject | 8.8 | judge_score=8.8, not_a_dance |  |
+| open-morris | reject | 8.8 | judge_score=8.8, not_a_dance |  |
 | vernacular-dance | reject | 8.75 | country, not_duplicate, judge_score=8.75, not_a_dance | hip-hop-dance |
 | melpa-sing-sing | reject | 8.7 | judge_score=8.7, not_a_dance |  |
 | tecno-brega | reject | 8.7 | insight_concrete, judge_score=8.7, not_a_dance |  |
@@ -151,6 +169,7 @@ _Generated 2026-12-03T14:43:22Z_
 | prophetic-dance | reject | 8.7 | judge_score=8.7, not_a_dance, sacred |  |
 | latin-dance | reject | 8.7 | judge_score=8.7, not_a_dance |  |
 | look-at-my-dab | reject | 8.7 | judge_score=8.7, not_a_dance |  |
+| thizzle-dance | reject | 8.7 | judge_score=8.7, not_a_dance |  |
 | party-of-the-people | reject | 8.65 | citations, profile_long_len, sections_filled, judge_score=8.65, not_a_dance |  |
 | the-maid-of-cashmere | reject | 8.65 | sections_filled, sacred_handled, judge_score=8.65, not_a_dance, sacred |  |
 | crow-hop | reject | 8.65 | citations, sections_filled, judge_score=8.65, not_a_dance, sacred |  |
@@ -193,6 +212,10 @@ _Generated 2026-12-03T14:43:22Z_
 | la-chapelle-wasteland | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 | the-legion-of-extraordinary-dancers | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 | rock-the-spot | reject | 8.65 | sections_filled, judge_score=8.65, not_a_dance |  |
+| kitsune-dance | reject | 8.65 | judge_score=8.65, not_a_dance |  |
+| morris-federation | reject | 8.65 | judge_score=8.65, not_a_dance |  |
+| morris-a-life-with-bells-on | reject | 8.65 | judge_score=8.65, not_a_dance |  |
+| way-of-the-morris | reject | 8.65 | profile_long_len, judge_score=8.65, not_a_dance |  |
 | vallenato | reject | 8.6 | citations, judge_score=8.6, not_a_dance |  |
 | japan-dance-delight | reject | 8.6 | judge_score=8.6, doubts=1, not_a_dance |  |
 | ballet-folklorico-de-mexico | reject | 8.6 | citations, sacred_handled, judge_score=8.6, not_a_dance, sacred |  |
@@ -280,29 +303,6 @@ _Generated 2026-12-03T14:43:22Z_
 | long-drum-dance | reject | 7.2 | judge_score=7.2, doubts=1, not_a_dance, sacred |  |
 | soeng | reject | 7.15 | citations, profile_long_len, sections_filled, judge_score=7.15, not_a_dance |  |
 | dance-in-newfoundland-and-labrador | reject | 7.15 | profile_long_len, sections_filled, judge_score=7.15, not_a_dance |  |
-| european-dances | reject | 7.15 | country, judge_score=7.15, not_a_dance, sacred |  |
-| akiriket | reject | 7.1 | citations, profile_long_len, judge_score=7.1, not_a_dance, sacred |  |
-| dama-mali | reject | 7.05 | judge_score=7.05, not_a_dance |  |
-| weapon-dance | reject | 6.9 | country, judge_score=6.9, doubts=1, not_a_dance, sacred |  |
-| turkish-cypriot-folk-dances | reject | 6.85 | country, judge_score=6.85, doubts=2, harm |  |
-| folk-dance | reject | 6.8 | country, insight_concrete, judge_score=6.8, doubts=1, not_a_dance, sacred |  |
-| houara | reject | 6.8 | citations, profile_long_len, sections_filled, judge_score=6.8, not_a_dance |  |
-| sapera | reject | 6.7 | judge_score=6.7, doubts=1, not_a_dance, sacred |  |
-| maltese-folk-dance | reject | 6.65 | citations, profile_long_len, sections_filled, judge_score=6.65 |  |
-| konbit | reject | 6.55 | banned_phrasing, judge_score=6.55, doubts=1, not_a_dance, sacred |  |
-| ceremonial-dance | reject | 6.5 | country, not_duplicate, judge_score=6.5, doubts=2, harm, not_a_dance, sacred | sacred-dance |
-| competitive-dance | reject | 6.45 | insight_concrete, judge_score=6.45, not_a_dance |  |
-| rapo | reject | 6.4 | citations, country, profile_long_len, sections_filled, judge_score=6.4, not_a_dance |  |
-| biit | reject | 6.4 | citations, country, profile_long_len, sections_filled, judge_score=6.4, not_a_dance |  |
-| fon-lep | reject | 6.4 | citations, sources, profile_long_len, sections_filled, judge_score=6.4 |  |
-| rondeau | reject | 6.4 | citations, profile_long_len, sections_filled, judge_score=6.4 |  |
-| machomane | reject | 6.4 | citations, sources, country, sections_filled, judge_score=6.4 |  |
-| sperveri | reject | 6.4 | citations, sources, sections_filled, banned_phrasing, judge_score=6.4 |  |
-| domni | reject | 6.4 | citations, sources, profile_long_len, sections_filled, judge_score=6.4 |  |
-| antipatitis | reject | 6.4 | citations, sources, profile_long_len, sections_filled, judge_score=6.4 |  |
-| gaitanaki | reject | 6.4 | citations, sources, not_duplicate, sections_filled, sacred_handled, judge_score=6.4, sacred | maypole |
-| metsovitikos | reject | 6.4 | citations, sources, profile_long_len, sections_filled, judge_score=6.4 |  |
-| kapitan-louka | reject | 6.4 | citations, sources, profile_len, profile_long_len, sections_filled, sacred_handled, judge_score=6.4, sacred |  |
 
 ## Audit: possible duplicates kept live, need a human (1)
 

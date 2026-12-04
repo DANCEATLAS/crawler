@@ -1,0 +1,169 @@
+{
+ "youtube_id": "o3khvkbDV3Y",
+ "slug": "gending-sriwijaya",
+ "dance": "Gending Sriwijaya",
+ "title": "TARI GENDING SRIWIJAYA (Palembang) | TUTORIAL TARI TRADISIONAL",
+ "channel": "Kamubisatari",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-04T19:58:07Z",
+ "url": "https://www.youtube.com/watch?v=o3khvkbDV3Y",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor performs the Gending Sriwijaya dance choreography step by step in a continuous demonstration without spoken instructions or voiceovers. The video relies purely on visual execution of traditional hand and foot movements.",
+  "language": "id",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Title screen for Gending Sriwijaya Palembang"
+   },
+   {
+    "t": "0:01",
+    "segment": "full_demo",
+    "note": "Full demonstration of the dance choreography to traditional music"
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Gending Sriwijaya routine",
+    "counts": "",
+    "description": "Traditional Palembang welcoming dance featuring intricate hand gestures and graceful footwork."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear, unobstructed view of the full body against a neutral background"
+   ],
+   "what_hinders": [
+    "Complete lack of spoken breakdown, counting, or verbal instruction"
+   ]
+  },
+  "quotes": [],
+  "evidence_segments": [
+   {
+    "start_s": 1,
+    "end_s": 12,
+    "topic": "movement",
+    "observation": "Dancer in white t-shirt and traditional patterned sarong performs hand gestures and footwork facing front",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "exact foot placement details due to camera distance",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Silent tutorial video featuring only demonstration of the dance choreography without any spoken breakdown or verbal instruction."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-04T20:19:48Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a demonstration/performance of the dance without breaking down steps or teaching them verbally or with counts.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:13",
+      "name": "Hand gesture",
+      "counts": "",
+      "feet": "Standing still, feet together",
+      "body": "Hands held in front of chest, fingers forming a circle with thumb and index finger, other fingers extended"
+     },
+     {
+      "t": "0:18",
+      "name": "Arm extension",
+      "counts": "",
+      "feet": "Standing still, feet together",
+      "body": "Arms extended forward, then pulled back towards the chest"
+     },
+     {
+      "t": "0:30",
+      "name": "Step and turn",
+      "counts": "",
+      "feet": "Small steps, turning the body",
+      "body": "Arms extended to the side, moving in a circular motion"
+     },
+     {
+      "t": "0:55",
+      "name": "Step and turn",
+      "counts": "",
+      "feet": "Small steps, turning the body",
+      "body": "Arms extended to the side, moving in a circular motion"
+     },
+     {
+      "t": "1:16",
+      "name": "Arm extension",
+      "counts": "",
+      "feet": "Standing still, feet together",
+      "body": "Arms extended forward, then pulled back towards the chest"
+     },
+     {
+      "t": "1:27",
+      "name": "Step and turn",
+      "counts": "",
+      "feet": "Small steps, turning the body",
+      "body": "Arms extended to the side, moving in a circular motion"
+     },
+     {
+      "t": "2:01",
+      "name": "Arm extension",
+      "counts": "",
+      "feet": "Standing still, feet together",
+      "body": "Arms extended forward, then pulled back towards the chest"
+     },
+     {
+      "t": "2:09",
+      "name": "Step and turn",
+      "counts": "",
+      "feet": "Small steps, turning the body",
+      "body": "Arms extended to the side, moving in a circular motion"
+     }
+    ],
+    "pattern": "The dance consists of a series of hand gestures, arm extensions, and small steps with turns, which are repeated throughout the dance.",
+    "cannot_tell": "The speed of the dance and the specific counts are not provided, as the teacher does not count aloud.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

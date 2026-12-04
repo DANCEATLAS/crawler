@@ -1,8 +1,8 @@
 # Mayan Deer Dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-03 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-04 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); the how-it-is-danced section; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; the how-it-is-danced section; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An respectful documentary host emphasizing indigenous history and artistic legacy.
@@ -22,7 +22,7 @@ NARRATION: The origins of the Mayan Deer Dance trace back to pre-Columbian times
 NARRATION: Originally created as a hunting ritual, the dance honored the spirits of animals hunted for food.
 NARRATION: Over time, it became a central element of Mayan religious ceremonies and cultural tradition, establishing a connection with nature, ancestors, and mythological deities.
 ON SCREEN: Map: Guatemala · Central America
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -54,10 +54,9 @@ NEEDS: tempo, meter
 NARRATION: Performers wear elaborately designed headpieces made of leather, fur, and cloth shaped like a deer head, complete with natural branch antlers, feathers, and beads.
 NARRATION: The attire includes embroidered cotton or linen tunics, loose pants, and waist sashes decorated with bells.
 NARRATION: Footwear consists of simple sandals or lightweight shoes suitable for free movement.
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 3 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
-NEEDS: images
 
 ### 7. The people (60 s) · `people`
 NARRATION: Guatemalan artist Carlos Mérida incorporated scenes of the Mayan Deer Dance into his mural The Magic World of the Mayas.
@@ -98,7 +97,7 @@ Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric onl
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: MISSING
-Images: 0 licensed
+Images: 3 licensed — Angélica Martínez / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Angélica Martínez / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Angélica Martínez / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: File:Performance of Mayan Deer Dance in Coban, Guatemala.webm — https://upload.wikimedia.org/wikipedia/commons/8/87/Performance_of_Mayan_Deer_Dance_in_Coban%2C_Guatemala.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Elaborate deer headpieces with natural branch antlers and feathers, Embroidered cotton tunics and belts with jingling bells, Traditional marimba, flute, and drum musicians
 Costume notes: Performers wear elaborately designed headpieces made of leather, fur, and cloth shaped like a deer head, complete with natural branch antlers, feathers, and beads. The attire includes embroidered cotton or linen tunics, loose pants, and waist sashes decorated with bells. Footwear consists of simple sandals or lightweight shoes suitable for free movement.
@@ -107,9 +106,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 34 tutorial(s) of the ritual-sacred family studied · videos studied: 34
+Source: 40 tutorial(s) of the ritual-sacred family studied · videos studied: 40
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag
+Cues: 1-2-3-4; uno dos; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
 
 Sources (2): https://en.wikipedia.org/wiki/Mayan_Deer_Dance; https://www.wikidata.org/wiki/Q117468498

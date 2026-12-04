@@ -239,9 +239,13 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 12,
   "of": 15,
   "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
@@ -252,91 +256,11 @@
    }
   ],
   "via": {
-   "footwork_counts": "lesson",
-   "rhythm": "lesson",
+   "rhythm": "performance",
    "sound": "performance",
-   "study_video": "lesson"
+   "study_video": "performance"
   }
  },
- "lessons": [
-  {
-   "youtube_id": "LXsukHW1sDY",
-   "url": "https://www.youtube.com/watch?v=LXsukHW1sDY",
-   "title": "LOYALTY DANCE TUTORIAL_TIKTOK_DC : Austin Ong",
-   "channel": "FB : Fiel Gonato",
-   "analysed_on": "2026-11-27",
-   "level": "beginner",
-   "language": "Tagalog",
-   "counting_scheme": "1-2-3 / 1-and-2",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "intro",
-     "note": "Teacher introduces himself and the Loyalty dance challenge"
-    },
-    {
-     "t": "0:30",
-     "seconds": 30,
-     "segment": "breakdown",
-     "note": "Detailed breakdown of the first steps"
-    },
-    {
-     "t": "4:25",
-     "seconds": 265,
-     "segment": "music_practice",
-     "note": "Demonstration with music tempo"
-    },
-    {
-     "t": "4:41",
-     "seconds": 281,
-     "segment": "recap",
-     "note": "Review and continuation of the choreography"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Loyalty dance step 1",
-     "counts": "1 and 2",
-     "description": "Foot slant and arm movement breakdown"
-    },
-    {
-     "name": "Loyalty dance step 2",
-     "counts": "1-2-3",
-     "description": "Hip wave and arm cross"
-    }
-   ],
-   "cues": [
-    "1-2-3",
-    "1 and 2"
-   ],
-   "teacher_style": "The instructor breaks down the TikTok choreography step by step in Tagalog. He demonstrates each movement slowly before combining sections and practicing with music.",
-   "distinctive_method": "Breaking down TikTok dance challenges into detailed numerical counts with verbal repetition in Tagalog.",
-   "what_works": [
-    "Clear slow-motion breakdown of each movement",
-    "Repeated counts and combinations"
-   ],
-   "what_hinders": [
-    "Language barrier if non-Tagalog speaker"
-   ],
-   "evidence": [
-    {
-     "start_s": 42,
-     "end_s": 59,
-     "topic": "teaching",
-     "observation": "Teacher demonstrates foot slant and upper body lean while explaining in Tagalog",
-     "viewpoint": "front",
-     "cannot_infer": "exact weight distribution",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
  "performances": [
   {
    "youtube_id": "XqPBFcp4hpg",
@@ -392,6 +316,6 @@
   "polished": false,
   "file": "episodes/loyalty-dance.json"
  },
- "fingerprint": "5e28c7e615d4fdd2",
- "updated": "2026-11-28"
+ "fingerprint": "5b6e72571291bc1f",
+ "updated": "2026-12-04"
 }

@@ -1,0 +1,825 @@
+{
+ "slug": "dab",
+ "name": "Dab",
+ "pack_version": "e2",
+ "built_at": "2026-12-04T21:12:57Z",
+ "researched_at": "2026-12-04T19:00:26Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A high-energy hip-hop choreographer who emphasizes 'swag' and punctuation.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Dab",
+   "dabbing",
+   "dab dance",
+   "danza dello starnuto"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Dab",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Sneeze That Conquered the World",
+     "This is Dab. 2010s."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (dWGyfqDwY54)",
+     "Title card: Dab · United States · 2010s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The Dab emerged from the Atlanta hip-hop scene in the early 2010s, with artists like Skippa Da Flippa and the group Migos claiming its invention.",
+     "While Migos initially took credit, they later acknowledged Skippa Da Flippa as the true creator.",
+     "Earlier iterations of the gesture appear in 1970s Japanese 'Sentai' superhero shows and 1990s anime like Dragon Ball Z. Pop icons like Janet Jackson also utilized similar movements in music videos during the late 1980s and early 1990s."
+    ],
+    "on_screen": [
+     "Map: United States · North America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally a gesture of self-assurance and 'swag' in the hip-hop community, it became a universal celebration of triumph in sports.",
+     "It is also used playfully as a meme.",
+     "In some contexts, it carries a controversial association with cannabis culture, specifically the inhalation of 'dabs' or hash oil.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dancer drops their head into the inner crook of a slanted, upward-angled arm.",
+     "Simultaneously, the opposite arm is raised straight out in a parallel direction.",
+     "The posture is often described as mimicking a sneeze or cough into an elbow.",
+     "Watch for The Double Dab, Infinite Dab."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (dWGyfqDwY54)",
+     "Captions name each signature move as it appears",
+     "Formation: Performed in place (solo)."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The dance is intrinsically linked to Atlanta trap and hip-hop music.",
+     "Key tracks that popularized the move include 'Look at My Dab' by Migos and 'How Fast' by Skippa Da Flippa.",
+     "Listen for the Synthesizer, Drum machine, 808 Bass.",
+     "The pulse is 4/4 at about 140 beats a minute.",
+     "The sound is defined by the Atlanta trap aesthetic: a slow, heavy tempo with aggressive bass and sharp, electronic percussion that creates a 'drop' perfect for punctuating with a gesture."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Look at My Dab — Migos; How Fast — Skippa Da Flippa",
+     "Waveform or rhythm-pattern graphic: Trap beat with heavy 808 kicks and rolling hi-hats."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "There is no specific costume for the Dab; it is performed in streetwear, athletic uniforms, and even formal political attire.",
+     "It is commonly seen on football fields, in nightclubs, and in viral social media videos."
+    ],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures include rappers Skippa Da Flippa, Quavo (Migos), and Rich the Kid.",
+     "In sports, Cam Newton (NFL) and Paul Pogba (Football) were instrumental in its global spread.",
+     "In Japan, the move is known as a 'Sentai move' due to its use by tokusatsu superheroes.",
+     "The Dab is part of the lineage of Atlanta hip-hop 'adlib' dances."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Dab is sibling of Nae Nae: Another viral hip-hop dance move from the same mid-2010s era.",
+     "Dab is sibling of Hit Dem Folks: Often performed in sequence with the Dab in hip-hop choreography."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Stand with feet shoulder-width apart.",
+     "Bend one arm at the elbow, bringing the forearm across the face.",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "From the streets of Atlanta to the halls of Parliament, discover how a simple hip-hop gesture became the global shorthand for victory.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the core posture.",
+   "level": "The Basic Dab",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the core posture..",
+      "Level: The Basic Dab. Difficulty of the dance overall: beginner.",
+      "Your instructor: A high-energy hip-hop choreographer who emphasizes 'swag' and punctuation."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Slightly leaned forward, weight centered.",
+      "One arm bent at the elbow (crook), the other extended straight and parallel.",
+      "Torso leans into the bent arm."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Trap beat with heavy 808 kicks and rolling hi-hats..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 98 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Stand with feet shoulder-width apart.",
+      "Step 2: Bend one arm at the elbow, bringing the forearm across the face.",
+      "Footwork from the sources: Stationary or a simple step-touch.",
+      "Drill: The 'Sneeze' drill: Practice tucking the head into the elbow."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Tuck the head sharply into the crook of that elbow.",
+      "Step 4: Extend the other arm straight out behind or to the side, parallel to the first arm.",
+      "Drill: The 'Parallel' drill: Ensure the extended arm is perfectly parallel to the bent one."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: The 'Snap': Practice moving into the pose with maximum speed."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid limp arms; the gesture must be sharp and rigid to convey confidence."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the arm gestures while seated in a sturdy chair, focusing on upper body alignment. · For children: Dab Tag: Players must 'dab' to be safe from being tagged."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the arm gestures while seated in a sturdy chair, focusing on upper body alignment.",
+      "For children: Dab Tag: Players must 'dab' to be safe from being tagged."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 140 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the core posture..",
+      "Originally a gesture of self-assurance and 'swag' in the hip-hop community, it became a universal celebration of triumph in sports.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Dab",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Dab.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
+      "Your instructor: A high-energy hip-hop choreographer who emphasizes 'swag' and punctuation."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Slightly leaned forward, weight centered.",
+      "One arm bent at the elbow (crook), the other extended straight and parallel.",
+      "Torso leans into the bent arm."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Trap beat with heavy 808 kicks and rolling hi-hats..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 98 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Hold the pose for a beat to emphasize the 'drop'."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "The Double Dab: Performing the dab gesture twice in rapid succession, often switching arms.",
+      "Infinite Dab: A continuous, rhythmic repetition of the dab gesture (popularized in Fortnite)."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid limp arms; the gesture must be sharp and rigid to convey confidence."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the arm gestures while seated in a sturdy chair, focusing on upper body alignment. · For children: Dab Tag: Players must 'dab' to be safe from being tagged."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the arm gestures while seated in a sturdy chair, focusing on upper body alignment.",
+      "For children: Dab Tag: Players must 'dab' to be safe from being tagged."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Performed in place (solo)."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 140 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Dab.",
+      "Key figures include rappers Skippa Da Flippa, Quavo (Migos), and Rich the Kid.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Dab",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Dab.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
+      "Your instructor: A high-energy hip-hop choreographer who emphasizes 'swag' and punctuation."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Slightly leaned forward, weight centered.",
+      "One arm bent at the elbow (crook), the other extended straight and parallel.",
+      "Torso leans into the bent arm."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Trap beat with heavy 808 kicks and rolling hi-hats..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 98 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Extend the other arm straight out behind or to the side, parallel to the first arm.",
+      "Step 2: Hold the pose for a beat to emphasize the 'drop'."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "The Double Dab: Performing the dab gesture twice in rapid succession, often switching arms.",
+      "Infinite Dab: A continuous, rhythmic repetition of the dab gesture (popularized in Fortnite)."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid limp arms; the gesture must be sharp and rigid to convey confidence."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the arm gestures while seated in a sturdy chair, focusing on upper body alignment. · For children: Dab Tag: Players must 'dab' to be safe from being tagged."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the arm gestures while seated in a sturdy chair, focusing on upper body alignment.",
+      "For children: Dab Tag: Players must 'dab' to be safe from being tagged."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Performed in place (solo)."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 140 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Dab.",
+      "The Dab is part of the lineage of Atlanta hip-hop 'adlib' dances.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 140,
+  "meter": "4/4",
+  "rhythm_pattern": "Trap beat with heavy 808 kicks and rolling hi-hats.",
+  "instruments": [
+   "Synthesizer",
+   "Drum machine",
+   "808 Bass"
+  ],
+  "vocal_style": "Rapped, often with rhythmic ad-libs.",
+  "musical_form": "Verse-chorus with a distinct 'drop'.",
+  "mood": [
+   "triumphant",
+   "confident",
+   "energetic",
+   "playful"
+  ],
+  "sound_description": "The sound is defined by the Atlanta trap aesthetic: a slow, heavy tempo with aggressive bass and sharp, electronic percussion that creates a 'drop' perfect for punctuating with a gesture.",
+  "listen_before_composing": [
+   "Look at My Dab — Migos",
+   "How Fast — Skippa Da Flippa"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Dab (United States). Meter 4/4. Tempo about 140 bpm. Rhythm pattern: Trap beat with heavy 808 kicks and rolling hi-hats.. Instruments: Synthesizer, Drum machine, 808 Bass. Vocal style: Rapped, often with rhythmic ad-libs.. Form: Verse-chorus with a distinct 'drop'.. Mood: triumphant, confident, energetic, playful. It should sound like this: The sound is defined by the Atlanta trap aesthetic: a slow, heavy tempo with aggressive bass and sharp, electronic percussion that creates a 'drop' perfect for punctuating with a gesture. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 98
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 140
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "dWGyfqDwY54",
+   "checked_by_vision_model": false,
+   "title": "Madonna - Girl Gone Wild (Live from France) MDNA Tour pro shot"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "There is no specific costume for the Dab; it is performed in streetwear, athletic uniforms, and even formal political attire. It is commonly seen on football fields, in nightclubs, and in viral social media videos.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ADo_the_Dab.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AAndrew_Scheer_at_McGill_University_-_2017_%2838701651881%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AWedding_Dab.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Do_the_Dab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/47/Do_the_Dab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Gokudabbing / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADo_the_Dab.jpg",
+    "description": "A group of teens dabbing."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Andrew_Scheer_at_McGill_University_-_2017_%2838701651881%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Andrew_Scheer_at_McGill_University_-_2017_%2838701651881%29.jpg/1280px-Andrew_Scheer_at_McGill_University_-_2017_%2838701651881%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "André Forget / OLO / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAndrew_Scheer_at_McGill_University_-_2017_%2838701651881%29.jpg",
+    "description": "Thank you to CPC McGill and Concordia University Conservatives for making time during a busy time of year to chat today. I also appreciated the dabbing lesson!"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Wedding_Dab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/87/Wedding_Dab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "LibertyMan1776 / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWedding_Dab.jpg",
+    "description": "Couple dabbing during a wedding ceremony."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Slow-motion replays of sports celebrations.",
+   "Split-screens of anime characters and rappers doing the same move.",
+   "Digital avatars dabbing in neon environments."
+  ],
+  "costume_notes": "There is no specific costume for the Dab; it is performed in streetwear, athletic uniforms, and even formal political attire. It is commonly seen on football fields, in nightclubs, and in viral social media videos.",
+  "setting_notes": "Originally a gesture of self-assurance and 'swag' in the hip-hop community, it became a universal celebration of triumph in sports. It is also used playfully as a meme. In some contexts, it carries a controversial association with cannabis culture, specifically the inhalation of 'dabs' or hash oil.",
+  "map": {
+   "country": "United States",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "put your arms out",
+   "bend this arm in",
+   "dab"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "breakdown",
+   "full_demo"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Dab",
+    "counts": "",
+    "description": "Put arms out, bring one arm in and drop head into elbow crease."
+   }
+  ]
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dab_(dance)",
+  "https://www.wikidata.org/wiki/Q23308964",
+  "https://es.wikipedia.org/wiki/Dab_(baile)",
+  "https://fr.wikipedia.org/wiki/Dab",
+  "https://de.wikipedia.org/wiki/Dab_(Tanzfigur)",
+  "https://it.wikipedia.org/wiki/Dab_(danza)"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "167f318725db354411f94f51c5b2d0124590c783e4ec61a0ffc53e82447d0693",
+ "hero_checked": null
+}

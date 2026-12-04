@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "indoor stage performance with a seated audience watching a cultural show",
   "dancers": "four men, group",
@@ -63,5 +63,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-04T20:52:10Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "Siva Samoa, a traditional Samoan men's dance",
+    "why": "The video shows a specific Samoan men's dance, whereas Mak Sa'moa is a distinct Rotuman social dance involving male-female partnering.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Samoan men's dance (Siva Samoa)",
+    "why": "The video shows a traditional men's Siva Samoa group performance, whereas Mak Sa'moa is a Rotuman informal partnered dance with distinct interaction between men and women.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

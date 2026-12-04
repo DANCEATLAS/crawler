@@ -53,8 +53,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-05",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -108,8 +108,6 @@
     "description": "26.12.16 Grenoside Boxing Day Dance"
    }
   ],
-  "needs_eyes_on": true,
-  "sacred_note": "not described in sources",
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
@@ -384,40 +382,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 12,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -426,14 +396,84 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "Jk8wtdD_5fM",
+   "url": "https://www.youtube.com/watch?v=Jk8wtdD_5fM",
+   "analysed_on": "2026-12-04",
+   "observation": {
+    "setting": "outdoor paved area, likely a public space or courtyard, during the day",
+    "dancers": "8 men, group",
+    "formation_and_space": "circle, moving in a clockwise direction",
+    "posture": "upright torso, knees slightly bent, weight on the balls of the feet",
+    "footwork": "rhythmic stepping, often a skip or a hop on the beat, moving in a circle",
+    "arms_and_hands": "arms held out to the side or raised, holding the hilt of one sword and the point of another, creating a continuous chain",
+    "hips_and_torso": "torso remains relatively upright, with some bending and twisting during the weaving patterns",
+    "partnering": "continuous hilt-and-point hold, with dancers connected by the swords",
+    "levels_jumps_turns": "dancers occasionally duck under the swords, creating different levels, with some jumping and turning movements",
+    "costume_and_props": "uniform-like costumes with dark jackets, white trousers, and red caps; rigid metal swords",
+    "cannot_infer": "the exact footwork is difficult to determine due to the camera angle and the speed of the movement",
+    "music_heard": {
+     "instruments": [
+      "accordion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "dancers march in a circle holding the swords in a hilt-and-point formation"
+     },
+     {
+      "start_s": 26,
+      "end_s": 35,
+      "what": "dancers bend forward while maintaining the sword connection, creating a low-level circle"
+     },
+     {
+      "start_s": 58,
+      "end_s": 65,
+      "what": "dancers weave in and out of each other while holding the swords, creating complex patterns"
+     },
+     {
+      "start_s": 105,
+      "end_s": 115,
+      "what": "dancers raise the swords above their heads while continuing to move in a circle"
+     },
+     {
+      "start_s": 156,
+      "end_s": 165,
+      "what": "dancers perform a series of steps while ducking under the swords"
+     },
+     {
+      "start_s": 225,
+      "end_s": 235,
+      "what": "dancers perform a coordinated movement where they pass under the swords in a sequence"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -443,6 +483,6 @@
   "polished": false,
   "file": "episodes/long-sword-dance.json"
  },
- "fingerprint": "6e5f306954298745",
- "updated": "2026-11-21"
+ "fingerprint": "94e751275a11faee",
+ "updated": "2026-12-04"
 }

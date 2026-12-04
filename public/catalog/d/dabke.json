@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "dabke",
  "name": "Dabke",
- "state": "listed",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "LB"
@@ -12,7 +12,9 @@
   "name": "Dabke",
   "country": "Lebanon",
   "country_code": "LB",
+  "flag_emoji": "🇱🇧",
   "region": "Levant",
+  "family": "folk-circle",
   "era": "Traditional; folklorized 1950s",
   "tagline": "Levantine stomping line dance led by a handkerchief-waving lawweeh",
   "profile": "Dabke is the Levantine folk line dance performed at weddings and celebrations across Lebanon, Syria, Jordan, Palestine and Iraq (Wikipedia). Dancers link hands in a line or semicircle and stamp and jump in synchronised six-beat patterns; the line is led by a lawweeh (raas) who waves a handkerchief or string of beads (masbaha), improvising leaps and breaks (Wikipedia; iHeritage). The name derives from Levantine Arabic dabaka, 'stamping of the feet'; folklore links its stomping origin to communally tamping mud rooftops (Bayt Al Fann).",
@@ -21,7 +23,9 @@
    "Dabkah",
    "Dabka",
    "Debke",
-   "Dabkeh"
+   "Dabkeh",
+   "Dubki",
+   "Dabkaat"
   ],
   "related": [
    "Dal'ona / Dalouna",
@@ -31,7 +35,12 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Dabke",
-   "https://www.iheritage.eu/featured_item/al-dabkeh-al-lubananieh/"
+   "https://www.iheritage.eu/featured_item/al-dabkeh-al-lubananieh/",
+   "https://www.wikidata.org/wiki/Q1156570",
+   "https://es.wikipedia.org/wiki/Dabke",
+   "https://fr.wikipedia.org/wiki/Dabkeh",
+   "https://pt.wikipedia.org/wiki/Dabke",
+   "https://de.wikipedia.org/wiki/Dabke"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Dabke",
   "wikidata_qid": "Q1156570",
@@ -124,44 +133,358 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.5,
+  "last_researched_at": "2026-12-04T19:00:50Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Dabke is a vibrant Levantine folk tradition that serves as the heartbeat of social celebrations across Lebanon, Jordan, Palestine, Syria, and Iraq. The name itself is derived from the Arabic word 'dabaka', which translates to 'stamping of the feet' or 'to make a noise'. Historically, the dance is believed to have emerged from the practical necessity of maintaining village homes. Before the advent of modern roofing, houses were constructed from tree branches covered in a thick layer of mud and straw. To prevent cracks and leaks before the winter rains, the community would gather on a neighbor's roof to stomp the mud into a solid, compact mass. This collective labor, known as 'al-awneh', was transformed into a festive event through song and rhythmic movement, eventually evolving into the stylized dance performed today. Some historians further trace its roots to ancient Phoenician dances or Canaanite fertility rituals intended to protect young crops and ward off evil spirits.\n\nIn performance, Dabke is a display of communal strength and precision. Dancers form a line or a semicircle, moving from right to left. The line is anchored by the 'lawweeh' (or 'ras'), a leader who must possess exceptional agility, improvisational skill, and charisma. The lawweeh often breaks away from the line to perform solo feats, twirling a 'masbaha' (prayer beads) or a handkerchief while directing the group's transitions. The movement is defined by a series of synchronized steps, including the 'belbel' and 'inzel', punctuated by heavy stomps and occasional jumps. While the basic six-measure phrase is common, variations like the 'Al-Karaadiyya' utilize faster rhythms and square four-measure phrases. The physical intensity of the dance, particularly in the 'Al-Farah' and 'Al-Ghazal' variants, requires significant stamina, as dancers execute repeated strong stomps with the right foot.\n\nThe auditory landscape of Dabke is dominated by traditional Levantine instruments that provide a driving, rhythmic foundation. The 'mijwiz', a double-reed clarinet, often leads with piercing, emotive melodies, while the 'tablah' (or derbakke) and 'daff' (tambourine) provide the percussive pulse. In some regions, the 'arghul' or the 'shubabeh' flute are preferred. The music is typically set in the 'maqam Bayati' mode, featuring genres like 'Dal Ouna' and 'Zareef il-Tool'. These songs often involve sung poetry where lyrics may be improvised to suit the specific occasion, such as a wedding, a circumcision, or the return of a traveler. In recent decades, the sound has modernized into 'electro dabke', incorporating synthesizers and hip-hop beats, reflecting the dance's continued relevance in urban and diaspora settings.\n\nBeyond its role as entertainment, Dabke is a profound expression of cultural and political identity. For Palestinians, the dance is a means of asserting presence and heritage in the face of displacement, with organizations in refugee camps using it to channel the aspirations and struggles of the youth. In Syria, it has functioned both as a state-sponsored symbol of nationalism and a grassroots tool for protest. The dance's recognition by UNESCO in 2023 as part of the Intangible Cultural Heritage of Humanity underscores its global significance. Whether performed in a village square or a university hall in the diaspora, Dabke remains a powerful manifestation of 'sumud' (steadfastness) and joy, linking the modern dancer to a lineage of communal labor and ancient ritual.",
+  "album_candidates": [
+   {
+    "title": "Traditional Palestinian Dabke",
+    "artist": "Various Artists",
+    "source": "https://en.wikipedia.org/wiki/Dabke",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Alawites_Dance._1880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Alawites_Dance._1880.jpg/1280px-Alawites_Dance._1880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2828,
+    "height": 1900,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "F. Régamey after a photo by Leon Cahun / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAlawites_Dance._1880.jpg",
+    "description": "Alawites dancing dabke. Les danse des Ansariés."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Palestinian_Dabke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/69/Palestinian_Dabke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 960,
+    "height": 640,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Sarah Canbel / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APalestinian_Dabke.jpg",
+    "description": "Palestinian Dabke"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Palestinian_girls_dancing_traditional_Dabke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Palestinian_girls_dancing_traditional_Dabke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 916,
+    "height": 640,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Sarah Canbel / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APalestinian_girls_dancing_traditional_Dabke.jpg",
+    "description": "Palestinian girls dancing traditional Dabke"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Limestone_Phoenician_dancers_Cyprus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/59/Limestone_Phoenician_dancers_Cyprus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 652,
+    "height": 576,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "John Gardner Wilkinson / Wikimedia Commons / CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALimestone_Phoenician_dancers_Cyprus.png",
+    "description": "Recreation of limestone statues of Phoenician dancers from Cyprus. 6½ in"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Phoenician_patera_Idalium.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Phoenician_patera_Idalium.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 829,
+    "height": 779,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "John Gardner Wilkinson / Wikimedia Commons / CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APhoenician_patera_Idalium.png",
+    "description": "Recreation of a patera from Idalium, Cyprus of a Phoenician ritual dance"
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-07T17:41:56Z",
    "soft_fail": []
+  }
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance is theorized to have originated from the communal repair of mud roofs in Levantine villages, where neighbors stomped clay to seal cracks. Historian Youssef Ibrahim Yazbec suggests roots in Phoenician dances, while others point to Canaanite fertility rituals for crop protection.",
+   "how_it_is_danced": "Dancers form a line or semicircle, linking hands or shoulders, and move from right to left. A leader called the lawweeh directs the group, alternating between leading the line and performing solo improvisations. The footwork involves synchronized steps, stomps, and jumps, often following a six-measure phrase.",
+   "music_and_instruments": "Traditional accompaniment includes the mijwiz (double-reed clarinet), tablah (hand drum), and oud. Songs are often in the maqam Bayati mode. Modern 'electro dabke' variants utilize synthesizers and sampled beats.",
+   "costume_and_setting": "Dabke is performed at weddings, festivals, and national holidays. While often performed in modern festive attire, traditional costumes may include the 'sirwal' (baggy trousers). The leader often carries a 'masbaha' (beads) or a silk handkerchief.",
+   "occasions_and_meaning": "It is a staple of joyous occasions such as weddings, circumcisions, and the return of travelers. It serves as a symbol of national identity and communal solidarity, particularly for Palestinian and Syrian communities.",
+   "notable_figures": "The 'lawweeh' or 'ras' is the central figure, responsible for leading the rhythm and improvising. Troupes like 'La Troupe Folklorique Les Chevaliers du Liban' and 'El-Funoon' are recognized for professionalizing the form.",
+   "regional_variants": "Variants include Al-Shamaliyya (the most popular wedding form), Al-Sha’rawiyya (men-only with heavy stomps), Al-Karaadiyya (fast rhythm, no leader), and Al-Ghazal (characterized by three strong stomps).",
+   "lineage": "Dabke is related to other regional line dances such as the Turkish Halay, the Greek Sirtaki, and the Iraqi Chobi."
   },
-  "tutorials": [
+  "teaching": {
+   "basic_steps": [
+    "Cross the left foot in front of the right foot.",
+    "Bring the right foot to the side of the left foot, slightly apart.",
+    "Repeat the cross-step with the left foot.",
+    "Lift the left knee to a 90-degree angle (thigh and calf at a right angle).",
+    "Stomp the left foot firmly on the ground."
+   ],
+   "rhythm": "Typically six-measure phrases, though some variants use four or eight.",
+   "formation": "A line or semicircle moving from right to left, dancers holding hands or shoulders.",
+   "level_notes": "Beginners should focus on the synchronization of the stomp with the group before attempting the lawweeh's improvisations."
+  },
+  "claims": [
    {
-    "youtube_id": "Xeo3DHnsdxc",
-    "title": "FULL DABKE TUTORIAL",
-    "channel": "YousifVSWorld",
-    "level": "general",
-    "pos": 5,
-    "neg": 0,
-    "ratio": 5.0,
-    "evidence": [
-     "The best teacher, Thanks a lot, hope we see more of dabke videos",
-     "This is so clear, thanks!",
-     "this is the one tutorial that actually helped me thank you so much may Allah bless and preserve you ❤️"
-    ],
-    "lesson_status": "in_review"
+    "text": "The name Dabke is derived from the Arabic word for stamping feet.",
+    "source": "https://en.wikipedia.org/wiki/Dabke"
    },
    {
-    "youtube_id": "DzEeQdo9h_Y",
-    "title": "Dabke beginner package 1 - Dabke da2ten (two-hit) -  arabic version  دبكة للمبتدئين باللّغة العربيّة",
-    "channel": "Dabke Love",
-    "level": "beginner",
-    "pos": 3,
-    "neg": 1,
-    "ratio": 1.5,
-    "evidence": [
-     "Thank you so much for the tutorial! I don't speak Arabic but just seeing you guys made me understand the movements 😍💃🏽 I'm from Mexico🇲🇽 and I love dabkeh so mu",
-     "Thank you so much.  I finally understand the beginner steps.  And since I'm studying Egyptian Arabic, I get to practice my comprehension skills too.  شكرا",
-     "Thank you so much😍😍😍💖💖💞💞🇺🇿🇺🇿🇺🇿🇺🇿🇺🇿"
-    ],
-    "lesson_status": "in_review"
+    "text": "Dabke may have originated from the communal practice of compacting mud roofs.",
+    "source": "https://en.wikipedia.org/wiki/Dabke"
+   },
+   {
+    "text": "The dance is led by a leader known as the lawweeh.",
+    "source": "https://en.wikipedia.org/wiki/Dabke"
+   },
+   {
+    "text": "Dabke was recognized by UNESCO as Intangible Cultural Heritage in 2023.",
+    "source": "https://es.wikipedia.org/wiki/Dabke"
+   },
+   {
+    "text": "A world record was set in Lebanon with over 5,000 dancers.",
+    "source": "https://en.wikipedia.org/wiki/Dabke"
+   },
+   {
+    "text": "The dance is a living tradition performed at weddings and celebrations.",
+    "source": "https://en.wikipedia.org/wiki/Dabke"
    }
-  ]
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 6,
+   "rate": 0.857
+  },
+  "images": [
+   {
+    "title": "File:Alawites Dance. 1880.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Alawites_Dance._1880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Alawites_Dance._1880.jpg/1280px-Alawites_Dance._1880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2828,
+    "height": 1900,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "F. Régamey after a photo by Leon Cahun",
+    "description": "Alawites dancing dabke. Les danse des Ansariés.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAlawites_Dance._1880.jpg",
+    "attribution": "F. Régamey after a photo by Leon Cahun / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Palestinian Dabke.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Palestinian_Dabke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/69/Palestinian_Dabke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 960,
+    "height": 640,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Sarah Canbel",
+    "description": "Palestinian Dabke",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APalestinian_Dabke.jpg",
+    "attribution": "Sarah Canbel / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Palestinian girls dancing traditional Dabke.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Palestinian_girls_dancing_traditional_Dabke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Palestinian_girls_dancing_traditional_Dabke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 916,
+    "height": 640,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Sarah Canbel",
+    "description": "Palestinian girls dancing traditional Dabke",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APalestinian_girls_dancing_traditional_Dabke.jpg",
+    "attribution": "Sarah Canbel / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Limestone Phoenician dancers Cyprus.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Limestone_Phoenician_dancers_Cyprus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/59/Limestone_Phoenician_dancers_Cyprus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 652,
+    "height": 576,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "John Gardner Wilkinson",
+    "description": "Recreation of limestone statues of Phoenician dancers from Cyprus. 6½ in",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALimestone_Phoenician_dancers_Cyprus.png",
+    "attribution": "John Gardner Wilkinson / Wikimedia Commons / CC0"
+   },
+   {
+    "title": "File:Phoenician patera Idalium.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Phoenician_patera_Idalium.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Phoenician_patera_Idalium.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 829,
+    "height": 779,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "John Gardner Wilkinson",
+    "description": "Recreation of a patera from Idalium, Cyprus of a Phoenician ritual dance",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APhoenician_patera_Idalium.png",
+    "attribution": "John Gardner Wilkinson / Wikimedia Commons / CC0"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "Variable, typically 110-130 BPM",
+   "meter": "4/4 or 2/4",
+   "rhythm_pattern": "Driving, syncopated percussive beats with heavy emphasis on the 'one'.",
+   "instruments": [
+    "Mijwiz",
+    "Tablah",
+    "Oud",
+    "Daff",
+    "Arghul",
+    "Shubabeh"
+   ],
+   "vocal_style": "High-energy sung poetry, often featuring call-and-response or long melodic 'Dal Ouna' refrains.",
+   "musical_form": "Strophic folk songs in maqam Bayati mode.",
+   "mood_keywords": [
+    "energetic",
+    "celebratory",
+    "communal",
+    "rhythmic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Dal Ouna",
+     "artist": "Traditional"
+    }
+   ],
+   "sound_description": "A piercing, nasal melody from the mijwiz or arghul floats over a sharp, driving beat from the tablah. The sound is punctuated by rhythmic handclaps and vocal shouts."
+  },
+  "movement_profile": {
+   "posture": "Upright and proud, with shoulders back; dancers are closely linked to maintain a solid line.",
+   "footwork": "A combination of crossing steps, side steps, and heavy stomps. The 'stomp' is the defining characteristic.",
+   "arms_and_hands": "Hands are held firmly or arms are draped over neighbors' shoulders. The leader (lawweeh) uses one free hand to twirl a handkerchief or beads.",
+   "hips_and_torso": "The torso remains relatively stable to emphasize the power of the legs and feet.",
+   "formation_and_space": "A line or semicircle that travels laterally, usually from right to left.",
+   "partnering": "Communal linking; the entire line acts as a single unit.",
+   "tempo_feel": "Strong and grounded, with an emphasis on collective timing.",
+   "signature_moves": [
+    {
+     "name": "Lawweeh Solo",
+     "description": "The leader breaks from the line to perform jumps, turns, and intricate footwork."
+    },
+    {
+     "name": "The Stomp",
+     "description": "A heavy, synchronized strike of the foot on the ground to mark the rhythm."
+    }
+   ],
+   "levels_and_jumps": "Occasional high jumps and knee lifts, particularly in the 'Al-Farah' style.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid leaning forward or breaking the grip with neighbors, which disrupts the line's unity."
+  },
+  "episode_brief": {
+   "title_hook": "The Rhythm of the Roof",
+   "logline": "Discover how a communal chore of stomping mud roofs became the Levant's most powerful symbol of unity and celebration.",
+   "beats": [
+    "Open with a high-energy wedding in a Lebanese village, the floor shaking from synchronized stomps.",
+    "Transition to a historical reenactment of 'al-awneh', showing neighbors stomping a mud roof together.",
+    "Close-up on the mijwiz player, explaining how the piercing reed sound drives the dancers' energy.",
+    "The Lawweeh takes center stage, demonstrating the skill required to lead the line and improvise.",
+    "A montage of Dabke in different contexts: a Palestinian refugee camp, a Syrian protest, and a world record attempt in Lebanon.",
+    "Final scene: A large circle of people of all ages joining the line, showing the dance as a living bridge between generations."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "1",
+     "goal": "Master the basic 6-count step",
+     "drills": [
+      "Side-step and cross-step in slow motion.",
+      "Practice the knee lift and stomp on the 6th count.",
+      "Maintain a steady rhythm without music."
+     ]
+    },
+    {
+     "level": "2",
+     "goal": "Sync with the line",
+     "drills": [
+      "Linking arms and moving laterally as a group.",
+      "Matching the stomp intensity of the leader.",
+      "Responding to the 'shout' cues."
+     ]
+    },
+    {
+     "level": "3",
+     "goal": "Lawweeh basics",
+     "drills": [
+      "Twirling a handkerchief while maintaining footwork.",
+      "Leading a transition from a slow to a fast tempo.",
+      "Performing a basic jump-turn while the line continues."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Dust rising from the floor during a stomp",
+    "The spinning masbaha beads in the leader's hand",
+    "Interlocked hands gripping tightly",
+    "The double pipes of the mijwiz"
+   ],
+   "instructor_persona": "A charismatic village elder or a professional troupe leader who emphasizes both precision and the 'spirit' of the community.",
+   "music_cue": "A solo mijwiz 'Dal Ouna' melody that gradually builds into a full percussive ensemble."
+  },
+  "connections": [
+   {
+    "name": "Halay",
+    "relation": "sibling",
+    "note": "A similar line dance tradition found in Turkey and among Kurdish communities."
+   },
+   {
+    "name": "Chobi",
+    "relation": "variant",
+    "note": "The Iraqi version of the dance, often performed with distinct rhythmic variations."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the cross-steps and stomps while seated, focusing on the rhythmic movement of the feet and clapping.",
+    "standing_version": "Use a chair or barre for balance while performing the lateral steps; reduce the force of the stomp.",
+    "tempo_and_range": "Slow the music tempo; limit the height of the knee lift.",
+    "counts": "Focus on a simple 4-count march if 6-count is too complex.",
+    "avoid": [
+     "Jumps",
+     "Rapid turns",
+     "Heavy impact on knees"
+    ]
+   },
+   "children": {
+    "game_version": "The 'Follow the Leader' game where children must mimic the lawweeh's silly movements or jumps.",
+    "duration_minutes": "10",
+    "counts": "Simplified 1-2-3-stomp pattern.",
+    "avoid": [
+     "Complex syncopation",
+     "Long periods of high-intensity stomping"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-04T19:00:50Z",
+  "qc_score": 9.5
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 15,
+  "of": 15,
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  },
+  "ritual_context": true
  },
  "lessons": [
   {
@@ -349,6 +672,15 @@
    }
   }
  ],
- "fingerprint": "e584ff5aefdc6025",
- "updated": "2026-11-26"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 1,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/dabke.json"
+ },
+ "fingerprint": "5a7c4fa3b11e0ec6",
+ "updated": "2026-12-04"
 }

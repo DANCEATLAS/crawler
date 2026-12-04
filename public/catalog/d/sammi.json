@@ -282,7 +282,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -290,119 +290,28 @@
     "label": "known to be living, revived or historical"
    },
    {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
-   "footwork_counts": "lesson",
    "posture": "performance",
    "formation": "performance",
    "signature_moves": "performance",
    "rhythm": "lesson",
    "sound": "performance",
-   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
-  {
-   "youtube_id": "1FPzXOC7gsY",
-   "url": "https://www.youtube.com/watch?v=1FPzXOC7gsY",
-   "title": "Learn Bhangra Dance Online Tutorial For Intermediate Dancers | Sammi Step By Step | Lesson 13",
-   "channel": "Learn Bhangra",
-   "analysed_on": "2026-11-20",
-   "level": "intermediate",
-   "language": "English",
-   "counting_scheme": "1-2-3-4",
-   "parts": [
-    {
-     "t": "0:06",
-     "seconds": 6,
-     "segment": "intro",
-     "note": "Instructor introduces the Sammi step and compares it to Dhamal."
-    },
-    {
-     "t": "0:28",
-     "seconds": 28,
-     "segment": "breakdown",
-     "note": "Detailed breakdown of footwork for Sammi."
-    },
-    {
-     "t": "1:45",
-     "seconds": 105,
-     "segment": "breakdown",
-     "note": "Detailed breakdown of hand and arm movements."
-    },
-    {
-     "t": "2:37",
-     "seconds": 157,
-     "segment": "slow_practice",
-     "note": "Practicing feet and arms together at a slow pace."
-    },
-    {
-     "t": "3:14",
-     "seconds": 194,
-     "segment": "music_practice",
-     "note": "Practicing the complete Sammi step with music."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Sammi",
-     "counts": "1-2-3-4",
-     "description": "Hop on the left foot, then the right, then step back with the right foot, then bring the right foot back up.; Hands together, left hand higher, clap three times, then bring hands out to the sides at e",
-     "t": "1:15",
-     "seconds": 75
-    }
-   ],
-   "cues": [
-    "Here we go",
-    "One more time",
-    "Turn up the energy"
-   ],
-   "common_mistakes": [
-    "Not keeping legs back",
-    "Confusing count with claps"
-   ],
-   "teacher_style": "The instructor breaks down intermediate Bhangra steps clearly with a structured, step-by-step approach. He frequently encourages students while emphasizing proper posture and rhythm.",
-   "distinctive_method": "Breaking down a four-beat footwork pattern while clapping three times within that same four-beat parameter.",
-   "what_works": [
-    "Clear separation of footwork and arm movements before combining them",
-    "Regular encouragement from the teacher"
-   ],
-   "what_hinders": [
-    "None noted"
-   ],
-   "evidence": [
-    {
-     "start_s": 7,
-     "end_s": 25,
-     "topic": "teaching",
-     "observation": "Instructor stands in front talking to the camera with students behind him",
-     "viewpoint": "front, unknown",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    }
-   ],
-   "steps_read": {
-    "readings": 2,
-    "by": [
-     "gemini-3.5-flash-lite",
-     "gemini-3.1-flash-lite"
-    ],
-    "counts_alike": 1.0,
-    "from_s": 8,
-    "to_s": 488,
-    "asked_on": "2026-11-30",
-    "checked_by_a_person": false
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
   {
    "youtube_id": "Gd7c4T3Fj30",
    "url": "https://www.youtube.com/watch?v=Gd7c4T3Fj30",
@@ -479,91 +388,6 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
-  },
-  {
-   "youtube_id": "cWRp7GglFVY",
-   "url": "https://www.youtube.com/watch?v=cWRp7GglFVY",
-   "title": "Learn Sammi Step | Bhangra tutorial | Easy bhangra step | Gurkirat saggu | Learn bhangra",
-   "channel": "Gurkirat Saggu",
-   "analysed_on": "2026-11-21",
-   "level": "beginner",
-   "language": "Punjabi",
-   "counting_scheme": "1-2-3-and-4",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "full_demo",
-     "note": "Demonstration of the Sammi step"
-    },
-    {
-     "t": "0:09",
-     "seconds": 9,
-     "segment": "intro",
-     "note": "Greeting and introduction of the tutorial"
-    },
-    {
-     "t": "1:44",
-     "seconds": 104,
-     "segment": "breakdown",
-     "note": "Detailed breakdown of footwork and upper body for the Sammi step"
-    },
-    {
-     "t": "4:36",
-     "seconds": 276,
-     "segment": "music_practice",
-     "note": "Practicing the step to Bhangra music with beat"
-    },
-    {
-     "t": "6:51",
-     "seconds": 411,
-     "segment": "recap",
-     "note": "Final advice and wrap-up"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Sammi",
-     "counts": "1-2-3-4",
-     "description": "Left leg starts, knee lifts with alternating clapping and body movement"
-    }
-   ],
-   "cues": [
-    "1 2 3 and 4"
-   ],
-   "teacher_style": "The teacher breaks down Bhangra steps step-by-step with patient explanation and demonstrations. He encourages viewers to practice and leave comments for help.",
-   "distinctive_method": "Combines detailed footwork breakdown with upper body posture adjustments and facial expressions specifically for Bhangra.",
-   "what_works": [
-    "Clear counts and step-by-step breakdown of leg and hand movements"
-   ],
-   "what_hinders": [
-    "No mirror view shown"
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 9,
-     "topic": "movement",
-     "observation": "Full demonstration of Sammi step facing front",
-     "viewpoint": "front, unknown mirror",
-     "cannot_infer": "weight transfer",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 211,
-     "end_s": 218,
-     "topic": "teaching",
-     "observation": "Demonstrating leg movement counts 1 to 4 slowly",
-     "viewpoint": "front, unknown mirror",
-     "cannot_infer": "full foot pressure",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
   }
  ],
  "performances": [
@@ -632,11 +456,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 9,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/sammi.json"
  },
- "fingerprint": "cd9707e20028a0d0",
- "updated": "2026-12-02"
+ "fingerprint": "f1f4210ef47d2643",
+ "updated": "2026-12-04"
 }

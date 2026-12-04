@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor breaks down the TikTok choreography step by step in Tagalog. He demonstrates each movement slowly before combining sections and practicing with music.",
   "language": "Tagalog",
@@ -111,15 +111,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:45:01Z",
+  "asked_at": "2026-12-04T20:43:30Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "a modern TikTok dance challenge choreography",
     "why": "The video teaches a contemporary TikTok dance challenge, which is unrelated to the historical political mass dance from the Cultural Revolution.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A TikTok dance challenge tutorial",
+    "why": "The video shows a TikTok choreography breakdown by Austin Ong, not the historical Chinese Cultural Revolution mass loyalty dance.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
- }
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

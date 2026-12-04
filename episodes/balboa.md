@@ -1,6 +1,6 @@
 # Balboa — episode pack
 
-*Status: draft · built 2026-12-03 · judge 9.65 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 9.65 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
 
@@ -22,7 +22,7 @@ NARRATION: Balboa originated in Southern California during the 1920s.
 NARRATION: It was named after the Balboa Peninsula in Newport Beach, where it was first recognized as a distinctive style.
 NARRATION: The dance evolved as a practical response to crowded ballrooms where open-position swing moves were difficult to perform.
 ON SCREEN: Map: United States · North America
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -56,7 +56,7 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Historically, the dance was performed in ballrooms with waxed wooden floors.
 NARRATION: No specific costume is required, but the dance was traditionally performed in the social attire of the 1930s and 1940s.
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 2 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
@@ -144,6 +144,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Wide, expansive kicks or movements that require large amounts of floor space
 NARRATION: Teachers of this dance warn against: doing large steps
+NARRATION: Teachers of this dance warn against: not starting the direction change with the hold step
+NARRATION: Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform rhythmic weight shifts and upper body connection while seated. · For children: Mirroring game focusing on rhythmic shuffling.
 MUSIC: silence
@@ -219,6 +221,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Wide, expansive kicks or movements that require large amounts of floor space
 NARRATION: Teachers of this dance warn against: doing large steps
+NARRATION: Teachers of this dance warn against: not starting the direction change with the hold step
+NARRATION: Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform rhythmic weight shifts and upper body connection while seated. · For children: Mirroring game focusing on rhythmic shuffling.
 MUSIC: silence
@@ -291,6 +295,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Wide, expansive kicks or movements that require large amounts of floor space
 NARRATION: Teachers of this dance warn against: doing large steps
+NARRATION: Teachers of this dance warn against: not starting the direction change with the hold step
+NARRATION: Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform rhythmic weight shifts and upper body connection while seated. · For children: Mirroring game focusing on rhythmic shuffling.
 MUSIC: silence
@@ -327,7 +333,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'yTB0GuAGd_s', 'checked_by_vision_model': False, 'title': 'Balboa & Bal-Swing History - Peter Loggins - Partie 1'}
-Images: 0 licensed
+Images: 2 licensed — Sdkb / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Sdkb / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: File:Balboa competition finals at Lindy Focus 2023.webm — https://upload.wikimedia.org/wikipedia/commons/1/12/Balboa_competition_finals_at_Lindy_Focus_2023.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; File:Balboa social dancing at CalBal 2025.webm — https://upload.wikimedia.org/wikipedia/commons/d/db/Balboa_social_dancing_at_CalBal_2025.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; Fred & Meghan Performance Montreal Balboa Revue 2011 — https://archive.org/details/FredMeghanPerformanceMontrealBalboaRevue2011
 Motifs: Waxed ballroom floors, Close-up of shuffling feet, Vintage ballroom footage
 Costume notes: Historically, the dance was performed in ballrooms with waxed wooden floors. No specific costume is required, but the dance was traditionally performed in the social attire of the 1930s and 1940s.
@@ -336,10 +342,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-7-8 / quick-quick-slow
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: quick-quick-slow; 5-6-7-8
-Common mistakes the studied teachers name: doing large steps
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full
+Cues: quick-quick-slow; 5-6-7-8; rock step hold step; step step hold step; hold step; 7-8 foot always left ladies right guys
+Common mistakes the studied teachers name: doing large steps; not starting the direction change with the hold step; starting walking with feet instead of leaning with the upper body/head
 
 Sources (8): https://en.wikipedia.org/wiki/Balboa_(dance); https://www.wikidata.org/wiki/Q804690; https://es.wikipedia.org/wiki/Balboa_(baile); https://fr.wikipedia.org/wiki/Balboa_(danse); https://pt.wikipedia.org/wiki/Balboa_(dança); https://de.wikipedia.org/wiki/Balboa_(Tanz); https://archive.org/details/stankentonthisis00spar; https://archive.org/details/NPTG19360929

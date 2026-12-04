@@ -51,15 +51,21 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:43:32Z",
+  "asked_at": "2026-12-04T20:43:23Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "A folk dance performance featuring human pyramids and lifts.",
     "why": "The video features human pyramids and lifts, which are not part of the three-phase Grida dance structure described.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "this_dance",
+    "shows": "Grida folk dance performed by a group of villagers on stage",
+    "why": "The video shows a mixed group performing the traditional Grida folk dance of Madhya Pradesh with characteristic rhythmic steps and music.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
+  "verdict": "unsure"
  }
 }

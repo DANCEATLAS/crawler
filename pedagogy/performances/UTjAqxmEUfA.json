@@ -59,5 +59,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-04T20:46:56Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "line dance choreography to a pop song",
+    "why": "The video shows a choreographed line dance performed in a studio, not the traditional Cuban processional conga line involving a linked serpentine chain.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ }
 }

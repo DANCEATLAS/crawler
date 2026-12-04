@@ -1,6 +1,6 @@
 # kachāshī — episode pack
 
-*Status: draft · built 2026-12-03 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
 
@@ -79,7 +79,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Assume a slight bow-legged stance with knees relaxed.
 NARRATION: Raise both hands above head level.
-NARRATION: Count it: seeno start / 1-2-3-4.
+NARRATION: Count it: 1-2-3-4 / 1-2 / right-left.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: seeno start / 1-2-3-4. The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-3-4 / 1-2 / right-left. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Rapid, driving eighth-note plucking on the sanshin with steady drum pulses..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,7 +123,7 @@ NARRATION: Drill: Find the bow-legged stance
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: seeno start / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4 / 1-2 / right-left · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: For men, curl hands into fists; for women, keep palms flat.
@@ -131,7 +131,7 @@ NARRATION: Step 4: Move hands in an alternating elliptical motion, one pushing o
 NARRATION: Drill: Alternate foot lifts to a slow 4/4 beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: seeno start / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4 / 1-2 / right-left · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -152,7 +152,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the elliptical hand motions while seated, focusing on the push-pull coordination. · For children: The 'Mixing Pot' game: children must 'stir' faster as the music speeds up. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: seeno start / 1-2-3-4.
+NARRATION: Count-in: 1-2-3-4 / 1-2 / right-left.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 160 bpm
@@ -183,7 +183,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: seeno start / 1-2-3-4. The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-3-4 / 1-2 / right-left. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Rapid, driving eighth-note plucking on the sanshin with steady drum pulses..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -196,7 +196,7 @@ NARRATION: Drill: Practice the 'push-pull' motion with one hand
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: seeno start / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4 / 1-2 / right-left · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Stirring Motion: Alternating elliptical hand movements mimicking the act of mixing.
@@ -204,7 +204,7 @@ NARRATION: Drill: Coordinate both hands in the elliptical cycle
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: seeno start / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4 / 1-2 / right-left · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -225,7 +225,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the elliptical hand motions while seated, focusing on the push-pull coordination. · For children: The 'Mixing Pot' game: children must 'stir' faster as the music speeds up. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: seeno start / 1-2-3-4.
+NARRATION: Count-in: 1-2-3-4 / 1-2 / right-left.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Spontaneous group 'mixing'; no fixed formation.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 160 bpm
@@ -255,7 +255,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: seeno start / 1-2-3-4. The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-3-4 / 1-2 / right-left. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Rapid, driving eighth-note plucking on the sanshin with steady drum pulses..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -269,7 +269,7 @@ NARRATION: Drill: Combine footwork and hand motions at half speed
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: seeno start / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4 / 1-2 / right-left · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Stirring Motion: Alternating elliptical hand movements mimicking the act of mixing.
@@ -277,7 +277,7 @@ NARRATION: Drill: Perform to the song 'Tooshin dooi'
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: seeno start / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4 / 1-2 / right-left · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -298,7 +298,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the elliptical hand motions while seated, focusing on the push-pull coordination. · For children: The 'Mixing Pot' game: children must 'stir' faster as the music speeds up. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: seeno start / 1-2-3-4.
+NARRATION: Count-in: 1-2-3-4 / 1-2 / right-left.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Spontaneous group 'mixing'; no fixed formation.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 160 bpm
@@ -337,8 +337,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: seeno start / 1-2-3-4
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Counting: 1-2-3-4 / 1-2 / right-left
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full
 Cues: say the count before the move; name the body part, then the direction; one correction at a time
 Common mistakes the studied teachers name: letting elbows swim or come too close to the body; men doing fists incorrectly or women using fists instead of flat palms

@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor analyzes a movie dance performance scene by scene, breaking down movement elements with voiceover commentary. He speaks directly to the camera in front of a red curtain between analysis clips.",
   "language": "English",
@@ -189,15 +189,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:34:26Z",
+  "asked_at": "2026-12-04T20:41:09Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "a striptease choreography from the film Magic Mike",
     "why": "The video teaches a specific movie striptease routine, not the 1960s Pony fad dance described by the library.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Magic Mike film striptease choreography",
+    "why": "The video analyzes a striptease dance routine from the movie Magic Mike, not the 1960s Pony fad dance.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
- }
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

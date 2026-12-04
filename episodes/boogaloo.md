@@ -1,8 +1,8 @@
 # Boogaloo — episode pack
 
-*Status: draft · built 2026-12-03 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed); two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed); two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable Nuyorican dance historian with deep ties to the 1960s club scene
@@ -121,7 +121,7 @@ NARRATION: Step 1: Step with the left foot on the beat
 NARRATION: Step 2: Tap the right heel on the off-beat
 NARRATION: Footwork from the sources: Stepping with the left foot and tapping the right heel in time with the beat
 NARRATION: Drill: Step left foot on the beat
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -143,12 +143,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: losing isolation when rolling legs too wide
-NARRATION: Teachers of this dance warn against: upper body moving too much when attempting lower body rolls
-ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Correction withheld until evidence is available
 ON SCREEN: Options card: Seated or supported option: Perform the foot step and heel tap while seated, maintaining upper body bounce. · For children: A rhythm-matching step game copying the leader's heel-tap movements.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the foot step and heel tap while seated, maintaining upper body bounce. · For children: A rhythm-matching step game copying the leader's heel-tap movements. (options are derived teaching suggestions, not facts from the sources)
+NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -193,7 +192,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Step with the left foot on the beat
 NARRATION: Step 2: Tap the right heel on the off-beat
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -215,12 +214,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: losing isolation when rolling legs too wide
-NARRATION: Teachers of this dance warn against: upper body moving too much when attempting lower body rolls
-ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Correction withheld until evidence is available
 ON SCREEN: Options card: Seated or supported option: Perform the foot step and heel tap while seated, maintaining upper body bounce. · For children: A rhythm-matching step game copying the leader's heel-tap movements.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the foot step and heel tap while seated, maintaining upper body bounce. · For children: A rhythm-matching step game copying the leader's heel-tap movements. (options are derived teaching suggestions, not facts from the sources)
+NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -265,7 +263,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Tap the right heel on the off-beat
 NARRATION: Step 2: Maintain a subtle vertical bounce in the torso and arms
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -286,12 +284,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: losing isolation when rolling legs too wide
-NARRATION: Teachers of this dance warn against: upper body moving too much when attempting lower body rolls
-ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Correction withheld until evidence is available
 ON SCREEN: Options card: Seated or supported option: Perform the foot step and heel tap while seated, maintaining upper body bounce. · For children: A rhythm-matching step game copying the leader's heel-tap movements.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the foot step and heel tap while seated, maintaining upper body bounce. · For children: A rhythm-matching step game copying the leader's heel-tap movements. (options are derived teaching suggestions, not facts from the sources)
+NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
@@ -333,10 +330,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 16 tutorial(s) of the latin-caribbean family studied · videos studied: 16
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: put your feet together; bend your knees a little bit; roll forward; isolate; roll your legs
-Common mistakes the studied teachers name: losing isolation when rolling legs too wide; upper body moving too much when attempting lower body rolls
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
+Cues: change your weight; change the angle; one two three five six seven; forward on one back on five; march on the spot; walk forward; do it again; to the side; turn; mujeres; exhibela; abajo
 
 Sources (6): https://en.wikipedia.org/wiki/Boogaloo; https://www.wikidata.org/wiki/Q892958; https://es.wikipedia.org/wiki/Bugalú; https://fr.wikipedia.org/wiki/Boogaloo; https://de.wikipedia.org/wiki/Boogaloo_(Musikstil); https://it.wikipedia.org/wiki/Boogaloo_(genere_musicale)

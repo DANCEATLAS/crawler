@@ -1,9 +1,9 @@
 {
  "slug": "anglaise-dance",
- "qc_at": "2026-12-02T04:20:06Z",
+ "qc_at": "2026-12-04T19:30:20Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
+ "publish_gate": "publish",
  "qc_score": 9.7,
  "gates": [
   {
@@ -78,8 +78,8 @@
   },
   {
    "gate": "not_duplicate",
-   "ok": false,
-   "detail": "{\"slug\": \"angloise\", \"score\": 1.0, \"via_alias\": \"angloise\"}"
+   "ok": true,
+   "detail": ""
   },
   {
    "gate": "sacred_handled",
@@ -103,16 +103,11 @@
   "verdict": "publish",
   "notes": "Comprehensive historical profile of the 18th-century anglaise with precise citations, clear instructional metrics, and faithful adaptations."
  },
- "judge_reused": false,
- "duplicate_of": {
-  "slug": "angloise",
-  "score": 1.0,
-  "via_alias": "angloise"
- },
+ "judge_reused": true,
+ "duplicate_of": null,
  "is_sacred": true,
  "restriction": null,
  "reasons": [
-  "not_duplicate",
   "sacred_handled",
   "judge_score=9.7",
   "sacred"

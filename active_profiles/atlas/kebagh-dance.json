@@ -1,0 +1,135 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Opening both hands outward in wide gestures that simulate spreading wings.",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Danced in pairs within an open courtyard.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Pairs of female dancers coordinating open-arm bird gestures.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Opening both hands outward to imitate the spreading wings of the Dinang bird.",
+          "name": "Kebagh wing spread"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "kenong",
+        "rebab"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "ceremonial",
+        "welcoming",
+        "honorable",
+        "traditional"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "The sonic profile features the bowed acoustic timbre of the rebab intertwining with the resonant, punctuated strikes of the kenong gong chime to create a traditional Indonesian ceremonial soundscape.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Danced in pairs in an open courtyard",
+      "level_notes": "Basic visual movement emphasizes opening both hands outward to imitate spreading wings, danced by pairs of young women.",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "594f45ff74acbdce743c849ac1fe06138c7e102159515d2740cb5cca1fba9a3f",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific melodic modes or rhythmic meters do the rebab and kenong play during the dance? Evidence needed: Ethnomusicological field recordings and score transcriptions from the Besemah region."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact footwork steps and body alignments coordinated with the wing-spreading hand gestures? Evidence needed: Video documentation or movement notation of a complete Kebagh performance in Pagaralam."
+    ]
+  },
+  "id": "atlas:kebagh-dance",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Kebagh dance",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "cae952bc260d6ac7",
+      "next_evidence": "Video documentation or movement notation of a complete Kebagh performance in Pagaralam.",
+      "question": "What are the exact footwork steps and body alignments coordinated with the wing-spreading hand gestures?",
+      "source": "https://en.wikipedia.org/wiki/Kebagh_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Interactive instructional platforms cannot track or evaluate learner performance without explicit footwork paths and timing."
+    },
+    {
+      "domain": "research",
+      "id": "c650ca4179f81da3",
+      "next_evidence": "Ethnomusicological field recordings and score transcriptions from the Besemah region.",
+      "question": "What specific melodic modes or rhythmic meters do the rebab and kenong play during the dance?",
+      "source": "https://en.wikipedia.org/wiki/Kebagh_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "A composer or sound designer needs specific rhythmic cycles and melodic patterns to recreate authentic accompaniment."
+    }
+  ],
+  "research_file": "research_results/kebagh-dance.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "kebagh-dance",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kebagh_dance",
+    "https://www.wikidata.org/wiki/Q65212092"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

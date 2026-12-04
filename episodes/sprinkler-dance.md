@@ -1,6 +1,6 @@
 # Sprinkler dance — episode pack
 
-*Status: draft · built 2026-12-03 · judge 9.6 · 5/5 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 9.6 · 5/5 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; the music & instruments section; two or more connections; what to avoid / common mistakes
 
@@ -21,11 +21,12 @@ MUSIC: theme (30 s)
 NARRATION: Accounts of the dance's origins vary, with press coverage in December 2010 describing it as having originated in Australia during the 1980s alongside the era of The Bump.
 NARRATION: Its popularity saw a massive revival when the England cricket team adopted it during their winning 2010–11 Ashes series, turning it into an internet phenomenon.
 ON SCREEN: Map: Australia / United Kingdom · Oceania
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
 NARRATION: Originally used as a casual novelty, it was deployed by the England cricket team as a team bonding exercise during the Ashes series, later compared by captain Andrew Strauss to a personal version of the Māori haka.
+NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
@@ -46,7 +47,7 @@ NEEDS: music_and_instruments, tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Costumes are not formally defined, with performers wearing athletic kits, cricket whites, or casual everyday clothing in settings ranging from indoor media rooms in Tasmania to ice rinks in Florida and the Melbourne Cricket Ground.
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 2 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
@@ -278,7 +279,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: MISSING
-Images: 0 licensed
+Images: 2 licensed — "Rick leading the 'sprinkler dance' day 4 / 5 HPTC 2012" by Rick McCharles is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/71035721@N00/7653092998 (CC BY 2.0); "Best sprinkler dance ever" by Greg Walters is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/21485255@N00/2095428589 (CC BY 2.0)
 Footage: MISSING
 
 Costume notes: Costumes are not formally defined, with performers wearing athletic kits, cricket whites, or casual everyday clothing in settings ranging from indoor media rooms in Tasmania to ice rinks in Florida and the Melbourne Cricket Ground.
@@ -287,9 +288,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 119 tutorial(s) of the street-urban family studied · videos studied: 119
+Source: 117 tutorial(s) of the street-urban family studied · videos studied: 117
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; step touch; drop; one two three four; bend your knees; side to side; cross; one and two; let's go; lock your arms; heel toe; side step
+Cues: 5-6-7-8; step touch; drop; one two three four; bend your knees; cross; one and two; let's go; lock your arms; side step; slide to close; collect your legs
 
 Sources (3): https://en.wikipedia.org/wiki/Sprinkler_(dance); https://www.wikidata.org/wiki/Q7581288; https://pt.wikipedia.org/wiki/Sprinkler_(dança)

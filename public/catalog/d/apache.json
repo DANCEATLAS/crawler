@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "apache",
  "name": "Apache",
- "state": "active_ready",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "FR"
@@ -368,234 +368,19 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 15,
+  "have": 14,
   "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
   "via": {
-   "footwork_counts": "lesson",
    "posture": "performance",
-   "study_video": "lesson"
+   "study_video": "performance"
   }
  },
- "lessons": [
-  {
-   "youtube_id": "N86u0plU1Eo",
-   "url": "https://www.youtube.com/watch?v=N86u0plU1Eo",
-   "title": "The APACHE - SALSA On2 Partnerwork Lesson 13",
-   "channel": "NYC Salsa Classes",
-   "analysed_on": "2026-11-16",
-   "level": "intermediate",
-   "language": "English",
-   "counting_scheme": "1-2-3-5-6-7",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "full_demo",
-     "note": "Demonstration of the Apache combination."
-    },
-    {
-     "t": "0:26",
-     "seconds": 26,
-     "segment": "intro",
-     "note": "Introduction to the Apache turn in Salsa On2."
-    },
-    {
-     "t": "1:05",
-     "seconds": 65,
-     "segment": "breakdown",
-     "note": "Breaking down crossover turns and hand pass."
-    },
-    {
-     "t": "2:18",
-     "seconds": 138,
-     "segment": "breakdown",
-     "note": "Follower's footwork for outside turn."
-    },
-    {
-     "t": "2:40",
-     "seconds": 160,
-     "segment": "other",
-     "note": "Arm styling demonstration."
-    },
-    {
-     "t": "3:29",
-     "seconds": 209,
-     "segment": "full_demo",
-     "note": "Full combination review with counts."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Apache",
-     "counts": "1-2-3-5-6-7"
-    }
-   ],
-   "cues": [
-    "Cross over your partner",
-    "Trade places with one another",
-    "Cross body lead"
-   ],
-   "images": [
-    "Reverse hair comb"
-   ],
-   "common_mistakes": [
-    "Hammerlock hand placement difficulty"
-   ],
-   "teacher_style": "The instructor provides clear partnerwork instructions with counts and demonstrates variations. He breaks down movements step by step with a partner.",
-   "distinctive_method": "Breaking down the hammerlock by engaging only halfway to let the follower complete the turn.",
-   "what_works": [
-    "Clear verbal explanations of partner mechanics",
-    "Showing both leader and follower roles"
-   ],
-   "what_hinders": [
-    "Fast transitions between detailed steps"
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 10,
-     "topic": "movement",
-     "observation": "Partners demonstrate a salsa partnerwork routine with turns and hand changes on wooden floor.",
-     "viewpoint": "front, mirror image unknown",
-     "cannot_infer": "exact weight transfer details",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 105,
-     "end_s": 120,
-     "topic": "teaching",
-     "observation": "Instructor demonstrates crossover turns facing camera with partner.",
-     "viewpoint": "front, mirror image unknown",
-     "cannot_infer": "tension in connection",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "wX-EiiD26f4",
-   "url": "https://www.youtube.com/watch?v=wX-EiiD26f4",
-   "title": "How To Break for Beginners | Apache TopRock Step | Breaking Tutorial with Bgirl Bonita",
-   "channel": "Bgirl Bonita",
-   "analysed_on": "2026-11-17",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "5-6-7-8 and 1-2-3-4",
-   "parts": [
-    {
-     "t": "0:17",
-     "seconds": 17,
-     "segment": "intro",
-     "note": "Bgirl Bonita introduces herself and the Apache toprock tutorial."
-    },
-    {
-     "t": "0:32",
-     "seconds": 32,
-     "segment": "breakdown",
-     "note": "Explaining the weight transfer and foot slide mechanics."
-    },
-    {
-     "t": "1:09",
-     "seconds": 69,
-     "segment": "slow_practice",
-     "note": "Practicing the step slowly with counting."
-    },
-    {
-     "t": "1:23",
-     "seconds": 83,
-     "segment": "count_in",
-     "note": "Practicing at a slightly faster tempo."
-    },
-    {
-     "t": "1:32",
-     "seconds": 92,
-     "segment": "other",
-     "note": "Discussing upper body variations and style."
-    },
-    {
-     "t": "3:08",
-     "seconds": 188,
-     "segment": "layering",
-     "note": "Adding variations like double steps or drop downs."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Apache step",
-     "counts": "5-6-7-8",
-     "description": "Pick up one foot, step out to the side, transfer weight to that foot, and slide the supporting foot back; Arms swing naturally with the movement",
-     "t": "0:47",
-     "seconds": 47
-    },
-    {
-     "name": "Apache Toprock Step",
-     "counts": "5-6-7-8",
-     "description": "A right-to-left stepping movement with weight transfer and sliding foot action."
-    }
-   ],
-   "cues": [
-    "Pick up one foot",
-    "Weight is going to transfer",
-    "Slide back"
-   ],
-   "images": [
-    "falling into the step"
-   ],
-   "common_mistakes": [
-    "Incorrect weight transfer location during the step"
-   ],
-   "teacher_style": "Bgirl Bonita breaks down the Apache toprock step with a friendly and encouraging tone. She combines clear verbal descriptions of weight transfer with slow-to-fast demonstrations.",
-   "distinctive_method": "Focusing specifically on the weight transfer nuance of a single foundational b-boy/b-girl step before adding variations.",
-   "what_works": [
-    "Clear focus on the tricky element of weight transfer",
-    "Progression from slow breakdown to faster practice"
-   ],
-   "what_hinders": [
-    "Lacks on-screen text for counts"
-   ],
-   "evidence": [
-    {
-     "start_s": 32,
-     "end_s": 48,
-     "topic": "teaching",
-     "observation": "Teacher stands facing front explaining the step mechanics with hand gestures.",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "exact foot placement details",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 48,
-     "end_s": 53,
-     "topic": "movement",
-     "observation": "Teacher demonstrates lifting one leg and stepping out to the side.",
-     "viewpoint": "side, unmirrored",
-     "cannot_infer": "weight distribution specifics",
-     "verification": "model_candidate"
-    }
-   ],
-   "steps_read": {
-    "readings": 2,
-    "by": [
-     "gemini-3.5-flash-lite",
-     "gemini-3.1-flash-lite"
-    ],
-    "counts_alike": 1.0,
-    "from_s": 12,
-    "to_s": 492,
-    "asked_on": "2026-12-01",
-    "checked_by_a_person": false
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
  "performances": [
   {
    "youtube_id": "NPShAmfCafw",
@@ -665,6 +450,6 @@
   "polished": false,
   "file": "episodes/apache.json"
  },
- "fingerprint": "37af832acbabfb38",
- "updated": "2026-12-01"
+ "fingerprint": "263d90a4d08b89f8",
+ "updated": "2026-12-04"
 }

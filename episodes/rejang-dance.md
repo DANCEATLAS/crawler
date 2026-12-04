@@ -1,6 +1,6 @@
 # Rejang dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-03 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-04 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed reference footage; signature moves; the music & instruments section; notable figures
 
@@ -107,9 +107,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 573 tutorials across the atlas studied · videos studied: 573
+Source: 572 tutorials across the atlas studied · videos studied: 572
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; let's go; 1-2-3; one two; bend your knees; rock step; step touch; side to side; quick quick slow; hop back; 1 2 3
+Cues: 1-2-3-4; 5-6-7-8; rock step; let's go; one two; bend your knees; 1-2-3; step touch; quick quick slow; hop back; 1 2 3; one two three four
 
 Sources (2): https://en.wikipedia.org/wiki/Rejang_dance; https://www.wikidata.org/wiki/Q12519987

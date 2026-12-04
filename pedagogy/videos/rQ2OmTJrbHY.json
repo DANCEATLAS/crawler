@@ -1,0 +1,141 @@
+{
+ "youtube_id": "rQ2OmTJrbHY",
+ "slug": "hopak",
+ "dance": "Hopak",
+ "title": "How to dance Hopak",
+ "channel": "Cesko",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-04T19:53:13Z",
+ "url": "https://www.youtube.com/watch?v=rQ2OmTJrbHY",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher uses text overlays to provide instructions while demonstrating the movements in a real-world setting. The approach is direct and focuses on breaking down complex athletic steps into manageable, repetitive segments.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "1:00",
+    "segment": "warmup",
+    "note": "The teacher demonstrates leg swings and stretches using a wall for support."
+   },
+   {
+    "t": "3:25",
+    "segment": "breakdown",
+    "note": "The teacher breaks down the basic squatting movement."
+   },
+   {
+    "t": "5:12",
+    "segment": "breakdown",
+    "note": "The teacher explains the side-kick movement."
+   },
+   {
+    "t": "5:49",
+    "segment": "breakdown",
+    "note": "The teacher combines the side-kick and the squatting jump."
+   },
+   {
+    "t": "7:02",
+    "segment": "layering",
+    "note": "The teacher adds arm movements to the leg sequence."
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [
+   "kick to the side",
+   "move your left foot",
+   "squat like you normally would"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side"
+   ],
+   "tempo_progression": [
+    "slow"
+   ],
+   "repetitions_per_step": 10
+  },
+  "common_mistakes": [
+   "The teacher warns against training on hard surfaces to prevent broken ankles."
+  ],
+  "safety": [
+   "The teacher emphasizes the importance of warming up to avoid knee pain and joint issues.",
+   "The teacher recommends training on soft ground to prevent injury."
+  ],
+  "steps_taught": [
+   {
+    "name": "Cossack squat",
+    "counts": "",
+    "description": "A squatting movement where one leg is extended to the side."
+   },
+   {
+    "name": "Side kick",
+    "counts": "",
+    "description": "A kick performed from a squatting position with the heel on the ground."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The use of text overlays makes the instructions clear and easy to follow.",
+    "The breakdown of movements into small, logical steps is helpful for beginners."
+   ],
+   "what_hinders": [
+    "The lack of verbal explanation or counting makes it harder to understand the rhythm of the dance."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "1:03",
+    "text": "Warming up is an extremely important part of this dance."
+   },
+   {
+    "t": "3:39",
+    "text": "this movement is simple"
+   },
+   {
+    "t": "4:13",
+    "text": "train on soft ground to prevent broken ankles"
+   },
+   {
+    "t": "5:43",
+    "text": "kick only to a 90 degree angle"
+   },
+   {
+    "t": "7:22",
+    "text": "you only move your hands opposite to where you kick with your feet"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 117,
+    "end_s": 124,
+    "topic": "movement",
+    "observation": "The teacher performs leg swings while holding onto a wall.",
+    "viewpoint": "back",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 330,
+    "end_s": 338,
+    "topic": "movement",
+    "observation": "The teacher demonstrates a squatting movement from a low position.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses text overlays exclusively for instruction, avoiding any spoken explanation or counting."
+ },
+ "attempts": 1
+}

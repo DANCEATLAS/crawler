@@ -281,28 +281,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "sound",
@@ -311,14 +295,80 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "7Ynl8_slWrs",
+   "url": "https://www.youtube.com/watch?v=7Ynl8_slWrs",
+   "analysed_on": "2026-12-04",
+   "observation": {
+    "setting": "Indoor, likely a military facility or hall, with a Tongan flag present.",
+    "dancers": "A group of men in military uniforms.",
+    "formation_and_space": "Initially in a loose group, then forming a line, and finally kneeling in rows.",
+    "posture": "Upright, then shifting to a wide, low stance with bent knees.",
+    "footwork": "Stomping, shifting weight between legs, and kneeling.",
+    "arms_and_hands": "Fierce, rhythmic gestures, including punching, slapping the chest, and extending arms.",
+    "hips_and_torso": "Torso is held upright, with some rhythmic swaying and bending.",
+    "partnering": "None.",
+    "levels_jumps_turns": "Transitions between standing and kneeling, with some lunging movements.",
+    "costume_and_props": "Military camouflage uniforms.",
+    "cannot_infer": "The exact footwork is partially obscured by the camera angle and the group's formation.",
+    "music_heard": {
+     "instruments": [],
+     "vocals": "Chorus",
+     "tempo_feel": "varied",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "The leader calls out, and the group responds with a synchronized, powerful shout and stomping."
+     },
+     {
+      "start_s": 23,
+      "end_s": 30,
+      "what": "The group performs a series of rhythmic, aggressive arm movements while in a wide, low stance."
+     },
+     {
+      "start_s": 37,
+      "end_s": 45,
+      "what": "The group performs a synchronized, powerful chest-slapping movement while in a wide, low stance."
+     },
+     {
+      "start_s": 54,
+      "end_s": 60,
+      "what": "The group performs a series of rhythmic, aggressive arm movements while in a wide, low stance."
+     },
+     {
+      "start_s": 124,
+      "end_s": 130,
+      "what": "The group performs a synchronized, powerful chest-slapping movement while in a wide, low stance."
+     },
+     {
+      "start_s": 145,
+      "end_s": 152,
+      "what": "The group performs a series of rhythmic, aggressive arm movements while in a wide, low stance."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -328,6 +378,6 @@
   "polished": false,
   "file": "episodes/sipi-tau.json"
  },
- "fingerprint": "d843f3d8dff33841",
- "updated": "2026-12-03"
+ "fingerprint": "73e56ee921f3ff63",
+ "updated": "2026-12-04"
 }

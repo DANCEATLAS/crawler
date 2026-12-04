@@ -48,5 +48,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-04T20:50:32Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "Ghoomar, a traditional folk dance from Rajasthan, India.",
+    "why": "The video features a group performing Ghoomar in traditional Indian attire, which is a distinct folk dance unrelated to the American ballroom Boston waltz.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ }
 }

@@ -1,6 +1,6 @@
 # Pendet dance — episode pack
 
-*Status: draft · built 2026-12-03 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; the music & instruments section
 
@@ -114,7 +114,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Hold a small silver bowl decorated with young palm leaves in the right hand.
 NARRATION: Step 2: Walk gracefully from one shrine to another within the temple yard.
 NARRATION: Drill: Practice holding the bowl steadily in the right hand.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -183,7 +183,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Maintain gentle eye contact and smile to welcome guests and spirits.
 NARRATION: Drill: Walk in a small group maintaining spacing.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -253,7 +253,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Use simple hand and arm gestures to present offerings.
 NARRATION: Step 2: Maintain gentle eye contact and smile to welcome guests and spirits.
 NARRATION: Drill: Combine all movements fluidly.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -318,9 +318,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 196 tutorial(s) of the folk-circle family studied · videos studied: 196
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; putar; 1-2-3; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
+Demonstration: views used by most teachers: front; tempo progression: slow; repetitions per step: about 2
+Cues: kaki bentuk v; posisi tangan sejajar dengan bahu; siku ditarik ke belakang; posisi kaki agem; pandangan mata ke depan
 
 Sources (3): https://en.wikipedia.org/wiki/Pendet_dance; https://www.wikidata.org/wiki/Q3034630; https://pt.wikipedia.org/wiki/Pendet

@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor guides an energetic cardio dance workout with continuous follow-along demonstration. She encourages participants warmly while maintaining the pace.",
   "language": "English",
@@ -127,5 +127,25 @@
    }
   ],
   "status": "no_counts"
- }
+ },
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-04T20:48:57Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a dance fitness cardio workout inspired by dancehall music",
+    "why": "The video is a fitness routine designed for exercise rather than a traditional or social dancehall dance session.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A dance fitness workout inspired by dancehall",
+    "why": "The video is a 30-minute cardio dance fitness routine rather than a traditional or instructional dancehall dance session.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

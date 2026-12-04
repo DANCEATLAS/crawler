@@ -57,7 +57,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -69,39 +69,65 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
- "fingerprint": "daa8cfeecbbcc5ff",
- "updated": "2026-12-02"
+ "performances": [
+  {
+   "youtube_id": "E0ka5hWmSXc",
+   "url": "https://www.youtube.com/watch?v=E0ka5hWmSXc",
+   "analysed_on": "2026-12-04",
+   "observation": {
+    "setting": "indoor arena or large hall with tiered seating filled with spectators, brightly lit arena floor with decorative star design in the center",
+    "dancers": "group of men of various ages",
+    "formation_and_space": "large circular group moving around the arena floor",
+    "posture": "upright torso, knees flexing with each step, weight shifting between feet",
+    "footwork": "alternating stepping on each beat with knee lifts and slight heel drops synchronized with the drum",
+    "arms_and_hands": "holding fans, sticks, or staffs in one hand, moving rhythmically up and down or held steady",
+    "hips_and_torso": "minimal torso movement, slight bouncing from knee flexion",
+    "partnering": "none",
+    "levels_jumps_turns": "upright standing level throughout, occasional low dips or crouching postures while stepping",
+    "costume_and_props": "elaborate regalia including feathered headdresses, fringed outfits, decorated aprons or panels, breastplates, and trailing otter or animal pelts hanging from the back",
+    "cannot_infer": "exact foot placement details like toe-heel nuances are obscured by long fringes and distance; speed of subtle foot taps cannot be determined precisely from video frame rate",
+    "music_heard": {
+     "instruments": [
+      "drum"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 14,
+      "end_s": 25,
+      "what": "dancers circle the arena in unison, stepping rhythmically to the heavy drumbeats while swaying feathered regalia"
+     },
+     {
+      "start_s": 126,
+      "end_s": 136,
+      "what": "dancers alternate stepping and flexing knees while keeping staffs or fans poised in hand"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "e6af360fcc67a5d1",
+ "updated": "2026-12-04"
 }

@@ -111,16 +111,22 @@
  "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:33:40Z",
+  "asked_at": "2026-12-04T20:37:36Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "A choreographed line dance routine to the song Jingle Bell Rock.",
     "why": "The video teaches a specific pop-song choreography rather than the traditional folk social dance format described in the library entry.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A Christmas themed holiday dance choreography to Jingle Bell Rock",
+    "why": "The video teaches a choreographed holiday line dance routine to the pop song Jingle Bell Rock, not traditional Irish barn dancing.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
+  "verdict": "another"
  },
  "status_before_identity": "ok"
 }

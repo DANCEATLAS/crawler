@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "milonga",
  "name": "Milonga",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AR"
@@ -405,23 +405,179 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Alma De Tango - Fiesta Blanca",
+    "url": "https://archive.org/details/Alma_De_Tango_-_Fiesta_Blanca",
+    "year": 2014,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "El grupo de baile Alma de Tango celebro por octavo año consecutivo la fiesta blanca en los salones del Hotel Biltmore. Cerca de 100 participantes asistieron a la fiesta para aprender pasos del popular baile Argentino y disfrutar de la Milonga toda la noche.",
+    "source": "archive"
+   },
+   {
+    "title": "Tango Milonga - OPEN",
+    "url": "https://archive.org/details/bronxny-Tango_Milonga_OPEN",
+    "year": 2019,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Dragan Ranitovic, Master Tango Teacher, Elliott Ortiz, Choreographer and Tango teacher Olga McGuire, showcase a preview of their monthly tango classes, which take place at El Barrio Artspace. For more information on BronxNet visit us at- https://bronxnet.org/ Follow us on Facebook at- https://www.fa",
+    "source": "archive"
+   },
+   {
+    "title": "Tango with Montana Moonlight Studios at the Western Montana Fair | August 7th, 2026",
+    "url": "https://archive.org/details/Missoula-tango_8-7-26",
+    "year": 2026,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "0:00 Group Dance 2:51 Kaylen & Sabrina 6:17 Brad & Heidi 10:27 Milonga 12:53 Mari & Brian 16:43 Mike & Phyllis 19:47 Group Dance 21:10 Rob & Miranda 24:34 Cambio 30:35 Montage 1) Group Dance: Bahia Blanca - Carlos Disarli 2) Kaylen & Sabrina - classic tango 3) Brad & Heidi - alt valse 4) Group Dance",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-03T12:28:44Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "E5HjwTNI3cI",
+   "url": "https://www.youtube.com/watch?v=E5HjwTNI3cI",
+   "title": "Milonga Musicality Rhythm Exercises",
+   "channel": "Danceflow",
+   "analysed_on": "2026-12-04",
+   "level": "intermediate",
+   "language": "English",
+   "counting_scheme": "1-2-3-4 / 1-2-3",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "intro",
+     "note": "Introduction to simple rhythm exercises"
+    },
+    {
+     "t": "0:44",
+     "seconds": 44,
+     "segment": "breakdown",
+     "note": "Forward and backward step exercise"
+    },
+    {
+     "t": "1:14",
+     "seconds": 74,
+     "segment": "breakdown",
+     "note": "Square exercise"
+    },
+    {
+     "t": "1:57",
+     "seconds": 117,
+     "segment": "breakdown",
+     "note": "Square with turning exercise"
+    },
+    {
+     "t": "3:13",
+     "seconds": 193,
+     "segment": "music_practice",
+     "note": "Practicing simple rhythm exercises with music"
+    },
+    {
+     "t": "4:18",
+     "seconds": 258,
+     "segment": "breakdown",
+     "note": "Introduction to traspie rhythm exercises"
+    },
+    {
+     "t": "5:00",
+     "seconds": 300,
+     "segment": "breakdown",
+     "note": "Traspie forward and backward step exercise"
+    },
+    {
+     "t": "5:43",
+     "seconds": 343,
+     "segment": "breakdown",
+     "note": "Traspie square exercise"
+    },
+    {
+     "t": "6:37",
+     "seconds": 397,
+     "segment": "breakdown",
+     "note": "Traspie square with turning exercise"
+    },
+    {
+     "t": "7:06",
+     "seconds": 426,
+     "segment": "music_practice",
+     "note": "Practicing traspie rhythm exercises with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "forward and backward step",
+     "counts": "1-2-3-4",
+     "description": "Step forward and backward changing weight"
+    },
+    {
+     "name": "square",
+     "counts": "1-2-3-4",
+     "description": "Basic square pattern in milonga rhythm"
+    },
+    {
+     "name": "square with turning",
+     "counts": "1-2-3-4",
+     "description": "Square exercise incorporating turns"
+    }
+   ],
+   "cues": [
+    "change your weight",
+    "change the angle"
+   ],
+   "teacher_style": "The instructor explains rhythm exercises step-by-step, demonstrating each movement with a partner before practicing with music. He breaks down exercises systematically by changing angles and rhythms.",
+   "distinctive_method": "Structuring the lesson into distinct rhythm sets (simple rhythm vs. traspie rhythm) and pairing each set with progressive floor exercises followed by a dedicated music practice section.",
+   "what_works": [
+    "Clear demonstrations from multiple angles",
+    "Progressive exercises from simple to traspie rhythm"
+   ],
+   "what_hinders": [
+    "Lack of detailed verbal instruction on footwork mechanics"
+   ],
+   "evidence": [
+    {
+     "start_s": 17,
+     "end_s": 30,
+     "topic": "movement",
+     "observation": "Instructor and partner demonstrate weight changes facing front",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact foot placement details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 52,
+     "end_s": 63,
+     "topic": "movement",
+     "observation": "Couple demonstrates forward and backward steps with side angle view",
+     "viewpoint": "side, unknown",
+     "cannot_infer": "weight distribution details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "YFyTwSoAjyI",
@@ -479,6 +635,6 @@
   "polished": false,
   "file": "episodes/milonga.json"
  },
- "fingerprint": "9973fb0d9f29087a",
- "updated": "2026-12-03"
+ "fingerprint": "a21e6398b131e8be",
+ "updated": "2026-12-04"
 }

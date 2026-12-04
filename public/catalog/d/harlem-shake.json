@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "harlem-shake",
  "name": "Harlem shake",
- "state": "active_ready",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -227,7 +227,8 @@
     "description": "King's Parade, Cambridge, England\ntaken at 3:30pm, Saturday 16th February 2013 (from a stills camera, placed beside a camcorder as a \"Harlem Shake\" video was being filmed, and subsequently cropped to as closely as possible resemble still frames from the finished video, for illustrative purposes.)",
     "source_page": "https://commons.wikimedia.org/wiki/File%3AHarlem_Shake%2C_Cambridge_Edition.JPG",
     "attribution": "David cambridge / Wikimedia Commons / CC BY 3.0",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "A crowd in costumes dancing in front of a building."
    },
    {
     "title": "File:Harlem Shake meme B-Town ASU.jpg",
@@ -241,7 +242,8 @@
     "description": "Screenshot from https://www.youtube.com/watch?v=tWt0wHBXob4",
     "source_page": "https://commons.wikimedia.org/wiki/File%3AHarlem_Shake_meme_B-Town_ASU.jpg",
     "attribution": "Christopher Clabaugh / Wikimedia Commons / Public domain",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "A collage showing a quiet room before and a chaotic party."
    },
    {
     "title": "File:Harlem Shake Indonesian version.jpg",
@@ -255,7 +257,8 @@
     "description": "This is our own way to celebrate Valentine's Day? DO the Harlem Shake! \nCheers from the boys and girls at Rolling Stone magazine, Indonesia edition.",
     "source_page": "https://commons.wikimedia.org/wiki/File%3AHarlem_Shake_Indonesian_version.jpg",
     "attribution": "Wikimedia Commons / CC BY 3.0",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "A two-panel image showing office workers before and during a Harlem Shake."
    },
    {
     "title": "File:Harlem Shake (8567553226).jpg",
@@ -269,7 +272,8 @@
     "description": "Finally saw a \"Harlem Shake\" happen. From what I've been told, it starts off with one person (normally a person dressed up or wearing a mask) dancing around with everyone ignoring and/or not joining in. Next thing you know, lots of people have joined in doing all sorts of moves. Kinda silly if you ask me but made for an \"interesting\" photographic experience.\nOh, as a side note, one of the \"securit",
     "source_page": "https://commons.wikimedia.org/wiki/File%3AHarlem_Shake_%288567553226%29.jpg",
     "attribution": "greyloch from Washington, DC, area, U.S.A. / Wikimedia Commons / CC BY-SA 2.0",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "A large group of people in various costumes posing energetically."
    },
    {
     "title": "File:Alexander Beer do the Harlem Shake.png",
@@ -283,7 +287,8 @@
     "description": "מבשלת בירה אלכסנדר עושים את ריקוד הארלם שייק",
     "source_page": "https://commons.wikimedia.org/wiki/File%3AAlexander_Beer_do_the_Harlem_Shake.png",
     "attribution": "אור פ / Wikimedia Commons / CC BY-SA 3.0",
-    "found_in": "a search of Wikimedia Commons for its name"
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "People in a factory setting wearing costumes and dancing wildly."
    }
   ],
   "gaps": [
@@ -366,16 +371,30 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 15,
+  "have": 11,
   "of": 15,
+  "missing": [
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "formation",
+    "label": "formation and use of space"
+   },
+   {
+    "key": "sound",
+    "label": "the instruments and what the music sounds like"
+   }
+  ],
   "via": {
    "footwork_counts": "lesson",
-   "posture": "performance",
-   "arms": "performance",
-   "formation": "performance",
    "signature_moves": "lesson",
    "rhythm": "lesson",
-   "sound": "performance",
    "lesson_plan": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
@@ -621,52 +640,6 @@
    }
   }
  ],
- "performances": [
-  {
-   "youtube_id": "8vJiSSAMNWw",
-   "url": "https://www.youtube.com/watch?v=8vJiSSAMNWw",
-   "analysed_on": "2026-11-20",
-   "observation": {
-    "setting": "A cluttered indoor bedroom with a bed, desk, and personal items visible.",
-    "dancers": "Four people in full-body spandex suits and masks (one black suit with a mask, one red superhero suit, one white suit, one pink suit); mixed group.",
-    "formation_and_space": "Standing in a loose cluster in a small room, remaining in roughly the same area while dancing.",
-    "posture": "Upper bodies lean forward slightly, knees bent with bouncing or pumping movement in the legs.",
-    "footwork": "Stepping in place, shifting weight from side to side on the beat; exact foot placement is obscured by camera angle and motion.",
-    "arms_and_hands": "Arms swing loosely or pump up and down in time with the music, sometimes interacting with each other.",
-    "hips_and_torso": "Hips and pelvis thrust forward and backward, torso bounces with the rhythm.",
-    "partnering": "None; dancing individually in close proximity, occasionally touching or grabbing shoulders playfully.",
-    "levels_jumps_turns": "Staying at a standing/bouncing level with deep knee bends; no jumps or turns visible.",
-    "costume_and_props": "Full-body colored spandex jumpsuits (black, red, white, pink) with full-face masks/helmets covering the head.",
-    "cannot_infer": "Exact footwork details, precise floor contact, and individual weights cannot be inferred due to wide camera framing and motion blur.",
-    "music_heard": {
-     "instruments": [
-      "electronic synthesizer",
-      "drums"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 0,
-      "end_s": 13,
-      "what": "Subtle, synchronized gentle swaying and stepping to the build-up beat."
-     },
-     {
-      "start_s": 13,
-      "end_s": 36,
-      "what": "Chaotic, high-energy dancing with exaggerated pelvic thrusts, arm flailing, and erratic movement when the drop hits."
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -676,6 +649,6 @@
   "polished": false,
   "file": "episodes/harlem-shake.json"
  },
- "fingerprint": "07091d7f06b3cfe1",
- "updated": "2026-11-30"
+ "fingerprint": "ce01569012743530",
+ "updated": "2026-12-04"
 }

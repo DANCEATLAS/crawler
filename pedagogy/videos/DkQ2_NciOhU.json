@@ -1,0 +1,260 @@
+{
+ "youtube_id": "DkQ2_NciOhU",
+ "slug": "bihu-dance-india",
+ "dance": "Bihu Dance",
+ "title": "Bihu Tutorial | 10 Basic Bhongimas (Bihu Dance Steps) | Episode-2 with English Subtitles",
+ "channel": "Nilakshi Buragohain",
+ "viewer_ratio": 3.0,
+ "analysed_at": "2026-12-04T20:07:33Z",
+ "url": "https://www.youtube.com/watch?v=DkQ2_NciOhU",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher provides clear, step-by-step instructions for each Bihu dance movement. She demonstrates the steps from both front and back angles to ensure the viewer understands the body positioning.",
+  "language": "Assamese",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "The teacher introduces the lesson on Bihu dance steps."
+   },
+   {
+    "t": "1:32",
+    "segment": "breakdown",
+    "note": "The teacher breaks down 10 basic Bihu dance steps."
+   },
+   {
+    "t": "7:14",
+    "segment": "breakdown",
+    "note": "The teacher demonstrates the footwork for the Bihu dance."
+   },
+   {
+    "t": "7:37",
+    "segment": "recap",
+    "note": "The teacher summarizes the lesson and encourages viewers to practice."
+   }
+  ],
+  "counting_scheme": "1-2-3-4",
+  "cues": [
+   "Keep hands on waist",
+   "Sway to the rhythm",
+   "Keep legs slightly apart"
+  ],
+  "metaphors": [
+   "inverted triangular shape"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back"
+   ],
+   "tempo_progression": [
+    "slow"
+   ],
+   "repetitions_per_step": 4
+  },
+  "common_mistakes": [
+   "Incorrect hand placement",
+   "Incorrect posture"
+  ],
+  "safety": [
+   "Stay safe at home"
+  ],
+  "steps_taught": [
+   {
+    "name": "Basic Bihu Step",
+    "counts": "1-2-3-4",
+    "description": "Swaying hips with hands on the waist."
+   },
+   {
+    "name": "Hand Movement",
+    "counts": "1-2-3-4",
+    "description": "Moving hands in a rhythmic motion."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear demonstrations",
+    "Step-by-step breakdown"
+   ],
+   "what_hinders": [
+    "Language barrier for non-Assamese speakers"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "1:25",
+    "text": "Bihu nachot ami ebur bhongima buliha kom"
+   },
+   {
+    "t": "1:32",
+    "text": "Etiya moi ek nombor bhongima"
+   },
+   {
+    "t": "7:37",
+    "text": "Aji tutorialot moi kramannoye bhabe dota bhongima hikalu"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 1,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "The teacher stands in front of the camera and speaks to the audience.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 147,
+    "end_s": 155,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the first step with hands on her waist.",
+    "viewpoint": "back",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 221,
+    "end_s": 230,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the second step with one hand on her waist and the other moving.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 308,
+    "end_s": 315,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the fourth step with hands above her head.",
+    "viewpoint": "back",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 433,
+    "end_s": 440,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the seventh step with hands joined.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a specific numbering system for each of the 10 basic Bihu dance steps to help students follow along."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-04T20:13:00Z",
+  "window": {
+   "start_s": 72,
+   "end_s": 552,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [],
+    "pattern": "Ten basic Bhongimas of Bihu dance demonstrated sequentially, each repeated for counts of 1-4.",
+    "cannot_tell": "Footwork for the upper body steps is out of frame until the foot tutorial section.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "2:08",
+      "name": "Hands on hips",
+      "counts": "1-2-3-4",
+      "feet": "Step side to side, bending knees",
+      "body": "Hands on hips, torso leans slightly forward"
+     },
+     {
+      "t": "2:28",
+      "name": "One hand on hip, one hand on waist",
+      "counts": "1-2-3-4",
+      "feet": "Step side to side, bending knees",
+      "body": "Left hand on waist, right hand on hip"
+     },
+     {
+      "t": "2:54",
+      "name": "One hand on hip, one hand on head",
+      "counts": "1-2-3-4",
+      "feet": "Step side to side, bending knees",
+      "body": "Left hand on hip, right hand on head"
+     },
+     {
+      "t": "3:18",
+      "name": "Both hands on head",
+      "counts": "1-2-3-4",
+      "feet": "Step side to side, bending knees",
+      "body": "Both hands on head"
+     },
+     {
+      "t": "3:42",
+      "name": "One hand on head, one hand on waist",
+      "counts": "1-2-3-4",
+      "feet": "Step side to side, bending knees",
+      "body": "Right hand on head, left hand on waist"
+     },
+     {
+      "t": "4:14",
+      "name": "Arms extended forward",
+      "counts": "1-2-3-4",
+      "feet": "Step side to side, bending knees",
+      "body": "Arms extended forward, elbows bent"
+     },
+     {
+      "t": "4:45",
+      "name": "Hands joined",
+      "counts": "1-2-3-4",
+      "feet": "Step side to side, bending knees",
+      "body": "Hands joined in front of chest"
+     },
+     {
+      "t": "5:20",
+      "name": "Arms extended to sides",
+      "counts": "1-2-3-4",
+      "feet": "Step side to side, bending knees",
+      "body": "Arms extended to sides, elbows bent"
+     },
+     {
+      "t": "5:50",
+      "name": "Hands in front of chest",
+      "counts": "1-2-3-4",
+      "feet": "Step side to side, bending knees",
+      "body": "Hands in front of chest, palms facing down"
+     },
+     {
+      "t": "6:03",
+      "name": "One hand on hip, one hand extended",
+      "counts": "1-2-3-4",
+      "feet": "Step side to side, bending knees",
+      "body": "Right hand on hip, left hand extended to side"
+     }
+    ],
+    "pattern": "The steps are performed in a sequence of 10, each repeated for 8 counts, with a side-to-side step pattern.",
+    "cannot_tell": "The exact footwork for some steps is partially obscured by the traditional dress.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
+}

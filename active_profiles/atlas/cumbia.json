@@ -1,13 +1,104 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Real fire/candles (use LED or paper tubes)",
+          "Complex polyrhythms"
+        ],
+        "counts": "1-2, 1-2 (marching slide).",
+        "duration_minutes": "15",
+        "game_version": "The 'Candle Tag': children try to circle a partner without getting 'touched' by the imaginary light."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid pivots",
+          "Deep knee bends",
+          "Long durations of holding heavy candle bundles"
+        ],
+        "counts": "Simple 1-2-3-4 walking counts.",
+        "seated_version": "Perform the 'faldeo' (skirt waving) and candle-holding gestures while seated; use rhythmic foot tapping.",
+        "standing_version": "Slow the tempo; use a chair for balance during the sliding steps; reduce the range of the hip sway.",
+        "tempo_and_range": "Reduce to 60-70 bpm; focus on upper body expression."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Woman: Right arm raised holding candles; left hand holding the skirt. Man: One hand on the hat, the other often behind the back or gesturing.",
+      "difficulty": "beginner",
+      "footwork": "Sliding steps (paso deslizado); the woman's feet barely lift from the floor, creating a smooth gliding motion.",
+      "formation_and_space": "Circular; couples move counter-clockwise around the musicians.",
+      "hips_and_torso": "Marked hip movement (cadereo) in rhythm with the drums, especially in the woman's movement.",
+      "levels_and_jumps": "Low levels; no jumps; focus is on the connection to the ground.",
+      "partnering": "Non-contact courtship; the woman uses candles as a barrier.",
+      "posture": "Woman: Erect, regal, hips swaying subtly. Man: Slightly leaned forward, more mobile and expressive.",
+      "signature_moves": [
+        {
+          "description": "The woman holds the lit candles toward the man to keep him at a distance.",
+          "name": "El Alumbrado"
+        },
+        {
+          "description": "The man attempts to place his hat on the woman's head.",
+          "name": "Entrega del Sombrero"
+        }
+      ],
+      "tempo_feel": "Moderate and grounded; a 'heavy' but driving pulse.",
+      "what_to_avoid": "Avoid touching the partner; avoid lifting feet too high (should be a slide)."
+    },
+    "music_profile": {
+      "instruments": [
+        "Tambor alegre",
+        "Tambor llamador",
+        "Tambora",
+        "Gaita hembra",
+        "Gaita macho",
+        "Flauta de millo",
+        "Guache",
+        "Maracas"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "hypnotic",
+        "sensual",
+        "festive",
+        "melancholic"
+      ],
+      "musical_form": "Strophic with instrumental interludes; often two verses and a refrain.",
+      "reference_recordings": [
+        {
+          "artist": "Cumbia Soledeña",
+          "title": "Pa gozá el carnaval"
+        },
+        {
+          "artist": "Trio Serenata",
+          "title": "Cumbia Sobre El Mar"
+        }
+      ],
+      "rhythm_pattern": "Binary subdivision with a distinctive 'galloping' feel created by the llamador on the upbeat.",
+      "sound_description": "A deep, earthy percussion base from the tambora and alegre is pierced by the high-pitched, haunting wail of the gaita flutes. The constant metallic rattle of the guache provides a shimmering texture over a steady, hypnotic 4/4 beat.",
+      "tempo_bpm": "80",
+      "vocal_style": "Responsorial (call and response) in modern versions; traditionally instrumental."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Woman: Sliding step (paso deslizado) keeping feet close to the ground as if shackled.",
+        "Woman: Right hand raised holding candles, left hand holding and waving the skirt.",
+        "Man: Circling the woman with wider, more athletic steps.",
+        "Man: Flirting with the sombrero, taking it off and offering it or fanning the woman."
+      ],
+      "formation": "Concentric circles around the musicians.",
+      "level_notes": "Beginners focus on the 'sliding' walk and maintaining the candle's flame without touching the partner.",
+      "rhythm": "4/4 meter with a strong emphasis on the offbeat (2 and 4)."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "2beb250219f2ebcacb4a13b5b04a165806633c8a8e48a372fcddff8782e9ae7a",
+  "fingerprint": "fd08904d7733604ae361ae686960e468989f665d47218eb054d5f5911936540b",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +106,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific 'prohibited' movements for the man when he is attempting the conquest with the hat? Evidence needed: https://es.wikipedia.org/wiki/Cumbia_(Colombia)"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +122,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific hand signals or subtle cues the woman uses with the candles to direct the man's path? Evidence needed: https://en.wikipedia.org/wiki/Cumbia_(Colombia)"
     ]
   },
   "id": "atlas:cumbia",
@@ -44,8 +134,27 @@
   ],
   "music_options": [],
   "name": "Cumbia",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "a11dd96f3e19e3a3",
+      "next_evidence": "https://en.wikipedia.org/wiki/Cumbia_(Colombia)",
+      "question": "What are the specific hand signals or subtle cues the woman uses with the candles to direct the man's path?",
+      "source": "https://en.wikipedia.org/wiki/Cumbia_(Colombia)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention 'pushing away' but not the specific gestural vocabulary needed for interactive feedback."
+    },
+    {
+      "domain": "research",
+      "id": "8e6dbf7874ae6ac6",
+      "next_evidence": "https://es.wikipedia.org/wiki/Cumbia_(Colombia)",
+      "question": "Are there specific 'prohibited' movements for the man when he is attempting the conquest with the hat?",
+      "source": "https://es.wikipedia.org/wiki/Cumbia_(Colombia)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To establish 'what to avoid' for cultural safety and authenticity in a teaching context."
+    }
+  ],
+  "research_file": "research_results/cumbia.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +166,13 @@
   "slug": "cumbia",
   "sources": [
     "https://en.wikipedia.org/wiki/Cumbia_(Colombia)",
-    "https://www.laphil.com/"
+    "https://www.wikidata.org/wiki/Q723418",
+    "https://es.wikipedia.org/wiki/Cumbia_(Colombia)",
+    "https://fr.wikipedia.org/wiki/Cumbia",
+    "https://pt.wikipedia.org/wiki/Cúmbia",
+    "https://de.wikipedia.org/wiki/Cumbia"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/l5SjNK-Gi_4.json",

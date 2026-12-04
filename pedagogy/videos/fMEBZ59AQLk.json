@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The teacher uses a direct, instructional approach, focusing on breaking down the movement into simple, repeatable segments. He maintains a consistent, encouraging tone throughout the tutorial, emphasizing the importance of rhythm and body momentum.",
   "language": "English",
@@ -159,15 +159,22 @@
  },
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:34:59Z",
+  "asked_at": "2026-12-04T20:42:26Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "a hip hop dance move called the Reject",
     "why": "The video teaches a modern hip hop step, not the 1960s fad dance, despite the teacher mentioning a shared name.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A hip hop dance tutorial for the Reject step.",
+    "why": "The video teaches a modern hip hop dance called the Reject, not the 1960s fad dance The Jerk.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
- }
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

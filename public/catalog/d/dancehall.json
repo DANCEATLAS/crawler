@@ -459,9 +459,13 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 13,
   "of": 15,
   "missing": [
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
@@ -469,84 +473,10 @@
   ],
   "via": {
    "footwork_counts": "lesson",
-   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
-  {
-   "youtube_id": "1ZtDigKvT9U",
-   "url": "https://www.youtube.com/watch?v=1ZtDigKvT9U",
-   "title": "30-Minute Dancehall Inspired Workout | #DanceFitness",
-   "channel": "Fit Body by Ashley",
-   "analysed_on": "2026-11-26",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "5-6-7-8",
-   "parts": [
-    {
-     "t": "0:17",
-     "seconds": 17,
-     "segment": "intro",
-     "note": "Instructor introduces the 30-minute cardio dancehall workout"
-    },
-    {
-     "t": "1:00",
-     "seconds": 60,
-     "segment": "warmup",
-     "note": "Instructor leads a warm-up routine to music"
-    },
-    {
-     "t": "4:00",
-     "seconds": 240,
-     "segment": "follow_along",
-     "note": "Full follow-along dance workout continues to music"
-    }
-   ],
-   "cues": [
-    "Get it up",
-    "Take it up",
-    "Love me love me"
-   ],
-   "safety": [
-    "Please consult your physician before starting",
-    "Keep water and a towel nearby"
-   ],
-   "teacher_style": "The instructor guides an energetic cardio dance workout with continuous follow-along demonstration. She encourages participants warmly while maintaining the pace.",
-   "distinctive_method": "Pure follow-along cardio format without verbal step breakdowns, relying entirely on visual replication and music cues.",
-   "what_works": [
-    "Clear visual demonstration",
-    "High energy and continuous repetition"
-   ],
-   "what_hinders": [
-    "No verbal breakdown of individual steps"
-   ],
-   "evidence": [
-    {
-     "start_s": 17,
-     "end_s": 58,
-     "topic": "teaching",
-     "observation": "Instructor talking directly to camera in front of a garage door",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 104,
-     "end_s": 120,
-     "topic": "movement",
-     "observation": "Instructor demonstrating arm stretches and upper body movements",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "exact weight distribution",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
   {
    "youtube_id": "CPFfZxM1bMY",
    "url": "https://www.youtube.com/watch?v=CPFfZxM1bMY",
@@ -676,6 +606,90 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "g1Ad6PPoCEQ",
+   "url": "https://www.youtube.com/watch?v=g1Ad6PPoCEQ",
+   "title": "How to dance dancehall: LOG ON/ONLINE - Blacka Di Danca",
+   "channel": "Blacka Di Danca",
+   "analysed_on": "2026-12-04",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:17",
+     "seconds": 17,
+     "segment": "intro",
+     "note": "Teacher introduces himself and the topic"
+    },
+    {
+     "t": "0:40",
+     "seconds": 40,
+     "segment": "breakdown",
+     "note": "Breakdown of the step Log On"
+    },
+    {
+     "t": "1:36",
+     "seconds": 96,
+     "segment": "breakdown",
+     "note": "Breakdown of the step Online"
+    },
+    {
+     "t": "2:05",
+     "seconds": 125,
+     "segment": "music_practice",
+     "note": "Dancing both steps with music"
+    },
+    {
+     "t": "3:14",
+     "seconds": 194,
+     "segment": "recap",
+     "note": "Concluding remarks and channel info"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Log On",
+     "counts": "1-8",
+     "description": "Stepping forward with the knee coming inward then outward."
+    },
+    {
+     "name": "Online",
+     "counts": "1-8",
+     "description": "Lifting and lowering the leg in an up and back motion."
+    }
+   ],
+   "cues": [
+    "LOG ON",
+    "ONLINE",
+    "Step forward"
+   ],
+   "teacher_style": "The instructor uses direct, enthusiastic verbal instruction combined with clear visual breakdowns of individual street steps. He alternates between talking to the camera, demonstrating slow details, and practicing the steps outdoors.",
+   "distinctive_method": "Breaking down old school dancehall steps step-by-step outdoors on a city street.",
+   "what_works": [
+    "Clear slow breakdowns before music practice",
+    "Repetition of counts"
+   ],
+   "what_hinders": [
+    "Single camera angle limitation"
+   ],
+   "evidence": [
+    {
+     "start_s": 51,
+     "end_s": 60,
+     "topic": "movement",
+     "observation": "Teacher demonstrates foot and knee movement for Log On step slowly",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -687,6 +701,6 @@
   "polished": false,
   "file": "episodes/dancehall.json"
  },
- "fingerprint": "7c588cf1ae080699",
- "updated": "2026-12-03"
+ "fingerprint": "b394f6da6143fe0b",
+ "updated": "2026-12-04"
 }

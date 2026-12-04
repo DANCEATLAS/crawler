@@ -2,7 +2,7 @@
  "slug": "mizmar",
  "name": "Mizmar",
  "pack_version": "e2",
- "built_at": "2026-12-03T14:33:23Z",
+ "built_at": "2026-12-04T21:12:57Z",
  "researched_at": "2026-11-12T17:48:00Z",
  "qc_score": 9.45,
  "status": "draft",
@@ -67,7 +67,7 @@
      "This is Mizmar. 20th-21st century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (2hVXfKveu-0)",
      "Title card: Mizmar · Saudi Arabia · 20th-21st century"
     ],
     "music": "theme (30 s)"
@@ -111,7 +111,7 @@
      "Watch for Cane twirling."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (2hVXfKveu-0)",
      "Captions name each signature move as it appears"
     ],
     "music": "diegetic (the video's own sound), underscore under narration"
@@ -697,7 +697,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "2hVXfKveu-0",
+   "checked_by_vision_model": false,
+   "title": "Angella Kim - SAIDI 《Al Mizmar wa Rababa》"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -732,8 +736,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "196 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 196,
+  "source": "200 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 200,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -771,7 +775,7 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage",
   "notable figures",
@@ -787,6 +791,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "f5172ea356273d49d6de721aa6563723a3597cc09de1aca498a96fab6e07ba60",
- "hero_checked": null
+ "input_fingerprint": "9839e5801c256071c0296b1e0d438c6b47b29d4d128ab1151bc1cd2c49d46aee",
+ "hero_checked": "fail"
 }

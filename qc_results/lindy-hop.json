@@ -1,6 +1,6 @@
 {
  "slug": "lindy-hop",
- "qc_at": "2026-12-03T13:09:53Z",
+ "qc_at": "2026-12-04T19:30:44Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ritual', 'ancestor', 'spirit'] read=None"
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'ancestor', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -103,14 +103,12 @@
   "verdict": "publish",
   "notes": "Exceptional, highly detailed, and thoroughly accurate profile of Lindy Hop with excellent pedagogical and historical depth."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
- "restriction": null,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "sacred_handled",
-  "judge_score=10.0",
-  "sacred"
+  "judge_score=10.0"
  ],
  "citation": {
   "claims": 6,

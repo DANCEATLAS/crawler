@@ -82,9 +82,6 @@
     "description": "As a sign of respect to the dead in Ghana, the keta dance is performed during funeral ceremonies. The drummers play history old tune whiles the dancer engages seriously in the keta. It’s a form of dance that tells a story."
    }
   ],
-  "is_sacred": true,
-  "needs_eyes_on": true,
-  "sacred_note": "not described in sources",
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -273,32 +270,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -307,14 +284,63 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "L4dXTW0hb4M",
+   "url": "https://www.youtube.com/watch?v=L4dXTW0hb4M",
+   "analysed_on": "2026-12-04",
+   "observation": {
+    "setting": "indoor room, likely a school or studio, with a group of children and one adult",
+    "dancers": "one adult woman and a large group of children, mixed gender",
+    "formation_and_space": "the adult is in the center, the children are arranged in a dense, multi-row formation behind and to the sides of her",
+    "posture": "upright torso, knees are bent and flexible, weight is shifted between feet",
+    "footwork": "rhythmic stepping, lifting feet and placing them firmly on the floor in time with the drums; the exact weight transfer is obscured by the camera angle and movement",
+    "arms_and_hands": "arms are held at various heights, often bent at the elbows with hands open or gesturing, moving in coordination with the rhythm",
+    "hips_and_torso": "subtle torso swaying and hip movement, with the adult dancer showing more pronounced isolations",
+    "partnering": "none",
+    "levels_jumps_turns": "the adult dancer performs a deep squat and rises back up; no jumps or turns are performed",
+    "costume_and_props": "all dancers wear traditional Ghanaian Kente cloth outfits, including skirts and tops; the adult wears beaded necklaces and armbands",
+    "cannot_infer": "the fast-paced movement and camera angle make it difficult to determine the precise footwork and weight transfer of the children",
+    "music_heard": {
+     "instruments": [
+      "drums"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "the adult dancer performs a rhythmic, grounded step while moving her arms in a fluid, circular motion"
+     },
+     {
+      "start_s": 45,
+      "end_s": 50,
+      "what": "the adult dancer executes a deep, controlled squat while maintaining the rhythmic arm movements"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -324,6 +350,6 @@
   "polished": false,
   "file": "episodes/kete-akan.json"
  },
- "fingerprint": "1caf4eee9629404c",
- "updated": "2026-11-25"
+ "fingerprint": "36761930deb57c9b",
+ "updated": "2026-12-04"
 }

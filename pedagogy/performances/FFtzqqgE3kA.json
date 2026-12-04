@@ -57,16 +57,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:38:18Z",
+  "asked_at": "2026-12-04T20:42:50Z",
   "readings": [
    {
     "verdict": "another",
-    "shows": "a modern flash mob dance routine in casual street clothes",
-    "why": "The video shows a casual flash mob in street clothes, not the traditional Andean folk dance featuring bull costumes and layered skirts.",
+    "shows": "a modern flash mob dance routine",
+    "why": "The video shows a casual flash mob in street clothes to electronic music, not the traditional Andean satirical bullfight dance with layered skirts.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A casual public flash mob dance routine to pop music",
+    "why": "The video shows people in everyday street clothes doing a flash mob with electronic music rather than traditional Andean bullfight dance costume.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
+  "verdict": "another"
  },
  "status_before_identity": "ok"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "ula",
  "name": "Ula",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "TO"
@@ -248,26 +248,168 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
-   "signature_moves": "performance",
-   "rhythm": "performance",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
    "sound": "performance",
-   "study_video": "performance"
+   "mistakes": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "hya96wChhYQ",
+   "url": "https://www.youtube.com/watch?v=hya96wChhYQ",
+   "title": "'Ula No Weo apr10 ~ learn v3",
+   "channel": "PalomarPolynesian",
+   "analysed_on": "2026-12-04",
+   "level": "mixed",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates and explains the hand and arm movements for the Ula."
+    },
+    {
+     "t": "0:52",
+     "seconds": 52,
+     "segment": "follow_along",
+     "note": "The teacher leads the class through the full sequence of steps with music."
+    },
+    {
+     "t": "1:22",
+     "seconds": 82,
+     "segment": "mistakes",
+     "note": "The teacher corrects a student's posture, emphasizing the need to stay low."
+    },
+    {
+     "t": "2:34",
+     "seconds": 154,
+     "segment": "context",
+     "note": "The teacher explains the importance of the arm movements and the need to stay low."
+    },
+    {
+     "t": "4:18",
+     "seconds": 258,
+     "segment": "music_practice",
+     "note": "The class practices the full routine with music again."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Back kaholo",
+     "counts": "1-2-3-4",
+     "description": "kaholo stepping back on the right foot; right arm over the head, left arm out to the side",
+     "t": "0:26",
+     "seconds": 26
+    },
+    {
+     "name": "Side forward reverse",
+     "counts": "1-2-3-4",
+     "description": "step side, forward, together; arms move side, forward, together",
+     "t": "0:38",
+     "seconds": 38
+    }
+   ],
+   "cues": [
+    "scoop and scoop",
+    "above your head and back",
+    "side forward together",
+    "back on the left",
+    "forward on the right"
+   ],
+   "images": [
+    "you want it in your realm"
+   ],
+   "common_mistakes": [
+    "standing up too tall during the movements",
+    "not keeping the arms in the correct space"
+   ],
+   "safety": [
+    "stay down on your kaholo"
+   ],
+   "teacher_style": "The teacher leads the class by demonstrating the steps from the back, allowing students to mirror her movements. She provides clear, repetitive verbal instructions and emphasizes the importance of maintaining a low, consistent posture throughout the dance.",
+   "distinctive_method": "The teacher emphasizes the concept of a 'realm' for arm movements, encouraging students to keep their gestures within a specific space.",
+   "what_works": [
+    "the teacher's clear, repetitive verbal cues",
+    "the use of a mirror for students to follow along"
+   ],
+   "what_hinders": [
+    "the fast pace of the dance might be challenging for beginners"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher demonstrates a scooping hand motion while standing in front of a mirror.",
+     "viewpoint": "back, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 52,
+     "end_s": 60,
+     "topic": "movement",
+     "observation": "The teacher and students perform a sequence of steps including arm movements and small steps.",
+     "viewpoint": "back, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 122,
+     "end_s": 130,
+     "topic": "teaching",
+     "observation": "The teacher stops the class to correct a student's posture, demonstrating the correct low stance.",
+     "viewpoint": "back, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 234,
+     "end_s": 240,
+     "topic": "teaching",
+     "observation": "The teacher explains the importance of coordinating arm movements with the steps.",
+     "viewpoint": "back, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 418,
+     "end_s": 425,
+     "topic": "movement",
+     "observation": "The teacher leads the class through the routine again, focusing on arm placement.",
+     "viewpoint": "back, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.67,
+    "from_s": 0,
+    "to_s": 480,
+    "asked_on": "2026-12-04",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "OsSEe6d1GCs",
@@ -339,11 +481,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 9,
+  "gaps": 8,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/ula.json"
  },
- "fingerprint": "0dc021b40b152e89",
- "updated": "2026-12-03"
+ "fingerprint": "57b72afff96e13c3",
+ "updated": "2026-12-04"
 }

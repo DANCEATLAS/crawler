@@ -1,12 +1,12 @@
 {
  "youtube_id": "3OKRx3e5xjc",
- "slug": "sirtaki",
- "dance": "Sirtaki",
+ "slug": "hasapiko",
+ "dance": "Hasapiko",
  "title": "How to Greek Dance: Hasapiko",
  "teacher": "The Krikos Learning Co.",
  "teacher_key": "the-krikos-learning-co",
- "teacher_score": 63.9,
- "analysed_at": "2026-11-19T20:45:15Z",
+ "teacher_score": 74.3,
+ "analysed_at": "2026-12-04T19:44:46Z",
  "url": "https://www.youtube.com/watch?v=3OKRx3e5xjc",
  "comments_read": 60,
  "schema": 3,
@@ -17,8 +17,8 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher first explains posture and hand placement in a line dance, then breaks down the core steps in small chunks using counts and repetition, and finally guides the learner through three progressive speeds with music.",
-  "signature": "Using a physical white line on the floor as a visual guide and teaching entirely from a back view so learners can easily mirror the steps without flipping left and right.",
+  "teacher_system": "The teacher explains the history of the dance, demonstrates the posture and arm placement for line dancing, breaks down the steps incrementally in small chunks while counting, and finally runs through the full dance at increasing speeds with music.",
+  "signature": "Using a physical line on the floor as a visual reference for foot placement and posture alignment.",
   "screen": {
    "views": [
     "front",
@@ -31,56 +31,20 @@
   },
   "practices": [
    {
-    "tag": "chunking",
-    "t": "1:18",
-    "what": "Breaks the first four steps down step-by-step and repeats them."
-   },
-   {
-    "tag": "chunking",
-    "t": "1:53",
-    "what": "Adds more steps to the sequence, building up to nine steps and repeating."
-   },
-   {
-    "tag": "chunking",
-    "t": "2:43",
-    "what": "Adds the final steps of the dance, completing the full sequence."
-   },
-   {
-    "tag": "repetition",
-    "t": "2:26",
-    "what": "Repeats the accumulated sequence multiple times before adding new steps."
-   },
-   {
-    "tag": "mirror_view",
-    "t": "0:54",
-    "what": "Turns around to show the dance from the back view so learners can follow along."
-   },
-   {
-    "tag": "tempo_ramp",
-    "t": "6:33",
-    "what": "Practices the full dance at half speed with music."
-   },
-   {
-    "tag": "tempo_ramp",
-    "t": "8:18",
-    "what": "Practices the full dance at three-quarter speed with music."
-   },
-   {
-    "tag": "tempo_ramp",
-    "t": "9:46",
-    "what": "Practices the full dance at full speed with music."
+    "tag": "reason_for_the_movement",
+    "t": "0:03",
+    "what": "Introduces Hasapiko as a traditional Greek line dance with roots in Byzantine Greece."
    }
   ],
   "adaptations": [],
   "entry_points": [
    "watch_first",
-   "count_first",
    "feet_first"
   ],
   "pace": {
    "talk_vs_move": "balanced",
    "seconds_before_first_movement": 38,
-   "pieces_taught": 3
+   "pieces_taught": 11
   },
   "mentor": {
    "voice": [
@@ -149,49 +113,55 @@
    "what_stays": "The teacher leaves the learner feeling capable and in control of their own learning process."
   },
   "learner_voice": {
-   "struggles": [],
+   "struggles": [
+    {
+     "theme": "Difficulty keeping balance or recovering from physical injuries",
+     "tag": "body_adaptation",
+     "count": 3
+    },
+    {
+     "theme": "Struggling to get in step or remember the footwork",
+     "tag": "other",
+     "count": 4
+    }
+   ],
    "clicked": [
     {
-     "theme": "Back view makes it easy to follow steps",
+     "theme": "Clear step-by-step breakdown and back view demonstration",
      "tag": "mirror_view",
-     "count": 3
+     "count": 12
     },
     {
-     "theme": "Clear and easy to follow explanations for beginners",
-     "tag": "other",
-     "count": 7
-    },
-    {
-     "theme": "Slow and steady progression with repetition",
+     "theme": "Repetition and practicing at slow speeds",
      "tag": "tempo_ramp",
-     "count": 3
+     "count": 5
     }
    ],
    "requests": [
     {
-     "theme": "Ask for tutorials on other Greek dances like Zeibekiko",
+     "theme": "Tutorials for more Greek dances",
      "tag": "other",
-     "count": 6
+     "count": 7
     }
    ],
    "meant": [
     {
-     "theme": "Brought back fond family memories and connection to heritage",
-     "tag": "other",
-     "count": 4
+     "theme": "Connecting with family heritage and memories",
+     "tag": "culture_and_meaning",
+     "count": 15
     },
     {
-     "theme": "Helped seniors with balance, recovery, and physical exercise",
-     "tag": "other",
-     "count": 4
+     "theme": "Excitement to dance at weddings and festivals",
+     "tag": "social_connection",
+     "count": 8
     }
    ]
   },
-  "limits": "Only the first 600 seconds of the video were analyzed."
+  "limits": "Only the first 60 seconds of comments and the first 10 minutes of the video were analyzed."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-19T20:51:56Z",
   "attempts": 1,

@@ -1,13 +1,62 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "Light, close to the ground. Traditional: no crossing, no backward, no full circles. Contemporary: allows crossing, turning, and backward movement.",
+      "formation_and_space": "Dancers move around the circle.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Light, grounded footwork without crossing feet or turning.",
+          "name": "Traditional Step"
+        }
+      ],
+      "tempo_feel": "Must keep time with the music.",
+      "what_to_avoid": "Traditional style: avoid crossing feet, turning full circles, and dancing backward."
+    },
+    "music_profile": {
+      "instruments": [
+        "Drum"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "healing",
+        "prayerful"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Must keep time with the drum beat.",
+      "sound_description": "The music is driven by the drum, accompanied by the rhythmic jingling of metal cones on the dancer's dress.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Keep time with the drum beat.",
+        "Maintain light, grounded footwork.",
+        "Stop with both feet on the ground when the music ends."
+      ],
+      "formation": "Dancers move around the dance circle.",
+      "level_notes": "Traditional style is more grounded; contemporary style is more intricate.",
+      "rhythm": "Must keep time with the drum."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "7521cabc08fc3d57beaa0f9a32501fbcaf9fe67422d74678ad4a24b0394ce848",
+  "fingerprint": "2b5e3eebaff1946d1d2c30f6782efe7082a5ec1e9deba06d3bad220fc7f1d0cd",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +64,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific, documented variations in the drum rhythm for the Jingle Dress Dance compared to other powwow dances? Evidence needed: Musicological studies of powwow drumming."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,9 +93,19 @@
     "Video model observations are candidates, not motion capture or expert verification."
   ],
   "music_options": [],
-  "name": "Jingle dress",
-  "open_questions": [],
-  "research_file": null,
+  "name": "Jingle Dress",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "d24095fa3ec79671",
+      "next_evidence": "Musicological studies of powwow drumming.",
+      "question": "Are there specific, documented variations in the drum rhythm for the Jingle Dress Dance compared to other powwow dances?",
+      "source": "https://en.wikipedia.org/wiki/Jingle_dress",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a more precise music profile for practitioners."
+    }
+  ],
+  "research_file": "research_results/jingle-dress.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,9 +117,10 @@
   "slug": "jingle-dress",
   "sources": [
     "https://en.wikipedia.org/wiki/Jingle_dress",
-    "https://parks.canada.ca/culture/designation/evenement-event/robe-clochettes-jingle-dress"
+    "https://www.wikidata.org/wiki/Q6202380",
+    "https://archive.org/details/ERIC_ED451021"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/Tvb3S2RrqBo.json",

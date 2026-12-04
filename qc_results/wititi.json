@@ -1,6 +1,6 @@
 {
  "slug": "wititi",
- "qc_at": "2026-11-06T18:39:42Z",
+ "qc_at": "2026-12-04T19:30:11Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'religious']"
+   "detail": "sacred=False cues=['ritual', 'religious'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "The profile is highly accurate and well-sourced. It respects the cultural context of the Wititi. While the teaching section is sparse due to the observational nature of the dance, it remains faithful to the provided evidence. The inclusion of UNESCO status adds significant value."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.3",
-  "sacred"
+  "judge_score=9.3"
  ],
  "citation": {
   "claims": 6,

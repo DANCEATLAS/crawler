@@ -432,11 +432,142 @@
    }
   ],
   "via": {
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "clxgk5A6hKA",
+   "url": "https://www.youtube.com/watch?v=clxgk5A6hKA",
+   "title": "How To: Siva Tau with Mr Lavalava Vito Mcdenda",
+   "channel": "TheCoconetTV",
+   "analysed_on": "2026-12-04",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Match footage introduction"
+    },
+    {
+     "t": "0:26",
+     "seconds": 26,
+     "segment": "full_demo",
+     "note": "Full demonstration of Siva Tau"
+    },
+    {
+     "t": "1:03",
+     "seconds": 63,
+     "segment": "breakdown",
+     "note": "Breakdown of the first part"
+    },
+    {
+     "t": "1:41",
+     "seconds": 101,
+     "segment": "breakdown",
+     "note": "Breakdown of the second part"
+    },
+    {
+     "t": "2:34",
+     "seconds": 154,
+     "segment": "breakdown",
+     "note": "Breakdown of the third part"
+    },
+    {
+     "t": "3:01",
+     "seconds": 181,
+     "segment": "breakdown",
+     "note": "Breakdown of the final part"
+    },
+    {
+     "t": "3:45",
+     "seconds": 225,
+     "segment": "music_practice",
+     "note": "Group performance on the rugby field"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Call out and thigh slap",
+     "counts": "1-2-3-4",
+     "description": "Call out strongly and perform four thigh slaps"
+    }
+   ],
+   "cues": [
+    "Call out strongly to your boys",
+    "Count four times slap",
+    "Show your muscles, eyeball your foe"
+   ],
+   "images": [
+    "These forearms are your shields"
+   ],
+   "teacher_style": "The teacher demonstrates movements outdoors while speaking directly to the camera and breaking down sections step by step. He emphasizes powerful expression, posture, and vocal projection.",
+   "distinctive_method": "Breaking down a traditional war challenge phrase by phrase with focus on vocal projection and intimidation expression.",
+   "what_works": [
+    "Clear segment breakdowns with repeat demonstrations"
+   ],
+   "what_hinders": [
+    "Language barrier in translating lyrics"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 25,
+     "topic": "movement",
+     "observation": "Rugby team walking onto the field and performing the Siva Tau in formation",
+     "viewpoint": "front",
+     "cannot_infer": "exact footwork details due to wide angle",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 30,
+     "end_s": 36,
+     "topic": "teaching",
+     "observation": "Teacher introduces himself outdoors wearing traditional attire",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 104,
+     "end_s": 117,
+     "topic": "teaching",
+     "observation": "Teacher explains the opening call and demonstrates with group",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 130,
+     "end_s": 137,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates thigh slaps and leg lift",
+     "viewpoint": "front",
+     "cannot_infer": "weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 345,
+     "end_s": 375,
+     "topic": "movement",
+     "observation": "Group practicing the routine together on a rugby field",
+     "viewpoint": "front",
+     "cannot_infer": "exact synchronization details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "kUuaJ9fFDX0",
@@ -494,6 +625,6 @@
   "polished": false,
   "file": "episodes/siva-tau.json"
  },
- "fingerprint": "1222a0e237712ddb",
- "updated": "2026-12-02"
+ "fingerprint": "6b3e98c2cc5a09d4",
+ "updated": "2026-12-04"
 }

@@ -1,6 +1,6 @@
 {
  "slug": "ball-dels-cossiers",
- "qc_at": "2026-11-22T20:03:22Z",
+ "qc_at": "2026-12-04T19:30:16Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'worship', 'spirit']"
+   "detail": "sacred=False cues=['ritual', 'worship', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "The profile is highly accurate and well-sourced. While the teaching value is limited by the lack of specific movement descriptions in the source material, the historical and regional context is excellent. The distinction between standard and solemn troupes is a valuable detail."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.0",
-  "sacred"
+  "judge_score=9.0"
  ],
  "citation": {
   "claims": 7,

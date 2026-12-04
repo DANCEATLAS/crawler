@@ -1,6 +1,6 @@
 {
  "slug": "kete-akan",
- "qc_at": "2026-11-24T22:11:55Z",
+ "qc_at": "2026-12-04T19:30:16Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ceremon', 'funeral']"
+   "detail": "sacred=False cues=['ceremon', 'funeral'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "Exceptionally well-sourced and accurate profile respecting the constraints of available academic evidence."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.25",
-  "sacred"
+  "judge_score=9.25"
  ],
  "citation": {
   "claims": 6,

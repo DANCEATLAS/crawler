@@ -274,28 +274,83 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "3C6Mj2ZykCQ",
+   "url": "https://www.youtube.com/watch?v=3C6Mj2ZykCQ",
+   "analysed_on": "2026-12-04",
+   "observation": {
+    "setting": "outdoor, dirt ground, likely a festival or community event with tents and a crowd",
+    "dancers": "mixed group of men and women, including a lead female figure",
+    "formation_and_space": "the group moves in a loose, shifting formation, with the lead figure moving through the center of the other dancers",
+    "posture": "upright, with knees slightly bent and flexible, allowing for rhythmic bouncing",
+    "footwork": "rhythmic, percussive stepping, with dancers often lifting their feet and stomping in time with the music",
+    "arms_and_hands": "arms are held in various positions, sometimes extended, sometimes close to the body, with hands often holding props like staffs, horsetails, or small bells",
+    "hips_and_torso": "the torso is generally upright, with some subtle swaying and rhythmic movement in the hips and shoulders",
+    "partnering": "none, the dancers perform as a group with individual movements",
+    "levels_jumps_turns": "dancers perform small jumps and rhythmic squats, with some turning movements",
+    "costume_and_props": "elaborate costumes with beads, raffia, and red-and-white patterns, with some dancers wearing bronze crowns and holding staffs or horsetails",
+    "cannot_infer": "the video quality is low, making it difficult to see the exact footwork and weight transfer in detail",
+    "music_heard": {
+     "instruments": [
+      "flute",
+      "ogene gong",
+      "drums"
+     ],
+     "vocals": "call and response",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "a dancer performs a rhythmic, percussive step while holding a prop"
+     },
+     {
+      "start_s": 10,
+      "end_s": 15,
+      "what": "the lead figure, holding a staff, moves through the group with a graceful, rhythmic gait"
+     },
+     {
+      "start_s": 40,
+      "end_s": 45,
+      "what": "the lead figure performs a series of rhythmic, swaying movements with her arms and torso"
+     },
+     {
+      "start_s": 120,
+      "end_s": 125,
+      "what": "a dancer performs a rhythmic, percussive step while holding a prop, with a focus on the footwork"
+     },
+     {
+      "start_s": 240,
+      "end_s": 245,
+      "what": "a dancer performs a series of rhythmic, percussive steps while holding a prop, with a focus on the arm movements"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -305,6 +360,6 @@
   "polished": false,
   "file": "episodes/egedege-dance.json"
  },
- "fingerprint": "272e62deec9fa01d",
- "updated": "2026-12-03"
+ "fingerprint": "aff8f2f1cc0b69c8",
+ "updated": "2026-12-04"
 }

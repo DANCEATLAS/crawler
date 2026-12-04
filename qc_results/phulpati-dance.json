@@ -1,6 +1,6 @@
 {
  "slug": "phulpati-dance",
- "qc_at": "2026-11-27T20:14:43Z",
+ "qc_at": "2026-12-04T19:30:19Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['sacred', 'spirit']"
+   "detail": "sacred=False cues=['sacred', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "Accurate and respectful profile based on the provided evidence claims, transparently noting the lack of technical movement details."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=8.7",
-  "sacred"
+  "judge_score=8.7"
  ],
  "citation": {
   "claims": 8,

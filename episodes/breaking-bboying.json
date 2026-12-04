@@ -1,0 +1,898 @@
+{
+ "slug": "breaking-bboying",
+ "name": "Breaking (B-boying)",
+ "pack_version": "e2",
+ "built_at": "2026-12-04T21:12:56Z",
+ "researched_at": "2026-12-04T19:02:43Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A veteran Bronx pioneer who emphasizes 'flavor' and 'foundation' over pure acrobatics.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Breaking (B-boying)",
+   "B-boying",
+   "B-girling",
+   "Breakdancing",
+   "Breaking"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Breaking (B-boying)",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Breaking was born when DJ Kool Herc noticed dancers waiting for the percussive 'breaks' in records to drop to the floor, a moment he called the 'breaking point' of the energy.",
+     "This is Breaking (B-boying). 1970s-present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (6TtY-FN2htE)",
+     "Title card: Breaking (B-boying) · United States · 1970s-present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Developed in the early 1970s in the Bronx, NYC, by African American and Puerto Rican youth.",
+     "It was influenced by James Brown's 'Good Foot' dance, West African Juba, and later, Kung Fu films and gymnastics.",
+     "DJ Kool Herc is credited with creating the 'break' sections in music that allowed the dance to flourish."
+    ],
+    "on_screen": [
+     "Map: United States · North America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Used as a peaceful alternative to gang violence and a way to resolve disputes.",
+     "It is a competitive culture centered on 'battles' where dancers compete for reputation, originality, and audience approval.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Timothy Two Shoes getting down Street Waving Dance - Popping, Locking and B-boying. (https://archive.org/details/timothy-two-shoes-getting-down-street-dance-popping-locking-and-b-boying)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers perform in a 'cypher' (circle).",
+     "A 'passage' typically follows a set sequence: starting with Toprock (standing steps), transitioning via a 'drop' to Downrock (floor footwork), incorporating Power Moves (rotations), and ending with a Freeze (a sudden pose).",
+     "Watch for Windmill, Six-step, Baby Freeze."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (6TtY-FN2htE)",
+     "Captions name each signature move as it appears",
+     "Formation: Solo performance within a circular cypher; requires clear floor space for rotations"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Traditionally set to funk, soul, and hip-hop records featuring heavy drum breaks.",
+     "Key tracks include 'Apache' by Incredible Bongo Band and 'The Mexican' by Babe Ruth.",
+     "Listen for the Drums, Bass guitar, Turntables, Mixer.",
+     "The pulse is 4/4 at about 110 beats a minute.",
+     "A high-energy sound dominated by isolated drum fills and driving bass lines, stripped of melodic instrumentation to focus on pure rhythm."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Apache — Incredible Bongo Band; The Mexican — Babe Ruth; It's Just Begun — The Jimmy Castor Bunch",
+     "Waveform or rhythm-pattern graphic: Heavy syncopated drum breaks with emphasis on the backbeat"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Originally performed in Bronx parks, community centers like the Plaza Tunnel, and apartment rec rooms (1520 Sedgwick Ave).",
+     "Clothing is functional street wear that allows for athletic movement and floor contact."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "DJ Kool Herc (founder), Richard 'Crazy Legs' Colon, Ken Swift, The Legendary Twins, Spy (introduced aggressive style), and Olympic gold medalists Ami Yuasa and Philip Kim.",
+     "New York (foundational style), West Coast/LA (innovated spinning and power moves at the Radiotron), South Korea (known for high-level power moves and government-sponsored competitions), and France (major hub for professional battles).",
+     "Descended from African American jazz and tap traditions; shares movements with Capoeira; influenced by Bruce Lee's martial arts and Olympic gymnastics."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Breaking (B-boying) is sibling of Uprock: A competitive Brooklyn dance that influenced breaking's aggressive 'burning' style.",
+     "Breaking (B-boying) is influence of Capoeira: Shares similar floor rotations and kicks; direct exchange occurred in 1970s NYC.",
+     "Breaking (B-boying) is sibling of Locking: Often grouped as 'breakdance' by media, but originated in Los Angeles."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Toprock (standing rhythm steps)",
+     "Drop (transition to the floor)",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "From the block parties of the Bronx to the Olympic podium, discover how a drum break changed the world of dance.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the Toprock and the Drop",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the Toprock and the Drop.",
+      "Level: Beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: A veteran Bronx pioneer who emphasizes 'flavor' and 'foundation' over pure acrobatics."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low center of gravity; alert and ready for explosive movement",
+      "Used for support and balance during floorwork; hands often flat or on fingertips for 'Zulu Spins'",
+      "Highly mobile; used to generate torque for rotations"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Heavy syncopated drum breaks with emphasis on the backbeat.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Toprock (standing rhythm steps)",
+      "Step 2: Drop (transition to the floor)",
+      "Footwork from the sources: Toprock involves two-step patterns; Downrock (footwork) uses hands as pivots while legs move in circular patterns (e.g., 6-step)",
+      "Drill: The 2-step toprock rhythm"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Six-step (foundational floor footwork pattern)",
+      "Step 4: Freeze (ending pose)",
+      "Drill: The 'Knee Drop' transition"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Finding the 'one' in a funk break"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid lack of musicality (dancing off-beat); avoid 'biting' (copying another dancer's unique moves)"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform toprock arm gestures and rhythmic torso leans while seated; focus on the 'burn' hand signals. · For children: Musical Freezes: children dance in a cypher and must hit a 'freeze' pose the moment the music stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform toprock arm gestures and rhythmic torso leans while seated; focus on the 'burn' hand signals.",
+      "For children: Musical Freezes: children dance in a cypher and must hit a 'freeze' pose the moment the music stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the Toprock and the Drop.",
+      "Used as a peaceful alternative to gang violence and a way to resolve disputes.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "The Foundation of Downrock",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: The Foundation of Downrock.",
+      "Level: Intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: A veteran Bronx pioneer who emphasizes 'flavor' and 'foundation' over pure acrobatics."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low center of gravity; alert and ready for explosive movement",
+      "Used for support and balance during floorwork; hands often flat or on fingertips for 'Zulu Spins'",
+      "Highly mobile; used to generate torque for rotations"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Heavy syncopated drum breaks with emphasis on the backbeat.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Toprock (standing rhythm steps)",
+      "Step 2: Drop (transition to the floor)",
+      "Drill: The 6-step circular pattern"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Six-step (foundational floor footwork pattern)",
+      "Step 4: Freeze (ending pose)",
+      "Windmill: Continuous rotation on the upper back and shoulders with legs spread in a V-shape",
+      "Six-step: A 6-count circular footwork sequence performed on the floor",
+      "Drill: The CC (Coffee Grinder) sweep"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Holding a basic Baby Freeze for 3 seconds"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid lack of musicality (dancing off-beat); avoid 'biting' (copying another dancer's unique moves)"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform toprock arm gestures and rhythmic torso leans while seated; focus on the 'burn' hand signals. · For children: Musical Freezes: children dance in a cypher and must hit a 'freeze' pose the moment the music stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform toprock arm gestures and rhythmic torso leans while seated; focus on the 'burn' hand signals.",
+      "For children: Musical Freezes: children dance in a cypher and must hit a 'freeze' pose the moment the music stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Solo performance within a circular cypher; requires clear floor space for rotations"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Foundation of Downrock.",
+      "DJ Kool Herc (founder), Richard 'Crazy Legs' Colon, Ken Swift, The Legendary Twins, Spy (introduced aggressive style), and Olympic gold medalists Ami Yuasa and Philip Kim.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Introduction to Power",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Introduction to Power.",
+      "Level: Advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: A veteran Bronx pioneer who emphasizes 'flavor' and 'foundation' over pure acrobatics."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low center of gravity; alert and ready for explosive movement",
+      "Used for support and balance during floorwork; hands often flat or on fingertips for 'Zulu Spins'",
+      "Highly mobile; used to generate torque for rotations"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Heavy syncopated drum breaks with emphasis on the backbeat.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Six-step (foundational floor footwork pattern)",
+      "Step 2: Freeze (ending pose)",
+      "Drill: Backspin entry and momentum"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Baby Freeze: A balance pose using the hands and head to support the body close to the ground",
+      "Flare: An acrobatic move where the legs swing in circles while supported by the hands, borrowed from gymnastics",
+      "Drill: Windmill leg positioning"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Transitioning from a power move into a clean Freeze"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid lack of musicality (dancing off-beat); avoid 'biting' (copying another dancer's unique moves)"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform toprock arm gestures and rhythmic torso leans while seated; focus on the 'burn' hand signals. · For children: Musical Freezes: children dance in a cypher and must hit a 'freeze' pose the moment the music stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform toprock arm gestures and rhythmic torso leans while seated; focus on the 'burn' hand signals.",
+      "For children: Musical Freezes: children dance in a cypher and must hit a 'freeze' pose the moment the music stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Solo performance within a circular cypher; requires clear floor space for rotations"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Introduction to Power.",
+      "Descended from African American jazz and tap traditions; shares movements with Capoeira; influenced by Bruce Lee's martial arts and Olympic gymnastics.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 110,
+  "meter": "4/4",
+  "rhythm_pattern": "Heavy syncopated drum breaks with emphasis on the backbeat",
+  "instruments": [
+   "Drums",
+   "Bass guitar",
+   "Turntables",
+   "Mixer"
+  ],
+  "vocal_style": "Minimal or rhythmic MCing; often instrumental",
+  "musical_form": "Extended loops of percussive breaks (Merry-Go-Round technique)",
+  "mood": [
+   "Energetic",
+   "Aggressive",
+   "Competitive",
+   "Rhythmic"
+  ],
+  "sound_description": "A high-energy sound dominated by isolated drum fills and driving bass lines, stripped of melodic instrumentation to focus on pure rhythm.",
+  "listen_before_composing": [
+   "Apache — Incredible Bongo Band",
+   "The Mexican — Babe Ruth",
+   "It's Just Begun — The Jimmy Castor Bunch"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Breaking (B-boying) (United States). Meter 4/4. Tempo about 110 bpm. Rhythm pattern: Heavy syncopated drum breaks with emphasis on the backbeat. Instruments: Drums, Bass guitar, Turntables, Mixer. Vocal style: Minimal or rhythmic MCing; often instrumental. Form: Extended loops of percussive breaks (Merry-Go-Round technique). Mood: Energetic, Aggressive, Competitive, Rhythmic. It should sound like this: A high-energy sound dominated by isolated drum fills and driving bass lines, stripped of melodic instrumentation to focus on pure rhythm. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 77
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 110
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "6TtY-FN2htE",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Originally performed in Bronx parks, community centers like the Plaza Tunnel, and apartment rec rooms (1520 Sedgwick Ave). Clothing is functional street wear that allows for athletic movement and floor contact.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABreak-dancing_competition%2C_Riga%2C_Latvia_%281986%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABreakdancer_vilay.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ACCJ_-_Breakdance_1.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Break-dancing_competition%2C_Riga%2C_Latvia_%281986%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Break-dancing_competition%2C_Riga%2C_Latvia_%281986%29.jpg/1280px-Break-dancing_competition%2C_Riga%2C_Latvia_%281986%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Alexander Kozyrev / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABreak-dancing_competition%2C_Riga%2C_Latvia_%281986%29.jpg",
+    "description": "Break-battle in Riga, Latvia"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Breakdancer_vilay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Breakdancer_vilay.jpg/1280px-Breakdancer_vilay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Cam Vilay / Wikimedia Commons / CC BY 3.0",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABreakdancer_vilay.jpg",
+    "description": "Break dancers perform at San Francisco's Powell Street - Vilay Sinsiam"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/CCJ_-_Breakdance_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ac/CCJ_-_Breakdance_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Instituto Voz Cultura e Conhecimento / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACCJ_-_Breakdance_1.jpg",
+    "description": "Performance de breakdance, no Centro Cultural Jabaquara, São Paulo, Brasil"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Street_Acrobats_in_DC_-_2013-06-07_-_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Street_Acrobats_in_DC_-_2013-06-07_-_02.JPG/1280px-Street_Acrobats_in_DC_-_2013-06-07_-_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Jarek Tuszyński / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AStreet_Acrobats_in_DC_-_2013-06-07_-_02.JPG",
+    "description": "Two Steps Ahead - a break dancing street performance group in front of Natural History Museum at Washington D.C. :\nHand Hops when one hand push off the ground while the legs kick back lifting the body."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "William H. Johnson / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWilliam_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg",
+    "description": "Artist: William H. Johnson, born Florence, SC 1901-died Central Islip, NY 1970\nType: Graphic Arts-Print\nDate: ca. 1941-1942\nTopic: Figure group\n     Ethnic\\African-American\n     Recreation\\dancing\n     Object\\musical instrument\\drum\n     Object\\musical instrument\\horn\nObject number: 1971.136\nMedium: serigraph on paper\nCredit Line: Smithsonian American Art Museum, Gift of Mrs. Douglas E. Younger\nPe"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/R16_cypher.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/R16_cypher.jpg/1280px-R16_cypher.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "gbern3 / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AR16_cypher.jpg",
+    "description": "B-boy in a cypher at R-16 2014."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Ottawa_youth_breakdance_during_Canada_150_celebrations.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Ottawa_youth_breakdance_during_Canada_150_celebrations.jpg/1280px-Ottawa_youth_breakdance_during_Canada_150_celebrations.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "William Chen / Wikimedia Commons / CC BY 4.0",
+    "license": "CC BY 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AOttawa_youth_breakdance_during_Canada_150_celebrations.jpg",
+    "description": "Taken outside of Le Spot, in Downtown Ottawa, on Rideau St."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Dancesport_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Mixed_Team_%E2%80%93_Battle_for_3rd_Place_%2853%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Dancesport_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Mixed_Team_%E2%80%93_Battle_for_3rd_Place_%2853%29.jpeg/1280px-Dancesport_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Mixed_Team_%E2%80%93_Battle_for_3rd_Place_%2853%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "BugWarp / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADancesport_at_the_2018_Summer_Youth_Olympics_%E2%80%93_Mixed_Team_%E2%80%93_Battle_for_3rd_Place_%2853%29.jpeg",
+    "description": "Bronze medal match of the mixed team breaking tournament of the 2018 Summer Youth Olympics. Ella (AUT) &amp; Bumblebee (RUS) vs Bad Matty (ITA) &amp; Vicky (NED)."
+   }
+  ],
+  "footage": [
+   {
+    "title": "Timothy Two Shoes getting down Street Waving Dance - Popping, Locking and B-boying.",
+    "url": "https://archive.org/details/timothy-two-shoes-getting-down-street-dance-popping-locking-and-b-boying",
+    "year": 2009,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Galaxy Buds Live Challenge, Part 1: Keeping Up with a B-Boy Dancer",
+    "url": "https://archive.org/details/youtube-H5CZu1VtbJk",
+    "year": 2020,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Cardboard sheets on concrete",
+   "Spinning vinyl records",
+   "The circular boundary of the cypher",
+   "Sweat and chalk on the floor"
+  ],
+  "costume_notes": "Originally performed in Bronx parks, community centers like the Plaza Tunnel, and apartment rec rooms (1520 Sedgwick Ave). Clothing is functional street wear that allows for athletic movement and floor contact.",
+  "setting_notes": "Used as a peaceful alternative to gang violence and a way to resolve disputes. It is a competitive culture centered on 'battles' where dancers compete for reputation, originality, and audience approval.",
+  "map": {
+   "country": "United States",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "117 tutorial(s) of the street-urban family studied",
+  "videos_studied": 117,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "5-6-7-8",
+   "step touch",
+   "drop",
+   "one two three four",
+   "bend your knees",
+   "cross",
+   "one and two",
+   "let's go",
+   "lock your arms",
+   "side step",
+   "slide to close",
+   "collect your legs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "layering",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Breakdancing",
+  "https://www.wikidata.org/wiki/Q169737",
+  "https://es.wikipedia.org/wiki/Breakdance",
+  "https://fr.wikipedia.org/wiki/Breakdance",
+  "https://pt.wikipedia.org/wiki/Breakdance",
+  "https://de.wikipedia.org/wiki/Breakdance"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "78cfcde4013019de7af4eb33d7593d114950cb22f30bfd58f23d58f4eb42d585",
+ "hero_checked": "pass"
+}

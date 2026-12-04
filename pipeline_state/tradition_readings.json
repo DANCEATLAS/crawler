@@ -746,16 +746,22 @@
  "sprinkler-dance": {
   "version": 1,
   "fingerprint": "00231de22b913203",
-  "asked_at": "2026-12-03T13:00:17Z",
+  "asked_at": "2026-12-04T19:30:01Z",
   "readings": [
    {
     "status": "living",
     "quote": "Notable figures associated with its revival include cricketers Paul Collingwood and Graeme Swann of the England cricket team, as well as breakdancer Rachael Gunn during her 2024 Paris Olympics performance.",
-    "why": "The profile mentions a recent performance at the 2024 Paris Olympics, showing it is danced today.",
+    "why": "The profile cites a performance of the dance as recently as the 2024 Paris Olympics.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "status": "living",
+    "quote": "Notable figures associated with its revival include cricketers Paul Collingwood and Graeme Swann of the England cricket team, as well as breakdancer Rachael Gunn during her 2024 Paris Olympics performance.",
+    "why": "The profile mentions a recent performance during the 2024 Paris Olympics, showing it is practised today.",
     "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
+  "verdict": "living"
  },
  "striptease": {
   "version": 1,

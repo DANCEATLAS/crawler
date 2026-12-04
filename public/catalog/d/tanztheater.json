@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "tanztheater",
  "name": "Tanztheater",
- "state": "active_ready",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "DE"
@@ -310,109 +310,21 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 15,
+  "have": 14,
   "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
   "via": {
-   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
-   "rhythm": "lesson",
-   "study_video": "lesson"
+   "rhythm": "performance",
+   "study_video": "performance"
   }
  },
- "lessons": [
-  {
-   "youtube_id": "AL79MP6yauY",
-   "url": "https://www.youtube.com/watch?v=AL79MP6yauY",
-   "title": "Online Class - Tanztheater",
-   "channel": "Tanztheater Adrian Look",
-   "analysed_on": "2026-11-19",
-   "level": "intermediate",
-   "language": "en",
-   "counting_scheme": "1-2-3-4-5-6-7-8",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "intro",
-     "note": "The teacher introduces the first exercise for arms."
-    },
-    {
-     "t": "1:22",
-     "seconds": 82,
-     "segment": "music_practice",
-     "note": "The teacher practices the arm exercise with music."
-    },
-    {
-     "t": "3:46",
-     "seconds": 226,
-     "segment": "breakdown",
-     "note": "The teacher breaks down the foot and arm exercise."
-    },
-    {
-     "t": "5:37",
-     "seconds": 337,
-     "segment": "music_practice",
-     "note": "The teacher practices the foot exercise with music."
-    },
-    {
-     "t": "6:57",
-     "seconds": 417,
-     "segment": "breakdown",
-     "note": "The teacher breaks down the next exercise for plié and upper body curve."
-    }
-   ],
-   "steps": [
-    {
-     "name": "First exercise arms",
-     "counts": "1-8",
-     "description": "Arm movements with side bends and chest curls."
-    },
-    {
-     "name": "Foot exercise",
-     "counts": "1-8",
-     "description": "Foot pointing and plié with arm reaches."
-    }
-   ],
-   "cues": [
-    "reach out",
-    "through the plié",
-    "relax the chest"
-   ],
-   "images": [
-    "brush along here"
-   ],
-   "common_mistakes": [
-    "not stretching knees all the way",
-    "not reaching far enough"
-   ],
-   "teacher_style": "The teacher demonstrates movement exercises step-by-step in front of a mirror while explaining technique. He combines spoken instruction with counts and musical accompaniment to guide students through posture and movement.",
-   "distinctive_method": "Combining vocal singing along with live musical accompaniment while demonstrating exercises in front of a mirror.",
-   "what_works": [
-    "Clear counting",
-    "Demonstration with mirror"
-   ],
-   "what_hinders": [
-    "Lacks verbal breakdown for some transitions"
-   ],
-   "evidence": [
-    {
-     "start_s": 1,
-     "end_s": 6,
-     "topic": "movement",
-     "observation": "The teacher raises arms to first position and side bends to the right.",
-     "viewpoint": "front view reflected in mirror",
-     "cannot_infer": "exact weight distribution",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
  "performances": [
   {
    "youtube_id": "N1ohT4_tSNs",
@@ -467,6 +379,6 @@
   "polished": false,
   "file": "episodes/tanztheater.json"
  },
- "fingerprint": "8164761b5722dd5b",
- "updated": "2026-12-01"
+ "fingerprint": "a4d4e92d3f8b533a",
+ "updated": "2026-12-04"
 }

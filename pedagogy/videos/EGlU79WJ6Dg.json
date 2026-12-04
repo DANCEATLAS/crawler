@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The teacher breaks down each leap step-by-step with guest dancers demonstrating. She uses encouraging commentary and visual imagery to explain body alignment.",
   "language": "English",
@@ -141,5 +141,25 @@
   ],
   "distinctive_method": "Breaking down leaps into specific pre-requisite elements like hip alignment and gaze direction before executing the full jump."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-04T20:50:48Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a technical tutorial for contemporary or jazz dance leaps",
+    "why": "The video teaches specific technical jumps like the 'calypso leap' used in jazz/contemporary dance, which is distinct from the Trinidadian social dance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "dance leap tutorial",
+    "why": "The video is a dance leap tutorial teaching center, reverse, and firebird leaps, not the Trinidadian calypso dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

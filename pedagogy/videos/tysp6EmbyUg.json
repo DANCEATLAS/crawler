@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The teacher uses a high-energy, enthusiastic approach with frequent verbal encouragement and sound effects. He breaks down complex movements into simple components before demonstrating them at full speed.",
   "language": "English",
@@ -176,15 +176,22 @@
  "attempts": 2,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:35:11Z",
+  "asked_at": "2026-12-04T20:42:28Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "modern hip-hop dance moves like the Reject and Pin Drop",
     "why": "The video teaches 2010s-era hip-hop/street dance moves, which are distinct from the 1960s fad dance known as The Jerk.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Modern hip-hop dance tutorial teaching the Jerk (Reject, Pin Drop)",
+    "why": "The video teaches modern hip-hop dance moves like the Reject and Pin Drop, not the 1960s fad dance.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
- }
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

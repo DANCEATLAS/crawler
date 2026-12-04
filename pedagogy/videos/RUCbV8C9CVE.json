@@ -1,62 +1,71 @@
 {
  "youtube_id": "RUCbV8C9CVE",
- "slug": "swing-dance",
- "dance": "swing dance",
+ "slug": "swing",
+ "dance": "Swing",
  "title": "Beginner's Guide: How To Swing Dance (No Experience Needed)",
  "channel": "Oleg Astakhov",
- "viewer_ratio": 18.0,
- "analysed_at": "2026-11-04T19:22:17Z",
+ "viewer_ratio": 17.0,
+ "analysed_at": "2026-12-04T19:55:21Z",
  "url": "https://www.youtube.com/watch?v=RUCbV8C9CVE",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The instructor uses an encouraging, step-by-step approach focused on social dancing without strict technique. He clearly distinguishes roles for men and women while keeping explanations accessible for beginners.",
+  "teacher_style": "The teacher uses a very encouraging and simple tone, focusing on making the dance accessible to beginners. He frequently repeats instructions and emphasizes that the goal is social dancing rather than technical perfection.",
   "language": "English",
   "level": "beginner",
   "lesson_structure": [
    {
-    "t": "0:03",
+    "t": "0:04",
     "segment": "intro",
-    "note": "The teacher introduces the lesson and lists the steps."
+    "note": "The teacher introduces the lesson format and the goal of the video."
    },
    {
     "t": "0:28",
+    "segment": "context",
+    "note": "The teacher explains the social context of the dance."
+   },
+   {
+    "t": "1:10",
     "segment": "breakdown",
-    "note": "The teacher explains the social swing concept and side step."
+    "note": "The teacher breaks down the side-to-side step."
    },
    {
     "t": "2:20",
     "segment": "count_in",
-    "note": "The teacher adds counts to the side step."
-   },
-   {
-    "t": "2:40",
-    "segment": "breakdown",
-    "note": "The teacher shows the side step from a reverse angle with body weight changes."
+    "note": "The teacher adds counts to the side-to-side step."
    },
    {
     "t": "3:52",
     "segment": "breakdown",
-    "note": "The teacher introduces the rock step backward."
+    "note": "The teacher introduces the rock step."
    },
    {
-    "t": "4:32",
-    "segment": "breakdown",
-    "note": "The teacher explains footwork differences for men and women."
+    "t": "5:10",
+    "segment": "layering",
+    "note": "The teacher combines the side-to-side step and the rock step."
    },
    {
-    "t": "5:17",
-    "segment": "breakdown",
-    "note": "The teacher combines side steps with rock steps."
+    "t": "7:45",
+    "segment": "other",
+    "note": "The teacher introduces a faster tempo for the steps."
    }
   ],
   "counting_scheme": "1-2-3-4",
   "cues": [
-   "Side, side, side, side",
-   "Rock, step, rock, step",
-   "Have fun"
+   "side step",
+   "rock step",
+   "have fun"
   ],
   "metaphors": [
-   "rocking from side to side like in social dancing"
+   "rocking from side to side"
   ],
   "demonstration": {
    "angles": [
@@ -67,46 +76,170 @@
     "slow",
     "full"
    ],
-   "repetitions_per_step": 4
+   "repetitions_per_step": null
   },
   "common_mistakes": [
-   "Just tapping instead of changing body weight"
+   "tapping instead of stepping and changing weight"
   ],
   "safety": [],
   "steps_taught": [
    {
-    "name": "Side Step",
-    "counts": "1-2-3-4",
-    "description": "Stepping side to side with body weight shift."
+    "name": "Side step",
+    "counts": "1-2",
+    "description": "Step to the side with the left leg, then the right leg."
    },
    {
-    "name": "Rock Step",
+    "name": "Rock step",
     "counts": "3-4",
-    "description": "Rocking back and forward with alternating lead/follow legs."
+    "description": "Step back with the left leg for men, right leg for women, then return forward."
    }
   ],
   "absorbability": {
    "what_works": [
-    "Clear verbal contrast between leader and follower footwork",
-    "Repetition of counts and movements from both front and back angles"
+    "The teacher breaks down the steps into very simple, manageable parts.",
+    "The teacher uses clear, repetitive verbal cues."
    ],
    "what_hinders": [
-    "A lack of music during the practice segments makes timing feel dry"
+    "The teacher's explanation of the rock step is a bit confusing for beginners."
    ]
   },
   "quotes": [
    {
-    "t": "0:06",
-    "text": "how to dance the most simple dances"
+    "t": "0:20",
+    "text": "We're not going to give you technique, just simply how to dance."
    },
    {
     "t": "1:36",
-    "text": "This is what we're teaching you, is not a technique, it's just social dancing."
+    "text": "Remember, this is what we're teaching you is not a technique, it's just social dancing."
    },
    {
-    "t": "5:00",
-    "text": "today's lesson is not about technique, it's just about social way"
+    "t": "3:49",
+    "text": "Guess what, that's already 50% of your basic walk."
+   },
+   {
+    "t": "4:58",
+    "text": "We try not to do too much actions because today's lesson is not about technique."
+   },
+   {
+    "t": "6:13",
+    "text": "That's already, that's all we need to know."
    }
-  ]
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 1,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "The teacher stands in front of the student and explains the lesson format.",
+    "viewpoint": "front, not mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 110,
+    "end_s": 120,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the side-to-side step by stepping to the side with his left leg, then his right leg.",
+    "viewpoint": "front, not mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 240,
+    "end_s": 250,
+    "topic": "movement",
+    "observation": "The teacher and student demonstrate the side-to-side step from a back angle.",
+    "viewpoint": "back, not mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 408,
+    "end_s": 418,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the rock step by stepping back with his left leg.",
+    "viewpoint": "front, not mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher explicitly states that he is not teaching technique, but rather how to dance socially, which is a unique approach for a dance tutorial."
+ },
+ "attempts": 2,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-04T20:10:52Z",
+  "window": {
+   "start_s": 50,
+   "end_s": 530,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "1:21",
+      "name": "Side steps",
+      "counts": "",
+      "feet": "stepping side with left leg, then side with right leg, alternating",
+      "body": "slight body sway from side to side, arms relaxed"
+     },
+     {
+      "t": "2:25",
+      "name": "Side steps with counts",
+      "counts": "1-2-3-4",
+      "feet": "stepping side with left leg on 1, right on 2, left on 3, right on 4",
+      "body": "slight body sway on each count"
+     },
+     {
+      "t": "3:06",
+      "name": "Rock step",
+      "counts": "1-2-3-4",
+      "feet": "left leg steps side on 1, right leg steps side on 2, rock back on left leg on 3, recover on right leg on 4 (for men)",
+      "body": "rocking action with body weight shift"
+     },
+     {
+      "t": "6:39",
+      "name": "Rock step with counts (faster)",
+      "counts": "1-2-3-4",
+      "feet": "side step left on 1, side step right on 2, rock step back on 3-4",
+      "body": "faster tempo rock step and side action"
+     }
+    ],
+    "pattern": "Alternating side steps leading into rock steps counted 1 to 4, repeated and varied with speed.",
+    "cannot_tell": "none",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "1:20",
+      "name": "side step",
+      "counts": "1-2",
+      "feet": "step side with left foot, then side with right foot",
+      "body": "slight body sway"
+     },
+     {
+      "t": "4:08",
+      "name": "rock step",
+      "counts": "3-4",
+      "feet": "step back with left foot, then forward with right foot",
+      "body": "slight body sway"
+     }
+    ],
+    "pattern": "The basic pattern consists of two side steps followed by a rock step, repeating 1-2-3-4.",
+    "cannot_tell": "The video is in English, which I can follow. The feet are visible throughout the tutorial.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.5
  }
 }

@@ -1,0 +1,226 @@
+{
+ "youtube_id": "TBG7m5utCPo",
+ "slug": "hula-auana",
+ "dance": "Hula ʻauana",
+ "title": "HULA PRACTICE | Basic Hula steps for beginners",
+ "channel": "Hula with Myriam ",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-04T20:01:10Z",
+ "url": "https://www.youtube.com/watch?v=TBG7m5utCPo",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher demonstrates the steps clearly while facing the camera, allowing the student to follow along. She maintains a consistent, calm pace and provides minimal verbal instruction, letting the movements speak for themselves.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "The video begins with a logo and a welcome message."
+   },
+   {
+    "t": "0:09",
+    "segment": "breakdown",
+    "note": "The teacher introduces and demonstrates the Ka'o step."
+   },
+   {
+    "t": "3:12",
+    "segment": "breakdown",
+    "note": "The teacher introduces and demonstrates the Hela step."
+   },
+   {
+    "t": "5:31",
+    "segment": "breakdown",
+    "note": "The teacher introduces and demonstrates the Kaholo step."
+   }
+  ],
+  "counting_scheme": "the teacher does not use a verbal counting scheme, but relie",
+  "cues": [
+   "Turn right",
+   "Turn left",
+   "Turn front"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Ka'o",
+    "counts": "not specified",
+    "description": "A swaying hip movement."
+   },
+   {
+    "name": "Hela",
+    "counts": "not specified",
+    "description": "A step involving pointing the foot forward."
+   },
+   {
+    "name": "Kaholo",
+    "counts": "not specified",
+    "description": "A side-to-side step."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The teacher's clear, repetitive demonstrations make the steps easy to follow.",
+    "The use of on-screen text to identify each step helps with learning."
+   ],
+   "what_hinders": [
+    "The lack of verbal explanations or counting makes it harder to understand the timing of the steps."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:03",
+    "text": "Welcome to your virtual hula halau"
+   },
+   {
+    "t": "0:18",
+    "text": "Ka'o"
+   },
+   {
+    "t": "3:21",
+    "text": "Hela"
+   },
+   {
+    "t": "5:39",
+    "text": "Kaholo"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "The teacher stands in front of a mirror and demonstrates the steps.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 12,
+    "end_s": 20,
+    "topic": "movement",
+    "observation": "The teacher performs the Ka'o step, swaying her hips from side to side.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 44,
+    "end_s": 50,
+    "topic": "movement",
+    "observation": "The teacher turns to the side to demonstrate the Ka'o step from a different angle.",
+    "viewpoint": "side",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 321,
+    "end_s": 330,
+    "topic": "movement",
+    "observation": "The teacher performs the Hela step, pointing her foot forward.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a minimalist approach, relying almost entirely on visual demonstration without verbal guidance or counting."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-04T20:14:10Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:12",
+      "name": "Ka'o",
+      "counts": "",
+      "feet": "stepping side to side, tapping the toe",
+      "body": "hands on hips"
+     },
+     {
+      "t": "3:15",
+      "name": "Hela",
+      "counts": "",
+      "feet": "touching foot forward, shifting weight",
+      "body": "hands on hips"
+     },
+     {
+      "t": "5:33",
+      "name": "Kaholo",
+      "counts": "",
+      "feet": "stepping side side side",
+      "body": "arms sweeping side to side"
+     }
+    ],
+    "pattern": "Basic hula steps are practiced individually with repetitions to both sides.",
+    "cannot_tell": "The exact counts used by the teacher since she does not count aloud.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "0:18",
+      "name": "Ka'o",
+      "counts": "1-2-3-4",
+      "feet": "Step to the side with one foot, bring the other foot to meet it, repeat on the other side",
+      "body": "Arms are held at chest level, parallel to the floor, and move slightly with the hips"
+     },
+     {
+      "t": "3:22",
+      "name": "Hela",
+      "counts": "1-2-3-4",
+      "feet": "Step to the side with one foot, extend the other foot forward and slightly to the side, return to center, repeat on the other side",
+      "body": "Arms are held at chest level, parallel to the floor, and move slightly with the hips"
+     },
+     {
+      "t": "5:40",
+      "name": "Kaholo",
+      "counts": "1-2-3-4",
+      "feet": "Step to the side with one foot, bring the other foot to meet it, repeat twice in the same direction",
+      "body": "Arms are extended to the side and move in a wave-like motion"
+     }
+    ],
+    "pattern": "The steps are performed in a continuous, repeating sequence to the rhythm of the music.",
+    "cannot_tell": "The exact speed of the music is not specified, and the language spoken by the teacher is not identified.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
+}

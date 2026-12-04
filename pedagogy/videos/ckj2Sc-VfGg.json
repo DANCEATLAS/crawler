@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor demonstrates footwork from a low-angle camera perspective, breaking down each sliding and pointing movement step by step. He explains directional shifts and posture adjustments verbally while showing the foot mechanics.",
   "language": "English",
@@ -116,15 +116,22 @@
  },
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:49:38Z",
+  "asked_at": "2026-12-04T20:44:00Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "a modern hip-hop or street dance move called the sidewalk or glide",
     "why": "The video teaches a specific street dance move involving heel-toe pivots, which is unrelated to the traditional Irish group dance from Sliabh Luachra.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A hip-hop or street dance glide and sidewalk tutorial",
+    "why": "The video teaches a modern street dance slide or glide tutorial with foot pivots, unrelated to traditional Irish group slides.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
- }
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

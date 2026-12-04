@@ -1,6 +1,6 @@
 # Popping — episode pack
 
-*Status: draft · built 2026-12-03 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed); licensed reference footage; teaching steps written out
 
@@ -335,10 +335,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: boom / ca-ca-ca
 Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full
-Cues: focus energy in your wrist; relax hands; control and focus where you want to pop; contract
-Common mistakes the studied teachers name: using shoulders or elbows instead of focusing energy in the wrist; breaking the wrist into a motorcycle motion; stressed fingers
+Cues: focus energy in your wrist; relax hands; control and focus where you want to pop; contract; vibrate; stop; don't forget the feet; slow down; hit with your abs
+Common mistakes the studied teachers name: using shoulders or elbows instead of focusing energy in the wrist; breaking the wrist into a motorcycle motion; stressed fingers; overdoing the arms during vibration; going from fast to slow continuously without stopping; going too fast and lacking musicality
 
 Sources (7): https://en.wikipedia.org/wiki/Popping; https://www.wikidata.org/wiki/Q937440; https://es.wikipedia.org/wiki/Popping; https://fr.wikipedia.org/wiki/Popping; https://pt.wikipedia.org/wiki/Popping; https://de.wikipedia.org/wiki/Popping; https://archive.org/details/VR_19121001

@@ -1,6 +1,6 @@
 {
  "slug": "kemusan",
- "qc_at": "2026-11-07T17:29:29Z",
+ "qc_at": "2026-12-04T19:30:11Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ceremon', 'offering']"
+   "detail": "sacred=False cues=['ceremon', 'offering'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "An excellent, well-researched profile of a contemporary digital folk phenomenon. It maintains a neutral, analytical tone while providing necessary cultural context and addressing the social friction surrounding the dance's rapid rise."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.7",
-  "sacred"
+  "judge_score=9.7"
  ],
  "citation": {
   "claims": 7,

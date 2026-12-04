@@ -1,6 +1,6 @@
 # Mitzvah tantz — episode pack
 
-*Status: withheld-chapters · built 2026-12-03 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-04 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); two or more connections
 
@@ -22,7 +22,7 @@ NARRATION: The tradition of dancing to honor a bride is documented in Jewish lit
 NARRATION: Its primary Talmudic source appears in Ketubot, which examines the duty of rejoicing before the bride.
 NARRATION: Historical references are recorded in the medieval Machzor Vitri, compiled after the year 1000, as well as in the Shulhan Arukh by Rabbi Joseph Caro.
 ON SCREEN: Map: Poland, Ukraine, Israel, United States · Europe
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -57,7 +57,7 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NARRATION: The bride wears a complete traditional white wedding dress with a full veil covering her face.
 NARRATION: Male dancers wear traditional Hasidic festive dress, including black coats and prayer belts (gartels).
 NARRATION: The setting takes place in a hall where the usual mechitza partition is either shifted to seat women along one side of the room or where women view the proceedings from an upper gallery floor.
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 1 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
@@ -102,7 +102,7 @@ Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric onl
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': '8hN9t6xKnYs', 'checked_by_vision_model': True, 'title': 'Bobov Wedding Reb Chaim Shulem Mitzvah Tantz'}
-Images: 0 licensed
+Images: 1 licensed — יולי נחמן / Wikimedia Commons / CC0 (CC0)
 Footage: 5 Iconic Jewish Dances From Around The World — https://archive.org/details/youtube-dU3YgNln8ho
 Motifs: Long woven gartel stretching between two dancers, Veiled bride standing serene in white gown, Male relatives clapping in dark Hasidic attire, Grand gallery views of women watching from above
 Costume notes: The bride wears a complete traditional white wedding dress with a full veil covering her face. Male dancers wear traditional Hasidic festive dress, including black coats and prayer belts (gartels). The setting takes place in a hall where the usual mechitza partition is either shifted to seat women along one side of the room or where women view the proceedings from an upper gallery floor.
@@ -111,9 +111,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 34 tutorial(s) of the ritual-sacred family studied · videos studied: 34
+Source: 40 tutorial(s) of the ritual-sacred family studied · videos studied: 40
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag
+Cues: 1-2-3-4; uno dos; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
 
 Sources (4): https://en.wikipedia.org/wiki/Mitzvah_tantz; https://www.wikidata.org/wiki/Q2920724; https://fr.wikipedia.org/wiki/Mitzvah_Tantz; https://de.wikipedia.org/wiki/Mizwe-Tanz

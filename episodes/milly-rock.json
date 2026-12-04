@@ -2,7 +2,7 @@
  "slug": "milly-rock",
  "name": "Milly Rock",
  "pack_version": "e2",
- "built_at": "2026-12-03T14:33:23Z",
+ "built_at": "2026-12-04T21:12:57Z",
  "researched_at": "2026-12-03T12:12:58Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Milly Rock. 21st century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (ZdVhkYShNoo)",
      "Title card: Milly Rock · United States · 21st century"
     ],
     "music": "theme (30 s)"
@@ -109,7 +109,7 @@
      "Watch for MJ get out my sight."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (ZdVhkYShNoo)",
      "Captions name each signature move as it appears",
      "Formation: solo or group improvisation on any block"
     ],
@@ -700,7 +700,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "ZdVhkYShNoo",
+   "checked_by_vision_model": true,
+   "title": "IN NEW YORK I MILLY ROCK"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -735,8 +739,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "119 tutorial(s) of the street-urban family studied",
-  "videos_studied": 119,
+  "source": "117 tutorial(s) of the street-urban family studied",
+  "videos_studied": 117,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -750,13 +754,13 @@
    "drop",
    "one two three four",
    "bend your knees",
-   "side to side",
    "cross",
    "one and two",
    "let's go",
    "lock your arms",
-   "heel toe",
-   "side step"
+   "side step",
+   "slide to close",
+   "collect your legs"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -774,7 +778,6 @@
  "gaps": [
   "tempo (bpm)",
   "meter",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "the costume & setting section",
@@ -788,6 +791,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "ee5d584f344db15e78f6d9c80ca1f3dc4425579c2b93f17cf5770a2d2cfc40b5",
- "hero_checked": null
+ "input_fingerprint": "804be72c9f2aaa260e9a2ca9a1364f0a4f540043f3e4c3a640960f1eb4a2649d",
+ "hero_checked": "pass"
 }

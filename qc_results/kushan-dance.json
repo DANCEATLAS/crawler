@@ -1,6 +1,6 @@
 {
  "slug": "kushan-dance",
- "qc_at": "2026-11-13T18:15:55Z",
+ "qc_at": "2026-12-04T19:30:16Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['god', 'goddess']"
+   "detail": "sacred=False cues=['god', 'goddess'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,13 @@
   "verdict": "publish",
   "notes": "The profile is highly accurate and well-supported by the provided evidence. It correctly identifies the form as a folk drama tradition. The teaching value is limited due to the lack of specific movement descriptions, which is expected given the source material. It is a solid, respectful entry."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "sections_filled",
-  "judge_score=8.85",
-  "sacred"
+  "judge_score=8.85"
  ],
  "citation": {
   "claims": 7,

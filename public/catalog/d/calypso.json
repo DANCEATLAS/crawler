@@ -418,9 +418,13 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 7,
   "of": 15,
   "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
    {
     "key": "posture",
     "label": "posture"
@@ -432,140 +436,34 @@
    {
     "key": "formation",
     "label": "formation and use of space"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ],
-  "via": {
-   "footwork_counts": "lesson",
-   "signature_moves": "lesson",
-   "lesson_plan": "lesson",
-   "mistakes": "lesson",
-   "study_video": "lesson"
-  }
+  ]
  },
- "lessons": [
-  {
-   "youtube_id": "EGlU79WJ6Dg",
-   "url": "https://www.youtube.com/watch?v=EGlU79WJ6Dg",
-   "title": "Dance Leap Tutorial I Center, Reverse, Firebird, Calyspo, Stag with @trainwithkendall",
-   "channel": "BodyKinect by Kendall",
-   "analysed_on": "2026-11-26",
-   "level": "intermediate",
-   "language": "English",
-   "counting_scheme": "5-6-7-and",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "intro",
-     "note": "Introduction to dance leaps tutorial"
-    },
-    {
-     "t": "0:21",
-     "seconds": 21,
-     "segment": "full_demo",
-     "note": "Demonstration of center, reverse, firebird, barreled calypso, and double stag leaps"
-    },
-    {
-     "t": "0:35",
-     "seconds": 35,
-     "segment": "breakdown",
-     "note": "Breakdown of the center leap with a student"
-    },
-    {
-     "t": "2:50",
-     "seconds": 170,
-     "segment": "breakdown",
-     "note": "Breakdown of the reverse leap with a second student"
-    },
-    {
-     "t": "5:02",
-     "seconds": 302,
-     "segment": "breakdown",
-     "note": "Breakdown of the firebird leap with the first student"
-    }
-   ],
-   "steps": [
-    {
-     "name": "Center Leap",
-     "counts": "5-6-7-and",
-     "description": "Chasse, step, leap off front foot with square hips and arms in T"
-    },
-    {
-     "name": "Reverse Leap",
-     "counts": "5-6-7-and",
-     "description": "Chasse, step, flip hips and leap with opposite foot forward"
-    },
-    {
-     "name": "Firebird",
-     "counts": "5-6-7-and",
-     "description": "Chasse, step, developpe with bent back leg and arched back"
-    }
-   ],
-   "cues": [
-    "<short verbal cue the teacher repeats (<= 8 words)>",
-    "Square your hips",
-    "Start as low as you can",
-    "Spot the side you will be landing at"
-   ],
-   "images": [
-    "<image or comparison the teacher uses>"
-   ],
-   "common_mistakes": [
-    "<mistake the teacher names and corrects>",
-    "Not squaring hips to the front",
-    "Crunching the head back on firebirds"
-   ],
-   "safety": [
-    "<body or safety advice given>",
-    "Start as low as you can and build up height"
-   ],
-   "teacher_style": "The teacher breaks down each leap step-by-step with guest dancers demonstrating. She uses encouraging commentary and visual imagery to explain body alignment.",
-   "distinctive_method": "Breaking down leaps into specific pre-requisite elements like hip alignment and gaze direction before executing the full jump.",
-   "what_works": [
-    "<what makes this lesson easy to absorb>",
-    "Clear demonstrations with another dancer",
-    "Detailed breakdown of mechanics like hip squaring and arm pathways"
-   ],
-   "what_hinders": [
-    "<what gets in the way>",
-    "Multiple steps introduced quickly without much repetition of the full combination"
-   ],
-   "evidence": [
-    {
-     "start_s": 35,
-     "end_s": 53,
-     "topic": "teaching",
-     "observation": "Teacher stands beside the student, explaining foot placement and arm positions while the student performs a chasse and step.",
-     "viewpoint": "front, unknown",
-     "cannot_infer": "exact weight transfer details during fast movements",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 114,
-     "end_s": 134,
-     "topic": "movement",
-     "observation": "Teacher demonstrates hip squaring and arm placement in a T shape.",
-     "viewpoint": "front, unknown",
-     "cannot_infer": "tension in specific muscle groups",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/calypso.json"
  },
- "fingerprint": "2785fda379e0ac7e",
- "updated": "2026-11-27"
+ "fingerprint": "458be482baa68f13",
+ "updated": "2026-12-04"
 }

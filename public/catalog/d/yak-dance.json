@@ -63,8 +63,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-13",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -85,8 +85,6 @@
     "description": "Odissi Perfomance"
    }
   ],
-  "needs_eyes_on": true,
-  "sacred_note": "Not described in sources as sacred, though it is a pantomime of the Mahayana sect of Buddhist Tribes.",
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -246,36 +244,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -284,14 +258,71 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "R7AqZsjBbgA",
+   "url": "https://www.youtube.com/watch?v=R7AqZsjBbgA",
+   "analysed_on": "2026-12-04",
+   "observation": {
+    "setting": "Outdoor courtyard of a monastery or temple in a mountainous region, with seated audience watching from the ground and balconies",
+    "dancers": "Three performers: two human characters in traditional attire and one person inside a large black yak costume",
+    "formation_and_space": "Open space in courtyard where performers move around each other, sometimes in pairs or interacting with the yak costume",
+    "posture": "Upright with expressive upper body movement, occasional deep kneeling or bending for dramatic effect",
+    "footwork": "Rhythmic stepping and high stepping or prancing, especially visible in the yak movements and character footwork",
+    "arms_and_hands": "Gestural arm movements, holding props such as prayer wheels or interacting with the yak costume",
+    "hips_and_torso": "Torso bends forward and sways in rhythm with the music and character actions",
+    "partnering": "None in the social sense; interaction between characters and the yak costume representing a pantomime story",
+    "levels_jumps_turns": "Low level kneeling/crouching, medium standing level, turns and prancing movements by the yak",
+    "costume_and_props": "Elaborate black furry yak costume with horns and red tassels; traditional Himalayan robes, fur hats, jewelry, and a prayer wheel",
+    "cannot_infer": "Exact footwork details on the ground are partially obscured by long robes and distance",
+    "music_heard": {
+     "instruments": [
+      "traditional stringed instruments",
+      "percussion",
+      "flute-like wind instruments"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 37,
+      "end_s": 43,
+      "what": "Male performer kneels gracefully on one knee while extending arm and holding a prayer wheel"
+     },
+     {
+      "start_s": 150,
+      "end_s": 158,
+      "what": "The male performer bends over the back of the yak costume in a pantomime gesture"
+     },
+     {
+      "start_s": 215,
+      "end_s": 225,
+      "what": "The black yak costume prances and leaps on the spot with rhythmic leg lifts"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -301,6 +332,6 @@
   "polished": false,
   "file": "episodes/yak-dance.json"
  },
- "fingerprint": "6af37f5cd1424107",
- "updated": "2026-11-21"
+ "fingerprint": "d5cc82e1bc6476b9",
+ "updated": "2026-12-04"
 }

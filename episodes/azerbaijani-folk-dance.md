@@ -1,6 +1,6 @@
 # Azerbaijani folk dance — episode pack
 
-*Status: draft · built 2026-12-03 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 9.5 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage
 

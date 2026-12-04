@@ -1,6 +1,6 @@
 {
  "slug": "okayama",
- "qc_at": "2026-11-09T21:24:23Z",
+ "qc_at": "2026-12-04T19:30:16Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": false,
-   "detail": "sacred=True cues=['ceremon', 'religious', 'monk']"
+   "detail": "sacred=True cues=['ceremon', 'religious', 'monk'] read=None"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "publish",
   "notes": "The profile is highly accurate and well-researched based on the provided evidence. While it lacks practical teaching value due to the loss of performance techniques, it correctly identifies this as a historical literary/dramatic tradition rather than a living dance practice, despite the 'living' status tag in the source JSON."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": true,
+ "restriction": null,
  "reasons": [
   "sacred_handled",
   "judge_score=8.8",

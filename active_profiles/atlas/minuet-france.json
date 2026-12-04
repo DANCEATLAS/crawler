@@ -1,0 +1,162 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex footwork",
+          "Formal etiquette requirements"
+        ],
+        "counts": "Simplified 1-2-3 counts.",
+        "duration_minutes": "3",
+        "game_version": "Z-pattern walking game with music."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep knee bends",
+          "Rapid changes in direction"
+        ],
+        "counts": "Use 3/4 counts but simplify the step sequence.",
+        "seated_version": "Perform the arm gestures and torso movements while seated.",
+        "standing_version": "Simplified footwork without deep knee bends (pliés).",
+        "tempo_and_range": "Reduced tempo, focus on grace rather than range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Formal presentation of hands; graceful carriage.",
+      "difficulty": "intermediate",
+      "footwork": "Pas de menuet (four steps over six beats), demi-coupé, pas élevé.",
+      "formation_and_space": "Rectangular area, Z-pattern floor path.",
+      "hips_and_torso": "Stable and upright.",
+      "levels_and_jumps": "Low level, grounded steps.",
+      "partnering": "One couple at a time; formal interaction.",
+      "posture": "Upright, noble, and controlled.",
+      "signature_moves": [
+        {
+          "description": "A sequence of four steps distributed over six beats.",
+          "name": "Pas de menuet"
+        },
+        {
+          "description": "Floor path where dancers meet in the middle and move to opposite ends.",
+          "name": "Z-pattern"
+        }
+      ],
+      "tempo_feel": "Moderate, steady, and measured.",
+      "what_to_avoid": "Avoid rushing the tempo; maintain noble posture throughout."
+    },
+    "music_profile": {
+      "instruments": [
+        "Strings",
+        "Oboe",
+        "Bassoon"
+      ],
+      "meter": "3/4",
+      "mood_keywords": [
+        "Graceful",
+        "Noble",
+        "Moderate",
+        "Ceremonious"
+      ],
+      "musical_form": "Rounded binary or ternary (minuet and trio).",
+      "reference_recordings": [
+        {
+          "artist": "Ignacy Jan Paderewski",
+          "title": "Minuet in G"
+        }
+      ],
+      "rhythm_pattern": "Moderate triple meter, often beginning on an upbeat.",
+      "sound_description": "Elegant, balanced phrasing with a clear emphasis on the first beat of the triple meter, often featuring a lighter, contrasting trio section.",
+      "tempo_bpm": "60",
+      "vocal_style": "Instrumental"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Reverence (bow) to partner and audience.",
+        "Demi-coupé (knee bend) on the upbeat.",
+        "Pas de menuet (four steps over six beats).",
+        "Z-pattern floor path.",
+        "Hand-giving (right, left, both)."
+      ],
+      "formation": "Couple dance, one couple at a time.",
+      "level_notes": "Requires high level of poise and precise weight transfer.",
+      "rhythm": "3/4 time, moderate tempo."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "90575602ba89840600eb17d2053c206e916569b4d02159883ee1633f25d304fc",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific pedagogical differences exist between the 18th-century manuals and modern reconstructions? Evidence needed: Comparison of Feuillet's notation with modern dance reconstructions."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:minuet-france",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Minuet",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "1c1e65669e1f8405",
+      "next_evidence": "Comparison of Feuillet's notation with modern dance reconstructions.",
+      "question": "What specific pedagogical differences exist between the 18th-century manuals and modern reconstructions?",
+      "source": "https://fr.wikipedia.org/wiki/Menuet",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure accurate teaching of the 'pas de menuet' for contemporary learners."
+    }
+  ],
+  "research_file": "research_results/minuet-france.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "minuet-france",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Minuet",
+    "https://www.wikidata.org/wiki/Q205734",
+    "https://fr.wikipedia.org/wiki/Menuet",
+    "https://es.wikipedia.org/wiki/Minueto",
+    "https://pt.wikipedia.org/wiki/Minueto",
+    "https://de.wikipedia.org/wiki/Menuett",
+    "https://archive.org/details/317a9a27-3bf5-4cef-9091-c355f71b7122",
+    "https://archive.org/details/ElementsOfMusic",
+    "https://archive.org/details/danceman056"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

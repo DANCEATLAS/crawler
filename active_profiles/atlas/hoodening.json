@@ -1,0 +1,155 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Heavy poles, restrictive heavy fabrics overhead."
+        ],
+        "counts": "Basic step-together marching counts.",
+        "duration_minutes": "15",
+        "game_version": "A door-visiting game where children take turns operating cardboard horse heads and sweeping floors."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumping, heavy carrying under heavy cloths, sudden mounting movements."
+        ],
+        "counts": "Simple 2/4 walking cadence.",
+        "seated_version": "Participants operate small hand-held jaw snapping props and ring hand-bells while seated.",
+        "standing_version": "Gentle processional walking while ringing hand-bells without heavy head pole carrying.",
+        "tempo_and_range": "Slow processional tempo with minimal torso bending."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Learn character role interaction between Waggoner, Horse, and Mollie",
+          "source": "https://en.wikipedia.org/wiki/Hoodening"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Troupe custom involving 4 to 8 men visiting houses in processional order",
+          "source": "https://en.wikipedia.org/wiki/Hoodening"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Horse bearer operates four-foot pole and jaw string; Driver holds whip and bridle; Mollie holds broom",
+      "difficulty": "beginner",
+      "footwork": "prancing and stepping",
+      "formation_and_space": "Door-to-door processional entry expanding into living rooms or pub interiors",
+      "hips_and_torso": "Dynamic bending and swaying under heavy cloth to give life to the wooden head",
+      "levels_and_jumps": "Prancing steps and low attempts by the Jockey to mount the wooden head/pole",
+      "partnering": "Interactive theatrical comic play between Jockey, Horse, Waggoner, and Mollie",
+      "posture": "Bent over for the horse bearer beneath a dark cloth; upright comic drama posture for character actors",
+      "signature_moves": [
+        {
+          "description": "Pulling an attached cord to slam the wooden hinged jaw shut with a loud clatter",
+          "name": "Jaw Snapping"
+        },
+        {
+          "description": "Mollie sweeping the floor while playfully chasing girls or onlookers",
+          "name": "Broom Sweeping"
+        }
+      ],
+      "tempo_feel": "lively",
+      "what_to_avoid": "Avoid modern theatrical exaggerations that obscure the specific character roles recorded in Kentish parish accounts."
+    },
+    "music_profile": {
+      "instruments": [
+        "hand-bells"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "festive",
+        "boisterous",
+        "customary"
+      ],
+      "musical_form": "strophic door-visiting songs and carols",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A festive outdoor and indoor sound featuring unison vocal singing and carolling accompanied by the metallic ringing of hand-bells and the rhythmic wooden clatter of a snapping jaw.",
+      "tempo_bpm": "",
+      "vocal_style": "unison carol singing and spoken songs requesting food or payment"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Processional walking step in team formation",
+        "Prancing step by horse carrier while snapping jaw with string",
+        "Mounting step by the Jockey attempting to climb the horse pole",
+        "Sweeping and chasing step by the Mollie using a broom"
+      ],
+      "formation": "Improvised troupe procession, shifting into semi-circular or open interactive floor space indoors",
+      "level_notes": "Beginners learn basic character roles and spatial interplay rather than strict footwork patterns.",
+      "rhythm": "Duple or triple simple metre accompanying carols and hand-bell ringing"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "7d5d574ed70ef0b54dfd3e0634b479fc6fb098c8ecb404fe934dc0fa8efcdc32",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "music_structure: meter, rhythm_pattern",
+      "interaction: feedback_rules, prerequisites",
+      "Investigate: What specific song tunes were historically recorded in East Kent parish archives for the hoodening entry song? Evidence needed: Historical tune transcriptions from early 20th-century Kentish folk song collections."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:hoodening",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Hoodening",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "d5356c835875e637",
+      "next_evidence": "Historical tune transcriptions from early 20th-century Kentish folk song collections.",
+      "question": "What specific song tunes were historically recorded in East Kent parish archives for the hoodening entry song?",
+      "source": "https://en.wikipedia.org/wiki/Hoodening",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to accurately reconstruct authentic regional melodies for teaching."
+    }
+  ],
+  "research_file": "research_results/hoodening.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "hoodening",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hoodening",
+    "https://www.wikidata.org/wiki/Q5897568"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

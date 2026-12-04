@@ -1,8 +1,8 @@
 # Lean wit It, Rock wit It — episode pack
 
-*Status: draft · built 2026-12-03 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A charismatic Atlanta choreographer with deep roots in the 2000s snap era.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Snap That Shook the Charts
 NARRATION: This is Lean wit It, Rock wit It. 2006.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (shLleIDTDCw)
 ON SCREEN: Title card: Lean wit It, Rock wit It · USA · 2006
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Dancers perform a rhythmic swaying of the torso (the 'lean') followed
 NARRATION: The movement is performed in time with the minimalist beats of snap music, typically on a 4/4 count.
 NARRATION: It is a social dance often performed in groups within club or street settings.
 NARRATION: Watch for The Lean, The Snap.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (shLleIDTDCw)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Small footprint; suitable for crowded social spaces.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -323,7 +323,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Associated with the mid-2000s 'white tee' aesthetic, including oversized T-shirts and urban streetwear. The setting is typically informal, such as music videos, clubs, or social gatherings.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'shLleIDTDCw', 'checked_by_vision_model': True, 'title': 'Jabbawockeez ABDC - Week 3 "Lean Wit It, Rock Wit It"'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Oversized white T-shirts, Close-ups of finger snaps, Atlanta city skyline, Club lighting (neon and strobe)
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 119 tutorial(s) of the street-urban family studied · videos studied: 119
+Source: 117 tutorial(s) of the street-urban family studied · videos studied: 117
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; step touch; drop; one two three four; bend your knees; side to side; cross; one and two; let's go; lock your arms; heel toe; side step
+Cues: 5-6-7-8; step touch; drop; one two three four; bend your knees; cross; one and two; let's go; lock your arms; side step; slide to close; collect your legs
 
 Sources (2): https://en.wikipedia.org/wiki/Lean_wit_It,_Rock_wit_It; https://www.wikidata.org/wiki/Q6509477

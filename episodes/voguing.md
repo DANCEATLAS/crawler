@@ -1,6 +1,6 @@
 # Vogue — episode pack
 
-*Status: draft · built 2026-12-03 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; two or more connections
 
@@ -331,10 +331,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: place your hand on your shoulder; drop your head in line with your hand; remember the rule of opposition; go in a straight line; accent the crashes
-Common mistakes the studied teachers name: crossing over while walking; having a wide stance; favoring one side
+Cues: place your hand on your shoulder; drop your head in line with your hand; remember the rule of opposition; go in a straight line; accent the crashes; relax your hands; keep open your fingers; make your hands look bigger; don't hide your face
+Common mistakes the studied teachers name: crossing over while walking; having a wide stance; favoring one side; hiding the face with hands
 
 Sources (9): https://en.wikipedia.org/wiki/Vogue_(dance); https://www.wikidata.org/wiki/Q1112128; https://es.wikipedia.org/wiki/Vogue_(baile); https://fr.wikipedia.org/wiki/Vogue_(danse); https://pt.wikipedia.org/wiki/Vogue_(dança); https://de.wikipedia.org/wiki/Vogue_(Tanz); https://archive.org/details/MazesAndLabyrinths; https://archive.org/details/TheEarlyChristiansInRome

@@ -1,6 +1,6 @@
 {
  "slug": "cadence-lypso",
- "qc_at": "2026-11-15T17:53:31Z",
+ "qc_at": "2026-12-04T19:30:16Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['god', 'offering']"
+   "detail": "sacred=False cues=['god', 'offering'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "Exceptional historical profile, well-grounded in evidence, transparently notes lack of pedagogical step sources."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.7",
-  "sacred"
+  "judge_score=9.7"
  ],
  "citation": {
   "claims": 8,

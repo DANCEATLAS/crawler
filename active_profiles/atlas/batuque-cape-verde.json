@@ -1,0 +1,181 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Overly complex 3-over-2 hand clapping patterns during initial learning"
+        ],
+        "counts": "Basic 1-2 downbeat stepping.",
+        "duration_minutes": "15",
+        "game_version": "Circle call-and-response game where children take turns dancing in the center while clapping."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid knee flexions",
+          "Sudden twisting of hips"
+        ],
+        "counts": "Count simple 1-2 downbeats.",
+        "seated_version": "Perform call-and-response singing and upper body swaying while slapping cloth resting across lap.",
+        "standing_version": "Gentle sway from side to side in galion style with feet grounded.",
+        "tempo_and_range": "Maintain a moderate tempo without rapid knee flexions."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Learn the galion downbeat body sway step.",
+          "source": "https://en.wikipedia.org/wiki/Batuque_(Cape_Verde)"
+        },
+        {
+          "description": "Master the da ku tornu rapid knee flexing for hip sway.",
+          "source": "https://en.wikipedia.org/wiki/Batuque_(Cape_Verde)"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Terreru circle formation with seated rhythm section and individual soloists taking turns in the center.",
+          "source": "https://en.wikipedia.org/wiki/Batuque_(Cape_Verde)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hand clapping or holding/striking cloth between thighs during music making",
+      "difficulty": "intermediate",
+      "footwork": "Alternate leg steps marking the downbeat during galion",
+      "formation_and_space": "Terreru circle formation with solo dancer performing in center",
+      "hips_and_torso": "Body swinging in first movement; rapid hip sway (requebrar das ancas) in second movement",
+      "levels_and_jumps": "Low to medium level ground engagement with knee flexions; no jumps described",
+      "partnering": "Solo dancer in center of female circle",
+      "posture": "Upright body oscillation moving into rhythmic knee bending",
+      "signature_moves": [
+        {
+          "description": "Rapid hip swing generated through quick flexions of the knees to polyrhythmic tempo",
+          "name": "da ku tornu"
+        }
+      ],
+      "tempo_feel": "Starts at an andante/moderate pace and builds into an energetic climax",
+      "what_to_avoid": "Avoid rigid knees during txabéta which prevents fluid hip oscillation"
+    },
+    "music_profile": {
+      "instruments": [
+        "cloth (panu)",
+        "hand clapping",
+        "cimboa (historical)"
+      ],
+      "meter": "6/8 or 3/4",
+      "mood_keywords": [
+        "polyrhythmic",
+        "rhythmic",
+        "festive",
+        "expressive"
+      ],
+      "musical_form": "Two-part orchestral crescendo (galion movement transitioning to txabéta climax)",
+      "reference_recordings": [
+        {
+          "artist": "Bulimundo",
+          "title": "Batuco"
+        },
+        {
+          "artist": "Gil & The Perfects",
+          "title": "Maria Júlia"
+        },
+        {
+          "artist": "Lura",
+          "title": "Rabóita di Rubõ Manel"
+        },
+        {
+          "artist": "Mayra Andrade",
+          "title": "Dispidida"
+        },
+        {
+          "artist": "Nancy Vieira",
+          "title": "Nha kumadri"
+        }
+      ],
+      "rhythm_pattern": "3-beat rhythm superimposed over a 2-beat rhythm",
+      "sound_description": "A melodic call-and-response vocal structure built on improvised proverbs (finason) supported by polyrhythmic hand-clapping and rhythmic slapping of rolled cloths tucked between the performers' thighs.",
+      "tempo_bpm": "andante / moderate",
+      "vocal_style": "Call-and-response (lead soloist with chorus in unison)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand in terreru circle facing center with a cloth sash tied around hips.",
+        "Execute galion movement with subtle torso swaying and alternate leg steps on downbeats.",
+        "Transition to txabéta phase upon drum acceleration.",
+        "Execute da ku tornu by rapidly flexing knees to oscillate hips to 3-over-2 polyrhythms."
+      ],
+      "formation": "terreru (circle formation)",
+      "level_notes": "Beginners start with body swaying in galion before mastering fast knee flexions for da ku tornu.",
+      "rhythm": "3-over-2 polyrhythm in 6/8 or 3/4 meter"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "f9bb9fadfe97e9b54ad4ecaae4fb39a58adfd9d7d3dcf0e615741df89ab6b291",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: feedback_rules, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the precise foot placement details and arm gestures used during the center solo performance in galion? Evidence needed: High-resolution video analysis of authentic Santiago terreru performances."
+    ]
+  },
+  "id": "atlas:batuque-cape-verde",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Batuque (Cape Verde)",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "4c7150ff57225bdd",
+      "next_evidence": "High-resolution video analysis of authentic Santiago terreru performances.",
+      "question": "What are the precise foot placement details and arm gestures used during the center solo performance in galion?",
+      "source": "https://en.wikipedia.org/wiki/Batuque_(Cape_Verde)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Text sources describe leg alternate movements and body sway, but do not fully specify arm positions or specific step shapes."
+    }
+  ],
+  "research_file": "research_results/batuque-cape-verde.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "batuque-cape-verde",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Batuque_(Cape_Verde)",
+    "https://www.wikidata.org/wiki/Q2891921",
+    "https://pt.wikipedia.org/wiki/Batuque_(Cabo_Verde)",
+    "https://fr.wikipedia.org/wiki/Batuque_(Cap-Vert)"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

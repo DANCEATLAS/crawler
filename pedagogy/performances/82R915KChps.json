@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "Outdoor paved courtyard with grass and trees in the background, with seated audience members watching a school or community event",
   "dancers": "A group of young female dancers, mostly teenagers or older children",
@@ -51,15 +51,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:33:53Z",
+  "asked_at": "2026-12-04T20:38:05Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "a choreographed school performance or folk-inspired group dance",
     "why": "The video shows a choreographed group performance with props, not the improvised social partner dance defined as Fusion Dance.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Indian school cultural dance performance with traditional folk costumes",
+    "why": "The video shows a school cultural event performance with traditional attire, folk props, and synchronized group choreography, not contemporary improvised partner fusion dance.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
- }
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

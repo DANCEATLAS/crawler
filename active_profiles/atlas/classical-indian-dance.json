@@ -1,13 +1,74 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Extensive use of 67 specific mudras (hand gestures) to convey meaning and 36 eye movements.",
+      "difficulty": "advanced",
+      "footwork": "Rhythmic stomping, often with bells (ghungroos) to accentuate the beat; includes rapid spins in Kathak.",
+      "formation_and_space": "Often performed in a central space (temple or stage), moving in geometric patterns or linear paths.",
+      "hips_and_torso": "Controlled torso movements; Odissi specifically divides the body into head, bust, and limbs.",
+      "levels_and_jumps": "Includes agile jumps in Mohiniyattam and grounded, percussive footwork in most styles.",
+      "partnering": "Primarily solo, but Kuchipudi was traditionally a group performance for men.",
+      "posture": "Highly codified, ranging from the erect torso of Mohiniyattam to the geometric 'Araimandi' (half-sit) of Bharatanatyam.",
+      "signature_moves": [
+        {
+          "description": "Standardized hand gestures used for communication and storytelling.",
+          "name": "Mudra"
+        },
+        {
+          "description": "The art of expression using the face and body to convey emotions (rasa).",
+          "name": "Abhinaya"
+        }
+      ],
+      "tempo_feel": "Shifts between slow, expressive narrative sections and fast, technical abstract sections.",
+      "what_to_avoid": "Avoid casual or disrespectful use of sacred gestures; improper posture can lead to knee or back strain."
+    },
+    "music_profile": {
+      "instruments": [
+        "Mridangam",
+        "Tabla",
+        "Violin",
+        "Flute",
+        "Tambura"
+      ],
+      "meter": "Complex rhythmic cycles (Tala)",
+      "mood_keywords": [
+        "Devotional",
+        "Vibrant",
+        "Spiritual",
+        "Expressive"
+      ],
+      "musical_form": "Compositions including Alarippu, Varnam, and Tillana depending on the style",
+      "reference_recordings": [],
+      "rhythm_pattern": "Intricate patterns often mirrored by the dancer's footwork and ankle bells",
+      "sound_description": "A blend of melodic ragas and percussive talas, where vocal recitation of rhythmic syllables often accompanies the drums and the dancer's ankle bells.",
+      "tempo_bpm": "Variable",
+      "vocal_style": "Carnatic or Hindustani classical singing, often in Sanskrit or regional languages"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Standing postures (Sthanakas) as defined in the Natya Shastra",
+        "Hand gesture (Mudra) coordination",
+        "Eye movement (Drishti Bheda) practice",
+        "Rhythmic foot stomping (Chari) synchronized with ankle bells",
+        "Facial expression (Abhinaya) exercises to convey Bhava"
+      ],
+      "formation": "Predominantly solo, but includes group dramas (Natya) and duets",
+      "level_notes": "Requires years of study; training typically begins at a young age due to technical difficulty.",
+      "rhythm": "Complex cycles known as Tala, ranging from slow to very fast tempos"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "c1efbb883049468f47710a1922a748d75641636d72ba439e55d5c0596be395c9",
+  "fingerprint": "9f61c7aa102fef6fae2573fd085f8a2ffa1989884674767aaca97388f49f0e5d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +76,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific 'atavukal' (basic movements) for each of the eight styles beyond Mohiniyattam? Evidence needed: https://es.wikipedia.org/wiki/Danzas_clásicas_de_la_India"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +93,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there standardized visual recordings of the 67 mudras as defined specifically in the Natya Shastra? Evidence needed: https://es.wikipedia.org/wiki/Danzas_clásicas_de_la_India"
     ]
   },
   "id": "atlas:classical-indian-dance",
@@ -45,8 +105,27 @@
   ],
   "music_options": [],
   "name": "Classical Indian dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "39a5a028d02c11dc",
+      "next_evidence": "https://es.wikipedia.org/wiki/Danzas_clásicas_de_la_India",
+      "question": "What are the specific 'atavukal' (basic movements) for each of the eight styles beyond Mohiniyattam?",
+      "source": "https://es.wikipedia.org/wiki/Danzas_clásicas_de_la_India",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a comprehensive teaching curriculum for the umbrella term."
+    },
+    {
+      "domain": "video",
+      "id": "20f4c9650088b88f",
+      "next_evidence": "https://es.wikipedia.org/wiki/Danzas_clásicas_de_la_India",
+      "question": "Are there standardized visual recordings of the 67 mudras as defined specifically in the Natya Shastra?",
+      "source": "https://es.wikipedia.org/wiki/Danzas_clásicas_de_la_India",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure accurate visual representation in the interactive learning units."
+    }
+  ],
+  "research_file": "research_results/classical-indian-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,9 +137,12 @@
   "slug": "classical-indian-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Indian_classical_dance",
-    "https://www.britannica.com/list/6-classical-dances-of-india"
+    "https://www.wikidata.org/wiki/Q1990304",
+    "https://es.wikipedia.org/wiki/Danzas_clásicas_de_la_India",
+    "https://fr.wikipedia.org/wiki/Danses_classiques_de_l'Inde",
+    "https://it.wikipedia.org/wiki/Danza_classica_indiana"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/sSdMUaF3-18.json",

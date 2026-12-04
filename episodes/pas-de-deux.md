@@ -1,6 +1,6 @@
 # pas de deux — episode pack
 
-*Status: draft · built 2026-11-24 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -141,7 +141,8 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: trying to stay on leg by yourself
+NARRATION: Teachers of this dance warn against: trying to stay on leg by oneself
+NARRATION: Teachers of this dance warn against: grabbing or gripping the partner
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -214,7 +215,8 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: trying to stay on leg by yourself
+NARRATION: Teachers of this dance warn against: trying to stay on leg by oneself
+NARRATION: Teachers of this dance warn against: grabbing or gripping the partner
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -284,7 +286,8 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: trying to stay on leg by yourself
+NARRATION: Teachers of this dance warn against: trying to stay on leg by oneself
+NARRATION: Teachers of this dance warn against: grabbing or gripping the partner
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -330,7 +333,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 2 counts off, 2 counts on
 Demonstration: views used by most teachers: front, side; tempo progression: slow
-Cues: hold your placement; stay straight as a board; lift up in your lower abs; change feet
-Common mistakes the studied teachers name: trying to stay on leg by yourself
+Cues: hold your placement; floating ribs; don't grab or grip; change feet
+Common mistakes the studied teachers name: trying to stay on leg by oneself; grabbing or gripping the partner
 
 Sources (6): https://en.wikipedia.org/wiki/Pas_de_deux; https://www.wikidata.org/wiki/Q909781; https://fr.wikipedia.org/wiki/Pas_de_deux; https://es.wikipedia.org/wiki/Pas_de_deux; https://pt.wikipedia.org/wiki/Pas_de_Deux; https://de.wikipedia.org/wiki/Pas_de_deux

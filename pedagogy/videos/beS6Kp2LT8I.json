@@ -127,7 +127,7 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-03T13:37:58Z",
+  "asked_at": "2026-12-04T20:09:31Z",
   "window": {
    "start_s": 0,
    "end_s": 480,
@@ -138,38 +138,66 @@
    {
     "teaches_steps": true,
     "counts_aloud": true,
-    "counting": "1-2-3-poskok",
+    "counting": "1-2-3-poskok-poskok",
     "steps": [
      {
       "t": "0:25",
-      "name": "three steps with crossing behind",
+      "name": "Basic step",
       "counts": "1-2-3",
-      "feet": "Three steps moving right, crossing behind",
-      "body": "Hands on hips, body facing forward"
+      "feet": "Right cross behind, left cross behind, right cross behind",
+      "body": "Hands on hips"
      },
      {
-      "t": "0:44",
-      "name": "three steps and poskok",
+      "t": "0:43",
+      "name": "Basic step with poskok",
       "counts": "1-2-3-poskok",
-      "feet": "Three steps moving right, followed by a poskok (hop on left foot)",
+      "feet": "Right cross behind, left cross behind, right cross behind, poskok on right foot",
       "body": "Hands on hips"
      },
      {
-      "t": "1:12",
-      "name": "three steps and two poskoks",
+      "t": "1:11",
+      "name": "Basic step with two poskoks",
       "counts": "1-2-3-poskok-poskok",
-      "feet": "Three steps right, followed by two poskoks",
+      "feet": "Right cross behind, left cross behind, right cross behind, poskok on right foot, poskok on left foot",
       "body": "Hands on hips"
      },
      {
-      "t": "2:05",
-      "name": "moving right and left",
+      "t": "1:41",
+      "name": "Basic step with three poskoks",
       "counts": "1-2-3-poskok-poskok-poskok",
-      "feet": "Three steps right, three poskoks right, then returning left with poskoks",
+      "feet": "Right cross behind, left cross behind, right cross behind, poskok on right, left, right",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "2:04",
+      "name": "Basic step with three poskoks and back",
+      "counts": "1-2-3-poskok-poskok-poskok",
+      "feet": "Right cross behind, left cross behind, right cross behind, poskok on right, left, right, stepping back",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "2:16",
+      "name": "Basic step with three poskoks",
+      "counts": "1-2-3-poskok-poskok-poskok",
+      "feet": "Right cross behind, left cross behind, right cross behind, poskok on right, left, right",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "3:03",
+      "name": "Full sequence",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Right cross behind, left cross behind, right cross behind, poskok on right, left, right, left",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "3:43",
+      "name": "Full sequence with weight change",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Right cross behind, left cross behind, right cross behind, poskok on right, left, right, left, shifting weight",
       "body": "Hands on hips"
      }
     ],
-    "pattern": "The basic pattern consists of traveling steps with crosses and hops (poskoks) alternating direction.",
+    "pattern": "The steps build up from a basic three-step cross behind to a full sequence of 8 counts with poskoks, repeating.",
     "cannot_tell": "",
     "model": "gemini-3.5-flash-lite"
    }

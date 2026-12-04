@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "cumbia",
  "name": "Cumbia",
- "state": "listed",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CO"
@@ -12,7 +12,9 @@
   "name": "Cumbia",
   "country": "Colombia",
   "country_code": "CO",
+  "flag_emoji": "🇨🇴",
   "region": "South America",
+  "family": "folk-circle",
   "era": "Colonial origins; orchestral form solidified 1940s-50s",
   "tagline": "Colombia's Afro-Indigenous candle courtship dance.",
   "profile": "Folk dance-music of Colombia's Caribbean coast (Momposina region/Magdalena delta) blending African drums, Indigenous flutes and Spanish elements (Wikipedia; Colombia Country Brand). Danced in a circle around the musicians; the woman holds lit candles in her right hand and her skirt in the left, the man circles holding a sombrero vueltiao, partners not touching. Traditional ensemble: tambora, tambor alegre, llamador, gaita hembra/macho, flauta de millo, guache, maracas.",
@@ -21,7 +23,8 @@
    "cumbia colombiana",
    "cumbiamba",
    "cumbia tradicional",
-   "pollera colora"
+   "pollera colora",
+   "cumba"
   ],
   "related": [
    "porro",
@@ -31,7 +34,12 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Cumbia_(Colombia)",
-   "https://www.laphil.com/"
+   "https://www.laphil.com/",
+   "https://www.wikidata.org/wiki/Q723418",
+   "https://es.wikipedia.org/wiki/Cumbia_(Colombia)",
+   "https://fr.wikipedia.org/wiki/Cumbia",
+   "https://pt.wikipedia.org/wiki/Cúmbia",
+   "https://de.wikipedia.org/wiki/Cumbia"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cumbia_(Colombia)",
   "wikidata_qid": "Q723418",
@@ -103,47 +111,400 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-04T19:03:24Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Cumbia emerged in the 17th century within the Depresión Momposina, a geographical area centered around the Magdalena River delta. It is defined by the encounter of three distinct cultures: the African slaves who provided the rhythmic foundation through drums, the Indigenous peoples (such as the Chimila and Pocabuy) who contributed the melodic flutes and maracas, and the Spanish colonists whose influence is seen in the poetic song structures and the formal dress. Historical accounts from the 19th century, such as those by Swedish lieutenant Carl August Gosselman in 1825, describe these 'cumbiambas' as street dances where spectators formed a narrow circle around the musicians and dancers. The dance was originally a depiction of the struggle for conquest between African men and Indigenous women, evolving into a symbolic representation of the coastal identity.\n\nHow it is danced depends on the specific variant, but the traditional 'Cumbia Clásica' is characterized by a circular formation. Couples dance around the musicians without touching. The woman maintains a regal, upright posture, holding a bundle of lit candles in her right hand—originally used to provide light and to keep the man at a distance—while her left hand manipulates her long, tiered skirt (pollera). The man performs more athletic and flirtatious movements, often holding a 'sombrero vueltiao' which he may attempt to place on the woman's head as a sign of conquest. The footwork is grounded, with the woman performing a smooth, sliding step that mimics the restricted movement of shackled ancestors, while the man moves with more freedom and vigor.\n\nThe music is driven by a specific ensemble of instruments. The rhythmic core consists of three drums: the 'llamador' (the caller) which maintains the steady upbeat, the 'alegre' (the happy one) which provides improvisational flourishes, and the 'tambora' (a large double-headed drum) that provides the deep bass accents. Melodic leadership comes from the 'gaitas' (long flutes made of cactus or bamboo) or the 'flauta de millo' (a transverse cane flute). The 'guache' (a metal shaker) and maracas add a constant high-frequency texture. While traditional Cumbia was purely instrumental, modern versions often include vocals consisting of octosyllabic quartets derived from Spanish poetic traditions.\n\nCostumes are a vivid visual motif of the dance. Women wear long, wide skirts with ruffles, lace, and sequins, reminiscent of Spanish flamenco attire, paired with intense makeup and flowers in their hair. Men typically wear all-white shirts and trousers, a red scarf (rabo de gallo) tied around the neck, and the iconic woven 'sombrero vueltiao'. This visual contrast—the white-clad man and the brightly colored, candle-lit woman—creates a striking image against the night sky, as the dance was historically performed around a central bonfire.\n\nToday, Cumbia exists in two primary states: the 'tradicional' folk form preserved in festivals like the Festival Nacional de la Cumbia in El Banco, and the 'moderna' or commercial form. The latter expanded across Latin America in the mid-20th century, leading to the birth of regional sub-genres like Cumbia Villera in Argentina, Cumbia Sonidera in Mexico, and Chicha in Peru. Despite these commercial evolutions, the core rhythm—a 2/4 or 4/4 meter with a distinctive offbeat accent—remains the heartbeat of Colombian musical identity.",
+  "album_candidates": [
+   {
+    "title": "Clásicos de la Cumbia",
+    "artist": "Discos Fuentes",
+    "source": "https://de.wikipedia.org/wiki/Cumbia",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Casa_de_jose_barros_sede_de_la_corporacion_festival_de_la_cumbia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Casa_de_jose_barros_sede_de_la_corporacion_festival_de_la_cumbia.JPG/1280px-Casa_de_jose_barros_sede_de_la_corporacion_festival_de_la_cumbia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2032,
+    "height": 1520,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "No machine-readable author provided. Joseacuario assumed (based on copyright claims). / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACasa_de_jose_barros_sede_de_la_corporacion_festival_de_la_cumbia.JPG",
+    "description": "Casa de el Maestro Jose Benito Barros Palomino, el mas grande compositor de colombia, nacido en El Banco (Magdalena)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Monumento_a_la_cumbia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Monumento_a_la_cumbia.JPG/1280px-Monumento_a_la_cumbia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2032,
+    "height": 1520,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "No machine-readable author provided. Joseacuario assumed (based on copyright claims). / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMonumento_a_la_cumbia.JPG",
+    "description": "El Banco es llamada la ciudad imperio de la cumbia, este es un monumento a ese ritmo caribeño"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Fotogirateleton.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Fotogirateleton.JPG/1280px-Fotogirateleton.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2048,
+    "height": 1536,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Inuyasha iqq / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFotogirateleton.JPG",
+    "description": "La Sonora de Tommy Rey en la gira de la Teletón Chile."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Bailando_Cumbia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Bailando_Cumbia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 768,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Luis Pérez / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABailando_Cumbia.jpg",
+    "description": "Niños bailando cumbia en San Pelayo, Cordoba. Colombia"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Gaiteros_en_el_Festival_del_Porro%2C_Colombia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/54/Gaiteros_en_el_Festival_del_Porro%2C_Colombia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 768,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Luis Pérez / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGaiteros_en_el_Festival_del_Porro%2C_Colombia.jpg",
+    "description": "Niños Gaiteros en el Festival del Porro, Cordoba. Colombia."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Cumbia_across_Latin_America.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/03/Cumbia_across_Latin_America.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1169,
+    "height": 826,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Eglagoon / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACumbia_across_Latin_America.jpg",
+    "description": "The main Cumbia regions accross the continent"
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-07T17:41:52Z",
    "soft_fail": []
   },
-  "tutorials": [
-   {
-    "youtube_id": "l5SjNK-Gi_4",
-    "title": "Cumbia Basics (Part 1) - 5 Ways to Improve Instantly in 2018 | How 2 Dance",
-    "channel": "How 2 Dance",
-    "level": "beginner",
-    "pos": 5,
-    "neg": 0,
-    "ratio": 5.0,
-    "evidence": [
-     "BEST Cumbia tutorial on the internet--great teachers!  Thank you!",
-     "was helpful.  My learning style is to mirror from the back.  Very easy to follow.  Heading to the next video.",
-     "WOW! Thank you so much for this dance tutorial!🕺🏾💃🏽 I needed this! I am from Sacramento, California and will be making my first ever trip to Colombia this Decem"
-    ],
-    "lesson_status": "in_review"
-   },
-   {
-    "youtube_id": "DQ8-zIMHKRI",
-    "title": "How to dance Cumbia / Hip Technique with Gustavo Ferman",
-    "channel": "Gustavo Ferman",
-    "level": "general",
-    "pos": 2,
-    "neg": 0,
-    "ratio": 2.0,
-    "evidence": [
-     "Thank you so much!!! This really helped!! 😭👌🏻💯🔥",
-     "wow you're a great teacher... i wish i can take a few clases..wheres your studio?"
-    ],
-    "lesson_status": "in_review"
-   }
-  ],
   "related_slugs": [
    "porro",
    "mexican-cumbia"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Cumbia originated in the 17th century in the Depresión Momposina region of Colombia. It is a tri-ethnic blend: African drums, Indigenous flutes (gaitas and flauta de millo), and Spanish poetic forms. Early records from 1821 describe 'cumbiambas' celebrated during the festival of St. John in Arjona.",
+   "how_it_is_danced": "Couples dance in a circle around the musicians without touching. The woman holds lit candles in her right hand to push the man away and her skirt in her left. The man circles her, using a sombrero vueltiao to flirt and attempt a symbolic conquest.",
+   "music_and_instruments": "The traditional ensemble includes the llamador (upbeat drum), alegre (improvisational drum), and tambora (bass drum). Melodies are played on gaitas (hembra and macho) or the flauta de millo. Percussion is rounded out by the guache and maracas.",
+   "costume_and_setting": "Women wear long, ruffled skirts (polleras) with lace and sequins, flowers in the hair, and heavy makeup. Men wear white shirts and pants, a red neckerchief, and a sombrero vueltiao. Historically performed outdoors around a bonfire.",
+   "occasions_and_meaning": "Originally a courtship ritual and sometimes associated with funeral rites in Indigenous traditions. It represents the 'amorous conquest' and the history of racial mixing on the Colombian coast.",
+   "notable_figures": "Composer José Barros, who founded the National Cumbia Festival; folklorist Delia Zapata Olivella; and the group Cumbia Soledeña, formed in 1877.",
+   "regional_variants": "Variants include Cumbia Clásica (instrumental), Cumbiamba (includes accordion and singing), and international versions like Cumbia Villera (Argentina) and Cumbia Sonidera (Mexico).",
+   "lineage": "Derived from the Bantu 'cumbé' dance. It has influenced numerous Latin American genres and even the Brazilian lambada."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Woman: Sliding step (paso deslizado) keeping feet close to the ground as if shackled.",
+    "Woman: Right hand raised holding candles, left hand holding and waving the skirt.",
+    "Man: Circling the woman with wider, more athletic steps.",
+    "Man: Flirting with the sombrero, taking it off and offering it or fanning the woman."
+   ],
+   "rhythm": "4/4 meter with a strong emphasis on the offbeat (2 and 4).",
+   "formation": "Concentric circles around the musicians.",
+   "level_notes": "Beginners focus on the 'sliding' walk and maintaining the candle's flame without touching the partner."
+  },
+  "claims": [
+   {
+    "text": "Cumbia is a dance of amorous conquest where partners do not touch.",
+    "source": "https://en.wikipedia.org/wiki/Cumbia_(Colombia)"
+   },
+   {
+    "text": "The woman uses lit candles to push the man away while holding her skirt.",
+    "source": "https://en.wikipedia.org/wiki/Cumbia_(Colombia)"
+   },
+   {
+    "text": "The word cumbia likely derives from the Bantu root 'kumbe'.",
+    "source": "https://en.wikipedia.org/wiki/Cumbia_(Colombia)"
+   },
+   {
+    "text": "Cumbia is a tri-ethnic synthesis of African, Indigenous, and Spanish elements.",
+    "source": "https://es.wikipedia.org/wiki/Cumbia_(Colombia)"
+   },
+   {
+    "text": "The dance was historically performed in a circle around a central bonfire.",
+    "source": "https://en.wikipedia.org/wiki/Cumbia_(Colombia)"
+   },
+   {
+    "text": "The traditional ensemble includes the llamador, alegre, and tambora drums.",
+    "source": "https://pt.wikipedia.org/wiki/Cúmbia"
+   },
+   {
+    "text": "Cumbia is considered a living cultural practice in Colombia.",
+    "source": "https://en.wikipedia.org/wiki/Cumbia_(Colombia)"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Casa de jose barros sede de la corporacion festival de la cumbia.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Casa_de_jose_barros_sede_de_la_corporacion_festival_de_la_cumbia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Casa_de_jose_barros_sede_de_la_corporacion_festival_de_la_cumbia.JPG/1280px-Casa_de_jose_barros_sede_de_la_corporacion_festival_de_la_cumbia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2032,
+    "height": 1520,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "No machine-readable author provided. Joseacuario assumed (based on copyright claims).",
+    "description": "Casa de el Maestro Jose Benito Barros Palomino, el mas grande compositor de colombia, nacido en El Banco (Magdalena)",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACasa_de_jose_barros_sede_de_la_corporacion_festival_de_la_cumbia.JPG",
+    "attribution": "No machine-readable author provided. Joseacuario assumed (based on copyright claims). / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Monumento a la cumbia.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Monumento_a_la_cumbia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Monumento_a_la_cumbia.JPG/1280px-Monumento_a_la_cumbia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2032,
+    "height": 1520,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "No machine-readable author provided. Joseacuario assumed (based on copyright claims).",
+    "description": "El Banco es llamada la ciudad imperio de la cumbia, este es un monumento a ese ritmo caribeño",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMonumento_a_la_cumbia.JPG",
+    "attribution": "No machine-readable author provided. Joseacuario assumed (based on copyright claims). / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Fotogirateleton.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Fotogirateleton.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Fotogirateleton.JPG/1280px-Fotogirateleton.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2048,
+    "height": 1536,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Inuyasha iqq",
+    "description": "La Sonora de Tommy Rey en la gira de la Teletón Chile.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFotogirateleton.JPG",
+    "attribution": "Inuyasha iqq / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Bailando Cumbia.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Bailando_Cumbia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Bailando_Cumbia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 768,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Luis Pérez",
+    "description": "Niños bailando cumbia en San Pelayo, Cordoba. Colombia",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABailando_Cumbia.jpg",
+    "attribution": "Luis Pérez / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Gaiteros en el Festival del Porro, Colombia.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Gaiteros_en_el_Festival_del_Porro%2C_Colombia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/54/Gaiteros_en_el_Festival_del_Porro%2C_Colombia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 768,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Luis Pérez",
+    "description": "Niños Gaiteros en el Festival del Porro, Cordoba. Colombia.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGaiteros_en_el_Festival_del_Porro%2C_Colombia.jpg",
+    "attribution": "Luis Pérez / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Cumbia across Latin America.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Cumbia_across_Latin_America.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/03/Cumbia_across_Latin_America.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1169,
+    "height": 826,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Eglagoon",
+    "description": "The main Cumbia regions accross the continent",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACumbia_across_Latin_America.jpg",
+    "attribution": "Eglagoon / Wikimedia Commons / CC BY-SA 3.0"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "80",
+   "meter": "4/4",
+   "rhythm_pattern": "Binary subdivision with a distinctive 'galloping' feel created by the llamador on the upbeat.",
+   "instruments": [
+    "Tambor alegre",
+    "Tambor llamador",
+    "Tambora",
+    "Gaita hembra",
+    "Gaita macho",
+    "Flauta de millo",
+    "Guache",
+    "Maracas"
+   ],
+   "vocal_style": "Responsorial (call and response) in modern versions; traditionally instrumental.",
+   "musical_form": "Strophic with instrumental interludes; often two verses and a refrain.",
+   "mood_keywords": [
+    "hypnotic",
+    "sensual",
+    "festive",
+    "melancholic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Pa gozá el carnaval",
+     "artist": "Cumbia Soledeña"
+    },
+    {
+     "title": "Cumbia Sobre El Mar",
+     "artist": "Trio Serenata"
+    }
+   ],
+   "sound_description": "A deep, earthy percussion base from the tambora and alegre is pierced by the high-pitched, haunting wail of the gaita flutes. The constant metallic rattle of the guache provides a shimmering texture over a steady, hypnotic 4/4 beat."
+  },
+  "movement_profile": {
+   "posture": "Woman: Erect, regal, hips swaying subtly. Man: Slightly leaned forward, more mobile and expressive.",
+   "footwork": "Sliding steps (paso deslizado); the woman's feet barely lift from the floor, creating a smooth gliding motion.",
+   "arms_and_hands": "Woman: Right arm raised holding candles; left hand holding the skirt. Man: One hand on the hat, the other often behind the back or gesturing.",
+   "hips_and_torso": "Marked hip movement (cadereo) in rhythm with the drums, especially in the woman's movement.",
+   "formation_and_space": "Circular; couples move counter-clockwise around the musicians.",
+   "partnering": "Non-contact courtship; the woman uses candles as a barrier.",
+   "tempo_feel": "Moderate and grounded; a 'heavy' but driving pulse.",
+   "signature_moves": [
+    {
+     "name": "El Alumbrado",
+     "description": "The woman holds the lit candles toward the man to keep him at a distance."
+    },
+    {
+     "name": "Entrega del Sombrero",
+     "description": "The man attempts to place his hat on the woman's head."
+    }
+   ],
+   "levels_and_jumps": "Low levels; no jumps; focus is on the connection to the ground.",
+   "difficulty": "beginner",
+   "what_to_avoid": "Avoid touching the partner; avoid lifting feet too high (should be a slide)."
+  },
+  "episode_brief": {
+   "title_hook": "The Flame of the Magdalena",
+   "logline": "Discover how a dance of shackled ancestors and indigenous flutes became the heartbeat of a continent.",
+   "beats": [
+    "Night scene in El Banco: A bonfire is lit and the first strike of the tambora echoes.",
+    "The ritual of the candles: A woman lights her bundle, explaining their role as both light and shield.",
+    "The Gaita maker: A craftsman shows how to make a flute from cactus and duck feathers.",
+    "The Circle: Dancers explain the 'sliding step' as a memory of colonial shackles.",
+    "The Conquest: A man demonstrates the 'sombrero' flirtation without ever touching his partner.",
+    "Global Cumbia: A montage showing how this rhythm transformed in Mexico and Argentina."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "The Pulse",
+     "goal": "Master the basic sliding step",
+     "drills": [
+      "Weight shifting on beats 1 and 3",
+      "The 'shackle slide' across the floor",
+      "Maintaining hip sway while sliding"
+     ]
+    },
+    {
+     "level": "The Props",
+     "goal": "Coordinate hands and skirt",
+     "drills": [
+      "Holding the candle bundle steady at eye level",
+      "The 'skirt wave' (faldeo) in the left hand",
+      "The man's hat-work and circling paths"
+     ]
+    },
+    {
+     "level": "The Courtship",
+     "goal": "Execute the non-contact dialogue",
+     "drills": [
+      "The woman's defensive turn with candles",
+      "The man's 'conquest' circle",
+      "Maintaining the circle formation as a group"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Flickering candle flames against dark skin",
+    "Swirling white and red skirts",
+    "The texture of the 'sombrero vueltiao' weave",
+    "Hands striking the skin of a tambor alegre"
+   ],
+   "instructor_persona": "A 'Maestra de Danza' from the Caribbean coast, authoritative but warm, emphasizing the 'voluptuousness' and respect of the dance.",
+   "music_cue": "Start with a solo gaita melody, then drop into the full percussion ensemble."
+  },
+  "connections": [
+   {
+    "name": "Cumbia Villera",
+    "relation": "child",
+    "note": "An Argentine variant emerging from urban slums in the 1990s."
+   },
+   {
+    "name": "Cumbia Sonidera",
+    "relation": "child",
+    "note": "A Mexican variant focused on DJ culture and pitch-shifted vocals."
+   },
+   {
+    "name": "Porro",
+    "relation": "sibling",
+    "note": "Another Caribbean Colombian rhythm often played by the same ensembles."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the 'faldeo' (skirt waving) and candle-holding gestures while seated; use rhythmic foot tapping.",
+    "standing_version": "Slow the tempo; use a chair for balance during the sliding steps; reduce the range of the hip sway.",
+    "tempo_and_range": "Reduce to 60-70 bpm; focus on upper body expression.",
+    "counts": "Simple 1-2-3-4 walking counts.",
+    "avoid": [
+     "Rapid pivots",
+     "Deep knee bends",
+     "Long durations of holding heavy candle bundles"
+    ]
+   },
+   "children": {
+    "game_version": "The 'Candle Tag': children try to circle a partner without getting 'touched' by the imaginary light.",
+    "duration_minutes": "15",
+    "counts": "1-2, 1-2 (marching slide).",
+    "avoid": [
+     "Real fire/candles (use LED or paper tubes)",
+     "Complex polyrhythms"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-04T19:03:24Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 15,
+  "of": 15,
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  },
+  "ritual_context": true
  },
  "lessons": [
   {
@@ -315,6 +676,15 @@
    }
   }
  ],
- "fingerprint": "d2e0aa7bd506e438",
- "updated": "2026-12-02"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 1,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/cumbia.json"
+ },
+ "fingerprint": "3423b6e6f007eda2",
+ "updated": "2026-12-04"
 }

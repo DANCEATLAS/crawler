@@ -1,0 +1,182 @@
+{
+ "youtube_id": "pcjgVsrxn-I",
+ "slug": "sisingaan",
+ "dance": "Sisingaan",
+ "title": "PEMBELAJARAN TARI SISINGAAN PUTRI",
+ "channel": "SMPN 1 CIASEM",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-04T20:01:53Z",
+ "url": "https://www.youtube.com/watch?v=pcjgVsrxn-I",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher leads a group of students in a structured, repetitive practice of the dance. The instruction is primarily visual, with the teacher demonstrating movements for the students to follow.",
+  "language": "Indonesian",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:05",
+    "segment": "full_demo",
+    "note": "The group performs the dance in a studio setting."
+   },
+   {
+    "t": "0:33",
+    "segment": "breakdown",
+    "note": "A smaller group demonstrates specific steps."
+   },
+   {
+    "t": "1:31",
+    "segment": "follow_along",
+    "note": "The teacher leads a larger group in a follow-along session on a stage."
+   },
+   {
+    "t": "2:07",
+    "segment": "slow_practice",
+    "note": "The group practices the movements at a slower pace."
+   },
+   {
+    "t": "3:06",
+    "segment": "music_practice",
+    "note": "The group practices the dance with music."
+   }
+  ],
+  "counting_scheme": "the teacher does not use a verbal counting scheme, relying o",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Basic Sisingaan step",
+    "counts": "",
+    "description": "A rhythmic, swaying movement with the arms and legs."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The clear, repetitive demonstrations make the steps easy to follow.",
+    "The use of a group setting allows students to learn from each other."
+   ],
+   "what_hinders": [
+    "The lack of verbal instruction or counting makes it difficult to understand the timing of the movements.",
+    "The video does not provide close-ups of the footwork, making it hard to see the details of the steps."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:01",
+    "text": "TARI SISINGAAN"
+   },
+   {
+    "t": "0:02",
+    "text": "TARIAN DAERAH SUBANG"
+   },
+   {
+    "t": "0:05",
+    "text": "TARI SISINGAAN"
+   },
+   {
+    "t": "0:33",
+    "text": "TARI SISINGAAN"
+   },
+   {
+    "t": "0:42",
+    "text": "TARI SISINGAAN"
+   },
+   {
+    "t": "1:16",
+    "text": "TARI SISINGAAN"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 5,
+    "end_s": 15,
+    "topic": "movement",
+    "observation": "A group of students performs a synchronized dance with scarves.",
+    "viewpoint": "front, not mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 33,
+    "end_s": 40,
+    "topic": "movement",
+    "observation": "A smaller group demonstrates a specific step involving leg lifts.",
+    "viewpoint": "front, not mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 131,
+    "end_s": 140,
+    "topic": "teaching",
+    "observation": "The teacher leads a larger group in a follow-along session on a stage.",
+    "viewpoint": "front, not mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 207,
+    "end_s": 215,
+    "topic": "movement",
+    "observation": "The group practices the movements at a slower pace, including a squatting motion.",
+    "viewpoint": "front, not mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 306,
+    "end_s": 315,
+    "topic": "movement",
+    "observation": "The group practices the dance with music, incorporating arm movements.",
+    "viewpoint": "front, not mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a group-based, observational learning approach, where students learn by watching and imitating the teacher and each other, rather than through verbal instruction."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-04T20:15:28Z",
+  "window": {
+   "start_s": 13,
+   "end_s": 493,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a group performance and practice of the Tari Sisingaan dance with no breakdown or teaching of individual steps.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "status": "no_counts"
+ }
+}

@@ -57,8 +57,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-07",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -74,8 +74,6 @@
     "verified": false
    }
   ],
-  "needs_eyes_on": true,
-  "sacred_note": "not applicable",
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
@@ -255,32 +253,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 11,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -291,16 +269,71 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "Bup3XZOW4hA",
+   "url": "https://www.youtube.com/watch?v=Bup3XZOW4hA",
+   "analysed_on": "2026-12-04",
+   "observation": {
+    "setting": "outdoors on a red-carpeted stage with large digital screen backdrop, festive decorations, and confetti on the floor, during daylight",
+    "dancers": "one male solo dancer",
+    "formation_and_space": "solo performer centered on the stage moving back and forth across the performance area",
+    "posture": "upright torso with soft, bent knees and relaxed weight shifts",
+    "footwork": "bouncing step patterns with rhythmic heel-toe swivels and leg lifts synchronised to the beat",
+    "arms_and_hands": "fluid wrist rolls, hand waves, and dynamic arm extensions framing the torso",
+    "hips_and_torso": "slight hip sways and torso drops coordinated with knee bends and leg lifts",
+    "partnering": "none",
+    "levels_jumps_turns": "frequent level changes through knee dips and low squats, occasional small turns and jumps",
+    "costume_and_props": "dark jacket, dark trousers, and sneakers; no props",
+    "cannot_infer": "exact foot placement on the floor and micro-weight shifts are slightly obscured by camera angle and confetti debris",
+    "music_heard": {
+     "instruments": [
+      "electronic synthesizers",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 2,
+      "end_s": 9,
+      "what": "rhythmic wrist rolls combined with alternating leg lifts and knee swivels"
+     },
+     {
+      "start_s": 42,
+      "end_s": 48,
+      "what": "low squatting movement with rapid side-to-side leg extension and hand gestures"
+     },
+     {
+      "start_s": 139,
+      "end_s": 147,
+      "what": "energetic bouncing on alternating feet with sweeping arm gestures and body dips"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -310,6 +343,6 @@
   "polished": false,
   "file": "episodes/kemusan.json"
  },
- "fingerprint": "aafcc29c6fff43b1",
- "updated": "2026-11-24"
+ "fingerprint": "5ae23e1834eca673",
+ "updated": "2026-12-04"
 }

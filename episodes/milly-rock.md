@@ -1,8 +1,8 @@
 # Milly Rock — episode pack
 
-*Status: draft · built 2026-12-03 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a hero video; licensed images (3 needed); licensed reference footage; the costume & setting section; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; licensed images (3 needed); licensed reference footage; the costume & setting section; two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A New York street dance historian
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: I Milly Rock on Any Block
 NARRATION: This is Milly Rock. 21st century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (ZdVhkYShNoo)
 ON SCREEN: Title card: Milly Rock · United States · 21st century
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: The Milly Rock is structured around a two-step.
 NARRATION: Its basic movements involve lifting the arms up, stepping left and right, and executing an MJ-inspired gesture.
 NARRATION: Vice noted that the dance's popularity stemmed from its allowance for creativity and improvisation.
 NARRATION: Watch for MJ get out my sight.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (ZdVhkYShNoo)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: solo or group improvisation on any block
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -296,7 +296,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'ZdVhkYShNoo', 'checked_by_vision_model': True, 'title': 'IN NEW YORK I MILLY ROCK'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Brooklyn street block party, Rihanna dancing, Fortnite screen
@@ -306,9 +306,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 119 tutorial(s) of the street-urban family studied · videos studied: 119
+Source: 117 tutorial(s) of the street-urban family studied · videos studied: 117
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; step touch; drop; one two three four; bend your knees; side to side; cross; one and two; let's go; lock your arms; heel toe; side step
+Cues: 5-6-7-8; step touch; drop; one two three four; bend your knees; cross; one and two; let's go; lock your arms; side step; slide to close; collect your legs
 
 Sources (2): https://en.wikipedia.org/wiki/Milly_Rock; https://www.wikidata.org/wiki/Q136963595

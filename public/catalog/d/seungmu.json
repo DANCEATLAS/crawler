@@ -310,11 +310,125 @@
   ],
   "via": {
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "lC_U2ZRQoeE",
+   "url": "https://www.youtube.com/watch?v=lC_U2ZRQoeE",
+   "title": "승무 북가락장단 따라배우기(이매방류) 손만희한국춤연구원 원장 2017.8.29",
+   "channel": "조성률 음악살롱 JS -STUDIO",
+   "analysed_on": "2026-12-04",
+   "level": "intermediate",
+   "language": "Korean",
+   "counting_scheme": "the teacher uses rhythmic vocalizations like 'dong-gi-dong' ",
+   "parts": [
+    {
+     "t": "0:03",
+     "seconds": 3,
+     "segment": "full_demo",
+     "note": "The teacher performs the drum sequence."
+    },
+    {
+     "t": "0:09",
+     "seconds": 9,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the drum rhythm into smaller, repeatable segments."
+    },
+    {
+     "t": "4:06",
+     "seconds": 246,
+     "segment": "recap",
+     "note": "The teacher performs a final, concluding strike."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Drum rhythm sequence",
+     "counts": "various",
+     "description": "A series of rhythmic strikes on the drum using two sticks."
+    }
+   ],
+   "cues": [
+    "dong-gi-dong",
+    "dong-dong-dong",
+    "dong-ta-dong"
+   ],
+   "teacher_style": "The teacher demonstrates the drum rhythms with precise, rhythmic movements and minimal verbal instruction. She focuses on showing the sequence of strikes on the drum, allowing the student to follow her visual cues.",
+   "distinctive_method": "The teacher uses rhythmic vocalizations to teach the drum patterns, which is a common method in traditional Korean music and dance.",
+   "what_works": [
+    "The teacher's clear, rhythmic vocalizations help the student understand the timing of the drum strikes.",
+    "The repetitive nature of the drum sequences makes them easier to follow."
+   ],
+   "what_hinders": [
+    "The lack of verbal explanation for the specific hand movements or techniques might make it difficult for beginners to grasp the nuances of the dance."
+   ],
+   "evidence": [
+    {
+     "start_s": 3,
+     "end_s": 9,
+     "topic": "movement",
+     "observation": "The teacher strikes the drum with two sticks in a rhythmic pattern.",
+     "viewpoint": "side",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 10,
+     "end_s": 16,
+     "topic": "movement",
+     "observation": "The teacher repeats a specific drum rhythm sequence.",
+     "viewpoint": "side",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 40,
+     "end_s": 46,
+     "topic": "movement",
+     "observation": "The teacher demonstrates a different drum rhythm.",
+     "viewpoint": "side",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 120,
+     "end_s": 126,
+     "topic": "movement",
+     "observation": "The teacher performs a sequence of strikes on the drum.",
+     "viewpoint": "side",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 200,
+     "end_s": 206,
+     "topic": "movement",
+     "observation": "The teacher repeats a drum rhythm.",
+     "viewpoint": "side",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 400,
+     "end_s": 406,
+     "topic": "movement",
+     "observation": "The teacher performs a final drum rhythm sequence.",
+     "viewpoint": "side",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "cutUivfBScc",
@@ -381,6 +495,6 @@
   "polished": false,
   "file": "episodes/seungmu.json"
  },
- "fingerprint": "8543bbeb42408e50",
- "updated": "2026-12-02"
+ "fingerprint": "8f850f4f3d02607e",
+ "updated": "2026-12-04"
 }

@@ -1,0 +1,219 @@
+{
+ "youtube_id": "AkvA5pdFJxM",
+ "slug": "siguiriyas",
+ "dance": "siguiriyas",
+ "title": "Ritmo Flamenco master class siguiriyas",
+ "channel": "Anjelica Scannura",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-04T19:54:38Z",
+ "url": "https://www.youtube.com/watch?v=AkvA5pdFJxM",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher breaks down flamenco footwork and counts slowly for students without music. She demonstrates combinations from multiple angles, including front and back views.",
+  "language": "English",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:01",
+    "segment": "intro",
+    "note": "Teacher introduces the material from a master class at Ritmo Flamenco"
+   },
+   {
+    "t": "0:25",
+    "segment": "breakdown",
+    "note": "Teacher demonstrates compas and footwork sequences counting aloud"
+   },
+   {
+    "t": "2:30",
+    "segment": "breakdown",
+    "note": "Teacher adjusts pants and breaks down footwork phrase facing front and back"
+   },
+   {
+    "t": "4:50",
+    "segment": "slow_practice",
+    "note": "Teacher reviews the full phrase of footwork slowly"
+   },
+   {
+    "t": "5:37",
+    "segment": "recap",
+    "note": "Closing remarks and encouragement for practice"
+   }
+  ],
+  "counting_scheme": "1-2-1-2-1-2-3-1-2-3-1",
+  "cues": [
+   "Left leg starts",
+   "These are plantas",
+   "Flick down and flip and back"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back",
+    "side"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": 4
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "plantas",
+    "counts": "1-2-1-2-1-2-3-1-2-3-1",
+    "description": "Flamenco footwork pattern starting on the left leg"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Counting out loud helps follow the rhythm without music",
+    "Showing the footwork from both front and back angles"
+   ],
+   "what_hinders": [
+    "Lack of background music makes timing harder to internalize"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:14",
+    "text": "I'm sorry I don't have music, so I'm just going to count out the compas for you."
+   },
+   {
+    "t": "2:12",
+    "text": "These are all plantas."
+   },
+   {
+    "t": "3:25",
+    "text": "So you're going to do this four times."
+   },
+   {
+    "t": "5:37",
+    "text": "Anyways, I hope you take something from this video."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 25,
+    "end_s": 40,
+    "topic": "movement",
+    "observation": "Teacher demonstrates footwork sequence facing sideways and front in a studio",
+    "viewpoint": "front and side, unknown if mirrored",
+    "cannot_infer": "exact weight transfer details in soft shoes",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 230,
+    "end_s": 250,
+    "topic": "teaching",
+    "observation": "Teacher demonstrates intricate footwork facing forward with hands on hips",
+    "viewpoint": "front, unknown if mirrored",
+    "cannot_infer": "sound dynamics without direct audio feedback",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Counting the complex 12-beat compás verbally without musical accompaniment while performing complex footwork variations."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-04T20:18:13Z",
+  "window": {
+   "start_s": 5,
+   "end_s": 485,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3 / 1-2-3-1",
+    "steps": [
+     {
+      "t": "0:31",
+      "name": "basic footwork",
+      "counts": "1-2-3-1",
+      "feet": "left foot stamps, right foot stamps, left foot stamps, right foot stamps",
+      "body": "arms move in a circular motion"
+     },
+     {
+      "t": "0:59",
+      "name": "marking",
+      "counts": "1-2-3-1",
+      "feet": "right foot steps, left foot steps, right foot steps, left foot steps",
+      "body": "arms move in a circular motion"
+     },
+     {
+      "t": "1:19",
+      "name": "break",
+      "counts": "1-2-1-2-1-2-3-1",
+      "feet": "right foot lifts, left foot steps, right foot lifts, left foot steps, right foot lifts, left foot steps, right foot lifts, left foot steps",
+      "body": "arms move in a circular motion"
+     },
+     {
+      "t": "2:37",
+      "name": "footwork",
+      "counts": "1-2-3-1",
+      "feet": "right foot stamps, left foot stamps, right foot stamps, left foot stamps",
+      "body": "hands on hips"
+     },
+     {
+      "t": "4:03",
+      "name": "footwork",
+      "counts": "1-2-3-1",
+      "feet": "right foot stamps, left foot stamps, right foot stamps, left foot stamps",
+      "body": "hands on hips"
+     }
+    ],
+    "pattern": "The steps are repeated in a sequence of 4 times.",
+    "cannot_tell": "The speed of the dance and the language of the song.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3 / 1-2-1-2-3",
+    "steps": [
+     {
+      "t": "0:31",
+      "name": "compas breakdown",
+      "counts": "1-2 / 1-2 / 1-2-3 / 1-2-3-1",
+      "feet": "left leg starts, steps and stamps with weight changes",
+      "body": "arms move from low to overhead and open to the side"
+     },
+     {
+      "t": "2:36",
+      "name": "footwork breakdown",
+      "counts": "1-2-3 / 1-2-3-1",
+      "feet": "right foot starts, stamping and alternating weight changes in place",
+      "body": "hands on hips"
+     },
+     {
+      "t": "4:03",
+      "name": "second footwork variation",
+      "counts": "1-2 / 1-2-3 / 1-2-3-1",
+      "feet": "right foot starts, rhythmic stamping and foot lifts",
+      "body": "hands on hips"
+     }
+    ],
+    "pattern": "The teacher breaks down the siguiriyas compas and two footwork variations, repeating each set multiple times.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.71
+ }
+}

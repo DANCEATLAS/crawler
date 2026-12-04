@@ -1,6 +1,6 @@
 {
  "slug": "trata",
- "qc_at": "2026-11-24T01:41:35Z",
+ "qc_at": "2026-12-04T19:30:16Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ritual', 'sacred', 'religious']"
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'sacred', 'religious'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,12 @@
   "verdict": "publish",
   "notes": "The profile is well-researched and accurately distinguishes between the specific biennial ritual in Megara and the broader social dance tradition in the Aegean. It maintains a respectful tone regarding local legends and folkloric interpretations. Teaching value is limited by the lack of specific technical descriptions, which is appropriately noted as 'not described in sources'."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "sacred_handled",
-  "judge_score=8.8",
-  "sacred"
+  "judge_score=8.8"
  ],
  "citation": {
   "claims": 7,

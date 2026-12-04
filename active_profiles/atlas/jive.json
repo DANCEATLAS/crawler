@@ -1,13 +1,104 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex partner holds",
+          "High-impact landings"
+        ],
+        "counts": "Simplified 1-2-3-4 counts.",
+        "duration_minutes": "2",
+        "game_version": "A 'freeze dance' version where kids must perform 'jive kicks' until the music stops."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "High kicks",
+          "Rapid weight shifts",
+          "Spinning"
+        ],
+        "counts": "Standard 1-2, 3-and-4, 5-and-6 counts.",
+        "seated_version": "Perform the rock step and chassé movements with the feet while seated, focusing on the 2 and 4 rhythm with hand claps.",
+        "standing_version": "Reduce the tempo to 120 BPM; replace kicks with low toe taps; use a chair for balance during turns.",
+        "tempo_and_range": "Significantly reduced tempo; smaller steps to maintain balance."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Open hold; leader's left hand grasps follower's right hand.",
+      "difficulty": "advanced",
+      "footwork": "Steps are placed on the ball and inside edge of the feet; constant weight shifting.",
+      "formation_and_space": "Partnered, generally staying in a localized area but with frequent turns and changes of orientation.",
+      "hips_and_torso": "Merengue hip action where the hip stays over the standing leg; swinging through the knees.",
+      "levels_and_jumps": "Frequent small jumps and kicks; knees are often lifted high.",
+      "partnering": "Lead and follow through hand connection; frequent underarm turns and changes of place.",
+      "posture": "Upright but flexible, weight forward on the balls of the feet.",
+      "signature_moves": [
+        {
+          "description": "A triple step performed with syncopated timing.",
+          "name": "Chassé"
+        },
+        {
+          "description": "A weight transfer to the back foot and back to the front foot.",
+          "name": "Rock Step"
+        }
+      ],
+      "tempo_feel": "Fast and bouncy, requiring high cardiovascular endurance.",
+      "what_to_avoid": "Avoid flat-footed steps or landing on heels, which can cause injury at high speeds."
+    },
+    "music_profile": {
+      "instruments": [
+        "Trumpet",
+        "Saxophone",
+        "Trombone",
+        "Piano",
+        "Double bass",
+        "Drums"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "frantic",
+        "happy",
+        "energetic",
+        "uninhibited"
+      ],
+      "musical_form": "Standard 32-bar song form or 12-bar blues.",
+      "reference_recordings": [
+        {
+          "artist": "Glenn Miller Orchestra",
+          "title": "Doin' the Jive"
+        },
+        {
+          "artist": "Cab Calloway",
+          "title": "The Jumpin' Jive"
+        }
+      ],
+      "rhythm_pattern": "Syncopated triple steps (1, 4, 5 timing in sixteenth notes)",
+      "sound_description": "A driving 4/4 beat with heavy syncopation and a 'swing' feel. The music is characterized by a walking bass line and brass stabs that emphasize the backbeat (2 and 4).",
+      "tempo_bpm": "176",
+      "vocal_style": "Energetic, jazz-inflected, often featuring call-and-response or slang lyrics."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Rock step (back-replace)",
+        "Chassé to the left",
+        "Chassé to the right",
+        "Kicks and flicks",
+        "Underarm turns"
+      ],
+      "formation": "Partner dance in open position, leader's left hand to follower's right.",
+      "level_notes": "Extremely physically demanding due to high tempo and constant leg action.",
+      "rhythm": "4/4 time with emphasis on beats 2 and 4; syncopated triple steps."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "06c0fb6314203ef827da6c3846e876ecd568f4626085fab439fa57b8e2df217a",
+  "fingerprint": "2a6d7332c46e9f80ea604e6918775374ad0b78de7127c796172477d8a914a895",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +106,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific 'Bronze, Silver, and Gold' syllabus steps defined by the ISTD? Evidence needed: https://pt.wikipedia.org/wiki/Jive"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +123,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do the 'Merengue hip actions' in Jive visually differ from those in actual Merengue or Rumba? Evidence needed: https://de.wikipedia.org/wiki/Jive"
     ]
   },
   "id": "atlas:jive",
@@ -45,8 +135,27 @@
   ],
   "music_options": [],
   "name": "Jive",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "c0ff52cd9b9426a0",
+      "next_evidence": "https://de.wikipedia.org/wiki/Jive",
+      "question": "How do the 'Merengue hip actions' in Jive visually differ from those in actual Merengue or Rumba?",
+      "source": "https://de.wikipedia.org/wiki/Jive",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources describe a specific technical difference in hip weight-timing that is difficult to teach without visual comparison."
+    },
+    {
+      "domain": "research",
+      "id": "55f646d1d423b2cc",
+      "next_evidence": "https://pt.wikipedia.org/wiki/Jive",
+      "question": "What are the specific 'Bronze, Silver, and Gold' syllabus steps defined by the ISTD?",
+      "source": "https://pt.wikipedia.org/wiki/Jive",
+      "status": "candidate_unreviewed",
+      "why_needed": "The Portuguese source mentions these levels but does not list the specific moves for each, which is necessary for a structured learning path."
+    }
+  ],
+  "research_file": "research_results/jive.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +167,12 @@
   "slug": "jive",
   "sources": [
     "https://en.wikipedia.org/wiki/Jive_(dance)",
-    "Source: Jive (dance) on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Jive_(dance)"
+    "https://www.wikidata.org/wiki/Q17237",
+    "https://es.wikipedia.org/wiki/Jive",
+    "https://fr.wikipedia.org/wiki/Jive",
+    "https://pt.wikipedia.org/wiki/Jive",
+    "https://de.wikipedia.org/wiki/Jive",
+    "https://archive.org/details/smash-hits-1980-10-16"
   ],
   "state": "researching",
   "video_evidence": [

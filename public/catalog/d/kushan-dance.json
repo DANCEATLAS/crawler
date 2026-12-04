@@ -57,8 +57,8 @@
   ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-11-13",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -101,8 +101,6 @@
     "description": "গৌরাঙ্গিনী"
    }
   ],
-  "needs_eyes_on": true,
-  "sacred_note": "not described in sources",
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -280,40 +278,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 12,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -322,14 +292,70 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "OMoJ-l2z8jA",
+   "url": "https://www.youtube.com/watch?v=OMoJ-l2z8jA",
+   "analysed_on": "2026-12-04",
+   "observation": {
+    "setting": "Indoor stage with a banner in the background, likely a community or cultural event.",
+    "dancers": "A group of 6 young female dancers and 1 adult male dancer.",
+    "formation_and_space": "The dancers move in a line, occasionally shifting positions and turning to face different directions.",
+    "posture": "Upright torso, knees slightly bent, with a dynamic, rhythmic weight shift.",
+    "footwork": "Rhythmic stepping, often involving small hops and side-to-side movements that align with the beat.",
+    "arms_and_hands": "Arms are held in various positions, often raised or extended, with hands making expressive gestures.",
+    "hips_and_torso": "Subtle torso movement and rhythmic swaying, following the flow of the dance.",
+    "partnering": "None, the dancers perform as a group.",
+    "levels_jumps_turns": "Small jumps and turns are incorporated into the choreography.",
+    "costume_and_props": "The female dancers wear matching green tops and yellow skirts with white sashes, while the male dancer wears a white shirt and a yellow dhoti.",
+    "cannot_infer": "The exact footwork and weight transfer are difficult to determine due to the camera angle and the speed of the movement.",
+    "music_heard": {
+     "instruments": [
+      "Drums",
+      "Cymbals"
+     ],
+     "vocals": "Chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "Dancers perform a rhythmic step while holding their hands together in a prayer-like gesture."
+     },
+     {
+      "start_s": 30,
+      "end_s": 35,
+      "what": "Dancers perform a series of small, synchronized jumps while extending their arms."
+     },
+     {
+      "start_s": 100,
+      "end_s": 105,
+      "what": "Dancers perform a rhythmic side-to-side step with arms raised and hands moving in a circular motion."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -339,6 +365,6 @@
   "polished": false,
   "file": "episodes/kushan-dance.json"
  },
- "fingerprint": "8bf93d86edc87ff8",
- "updated": "2026-12-01"
+ "fingerprint": "ca5b8dc8a3901fe8",
+ "updated": "2026-12-04"
 }

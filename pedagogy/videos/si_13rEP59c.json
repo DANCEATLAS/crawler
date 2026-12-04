@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor provides a direct, step-by-step breakdown of fundamental boogaloo popping techniques in a casual indoor setting. He uses clear verbal instructions combined with demonstrations at regular and slowed tempos to explain isolation and body rolls.",
   "language": "English",
@@ -191,5 +191,90 @@
   ],
   "distinctive_method": "Breaking down dances by separating upper and body isolation exercises before combining them into full moves."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-04T20:18:43Z",
+  "window": {
+   "start_s": 6,
+   "end_s": 486,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:26",
+      "name": "basic double leg roll",
+      "counts": "",
+      "feet": "feet together, knees bent, roll knees to side, forward, and back",
+      "body": "arms hang loose, upper body stays relatively still"
+     },
+     {
+      "t": "1:03",
+      "name": "single leg rolls",
+      "counts": "",
+      "feet": "feet shoulder-width apart, roll one leg then the other",
+      "body": "upper body stays isolated"
+     },
+     {
+      "t": "2:03",
+      "name": "hip rolls",
+      "counts": "",
+      "feet": "feet shoulder-width apart, move hips side to side, then in a circle",
+      "body": "upper body isolated"
+     },
+     {
+      "t": "2:33",
+      "name": "boogaloo chest",
+      "counts": "",
+      "feet": "feet shoulder-width apart, knees bent",
+      "body": "chest moves forward, then to the right, back, left, and forward"
+     },
+     {
+      "t": "3:06",
+      "name": "head rolls",
+      "counts": "",
+      "feet": "feet shoulder-width apart",
+      "body": "head rolls in a circle, chest moves with it"
+     },
+     {
+      "t": "3:25",
+      "name": "the old man",
+      "counts": "",
+      "feet": "shift weight from one foot to the other, knees bent",
+      "body": "upper body shifts in a diagonal motion, chest rolls"
+     }
+    ],
+    "pattern": "The dance consists of isolated body rolls (legs, hips, chest, head) that are combined into a fluid, freestyle movement.",
+    "cannot_tell": "The video does not use specific counts, and the speed of the movements varies throughout the tutorial.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts"
+ },
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-04T20:49:41Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "Popping dance style technique",
+    "why": "The video teaches Popping, a funk dance style from the 1970s, distinct from the 1960s Latin Boogaloo dance craze.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "funk style street dance popping and boogaloo",
+    "why": "The video teaches electric boogaloo / popping street dance techniques, which is distinct from the 1960s Latin boogaloo dance craze.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

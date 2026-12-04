@@ -2,7 +2,7 @@
  "slug": "cupid-shuffle",
  "name": "Cupid Shuffle",
  "pack_version": "e2",
- "built_at": "2026-12-03T14:33:22Z",
+ "built_at": "2026-12-04T21:12:57Z",
  "researched_at": "2026-12-03T12:05:52Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Cupid Shuffle. 21st Century (2007)."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (E-b2r19QVSQ)",
      "Title card: Cupid Shuffle · United States · 21st Century (2007)"
     ],
     "music": "theme (30 s)"
@@ -106,7 +106,7 @@
      "Watch for To the Right, Heel Touch, Walk it Out."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (E-b2r19QVSQ)",
      "Captions name each signature move as it appears",
      "Formation: Dancers stand in rows, moving laterally and then rotating to face a new wall"
     ],
@@ -710,7 +710,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "E-b2r19QVSQ",
+   "checked_by_vision_model": true,
+   "title": "Watch This Police Officer Join Football Fans Dancing To Cupid Shuffle"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -805,8 +809,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "119 tutorial(s) of the street-urban family studied",
-  "videos_studied": 119,
+  "source": "117 tutorial(s) of the street-urban family studied",
+  "videos_studied": 117,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -820,13 +824,13 @@
    "drop",
    "one two three four",
    "bend your knees",
-   "side to side",
    "cross",
    "one and two",
    "let's go",
    "lock your arms",
-   "heel toe",
-   "side step"
+   "side step",
+   "slide to close",
+   "collect your legs"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -842,7 +846,6 @@
   "steps_as_taught": []
  },
  "gaps": [
-  "a hero video",
   "two or more connections"
  ],
  "sources": [
@@ -852,6 +855,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "2874217b9d55ebd5d40e131a3039b6f3a1734e70b6f9bdda335720874699eb51",
- "hero_checked": null
+ "input_fingerprint": "ce40d3c6c4c01971700cb9d65dcc875d8230703d7cf6ad8f65fee81a6cc64de2",
+ "hero_checked": "pass"
 }

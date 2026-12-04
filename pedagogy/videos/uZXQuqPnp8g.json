@@ -7,7 +7,7 @@
  "viewer_ratio": 8.0,
  "analysed_at": "2026-11-06T18:58:54Z",
  "url": "https://www.youtube.com/watch?v=uZXQuqPnp8g",
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "Jenny uses a friendly, encouraging tone and breaks down line dances step-by-step for beginners. She demonstrates movements from the back so viewers can mirror her easily.",
   "language": "English",
@@ -114,15 +114,22 @@
  },
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:50:35Z",
+  "asked_at": "2026-12-04T20:44:54Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "American line dances like the Electric Slide and Cupid Shuffle.",
     "why": "The video teaches modern American line dances, which are unrelated to the traditional Irish Sliabh Luachra slide dance.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "American popular line dances like the Electric Slide and Cupid Shuffle",
+    "why": "The video teaches American social line dances, not the traditional Irish 12/8 set dance and tune type called Slide from Sliabh Luachra.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
- }
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

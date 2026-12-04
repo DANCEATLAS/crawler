@@ -51,15 +51,21 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:36:40Z",
+  "asked_at": "2026-12-04T20:42:58Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "A choreographed stage performance based on colonial-era artistic depictions.",
     "why": "The video features a solo stage choreography with string and brass music, whereas the Cachua is an indigenous Andean circle dance with flutes.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "this_dance",
+    "shows": "viceregal Peruvian cachua dance performance by a solo male dancer",
+    "why": "The video title and description explicitly name the Cachua from the Codex Martinez Companon, matching the Andean colonial dance context.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
+  "verdict": "unsure"
  }
 }

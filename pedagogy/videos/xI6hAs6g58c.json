@@ -135,16 +135,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:33:30Z",
+  "asked_at": "2026-12-04T20:36:31Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "a modern fitness or pop-style dance choreography tutorial",
     "why": "The video teaches generic pop dance steps unrelated to the traditional Afro-Arab martial Marfa dance of the Hyderabadi Siddi community.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A Telugu Teenmaar and Chatal Band dance tutorial",
+    "why": "The video teaches Teenmaar and Chatal Band steps, which are distinct regional folk dance forms in Telangana, separate from Hyderabadi Marfa.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
+  "verdict": "another"
  },
  "status_before_identity": "ok"
 }

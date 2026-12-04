@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The teacher is high-energy and encouraging, frequently praising his students and emphasizing the importance of having fun. He uses a mix of verbal cues and physical demonstrations to guide the class through the choreography.",
   "language": "English",
@@ -189,15 +189,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:33:47Z",
+  "asked_at": "2026-12-04T20:37:57Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "a choreographed salsa-based fitness workout routine",
     "why": "The video teaches a structured fitness choreography, whereas Fusion dance is defined as an improvised social partner dance without rigid forms.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A salsa pop fitness workout routine",
+    "why": "The video is a fitness workout incorporating salsa pop choreography, not the improvised partner-based fusion dance described.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
- }
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

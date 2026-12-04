@@ -105,7 +105,7 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-03T13:45:24Z",
+  "asked_at": "2026-12-04T20:09:52Z",
   "window": {
    "start_s": 23,
    "end_s": 503,
@@ -116,56 +116,130 @@
    {
     "teaches_steps": true,
     "counts_aloud": true,
-    "counting": "1-2-3-4-5-6-7-8",
+    "counting": "1-2-3 / 1-2-3-4-5-6-7-8",
     "steps": [
      {
-      "t": "0:38",
-      "name": "basic step",
-      "counts": "1-2-3-4-5-6-7-8",
-      "feet": "marching in place, alternating knees up",
-      "body": "arms bent, hands up, body upright"
+      "t": "0:39",
+      "name": "Basic step",
+      "counts": "1-2-3 / 5-6-7-8",
+      "feet": "stepping on the spot with knees lifting high",
+      "body": "arms up, elbows bent, hands open"
      },
      {
       "t": "1:30",
-      "name": "knee lifts",
-      "counts": "1-2-3-4-5-6-7-8",
-      "feet": "lifting alternate knees high while marching",
-      "body": "arms up, body swaying slightly"
+      "name": "Knees up",
+      "counts": "1-2-3 / 5-6-7-8",
+      "feet": "marching on the spot, knees lifting alternately",
+      "body": "arms raised, hands open, upper body swaying side to side"
      },
      {
       "t": "2:25",
-      "name": "marching",
+      "name": "Knees up with travel",
       "counts": "1-2-3-4-5-6-7-8",
-      "feet": "marching in place",
-      "body": "arms relaxed, body facing forward"
-     },
-     {
-      "t": "3:03",
-      "name": "marching in place",
-      "counts": "1-2-3-4-5-6-7-8",
-      "feet": "marching with high knee lifts",
-      "body": "hands up, upper body moving with the rhythm"
-     },
-     {
-      "t": "4:47",
-      "name": "marching forward and back",
-      "counts": "1-2-3-4-5-6-7-8",
-      "feet": "marching while moving forward and backward",
-      "body": "arms raised, upper body moving"
+      "feet": "stepping forward and backward while lifting knees",
+      "body": "arms raised, moving in a circle"
      },
      {
       "t": "7:41",
-      "name": "cool down march",
-      "counts": "1-2-3-4-5-6-7-8",
-      "feet": "gentle march in place",
-      "body": "arms lowered, relaxed posture"
+      "name": "Basic step repeat",
+      "counts": "1-2-3 / 5-6-7-8",
+      "feet": "stepping on the spot, knees lifting",
+      "body": "arms down by sides, then raised"
      }
     ],
-    "pattern": "The dance consists of marching variations with high knee lifts and arm movements, repeated in cycles of eight counts.",
-    "cannot_tell": "exact tempo in beats per minute",
+    "pattern": "The basic step is repeated with variations in direction and arm movement, forming a continuous circular pattern.",
+    "cannot_tell": "none",
     "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "0:52",
+      "name": "Basic step",
+      "counts": "1-2-3-4",
+      "feet": "Step in place, lifting knees",
+      "body": "Arms raised, hands open, swaying hips"
+     },
+     {
+      "t": "1:16",
+      "name": "Side step",
+      "counts": "1-2-3-4",
+      "feet": "Step to the side, then back to center",
+      "body": "Arms raised, swaying hips"
+     },
+     {
+      "t": "1:42",
+      "name": "Forward and backward step",
+      "counts": "1-2-3-4",
+      "feet": "Step forward, then backward",
+      "body": "Arms raised, swaying hips"
+     },
+     {
+      "t": "2:26",
+      "name": "Forward and backward step",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Step forward, then backward",
+      "body": "Arms raised, swaying hips"
+     },
+     {
+      "t": "2:45",
+      "name": "Side step",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Step to the side, then back to center",
+      "body": "Arms raised, swaying hips"
+     },
+     {
+      "t": "3:06",
+      "name": "Basic step",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Step in place, lifting knees",
+      "body": "Arms raised, swaying hips"
+     },
+     {
+      "t": "3:27",
+      "name": "Forward and backward step",
+      "counts": "1-2-3-4",
+      "feet": "Step forward, then backward",
+      "body": "Arms raised, swaying hips"
+     },
+     {
+      "t": "3:36",
+      "name": "Side step",
+      "counts": "1-2-3-4",
+      "feet": "Step to the side, then back to center",
+      "body": "Arms raised, swaying hips"
+     },
+     {
+      "t": "4:07",
+      "name": "Basic step",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Step in place, lifting knees",
+      "body": "Arms raised, swaying hips"
+     },
+     {
+      "t": "6:16",
+      "name": "Basic step",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Step in place, lifting knees",
+      "body": "Arms raised, swaying hips"
+     },
+     {
+      "t": "7:37",
+      "name": "Basic step",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Step in place, lifting knees",
+      "body": "Arms raised, swaying hips"
+     }
+    ],
+    "pattern": "The dance consists of a sequence of basic, side, and forward-backward steps, which are repeated throughout the performance.",
+    "cannot_tell": "The video is a tutorial, so the speed is moderate, and the language is English.",
+    "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "one_reading"
+  "status": "differ",
+  "likeness": 0.52
  }
 }

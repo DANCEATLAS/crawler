@@ -2,9 +2,9 @@
  "contract": "da_mentor_brief_v1",
  "what_this_is": "How to teach anyone to dance, as far as the nightly study has come. Use 'default' as the way to teach, 'moments' at the points that decide whether a learner stays, 'when_it_is_hard' and 'when_a_feeling_shows' to answer the person, and 'remember' over time. It is evidence, not a verdict: watched and read by a machine, not checked by a person, not tested on learners. The whole study with its proof is in bdf_teaching_system.json.",
  "stands_on": {
-  "teachers_studied": 188,
-  "lessons_studied_for_method": 204,
-  "comments_read": 11146,
+  "teachers_studied": 197,
+  "lessons_studied_for_method": 213,
+  "comments_read": 11424,
   "science_findings_checked": 336,
   "practices_with_two_or_more_kinds": 36,
   "practices_total": 43
@@ -195,7 +195,7 @@
   {
    "moment": "opening",
    "title": "How they open",
-   "seen": 190,
+   "seen": 199,
    "teachers_do": [
     "Greets the viewers and introduces shuffle dance basics specifically tailored for older adults and those finding it difficult to train.",
     "The teacher introduces the lesson, listing the turns to be covered and inviting the learner to find a space to move.",
@@ -205,7 +205,7 @@
   {
    "moment": "before_hard_part",
    "title": "Before a hard part",
-   "seen": 272,
+   "seen": 288,
    "teachers_do": [
     "The teacher offers a simplified starting point on the spot if learners struggle at first.",
     "The teacher explains the correct knee alignment for a plié, emphasizing the importance of not overextending.",
@@ -215,7 +215,7 @@
   {
    "moment": "after_mistake",
    "title": "After a mistake",
-   "seen": 82,
+   "seen": 83,
    "teachers_do": [
     "The teacher shares her own past confusion about the term 'close your ribcage' to make the concept relatable and less intimidating.",
     "The teacher tells the learner to lift their legs to see the steps more clearly, framing the adjustment as a way to make the learning process easier.",
@@ -225,7 +225,7 @@
   {
    "moment": "after_success",
    "title": "After a success",
-   "seen": 94,
+   "seen": 96,
    "teachers_do": [
     "The teacher encourages the learner and expresses hope that the explanation was clear.",
     "The teacher tells the learner they are doing great and that if they can do this, they can definitely dance.",
@@ -235,7 +235,7 @@
   {
    "moment": "check_in",
    "title": "Checking in",
-   "seen": 66,
+   "seen": 67,
    "teachers_do": [
     "The teacher encourages the learner to return to the basics if they feel lost or overwhelmed during the turn breakdown.",
     "Maybe pause this video, put yourself some music on and practice this first movement.",
@@ -245,7 +245,7 @@
   {
    "moment": "closing",
    "title": "How they close",
-   "seen": 90,
+   "seen": 93,
    "teachers_do": [
     "The teacher transitions the learner into practicing the full sequence along with the music.",
     "The teacher invites the learner to check out their website for more in-depth dancing programs if they want to learn more technique.",
@@ -288,7 +288,7 @@
    "about": "mirror_view",
    "learners_say": [
     "confusion with left and right when facing the instructor",
-    "getting confused by facing opposite directions"
+    "struggling with opposite directions and facing the camera"
    ],
    "teachers_offer": [
     "Turn around to demonstrate the same side with the learner.",
@@ -303,7 +303,7 @@
    "about": "feel_and_groove",
    "learners_say": [
     "muscles aching quickly or feeling stiff",
-    "looking stiff"
+    "not coordinated enough to do the steps"
    ],
    "teachers_offer": [
     "Performs circular hip rotations to warm up the waist area.",
@@ -315,30 +315,14 @@
    ]
   },
   {
-   "about": "normalise_mistakes",
-   "learners_say": [
-    "looking silly or funny in the mirror",
-    "uncoordinated and clumsy"
-   ],
-   "teachers_offer": [
-    "The teacher recommends choosing one role and sticking with it for the duration of the class.",
-    "look down at the steps first to get used to where you are going, then look up later",
-    "The teacher emphasizes the importance of shifting the full body weight onto the standing leg."
-   ],
-   "research_adds": [
-    "Praise learners specifically for their effort, persistence, and the strategies they use rather than labeling them as naturally talented.",
-    "Explicitly state at the beginning of the lesson that mistakes are a normal and expected part of the learning process."
-   ]
-  },
-  {
    "about": "self_check",
    "learners_say": [
     "feeling good while dancing until recording reveals mistakes",
     "looking great in the mirror but awkward on video"
    ],
    "teachers_offer": [
-    "The teacher reminds the learner to maintain posture and avoid bouncing.",
-    "The teacher reminds the learner to check their posture, keep their back straight, neck tall, and maintain a neutral pelvis."
+    "The teacher points out that the back foot should be lifted off the ground during the rocking motion.",
+    "The teacher reminds the learner to maintain posture and avoid bouncing."
    ],
    "research_adds": [
     "Provide feedback after the movement is completed rather than during it to encourage independent learning.",
@@ -372,6 +356,21 @@
    "research_adds": [
     "Replace a list of technical body positions with a single metaphor, such as 'imagine you are a puppet being pulled by a string'.",
     "Guide students through a brief mental rehearsal of a movement phrase before physically executing it."
+   ]
+  },
+  {
+   "about": "normalise_mistakes",
+   "learners_say": [
+    "looking silly or funny in the mirror"
+   ],
+   "teachers_offer": [
+    "The teacher recommends choosing one role and sticking with it for the duration of the class.",
+    "Stop, breathe, and resume without worrying",
+    "The teacher emphasizes the importance of shifting the full body weight onto the standing leg."
+   ],
+   "research_adds": [
+    "Praise learners specifically for their effort, persistence, and the strategies they use rather than labeling them as naturally talented.",
+    "Explicitly state at the beginning of the lesson that mistakes are a normal and expected part of the learning process."
    ]
   },
   {
@@ -445,10 +444,18 @@
   },
   {
    "feeling": "awkward",
-   "seen": 29,
+   "seen": 30,
    "teachers_answer": [
     "The teacher encourages the learner to have fun and add as much body sway as they want, making it easier to change weight.",
     "The teacher validates the feeling of being a \"trunk\" and offers a solution to help the learner feel more fluid."
+   ]
+  },
+  {
+   "feeling": "overwhelmed",
+   "seen": 20,
+   "teachers_answer": [
+    "The teacher advises students to return to the basics and focus on the fundamental positions when they feel lost or confused.",
+    "The teacher acknowledges that the steps can be confusing and suggests repeating the sequence multiple times."
    ]
   },
   {
@@ -457,14 +464,6 @@
    "teachers_answer": [
     "The teacher shares a personal anecdote about having a 'sleepy passé' to normalize the struggle and encourage persistence.",
     "The teacher acknowledges the feeling of being on the sidelines and offers to help the learner join in."
-   ]
-  },
-  {
-   "feeling": "overwhelmed",
-   "seen": 19,
-   "teachers_answer": [
-    "The teacher advises students to return to the basics and focus on the fundamental positions when they feel lost or confused.",
-    "The teacher acknowledges that the steps can be confusing and suggests repeating the sequence multiple times."
    ]
   },
   {
@@ -485,10 +484,18 @@
   },
   {
    "feeling": "proud",
-   "seen": 2,
+   "seen": 3,
    "teachers_answer": [
     "The teacher validates the learner's progress with positive reinforcement.",
     "The teacher acknowledges the learner's success and encourages them to keep going."
+   ]
+  },
+  {
+   "feeling": "joyful",
+   "seen": 2,
+   "teachers_answer": [
+    "Encourages the learner to find the 'vibe' of the dance, focusing on the feeling of jumping within oneself.",
+    "The teacher encourages the learner to pose at the end of the dance, celebrating the completion of the movement."
    ]
   },
   {
@@ -497,19 +504,12 @@
    "teachers_answer": [
     "The teacher explains that keeping hands centered prevents the learner from looking bored and helps their body energy flow."
    ]
-  },
-  {
-   "feeling": "joyful",
-   "seen": 1,
-   "teachers_answer": [
-    "Encourages the learner to find the 'vibe' of the dance, focusing on the feeling of jumping within oneself."
-   ]
   }
  ],
  "what_teachers_believe": [
   {
    "about": "Who can dance",
-   "teachers": 49,
+   "teachers": 51,
    "in_their_words": [
     "Dancing and learning shuffle moves are accessible to older adults and those who find training difficult.",
     "Anyone can look cool and confident at a party, even if they do not know how to dance initially."
@@ -525,7 +525,7 @@
   },
   {
    "about": "How people learn",
-   "teachers": 92,
+   "teachers": 96,
    "in_their_words": [
     "Repetition is the mother of learning for building muscle memory in the body.",
     "Consistent practice and patience are the keys to overcoming initial difficulties in learning to dance."
@@ -555,6 +555,6 @@
   "how much talk and how much movement they like",
   "their body, their room and whether they have a partner"
  ],
- "fingerprint": "ee00a2a97665b4af",
- "updated": "2026-12-03"
+ "fingerprint": "04f58bb9e6362d34",
+ "updated": "2026-12-04"
 }

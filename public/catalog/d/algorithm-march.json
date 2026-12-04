@@ -231,7 +231,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -239,27 +239,86 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "Vmek7LXahRs",
+   "url": "https://www.youtube.com/watch?v=Vmek7LXahRs",
+   "analysed_on": "2026-12-04",
+   "observation": {
+    "setting": "A public street in Toronto, Canada, during a public performance event.",
+    "dancers": "A large group of mixed gender and age, including children, teenagers, and adults.",
+    "formation_and_space": "A single-file line moving forward along the street.",
+    "posture": "Upright torso, with occasional forward leaning or crouching.",
+    "footwork": "Walking steps in a rhythmic, mechanical, and synchronized manner, with occasional pauses for specific gestures.",
+    "arms_and_hands": "Various gestures including reaching forward, hands on hips, saluting, breaststroke motions, and flapping arms.",
+    "hips_and_torso": "Minimal hip movement; torso remains relatively stable except when bending or leaning.",
+    "partnering": "None; the dance is performed in a line with each person following the same sequence of movements.",
+    "levels_jumps_turns": "Includes bending knees, crouching, and occasional small jumps or lunges.",
+    "costume_and_props": "Most participants are wearing casual clothing; some are dressed in formal suits.",
+    "cannot_infer": "The video quality is low, making it difficult to discern precise weight transfer or the exact timing of footwork relative to the music.",
+    "music_heard": {
+     "instruments": [
+      "synthesizer",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 23,
+      "end_s": 25,
+      "what": "Bending knees while reaching both arms forward."
+     },
+     {
+      "start_s": 31,
+      "end_s": 33,
+      "what": "Saluting with the right hand while walking."
+     },
+     {
+      "start_s": 35,
+      "end_s": 37,
+      "what": "Crouching down and making a scooping motion with hands."
+     },
+     {
+      "start_s": 40,
+      "end_s": 42,
+      "what": "Flapping arms outward from the sides of the body."
+     },
+     {
+      "start_s": 47,
+      "end_s": 49,
+      "what": "Leaning the torso backward with hands on hips."
+     },
+     {
+      "start_s": 50,
+      "end_s": 52,
+      "what": "Bowing forward from the waist."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -269,6 +328,6 @@
   "polished": false,
   "file": "episodes/algorithm-march.json"
  },
- "fingerprint": "1ab0bdf3c76753a1",
- "updated": "2026-12-03"
+ "fingerprint": "6eaebeafbbe378ab",
+ "updated": "2026-12-04"
 }

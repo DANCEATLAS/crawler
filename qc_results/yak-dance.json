@@ -1,6 +1,6 @@
 {
  "slug": "yak-dance",
- "qc_at": "2026-11-13T18:16:08Z",
+ "qc_at": "2026-12-04T19:30:16Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'spirit']"
+   "detail": "sacred=False cues=['ritual', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,13 @@
   "verdict": "publish",
   "notes": "The profile is highly accurate and well-supported by the provided evidence. It correctly identifies the dance as a pantomime and provides clear cultural context. The teaching value is low due to the lack of technical movement descriptions, which is understandable given the source limitations. The content is respectful and avoids exoticism."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "sections_filled",
-  "judge_score=8.7",
-  "sacred"
+  "judge_score=8.7"
  ],
  "citation": {
   "claims": 6,

@@ -1,8 +1,8 @@
 # Snap Yo Fingers — episode pack
 
-*Status: draft · built 2026-12-03 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Snap Heard 'Round the Club
 NARRATION: This is Snap Yo Fingers. 2006.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (UINGAlbhP3A)
 ON SCREEN: Title card: Snap Yo Fingers · United States · 2006
 MUSIC: theme (30 s)
 
@@ -31,7 +31,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Snap dance.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (UINGAlbhP3A)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced
@@ -279,7 +279,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance is performed in club settings. The official music video features Lil Jon in front of strange, vibrant colors.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'UINGAlbhP3A', 'checked_by_vision_model': False, 'title': '"SNAP YO FINGERS" Lil Jon - Dance Choreography by Willdabeast Adams | Video by @Brazilinspires'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Vibrant, shifting colors, Club lighting, Finger snapping gestures
@@ -289,9 +289,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 119 tutorial(s) of the street-urban family studied · videos studied: 119
+Source: 117 tutorial(s) of the street-urban family studied · videos studied: 117
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; step touch; drop; one two three four; bend your knees; side to side; cross; one and two; let's go; lock your arms; heel toe; side step
+Cues: 5-6-7-8; step touch; drop; one two three four; bend your knees; cross; one and two; let's go; lock your arms; side step; slide to close; collect your legs
 
 Sources (3): https://en.wikipedia.org/wiki/Snap_Yo_Fingers; https://www.wikidata.org/wiki/Q1449867; https://it.wikipedia.org/wiki/Snap_Yo_Fingers

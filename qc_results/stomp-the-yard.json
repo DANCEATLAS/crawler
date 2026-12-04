@@ -1,0 +1,128 @@
+{
+ "slug": "stomp-the-yard",
+ "qc_at": "2026-12-04T19:31:11Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "reject",
+ "qc_score": 9.1,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Stomp the Yard"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "61"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "153"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "Opening at number one with a 22-million-dollar weekend in 2007, the film brought"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "619"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "3894"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "7/8 rate=0.875"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "United States"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "North America"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": "deeply rooted"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "6 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": false,
+   "detail": "{\"slug\": \"chicago-stepping\", \"score\": 1.0, \"via_alias\": \"Steppin'\"}"
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=['ritual'] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 9,
+  "respect": 10,
+  "specificity": 9,
+  "teaching_value": 8,
+  "is_a_dance": false,
+  "factual_doubt": [
+   "The profile treats 'Stomp the Yard' as a dance tradition, whereas it is a film title."
+  ],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": "Stepping",
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 7,
+  "verdict": "review",
+  "notes": "The subject is a film, not a dance tradition. While the film depicts stepping, the profile conflates the two. The content is high quality, but the classification is incorrect. It should be re-filed under 'Stepping' with the film mentioned as a cultural touchstone."
+ },
+ "judge_reused": false,
+ "duplicate_of": {
+  "slug": "chicago-stepping",
+  "score": 1.0,
+  "via_alias": "Steppin'"
+ },
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "not_duplicate",
+  "judge_score=9.1",
+  "doubts=1",
+  "not_a_dance"
+ ],
+ "citation": {
+  "claims": 8,
+  "supported": 7,
+  "rate": 0.875
+ },
+ "researched_at": "2026-12-04T18:20:20Z"
+}

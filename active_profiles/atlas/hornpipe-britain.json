@@ -1,0 +1,165 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex hard shoe technique"
+        ],
+        "counts": "Simplified 4/4 counts.",
+        "duration_minutes": "2-3 minutes",
+        "game_version": "Mime ship actions like rope-hauling to music."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Rapid turns"
+        ],
+        "counts": "Simplified 4/4 counts.",
+        "seated_version": "Perform footwork while seated, focusing on rhythmic tapping.",
+        "standing_version": "Use a chair for balance while practicing footwork.",
+        "tempo_and_range": "Reduced tempo to ensure stability."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Folded across the chest to demonstrate strength and composure.",
+      "difficulty": "intermediate",
+      "footwork": "Rapid, percussive steps using hard shoes.",
+      "formation_and_space": "Solo performance in a limited space.",
+      "hips_and_torso": "Stable and calm.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Upright, calm upper body, arms folded across the chest.",
+      "signature_moves": [
+        {
+          "description": "Miming the action of pulling a rope on a ship.",
+          "name": "Rope-hauling"
+        },
+        {
+          "description": "A sharp hand gesture to the forehead.",
+          "name": "Salute"
+        }
+      ],
+      "tempo_feel": "Energetic and precise.",
+      "what_to_avoid": "Excessive movement of the upper body or arms."
+    },
+    "music_profile": {
+      "instruments": [
+        "Fiddle",
+        "Concertina"
+      ],
+      "meter": "4/4 (formerly 3/2)",
+      "mood_keywords": [
+        "lively",
+        "upbeat",
+        "rhythmic"
+      ],
+      "musical_form": "Two-part structure with repeats.",
+      "reference_recordings": [
+        {
+          "artist": "George Frideric Handel",
+          "title": "Alla Hornpipe"
+        },
+        {
+          "artist": "Traditional",
+          "title": "College Hornpipe"
+        }
+      ],
+      "rhythm_pattern": "Even, syncopated, lively.",
+      "sound_description": "A lively, rhythmic melody often featuring syncopation, played with a steady, driving beat suitable for percussive footwork.",
+      "tempo_bpm": "76-113",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Shuffle: A quick brush of the ball of the foot forward and back.",
+        "Stamp: A firm strike of the full foot on the floor.",
+        "Turn: A rotation on the balls of the feet while maintaining posture."
+      ],
+      "formation": "Solo.",
+      "level_notes": "Beginners should focus on maintaining a calm upper body while learning basic footwork patterns.",
+      "rhythm": "4/4 common time, typically 76-113 bpm."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "9b1469c93eeced2abab29560d0e45dae78a7544a540a309a3bf95886c12a4ff4",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific, standardized steps used in modern competitive hornpipe dancing? Evidence needed: Instructional manuals from An Coimisiún Le Rincí Gaelacha."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:hornpipe-britain",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Hornpipe",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "aec1368e3c0f6ece",
+      "next_evidence": "Instructional manuals from An Coimisiún Le Rincí Gaelacha.",
+      "question": "What are the specific, standardized steps used in modern competitive hornpipe dancing?",
+      "source": "https://en.wikipedia.org/wiki/Hornpipe",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate, actionable teaching material for beginners."
+    }
+  ],
+  "research_file": "research_results/hornpipe-britain.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "hornpipe-britain",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hornpipe",
+    "https://www.wikidata.org/wiki/Q1547484",
+    "https://es.wikipedia.org/wiki/Hornpipe",
+    "https://fr.wikipedia.org/wiki/Hornpipe",
+    "https://de.wikipedia.org/wiki/Hornpipe_(Tanz)",
+    "https://it.wikipedia.org/wiki/Hornpipe",
+    "https://archive.org/details/concertinahowtop00devi"
+  ],
+  "state": "researching",
+  "video_evidence": [
+    {
+      "file": "pedagogy/videos/5MPo8IE7Nyg.json",
+      "status": "candidate_unreviewed",
+      "url": "https://www.youtube.com/watch?v=5MPo8IE7Nyg"
+    }
+  ]
+}

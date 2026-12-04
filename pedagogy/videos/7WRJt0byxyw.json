@@ -74,9 +74,16 @@
   "safety": [],
   "steps_taught": [
    {
-    "name": "suzmeh",
+    "name": "Suzmeh leg movement",
+    "counts": "1-2-3-4",
+    "description": "Step right, step left, step right, step left in place, traveling or turning slightly; Arms relaxed by sides",
+    "t": "0:25"
+   },
+   {
+    "name": "Suzmeh full movement to the right",
     "counts": "1-2",
-    "description": "Footwork combined with expressive arm movements and wrist rotations"
+    "description": "Step right and left; Right hand in front of chest palm up, left arm extended; then right arm raised and bent in front of face, left hand extended side",
+    "t": "1:29"
    }
   ],
   "absorbability": {
@@ -135,19 +142,98 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Uses narrative emotional cues like 'making a request' and 'sulking' to guide hand positioning and facial expression."
+  "distinctive_method": "Uses narrative emotional cues like 'making a request' and 'sulking' to guide hand positioning and facial expression.",
+  "steps_first_study": [
+   {
+    "name": "suzmeh",
+    "counts": "1-2",
+    "description": "Footwork combined with expressive arm movements and wrist rotations"
+   }
+  ]
  },
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-03T13:48:30Z",
+  "asked_at": "2026-12-04T20:09:37Z",
   "window": {
    "start_s": 2,
    "end_s": 482,
    "resolution": "low"
   },
   "human_verified": false,
-  "readings": [],
-  "status": "failed"
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "0:25",
+      "name": "Suzmeh leg movement",
+      "counts": "1-2-3-4",
+      "feet": "Step right, step left, step right, step left in place, traveling or turning slightly",
+      "body": "Arms relaxed by sides"
+     },
+     {
+      "t": "1:29",
+      "name": "Suzmeh full movement to the right",
+      "counts": "1-2",
+      "feet": "Step right and left",
+      "body": "Right hand in front of chest palm up, left arm extended; then right arm raised and bent in front of face, left hand extended side"
+     },
+     {
+      "t": "1:40",
+      "name": "Suzmeh full movement to the left",
+      "counts": "1-2",
+      "feet": "Step left and right",
+      "body": "Left hand in front of chest palm up, right arm extended; then left arm raised and bent in front of face, right hand extended side"
+     }
+    ],
+    "pattern": "Alternate foot and arm movements right and left, repeating continuously.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "0:24",
+      "name": "leg movements",
+      "counts": "1-2-3-4",
+      "feet": "step right, step left, step right, step left",
+      "body": "arms at sides, body turns slightly with each step"
+     },
+     {
+      "t": "0:37",
+      "name": "right arm movement",
+      "counts": "1-2",
+      "feet": "stationary",
+      "body": "right hand in front of chest, left arm extended, then raise hands and turn wrists"
+     },
+     {
+      "t": "1:15",
+      "name": "left arm movement",
+      "counts": "1-2",
+      "feet": "stationary",
+      "body": "left hand in front of chest, right arm extended, then raise hands and turn wrists"
+     },
+     {
+      "t": "1:29",
+      "name": "combined movement",
+      "counts": "1-2",
+      "feet": "step right, step left",
+      "body": "arms move in coordination with steps"
+     }
+    ],
+    "pattern": "The steps are performed in a 4-count sequence, alternating between right and left directions.",
+    "cannot_tell": "The exact speed of the dance is not specified, and the language spoken is Azerbaijani.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 0.67,
+  "agree": "same_moments"
  }
 }

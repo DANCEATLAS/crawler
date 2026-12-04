@@ -1,13 +1,100 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Over-extending the elbow joint",
+          "Bumping into others during the arm extension"
+        ],
+        "counts": "Simple 4-count rhythm.",
+        "duration_minutes": "5",
+        "game_version": "Dab Tag: Players must 'dab' to be safe from being tagged."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Sharp neck snapping",
+          "Deep forward leaning",
+          "Rapid arm extensions"
+        ],
+        "counts": "1-2 (Prep), 3 (Dab), 4 (Hold).",
+        "seated_version": "Perform the arm gestures while seated in a sturdy chair, focusing on upper body alignment.",
+        "standing_version": "Perform the move while standing near a wall for balance; limit the forward lean.",
+        "tempo_and_range": "Reduce the speed of the 'snap' to protect the neck and shoulders."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "One arm bent at the elbow (crook), the other extended straight and parallel.",
+      "difficulty": "beginner",
+      "footwork": "Stationary or a simple step-touch.",
+      "formation_and_space": "Performed in place (solo).",
+      "hips_and_torso": "Torso leans into the bent arm.",
+      "levels_and_jumps": "Low to medium level; no jumps.",
+      "partnering": "None.",
+      "posture": "Slightly leaned forward, weight centered.",
+      "signature_moves": [
+        {
+          "description": "Performing the dab gesture twice in rapid succession, often switching arms.",
+          "name": "The Double Dab"
+        },
+        {
+          "description": "A continuous, rhythmic repetition of the dab gesture (popularized in Fortnite).",
+          "name": "Infinite Dab"
+        }
+      ],
+      "tempo_feel": "Sharp and punctuated.",
+      "what_to_avoid": "Avoid limp arms; the gesture must be sharp and rigid to convey confidence."
+    },
+    "music_profile": {
+      "instruments": [
+        "Synthesizer",
+        "Drum machine",
+        "808 Bass"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "triumphant",
+        "confident",
+        "energetic",
+        "playful"
+      ],
+      "musical_form": "Verse-chorus with a distinct 'drop'.",
+      "reference_recordings": [
+        {
+          "artist": "Migos",
+          "title": "Look at My Dab"
+        },
+        {
+          "artist": "Skippa Da Flippa",
+          "title": "How Fast"
+        }
+      ],
+      "rhythm_pattern": "Trap beat with heavy 808 kicks and rolling hi-hats.",
+      "sound_description": "The sound is defined by the Atlanta trap aesthetic: a slow, heavy tempo with aggressive bass and sharp, electronic percussion that creates a 'drop' perfect for punctuating with a gesture.",
+      "tempo_bpm": "140",
+      "vocal_style": "Rapped, often with rhythmic ad-libs."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand with feet shoulder-width apart.",
+        "Bend one arm at the elbow, bringing the forearm across the face.",
+        "Tuck the head sharply into the crook of that elbow.",
+        "Extend the other arm straight out behind or to the side, parallel to the first arm.",
+        "Hold the pose for a beat to emphasize the 'drop'."
+      ],
+      "formation": "Solo gesture; can be performed in a group in unison.",
+      "level_notes": "Beginner level. Focus on the sharpness of the arm extension and the head tuck.",
+      "rhythm": "Syncopated; usually performed on the 'drop' or a heavy downbeat."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "a035e8f48eecd7392b46cdc534f60e85daae62156942e8ab759024543c330106",
+  "fingerprint": "97504b4c23696e4141245c8a99015a09fcaccbc50b1a4028ef54d66dbc286ce8",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +102,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic counts used by the original Atlanta dancers (Skippa Da Flippa) versus the simplified 'meme' version? Evidence needed: https://de.wikipedia.org/wiki/Dab_(Tanzfigur)"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +119,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there specific 'Quality Control' label tutorials that define the 'proper' way to execute the dab as mentioned by Rich the Kid? Evidence needed: https://de.wikipedia.org/wiki/Dab_(Tanzfigur)"
     ]
   },
   "id": "atlas:dab",
@@ -45,8 +131,27 @@
   ],
   "music_options": [],
   "name": "Dab",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "00a0632cbc5abd1b",
+      "next_evidence": "https://de.wikipedia.org/wiki/Dab_(Tanzfigur)",
+      "question": "What are the specific rhythmic counts used by the original Atlanta dancers (Skippa Da Flippa) versus the simplified 'meme' version?",
+      "source": "https://de.wikipedia.org/wiki/Dab_(Tanzfigur)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate instructional counts for the 'movement_profile' beyond just 'marking the drop'."
+    },
+    {
+      "domain": "video",
+      "id": "9f9191711f62c91c",
+      "next_evidence": "https://de.wikipedia.org/wiki/Dab_(Tanzfigur)",
+      "question": "Are there specific 'Quality Control' label tutorials that define the 'proper' way to execute the dab as mentioned by Rich the Kid?",
+      "source": "https://de.wikipedia.org/wiki/Dab_(Tanzfigur)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The German source mentions Rich the Kid released a tutorial on how to do it 'properly', which would be the gold standard for technique."
+    }
+  ],
+  "research_file": "research_results/dab.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +163,11 @@
   "slug": "dab",
   "sources": [
     "https://en.wikipedia.org/wiki/Dab_(dance)",
-    "Source: Dab (dance) on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Dab_(dance)"
+    "https://www.wikidata.org/wiki/Q23308964",
+    "https://es.wikipedia.org/wiki/Dab_(baile)",
+    "https://fr.wikipedia.org/wiki/Dab",
+    "https://de.wikipedia.org/wiki/Dab_(Tanzfigur)",
+    "https://it.wikipedia.org/wiki/Dab_(danza)"
   ],
   "state": "researching",
   "video_evidence": [

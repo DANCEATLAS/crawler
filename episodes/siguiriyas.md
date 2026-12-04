@@ -1,6 +1,6 @@
 # siguiriyas — episode pack
 
-*Status: draft · built 2026-12-03 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section; what to avoid / common mistakes
 
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Guitar and singer introduction
 NARRATION: Entrada (ceremonious entrance)
-NARRATION: Count it: count the 12-count compás bar out loud, then in pairs of bars.
+NARRATION: Count it: 1-2-1-2-1-2-3-1-2-3-1.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 12-count compás bar out loud, then in pairs of bars. The meter is 12-count compás.
+NARRATION: Count: 1-2-1-2-1-2-3-1-2-3-1. The meter is 12-count compás.
 NARRATION: Rhythm pattern: 3/4 and 6/8 amalgama accented on 1, 3, 5, 8, 11.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,7 +122,7 @@ NARRATION: Drill: Clapping the 1, 3, 5, 8, 11 accent pattern
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 12-count compás bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-1-2-1-2-3-1-2-3-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Letra response
@@ -130,7 +130,7 @@ NARRATION: Step 4: Escobilla (footwork section)
 NARRATION: Drill: Walking slowly on the primary beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the 12-count compás bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-1-2-1-2-3-1-2-3-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -149,7 +149,7 @@ OPTIONS: Seated or supported option: Seated rhythmic tapping of the 12-count com
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 12-count compás bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-1-2-1-2-3-1-2-3-1.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -178,7 +178,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 12-count compás bar out loud, then in pairs of bars. The meter is 12-count compás.
+NARRATION: Count: 1-2-1-2-1-2-3-1-2-3-1. The meter is 12-count compás.
 NARRATION: Rhythm pattern: 3/4 and 6/8 amalgama accented on 1, 3, 5, 8, 11.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,7 +192,7 @@ NARRATION: Drill: Stepping to the 6-6-11-6 verse meter
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 12-count compás bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-1-2-1-2-3-1-2-3-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Escobilla: A dedicated footwork section performed by the dancer creating counter-rhythms.
@@ -200,7 +200,7 @@ NARRATION: Drill: Matching footwork timing with guitar strokes
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 12-count compás bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-1-2-1-2-3-1-2-3-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -218,7 +218,7 @@ OPTIONS: Seated or supported option: Seated rhythmic tapping of the 12-count com
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 12-count compás bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-1-2-1-2-3-1-2-3-1.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance space focused on theatrical or traditional staging
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -247,7 +247,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 12-count compás bar out loud, then in pairs of bars. The meter is 12-count compás.
+NARRATION: Count: 1-2-1-2-1-2-3-1-2-3-1. The meter is 12-count compás.
 NARRATION: Rhythm pattern: 3/4 and 6/8 amalgama accented on 1, 3, 5, 8, 11.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -262,7 +262,7 @@ NARRATION: Drill: Executing the ceremonious entrada
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 12-count compás bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-1-2-1-2-3-1-2-3-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Escobilla: A dedicated footwork section performed by the dancer creating counter-rhythms.
@@ -270,7 +270,7 @@ NARRATION: Drill: Interlocking footwork counter-rhythms
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 12-count compás bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-1-2-1-2-3-1-2-3-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -288,7 +288,7 @@ OPTIONS: Seated or supported option: Seated rhythmic tapping of the 12-count com
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 12-count compás bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-1-2-1-2-3-1-2-3-1.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance space focused on theatrical or traditional staging
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -328,9 +328,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 34 tutorial(s) of the ritual-sacred family studied · videos studied: 34
-Counting: count the 12-count compás bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-1-2-1-2-3-1-2-3-1
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
+Cues: left leg starts; these are plantas; flick down and flip and back
 
 Sources (5): https://en.wikipedia.org/wiki/Siguiriyas; https://www.wikidata.org/wiki/Q2339999; https://es.wikipedia.org/wiki/Seguiriya; https://fr.wikipedia.org/wiki/Seguiriya; https://de.wikipedia.org/wiki/Seguiriya

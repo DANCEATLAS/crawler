@@ -318,10 +318,59 @@
    "signature_moves": "performance",
    "rhythm": "performance",
    "sound": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "MGbAwIX387s",
+   "url": "https://www.youtube.com/watch?v=MGbAwIX387s",
+   "title": "Ngajat Tampi - Dance Tutorial",
+   "channel": "Eunni Q",
+   "analysed_on": "2026-12-04",
+   "level": "beginner",
+   "language": "Malay",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "follow_along",
+     "note": "The teacher and two students perform the dance routine together from start to finish."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Ngajat Tampi",
+     "description": "A traditional Iban dance involving rhythmic arm movements and steps."
+    }
+   ],
+   "teacher_style": "The teacher leads a group of students through a continuous, follow-along dance routine. She does not provide verbal explanations or breakdowns, relying entirely on visual demonstration.",
+   "distinctive_method": "The teacher uses a purely observational, follow-along approach without any verbal explanation or breakdown of the steps.",
+   "what_works": [
+    "The teacher performs the dance in a clear, repetitive manner, making it easy to follow along."
+   ],
+   "what_hinders": [
+    "The lack of verbal instruction or breakdown makes it difficult to understand the specific steps or technique."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher and students perform a synchronized, repetitive arm and step movement.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "luVI7fwzuiI",
@@ -392,6 +441,6 @@
   "polished": false,
   "file": "episodes/ngajat.json"
  },
- "fingerprint": "e2334f967e6a1a1e",
- "updated": "2026-12-02"
+ "fingerprint": "c7f7cd57ebb654d8",
+ "updated": "2026-12-04"
 }

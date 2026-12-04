@@ -68,5 +68,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-04T20:50:14Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A Tahitian aparima hīmene group performance.",
+    "why": "The video features a group performing expressive, narrative hand gestures to acoustic music, which matches the description of the Tahitian aparima hīmene.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

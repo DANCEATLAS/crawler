@@ -1,6 +1,6 @@
 # The Running Man — episode pack
 
-*Status: draft · built 2026-11-24 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a hero video; licensed images (3 needed)
 
@@ -21,7 +21,7 @@ MUSIC: theme (30 s)
 NARRATION: The Running Man emerged in the mid-1980s, with MC Hammer in Oakland, California, credited for its popularization.
 NARRATION: A proto-version was documented in 1978 during a Fela Kuti concert in Berlin.
 ON SCREEN: Map: United States · North America
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -54,7 +54,7 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Associated with 1980s street fashion, including baggy pants, tracksuits, and sneakers.
 NARRATION: It is performed in clubs, on concert stages, and in music videos.
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 1 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
@@ -326,7 +326,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: MISSING
-Images: 0 licensed
+Images: 1 licensed — "The Running Man" by seamusiv is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. Source: https://www.flickr.com/photos/94589381@N00/107119900 (CC BY-SA 2.0)
 Footage: PSTV Dance Of the Day — https://archive.org/details/PSTV_Dance_Of_the_Day; City of Alexandria Running Man Challenge 2016 — https://archive.org/details/alextva-City_of_Alexandria_Running_Man_Challenge_2016
 Motifs: Close-ups of feet sliding on smooth surfaces., Archival 1980s concert footage., Split-screen of the 1978 proto-version and modern performances.
 Costume notes: Associated with 1980s street fashion, including baggy pants, tracksuits, and sneakers. It is performed in clubs, on concert stages, and in music videos.

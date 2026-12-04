@@ -213,6 +213,17 @@
      "Thank you so much for those tutorials, i am Brazilian and I love ucraine culture and dances. I am trying to learn those moves and your channel is helping me a l"
     ],
     "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "TwGMF58xriI",
+    "title": "How to dance Hopak BUT EASIER",
+    "channel": "Cesko",
+    "level": "general",
+    "pos": 2,
+    "neg": 3,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -623,6 +634,103 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "rQ2OmTJrbHY",
+   "url": "https://www.youtube.com/watch?v=rQ2OmTJrbHY",
+   "title": "How to dance Hopak",
+   "channel": "Cesko",
+   "analysed_on": "2026-12-04",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "1:00",
+     "seconds": 60,
+     "segment": "warmup",
+     "note": "The teacher demonstrates leg swings and stretches using a wall for support."
+    },
+    {
+     "t": "3:25",
+     "seconds": 205,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the basic squatting movement."
+    },
+    {
+     "t": "5:12",
+     "seconds": 312,
+     "segment": "breakdown",
+     "note": "The teacher explains the side-kick movement."
+    },
+    {
+     "t": "5:49",
+     "seconds": 349,
+     "segment": "breakdown",
+     "note": "The teacher combines the side-kick and the squatting jump."
+    },
+    {
+     "t": "7:02",
+     "seconds": 422,
+     "segment": "layering",
+     "note": "The teacher adds arm movements to the leg sequence."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Cossack squat",
+     "description": "A squatting movement where one leg is extended to the side."
+    },
+    {
+     "name": "Side kick",
+     "description": "A kick performed from a squatting position with the heel on the ground."
+    }
+   ],
+   "cues": [
+    "kick to the side",
+    "move your left foot",
+    "squat like you normally would"
+   ],
+   "common_mistakes": [
+    "The teacher warns against training on hard surfaces to prevent broken ankles."
+   ],
+   "safety": [
+    "The teacher emphasizes the importance of warming up to avoid knee pain and joint issues.",
+    "The teacher recommends training on soft ground to prevent injury."
+   ],
+   "teacher_style": "The teacher uses text overlays to provide instructions while demonstrating the movements in a real-world setting. The approach is direct and focuses on breaking down complex athletic steps into manageable, repetitive segments.",
+   "distinctive_method": "The teacher uses text overlays exclusively for instruction, avoiding any spoken explanation or counting.",
+   "what_works": [
+    "The use of text overlays makes the instructions clear and easy to follow.",
+    "The breakdown of movements into small, logical steps is helpful for beginners."
+   ],
+   "what_hinders": [
+    "The lack of verbal explanation or counting makes it harder to understand the rhythm of the dance."
+   ],
+   "evidence": [
+    {
+     "start_s": 117,
+     "end_s": 124,
+     "topic": "movement",
+     "observation": "The teacher performs leg swings while holding onto a wall.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 330,
+     "end_s": 338,
+     "topic": "movement",
+     "observation": "The teacher demonstrates a squatting movement from a low position.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -680,6 +788,6 @@
   "polished": false,
   "file": "episodes/hopak.json"
  },
- "fingerprint": "c94d23990b59f8f8",
- "updated": "2026-12-03"
+ "fingerprint": "035c5049988610af",
+ "updated": "2026-12-04"
 }

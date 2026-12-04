@@ -1,0 +1,869 @@
+{
+ "slug": "jive",
+ "name": "Jive",
+ "pack_version": "e2",
+ "built_at": "2026-12-04T21:12:57Z",
+ "researched_at": "2026-12-04T19:07:33Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic, high-tempo coach who emphasizes rhythm and athletic conditioning.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Jive",
+   "Jitterbug",
+   "Modern Jive",
+   "LeRoc",
+   "Ceroc"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Jive",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The GI's Secret Weapon",
+     "This is Jive. 1930s to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (Qbqn9cePJ9I)",
+     "Title card: Jive · United States · 1930s to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Jive originated in the United States among African Americans in the early 1930s as a derivative of Lindy Hop and jitterbug.",
+     "The name was popularized by bandleader Cab Calloway, who published a dictionary of 'jive' slang.",
+     "American GIs brought the dance to Europe during World War II, where it was eventually codified by British dance teachers."
+    ],
+    "on_screen": [
+     "Map: United States · North America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally a social dance for the youth, Jive now serves as the 'stamina test' in international Latin dance competitions, always performed last to showcase the dancers' endurance.",
+     "It conveys a mood of high energy, playfulness, and uninhibited joy.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Nederlandse danskampioenschappen voor professionals.webm (https://upload.wikimedia.org/wikipedia/commons/4/47/Nederlandse_danskampioenschappen_voor_professionals.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is characterized by an open position where the leader holds the follower's right hand with their left.",
+     "It features 'chassé' triple steps with a syncopated rhythm (1, 4, 5 in sixteenth notes).",
+     "Key movements include 'Merengue' hip actions, where the hip stays over the supporting leg until the weight fully shifts, and various kicks, twists, and turns performed on the balls of the feet.",
+     "Watch for Chassé, Rock Step."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (Qbqn9cePJ9I)",
+     "Captions name each signature move as it appears",
+     "Formation: Partnered, generally staying in a localized area but with frequent turns and changes of orientation."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Jive is danced to 4/4 music with a strong accent on the 2nd and 4th beats.",
+     "In competition, the tempo is strictly set between 168 and 176 BPM (42-44 measures per minute).",
+     "Listen for the Trumpet, Saxophone, Trombone, Piano.",
+     "The pulse is 4/4 at about 176 beats a minute.",
+     "A driving 4/4 beat with heavy syncopation and a 'swing' feel. The music is characterized by a walking bass line and brass stabs that emphasize the backbeat (2 and 4)."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Doin' the Jive — Glenn Miller Orchestra; The Jumpin' Jive — Cab Calloway; The Jumpin' Jive — Cab Calloway (1992)",
+     "Waveform or rhythm-pattern graphic: Syncopated triple steps (1, 4, 5 timing in sixteenth notes)"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "In competitive ballroom settings, Jive is performed on a wooden dance floor.",
+     "Costumes for women often feature short, fringed, or flared skirts that accentuate the rapid leg movements and hip swings, while men wear fitted shirts and trousers that allow for high-speed kicks and athletic maneuvers."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Cab Calloway popularized the term and the associated culture; Glenn Miller recorded 'Doin' the Jive' in 1937.",
+     "British dance teachers Alex Moore and Jos Bradly were instrumental in codifying the international competitive version.",
+     "Variants include 'Modern Jive' (developed in 1980s London), 'LeRoc' (a French-influenced style), and 'East Coast Swing' (the American Rhythm equivalent).",
+     "Jive is a descendant of Lindy Hop and jitterbug."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Jive is parent of Lindy Hop: Jive is a direct descendant of the Lindy Hop.",
+     "Jive is sibling of East Coast Swing: The American Rhythm equivalent of Jive.",
+     "Jive is variant of Modern Jive: A simplified 1980s club version of the dance."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Rock step (back-replace)",
+     "Chassé to the left",
+     "Count it: 1-2-3-a-4-5-6.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "How a banned American street dance crossed the Atlantic to become the ultimate test of ballroom endurance.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic 6-count rhythm",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic 6-count rhythm.",
+      "Level: Beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: An energetic, high-tempo coach who emphasizes rhythm and athletic conditioning."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but flexible, weight forward on the balls of the feet.",
+      "Open hold; leader's left hand grasps follower's right hand.",
+      "Merengue hip action where the hip stays over the standing leg; swinging through the knees."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-a-4-5-6. The meter is 4/4.",
+      "Rhythm pattern: Syncopated triple steps (1, 4, 5 timing in sixteenth notes).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 123 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Rock step (back-replace)",
+      "Step 2: Chassé to the left",
+      "Footwork from the sources: Steps are placed on the ball and inside edge of the feet; constant weight shifting.",
+      "Drill: Rock step in place"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-a-4-5-6",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Chassé to the right",
+      "Step 4: Kicks and flicks",
+      "Drill: Side-to-side chassé without partner"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-a-4-5-6",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Combining rock step and chassé"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid flat-footed steps or landing on heels, which can cause injury at high speeds.",
+      "Teachers of this dance warn against: slouching and lacking posture",
+      "Teachers of this dance warn against: not timing the quarter beat correctly"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the rock step and chassé movements with the feet while seated, focusing on the 2 and 4 rhythm with hand claps. · For children: A 'freeze dance' version where kids must perform 'jive kicks' until the music stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the rock step and chassé movements with the feet while seated, focusing on the 2 and 4 rhythm with hand claps.",
+      "For children: A 'freeze dance' version where kids must perform 'jive kicks' until the music stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-a-4-5-6.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 176 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic 6-count rhythm.",
+      "Originally a social dance for the youth, Jive now serves as the 'stamina test' in international Latin dance competitions, always performed last to showcase the dancers' endurance.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Introduce partner turns and hip action",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Introduce partner turns and hip action.",
+      "Level: Intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: An energetic, high-tempo coach who emphasizes rhythm and athletic conditioning."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but flexible, weight forward on the balls of the feet.",
+      "Open hold; leader's left hand grasps follower's right hand.",
+      "Merengue hip action where the hip stays over the standing leg; swinging through the knees."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-a-4-5-6. The meter is 4/4.",
+      "Rhythm pattern: Syncopated triple steps (1, 4, 5 timing in sixteenth notes).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 123 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Underarm turns",
+      "Drill: Underarm turn lead/follow"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-a-4-5-6",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Chassé: A triple step performed with syncopated timing.",
+      "Rock Step: A weight transfer to the back foot and back to the front foot.",
+      "Drill: Merengue hip action isolation"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-a-4-5-6",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Change of places"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid flat-footed steps or landing on heels, which can cause injury at high speeds.",
+      "Teachers of this dance warn against: slouching and lacking posture",
+      "Teachers of this dance warn against: not timing the quarter beat correctly"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the rock step and chassé movements with the feet while seated, focusing on the 2 and 4 rhythm with hand claps. · For children: A 'freeze dance' version where kids must perform 'jive kicks' until the music stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the rock step and chassé movements with the feet while seated, focusing on the 2 and 4 rhythm with hand claps.",
+      "For children: A 'freeze dance' version where kids must perform 'jive kicks' until the music stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-a-4-5-6.",
+      "Full tempo, the whole sequence, twice. Formation: Partnered, generally staying in a localized area but with frequent turns and changes of orientation."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 176 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Introduce partner turns and hip action.",
+      "Cab Calloway popularized the term and the associated culture; Glenn Miller recorded 'Doin' the Jive' in 1937.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "High-speed kicks and stamina",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: High-speed kicks and stamina.",
+      "Level: Advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: An energetic, high-tempo coach who emphasizes rhythm and athletic conditioning."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but flexible, weight forward on the balls of the feet.",
+      "Open hold; leader's left hand grasps follower's right hand.",
+      "Merengue hip action where the hip stays over the standing leg; swinging through the knees."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-a-4-5-6. The meter is 4/4.",
+      "Rhythm pattern: Syncopated triple steps (1, 4, 5 timing in sixteenth notes).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 123 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Kicks and flicks",
+      "Step 2: Underarm turns",
+      "Drill: Flick-ball-change sequences"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-a-4-5-6",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Chassé: A triple step performed with syncopated timing.",
+      "Rock Step: A weight transfer to the back foot and back to the front foot.",
+      "Drill: 176 BPM endurance rounds"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-a-4-5-6",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Competitive Jive kicks"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid flat-footed steps or landing on heels, which can cause injury at high speeds.",
+      "Teachers of this dance warn against: slouching and lacking posture",
+      "Teachers of this dance warn against: not timing the quarter beat correctly"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the rock step and chassé movements with the feet while seated, focusing on the 2 and 4 rhythm with hand claps. · For children: A 'freeze dance' version where kids must perform 'jive kicks' until the music stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the rock step and chassé movements with the feet while seated, focusing on the 2 and 4 rhythm with hand claps.",
+      "For children: A 'freeze dance' version where kids must perform 'jive kicks' until the music stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-a-4-5-6.",
+      "Full tempo, the whole sequence, twice. Formation: Partnered, generally staying in a localized area but with frequent turns and changes of orientation."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 176 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: High-speed kicks and stamina.",
+      "Jive is a descendant of Lindy Hop and jitterbug.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 176,
+  "meter": "4/4",
+  "rhythm_pattern": "Syncopated triple steps (1, 4, 5 timing in sixteenth notes)",
+  "instruments": [
+   "Trumpet",
+   "Saxophone",
+   "Trombone",
+   "Piano",
+   "Double bass",
+   "Drums"
+  ],
+  "vocal_style": "Energetic, jazz-inflected, often featuring call-and-response or slang lyrics.",
+  "musical_form": "Standard 32-bar song form or 12-bar blues.",
+  "mood": [
+   "frantic",
+   "happy",
+   "energetic",
+   "uninhibited"
+  ],
+  "sound_description": "A driving 4/4 beat with heavy syncopation and a 'swing' feel. The music is characterized by a walking bass line and brass stabs that emphasize the backbeat (2 and 4).",
+  "listen_before_composing": [
+   "Doin' the Jive — Glenn Miller Orchestra",
+   "The Jumpin' Jive — Cab Calloway",
+   "The Jumpin' Jive — Cab Calloway (1992)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Jive (United States). Meter 4/4. Tempo about 176 bpm. Rhythm pattern: Syncopated triple steps (1, 4, 5 timing in sixteenth notes). Instruments: Trumpet, Saxophone, Trombone, Piano, Double bass, Drums. Vocal style: Energetic, jazz-inflected, often featuring call-and-response or slang lyrics.. Form: Standard 32-bar song form or 12-bar blues.. Mood: frantic, happy, energetic, uninhibited. It should sound like this: A driving 4/4 beat with heavy syncopation and a 'swing' feel. The music is characterized by a walking bass line and brass stabs that emphasize the backbeat (2 and 4). New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 123
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 176
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "Qbqn9cePJ9I",
+   "checked_by_vision_model": false,
+   "title": "Amazing JIVE🩵Dance camp in the Carpathians🩵Andrey and Sofia💎#dance #jive ​⁠@44Life_is_a_Dance44"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "In competitive ballroom settings, Jive is performed on a wooden dance floor. Costumes for women often feature short, fringed, or flared skirts that accentuate the rapid leg movements and hip swings, while men wear fitted shirts and trousers that allow for high-speed kicks and athletic maneuvers.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ANew_Style_Dancing_Arrives-_the_Introduction_of_the_Jive_Into_British_Dance_Halls%2C_1945_D23830.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AJitterbugging_in_juke_joint_in_Memphis%2C_Tennessee_8c11028v.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/New_Style_Dancing_Arrives-_the_Introduction_of_the_Jive_Into_British_Dance_Halls%2C_1945_D23830.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/New_Style_Dancing_Arrives-_the_Introduction_of_the_Jive_Into_British_Dance_Halls%2C_1945_D23830.jpg/1280px-New_Style_Dancing_Arrives-_the_Introduction_of_the_Jive_Into_British_Dance_Halls%2C_1945_D23830.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Ministry of Information Photo Division Photographer / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ANew_Style_Dancing_Arrives-_the_Introduction_of_the_Jive_Into_British_Dance_Halls%2C_1945_D23830.jpg",
+    "description": "New Style Dancing Arrives- the Introduction of the Jive Into British Dance Halls, 1945\nA couple at a British dance hall try out the new 'jive' steps, whilst the rest of the hall continue with 'old-style' ballroom dancing."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Jitterbugging_in_juke_joint_in_Memphis%2C_Tennessee_8c11028v.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/45/Jitterbugging_in_juke_joint_in_Memphis%2C_Tennessee_8c11028v.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Marion Post Wolcott / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJitterbugging_in_juke_joint_in_Memphis%2C_Tennessee_8c11028v.jpg",
+    "description": "Original caption: \"Jitterbugging in Negro juke joint. Memphis, Tennessee\""
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Nederlandse danskampioenschappen voor professionals.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Nederlandse_danskampioenschappen_voor_professionals.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "Public domain",
+    "attribution": "Polygoon Hollands Nieuws (producent) / Nederlands Instituut voor Beeld en Geluid (beheerder) / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Jitterbug.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Jitterbug.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "John kirsmeier / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "Modern Jive intermediate dance lesson at the Octel Club. 10th November 2005.",
+    "url": "https://archive.org/details/Modern_Jive_intermediate_dance_lesson_at_the_Octel_Club._10th_November_2005.",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Modern Jive beginners lesson at Ellesmere Port British Legion, 3rd October 2005",
+    "url": "https://archive.org/details/Modern_Jive_beginners_lesson_at_Ellesmere_Port_British_Legion_3rd_October_2005",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Sweat flying off a dancer's brow during the final round",
+   "Vintage 1940s GI uniforms in a dance hall",
+   "Close-up of rapid-fire footwork on a polished floor",
+   "Cab Calloway's zoot suit and dictionary"
+  ],
+  "costume_notes": "In competitive ballroom settings, Jive is performed on a wooden dance floor. Costumes for women often feature short, fringed, or flared skirts that accentuate the rapid leg movements and hip swings, while men wear fitted shirts and trousers that allow for high-speed kicks and athletic maneuvers.",
+  "setting_notes": "Originally a social dance for the youth, Jive now serves as the 'stamina test' in international Latin dance competitions, always performed last to showcase the dancers' endurance. It conveys a mood of high energy, playfulness, and uninhibited joy.",
+  "map": {
+   "country": "United States",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-a-4-5-6",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, back",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "rock step",
+   "side step",
+   "repeat many times",
+   "let 'em hear you outside"
+  ],
+  "common_mistakes": [
+   "slouching and lacking posture",
+   "not timing the quarter beat correctly"
+  ],
+  "segment_order": [
+   "intro",
+   "breakdown"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "basic jive footwork",
+    "counts": "1-2-3-a-4-5-6",
+    "description": "basic rock step and chasse combination for leaders and followers"
+   }
+  ]
+ },
+ "gaps": [
+  "the hero video's vision check",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Jive_(dance)",
+  "https://www.wikidata.org/wiki/Q17237",
+  "https://es.wikipedia.org/wiki/Jive",
+  "https://fr.wikipedia.org/wiki/Jive",
+  "https://pt.wikipedia.org/wiki/Jive",
+  "https://de.wikipedia.org/wiki/Jive",
+  "https://archive.org/details/smash-hits-1980-10-16"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "45bafbb6cb7852d7bbc27a06163661dc2c8acd33f8e95115e84a65f62101d75c",
+ "hero_checked": null
+}

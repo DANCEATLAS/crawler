@@ -195,5 +195,18 @@
   ],
   "distinctive_method": "The teacher uses a full-body costume, which adds a unique visual element to the instruction."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-04T20:47:08Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a fitness or dance class routine performed in a costume",
+    "why": "The video teaches generic dance steps like step-touches and cross-steps, which are unrelated to the traditional Helston processional Furry Dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "one_reading"
+ }
 }

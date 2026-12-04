@@ -43,5 +43,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-04T20:47:36Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A solo female performance of Lavani in a studio setting.",
+    "why": "The dancer wears a traditional sari, performs to Marathi percussion music, and uses characteristic movements like handling the pallu and fast spinning turns.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

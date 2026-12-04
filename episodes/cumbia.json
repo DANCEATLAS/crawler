@@ -1,0 +1,878 @@
+{
+ "slug": "cumbia",
+ "name": "Cumbia",
+ "pack_version": "e2",
+ "built_at": "2026-12-04T21:12:57Z",
+ "researched_at": "2026-12-04T19:03:24Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A 'Maestra de Danza' from the Caribbean coast, authoritative but warm, emphasizing the 'voluptuousness' and respect of the dance.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Cumbia",
+   "cumbia colombiana",
+   "cumbiamba",
+   "cumba",
+   "pollera colorá"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Cumbia",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Flame of the Magdalena",
+     "This is Cumbia. 17th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (J4XPyvfThCQ)",
+     "Title card: Cumbia · Colombia · 17th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Cumbia originated in the 17th century in the Depresión Momposina region of Colombia.",
+     "It is a tri-ethnic blend: African drums, Indigenous flutes (gaitas and flauta de millo), and Spanish poetic forms.",
+     "Early records from 1821 describe 'cumbiambas' celebrated during the festival of St. John in Arjona."
+    ],
+    "on_screen": [
+     "Map: Colombia · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally a courtship ritual and sometimes associated with funeral rites in Indigenous traditions.",
+     "It represents the 'amorous conquest' and the history of racial mixing on the Colombian coast.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Traditional Dancing in Cartagena, Colombia -- Cumbia.webm (https://upload.wikimedia.org/wikipedia/commons/c/cb/Traditional_Dancing_in_Cartagena%2C_Colombia_--_Cumbia.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Couples dance in a circle around the musicians without touching.",
+     "The woman holds lit candles in her right hand to push the man away and her skirt in her left.",
+     "The man circles her, using a sombrero vueltiao to flirt and attempt a symbolic conquest.",
+     "Watch for El Alumbrado, Entrega del Sombrero."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (J4XPyvfThCQ)",
+     "Captions name each signature move as it appears",
+     "Formation: Circular; couples move counter-clockwise around the musicians."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The traditional ensemble includes the llamador (upbeat drum), alegre (improvisational drum), and tambora (bass drum).",
+     "Melodies are played on gaitas (hembra and macho) or the flauta de millo.",
+     "Listen for the Tambor alegre, Tambor llamador, Tambora, Gaita hembra.",
+     "The pulse is 4/4 at about 80 beats a minute.",
+     "A deep, earthy percussion base from the tambora and alegre is pierced by the high-pitched, haunting wail of the gaita flutes. The constant metallic rattle of the guache provides a shimmering texture over a steady, hypnotic 4/4 beat."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Pa gozá el carnaval — Cumbia Soledeña; Cumbia Sobre El Mar — Trio Serenata",
+     "Waveform or rhythm-pattern graphic: Binary subdivision with a distinctive 'galloping' feel created by the llamador on the upbeat."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Women wear long, ruffled skirts (polleras) with lace and sequins, flowers in the hair, and heavy makeup.",
+     "Men wear white shirts and pants, a red neckerchief, and a sombrero vueltiao.",
+     "Historically performed outdoors around a bonfire."
+    ],
+    "on_screen": [
+     "Image gallery: 6 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Composer José Barros, who founded the National Cumbia Festival; folklorist Delia Zapata Olivella; and the group Cumbia Soledeña, formed in 1877.",
+     "Variants include Cumbia Clásica (instrumental), Cumbiamba (includes accordion and singing), and international versions like Cumbia Villera (Argentina) and Cumbia Sonidera (Mexico).",
+     "Derived from the Bantu 'cumbé' dance."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Cumbia is child of Cumbia Villera: An Argentine variant emerging from urban slums in the 1990s.",
+     "Cumbia is child of Cumbia Sonidera: A Mexican variant focused on DJ culture and pitch-shifted vocals.",
+     "Cumbia is sibling of Porro: Another Caribbean Colombian rhythm often played by the same ensembles."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Woman: Sliding step (paso deslizado) keeping feet close to the ground as if shackled.",
+     "Woman: Right hand raised holding candles, left hand holding and waving the skirt.",
+     "Count it: 1-2-3 / 5-6-7 / quick-quick-slow.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a dance of shackled ancestors and indigenous flutes became the heartbeat of a continent.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic sliding step",
+   "level": "The Pulse",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic sliding step.",
+      "Level: The Pulse. Difficulty of the dance overall: beginner.",
+      "Your instructor: A 'Maestra de Danza' from the Caribbean coast, authoritative but warm, emphasizing the 'voluptuousness' and respect of the dance."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Woman: Erect, regal, hips swaying subtly. Man: Slightly leaned forward, more mobile and expressive.",
+      "Woman: Right arm raised holding candles; left hand holding the skirt. Man: One hand on the hat, the other often behind the back or gesturing.",
+      "Marked hip movement (cadereo) in rhythm with the drums, especially in the woman's movement."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3 / 5-6-7 / quick-quick-slow. The meter is 4/4.",
+      "Rhythm pattern: Binary subdivision with a distinctive 'galloping' feel created by the llamador on the upbeat..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 56 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Woman: Sliding step (paso deslizado) keeping feet close to the ground as if shackled.",
+      "Step 2: Woman: Right hand raised holding candles, left hand holding and waving the skirt.",
+      "Footwork from the sources: Sliding steps (paso deslizado); the woman's feet barely lift from the floor, creating a smooth gliding motion.",
+      "Drill: Weight shifting on beats 1 and 3"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 / 5-6-7 / quick-quick-slow",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Man: Circling the woman with wider, more athletic steps.",
+      "Step 4: Man: Flirting with the sombrero, taking it off and offering it or fanning the woman.",
+      "Drill: The 'shackle slide' across the floor"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 / 5-6-7 / quick-quick-slow",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintaining hip sway while sliding"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid touching the partner; avoid lifting feet too high (should be a slide)."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'faldeo' (skirt waving) and candle-holding gestures while seated; use rhythmic foot tapping. · For children: The 'Candle Tag': children try to circle a partner without getting 'touched' by the imaginary light."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'faldeo' (skirt waving) and candle-holding gestures while seated; use rhythmic foot tapping.",
+      "For children: The 'Candle Tag': children try to circle a partner without getting 'touched' by the imaginary light."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3 / 5-6-7 / quick-quick-slow.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 80 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic sliding step.",
+      "Originally a courtship ritual and sometimes associated with funeral rites in Indigenous traditions.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Coordinate hands and skirt",
+   "level": "The Props",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Coordinate hands and skirt.",
+      "Level: The Props. Difficulty of the dance overall: beginner.",
+      "Your instructor: A 'Maestra de Danza' from the Caribbean coast, authoritative but warm, emphasizing the 'voluptuousness' and respect of the dance."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Woman: Erect, regal, hips swaying subtly. Man: Slightly leaned forward, more mobile and expressive.",
+      "Woman: Right arm raised holding candles; left hand holding the skirt. Man: One hand on the hat, the other often behind the back or gesturing.",
+      "Marked hip movement (cadereo) in rhythm with the drums, especially in the woman's movement."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3 / 5-6-7 / quick-quick-slow. The meter is 4/4.",
+      "Rhythm pattern: Binary subdivision with a distinctive 'galloping' feel created by the llamador on the upbeat..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 56 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Woman: Sliding step (paso deslizado) keeping feet close to the ground as if shackled.",
+      "Step 2: Woman: Right hand raised holding candles, left hand holding and waving the skirt.",
+      "Drill: Holding the candle bundle steady at eye level"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 / 5-6-7 / quick-quick-slow",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Man: Circling the woman with wider, more athletic steps.",
+      "Step 4: Man: Flirting with the sombrero, taking it off and offering it or fanning the woman.",
+      "El Alumbrado: The woman holds the lit candles toward the man to keep him at a distance.",
+      "Entrega del Sombrero: The man attempts to place his hat on the woman's head.",
+      "Drill: The 'skirt wave' (faldeo) in the left hand"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 / 5-6-7 / quick-quick-slow",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: The man's hat-work and circling paths"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid touching the partner; avoid lifting feet too high (should be a slide)."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'faldeo' (skirt waving) and candle-holding gestures while seated; use rhythmic foot tapping. · For children: The 'Candle Tag': children try to circle a partner without getting 'touched' by the imaginary light."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'faldeo' (skirt waving) and candle-holding gestures while seated; use rhythmic foot tapping.",
+      "For children: The 'Candle Tag': children try to circle a partner without getting 'touched' by the imaginary light."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3 / 5-6-7 / quick-quick-slow.",
+      "Full tempo, the whole sequence, twice. Formation: Circular; couples move counter-clockwise around the musicians."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 80 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Coordinate hands and skirt.",
+      "Composer José Barros, who founded the National Cumbia Festival; folklorist Delia Zapata Olivella; and the group Cumbia Soledeña, formed in 1877.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute the non-contact dialogue",
+   "level": "The Courtship",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute the non-contact dialogue.",
+      "Level: The Courtship. Difficulty of the dance overall: beginner.",
+      "Your instructor: A 'Maestra de Danza' from the Caribbean coast, authoritative but warm, emphasizing the 'voluptuousness' and respect of the dance."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Woman: Erect, regal, hips swaying subtly. Man: Slightly leaned forward, more mobile and expressive.",
+      "Woman: Right arm raised holding candles; left hand holding the skirt. Man: One hand on the hat, the other often behind the back or gesturing.",
+      "Marked hip movement (cadereo) in rhythm with the drums, especially in the woman's movement."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3 / 5-6-7 / quick-quick-slow. The meter is 4/4.",
+      "Rhythm pattern: Binary subdivision with a distinctive 'galloping' feel created by the llamador on the upbeat..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 56 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Man: Circling the woman with wider, more athletic steps.",
+      "Step 2: Man: Flirting with the sombrero, taking it off and offering it or fanning the woman.",
+      "Drill: The woman's defensive turn with candles"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 / 5-6-7 / quick-quick-slow",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "El Alumbrado: The woman holds the lit candles toward the man to keep him at a distance.",
+      "Entrega del Sombrero: The man attempts to place his hat on the woman's head.",
+      "Drill: The man's 'conquest' circle"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 / 5-6-7 / quick-quick-slow",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintaining the circle formation as a group"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid touching the partner; avoid lifting feet too high (should be a slide)."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'faldeo' (skirt waving) and candle-holding gestures while seated; use rhythmic foot tapping. · For children: The 'Candle Tag': children try to circle a partner without getting 'touched' by the imaginary light."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'faldeo' (skirt waving) and candle-holding gestures while seated; use rhythmic foot tapping.",
+      "For children: The 'Candle Tag': children try to circle a partner without getting 'touched' by the imaginary light."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3 / 5-6-7 / quick-quick-slow.",
+      "Full tempo, the whole sequence, twice. Formation: Circular; couples move counter-clockwise around the musicians."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 80 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the non-contact dialogue.",
+      "Derived from the Bantu 'cumbé' dance.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 80,
+  "meter": "4/4",
+  "rhythm_pattern": "Binary subdivision with a distinctive 'galloping' feel created by the llamador on the upbeat.",
+  "instruments": [
+   "Tambor alegre",
+   "Tambor llamador",
+   "Tambora",
+   "Gaita hembra",
+   "Gaita macho",
+   "Flauta de millo",
+   "Guache",
+   "Maracas"
+  ],
+  "vocal_style": "Responsorial (call and response) in modern versions; traditionally instrumental.",
+  "musical_form": "Strophic with instrumental interludes; often two verses and a refrain.",
+  "mood": [
+   "hypnotic",
+   "sensual",
+   "festive",
+   "melancholic"
+  ],
+  "sound_description": "A deep, earthy percussion base from the tambora and alegre is pierced by the high-pitched, haunting wail of the gaita flutes. The constant metallic rattle of the guache provides a shimmering texture over a steady, hypnotic 4/4 beat.",
+  "listen_before_composing": [
+   "Pa gozá el carnaval — Cumbia Soledeña",
+   "Cumbia Sobre El Mar — Trio Serenata"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Cumbia (Colombia). Meter 4/4. Tempo about 80 bpm. Rhythm pattern: Binary subdivision with a distinctive 'galloping' feel created by the llamador on the upbeat.. Instruments: Tambor alegre, Tambor llamador, Tambora, Gaita hembra, Gaita macho, Flauta de millo, Guache, Maracas. Vocal style: Responsorial (call and response) in modern versions; traditionally instrumental.. Form: Strophic with instrumental interludes; often two verses and a refrain.. Mood: hypnotic, sensual, festive, melancholic. It should sound like this: A deep, earthy percussion base from the tambora and alegre is pierced by the high-pitched, haunting wail of the gaita flutes. The constant metallic rattle of the guache provides a shimmering texture over a steady, hypnotic 4/4 beat. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 56
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 80
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "J4XPyvfThCQ",
+   "checked_by_vision_model": true,
+   "title": "Una cumbia Sabrosona #kingsdelwepa #cumbia #dance #wepa #latindance #pasosprohibidos"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Women wear long, ruffled skirts (polleras) with lace and sequins, flowers in the hair, and heavy makeup. Men wear white shirts and pants, a red neckerchief, and a sombrero vueltiao. Historically performed outdoors around a bonfire.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ACasa_de_jose_barros_sede_de_la_corporacion_festival_de_la_cumbia.JPG",
+    "https://commons.wikimedia.org/wiki/File%3AMonumento_a_la_cumbia.JPG",
+    "https://commons.wikimedia.org/wiki/File%3AFotogirateleton.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Casa_de_jose_barros_sede_de_la_corporacion_festival_de_la_cumbia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Casa_de_jose_barros_sede_de_la_corporacion_festival_de_la_cumbia.JPG/1280px-Casa_de_jose_barros_sede_de_la_corporacion_festival_de_la_cumbia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "No machine-readable author provided. Joseacuario assumed (based on copyright claims). / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACasa_de_jose_barros_sede_de_la_corporacion_festival_de_la_cumbia.JPG",
+    "description": "Casa de el Maestro Jose Benito Barros Palomino, el mas grande compositor de colombia, nacido en El Banco (Magdalena)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Monumento_a_la_cumbia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Monumento_a_la_cumbia.JPG/1280px-Monumento_a_la_cumbia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "No machine-readable author provided. Joseacuario assumed (based on copyright claims). / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMonumento_a_la_cumbia.JPG",
+    "description": "El Banco es llamada la ciudad imperio de la cumbia, este es un monumento a ese ritmo caribeño"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Fotogirateleton.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Fotogirateleton.JPG/1280px-Fotogirateleton.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Inuyasha iqq / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFotogirateleton.JPG",
+    "description": "La Sonora de Tommy Rey en la gira de la Teletón Chile."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Bailando_Cumbia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Bailando_Cumbia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Luis Pérez / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABailando_Cumbia.jpg",
+    "description": "Niños bailando cumbia en San Pelayo, Cordoba. Colombia"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Gaiteros_en_el_Festival_del_Porro%2C_Colombia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/54/Gaiteros_en_el_Festival_del_Porro%2C_Colombia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Luis Pérez / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGaiteros_en_el_Festival_del_Porro%2C_Colombia.jpg",
+    "description": "Niños Gaiteros en el Festival del Porro, Cordoba. Colombia."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Cumbia_across_Latin_America.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/03/Cumbia_across_Latin_America.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Eglagoon / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACumbia_across_Latin_America.jpg",
+    "description": "The main Cumbia regions accross the continent"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Traditional Dancing in Cartagena, Colombia -- Cumbia.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Traditional_Dancing_in_Cartagena%2C_Colombia_--_Cumbia.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "MrPiettu / Wikimedia Commons / CC BY 3.0"
+   }
+  ],
+  "motifs": [
+   "Flickering candle flames against dark skin",
+   "Swirling white and red skirts",
+   "The texture of the 'sombrero vueltiao' weave",
+   "Hands striking the skin of a tambor alegre"
+  ],
+  "costume_notes": "Women wear long, ruffled skirts (polleras) with lace and sequins, flowers in the hair, and heavy makeup. Men wear white shirts and pants, a red neckerchief, and a sombrero vueltiao. Historically performed outdoors around a bonfire.",
+  "setting_notes": "Originally a courtship ritual and sometimes associated with funeral rites in Indigenous traditions. It represents the 'amorous conquest' and the history of racial mixing on the Colombian coast.",
+  "map": {
+   "country": "Colombia",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3 / 5-6-7 / quick-quick-slow",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, back",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "quick quick slow",
+   "accent",
+   "turn face the back",
+   "push your body back to center"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "full_demo",
+   "breakdown",
+   "music_practice"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Cumbia Basic Step",
+    "counts": "1-2-3, 5-6-7",
+    "description": "Rock back and step in place with quick-quick-slow rhythm."
+   },
+   {
+    "name": "Side to Side Basic Step",
+    "counts": "1-2-3, 5-6-7",
+    "description": "Step side to side accenting beats 5 and 7."
+   }
+  ]
+ },
+ "gaps": [
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cumbia_(Colombia)",
+  "https://www.wikidata.org/wiki/Q723418",
+  "https://es.wikipedia.org/wiki/Cumbia_(Colombia)",
+  "https://fr.wikipedia.org/wiki/Cumbia",
+  "https://pt.wikipedia.org/wiki/Cúmbia",
+  "https://de.wikipedia.org/wiki/Cumbia"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "4631a8904f19c8ed7d1f2c2da4f8ddeee10e268043ce4909246af52baaf2fe89",
+ "hero_checked": "pass"
+}

@@ -1,8 +1,8 @@
 # Kapa o Pango — episode pack
 
-*Status: withheld-chapters · built 2026-12-03 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-04 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A respectful Māori cultural and sporting educator who emphasizes intent, dignity, and protocol.
@@ -21,7 +21,7 @@ MUSIC: theme (30 s)
 NARRATION: Kapa o Pango was composed by Derek Lardelli and premiered on August 27, 2005, at Carisbrook stadium in Dunedin before a test match against South Africa, led by captain Tana Umaga.
 NARRATION: It was designed to reflect modern multicultural New Zealand and Polynesian cultural influences, serving as a special-occasion haka alongside Ka Mate.
 ON SCREEN: Map: New Zealand · Oceania
-ON SCREEN: Image — MISSING
+ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -54,10 +54,9 @@ NEEDS: tempo
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Performed on international rugby pitches prior to match kick-off, with players wearing official All Blacks black playing uniforms.
 NARRATION: In 2023, the leader carried a wooden hoe (canoe paddle) during World Cup performances.
-ON SCREEN: Images — MISSING
+ON SCREEN: Image gallery: 4 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
-NEEDS: images
 
 ### 7. The people (60 s) · `people`
 NARRATION: Derek Lardelli (composer), Tana Umaga (first leader/captain in 2005), Keven Mealamu, and Aaron Smith.
@@ -100,7 +99,7 @@ Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric onl
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'I3gbneDt-S4', 'checked_by_vision_model': True, 'title': 'All Blacks haka vs Australia (Kapa o Pango)'}
-Images: 0 licensed
+Images: 4 licensed — Like tears in rain / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Like tears in rain / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Like tears in rain / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Like tears in rain / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Silver fern emblems on black jerseys., Intense eye contact and facial expressions (pūkana)., Stadium floodlights illuminating heavy grass pitch.
 Costume notes: Performed on international rugby pitches prior to match kick-off, with players wearing official All Blacks black playing uniforms. In 2023, the leader carried a wooden hoe (canoe paddle) during World Cup performances.
@@ -109,9 +108,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 34 tutorial(s) of the ritual-sacred family studied · videos studied: 34
+Source: 40 tutorial(s) of the ritual-sacred family studied · videos studied: 40
 Counting: count the unmetered vocal chant with strict percussive rhythm bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag
+Cues: 1-2-3-4; uno dos; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
 
 Sources (5): https://en.wikipedia.org/wiki/Kapa_o_Pango; https://www.wikidata.org/wiki/Q786497; https://es.wikipedia.org/wiki/Haka_(deporte); https://fr.wikipedia.org/wiki/Kapa_o_Pango; https://it.wikipedia.org/wiki/Kapa_o_Pango

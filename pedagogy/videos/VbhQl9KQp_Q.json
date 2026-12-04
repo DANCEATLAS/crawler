@@ -5,54 +5,68 @@
  "title": "Ballet Partnering Basics: Balance & Support | Pas de Deux Tips: Episode 1",
  "channel": "Kathryn Morgan",
  "viewer_ratio": 3.0,
- "analysed_at": "2026-11-04T19:20:28Z",
+ "analysed_at": "2026-12-04T19:49:38Z",
  "url": "https://www.youtube.com/watch?v=VbhQl9KQp_Q",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The teacher provides clear, technical instructions while emphasizing the importance of safety and partnership. He uses demonstrations with students to illustrate both correct and incorrect techniques.",
+  "teacher_style": "The teacher provides clear, technical instructions while emphasizing the importance of partnership and safety. He uses demonstrations with students to illustrate his points and maintains a professional, encouraging tone.",
   "language": "English",
   "level": "advanced",
   "lesson_structure": [
    {
     "t": "0:00",
     "segment": "intro",
-    "note": "Introduction of the series and the instructor."
+    "note": "Introduction of the teacher and the series."
    },
    {
     "t": "1:10",
     "segment": "other",
-    "note": "Student introductions."
+    "note": "Introduction of the four student dancers."
    },
    {
-    "t": "1:36",
+    "t": "1:35",
     "segment": "context",
-    "note": "Prerequisites for learning pas de deux."
+    "note": "Explanation of the prerequisites for pas de deux."
    },
    {
-    "t": "2:12",
+    "t": "2:11",
     "segment": "breakdown",
-    "note": "Explanation of weight distribution and hand placement."
+    "note": "Demonstration of weight support in sous-sus."
    },
    {
-    "t": "5:54",
-    "segment": "mistakes",
-    "note": "Demonstration of incorrect technique."
+    "t": "3:22",
+    "segment": "breakdown",
+    "note": "Explanation of hand placement and support."
    },
    {
-    "t": "7:16",
-    "segment": "music_practice",
-    "note": "Practice with music."
+    "t": "4:42",
+    "segment": "breakdown",
+    "note": "Explanation of footwork and counting."
+   },
+   {
+    "t": "7:15",
+    "segment": "follow_along",
+    "note": "Students practice the steps with music."
    }
   ],
   "counting_scheme": "2 counts off, 2 counts on",
   "cues": [
    "Hold your placement",
-   "Stay straight as a board",
-   "Lift up in your lower abs",
+   "Floating ribs",
+   "Don't grab or grip",
    "Change feet"
   ],
   "metaphors": [
-   "Stay straight as a board"
+   "She's going to stay straight as a board"
   ],
   "demonstration": {
    "angles": [
@@ -65,23 +79,26 @@
    "repetitions_per_step": null
   },
   "common_mistakes": [
-   "Trying to stay on leg by yourself"
+   "Trying to stay on leg by oneself",
+   "Grabbing or gripping the partner"
   ],
   "safety": [
-   "People can roll their ankles if they get uncomfortable",
-   "It becomes very dangerous if you are not strong in your point work"
+   "Do not attempt this work without at least two years on pointe or being 12 years or older.",
+   "Roll ankles if uncomfortable.",
+   "Be strong in pointework to avoid danger."
   ],
   "steps_taught": [
    {
-    "name": "Soutenu balance",
+    "name": "Sous-sus balance",
     "counts": "2 counts off, 2 counts on",
-    "description": "A balance where the partner is taken off and on their legs."
+    "description": "A balance where the partner is taken off their legs and back on."
    }
   ],
   "absorbability": {
    "what_works": [
     "Clear verbal explanations",
-    "Demonstrations of both correct and incorrect techniques"
+    "Demonstrations with students",
+    "Focus on specific technical details like hand placement"
    ],
    "what_hinders": [
     "The advanced nature of the dance style"
@@ -97,43 +114,62 @@
     "text": "You don't want to grab or grip, right? You're taking them gently in your palms."
    },
    {
-    "t": "5:15",
+    "t": "5:16",
     "text": "I don't necessarily care how you look in the beginning."
    },
    {
-    "t": "5:45",
-    "text": "The woman's job in classical pas de deux is to maintain that placement no matter what."
+    "t": "5:25",
+    "text": "The most important thing is you take care of your partners that are on point."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 235,
+    "end_s": 245,
+    "topic": "movement",
+    "observation": "The teacher demonstrates a sous-sus balance with a student, showing hand placement on the waist.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
    },
    {
-    "t": "7:43",
-    "text": "Notice they're only taking them off as much as the ladies can control."
+    "start_s": 335,
+    "end_s": 345,
+    "topic": "movement",
+    "observation": "The teacher demonstrates hand placement from the side, emphasizing support without gripping.",
+    "viewpoint": "side",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 445,
+    "end_s": 455,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the footwork and weight transfer required for the partner.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
    }
-  ]
+  ],
+  "distinctive_method": "The teacher explicitly demonstrates the 'wrong' way to perform a move to highlight the necessity of proper partnership and support."
  },
+ "attempts": 2,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-11-30T03:04:28Z",
+  "asked_at": "2026-12-04T20:07:33Z",
   "window": {
-   "start_s": 112,
-   "end_s": 592,
+   "start_s": 111,
+   "end_s": 591,
    "resolution": "low"
   },
   "human_verified": false,
   "readings": [
    {
-    "teaches_steps": true,
-    "counts_aloud": true,
-    "counting": "2-8",
-    "steps": [
-     {
-      "t": "7:20",
-      "name": "sus-sous balance",
-      "counts": "2-8",
-      "feet": "right foot in front in sus-sous, then legs open off balance to right and left",
-      "body": "arms in first position, maintaining placement while partner supports weight off legs"
-     }
-    ],
-    "pattern": "Two counts off, two counts on, alternating sides",
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
     "cannot_tell": "",
     "model": "gemini-3.5-flash-lite"
    },
@@ -144,66 +180,60 @@
     "steps": [
      {
       "t": "7:19",
-      "name": "Plié and sous-sus",
-      "counts": "2 counts off / 2 counts on",
-      "feet": "Plié in 5th position, then rise to sous-sus",
-      "body": "Arms in 1st position"
+      "name": "plié",
+      "counts": "2 counts",
+      "feet": "both feet in first position, knees bend",
+      "body": "arms in first position"
+     },
+     {
+      "t": "7:21",
+      "name": "soutenu",
+      "counts": "2 counts",
+      "feet": "both feet in first position, rise to toes",
+      "body": "arms in first position"
      },
      {
       "t": "7:23",
-      "name": "Side-to-side balance",
+      "name": "side-to-side",
       "counts": "2 counts off / 2 counts on",
-      "feet": "Step to the side, then back to 5th position",
-      "body": "Partner supports the dancer's waist"
+      "feet": "one foot steps to the side, other foot lifts",
+      "body": "partner supports the dancer's waist"
      },
      {
       "t": "7:47",
-      "name": "Change feet",
-      "counts": "2 counts off / 2 counts on",
-      "feet": "Change feet to the other side",
-      "body": "Arms in 1st position"
+      "name": "change feet",
+      "counts": "2 counts",
+      "feet": "switch which foot is in front",
+      "body": "arms in first position"
      },
      {
-      "t": "7:54",
-      "name": "Side-to-side balance",
-      "counts": "2 counts off / 2 counts on",
-      "feet": "Step to the side, then back to 5th position",
-      "body": "Partner supports the dancer's waist"
+      "t": "8:11",
+      "name": "plié",
+      "counts": "2 counts",
+      "feet": "both feet in first position, knees bend",
+      "body": "arms in first position"
      },
      {
-      "t": "8:06",
-      "name": "Forward and back",
+      "t": "9:20",
+      "name": "side-to-side",
       "counts": "2 counts off / 2 counts on",
-      "feet": "Step forward and back",
-      "body": "Partner supports the dancer's waist"
+      "feet": "one foot steps to the side, other foot lifts",
+      "body": "partner's hands shift to the front of the dancer's hips"
      },
      {
-      "t": "8:10",
-      "name": "Plié and finish",
-      "counts": "2 counts off / 2 counts on",
-      "feet": "Plié in 5th position",
-      "body": "Arms in 1st position"
+      "t": "9:40",
+      "name": "back",
+      "counts": "2 counts",
+      "feet": "one foot steps back, other foot lifts",
+      "body": "partner's hands shift to the dancer's lower back"
      }
     ],
-    "pattern": "The basic pattern is a sequence of balances to the side, forward, and back, with a change of feet, repeated as needed.",
-    "cannot_tell": "The exact tempo of the music is not specified, and the full sequence of the dance is not shown.",
+    "pattern": "The steps are performed in a sequence of plié, soutenu, side-to-side, and back, with the partner adjusting their hand placement to support the dancer's weight.",
+    "cannot_tell": "The exact tempo of the music is not specified, and the video does not show the full body of the dancers at all times.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "likeness": 0.0,
-  "status": "differ"
- },
- "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T04:19:16Z",
-  "readings": [
-   {
-    "verdict": "this_dance",
-    "shows": "Technical instruction on ballet partnering and support for pas de deux.",
-    "why": "The video teaches fundamental partnering techniques specifically for classical pas de deux, focusing on balance, support, and placement between a male and female dancer.",
-    "model": "gemini-3.1-flash-lite"
-   }
-  ],
-  "verdict": "this_dance"
+  "status": "differ",
+  "likeness": 0.0
  }
 }

@@ -1,6 +1,6 @@
 {
  "slug": "butoh",
- "qc_at": "2026-12-03T13:09:29Z",
+ "qc_at": "2026-12-04T19:30:44Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'spirit'] read=None"
+   "detail": "sacred=False cues=['ritual', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -103,14 +103,13 @@
   "verdict": "publish",
   "notes": "Comprehensive, highly accurate profile of Butoh dance theatre. Strong historical grounding in Tatsumi Hijikata and Kazuo Ohno. Teaching fields appropriately reflect the improvisational, image-based nature of the form."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
- "restriction": null,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "banned_phrasing",
-  "judge_score=9.55",
-  "sacred"
+  "judge_score=9.55"
  ],
  "citation": {
   "claims": 6,

@@ -153,16 +153,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:36:49Z",
+  "asked_at": "2026-12-04T20:43:19Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "a TikTok dance routine",
     "why": "The video teaches a modern TikTok choreography, not the 1970s funk style of Electric Boogaloo.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "TikTok dance tutorial",
+    "why": "The video title uses 'electric boogaloo' as a sequel joke for a TikTok dance learning session, not the funk street dance.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
+  "verdict": "another"
  },
  "status_before_identity": "ok"
 }

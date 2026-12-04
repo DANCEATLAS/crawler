@@ -50,5 +50,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-04T20:51:46Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Sukhishvili performing Georgian Khanjluri dance",
+    "why": "The video title explicitly names Khanjluri and features the Sukhishvili ensemble performing traditional Georgian male choreography with characteristic costumes and music.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

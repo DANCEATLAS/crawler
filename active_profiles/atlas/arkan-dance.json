@@ -1,0 +1,159 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Heavy stamping that might hurt feet",
+          "Carrying real shepherd's axes"
+        ],
+        "counts": "1-2-3-Hop!",
+        "duration_minutes": "3",
+        "game_version": "The 'Lasso Game': children try to keep the circle perfectly round while the leader speeds up the music."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Hops",
+          "Jumps",
+          "Rapid weight shifts",
+          "Shoulder-locking if balance is compromised"
+        ],
+        "counts": "Keep a slow 1-2-3-4 count.",
+        "seated_version": "Perform the side-cross-side foot taps while seated, lifting the knee gently instead of hopping.",
+        "standing_version": "Perform the steps while holding onto a sturdy barre or chair back for balance instead of locking shoulders.",
+        "tempo_and_range": "Reduce tempo by 40%; limit knee lift to a comfortable height below the hip."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms extended horizontally, resting on the shoulders of the adjacent dancers to form a solid chain",
+      "difficulty": "intermediate",
+      "footwork": "Lateral travel to the right using a three-step sequence followed by a high-knee lift/hop",
+      "formation_and_space": "A tight circle or semi-circle rotating around a central point (traditionally a fire)",
+      "hips_and_torso": "Stable and facing the center of the circle; movement is concentrated in the legs",
+      "levels_and_jumps": "Frequent hops on one leg with the other leg raised to hip level",
+      "partnering": "Collective partnering through the shoulder-grip; no individual pairs",
+      "posture": "Upright and proud, chest out, with weight slightly forward on the balls of the feet",
+      "signature_moves": [
+        {
+          "description": "Side-step, cross-behind, side-step, and a high-knee hop",
+          "name": "Arkan Step"
+        }
+      ],
+      "tempo_feel": "Starts at a steady march and builds to a frenetic, high-energy pace",
+      "what_to_avoid": "Breaking the shoulder-to-shoulder connection or losing the synchronized rhythm of the stamps"
+    },
+    "music_profile": {
+      "instruments": [
+        "Violin",
+        "Cymbalom",
+        "Flute",
+        "Drums"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "energetic",
+        "warrior-like",
+        "driving",
+        "communal"
+      ],
+      "musical_form": "Repetitive melodic themes that build in intensity",
+      "reference_recordings": [
+        {
+          "artist": "The Ukrainians",
+          "title": "Arkan"
+        },
+        {
+          "artist": "Lemon Bucket Orkestra",
+          "title": "Arkan"
+        }
+      ],
+      "rhythm_pattern": "Strong downbeat followed by a lighter upbeat, often accelerating",
+      "sound_description": "A fast-paced Carpathian folk sound dominated by driving violin melodies and a steady 2/4 percussive beat that mimics the stamping of feet.",
+      "tempo_bpm": "120-160",
+      "vocal_style": "Occasional rhythmic shouts or commands from the lead dancer"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step right foot to the side (or double stamp)",
+        "Cross left foot behind the right",
+        "Step right foot to the side again",
+        "Hop on the right foot while lifting the left knee high in front"
+      ],
+      "formation": "Men in a circle or semi-circle, arms on neighbors' shoulders",
+      "level_notes": "Requires significant lower body strength and coordination for the synchronized high-knee hops.",
+      "rhythm": "2/4 meter with a driving, percussive pulse"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "531929c4ad6d836203bc5d6ad26181d0c88644f408f9573b7a0695e21c89385d",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific vocal commands used by the lead dancer to signal transitions? Evidence needed: https://it.wikipedia.org/wiki/Arkan_(danza)"
+    ]
+  },
+  "id": "atlas:arkan-dance",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Arkan",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "2e421cd32bb604cf",
+      "next_evidence": "https://it.wikipedia.org/wiki/Arkan_(danza)",
+      "question": "What are the specific vocal commands used by the lead dancer to signal transitions?",
+      "source": "https://it.wikipedia.org/wiki/Arkan_(danza)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately recreate the interactive leadership role in a digital teaching environment."
+    }
+  ],
+  "research_file": "research_results/arkan-dance.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "arkan-dance",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Arkan_(dance)",
+    "https://www.wikidata.org/wiki/Q4791695",
+    "https://fr.wikipedia.org/wiki/Arkan_(danse)",
+    "https://it.wikipedia.org/wiki/Arkan_(danza)"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

@@ -1,6 +1,6 @@
 # Bachata (dance) — episode pack
 
-*Status: draft · built 2026-12-03 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a hero video; licensed images (3 needed)
 

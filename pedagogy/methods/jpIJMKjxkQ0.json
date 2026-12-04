@@ -6,7 +6,7 @@
  "teacher": "Bachata Dance Academy",
  "teacher_key": "bachata-dance-academy",
  "teacher_score": 57.0,
- "analysed_at": "2026-11-19T20:45:26Z",
+ "analysed_at": "2026-12-04T19:44:59Z",
  "url": "https://www.youtube.com/watch?v=jpIJMKjxkQ0",
  "comments_read": 60,
  "schema": 3,
@@ -17,89 +17,99 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teachers demonstrate basic salsa footwork facing away from the camera, break down counts and weight shifts in small chunks, and gradually add forward, side, and cumbia variations.",
-  "signature": "They face away from the camera so the learner can directly mirror their left and right sides without flipping.",
+  "teacher_system": "The instructors break down basic salsa steps without a partner by starting from the feet and weight shifts, building up combinations slowly, and adding style tips.",
+  "signature": "They teach facing away from the camera so beginners can copy left and right directly without mental flipping.",
   "screen": {
    "views": [
     "front",
-    "back"
+    "back",
+    "mirror"
    ],
    "on_screen": [
-    "step_names"
+    "counts",
+    "step_names",
+    "captions"
    ],
    "editing": []
   },
   "practices": [
    {
     "tag": "mirror_view",
-    "t": "0:39",
-    "what": "Demonstrate the basic in place step facing away from the camera using the left foot first."
+    "t": "0:29",
+    "what": "The teachers turn their backs to the camera to demonstrate the steps so learners can easily follow along without mirroring confusion."
+   },
+   {
+    "tag": "chunking",
+    "t": "0:36",
+    "what": "The teacher breaks down the first basic step in place, starting with the left foot and focusing on weight shifts."
    },
    {
     "tag": "counts_and_rhythm",
-    "t": "1:32",
-    "what": "Count 1, 2, 3, 5, 6, 7 while explaining why step 4 and 8 are held without a step."
+    "t": "1:13",
+    "what": "The teacher explains the salsa counting structure (1, 2, 3, 5, 6, 7) and why counts 4 and 8 are held."
    },
    {
     "tag": "chunking",
-    "t": "2:10",
-    "what": "Break down the forward and back basic step slowly with weight shifts."
-   },
-   {
-    "tag": "repetition",
-    "t": "3:44",
-    "what": "Recap the basic in place and forward and back steps together in repeated follow-along rounds."
+    "t": "2:08",
+    "what": "The teacher introduces the forward and back basic step, demonstrating slowly with repetition."
    },
    {
     "tag": "chunking",
-    "t": "4:16",
-    "what": "Introduce the side to side basic step starting on the left foot."
+    "t": "4:08",
+    "what": "The teacher introduces the side-to-side basic step, breaking down the footwork and weight transfer."
    },
    {
     "tag": "chunking",
-    "t": "6:08",
-    "what": "Break down the open break step going back and forward."
+    "t": "6:03",
+    "what": "The teacher demonstrates the open break step going back and forward, repeating the counts for clarity."
    },
    {
     "tag": "chunking",
-    "t": "8:17",
-    "what": "Teach cumbia steps going back and forward with side weight shifts."
+    "t": "8:12",
+    "what": "The teacher introduces cumbia steps, breaking them down into back and forward variations."
+   },
+   {
+    "tag": "layering",
+    "t": "9:32",
+    "what": "The teacher shares the first of five helpful tips: moving the body with the foot rather than leading purely with the legs."
    }
   ],
   "adaptations": [
    {
+    "t": "1:07",
+    "difficulty": "Maintaining continuous motion or getting lost in weight shifts",
+    "adjustment": "Take a little pause before continuing to reset your weight transfer",
+    "kind": "slower"
+   },
+   {
     "t": "2:02",
-    "difficulty": "weight shift coordination",
-    "adjustment": "pause and practice the weight shift alone before continuing",
+    "difficulty": "Keeping up with the sequence of steps",
+    "adjustment": "Feel free to pause and practice at your own pace before moving on",
     "kind": "slower"
    },
    {
-    "t": "5:00",
-    "difficulty": "looking down at the feet",
-    "adjustment": "look down at the steps first to get used to where you are going, then look up later",
-    "kind": "mindset"
-   },
-   {
-    "t": "7:04",
-    "difficulty": "keeping up with the routine",
-    "adjustment": "rewind or pause the video to practice before moving on",
-    "kind": "slower"
+    "t": "3:02",
+    "difficulty": "Fine-tuning leg placement and styling details",
+    "adjustment": "Do not worry about small leg details or body movement yet; focus purely on the basic steps",
+    "kind": "easier"
    }
   ],
   "entry_points": [
    "feet_first",
-   "count_first"
+   "rhythm_first"
   ],
   "pace": {
    "talk_vs_move": "balanced",
-   "seconds_before_first_movement": 30,
+   "seconds_before_first_movement": 27,
    "pieces_taught": 5
   },
   "mentor": {
    "voice": [
     "patient",
     "warm",
-    "precise"
+    "precise",
+    "calm",
+    "direct"
    ],
    "beliefs": [
     {
@@ -116,13 +126,28 @@
      "t": "5:16",
      "belief": "It is okay to feel robotic at first, and with practice, the movement will improve.",
      "about": "how_people_learn"
+    },
+    {
+     "t": "9:15",
+     "belief": "Developing good habits from the beginning prevents practicing bad habits later on.",
+     "about": "how_people_learn"
     }
    ],
    "feelings": [
     {
+     "t": "2:55",
+     "feeling": "overwhelmed",
+     "response": "Do not worry about the details or different teaching variations; just focus on the basic steps for now."
+    },
+    {
      "t": "3:14",
      "feeling": "self_doubt",
      "response": "The teacher tells the learner not to worry about details like body movement or flavor, and to just focus on the steps."
+    },
+    {
+     "t": "5:11",
+     "feeling": "awkward",
+     "response": "It is okay to feel robotic right now; just get the steps down and practice will fix it later."
     },
     {
      "t": "5:11",
@@ -178,58 +203,48 @@
   "learner_voice": {
    "struggles": [
     {
-     "theme": "uncoordinated and clumsy",
-     "tag": "normalise_mistakes",
+     "theme": "Feeling uncoordinated and struggling with initial steps",
+     "tag": "other",
      "count": 4
     },
     {
-     "theme": "looking stiff",
-     "tag": "feel_and_groove",
-     "count": 2
-    },
-    {
-     "theme": "getting confused by facing opposite directions",
+     "theme": "Struggling with opposite directions and facing the camera",
      "tag": "mirror_view",
-     "count": 2
+     "count": 3
     }
    ],
    "clicked": [
     {
-     "theme": "facing away from the camera makes it so much easier to follow",
+     "theme": "Teachers facing away from the camera makes following much easier",
      "tag": "mirror_view",
-     "count": 8
+     "count": 5
     },
     {
-     "theme": "breaking things down into small clear steps",
+     "theme": "Breaking down steps into small, manageable chunks",
      "tag": "chunking",
-     "count": 7
-    },
-    {
-     "theme": "not needing a partner",
-     "tag": "body_adaptation",
-     "count": 2
+     "count": 3
     }
    ],
    "requests": [
     {
-     "theme": "more videos and next steps",
-     "tag": "reason_to_return",
+     "theme": "Looking forward to more salsa tutorial videos",
+     "tag": "other",
      "count": 2
     }
    ],
    "meant": [
     {
-     "theme": "feeling confident enough to finally try salsa dancing",
-     "tag": "quick_win",
-     "count": 6
+     "theme": "Finally feeling confident to learn salsa and dance basics",
+     "tag": "praise_and_expectancy",
+     "count": 8
     }
    ]
   },
-  "limits": "Partner connection and hand styling are not shown because this tutorial focuses entirely on solo footwork."
+  "limits": "The video focuses exclusively on solo footwork basics and does not show partner connection or full speed dancing with music in this excerpt."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-19T20:52:19Z",
   "attempts": 1,

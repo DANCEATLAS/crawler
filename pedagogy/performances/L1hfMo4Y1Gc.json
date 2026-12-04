@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "Outdoor patio at night, likely a restaurant or hotel, with a small stage for musicians.",
   "dancers": "Mixed group of men and women; solo, pairs, and small group.",
@@ -56,15 +56,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:34:47Z",
+  "asked_at": "2026-12-04T20:42:07Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "A general performance of various Cypriot folk dances including Zeimbekiko and Sousta.",
     "why": "The video shows a mix of dances and props like a tambourine, but lacks the specific sieve-and-wine-glass balancing act defined as Tatsia.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A medley of Cypriot dances including Zeimbekiko and Sousta with tambourines",
+    "why": "The video title and description mention Zeimbekiko and Sousta, and dancers use a tambourine instead of the required sieve with glasses for Tatsia.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
- }
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

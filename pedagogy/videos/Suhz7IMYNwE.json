@@ -115,16 +115,22 @@
  },
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-01T00:38:01Z",
+  "asked_at": "2026-12-04T20:37:50Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "Hip-hop choreography to a pop song",
     "why": "The video teaches hip-hop choreography to a Beyonce song, which is unrelated to the ballroom formation dance style described.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Hip-hop choreography tutorial to Beyoncé's song Formation",
+    "why": "The video teaches advanced hip-hop choreography to Beyoncé's song 'Formation', which is a music video dance rather than ballroom formation dancing.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
+  "verdict": "another"
  },
  "status_before_identity": "ok"
 }

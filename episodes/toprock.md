@@ -1,8 +1,8 @@
 # Toprock — episode pack
 
-*Status: draft · built 2026-12-03 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the costume & setting section; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable breaker with a focus on historical context and technical precision.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Art of the Entry: Mastering Toprock
 NARRATION: This is Toprock. Late 20th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (FCF1DUq1kUg)
 ON SCREEN: Title card: Toprock · United States · Late 20th century
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: The dance is performed entirely standing, focusing on intricate footw
 NARRATION: Dancers use these steps to express rhythm and style before moving into floor-based 'downrock' or 'powermoves'.
 NARRATION: Transitions to the floor are executed through specific movements called 'drops'.
 NARRATION: Watch for Indian Step, Crazy Rock.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (FCF1DUq1kUg)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Solo performance, typically used to enter the dance space.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -307,7 +307,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'FCF1DUq1kUg', 'checked_by_vision_model': True, 'title': 'How To Toprock Breaking Tutorial with B-Girl AT | Break Advice: The Fundamentals'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Archival footage of 1970s Bronx street dance., Close-ups of footwork patterns., Split-screen comparisons of Toprock and Uprock.
@@ -317,9 +317,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 119 tutorial(s) of the street-urban family studied · videos studied: 119
+Source: 117 tutorial(s) of the street-urban family studied · videos studied: 117
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; step touch; drop; one two three four; bend your knees; side to side; cross; one and two; let's go; lock your arms; heel toe; side step
+Cues: 5-6-7-8; step touch; drop; one two three four; bend your knees; cross; one and two; let's go; lock your arms; side step; slide to close; collect your legs
 
 Sources (5): https://en.wikipedia.org/wiki/Toprock; https://www.wikidata.org/wiki/Q3993542; https://fr.wikipedia.org/wiki/Toprock; https://pt.wikipedia.org/wiki/Toprock; https://it.wikipedia.org/wiki/Toprock

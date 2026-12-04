@@ -1,8 +1,8 @@
 # Cupid Shuffle — episode pack
 
-*Status: draft · built 2026-12-03 · judge 10.0 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 10.0 · 6/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a hero video; two or more connections
+**Gaps** (handed to the research queue): two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic social dance coordinator who emphasizes community and fun over technical perfection.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Dance That Fined the NFL
 NARRATION: This is Cupid Shuffle. 21st Century (2007).
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (E-b2r19QVSQ)
 ON SCREEN: Title card: Cupid Shuffle · United States · 21st Century (2007)
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Participants follow a 32-count sequence: four steps to the right, four steps to the left, four alternating heel touches, and an eight-count 'walk it out' section involving a 90-degree turn to the left to face a new wall.
 NARRATION: Watch for To the Right, Heel Touch, Walk it Out.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (E-b2r19QVSQ)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Dancers stand in rows, moving laterally and then rotating to face a new wall
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -320,7 +320,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: There is no specific costume; it is performed in whatever attire is appropriate for the social event, from casual wear to wedding attire. It is typically performed in open spaces or on dance floors in a grid formation.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'E-b2r19QVSQ', 'checked_by_vision_model': True, 'title': 'Watch This Police Officer Join Football Fans Dancing To Cupid Shuffle'}
 Images: 4 licensed — Cpl. Meg Murray / Wikimedia Commons / Public domain (Public domain); Spc. Zane Craig / Wikimedia Commons / Public domain (Public domain); U.S. Navy photo by Petty Officer 2nd Class Josh Cote / Wikimedia Commons / Public domain (Public domain); "Line Dancing" by Tobyotter is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/78428166@N00/3621264749 (CC BY 2.0)
 Footage: DANCE PARTY 2013! Lakeville North Cheer Invitational 10-26-13 - Cupid Cupid Shuffle — https://archive.org/details/DANCE_PARTY_2013_Lakeville_North_Cheer_Invitational_10-26-13_-_Cupid_Cupid_Shuffle; Teaching Cupid Shuffle — https://archive.org/details/teaching-cupid-shuffle; Dance Challenge with St. Louis Metropolitan Police Department and Nottingham School — https://archive.org/details/stltvmo-Dance_Challenge_with_St._Louis_Metropolitan_Police_Department_and_Nottingham_School
 Motifs: A crowded wedding dance floor, NFL players in a synchronized huddle, The Billboard chart graphic from 2007, A grid of dancers rotating 90 degrees simultaneously
@@ -330,9 +330,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 119 tutorial(s) of the street-urban family studied · videos studied: 119
+Source: 117 tutorial(s) of the street-urban family studied · videos studied: 117
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; step touch; drop; one two three four; bend your knees; side to side; cross; one and two; let's go; lock your arms; heel toe; side step
+Cues: 5-6-7-8; step touch; drop; one two three four; bend your knees; cross; one and two; let's go; lock your arms; side step; slide to close; collect your legs
 
 Sources (2): https://en.wikipedia.org/wiki/Cupid_Shuffle; https://www.wikidata.org/wiki/Q5194509

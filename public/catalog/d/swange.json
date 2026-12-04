@@ -308,40 +308,79 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "4NbDQsr8QEE",
+   "url": "https://www.youtube.com/watch?v=4NbDQsr8QEE",
+   "analysed_on": "2026-12-04",
+   "observation": {
+    "setting": "outdoor, dirt ground, in front of a building and a thatched-roof structure, likely a community or cultural event",
+    "dancers": "group of 6 women",
+    "formation_and_space": "circle formation, moving around the space",
+    "posture": "torso is often bent forward, knees are frequently bent in a deep squat or semi-squat position",
+    "footwork": "rhythmic stepping, often involving small jumps or shifts in weight while in a squatting position",
+    "arms_and_hands": "arms are held out to the sides or in front, hands hold white, fluffy, brush-like props",
+    "hips_and_torso": "fluid, undulating, and rhythmic movements of the torso and hips",
+    "partnering": "none",
+    "levels_jumps_turns": "frequent transitions between standing and deep squatting, small jumps, and rhythmic torso undulations",
+    "costume_and_props": "matching outfits with zebra-print tops and striped skirts, headpieces, and white, fluffy, brush-like props held in hands",
+    "cannot_infer": "the exact nature of the footwork is partially obscured by the dancers' long skirts and the camera angle",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "algaita horn"
+     ],
+     "vocals": "call and response",
+     "tempo_feel": "varied",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "dancers in a deep squat, moving in a circle with rhythmic, undulating torso movements"
+     },
+     {
+      "start_s": 30,
+      "end_s": 35,
+      "what": "dancers in a deep squat, moving their arms and props in a rhythmic, sweeping motion"
+     },
+     {
+      "start_s": 45,
+      "end_s": 50,
+      "what": "dancers in a deep squat, performing rhythmic, undulating torso movements while holding props"
+     },
+     {
+      "start_s": 220,
+      "end_s": 225,
+      "what": "dancers in a deep squat, moving their arms and props in a rhythmic, sweeping motion"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -351,6 +390,6 @@
   "polished": false,
   "file": "episodes/swange.json"
  },
- "fingerprint": "78aec31686b99f77",
- "updated": "2026-12-03"
+ "fingerprint": "3340143c82064822",
+ "updated": "2026-12-04"
 }

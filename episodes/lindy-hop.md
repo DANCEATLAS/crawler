@@ -1,6 +1,6 @@
 # Lindy Hop — episode pack
 
-*Status: draft · built 2026-12-03 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; what to avoid / common mistakes
 
@@ -76,7 +76,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. rock step
 NARRATION: triple step
-NARRATION: Count it: .
+NARRATION: Count it: rock-step triple-step step-step triple-step.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -105,7 +105,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: rock-step triple-step step-step triple-step.
 NARRATION: Rhythm pattern: chassé step and triple step / rock step.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -118,15 +118,17 @@ NARRATION: Step 1: rock step
 NARRATION: Step 2: triple step
 NARRATION: Footwork from the sources: Rock step and triple step, eight-count basic structure
 NARRATION: Drill: Practice the basic downward bounce with raised heels
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: rock-step triple-step step-step triple-step · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: breakaway swingout
 NARRATION: Drill: Execute the rock step and triple step timing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: rock-step triple-step step-step triple-step · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -145,7 +147,7 @@ OPTIONS: Seated or supported option: Seated rhythmic bounce matching the swing t
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: rock-step triple-step step-step triple-step.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -176,7 +178,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: rock-step triple-step step-step triple-step.
 NARRATION: Rhythm pattern: chassé step and triple step / rock step.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -188,9 +190,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: rock step
 NARRATION: Step 2: triple step
 NARRATION: Drill: Guide a partner using small pushes and pulls
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: rock-step triple-step step-step triple-step · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: breakaway swingout
@@ -200,6 +203,7 @@ NARRATION: Drill: Maintain the rectangular axis while rotating
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: rock-step triple-step step-step triple-step · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -218,7 +222,7 @@ OPTIONS: Seated or supported option: Seated rhythmic bounce matching the swing t
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: rock-step triple-step step-step triple-step.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular, rotating style on a rectangular and elongated axis, with jam circles for exhibition
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -249,7 +253,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: rock-step triple-step step-step triple-step.
 NARRATION: Rhythm pattern: chassé step and triple step / rock step.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -261,9 +265,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: triple step
 NARRATION: Step 2: breakaway swingout
 NARRATION: Drill: Enter and exit a cypher/jam circle smoothly
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: rock-step triple-step step-step triple-step · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: swingout: Defining move alternating open and closed positions with a rectangular axis.
@@ -272,6 +277,7 @@ NARRATION: Drill: Incorporate stylistic foot variations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: rock-step triple-step step-step triple-step · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -290,7 +296,7 @@ OPTIONS: Seated or supported option: Seated rhythmic bounce matching the swing t
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: rock-step triple-step step-step triple-step.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular, rotating style on a rectangular and elongated axis, with jam circles for exhibition
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -329,9 +335,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 34 tutorial(s) of the african-diaspora family studied · videos studied: 34
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: bend your knees; quick quick slow; short verbal cue the teacher repeats  8 words; 5-6-7-8-hold; lets build it up; now put them together; bend the knees; change the weight; turn on the heels; keep it small; 1-2-1-2; side to side
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: rock-step triple-step step-step triple-step
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: rock step; triple step; pop out; circle; charleston time
 
 Sources (6): https://en.wikipedia.org/wiki/Lindy_Hop; https://www.wikidata.org/wiki/Q1134329; https://es.wikipedia.org/wiki/Lindy_hop; https://fr.wikipedia.org/wiki/Lindy_hop; https://pt.wikipedia.org/wiki/Lindy_Hop; https://de.wikipedia.org/wiki/Lindy_Hop

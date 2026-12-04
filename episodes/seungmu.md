@@ -1,6 +1,6 @@
 # Seungmu — episode pack
 
-*Status: draft · built 2026-12-03 · judge 9.5 · 5/5 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 9.5 · 5/5 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections; what to avoid / common mistakes
 
@@ -78,7 +78,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Crouched start on the ground
 NARRATION: Slow expansion of motion
-NARRATION: Count it: .
+NARRATION: Count it: the teacher uses rhythmic vocalizations like 'dong-gi-dong' .
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: the teacher uses rhythmic vocalizations like 'dong-gi-dong' .
 NARRATION: Rhythm pattern: Eight cycles including yeombul, dodeuri, taryeong, jajin taryeong, gutgeori, dwit gutgeori, gujeong nori, and saesanjo..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -118,9 +118,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Crouched start on the ground
 NARRATION: Step 2: Slow expansion of motion
 NARRATION: Drill: Stillness practice
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: the teacher uses rhythmic vocalizations like 'dong-gi-dong'  · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rhythmic sleeve movements
@@ -128,6 +129,7 @@ NARRATION: Step 4: Drum-driven footwork transitions
 NARRATION: Drill: Basic sleeve extension
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: the teacher uses rhythmic vocalizations like 'dong-gi-dong'  · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -145,7 +147,7 @@ OPTIONS: Seated or supported option: Focus on upper body and sleeve movements wh
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: the teacher uses rhythmic vocalizations like 'dong-gi-dong' .
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -175,7 +177,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: the teacher uses rhythmic vocalizations like 'dong-gi-dong' .
 NARRATION: Rhythm pattern: Eight cycles including yeombul, dodeuri, taryeong, jajin taryeong, gutgeori, dwit gutgeori, gujeong nori, and saesanjo..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -186,9 +188,10 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Crouched start on the ground
 NARRATION: Step 2: Slow expansion of motion
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: the teacher uses rhythmic vocalizations like 'dong-gi-dong'  · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rhythmic sleeve movements
@@ -197,6 +200,7 @@ NARRATION: Sleeve expansion: Using long white sleeves to trace shapes like the g
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: the teacher uses rhythmic vocalizations like 'dong-gi-dong'  · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -214,7 +218,7 @@ OPTIONS: Seated or supported option: Focus on upper body and sleeve movements wh
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: the teacher uses rhythmic vocalizations like 'dong-gi-dong' .
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance; utilizes space to represent the four azimuths.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -244,7 +248,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: the teacher uses rhythmic vocalizations like 'dong-gi-dong' .
 NARRATION: Rhythm pattern: Eight cycles including yeombul, dodeuri, taryeong, jajin taryeong, gutgeori, dwit gutgeori, gujeong nori, and saesanjo..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -255,15 +259,17 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rhythmic sleeve movements
 NARRATION: Step 2: Drum-driven footwork transitions
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: the teacher uses rhythmic vocalizations like 'dong-gi-dong'  · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Sleeve expansion: Using long white sleeves to trace shapes like the galaxy or blooming flowers.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: the teacher uses rhythmic vocalizations like 'dong-gi-dong'  · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -281,7 +287,7 @@ OPTIONS: Seated or supported option: Focus on upper body and sleeve movements wh
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: the teacher uses rhythmic vocalizations like 'dong-gi-dong' .
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance; utilizes space to represent the four azimuths.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -318,9 +324,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 34 tutorial(s) of the ritual-sacred family studied · videos studied: 34
-Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; uno dos; stretch one and two; lift three and four; shift your weight; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; move your hips side to side; scrape it along the floor; remember to breathe; 1-2-3; 1 and 2; flag
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: the teacher uses rhythmic vocalizations like 'dong-gi-dong' 
+Demonstration: views used by most teachers: side; tempo progression: full
+Cues: dong-gi-dong; dong-dong-dong; dong-ta-dong
 
 Sources (3): https://en.wikipedia.org/wiki/Seungmu; https://www.wikidata.org/wiki/Q625558; https://es.wikipedia.org/wiki/Seungmu

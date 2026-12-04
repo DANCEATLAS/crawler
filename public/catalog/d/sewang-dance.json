@@ -463,25 +463,224 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
    }
   ],
   "via": {
+   "signature_moves": "lesson",
    "rhythm": "performance",
    "sound": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "j5RI0ZLA-FY",
+   "url": "https://www.youtube.com/watch?v=j5RI0ZLA-FY",
+   "title": "Belajar Tari Pendet, Yuk!",
+   "channel": "G.O.A. ria",
+   "analysed_on": "2026-12-04",
+   "level": "beginner",
+   "language": "Indonesian",
+   "parts": [
+    {
+     "t": "0:08",
+     "seconds": 8,
+     "segment": "breakdown",
+     "note": "The teacher explains the basic stance, 'Sirang Pade'."
+    },
+    {
+     "t": "0:53",
+     "seconds": 53,
+     "segment": "breakdown",
+     "note": "The teacher explains the hand position."
+    },
+    {
+     "t": "1:20",
+     "seconds": 80,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'Piles' foot movement."
+    },
+    {
+     "t": "2:23",
+     "seconds": 143,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'Angsel' movement."
+    },
+    {
+     "t": "2:58",
+     "seconds": 178,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'Ngangsel' movement."
+    },
+    {
+     "t": "3:28",
+     "seconds": 208,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'Nyeseh' movement."
+    },
+    {
+     "t": "4:04",
+     "seconds": 244,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'Ngeliyek' movement."
+    },
+    {
+     "t": "4:55",
+     "seconds": 295,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'Seldet' movement."
+    },
+    {
+     "t": "5:45",
+     "seconds": 345,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'Ngelung' movement."
+    },
+    {
+     "t": "6:27",
+     "seconds": 387,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'Ngereda' movement."
+    },
+    {
+     "t": "7:09",
+     "seconds": 429,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'Ngetek' movement."
+    },
+    {
+     "t": "7:44",
+     "seconds": 464,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'Ngumbang' movement."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Sirang Pade",
+     "description": "Basic stance with feet in a V-shape and knees bent."
+    },
+    {
+     "name": "Piles",
+     "description": "Foot movement involving lifting and rotating the heel."
+    },
+    {
+     "name": "Angsel",
+     "description": "A variation of Piles where the foot is lifted."
+    },
+    {
+     "name": "Ngangsel",
+     "description": "A movement involving lifting the foot and moving it forward."
+    },
+    {
+     "name": "Nyeseh",
+     "description": "A movement combining foot and hand motions."
+    },
+    {
+     "name": "Ngeliyek",
+     "description": "Head movement to the side while narrowing the eyes."
+    },
+    {
+     "name": "Seldet",
+     "description": "Eye movement from the center to the upper right and back."
+    },
+    {
+     "name": "Ngelung",
+     "description": "Arm movement with one arm extended and the other in front."
+    },
+    {
+     "name": "Ngereda",
+     "description": "Hand movement involving pushing and pulling motions."
+    },
+    {
+     "name": "Ngetek",
+     "description": "Simultaneous hand and foot movement."
+    },
+    {
+     "name": "Ngumbang",
+     "description": "Movement used at the beginning or end of the dance."
+    }
+   ],
+   "cues": [
+    "kaki bentuk V",
+    "posisi tangan sejajar dengan bahu",
+    "siku ditarik ke belakang",
+    "posisi kaki agem",
+    "pandangan mata ke depan"
+   ],
+   "images": [
+    "kaki diletakkan seperti huruf V"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions for each movement. She uses a calm and encouraging tone, often addressing the audience as 'kids'.",
+   "distinctive_method": "The teacher uses visual overlays to highlight specific body parts, such as feet, during the demonstration of movements.",
+   "what_works": [
+    "The teacher breaks down each movement into small, manageable parts.",
+    "The use of visual overlays helps clarify the foot positions."
+   ],
+   "what_hinders": [
+    "The lack of counting makes it difficult to understand the rhythm of the movements."
+   ],
+   "evidence": [
+    {
+     "start_s": 17,
+     "end_s": 25,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'Sirang Pade' stance with feet in a V-shape.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 57,
+     "end_s": 65,
+     "topic": "movement",
+     "observation": "The teacher shows the hand position parallel to the shoulders.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 133,
+     "end_s": 140,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'Piles' foot movement with a visual overlay.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 236,
+     "end_s": 244,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'Angsel' movement.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 425,
+     "end_s": 431,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'Ngeliyek' head movement.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "5qd2l_1Ol4E",
@@ -533,6 +732,6 @@
   "polished": false,
   "file": "episodes/sewang-dance.json"
  },
- "fingerprint": "83b99afd278e17ef",
- "updated": "2026-12-02"
+ "fingerprint": "d97632afc068e392",
+ "updated": "2026-12-04"
 }

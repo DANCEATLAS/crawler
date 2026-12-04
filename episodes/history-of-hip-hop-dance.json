@@ -1,0 +1,842 @@
+{
+ "slug": "history-of-hip-hop-dance",
+ "name": "History of hip-hop dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-04T21:12:57Z",
+ "researched_at": "2026-12-03T12:03:34Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An elder 'OG' who emphasizes history and 'flavor' over just technical tricks.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "History of hip-hop dance",
+   "hip-hop dance history",
+   "street dance history",
+   "b-boying history"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet History of hip-hop dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Architecture of the Break",
+     "This is History of hip-hop dance. Late 1960s to present."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: History of hip-hop dance · United States · Late 1960s to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Hip-hop dance began in the late 1960s and early 1970s.",
+     "In New York, breaking and uprock were created by African Americans and Latinos.",
+     "In California, locking, popping, and boogaloo (the funk styles) emerged."
+    ],
+    "on_screen": [
+     "Map: United States · North America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The dance served as a form of social expression and, in the case of uprock, a way to moderate gang violence by settling turf disputes through dance battles.",
+     "It is deeply communal, centered around 'crews' who develop routines and battle other groups to establish reputation and skill.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: BECOME YOUR DREAMS: THE HISTORY OF HIP HOP DANCE (https://archive.org/details/stmacma-BECOME_YOUR_DREAMS_-_THE_HISTORY_OF_HIP_HOP_DANCE)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is primarily improvisational and street-based.",
+     "Breaking starts with toprock (standing footwork) before moving to the floor for downrock, freezes, and power moves.",
+     "Locking involves rhythmic freezes or 'locks' in specific positions.",
+     "Watch for The Lock, Windmill."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: The cypher (circle) is the primary spatial arrangement for battles and improvisation."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The dance was originally performed to funk and soul records, specifically the 'breaks' where the melody drops out and the rhythm section dominates.",
+     "DJ Kool Herc used two turntables to loop these breaks.",
+     "Listen for the Turntables, Drum machine, Bass guitar, Synthesizer.",
+     "The pulse is 4/4 at about 90 beats a minute.",
+     "The sound is characterized by the 'break'—a section of a song where the melody drops out, leaving only the drums and bass to drive the rhythm. It is repetitive, percussive, and designed to keep the dancer in a continuous groove."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Get on the Good Foot — James Brown; Dancing Machine — The Jackson 5; (Hey You) The Rock Steady Crew — The Rock Steady Crew (1983)",
+     "Waveform or rhythm-pattern graphic: Heavy emphasis on the breakbeat; repetitive percussion loops."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Hip-hop dance is not studio-derived; it originated in urban neighborhoods, living rooms, hallways, and parties.",
+     "Early practitioners wore everyday street clothes that allowed for movement.",
+     "Settings included 'jams' in the Bronx and public venues like the Hollywood Wax Museum where early roboting was performed."
+    ],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures include DJ Kool Herc (the breakbeat), Don Campbell (locking), Boogaloo Sam (popping/boogaloo), and Richard 'Crazy Legs' Colón (Rock Steady Crew).",
+     "Groups like The Lockers and The Electric Boogaloos were essential in bringing these styles to the mainstream.",
+     "New York City is the home of breaking and uprock.",
+     "Influences include James Brown's dance style, 1970s martial arts films (Kung Fu), gymnastics, tap dance, Lindy hop, and salsa."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "History of hip-hop dance is child of Breaking: A core pillar of hip-hop dance originating in the Bronx.",
+     "History of hip-hop dance is child of Locking: A West Coast funk style integrated into the hip-hop canon.",
+     "History of hip-hop dance is influence of Uprock: Brooklyn style that influenced early breaking toprock."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Toprock (standing footwork to establish rhythm)",
+     "The Lock (freezing in a specific position with a slight bounce)",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a Bronx DJ and a few California innovators turned the 'pauses' in music into a global dance revolution.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Finding the breakbeat",
+   "level": "The Groove",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Finding the breakbeat.",
+      "Level: The Groove. Difficulty of the dance overall: advanced.",
+      "Your instructor: An elder 'OG' who emphasizes history and 'flavor' over just technical tricks."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Generally low center of gravity, relaxed but ready for explosive movement.",
+      "Used for balance in floor moves; expressive and rhythmic in locking and popping.",
+      "Rolling movements in boogaloo; rigid contractions in popping."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Heavy emphasis on the breakbeat; repetitive percussion loops..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 62 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Toprock (standing footwork to establish rhythm)",
+      "Step 2: The Lock (freezing in a specific position with a slight bounce)",
+      "Footwork from the sources: Varies from the rhythmic shuffles of uprock to the complex floor patterns of downrock.",
+      "Drill: Two-step toprock"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: The Pop (quick muscle contraction and relaxation)",
+      "Step 4: Downrock (floor-based footwork using hands for support)",
+      "Drill: Finding the 'one' in a funk loop"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Basic bounce"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid physical contact with opponents during battles; avoid touching the ground with the back in certain traditional styles unless performing a specific move."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on upper body 'locking' gestures and rhythmic arm 'pops' while seated. · For children: Musical Statues using 'The Lock'—freeze when the music stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on upper body 'locking' gestures and rhythmic arm 'pops' while seated.",
+      "For children: Musical Statues using 'The Lock'—freeze when the music stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 90 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Finding the breakbeat.",
+      "The dance served as a form of social expression and, in the case of uprock, a way to moderate gang violence by settling turf disputes through dance battles.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Introduction to Locking and Popping",
+   "level": "The Freeze",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Introduction to Locking and Popping.",
+      "Level: The Freeze. Difficulty of the dance overall: advanced.",
+      "Your instructor: An elder 'OG' who emphasizes history and 'flavor' over just technical tricks."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Generally low center of gravity, relaxed but ready for explosive movement.",
+      "Used for balance in floor moves; expressive and rhythmic in locking and popping.",
+      "Rolling movements in boogaloo; rigid contractions in popping."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Heavy emphasis on the breakbeat; repetitive percussion loops..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 62 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Freeze (holding a balanced, often acrobatic pose)",
+      "Drill: The wrist roll and lock"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "The Lock: A sudden freeze in a position, usually with the arms, before continuing movement.",
+      "Windmill: A power move where the dancer rolls their torso on the floor while spinning their legs in a V-shape.",
+      "Drill: Isolating the chest pop"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: The 'point' gesture"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid physical contact with opponents during battles; avoid touching the ground with the back in certain traditional styles unless performing a specific move."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on upper body 'locking' gestures and rhythmic arm 'pops' while seated. · For children: Musical Statues using 'The Lock'—freeze when the music stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on upper body 'locking' gestures and rhythmic arm 'pops' while seated.",
+      "For children: Musical Statues using 'The Lock'—freeze when the music stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: The cypher (circle) is the primary spatial arrangement for battles and improvisation."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 90 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Introduction to Locking and Popping.",
+      "Key figures include DJ Kool Herc (the breakbeat), Don Campbell (locking), Boogaloo Sam (popping/boogaloo), and Richard 'Crazy Legs' Colón (Rock Steady Crew).",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Basic Downrock",
+   "level": "The Floor",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Basic Downrock.",
+      "Level: The Floor. Difficulty of the dance overall: advanced.",
+      "Your instructor: An elder 'OG' who emphasizes history and 'flavor' over just technical tricks."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Generally low center of gravity, relaxed but ready for explosive movement.",
+      "Used for balance in floor moves; expressive and rhythmic in locking and popping.",
+      "Rolling movements in boogaloo; rigid contractions in popping."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Heavy emphasis on the breakbeat; repetitive percussion loops..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 62 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Downrock (floor-based footwork using hands for support)",
+      "Step 2: Freeze (holding a balanced, often acrobatic pose)",
+      "Drill: The 6-step pattern"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "The Lock: A sudden freeze in a position, usually with the arms, before continuing movement.",
+      "Windmill: A power move where the dancer rolls their torso on the floor while spinning their legs in a V-shape.",
+      "Drill: Baby freeze balance"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Transitioning from top to bottom"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid physical contact with opponents during battles; avoid touching the ground with the back in certain traditional styles unless performing a specific move."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on upper body 'locking' gestures and rhythmic arm 'pops' while seated. · For children: Musical Statues using 'The Lock'—freeze when the music stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on upper body 'locking' gestures and rhythmic arm 'pops' while seated.",
+      "For children: Musical Statues using 'The Lock'—freeze when the music stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: The cypher (circle) is the primary spatial arrangement for battles and improvisation."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 90 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Basic Downrock.",
+      "Influences include James Brown's dance style, 1970s martial arts films (Kung Fu), gymnastics, tap dance, Lindy hop, and salsa.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 90,
+  "meter": "4/4",
+  "rhythm_pattern": "Heavy emphasis on the breakbeat; repetitive percussion loops.",
+  "instruments": [
+   "Turntables",
+   "Drum machine",
+   "Bass guitar",
+   "Synthesizer"
+  ],
+  "vocal_style": "Rapping, MCing, or instrumental with occasional vocal shouts.",
+  "musical_form": "Loop-based; extended instrumental breaks.",
+  "mood": [
+   "energetic",
+   "rhythmic",
+   "aggressive",
+   "funky"
+  ],
+  "sound_description": "The sound is characterized by the 'break'—a section of a song where the melody drops out, leaving only the drums and bass to drive the rhythm. It is repetitive, percussive, and designed to keep the dancer in a continuous groove.",
+  "listen_before_composing": [
+   "Get on the Good Foot — James Brown",
+   "Dancing Machine — The Jackson 5",
+   "(Hey You) The Rock Steady Crew — The Rock Steady Crew (1983)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of History of hip-hop dance (United States). Meter 4/4. Tempo about 90 bpm. Rhythm pattern: Heavy emphasis on the breakbeat; repetitive percussion loops.. Instruments: Turntables, Drum machine, Bass guitar, Synthesizer. Vocal style: Rapping, MCing, or instrumental with occasional vocal shouts.. Form: Loop-based; extended instrumental breaks.. Mood: energetic, rhythmic, aggressive, funky. It should sound like this: The sound is characterized by the 'break'—a section of a song where the melody drops out, leaving only the drums and bass to drive the rhythm. It is repetitive, percussive, and designed to keep the dancer in a continuous groove. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 62
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 90
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Hip-hop dance is not studio-derived; it originated in urban neighborhoods, living rooms, hallways, and parties. Early practitioners wore everyday street clothes that allowed for movement. Settings included 'jams' in the Bronx and public venues like the Hollywood Wax Museum where early roboting was performed.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AB-boy.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABoyBlue.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ACapoeira_Rijeka_2_140510.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/B-boy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/B-boy.jpg/1280px-B-boy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "boltron / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AB-boy.jpg",
+    "description": "A b-boy performing a head-hollowback in Union Square."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/BoyBlue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/27/BoyBlue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Nicola Dracoulis / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABoyBlue.jpg",
+    "description": "Boy Blue hip-hop dance company performing at Breakin' Convention 2006 in London."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Capoeira_Rijeka_2_140510.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Capoeira_Rijeka_2_140510.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Roberta F. / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACapoeira_Rijeka_2_140510.jpg",
+    "description": "Capoeira u Rijeci"
+   }
+  ],
+  "footage": [
+   {
+    "title": "BECOME YOUR DREAMS: THE HISTORY OF HIP HOP DANCE",
+    "url": "https://archive.org/details/stmacma-BECOME_YOUR_DREAMS_-_THE_HISTORY_OF_HIP_HOP_DANCE",
+    "year": 2023,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Spinning vinyl records",
+   "Cardboard sheets on concrete",
+   "Neon lights of Soul Train",
+   "The circle of a cypher"
+  ],
+  "costume_notes": "Hip-hop dance is not studio-derived; it originated in urban neighborhoods, living rooms, hallways, and parties. Early practitioners wore everyday street clothes that allowed for movement. Settings included 'jams' in the Bronx and public venues like the Hollywood Wax Museum where early roboting was performed.",
+  "setting_notes": "The dance served as a form of social expression and, in the case of uprock, a way to moderate gang violence by settling turf disputes through dance battles. It is deeply communal, centered around 'crews' who develop routines and battle other groups to establish reputation and skill.",
+  "map": {
+   "country": "United States",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "117 tutorial(s) of the street-urban family studied",
+  "videos_studied": 117,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "5-6-7-8",
+   "step touch",
+   "drop",
+   "one two three four",
+   "bend your knees",
+   "cross",
+   "one and two",
+   "let's go",
+   "lock your arms",
+   "side step",
+   "slide to close",
+   "collect your legs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "layering",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a hero video"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/History_of_hip-hop_dance",
+  "https://www.wikidata.org/wiki/Q5867968"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "8beda2fd74bd89f8574bbf3f9027212d981d4804ef8dfb1e621fb627ec964190",
+ "hero_checked": null
+}

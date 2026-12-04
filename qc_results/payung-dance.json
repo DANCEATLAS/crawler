@@ -1,6 +1,6 @@
 {
  "slug": "payung-dance",
- "qc_at": "2026-11-12T18:36:57Z",
+ "qc_at": "2026-12-04T19:30:16Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['sacred', 'ceremon']"
+   "detail": "sacred=False cues=['sacred', 'ceremon'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "The profile is well-supported by evidence, culturally respectful, and specific. Teaching details are limited but sufficient for beginners. No harm or factual issues detected."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.3",
-  "sacred"
+  "judge_score=9.3"
  ],
  "citation": {
   "claims": 7,

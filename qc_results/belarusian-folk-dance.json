@@ -1,9 +1,9 @@
 {
  "slug": "belarusian-folk-dance",
- "qc_at": "2026-11-19T20:24:25Z",
+ "qc_at": "2026-12-04T19:30:16Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
+ "publish_gate": "publish",
  "qc_score": 9.85,
  "gates": [
   {
@@ -78,13 +78,13 @@
   },
   {
    "gate": "not_duplicate",
-   "ok": false,
-   "detail": "{\"slug\": \"trasukha\", \"score\": 1.0, \"via_alias\": \"Belarusian traditional dance\"}"
+   "ok": true,
+   "detail": ""
   },
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'spirit']"
+   "detail": "sacred=False cues=['ritual', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -103,17 +103,12 @@
   "verdict": "publish",
   "notes": "Comprehensive and exceptionally well-researched profile on Belarusian folk dance, fully aligned with all evidence claims."
  },
- "judge_reused": false,
- "duplicate_of": {
-  "slug": "trasukha",
-  "score": 1.0,
-  "via_alias": "Belarusian traditional dance"
- },
- "is_sacred": true,
+ "judge_reused": true,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "not_duplicate",
-  "judge_score=9.85",
-  "sacred"
+  "judge_score=9.85"
  ],
  "citation": {
   "claims": 7,

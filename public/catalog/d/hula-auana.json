@@ -360,13 +360,122 @@
   "via": {
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "performance",
-   "rhythm": "performance",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
    "sound": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "TBG7m5utCPo",
+   "url": "https://www.youtube.com/watch?v=TBG7m5utCPo",
+   "title": "HULA PRACTICE | Basic Hula steps for beginners",
+   "channel": "Hula with Myriam ",
+   "analysed_on": "2026-12-04",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "the teacher does not use a verbal counting scheme, but relie",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The video begins with a logo and a welcome message."
+    },
+    {
+     "t": "0:09",
+     "seconds": 9,
+     "segment": "breakdown",
+     "note": "The teacher introduces and demonstrates the Ka'o step."
+    },
+    {
+     "t": "3:12",
+     "seconds": 192,
+     "segment": "breakdown",
+     "note": "The teacher introduces and demonstrates the Hela step."
+    },
+    {
+     "t": "5:31",
+     "seconds": 331,
+     "segment": "breakdown",
+     "note": "The teacher introduces and demonstrates the Kaholo step."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Ka'o",
+     "description": "A swaying hip movement."
+    },
+    {
+     "name": "Hela",
+     "description": "A step involving pointing the foot forward."
+    },
+    {
+     "name": "Kaholo",
+     "description": "A side-to-side step."
+    }
+   ],
+   "cues": [
+    "Turn right",
+    "Turn left",
+    "Turn front"
+   ],
+   "teacher_style": "The teacher demonstrates the steps clearly while facing the camera, allowing the student to follow along. She maintains a consistent, calm pace and provides minimal verbal instruction, letting the movements speak for themselves.",
+   "distinctive_method": "The teacher uses a minimalist approach, relying almost entirely on visual demonstration without verbal guidance or counting.",
+   "what_works": [
+    "The teacher's clear, repetitive demonstrations make the steps easy to follow.",
+    "The use of on-screen text to identify each step helps with learning."
+   ],
+   "what_hinders": [
+    "The lack of verbal explanations or counting makes it harder to understand the timing of the steps."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of a mirror and demonstrates the steps.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 12,
+     "end_s": 20,
+     "topic": "movement",
+     "observation": "The teacher performs the Ka'o step, swaying her hips from side to side.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 44,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "The teacher turns to the side to demonstrate the Ka'o step from a different angle.",
+     "viewpoint": "side",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 321,
+     "end_s": 330,
+     "topic": "movement",
+     "observation": "The teacher performs the Hela step, pointing her foot forward.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "sw51ThkIvRM",
@@ -427,6 +536,6 @@
   "polished": false,
   "file": "episodes/hula-auana.json"
  },
- "fingerprint": "f94ab3402088e82a",
- "updated": "2026-12-02"
+ "fingerprint": "d630ff5559101335",
+ "updated": "2026-12-04"
 }

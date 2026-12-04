@@ -1,8 +1,8 @@
 # Hit Dem Folks — episode pack
 
-*Status: draft · built 2026-12-03 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-04 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a hero video; licensed images (3 needed); licensed reference footage; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; licensed images (3 needed); licensed reference footage; two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic urban street dance educator rooted in Atlanta hip-hop culture.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The 2015 Viral Arm Move That Swept the Internet
 NARRATION: This is Hit Dem Folks. 2010s.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (jJuCAez-7PA)
 ON SCREEN: Title card: Hit Dem Folks · United States · 2010s
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: The dance consists of a brief sequence of arm movements instead of a 
 NARRATION: It involves crossing the arms twice, followed by a signature 'hit' where the performer raises their arms, bends them inward toward the center of the body, and lifts one leg.
 NARRATION: The action is synchronized with a specific beat in the music, resembling a flexing pose.
 NARRATION: Watch for The Hit.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (jJuCAez-7PA)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: group dance circle-style videos and solo camera framing
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -311,7 +311,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance is performed in casual street attire suited for hip-hop dance culture. Settings include street locations, dance circles, and digital environments captured for social media video-sharing platforms.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'jJuCAez-7PA', 'checked_by_vision_model': True, 'title': 'Shuicide Holla - Hit Dem Folks @AspectZavi_'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Smartphone screens displaying Vine, Instagram, and TikTok interfaces, Atlanta street dance circles, Sharp, synchronized arm crosses against heavy bass beats
@@ -321,9 +321,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 119 tutorial(s) of the street-urban family studied · videos studied: 119
+Source: 117 tutorial(s) of the street-urban family studied · videos studied: 117
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; step touch; drop; one two three four; bend your knees; side to side; cross; one and two; let's go; lock your arms; heel toe; side step
+Cues: 5-6-7-8; step touch; drop; one two three four; bend your knees; cross; one and two; let's go; lock your arms; side step; slide to close; collect your legs
 
 Sources (2): https://en.wikipedia.org/wiki/Hit_Dem_Folks; https://www.wikidata.org/wiki/Q110921126

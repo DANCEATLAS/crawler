@@ -1,0 +1,152 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Group circular long sword chain with dancers holding adjacent sword tips.",
+          "source": "https://de.wikipedia.org/wiki/Goathland_Plough_Stots"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Each dancer holds the tip (point) of the neighbouring dancer's sword throughout circular weaving figures.",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Circular chain moving through streets and open spaces, interweaving into close locks around character figures.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Linked hilt-and-point handholds between adjacent dancers in a continuous ring.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Dancers interweave their long swords tightly over a central character's neck or body, drawing the circle tight before swiftly pulling the swords clear.",
+          "name": "The Lock"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Releasing sword tips unexpectedly during linked figures or mismanaging the sword lock pull-out."
+    },
+    "music_profile": {
+      "instruments": [
+        "fiddle",
+        "accordion"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "festive",
+        "ceremonial",
+        "vigorous"
+      ],
+      "musical_form": "Traditional folk tune accompanying circular sword figures",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Fiddle and accordion melodies driving a steady rhythmic procession, punctuated by a traditional Yorkshire dialect verse sung by the dancers.",
+      "tempo_bpm": "",
+      "vocal_style": "Dialect singing prior to the dance"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Circular hilt-and-point sword chain",
+      "level_notes": "Requires coordinating continuous contact with adjacent dancers' sword points while executing circular patterns.",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "f084b5900725f50037bd579bdf6ac9ea0fc9723aa77e5fba1ef62fc140ff484b",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What exact musical tunes and meters are played by the accordion and fiddle for each dance figure? Evidence needed: Field transcriptions or recordings from the English Folk Dance and Song Society archives."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific stepping patterns and footwork counts are used by dancers during the main figure transitions? Evidence needed: Analysis of archival or modern performance footage of the Goathland Plough Stots."
+    ]
+  },
+  "id": "atlas:goathland-plough-stots",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Goathland Plough Stots",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "b4fc2c1c9b682ebf",
+      "next_evidence": "Analysis of archival or modern performance footage of the Goathland Plough Stots.",
+      "question": "What specific stepping patterns and footwork counts are used by dancers during the main figure transitions?",
+      "source": "https://en.wikipedia.org/wiki/Goathland_Plough_Stots",
+      "status": "candidate_unreviewed",
+      "why_needed": "Footwork mechanics are not described in text sources, preventing interactive dance instruction."
+    },
+    {
+      "domain": "research",
+      "id": "5b8d9a36dba1c49b",
+      "next_evidence": "Field transcriptions or recordings from the English Folk Dance and Song Society archives.",
+      "question": "What exact musical tunes and meters are played by the accordion and fiddle for each dance figure?",
+      "source": "https://de.wikipedia.org/wiki/Goathland_Plough_Stots",
+      "status": "candidate_unreviewed",
+      "why_needed": "Musical breakdown lacks meter, tempo, and specific tune titles needed for musical profile sound recreation."
+    }
+  ],
+  "research_file": "research_results/goathland-plough-stots.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "goathland-plough-stots",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Goathland_Plough_Stots",
+    "https://www.wikidata.org/wiki/Q1533457",
+    "https://de.wikipedia.org/wiki/Goathland_Plough_Stots"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}
