@@ -1,0 +1,880 @@
+{
+ "slug": "cha-cha-cha-dance",
+ "name": "Cha-cha-cha (dance)",
+ "pack_version": "e2",
+ "built_at": "2026-12-05T20:45:01Z",
+ "researched_at": "2026-11-29T18:33:02Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An experienced Latin social and competitive maestro who values Cuban musical roots as deeply as technical foot articulation.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Cha-cha-cha (dance)",
+   "cha-cha",
+   "chachachá",
+   "chá-chá-chá"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Cha-cha-cha (dance)",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Havana Shuffle That Conquered the World",
+     "This is Cha-cha-cha (dance). Early 1950s."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Cha-cha-cha (dance) · Cuba · Early 1950s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The cha-cha-cha originated in Havana, Cuba, in the early 1950s through the musical experiments of violinist and composer Enrique Jorrín while playing with the charanga group Orquesta América.",
+     "Playing in venues like the Silver Star Club, Jorrín observed that dancers struggled with the syncopations of the danzón-mambo.",
+     "He developed compositions with strong downbeat melodies and reduced syncopation, which he initially termed 'neodanzón'."
+    ],
+    "on_screen": [
+     "Map: Cuba · Caribbean",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The cha-cha-cha carries a playful, flirtatious, and lighthearted character.",
+     "Less solemn and romantic than the rumba, and less manic than the fast-paced samba, it functions as a cheeky dialogue between partners.",
+     "It is performed in social partner dance venues, salsa congresses, social ballroom studios, and international ballroom competitions as one of the mandatory Latin program dances.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Cha cha cha(Dance).webm (https://upload.wikimedia.org/wikipedia/commons/d/de/Cha_cha_cha%28Dance%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The cha-cha-cha is danced in pairs, using either closed or open Latin partner holds across two bars of 4/4 time.",
+     "The standard rhythmic count is two, three, four-and, one (or two, three, cha-cha-one).",
+     "In the International Latin style, the leader initiates the basic pattern on count two by taking a checked forward step on the left foot while keeping the right knee bent behind the left; full weight returns to the right foot on count three.",
+     "Watch for Cha-cha Chassé, Checked Forward Step, Cross Body Lead."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Stationary couple dance remaining largely in place on the dance floor without traveling around the room."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Cha-cha-cha music is written in 4/4 meter with a strong primary downbeat and minimal syncopation compared to mambo.",
+     "Traditional Cuban ensembles employed charanga instrumentation: flute, violins (cuerdas), piano, double bass, güiro, and percussion.",
+     "Listen for the Flute, Violin, Piano, Double bass.",
+     "The pulse is 4/4 at about 124 beats a minute.",
+     "A crisp, unhurried 4/4 rhythm driven by a steady güiro scrape and steady percussion, over which flutes and violins weave bright melodies accented firmly on the first beat of each measure."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: La Engañadora — Orquesta América (composed by Enrique Jorrín); Silver Star — Orquesta América (composed by Enrique Jorrín)",
+     "Waveform or rhythm-pattern graphic: Unsyncopated downbeat accent with continuous eighths or split fourth beat: 1, 2, 3, 4-and"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Historically danced in Havana social dance halls such as the Silver Star Club, as well as New York's Palladium Ballroom, the cha-cha-cha developed primarily in social dance halls and cabarets.",
+     "In its modern social form, dancers wear standard casual or evening social attire."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Enrique Jorrín is the seminal figure who created the musical structure and named the dance after hearing dancers' shuffling steps.",
+     "Orquesta América popularized the music in Havana and on records.",
+     "Key variants include the original Cuban style, the International Latin competitive style, and the American Rhythm style.",
+     "Cha-cha-cha descended from the Cuban danzón and danzón-mambo, influenced by elements of Cuban son and rhythmic patterns found in Afro-Cuban religious traditions such as Santería (specifically dances for Ogun)."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Cha-cha-cha (dance) is parent of Danzón: Enrique Jorrín developed cha-cha-cha directly out of variations on danzón and danzonete.",
+     "Cha-cha-cha (dance) is parent of Mambo: Cha-cha-cha emerged as a direct simplification of the faster, syncopated danzón-mambo rhythm.",
+     "Cha-cha-cha (dance) is sibling of Rumba: Shares Latin hip motion and ballroom syllabus conventions codified in the 1950s and 1960s.",
+     "Cha-cha-cha (dance) is variant of Salsa: Cuban cha-cha-cha remains danced within modern salsa social scenes sharing figures like the Cross Body Lead."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Leader steps forward with left foot on count two, keeping right knee bent close behind left knee",
+     "Full weight returns back onto the right foot on count three",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "How a frustrated violinist in a 1950s Havana dance hall simplified the mambo and gave birth to the crisp triple-step rhythm known across the globe.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic 2-3-4-and-1 timing and compact lateral chassé",
+   "level": "Bronze",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic 2-3-4-and-1 timing and compact lateral chassé.",
+      "Level: Bronze. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Latin social and competitive maestro who values Cuban musical roots as deeply as technical foot articulation."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, compact posture without vertical rise and fall, maintaining continuous core control.",
+      "Closed ballroom Latin hold or single-hand open hold; free arms held responsive to hip action without flailing.",
+      "Cuban hip motion where hips settle into the weighted side as the supporting knee straightens."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Unsyncopated downbeat accent with continuous eighths or split fourth beat: 1, 2, 3, 4-and.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 86 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Leader steps forward with left foot on count two, keeping right knee bent close behind left knee",
+      "Step 2: Full weight returns back onto the right foot on count three",
+      "Footwork from the sources: Steps taken on the ball of the foot with heels lowering upon full weight transfer; toes retain contact when releasing weight; lateral chassé on counts 4-and-1.",
+      "Drill: Clapping the split 4-and-1 rhythm against a steady 4/4 pulse"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step left foot sideways to the left on count four",
+      "Step 4: Half-close right foot toward left foot on count and",
+      "Drill: Solo lateral chassés stepping side, half-close, side"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Partnered basic step forward and back across two measures"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid counting 1-2-cha-cha-cha which shifts timing off the authentic downbeat; avoid lifting feet high or bouncing vertically."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé. · For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé.",
+      "For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 124 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic 2-3-4-and-1 timing and compact lateral chassé.",
+      "The cha-cha-cha carries a playful, flirtatious, and lighthearted character.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Integrate Cuban hip settlement and clean foot articulation",
+   "level": "Silver",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Integrate Cuban hip settlement and clean foot articulation.",
+      "Level: Silver. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Latin social and competitive maestro who values Cuban musical roots as deeply as technical foot articulation."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, compact posture without vertical rise and fall, maintaining continuous core control.",
+      "Closed ballroom Latin hold or single-hand open hold; free arms held responsive to hip action without flailing.",
+      "Cuban hip motion where hips settle into the weighted side as the supporting knee straightens."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Unsyncopated downbeat accent with continuous eighths or split fourth beat: 1, 2, 3, 4-and.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 86 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step left foot sideways to the left on count one to complete the chassé",
+      "Step 2: Step back on right foot on count two while follower moves forward",
+      "Drill: Ball-flat foot pressure drills along a straight floorboard"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Return weight to left foot on count three",
+      "Step 4: Execute lateral chassé to the right (right-left-right) across counts four-and-one",
+      "Cha-cha Chassé: A three-step lateral triple step danced across counts four-and-one (step, half-close, step).",
+      "Checked Forward Step: Forward step onto the ball of the left foot retaining partial weight on the rear bent leg.",
+      "Drill: Knee straightening and hip settling on slow counts two and three"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Connecting forward checks directly into the lateral chassé"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid counting 1-2-cha-cha-cha which shifts timing off the authentic downbeat; avoid lifting feet high or bouncing vertically."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé. · For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé.",
+      "For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Stationary couple dance remaining largely in place on the dance floor without traveling around the room."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 124 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Integrate Cuban hip settlement and clean foot articulation.",
+      "Enrique Jorrín is the seminal figure who created the musical structure and named the dance after hearing dancers' shuffling steps.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute open figures and dynamic partner leads",
+   "level": "Gold",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute open figures and dynamic partner leads.",
+      "Level: Gold. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced Latin social and competitive maestro who values Cuban musical roots as deeply as technical foot articulation."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, compact posture without vertical rise and fall, maintaining continuous core control.",
+      "Closed ballroom Latin hold or single-hand open hold; free arms held responsive to hip action without flailing.",
+      "Cuban hip motion where hips settle into the weighted side as the supporting knee straightens."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Unsyncopated downbeat accent with continuous eighths or split fourth beat: 1, 2, 3, 4-and.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 86 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Return weight to left foot on count three",
+      "Step 2: Execute lateral chassé to the right (right-left-right) across counts four-and-one",
+      "Drill: Cross Body Lead transitions with Cuban-style grounded contact"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Cross Body Lead: A Cuban-style rotational figure allowing partners to exchange places along a line.",
+      "Drill: Speed checks maintaining crisp upper body stillness"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Fluency across both traditional charanga and contemporary Latin pop tempos"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid counting 1-2-cha-cha-cha which shifts timing off the authentic downbeat; avoid lifting feet high or bouncing vertically."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé. · For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé.",
+      "For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Stationary couple dance remaining largely in place on the dance floor without traveling around the room."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 124 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute open figures and dynamic partner leads.",
+      "Cha-cha-cha descended from the Cuban danzón and danzón-mambo, influenced by elements of Cuban son and rhythmic patterns found in Afro-Cuban religious traditions such as Santería (specifically dances for Ogun).",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 124,
+  "meter": "4/4",
+  "rhythm_pattern": "Unsyncopated downbeat accent with continuous eighths or split fourth beat: 1, 2, 3, 4-and",
+  "instruments": [
+   "Flute",
+   "Violin",
+   "Piano",
+   "Double bass",
+   "Güiro",
+   "Percussion"
+  ],
+  "vocal_style": "Rhythmic spoken or sung vocal interjections, call-and-response, or lyrical pop singing",
+  "musical_form": "Charanga-derived verse and vamp sections marked by steady dance tempo and accented downbeats",
+  "mood": [
+   "playful",
+   "flirtatious",
+   "unhurried",
+   "buoyant",
+   "energetic"
+  ],
+  "sound_description": "A crisp, unhurried 4/4 rhythm driven by a steady güiro scrape and steady percussion, over which flutes and violins weave bright melodies accented firmly on the first beat of each measure.",
+  "listen_before_composing": [
+   "La Engañadora — Orquesta América (composed by Enrique Jorrín)",
+   "Silver Star — Orquesta América (composed by Enrique Jorrín)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Cha-cha-cha (dance) (Cuba). Meter 4/4. Tempo about 124 bpm. Rhythm pattern: Unsyncopated downbeat accent with continuous eighths or split fourth beat: 1, 2, 3, 4-and. Instruments: Flute, Violin, Piano, Double bass, Güiro, Percussion. Vocal style: Rhythmic spoken or sung vocal interjections, call-and-response, or lyrical pop singing. Form: Charanga-derived verse and vamp sections marked by steady dance tempo and accented downbeats. Mood: playful, flirtatious, unhurried, buoyant, energetic. It should sound like this: A crisp, unhurried 4/4 rhythm driven by a steady güiro scrape and steady percussion, over which flutes and violins weave bright melodies accented firmly on the first beat of each measure. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 86
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 124
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Historically danced in Havana social dance halls such as the Silver Star Club, as well as New York's Palladium Ballroom, the cha-cha-cha developed primarily in social dance halls and cabarets. In its modern social form, dancers wear standard casual or evening social attire. In competitive dance sport environments, performers wear formal Latin competition costumes: lightweight, flexible attire designed to accentuate rapid leg actions, clean hip settlement, and torso shaping, accompanied by Latin dance shoes featuring suede soles to facilitate floor contact and turning.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ACha-Cha-Cha_Valente_Cruz_9543.JPG",
+    "https://commons.wikimedia.org/wiki/File%3ACha-Cha-Cha_Vodicar_Bychkova_0686.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Cha-Cha-Cha_Valente_Cruz_9543.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Cha-Cha-Cha_Valente_Cruz_9543.JPG/1280px-Cha-Cha-Cha_Valente_Cruz_9543.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Ailura / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACha-Cha-Cha_Valente_Cruz_9543.JPG",
+    "description": "Austrian Open Championships Vienna, 2012 WDSF World Dancesport Championships Latin 16.-18. November 2012\n\n\n\n\n\n\nThe making of this work was supported by Wikimedia Austria.\nFor other files made with the support of Wikimedia Austria, please see the category Supported by Wikimedia Österreich.\n\n\n\n\n\n\nPersonality rights\n\nPersonality rightsPersonality rights warningAlthough this work is freely licensed or"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Cha-Cha-Cha_Vodicar_Bychkova_0686.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Cha-Cha-Cha_Vodicar_Bychkova_0686.JPG/1280px-Cha-Cha-Cha_Vodicar_Bychkova_0686.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Ailura / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACha-Cha-Cha_Vodicar_Bychkova_0686.JPG",
+    "description": "Austrian Open Championships Vienna, 2012 WDSF World Dancesport Championships Latin 16.-18. November 2012\n\nCha-Cha-Cha performed by Miha Vodicar and Nadiya Bychkova, Slovenia"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Cha cha cha(Dance).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Cha_cha_cha%28Dance%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 3.0",
+    "attribution": "Wpzhiyilee / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "The Cuban Legend David de Alba - Volume One",
+    "url": "https://archive.org/details/daviddealba_live_vol1",
+    "year": 2007,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "File:Dance reedit 2.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Dance_reedit_2.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 3.0",
+    "attribution": "Wpzhiyilee / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Dancing-Cha cha cha.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Dancing-Cha_cha_cha.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 3.0",
+    "attribution": "Wpzhiyilee / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Federation of Market Vendors Association Christmas Party.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Federation_of_Market_Vendors_Association_Christmas_Party.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Elmer nev valenzuela / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "Shall We Dance: Cha Cha",
+    "url": "https://archive.org/details/shallwedance7",
+    "year": 2000,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Close-up of leather soles scraping the floor boards in a crisp triple step",
+   "Vintage charanga flutes and violins in a warm Havana ballroom",
+   "Split-screen comparison of Cuban social foot-sliding versus competitive Latin locked knees"
+  ],
+  "costume_notes": "Historically danced in Havana social dance halls such as the Silver Star Club, as well as New York's Palladium Ballroom, the cha-cha-cha developed primarily in social dance halls and cabarets. In its modern social form, dancers wear standard casual or evening social attire. In competitive dance sport environments, performers wear formal Latin competition costumes: lightweight, flexible attire designed to accentuate rapid leg actions, clean hip settlement, and torso shaping, accompanied by Latin dance shoes featuring suede soles to facilitate floor contact and turning.",
+  "setting_notes": "The cha-cha-cha carries a playful, flirtatious, and lighthearted character. Less solemn and romantic than the rumba, and less manic than the fast-paced samba, it functions as a cheeky dialogue between partners. It is performed in social partner dance venues, salsa congresses, social ballroom studios, and international ballroom competitions as one of the mandatory Latin program dances.",
+  "map": {
+   "country": "Cuba",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "30 tutorial(s) of the ballroom-partner family studied",
+  "videos_studied": 30,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "slow slow quick quick",
+   "side close side",
+   "triple step",
+   "heel heel ball ball flat",
+   "side together",
+   "gentlemen left lady right",
+   "step point step point",
+   "slow quick quick slow",
+   "rock step",
+   "side step",
+   "repeat many times",
+   "let 'em hear you outside"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "full_demo",
+   "context",
+   "breakdown",
+   "mistakes",
+   "recap",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cha-cha-cha_(dance)",
+  "https://www.wikidata.org/wiki/Q208370",
+  "https://es.wikipedia.org/wiki/Chachachá_(baile)",
+  "https://fr.wikipedia.org/wiki/Cha-cha-cha_(danse)",
+  "https://pt.wikipedia.org/wiki/Chá-chá-chá_(dança)",
+  "https://de.wikipedia.org/wiki/Cha-Cha-Cha"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "03bd3ec3195ffd65f72d6c74805822ba4618dfdd75e9559cd96dcb8026d9c2af",
+ "hero_checked": null
+}

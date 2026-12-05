@@ -1,13 +1,93 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex spatial crossings",
+          "heavy stamping"
+        ],
+        "counts": "3-beat simple counts",
+        "duration_minutes": "15",
+        "game_version": "A mirroring game where children mimic partner movements and freeze dramatically on the bien parado."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "rapid turns",
+          "deep knee flexion",
+          "unsupported balance shifts"
+        ],
+        "counts": "6-count slow pulse",
+        "seated_version": "Seated arm and castanet drills maintaining the three-beat pulse without footwork.",
+        "standing_version": "Supported standing steps holding a stable bar or partner's hand, omitting rapid turns.",
+        "tempo_and_range": "Reduced tempo with shortened spatial crossings and lower arm extensions."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "braceo with rounded arms and palms turned outward",
+      "difficulty": "intermediate",
+      "footwork": "zapateado and paseíllo steps synchronized to a six-count cycle",
+      "formation_and_space": "facing pairs executing structured mirror movements and spatial crossings",
+      "hips_and_torso": "dynamic alignment with the bust arched backward",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "synchronized mirror choreography with near-contact and decisive final freezes",
+      "posture": "busto en arrière with upright torso and elevated posture",
+      "signature_moves": [
+        {
+          "description": "A sharp, frozen final pose with one arm raised, held for several seconds at the end of each copla.",
+          "name": "bien parado"
+        }
+      ],
+      "tempo_feel": "fast and energetic festival pulse",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "guitar",
+        "castanets",
+        "palmas",
+        "tambourine",
+        "flauta rociera",
+        "tamboril"
+      ],
+      "meter": "3/4 or 6/8",
+      "mood_keywords": [
+        "festive",
+        "joyful",
+        "lively"
+      ],
+      "musical_form": "four-part coplas with introductory salida",
+      "reference_recordings": [
+        {
+          "artist": "Federico García Lorca and La Argentinita",
+          "title": "Sevillanas Viva Sevilla"
+        }
+      ],
+      "rhythm_pattern": "three-beat compás with one strong beat and two soft beats",
+      "sound_description": "A rapid acoustic guitar rasgueo establishes the pulse before a sharp vocal salida announces the melody, driven by crisp castanet clicks and rhythmic handclaps on a lively three-beat meter.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "popular strophic singing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "paseíllo",
+        "pasada",
+        "careo",
+        "remate"
+      ],
+      "formation": "Facing couples or circular group formations",
+      "level_notes": "Learned progressively across four distinct coplas, beginning with foundational paseíllos and advancing to complex spatial crossings.",
+      "rhythm": "3/4 or 6/8 meter with three beats"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "8ad820c9c5d829684d234cb38db85e209bf6500c05acb7ceac5de3d884cf2400",
+  "fingerprint": "d66bc76f498c309399dad79c1c16573a6d08ece6e6816d92f312f81564d8423d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +95,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: what_to_avoid",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +112,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How are spatial pathways for pasadas taught across varying caseta floor dimensions? Evidence needed: Field recordings from Feria de Abril casetas."
     ]
   },
   "id": "atlas:sevillanas",
@@ -45,8 +124,18 @@
   ],
   "music_options": [],
   "name": "Sevillanas",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "ba9871dd460b8ad7",
+      "next_evidence": "Field recordings from Feria de Abril casetas.",
+      "question": "How are spatial pathways for pasadas taught across varying caseta floor dimensions?",
+      "source": "https://en.wikipedia.org/wiki/Sevillanas",
+      "status": "candidate_unreviewed",
+      "why_needed": "Fairground environments require spatial adaptability not fully captured in static studio notes."
+    }
+  ],
+  "research_file": "research_results/sevillanas.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +147,11 @@
   "slug": "sevillanas",
   "sources": [
     "https://en.wikipedia.org/wiki/Sevillanas",
-    "Source: Sevillanas on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Sevillanas"
+    "https://www.wikidata.org/wiki/Q976634",
+    "https://es.wikipedia.org/wiki/Sevillanas",
+    "https://fr.wikipedia.org/wiki/Sevillana",
+    "https://pt.wikipedia.org/wiki/Sevilhanas",
+    "https://de.wikipedia.org/wiki/Sevillana"
   ],
   "state": "researching",
   "video_evidence": []

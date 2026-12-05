@@ -123,5 +123,24 @@
   ],
   "distinctive_method": "Combining vocal rhythm imitations like 'ta-ta-ta' with physical demonstration before integrating music."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:18:29Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A simplified fitness or recreational routine inspired by Polish mountain dance.",
+    "why": "The steps described, such as 'bear step', are not authentic Goralski figures, and the instructional format contradicts the improvised nature of the traditional dance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "this_dance",
+    "shows": "Góralski dance tutorial",
+    "why": "The video explicitly teaches the Góralski dance from Poland, featuring specific steps like the bear step and explaining the traditional mountain dance style.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "unsure"
+ }
 }

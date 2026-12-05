@@ -131,6 +131,19 @@
    "checked_at": "2026-11-16T21:58:38Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "ba2D-wAXbWU",
+    "title": "Tutorial Tari Gandrung",
+    "channel": "dja gallery",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "jaipongan"
   ]
@@ -368,28 +381,125 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
    "signature_moves": "lesson",
-   "rhythm": "performance",
+   "rhythm": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "NEcy5-Ei5_4",
+   "url": "https://www.youtube.com/watch?v=NEcy5-Ei5_4",
+   "title": "TUTORIAL Tari Jejer Gandrung Kembang Dermo",
+   "channel": "Sanggar Seni Gandrung Arum",
+   "analysed_on": "2026-12-05",
+   "level": "intermediate",
+   "language": "Indonesian",
+   "counting_scheme": "1-2-3-4-5-6-7-8 and tu-wa-ga-pat-ma-nam-ju-pan",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "Title and introduction to Tari Jejer Gandrung Kembang Dermo"
+    },
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "breakdown",
+     "note": "Demonstration with count overlay 3x8+2"
+    },
+    {
+     "t": "0:29",
+     "seconds": 29,
+     "segment": "music_practice",
+     "note": "Full demonstration with traditional music"
+    },
+    {
+     "t": "1:22",
+     "seconds": 82,
+     "segment": "breakdown",
+     "note": "Step breakdown with count 1x8+4"
+    },
+    {
+     "t": "3:09",
+     "seconds": 189,
+     "segment": "breakdown",
+     "note": "Detailed step execution and counts"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Sampur",
+     "counts": "1-8",
+     "description": "Shawl movement holding and manipulating scarf ends"
+    },
+    {
+     "name": "Jinjit",
+     "counts": "1-8",
+     "description": "Tip-toe footwork positioning"
+    },
+    {
+     "name": "Ngoldhek",
+     "counts": "1-8",
+     "description": "Head tilt movement"
+    }
+   ],
+   "cues": [
+    "kanan",
+    "kiri",
+    "sampur",
+    "lempar",
+    "kepala",
+    "pundak"
+   ],
+   "teacher_style": "The instructor demonstrates the traditional dance movements while counting out loud and showing footwork and arm placements. On-screen text overlays provide step names and count breakdowns.",
+   "distinctive_method": "Combining traditional gamelan musical accompaniment with synchronized on-screen count and step terminology overlays during continuous movement demonstration.",
+   "what_works": [
+    "On-screen text showing counts and step names helps follow the demonstration"
+   ],
+   "what_hinders": [
+    "No verbal explanation or breakdown of footwork mechanics, only visual demonstration and counting"
+   ],
+   "evidence": [
+    {
+     "start_s": 6,
+     "end_s": 25,
+     "topic": "teaching",
+     "observation": "Instructor performs dance movements in black attire with red and green sashes while on-screen text displays count numbers and side indicators KANAN and KIRI.",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot placement details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 122,
+     "end_s": 145,
+     "topic": "movement",
+     "observation": "Demonstration of shawl manipulation (sampur) combined with gentle knee bends and foot taps.",
+     "viewpoint": "front",
+     "cannot_infer": "weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "ba2D-wAXbWU",
    "url": "https://www.youtube.com/watch?v=ba2D-wAXbWU",
@@ -636,6 +746,6 @@
   "polished": false,
   "file": "episodes/gandrung.json"
  },
- "fingerprint": "82d327c8149c1e87",
- "updated": "2026-12-04"
+ "fingerprint": "2b763a21ca535073",
+ "updated": "2026-12-05"
 }

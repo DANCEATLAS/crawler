@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The teacher leads a group of students in a studio setting, demonstrating the choreography while facing the mirror. He provides minimal verbal instruction, focusing primarily on visual demonstration and repetition.",
   "language": "English",
@@ -223,15 +223,22 @@
  },
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-04T20:46:01Z",
+  "asked_at": "2026-12-05T20:10:25Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "a modern dance or fitness choreography titled Apollo Balos",
     "why": "The use of 5-6-7-8 counts and studio choreography is characteristic of modern dance classes, not the traditional Greek folk dance Balos from Kythnos.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A hip-hop or modern dance class choreography named Apollo Balos",
+    "why": "The video title and counts (5-6-7-8) indicate a modern dance or fitness class choreography rather than the traditional Greek folk dance.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
- }
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

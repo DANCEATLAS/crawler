@@ -1,6 +1,6 @@
 # Adowa — episode pack
 
-*Status: draft · built 2026-12-04 · judge 9.55 · 6/6 claims verified · narration polished by the model and verified*
+*Status: draft · built 2026-12-05 · judge 9.55 · 6/6 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -12,40 +12,40 @@
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: This is Adowa, a dance of hands and feet from Ghana.
-NARRATION: Its roots reach back to the 18th-century Asante kingdom.
+NARRATION: Its origins date back to the 18th-century Asante kingdom.
 ON SCREEN: Hero video, first 10 seconds (sBPomwXuK7c)
 ON SCREEN: Title card: Adowa · Ghana · Pre-colonial period (oral traditions place origins around the 18th century Asante kingdom)
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: Adowa belongs to the Akan people of Ghana, especially the Ashanti.
-NARRATION: Tradition says it began by imitating the movements of an antelope, or adowa, to heal an Asante queen mother.
-NARRATION: Kingsley Ampomah notes it differs from the coastal Fante Adzewa in its songs and rhythms.
+NARRATION: Adowa is rooted in the Akan populations of Ghana, particularly the Ashanti.
+NARRATION: Oral tradition says it began by imitating the movements of an antelope after a ceremony to heal an Asante queen mother.
+NARRATION: Kingsley Ampomah notes it differs from the coastal Fante Adzewa in its song repertoire and rhythmic patterns.
 ON SCREEN: Map: Ghana · Africa
 ON SCREEN: Image 1 with attribution
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: Dancers use Adowa to express joy, grief, respect, and solemnity.
-NARRATION: The setting shapes the mood, from weddings and enstoolments to funerals.
+NARRATION: Dancers use this form to communicate joy, grief, respect, and solemnity.
+NARRATION: The setting defines the mood, from weddings and enstoolments to funerals.
 NARRATION: It remains a living tradition today.
 ON SCREEN: Footage: File:Boy Dancing Adwoa dance.webm (https://upload.wikimedia.org/wikipedia/commons/8/8c/Boy_Dancing_Adwoa_dance.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: The body speaks through the hands, arms, torso, and feet.
-NARRATION: The basic step involves applying pressure and moving the right foot forward.
-NARRATION: Dancers hold a white cloth to emphasize gestures and respond to the drummers.
-NARRATION: Watch for the right foot forward step.
+NARRATION: Performers express emotion through their hands, arms, torso, and feet.
+NARRATION: The basic movement involves applying pressure while moving the right foot forward.
+NARRATION: Dancers hold a white cloth to accentuate gestures and interact with the drummers.
+NARRATION: Watch closely for the right foot forward step.
 ON SCREEN: Hero video full screen, 30–45 s (sBPomwXuK7c)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
 NARRATION: The ensemble includes a lead singer, a chorus of middle-aged women, and hand-clapping.
-NARRATION: Instruments include the dawure double bell, the atoke single bell, atumpan talking drums, apentemma, petia, brenko, donno, and gourd rattles.
+NARRATION: Instruments include the double bell (dawure/dawuru), single bell (atoke), atumpan talking drums, apentemma, petia, brenko, donno, and gourd rattles.
 NARRATION: Listen for the dawure, atoke, atumpan, and apentemma.
-NARRATION: The ensemble features middle-aged women singing and clapping, supported by bells, rattles, and drums.
+NARRATION: The ensemble features middle-aged women singing and clapping, accompanied by bells, rattles, and drums.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 
@@ -54,21 +54,21 @@ NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Adowa is performed at festivals, funerals, engagements, weddings, and chieftaincy enstoolments.
-NARRATION: Dancers hold a white cloth to make their symbolic gestures clear to the audience.
+NARRATION: Dancers hold a white cloth to make their symbolic gestures visible.
 ON SCREEN: Image gallery: 3 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 
 ### 7. The people (60 s) · `people`
 NARRATION: Notable performances include SP Kofi Sarpong (2017), Alban Bagbin (2018), Nana Ama McBrown (2022), Memphis Depay (2023), Grand P (2023), Yaw Osafo-Marfo (2024), Richard Ofori (2024), Freezy Macbones (2025), and the Dzenbii cultural group (2025).
-NARRATION: The forest-belt Adowa style differs from the coastal Fante Adzewa, which uses gourd rattles and a single drum.
-NARRATION: This Akan tradition is passed down through generations in Ghana.
+NARRATION: The forest-belt Adowa ensemble differs from the coastal Fante Adzewa, which uses gourd rattles and a single drum.
+NARRATION: This Akan tradition is passed down through generations of practitioners in Ghana.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Adowa is a variant of the coastal Fante Adzewa, which features different songs and rhythms.
+NARRATION: Adowa is a variant of Adzewa, a coastal Fante form with a different song repertoire and rhythmic structure.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 NEEDS: connections
@@ -90,15 +90,15 @@ MUSIC: theme (20 s)
 ## Chapter 1 · First steps — Learn basic foot pressure and hand positioning · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 covers first steps, focusing on foot pressure and hand positioning.
+NARRATION: Chapter 1 covers first steps. Today, we learn basic foot pressure and hand positioning.
 NARRATION: This is a beginner-level lesson in an intermediate dance.
 NARRATION: Your instructor is an Akan cultural practitioner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Hand movements tell a story, highlighted by a white cloth.
-NARRATION: The torso moves in coordination with the hands and feet.
+NARRATION: Use symbolic hand movements and a white cloth to tell a story.
+NARRATION: Engage your torso along with your hands and feet.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -112,14 +112,14 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Apply pressure and move the right foot forward.
-NARRATION: Apply pressure and move the right foot forward.
-NARRATION: Practice this right foot forward step with pressure.
+NARRATION: Practice applying pressure while moving the right foot forward.
+NARRATION: Drill the right foot forward step.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Hold the white cloth and practice basic hand gestures.
+NARRATION: Hold the white cloth and explore the basic hand gestures.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 NEEDS: teaching steps
@@ -157,15 +157,15 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — the building the dance of Adowa · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 focuses on building the Adowa dance.
+NARRATION: Chapter 2 focuses on building the dance of Adowa.
 NARRATION: This is an intermediate-level lesson.
 NARRATION: Your instructor is an Akan cultural practitioner.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Hand movements tell a story, highlighted by a white cloth.
-NARRATION: The torso moves in coordination with the hands and feet.
+NARRATION: Use symbolic hand movements and a white cloth to tell a story.
+NARRATION: Engage your torso along with your hands and feet.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -184,7 +184,7 @@ ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Right foot forward step: Apply pressure and move the right foot forward while interacting with the drummer.
+NARRATION: For the right foot forward step, apply pressure and move the foot while interacting with the drummer.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -229,8 +229,8 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Hand movements tell a story, highlighted by a white cloth.
-NARRATION: The torso moves in coordination with the hands and feet.
+NARRATION: Use symbolic hand movements and a white cloth to tell a story.
+NARRATION: Engage your torso along with your hands and feet.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -249,7 +249,7 @@ ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Right foot forward step: Apply pressure and move the right foot forward while interacting with the drummer.
+NARRATION: For the right foot forward step, apply pressure and move the foot while interacting with the drummer.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
@@ -307,9 +307,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 40 tutorial(s) of the ritual-sacred family studied · videos studied: 40
+Source: 43 tutorial(s) of the ritual-sacred family studied · videos studied: 43
 Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; uno dos; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
 
 Sources (6): https://en.wikipedia.org/wiki/Adowa_dance; https://www.wikidata.org/wiki/Q18209056; https://fr.wikipedia.org/wiki/Danse_Adowa; https://archive.org/details/NPDP19351014; https://archive.org/details/NPCM19351008; https://archive.org/details/NPSH19410406

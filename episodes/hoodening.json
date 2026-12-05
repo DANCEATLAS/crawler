@@ -2,7 +2,7 @@
  "slug": "hoodening",
  "name": "Hoodening",
  "pack_version": "e2",
- "built_at": "2026-12-04T21:12:57Z",
+ "built_at": "2026-12-05T20:45:02Z",
  "researched_at": "2026-12-04T18:47:26Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Hoodening. 18th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (ZciSac0uhfw)",
      "Title card: Hoodening · United Kingdom · 18th century to present"
     ],
     "music": "theme (30 s)"
@@ -109,7 +109,7 @@
      "Watch for Jaw Snapping, Broom Sweeping."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (ZciSac0uhfw)",
      "Captions name each signature move as it appears",
      "Formation: Door-to-door processional entry expanding into living rooms or pub interiors"
     ],
@@ -712,7 +712,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "ZciSac0uhfw",
+   "checked_by_vision_model": false,
+   "title": "East Kent Morris Dance The Bell, Adderbury in Canterbury Cathedral 2023"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -800,12 +804,12 @@
   ]
  },
  "teaching_formula": {
-  "source": "40 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 40,
+  "source": "43 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 43,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
-   "views used by most teachers: front, side, back",
+   "views used by most teachers: front, back, side",
    "tempo progression: slow → half → full",
    "repetitions per step: about 4"
   ],
@@ -828,8 +832,8 @@
    "intro",
    "context",
    "breakdown",
-   "follow_along",
    "full_demo",
+   "follow_along",
    "slow_practice",
    "music_practice",
    "recap"
@@ -840,7 +844,7 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed reference footage"
  ],
  "sources": [
@@ -850,6 +854,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "b7bbaa646eb8b9efbf14ab9a348ad24043c1b6f91f2d7d04b6db39e899c23955",
- "hero_checked": null
+ "input_fingerprint": "3c9c365132fd3c14b52378cbfb65d0c8a9b54d612f3a75b1fd261571d08189c5",
+ "hero_checked": "fail"
 }

@@ -57,15 +57,21 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-04T20:45:56Z",
+  "asked_at": "2026-12-05T20:10:17Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "General Greek folk dancing with instrumental accompaniment",
     "why": "The video features instrumental music (violin, lute, tambourine), whereas the Tranos Choros is strictly defined by its a cappella singing without instrumental accompaniment.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "this_dance",
+    "shows": "Tranos Choros group dance in Vlasti during festival",
+    "why": "The video shows the traditional open-circle dance of Vlasti on August 15th, featuring the community dance and local festive atmosphere.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
+  "verdict": "unsure"
  }
 }

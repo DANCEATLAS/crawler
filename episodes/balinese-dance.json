@@ -1,0 +1,477 @@
+{
+ "slug": "balinese-dance",
+ "name": "Balinese dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-05T20:45:01Z",
+ "researched_at": "2026-12-05T19:13:38Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A dedicated 'Guru' who emphasizes precision, spiritual intent, and the connection to the gamelan.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Balinese dance",
+   "Tarian Bali",
+   "Igelan Bali",
+   "Balinese traditional dance",
+   "Bali dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Balinese dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Language of the Eyes",
+     "This is Balinese dance. Ancient to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (8AVLwWfGju4)",
+     "Title card: Balinese dance · Indonesia · Ancient to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Balinese dance is an ancient tradition rooted in Balinese Hinduism and animist folk rituals.",
+     "It has historically served as an accompaniment to the spiritual cycles of the world, personified through figures like Durga and Shiva.",
+     "In the early 20th century, specific forms like the Legong Condong were developed for the pleasure of royal families."
+    ],
+    "on_screen": [
+     "Map: Indonesia · Southeast Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Dances are performed for temple ceremonies, harvest seasons, and to restore spiritual balance during epidemics.",
+     "The Barong and Rangda dramas represent the struggle between good and evil, aiming for harmony rather than total victory.",
+     "Social dances like Joged Bumbung are performed for entertainment on important days, while welcoming dances like Pendet are used to greet guests or precede temple offerings.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Kompang Dance - Traditional Balinese Dance - Indonesia - Performed in Pasar Malam Asia 2012 at MECC Maastricht Netherlands.webm (https://upload.wikimedia.org/wikipedia/commons/6/6e/Kompang_Dance_-_Traditional_Balinese_Dance_-_Indonesia_-_Performed_in_Pasar_Malam_Asia_2012_at_MECC_Maastricht_Netherlands.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed with a focus on 'agem', a basic asymmetrical posture where the body weight shifts between legs.",
+     "Dancers use intense eye movements and intricate finger gestures.",
+     "Movements are angular and dynamic, reflecting the percussive layers of the gamelan music.",
+     "Watch for Agem, Seledet, Mudra."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (8AVLwWfGju4)",
+     "Captions name each signature move as it appears",
+     "Formation: Varies: even numbers for Baris, rows for Janger, circles for Kecak"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The primary accompaniment is the gamelan, a traditional percussive ensemble specific to Bali and Java.",
+     "The music consists of layers of percussive sounds that the dancer must reflect through bodily articulation.",
+     "Listen for the Gamelan, Voice (in Kecak and Janger).",
+     "A complex ensemble of percussive bronze instruments (gamelan) creating interlocking rhythmic patterns that dictate the dancer's movements."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: O Gamelan — José Evangelista",
+     "Waveform or rhythm-pattern graphic: Layers of percussive sounds reflecting multiple levels of articulation"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Costumes vary by genre: Wali dances like Rejang feature young women in traditional ceremonial dress, while Topeng involves the use of masks to represent different characters or spirits.",
+     "The setting is often dictated by the dance's sacredness; Wali dances are traditionally restricted to temple inner courtyards, while newer choreographies like Tari Sekar Jagat are performed in more public or tourist-oriented spaces."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The sources mention Putu Evie Suyadnyani as a contemporary dancer and teacher who performs Legong Condong and works to document rare Balinese court music and dance through the Mekar Bhuana center.",
+     "Variants are often tied to specific districts: Rejang is associated with Klungkung, Sanghyang Dedari with Karangasem, Baris Upacara with Bangli, Topeng Sidhakarya with Tabanan, Gambuh with Gianyar, and Wayang Wong and Joged Bumbung with Buleleng.",
+     "Balinese dance shares historical roots with Indian dance traditions, particularly in the use of mudras, though it has developed its own unique codified system."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Balinese dance is sibling of Javanese dance: Both share the use of gamelan and mudras, though Balinese is generally more angular and faster.",
+     "Balinese dance is child of Legong: A refined entertainment dance that developed from the sacred Sanghyang Dedari and Gambuh."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Wali dances are sacred and traditionally performed only in temples; certain movements, such as holding a ceremonial dulang below the shoulders, are considered improper for sacred contexts."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how Balinese children master a complex language of gestures where every finger flick and eye dart tells a story of gods and demons.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Layers of percussive sounds reflecting multiple levels of articulation",
+  "instruments": [
+   "Gamelan",
+   "Voice (in Kecak and Janger)"
+  ],
+  "vocal_style": "Chanting (Kecak) or traditional Balinese vocal singing",
+  "musical_form": "Cyclical percussive layers",
+  "mood": [
+   "dynamic",
+   "heroic",
+   "sacred",
+   "lively"
+  ],
+  "sound_description": "A complex ensemble of percussive bronze instruments (gamelan) creating interlocking rhythmic patterns that dictate the dancer's movements.",
+  "listen_before_composing": [
+   "O Gamelan — José Evangelista"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Balinese dance (Indonesia). Rhythm pattern: Layers of percussive sounds reflecting multiple levels of articulation. Instruments: Gamelan, Voice (in Kecak and Janger). Vocal style: Chanting (Kecak) or traditional Balinese vocal singing. Form: Cyclical percussive layers. Mood: dynamic, heroic, sacred, lively. It should sound like this: A complex ensemble of percussive bronze instruments (gamelan) creating interlocking rhythmic patterns that dictate the dancer's movements. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "8AVLwWfGju4",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Costumes vary by genre: Wali dances like Rejang feature young women in traditional ceremonial dress, while Topeng involves the use of masks to represent different characters or spirits. The setting is often dictated by the dance's sacredness; Wali dances are traditionally restricted to temple inner courtyards, while newer choreographies like Tari Sekar Jagat are performed in more public or tourist-oriented spaces. Sacred objects like the 'dulang' (a ceremonial pedestal) are featured, with their height relative to the body indicating the level of sanctity.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0705a.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0721a.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Bali-Danse_0705a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Bali-Danse_0705a.jpg/1280px-Bali-Danse_0705a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0705a.jpg",
+    "description": "Bali Ubud Jeune danseur"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "description": "bali ubud danseur"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Bali-Danse_0721a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Bali-Danse_0721a.jpg/1280px-Bali-Danse_0721a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0721a.jpg",
+    "description": "bali ubud danse du kesak"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Bali-Danse_0726a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Bali-Danse_0726a.jpg/1280px-Bali-Danse_0726a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0726a.jpg",
+    "description": "Bali route d'Ubud danseur de la danse du barong"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Angklung_%282315119130%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Angklung_%282315119130%29.jpg/1280px-Angklung_%282315119130%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "dicky satarman from bandung, indonesia / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAngklung_%282315119130%29.jpg",
+    "description": "Angklung."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/17_Years_of_Sekar_Jepun_2014-11-01_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/17_Years_of_Sekar_Jepun_2014-11-01_01.jpg/1280px-17_Years_of_Sekar_Jepun_2014-11-01_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Crisco 1492 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A17_Years_of_Sekar_Jepun_2014-11-01_01.jpg",
+    "description": "Sanata Dharma University's Sekar Jepun, a Balinese dance troupe, celebrates its 17th anniversary. Shown here is poet Monika N. Arundhati, who danced the Legong Bapang Saba."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/17_Years_of_Sekar_Jepun_2014-11-01_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/17_Years_of_Sekar_Jepun_2014-11-01_03.jpg/1280px-17_Years_of_Sekar_Jepun_2014-11-01_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Crisco 1492 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A17_Years_of_Sekar_Jepun_2014-11-01_03.jpg",
+    "description": "Sanata Dharma University's Sekar Jepun, a Balinese dance troupe, celebrates its 17th anniversary.  Here the Legong Bapang Saba is danced."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/17_Years_of_Sekar_Jepun_2014-11-01_32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/17_Years_of_Sekar_Jepun_2014-11-01_32.jpg/1280px-17_Years_of_Sekar_Jepun_2014-11-01_32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Crisco 1492 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A17_Years_of_Sekar_Jepun_2014-11-01_32.jpg",
+    "description": "Sanata Dharma University's Sekar Jepun, a Balinese dance troupe, celebrates its 17th anniversary. Here the Oleg dance is performed."
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Kompang Dance - Traditional Balinese Dance - Indonesia - Performed in Pasar Malam Asia 2012 at MECC Maastricht Netherlands.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Kompang_Dance_-_Traditional_Balinese_Dance_-_Indonesia_-_Performed_in_Pasar_Malam_Asia_2012_at_MECC_Maastricht_Netherlands.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 2.5",
+    "attribution": "© Bali Dance Art / Wikimedia Commons / CC BY-SA 2.5"
+   },
+   {
+    "title": "File:Nusantara Nobles slow dance.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Nusantara_Nobles_slow_dance.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "Public domain",
+    "attribution": "Yala A / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "The Miracle Of Bali (BBC 1969)",
+    "url": "https://archive.org/details/TheMiracleOfBali1969",
+    "year": 1969,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Legong Dancers [1928, Bali]",
+    "url": "https://archive.org/details/46786-ca-object-representations-media-2268-original",
+    "year": 1928,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Sean Hula Mime dances on Deltron 3030",
+    "url": "https://archive.org/details/sean-hula-dances-deltron-3030",
+    "year": 2006,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "3073 092 VietnameseandNashville EP92 Travel Ritual Balinese dance part 03 march 27 to april 16 14",
+    "url": "https://archive.org/details/an19tn-3073_092_VietnameseandNashville_EP92_Travel_Ritual_Balinese_dance_part_03_march_27_to_apri",
+    "year": 2013,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Gold-leafed headdresses",
+   "The flickering eyes of a dancer",
+   "The bronze surfaces of the gamelan",
+   "Incense smoke in a temple courtyard"
+  ],
+  "costume_notes": "Costumes vary by genre: Wali dances like Rejang feature young women in traditional ceremonial dress, while Topeng involves the use of masks to represent different characters or spirits. The setting is often dictated by the dance's sacredness; Wali dances are traditionally restricted to temple inner courtyards, while newer choreographies like Tari Sekar Jagat are performed in more public or tourist-oriented spaces. Sacred objects like the 'dulang' (a ceremonial pedestal) are featured, with their height relative to the body indicating the level of sanctity.",
+  "setting_notes": "Dances are performed for temple ceremonies, harvest seasons, and to restore spiritual balance during epidemics. The Barong and Rangda dramas represent the struggle between good and evil, aiming for harmony rather than total victory. Social dances like Joged Bumbung are performed for entertainment on important days, while welcoming dances like Pendet are used to greet guests or precede temple offerings.",
+  "map": {
+   "country": "Indonesia",
+   "region": "Southeast Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "43 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 43,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "uno dos",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "slow_practice",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Balinese_dance",
+  "https://www.wikidata.org/wiki/Q713965",
+  "https://es.wikipedia.org/wiki/Danza_balinesa",
+  "https://pt.wikipedia.org/wiki/Dança_balinesa",
+  "https://de.wikipedia.org/wiki/Balinesischer_Tanz",
+  "https://archive.org/details/20131117program"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "56973ae601b0e233fe7c0d1c25f96eeab32f7df8fe9d9d22aef15a5ab687e97a",
+ "hero_checked": "pass"
+}

@@ -1,13 +1,94 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Provocative embrace holds",
+          "Fast tempo spinning"
+        ],
+        "counts": "1-2-3 steady count",
+        "duration_minutes": "5",
+        "game_version": "A partner-matching rhythm game stepping in 3/4 time to accordion music."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid spins",
+          "Close partner leaning",
+          "Complex turns like le déroulé"
+        ],
+        "counts": "3/4 time counted at a slow, manageable pace.",
+        "seated_version": "Seated upper-body sway and foot-tapping following the 3/4 accordion rhythm.",
+        "standing_version": "Supported standing weight shifts and gentle hip sways without close partner hold.",
+        "tempo_and_range": "Reduced tempo and minimal foot travel."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Men often place both hands on the partner's buttocks; women place hands around the partner's neck. For 'le déroulé', arms are placed in the back and to one side.",
+      "difficulty": "intermediate",
+      "footwork": "Small steps used to advance across the floor in 3/4 time, avoiding large sweeping rotations.",
+      "formation_and_space": "Closed couple formation designed for cramped dance hall floors requiring minimal spatial footprint.",
+      "hips_and_torso": "Prominent swaying and waddling movement of the pelvis and hips ('dandinés').",
+      "levels_and_jumps": "Low level, grounded steps with no jumps.",
+      "partnering": "Intimate, closed hold with continuous physical contact.",
+      "posture": "Very close, upright yet relaxed torso with engaged hips for swaying movements.",
+      "signature_moves": [
+        {
+          "description": "Couples in closed position holding arms in the back to one side pivot together on a strong musical phrase.",
+          "name": "Le déroulé"
+        }
+      ],
+      "tempo_feel": "Fast and lively, swinging 3/4 pulse.",
+      "what_to_avoid": "Avoid wide, sweeping waltz rotations and incorrect arm positioning prior to 'le déroulé' which causes arms to cross and lock."
+    },
+    "music_profile": {
+      "instruments": [
+        "Musette accordion",
+        "Player piano"
+      ],
+      "meter": "3/4",
+      "mood_keywords": [
+        "sensual",
+        "lively",
+        "swinging",
+        "fast",
+        "intimate"
+      ],
+      "musical_form": "Rapid waltz structure",
+      "reference_recordings": [
+        {
+          "artist": "Mistinguett",
+          "title": "La java"
+        },
+        {
+          "artist": "Fréhel",
+          "title": "La Java bleue"
+        }
+      ],
+      "rhythm_pattern": "Dotted quaver-semiquaver figures and triplets with strongly accented downbeats",
+      "sound_description": "A rapid, swinging 3/4 accordion-driven waltz featuring sharp dotted rhythms and powerful downbeats that propel an intimate, driving dance rhythm.",
+      "tempo_bpm": "",
+      "vocal_style": "Popular French cabaret and bal-musette singing style"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Small advancing steps in 3/4 time with a swaying pelvic action",
+        "Close embrace positioning with hands on partner's buttocks or around the neck",
+        "Le déroulé: holding arms in the back to one side and pivoting on a strong musical phrase"
+      ],
+      "formation": "Closed-position partner dance designed for crowded rooms.",
+      "level_notes": "Requires strong core connection and comfort with close partner contact.",
+      "rhythm": "3/4 time, fast tempo, featuring dotted quaver-semiquaver patterns, triplets, and heavily marked beats."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "cb4ce41e91bdbc36fdceab77effda73d7cb563f4e7192681e616ebba085c1507",
+  "fingerprint": "2d1a4c747d292d25084e69541fd098ddb1c27c95ffd3891185af983303fa11a9",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +96,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific regional accordion techniques define the distinct dotted rhythm of the java compared to a standard waltz? Evidence needed: Early 20th century bal-musette sheet music collections."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +113,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there surviving instructional film reels from the 1920s demonstrating the exact footwork of 'le déroulé'? Evidence needed: Cinemathèque Française archival dance footage catalogs."
     ]
   },
   "id": "atlas:java",
@@ -45,8 +125,27 @@
   ],
   "music_options": [],
   "name": "Java",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "a0263c6f4ce2412b",
+      "next_evidence": "Cinemathèque Française archival dance footage catalogs.",
+      "question": "Are there surviving instructional film reels from the 1920s demonstrating the exact footwork of 'le déroulé'?",
+      "source": "https://fr.wikipedia.org/wiki/Java_(danse)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To verify the precise mechanics of the turn beyond textual descriptions."
+    },
+    {
+      "domain": "research",
+      "id": "89df9d13520eeeb0",
+      "next_evidence": "Early 20th century bal-musette sheet music collections.",
+      "question": "What specific regional accordion techniques define the distinct dotted rhythm of the java compared to a standard waltz?",
+      "source": "https://de.wikipedia.org/wiki/Java_(Tanz)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure exact musical transcription for educational modules."
+    }
+  ],
+  "research_file": "research_results/java.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +157,14 @@
   "slug": "java",
   "sources": [
     "https://en.wikipedia.org/wiki/Java_(dance)",
-    "https://en.wikipedia.org/wiki/Bal-musette"
+    "https://www.wikidata.org/wiki/Q1430334",
+    "https://fr.wikipedia.org/wiki/Java_(danse)",
+    "https://es.wikipedia.org/wiki/Java_(baile)",
+    "https://de.wikipedia.org/wiki/Java_(Tanz)",
+    "https://it.wikipedia.org/wiki/Giava_(ballo)",
+    "https://archive.org/details/ERIC_ED228446",
+    "https://archive.org/details/GAT_2013041001",
+    "https://archive.org/details/orientaltheatric00chic"
   ],
   "state": "researching",
   "video_evidence": []

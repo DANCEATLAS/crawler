@@ -109,6 +109,19 @@
    "checked_at": "2026-11-16T22:04:03Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "AkvA5pdFJxM",
+    "title": "Ritmo Flamenco master class siguiriyas",
+    "channel": "Anjelica Scannura",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "solea"
   ]
@@ -372,6 +385,75 @@
  },
  "lessons": [
   {
+   "youtube_id": "6NRHUNNjSi0",
+   "url": "https://www.youtube.com/watch?v=6NRHUNNjSi0",
+   "title": "Seguiriyas- beginner class by Judith Garcia",
+   "channel": "Judith Garcia",
+   "analysed_on": "2026-12-05",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "12-beat compas / 1-2-3-4-5-6-7-8-9-10-11-12",
+   "parts": [
+    {
+     "t": "0:39",
+     "seconds": 39,
+     "segment": "intro",
+     "note": "Teacher walks onto the studio floor and takes position"
+    },
+    {
+     "t": "1:45",
+     "seconds": 105,
+     "segment": "full_demo",
+     "note": "Full demonstration of posture and arm movements"
+    },
+    {
+     "t": "2:13",
+     "seconds": 133,
+     "segment": "breakdown",
+     "note": "Demonstrating footwork and counts"
+    },
+    {
+     "t": "5:57",
+     "seconds": 357,
+     "segment": "follow_along",
+     "note": "Practicing along with another participant in the studio"
+    }
+   ],
+   "teacher_style": "Judith Garcia demonstrates steps with steady poise in a mirror-walled studio, guiding learners through traditional counts. She primarily dances along and marks rhythms clearly while maintaining a calm instructor presence.",
+   "distinctive_method": "Demonstrating continuously with minimal verbal interruption while relying on the music and rhythm.",
+   "what_works": [
+    "Clear repetition and full studio view"
+   ],
+   "what_hinders": [
+    "No verbal instruction during the initial segments"
+   ],
+   "evidence": [
+    {
+     "start_s": 39,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "Teacher enters the studio and sets posture facing the mirror",
+     "viewpoint": "front view, mirrored",
+     "cannot_infer": "exact technique details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 145,
+     "end_s": 210,
+     "topic": "movement",
+     "observation": "Teacher executes arm positions and upper body carriage",
+     "viewpoint": "back view, mirrored",
+     "cannot_infer": "precise hand styling",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "AkvA5pdFJxM",
    "url": "https://www.youtube.com/watch?v=AkvA5pdFJxM",
    "title": "Ritmo Flamenco master class siguiriyas",
@@ -520,6 +602,6 @@
   "polished": false,
   "file": "episodes/siguiriyas.json"
  },
- "fingerprint": "8141f2484f6d49b3",
- "updated": "2026-12-04"
+ "fingerprint": "70543b48e9db97cf",
+ "updated": "2026-12-05"
 }

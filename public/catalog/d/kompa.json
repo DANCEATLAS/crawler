@@ -140,23 +140,6 @@
     "named"
    ]
   },
-  "tutorials": [
-   {
-    "youtube_id": "gRzWn1E8p1A",
-    "title": "Toe Compas (Grapevine) - Wizard and flowskating tutorial",
-    "channel": "Rope & Hammer",
-    "level": "general",
-    "pos": 3,
-    "neg": 0,
-    "ratio": 3.0,
-    "evidence": [
-     "Well explained thanks from Brazil",
-     "The best progression steps video out there ! Thank you so much !",
-     "Very direct and clear approach for teaching, thank you so much for putting the time and effort, it is much appreciated."
-    ],
-    "lesson_status": "in_review"
-   }
-  ],
   "related_slugs": [
    "son-cubano",
    "cuban-rumba",
@@ -366,9 +349,45 @@
   "via": {
    "signature_moves": "performance",
    "rhythm": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "5oEeRwmwQbQ",
+   "url": "https://www.youtube.com/watch?v=5oEeRwmwQbQ",
+   "title": "VERONIQUE 2ND SESSION, LEARNING KOMPA....  #KONPA MOVEMENT WITH CLAUDEL... #COMPAS #HAITI #HAITIAN",
+   "channel": "Claudel Kompa Dance Instructor",
+   "analysed_on": "2026-12-05",
+   "level": "beginner",
+   "language": "French",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "Teacher and student dancing kompa together in a studio."
+    }
+   ],
+   "teacher_style": "The teacher demonstrates the kompa steps directly with the student to music. They dance together in frame throughout the video.",
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "Two dancers practicing kompa steps facing each other in a dance studio with mirrors.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "weight transfer details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "FKQaRCuek0M",
@@ -430,6 +449,6 @@
   "polished": false,
   "file": "episodes/kompa.json"
  },
- "fingerprint": "6b7c78fb8cfe8184",
- "updated": "2026-12-04"
+ "fingerprint": "03aed818b9a8064f",
+ "updated": "2026-12-05"
 }

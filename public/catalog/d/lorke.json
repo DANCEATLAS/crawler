@@ -32,10 +32,34 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Lorke",
   "wikidata_qid": "Q111915164",
   "unesco": false,
+  "hero_video_youtube_id": "ifJwm4WGFEw",
+  "video_stack": [
+   {
+    "youtube_id": "ifJwm4WGFEw",
+    "role": "hero",
+    "title": "Լորկե - Ուսուցողական հոլովակ | Lorke - Teaching Video",
+    "channel": "KARIN Folk Dance and Song Group",
+    "hd": false
+   },
+   {
+    "youtube_id": "VvY2-EGytRU",
+    "role": "rendition",
+    "title": "\"Lorke\" - Armenian Dance Ensemble in St.Petersburg \"NOYAN\" & Aida Sargsyan",
+    "channel": "Alisssa7",
+    "hd": false
+   },
+   {
+    "youtube_id": "okmRqpGcpAs",
+    "role": "rendition",
+    "title": "Lorke Lorke - Armenian Folk Dance with the Arax Dancers",
+    "channel": "Arax Fresno",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-12-04",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -43,10 +67,16 @@
   "last_researched_at": "2026-12-04T18:07:11Z",
   "pipeline_version": "v3.3",
   "profile_long": "Lorke represents an archaic layer of Armenian expressive culture, standing at the intersection of communal vocal music, sacred ritual, and circle dancing. Historically rooted in the regions of Van and Alashkert, the dance bears an etymology that connects human motion directly to wildlife and mythology: its name is derived from the Armenian word 'lor', meaning quail. In its earliest forms, Lorke functioned as a ritualized totemic dance organized in honour of quails, preserving remnants of ancient Armenian mythological beliefs through stylized collective performance.\n\nOver centuries, this totemic ceremony shifted into key social and seasonal rites of passage across Armenian communities. Lorke held a designated place in matrimonial traditions, specifically sung and danced at the emotional juncture of weddings when the bride was taken away from her father's house. Beyond nuptial departures, the song-dance accompanied the vibrant midsummer festival of Vardavar, where participants joined in song and synchronized steps during the ceremonial collection of flowers. It also formed a shared ritual practice during pilgrimages, sustaining communal solidarity across long distances and sacred destinations.\n\nAs a collective dance tradition, Lorke encompasses diverse communal choreographic formats rather than a single rigid sequence. While it generally belongs to the broad family of Armenian collective dances, distinct regional interpretations developed across different settlements. Notable variants include the versions from Shatakh as well as those preserved in Talin, where it is danced as a 'shurjpar' or continuous closed-circle dance. In these circular arrangements, community members link together to sing and dance simultaneously, maintaining shared rhythmic cadence without separating song from movement.\n\nBecause historical accounts document Lorke primarily through its social contexts, mythological origins, and geographical variants, specific technical breakdowns of hand grips, footwork counts, and instrumental arrangements remain largely unrecorded in surviving summaries. Nonetheless, the dance persists as a vital marker of regional Armenian heritage, carrying memories of historical Alashkert, Van, and Shatakh into contemporary communal identity.",
-  "needs_eyes_on": true,
-  "sacred_note": "not described in sources",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-05T19:34:45Z",
+   "soft_fail": [
+    "hd"
+   ]
+  },
   "related_slugs": [
    "armenian-dance"
   ]
@@ -196,32 +226,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 3,
+  "have": 10,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "sound",
@@ -236,29 +246,71 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "ifJwm4WGFEw",
+   "url": "https://www.youtube.com/watch?v=ifJwm4WGFEw",
+   "analysed_on": "2026-12-05",
+   "observation": {
+    "setting": "dance studio with wooden floor, white walls, wall mirror and ballet barre",
+    "dancers": "one man and one woman, mixed couple",
+    "formation_and_space": "standing side by side facing forward in place",
+    "posture": "upright torso, relaxed knees",
+    "footwork": "stepping side to side, toe-heel touches, crossing steps and small hops",
+    "arms_and_hands": "held together at waist height, elbows bent, holding hands or fingers",
+    "hips_and_torso": "minimal upper body movement, stable core",
+    "partnering": "holding hands side by side, no lead-follow contact beyond hand hold",
+    "levels_jumps_turns": "small hops on place, no turns or floor work",
+    "costume_and_props": "traditional Armenian folk costume: man wears trousers, patterned vest, shirt and decorated belt; woman wears long dress with embroidered vest, patterned underskirt and pillbox hat",
+    "cannot_infer": "exact music accompaniment is missing as only spoken instruction is heard in the video",
+    "music_heard": {
+     "instruments": [],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 12,
+      "end_s": 32,
+      "what": "stepping on the spot with toe touches and alternating foot crosses"
+     },
+     {
+      "start_s": 114,
+      "end_s": 141,
+      "what": "hopping on alternating feet while stepping side to side"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 16,
+  "gaps": 15,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/lorke.json"
  },
- "fingerprint": "270c179b6b89913b",
- "updated": "2026-12-04"
+ "fingerprint": "8363d03027ef94e9",
+ "updated": "2026-12-05"
 }

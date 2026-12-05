@@ -50,5 +50,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:23:43Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A ballroom-style performance of the Beguine dance.",
+    "why": "The video features a ballroom interpretation of the Beguine, consistent with the dance's history as a fusion of Latin and French ballroom styles.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

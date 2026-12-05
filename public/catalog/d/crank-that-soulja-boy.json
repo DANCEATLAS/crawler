@@ -102,6 +102,17 @@
      "THANK YOU SO MUCH FOR THIS!! As someone with severe ADD you made this so much easier to learn.. THANK YOU!!! Do you teach any Michael moves?? I am a just absolu"
     ],
     "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "FFSOT8LRy9k",
+    "title": "Soulja Boy Crank That Tutorial",
+    "channel": "iCelebVideos",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ]
  },
@@ -507,6 +518,131 @@
    }
   },
   {
+   "youtube_id": "R6SMENwx-PA",
+   "url": "https://www.youtube.com/watch?v=R6SMENwx-PA",
+   "title": "HOW TO CRANK THAT SOULJA BOY. DANCE TUTORIAL",
+   "channel": "Gigginwithmike",
+   "analysed_on": "2026-12-05",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Welcomes viewers and introduces the tutorial"
+    },
+    {
+     "t": "0:25",
+     "seconds": 25,
+     "segment": "breakdown",
+     "note": "Teaches step 1: hands up"
+    },
+    {
+     "t": "0:40",
+     "seconds": 40,
+     "segment": "breakdown",
+     "note": "Teaches step 2: heel tap"
+    },
+    {
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "breakdown",
+     "note": "Teaches step 3"
+    },
+    {
+     "t": "1:07",
+     "seconds": 67,
+     "segment": "breakdown",
+     "note": "Teaches step 4"
+    },
+    {
+     "t": "1:26",
+     "seconds": 86,
+     "segment": "breakdown",
+     "note": "Teaches step 5"
+    },
+    {
+     "t": "1:50",
+     "seconds": 110,
+     "segment": "breakdown",
+     "note": "Teaches last step"
+    },
+    {
+     "t": "2:00",
+     "seconds": 120,
+     "segment": "full_demo",
+     "note": "Puts it all together"
+    },
+    {
+     "t": "2:21",
+     "seconds": 141,
+     "segment": "other",
+     "note": "Closing remarks and call to action"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Hands up",
+     "description": "Bounce on heels with hands up"
+    },
+    {
+     "name": "Heel tap",
+     "description": "Tap heel with hand gesture"
+    },
+    {
+     "name": "Step 3",
+     "description": "Arm and leg movement"
+    },
+    {
+     "name": "Step 4",
+     "description": "Knee lift and arm movement"
+    },
+    {
+     "name": "Step 5",
+     "description": "Superman pose stance"
+    },
+    {
+     "name": "Last step",
+     "description": "Cranking wrists and bouncing"
+    }
+   ],
+   "teacher_style": "The instructor demonstrates the steps outdoors on a snowy roof with on-screen text labels for each movement. He breaks down the routine step-by-step with repetitions and then puts it all together.",
+   "distinctive_method": "Teaching entirely through visual demonstration and on-screen text labels without spoken voiceover instructions during the steps.",
+   "what_works": [
+    "Clear on-screen text labels for each step",
+    "Repetition of each step before moving on"
+   ],
+   "what_hinders": [
+    "No spoken instructions or counts during the breakdown"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Teacher stands outside on snow and talks to camera with on-screen text",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "audio context",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 25,
+     "end_s": 39,
+     "topic": "movement",
+     "observation": "Teacher demonstrates step 1 with bouncing and hand movement",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "xIz_gN8-Jv0",
    "url": "https://www.youtube.com/watch?v=xIz_gN8-Jv0",
    "title": "HOW TO DO THE SOULJA BOY (CRANK DAT) TUTORIAL",
@@ -704,6 +840,6 @@
   "polished": false,
   "file": "episodes/crank-that-soulja-boy.json"
  },
- "fingerprint": "a0b86fb024d64ee0",
- "updated": "2026-12-04"
+ "fingerprint": "d610d202679190e9",
+ "updated": "2026-12-05"
 }

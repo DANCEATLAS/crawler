@@ -1,13 +1,78 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "Steps forward, backward, and to the right or left.",
+      "formation_and_space": "Circle and line formations are predominant.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Duets are common, such as Zuykpar, featuring symmetrical movements.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A circle of men stand on the shoulders of another circle and rotate.",
+          "name": "Berd"
+        }
+      ],
+      "tempo_feel": "Fast-paced for male solos; slower and more elegant for female solos.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "duduk",
+        "zurna",
+        "dhol"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "spiritual",
+        "festive",
+        "martial"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Music is characterized by the use of traditional folk instruments like the zurna and duduk, often accompanied by clapping and song.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step to the right (symbolizing success)",
+        "Step to the left (symbolizing failure)",
+        "Circular formation movement",
+        "Snake-like movement patterns"
+      ],
+      "formation": "Circle, line, solo, or duet.",
+      "level_notes": "Beginners should focus on the directional symbolism and the maintenance of the circle formation.",
+      "rhythm": "Varies by dance; often accompanied by clapping and specific instrumental rhythms."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "0dcfb2dcc52297c5ff7ffe5cac0fe91c4238a13b0c4f2fe6aa6291787b69d6a0",
+  "fingerprint": "77dd001bdebb8371358917da44a4ffc349db5552264290864467b636a1a56eb3",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +80,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific musical time signatures for the most common Armenian folk dances? Evidence needed: Musicological studies of Armenian folk rhythms."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +110,18 @@
   ],
   "music_options": [],
   "name": "Armenian dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "90273a46ffed4256",
+      "next_evidence": "Musicological studies of Armenian folk rhythms.",
+      "question": "What are the specific musical time signatures for the most common Armenian folk dances?",
+      "source": "https://en.wikipedia.org/wiki/Armenian_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To allow for accurate musical recreation and teaching."
+    }
+  ],
+  "research_file": "research_results/armenian-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,9 +133,9 @@
   "slug": "armenian-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Armenian_dance",
-    "https://www.armgeo.am/en/armenian-national-dance/"
+    "https://www.wikidata.org/wiki/Q4793264"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/jvzpnqYsLpw.json",

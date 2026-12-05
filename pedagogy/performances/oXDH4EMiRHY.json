@@ -54,5 +54,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:12:52Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Malay Asyik court dance performed by a group of women.",
+    "why": "The video features the characteristic seated posture, fluid hand gestures, and ornate court attire associated with the classical Asyik dance of Malaysia.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

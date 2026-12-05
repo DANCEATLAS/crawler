@@ -1,5 +1,5 @@
 # QC review queue
-_Generated 2026-12-04T21:15:29Z_
+_Generated 2026-12-05T20:47:13Z_
 
 | slug | gate | score | reasons | duplicate of |
 |---|---|---|---|---|
@@ -73,6 +73,7 @@ _Generated 2026-12-04T21:15:29Z_
 | nine-songs-contemporary-dance | reject | 9.55 | sacred_handled, judge_score=9.55, not_a_dance, sacred |  |
 | kempes-nine-daies-wonder | reject | 9.55 | judge_score=9.55, not_a_dance |  |
 | morris-ring | reject | 9.55 | judge_score=9.55, not_a_dance |  |
+| arab-folk-dances | reject | 9.55 | not_duplicate, banned_phrasing, judge_score=9.55, not_a_dance | belly-dance |
 | cheerleading | reject | 9.5 | judge_score=9.5, not_a_dance |  |
 | cheerleading-in-australia | reject | 9.5 | judge_score=9.5, not_a_dance |  |
 | anchor-step | reject | 9.45 | country, insight_concrete, sections_filled, judge_score=9.45, not_a_dance |  |
@@ -87,6 +88,7 @@ _Generated 2026-12-04T21:15:29Z_
 | money-dance | reject | 9.45 | country, sacred_handled, judge_score=9.45, not_a_dance, sacred |  |
 | carol-music | reject | 9.45 | judge_score=9.45, not_a_dance, sacred |  |
 | classical-indian-dance | reject | 9.45 | banned_phrasing, judge_score=9.45, not_a_dance, sacred |  |
+| choreography | reject | 9.45 | country, judge_score=9.45, not_a_dance |  |
 | bodenwieser-ballet | reject | 9.4 | not_duplicate, judge_score=9.4, not_a_dance | expressionist-dance |
 | dartington-morris | reject | 9.4 | judge_score=9.4, not_a_dance |  |
 | icknield-way-morris-men | reject | 9.4 | judge_score=9.4, not_a_dance |  |
@@ -101,6 +103,7 @@ _Generated 2026-12-04T21:15:29Z_
 | dance-in-cameroon | reject | 9.3 | judge_score=9.3, not_a_dance, sacred |  |
 | fire-performance-indonesia | reject | 9.3 | judge_score=9.3, not_a_dance, sacred |  |
 | milonga-dance-event | reject | 9.3 | judge_score=9.3, not_a_dance, sacred |  |
+| argentina | reject | 9.3 | judge_score=9.3, not_a_dance |  |
 | baton-twirling | reject | 9.25 | banned_phrasing, judge_score=9.25, not_a_dance |  |
 | son-mexicano | reject | 9.25 | insight_concrete, sacred_handled, judge_score=9.25, doubts=1, not_a_dance, sacred |  |
 | australian-dancing-society | reject | 9.25 | judge_score=9.25, not_a_dance |  |
@@ -138,6 +141,7 @@ _Generated 2026-12-04T21:15:29Z_
 | swedish-dances-bruch | reject | 8.95 | judge_score=8.95, not_a_dance |  |
 | world-salsa-championships | reject | 8.95 | judge_score=8.95, not_a_dance |  |
 | world-of-dance | reject | 8.95 | judge_score=8.95, not_a_dance, sacred |  |
+| beijing-opera | reject | 8.95 | judge_score=8.95, not_a_dance |  |
 | moresche | reject | 8.9 | judge_score=8.9, not_a_dance |  |
 | israeli-dance | reject | 8.85 | judge_score=8.85, not_a_dance |  |
 | variation | reject | 8.85 | country, insight_concrete, sections_filled, judge_score=8.85, not_a_dance |  |
@@ -216,6 +220,10 @@ _Generated 2026-12-04T21:15:29Z_
 | morris-federation | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 | morris-a-life-with-bells-on | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 | way-of-the-morris | reject | 8.65 | profile_long_len, judge_score=8.65, not_a_dance |  |
+| arabic | reject | 8.65 | judge_score=8.65, not_a_dance, sacred |  |
+| armenian-language | reject | 8.65 | judge_score=8.65, not_a_dance, sacred |  |
+| ashkenazi-jews | reject | 8.65 | judge_score=8.65, not_a_dance, sacred |  |
+| azerbaijani-language | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 | vallenato | reject | 8.6 | citations, judge_score=8.6, not_a_dance |  |
 | japan-dance-delight | reject | 8.6 | judge_score=8.6, doubts=1, not_a_dance |  |
 | ballet-folklorico-de-mexico | reject | 8.6 | citations, sacred_handled, judge_score=8.6, not_a_dance, sacred |  |
@@ -240,6 +248,8 @@ _Generated 2026-12-04T21:15:29Z_
 | sivas-bar | reject | 8.4 | judge_score=8.4, not_a_dance, sacred |  |
 | ghana-malta | reject | 8.4 | judge_score=8.4, not_a_dance |  |
 | australian-contemporary-dance | reject | 8.4 | sections_filled, judge_score=8.4, not_a_dance |  |
+| bolivia | reject | 8.4 | judge_score=8.4, not_a_dance |  |
+| chhattisgarh | reject | 8.4 | judge_score=8.4, not_a_dance |  |
 | corporeal-mime | reject | 8.35 | insight_concrete, banned_phrasing, judge_score=8.35, not_a_dance |  |
 | novelty-dance | reject | 8.35 | judge_score=8.35, doubts=1, not_a_dance |  |
 | croatian-folk-dance | reject | 8.35 | judge_score=8.35, not_a_dance |  |
@@ -255,6 +265,7 @@ _Generated 2026-12-04T21:15:29Z_
 | kabir-panth | reject | 8.2 | judge_score=8.2, not_a_dance, sacred |  |
 | mohobelo | reject | 8.15 | profile_long_len, sections_filled, judge_score=8.15, not_a_dance |  |
 | calypso-tt | reject | 8.15 | judge_score=8.15, doubts=1, not_a_dance |  |
+| berber-people | reject | 8.15 | judge_score=8.15, not_a_dance |  |
 | medieval-dance | reject | 8.1 | country, not_duplicate, judge_score=8.1, doubts=1, not_a_dance, sacred | kolo-serbia |
 | sandiwara | reject | 8.1 | sacred_handled, judge_score=8.1, not_a_dance, sacred |  |
 | jewish-dance | reject | 8.1 | banned_phrasing, judge_score=8.1, doubts=3, not_a_dance, sacred |  |
@@ -282,6 +293,7 @@ _Generated 2026-12-04T21:15:29Z_
 | petwo | reject | 7.8 | sections_filled, judge_score=7.8, not_a_dance, sacred |  |
 | santo-daime-hymns | reject | 7.8 | judge_score=7.8, not_a_dance, sacred |  |
 | ecstatic-dance | reject | 7.8 | citations, country, region, sacred_handled, judge_score=7.8, doubts=2, harm, sacred |  |
+| assam | reject | 7.8 | judge_score=7.8, doubts=1, not_a_dance, sacred |  |
 | cuban-motion | reject | 7.75 | country, insight_concrete, profile_long_len, sections_filled, judge_score=7.75, not_a_dance |  |
 | huli-sing-sing | reject | 7.7 | judge_score=7.7, not_a_dance, sacred |  |
 | smoke-dance | reject | 7.7 | judge_score=7.7, doubts=1, harm, not_a_dance |  |
@@ -291,18 +303,6 @@ _Generated 2026-12-04T21:15:29Z_
 | lap-dance | reject | 7.65 | judge_score=7.65, not_a_dance |  |
 | dance-in-rotuma | reject | 7.65 | sections_filled, judge_score=7.65, not_a_dance |  |
 | dance-of-the-bee | reject | 7.6 | citations, sections_filled, judge_score=7.6, doubts=1, not_a_dance |  |
-| butterfly-dance | reject | 7.5 | sacred_handled, judge_score=7.5, doubts=1, not_a_dance, sacred |  |
-| maxie-ford | reject | 7.45 | country, profile_long_len, sections_filled, banned_phrasing, judge_score=7.45, not_a_dance |  |
-| natural-spin-turn | reject | 7.45 | country, profile_long_len, sections_filled, judge_score=7.45, not_a_dance |  |
-| jazz-box | reject | 7.45 | citations, country, insight_concrete, sections_filled, judge_score=7.45, not_a_dance |  |
-| group-dance | reject | 7.45 | country, sacred_handled, judge_score=7.45, not_a_dance, sacred |  |
-| mari-folk-dance | reject | 7.4 | judge_score=7.4, not_a_dance, sacred |  |
-| korean-dance | reject | 7.4 | citations, judge_score=7.4, doubts=1, not_a_dance, sacred |  |
-| australian-dance | reject | 7.4 | banned_phrasing, judge_score=7.4, doubts=1, not_a_dance, sacred |  |
-| practica-event | reject | 7.3 | country, judge_score=7.3, not_a_dance |  |
-| long-drum-dance | reject | 7.2 | judge_score=7.2, doubts=1, not_a_dance, sacred |  |
-| soeng | reject | 7.15 | citations, profile_long_len, sections_filled, judge_score=7.15, not_a_dance |  |
-| dance-in-newfoundland-and-labrador | reject | 7.15 | profile_long_len, sections_filled, judge_score=7.15, not_a_dance |  |
 
 ## Audit: possible duplicates kept live, need a human (1)
 
@@ -452,10 +452,11 @@ _Generated 2026-12-04T21:15:29Z_
 | zimbabwe | retire |  | judge: country — This is a sovereign nation, not a dance. |
 | zuvedra | retire |  | judge: group_or_company — Lithuanian dancesport formation dance team. |
 
-## Screened out before research: dance moves, steps, figures (43) — not Atlas entries; to rescue one, set its status back to "queued" in pipeline_state/candidates.json
+## Screened out before research: dance moves, steps, figures (44) — not Atlas entries; to rescue one, set its status back to "queued" in pipeline_state/candidates.json
 
 | candidate | why |
 |---|---|
+| ballet-technique | dance move/step/figure: Ballet technique is the foundational principles of body movement and form used in ball |
 | moonwalk-dance | dance move/step/figure: The moonwalk, or backslide, is a popping dance move in which the performer glides back |
 | tanda-milonga | dance move/step/figure: A tanda is a turn of dancing in a milonga, and by association, a set of pieces of musi |
 | cabbage-patch-dance | dance move/step/figure: The Cabbage Patch is a hip-hop dance move that involves moving one's clenched fists to |

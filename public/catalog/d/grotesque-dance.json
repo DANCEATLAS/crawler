@@ -38,16 +38,6 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Grotesque_dance",
   "wikidata_qid": "Q5610714",
   "unesco": false,
-  "hero_video_youtube_id": "sEjOQ7IInTY",
-  "video_stack": [
-   {
-    "youtube_id": "sEjOQ7IInTY",
-    "role": "hero",
-    "title": "BRAGOLIN - THIS GROTESQUE DANCE",
-    "channel": "MonsieurLunatique",
-    "hd": true
-   }
-  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -82,14 +72,10 @@
   ],
   "movie_ready": true,
   "tradition_status": "historical",
-  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "pass",
-   "checked_at": "2026-11-21T19:21:31Z",
-   "soft_fail": [
-    "not_vertical",
-    "camera_ok"
-   ]
+   "verdict": "fail",
+   "checked_at": "2026-12-04T20:38:15Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "ballet"
@@ -310,7 +296,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -322,6 +308,10 @@
     "label": "tempo, meter or the teacher's count"
    },
    {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -331,11 +321,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/grotesque-dance.json"
  },
- "fingerprint": "8e5ba0985ee40813",
- "updated": "2026-12-04"
+ "fingerprint": "2500a6879f0dcf75",
+ "updated": "2026-12-05"
 }

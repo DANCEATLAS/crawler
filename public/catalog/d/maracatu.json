@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "maracatu",
  "name": "Maracatu",
- "state": "listed",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BR"
@@ -12,7 +12,9 @@
   "name": "Maracatu",
   "country": "Brazil",
   "country_code": "BR",
+  "flag_emoji": "🇧🇷",
   "region": "South America",
+  "family": "ritual-sacred",
   "era": "Oldest record 1711",
   "tagline": "Pernambuco Afro-Brazilian procession; nacao and rural forms.",
   "profile": "Maracatu denotes several performance genres of Pernambuco. Maracatu nacao (de baque virado, 'turned-around beat') is an Afro-Brazilian processional genre of Recife/Olinda rooted in the coronations of the Reis do Congo, featuring a royal court (king, queen, dama do paco carrying the calunga doll), a percussion group of 80-100 (alfaias, gongue, tarol, ganzas) and Candomble/Jurema ties. Maracatu rural (de baque solto), from the sugarcane Zona da Mata, is Afro-Indigenous, centered on the caboclo de lanca (English Wikipedia; IPHAN).",
@@ -21,7 +23,8 @@
    "maracatu nacao",
    "maracatu de baque virado",
    "maracatu rural",
-   "maracatu de baque solto"
+   "maracatu de baque solto",
+   "maracatu de orquesta"
   ],
   "related": [
    "frevo",
@@ -30,7 +33,13 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Maracatu",
-   "http://portal.iphan.gov.br/"
+   "http://portal.iphan.gov.br/",
+   "https://www.wikidata.org/wiki/Q1753071",
+   "https://pt.wikipedia.org/wiki/Maracatu",
+   "https://es.wikipedia.org/wiki/Maracatú",
+   "https://fr.wikipedia.org/wiki/Maracatu",
+   "https://de.wikipedia.org/wiki/Maracatu",
+   "https://ich.unesco.org/en/RL/02445"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Maracatu",
   "wikidata_qid": "Q1753071",
@@ -108,6 +117,59 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-05T19:16:28Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Maracatu is a multifaceted tradition of music, dance, and ritual that serves as a cornerstone of cultural identity in Northeastern Brazil. Its origins are inextricably linked to the 'Reis do Congo' (Kings of Congo), a colonial institution where Portuguese administrators allowed enslaved populations to elect symbolic leaders. The earliest record of Maracatu Nação dates to 1711, though its roots in African coronation ceremonies are much older. Following the abolition of slavery in 1888, these 'nations' (nações) transitioned from administrative entities into Carnival organizations that preserved the memory of African royalty through elaborate processions. The urban form, Maracatu Nação or Baque Virado ('turned-around beat'), is centered in Recife and Olinda. It features a royal court including a King, Queen, and various ministers dressed in heavy Baroque-style costumes that mimic the 18th-century Portuguese court. A central figure is the Dama de Paço, who carries the calunga—a sacred doll made of wood, wax, or cloth that embodies the group's ancestors and spiritual deities. The music is driven by a massive percussion ensemble of 80 to 100 drummers playing alfaias (rope-tuned drums), gonguês (metal bells), and shakers, creating a dense, syncopated wall of sound that supports a call-and-response vocal style.\n\nIn the sugarcane-growing Zona da Mata region, a distinct variant known as Maracatu Rural or Baque Solto ('loose beat') emerged in the late 19th and early 20th centuries. This form is an Afro-Indigenous fusion practiced primarily by rural workers. It is visually dominated by the 'caboclo de lança'—warrior figures wearing massive wigs of synthetic fiber and heavy capes embroidered with sequins. These dancers carry long wooden lances and wear large metal bells (chocalhos) on their backs, which create a constant metallic clatter as they move. Unlike the urban version, Maracatu Rural features a faster, more linear rhythm and incorporates brass instruments like the trombone. The performance is a grueling endurance test, with participants often dancing for three days and nights across various plantations. Both forms of Maracatu are deeply spiritual; traditional nações are typically affiliated with a Candomblé or Jurema terreiro (religious base), and the instruments and calungas are often consecrated through religious rites. While the processions are the public face of the tradition during Carnival, they function year-round as community hubs for ancestral reverence and social cohesion.",
+  "album_candidates": [
+   {
+    "title": "Maracatu de Baque Virado",
+    "artist": "Nação do Leão Coroado",
+    "source": "https://en.wikipedia.org/wiki/Maracatu",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Bloco_de_maracatu_-_olinda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/01/Bloco_de_maracatu_-_olinda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 794,
+    "height": 596,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Tetraktys / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABloco_de_maracatu_-_olinda.jpg",
+    "description": "Bloco de Maracatu, Olinda"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Maracatu_Blackface_Queen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Maracatu_Blackface_Queen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1071,
+    "height": 1600,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "Ronald Conner (talk) / Wikimedia Commons / CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMaracatu_Blackface_Queen.jpg",
+    "description": "Maracatu Blackface Queen - Caucaia, Ceará, Brazil - February 2009"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/20%C2%BA_Encontro_Estadual_dos_Maracatus_de_Baque_Solto_-_Carnaval_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/20%C2%BA_Encontro_Estadual_dos_Maracatus_de_Baque_Solto_-_Carnaval_2010.jpg/1280px-20%C2%BA_Encontro_Estadual_dos_Maracatus_de_Baque_Solto_-_Carnaval_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3860,
+    "height": 2577,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Prefeitura de Olinda / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A20%C2%BA_Encontro_Estadual_dos_Maracatus_de_Baque_Solto_-_Carnaval_2010.jpg",
+    "description": "Carnival in Olinda. Foto: Passarinho/Pref.Olinda\n\n&lt;a href=\"http://www.carnaval.olinda.pe.gov.br\" rel=\"nofollow\"&gt;www.carnaval.olinda.pe.gov.br&lt;/a&gt;"
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Traditional nações are linked to Candomblé or Jurema terreiros. The calunga dolls are sacred objects representing deities and ancestors; they should be treated with extreme respect and are typically only handled by the Dama de Paço.",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -119,59 +181,174 @@
    "candomble"
   ]
  },
- "performances": [
-  {
-   "youtube_id": "-zphtZzsSl4",
-   "url": "https://www.youtube.com/watch?v=-zphtZzsSl4",
-   "analysed_on": "2026-11-29",
-   "observation": {
-    "setting": "Indoor stage performance with theatrical lighting, a band with singers and percussionists on raised platforms at the sides, and a dark backdrop.",
-    "dancers": "A group of around 8 mixed dancers (men and women).",
-    "formation_and_space": "Dancers move in lines, small circles, and diagonal formations across the stage floor.",
-    "posture": "Upright torso with slight forward lean, knees flexed, weight shifting dynamically across feet.",
-    "footwork": "Brisk steps, leaping, hopping, and squatting on the beats; exact foot placement cannot be seen clearly due to costume skirts and stage lighting.",
-    "arms_and_hands": "Arms held wide or flexed at elbow level, hands open or gesturing, moving in coordination with torso turns and leaps.",
-    "hips_and_torso": "Active torso bends, turns, and occasional rapid lower body shifts while keeping upper body relatively stable.",
-    "partnering": "None; dancers perform as an ensemble executing synchronized and solo movements without physical contact.",
-    "levels_jumps_turns": "Frequent jumps, low squats to the floor, rapid spinning turns, and a final human pyramid lift ending in low floor poses.",
-    "costume_and_props": "Dancers wear earthy-toned skirts with fringe and patterned waistbands, armbands, and headbands. Singers and musicians wear blue-and-gold or red-and-white folkloric costumes.",
-    "cannot_infer": "Exact footwork details and precise weight distribution are obscured by fast movement, low lighting, and costumes.",
-    "music_heard": {
-     "instruments": [
-      "drums",
-      "percussion",
-      "bass guitar",
-      "brass/wind instruments"
-     ],
-     "vocals": "call and response",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 40,
-      "end_s": 46,
-      "what": "Dancers form a tight circle, spinning rapidly while holding arms extended or raised overhead."
-     },
-     {
-      "start_s": 56,
-      "end_s": 60,
-      "what": "Dancers execute a sequence of synchronized low jumps with leg extensions followed by dropping to the floor."
-     },
-     {
-      "start_s": 235,
-      "end_s": 239,
-      "what": "Dancers build a group lift/pyramid formation with one dancer raised high overhead and others kneeling or crouching around the base."
-     }
-    ]
+ "profile": {
+  "sections": {
+   "origins_and_history": "The tradition originated from the investiture ceremonies of the Kings of Congo, enslaved leaders recognized by the Portuguese administration. The earliest written record of Maracatu Nação is from 1711. One of the most famous historical groups, Maracatu Elefante, was founded in 1800 by Manuel Santiago, an enslaved man who led a rebellion against a previous group. This group was the first to be led by a matriarch, Queen Dona Santa, who became a legendary figure in Recife. Maracatu Rural developed later, between the late 19th and early 20th centuries, among sugarcane workers in Nazaré da Mata as a fusion of Carnival revelry and indigenous influences.",
+   "how_it_is_danced": "The dance is processional and choreographed according to specific roles. In Maracatu Nação, the royal court moves with a stately, rhythmic gait imitating Baroque nobility. The Dama de Paço performs a specific dance while holding the calunga doll. The 'Baianas' (Yabás) form wings around the court, dancing with swaying movements. In Maracatu Rural, the caboclos de lança perform more vigorous, warrior-like movements, often pointing their lances and jumping to make the bells on their backs ring. The entire procession follows the 'baque' (beat) of the percussionists who march behind or ahead of the court.",
+   "music_and_instruments": "Maracatu Nação (Baque Virado) uses a percussion-only ensemble: the alfaia (large wooden rope-tuned drum), gonguê (large metal cowbell), tarol (shallow snare), caixa-de-guerra (war-snare), abê (beaded gourd), and mineiro (metal shaker). The music follows a call-and-response format between a solo singer and a female chorus. Maracatu Rural (Baque Solto) uses a different instrumentation including surdo drums, bells, and brass instruments like trombones, playing a faster, less syncopated 4/4 rhythm.",
+   "costume_and_setting": "Costumes are a central aesthetic element. Nação participants wear 18th-century Baroque-style attire, including heavy velvet, lace, and crowns for the royalty. Rural participants (caboclos de lança) wear large wigs of colorful synthetic fiber, sequined capes, and carry enribboned lances. The setting is typically the streets of Recife, Olinda, or the rural plantations of the Zona da Mata during Carnival.",
+   "occasions_and_meaning": "While primarily performed during Carnival, Maracatu is a year-round religious and social commitment. It serves as a ritual of ancestral reverence, with the calunga dolls representing spiritual entities. The 'Noite dos Tambores Silenciosos' (Night of the Silent Drums) in Recife is a key event where groups gather to honor their ancestors in silence at midnight.",
+   "notable_figures": "Manuel Santiago founded Maracatu Elefante in 1800. Dona Santa (1877–1962) was the most famous queen of Maracatu Elefante, enjoying immense prestige. Lúcia Simão founded the first black consciousness movement in Ceará and directed the Nação Iracema.",
+   "regional_variants": "Maracatu Nação (Baque Virado) is urban and Afro-Brazilian (Recife/Olinda). Maracatu Rural (Baque Solto) is rural and Afro-Indigenous (Nazaré da Mata). Maracatu Cearense is a variant from Fortaleza, Ceará, known for its slower 'cadenciado' tempo (sometimes 45 BPM) and the controversial use of blackface as a tribute to African history.",
+   "lineage": "Maracatu is related to other Afro-Brazilian traditions like Candomblé, Congada, and Bumba-meu-boi. It has influenced modern Brazilian music movements like Manguebeat in the 1990s."
+  },
+  "claims": [
+   {
+    "text": "The earliest record of Maracatu Nação dates to 1711.",
+    "source": "https://pt.wikipedia.org/wiki/Maracatu"
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "text": "Maracatu Nação is rooted in the coronation ceremonies of the Kings of Congo.",
+    "source": "https://en.wikipedia.org/wiki/Maracatu"
+   },
+   {
+    "text": "The calunga is a sacred doll representing deities and ancestors.",
+    "source": "https://en.wikipedia.org/wiki/Maracatu"
+   },
+   {
+    "text": "Maracatu Rural evolved as a fusion of Carnival and indigenous influences.",
+    "source": "https://en.wikipedia.org/wiki/Maracatu"
+   },
+   {
+    "text": "Maracatu Cearense can have a tempo as slow as 45 beats per minute.",
+    "source": "https://en.wikipedia.org/wiki/Maracatu"
+   },
+   {
+    "text": "The tradition is a living expression registered as cultural heritage by IPHAN.",
+    "source": "https://pt.wikipedia.org/wiki/Maracatu"
    }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Bloco de maracatu - olinda.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Bloco_de_maracatu_-_olinda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/01/Bloco_de_maracatu_-_olinda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 794,
+    "height": 596,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Tetraktys",
+    "description": "Bloco de Maracatu, Olinda",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABloco_de_maracatu_-_olinda.jpg",
+    "attribution": "Tetraktys / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Maracatu Blackface Queen.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Maracatu_Blackface_Queen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Maracatu_Blackface_Queen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1071,
+    "height": 1600,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Ronald Conner (talk)",
+    "description": "Maracatu Blackface Queen - Caucaia, Ceará, Brazil - February 2009",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMaracatu_Blackface_Queen.jpg",
+    "attribution": "Ronald Conner (talk) / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:20º Encontro Estadual dos Maracatus de Baque Solto - Carnaval 2010.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/20%C2%BA_Encontro_Estadual_dos_Maracatus_de_Baque_Solto_-_Carnaval_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/20%C2%BA_Encontro_Estadual_dos_Maracatus_de_Baque_Solto_-_Carnaval_2010.jpg/1280px-20%C2%BA_Encontro_Estadual_dos_Maracatus_de_Baque_Solto_-_Carnaval_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3860,
+    "height": 2577,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Prefeitura de Olinda",
+    "description": "Carnival in Olinda. Foto: Passarinho/Pref.Olinda\n\n&lt;a href=\"http://www.carnaval.olinda.pe.gov.br\" rel=\"nofollow\"&gt;www.carnaval.olinda.pe.gov.br&lt;/a&gt;",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A20%C2%BA_Encontro_Estadual_dos_Maracatus_de_Baque_Solto_-_Carnaval_2010.jpg",
+    "attribution": "Prefeitura de Olinda / Wikimedia Commons / CC BY 2.0"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "45",
+   "meter": "2/4 or 4/4",
+   "rhythm_pattern": "Baque virado (syncopated) or Baque solto (steady/fast)",
+   "instruments": [
+    "alfaia",
+    "gonguê",
+    "tarol",
+    "caixa-de-guerra",
+    "abê",
+    "mineiro"
+   ],
+   "vocal_style": "Call and response between a solo male mestre and a female chorus.",
+   "musical_form": "Strophic songs with percussion interludes.",
+   "mood_keywords": [
+    "majestic",
+    "thunderous",
+    "devotional",
+    "rhythmic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Maracatu Nação Estrela Brilhante",
+     "artist": "Nação Estrela Brilhante do Recife"
+    }
+   ],
+   "sound_description": "A thunderous wall of low-tuned wooden drums (alfaias) providing a syncopated foundation, topped by the piercing metallic ring of the gonguê bell and the constant hiss of shakers."
+  },
+  "episode_brief": {
+   "title_hook": "The Kings of the Sugar Fields",
+   "logline": "Witness the transformation of Pernambuco's streets into a Baroque African court where drums wake the ancestors.",
+   "beats": [
+    "The arrival of the Nação at the Candomblé terreiro for the blessing of the drums.",
+    "Close-up on the Dama de Paço dressing the calunga doll in silk and lace.",
+    "The first strike of the alfaia drums as the procession begins in Old Recife.",
+    "The meeting of two rival nations and the exchange of royal greetings.",
+    "The transition to the sugarcane fields to see the bell-clad caboclos de lança.",
+    "The 'Night of the Silent Drums' where the music stops to honor the dead."
+   ],
+   "visual_motifs": [
+    "The heavy velvet of the royal capes",
+    "The sacred calunga doll's face",
+    "The rope-tuning of the wooden alfaias",
+    "The sequined capes of the rural warriors"
+   ],
+   "music_cue": "A solo vocal call followed by the sudden, explosive entry of 50 alfaia drums."
+  },
+  "connections": [
+   {
+    "name": "Candomblé",
+    "relation": "parent",
+    "note": "Maracatu nações are typically grouped around Candomblé terreiros and their principles infuse the dance."
+   },
+   {
+    "name": "Samba",
+    "relation": "sibling",
+    "note": "Both share African roots and are central to Brazilian Carnival, though Maracatu is older and more ritualistic."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-05T19:16:28Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 6,
+  "of": 6,
+  "via": {
+   "signature_moves": "performance",
+   "study_video": "performance"
   }
- ],
- "fingerprint": "857972f5f85a3596",
- "updated": "2026-11-29"
+ },
+ "teaching_withheld": "Traditional nações are linked to Candomblé or Jurema terreiros. The calunga dolls are sacred objects representing deities and ancestors; they should be treated with extreme respect and are typically only handled by the Dama de Paço.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 1,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/maracatu.json"
+ },
+ "fingerprint": "1f89535e0ff9208b",
+ "updated": "2026-12-05"
 }

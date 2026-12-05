@@ -405,9 +405,76 @@
   ],
   "via": {
    "signature_moves": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "ZR8_A9i5gck",
+   "url": "https://www.youtube.com/watch?v=ZR8_A9i5gck",
+   "title": "ΣΥΡΤΆΚΙ / Learn how to perform Sirtaki (Greek Dance)",
+   "channel": "GREEK S DANCE",
+   "analysed_on": "2026-12-05",
+   "level": "beginner",
+   "language": "Greek",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "Instructor demonstrates the slow beginning of the dance facing the mirror"
+    },
+    {
+     "t": "0:22",
+     "seconds": 22,
+     "segment": "full_demo",
+     "note": "Demonstration continues with counting and music"
+    },
+    {
+     "t": "2:40",
+     "seconds": 160,
+     "segment": "follow_along",
+     "note": "Multiple participants join in a line holding shoulders to practice together"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Sirtaki basic steps",
+     "counts": "1 to 8",
+     "description": "Slow dragging and sliding steps moving across the floor, transitioning into hops."
+    }
+   ],
+   "cues": [
+    "Ενα, δύο, τρία, τέσσερα, πέντε, έξι, επτά, οχτώ"
+   ],
+   "teacher_style": "The instructor demonstrates the steps clearly in a studio setting, initially facing away from the camera towards the mirror. Later, she dances alongside other students in a line.",
+   "distinctive_method": "Demonstrating the full routine continuously while counting aloud to music before having students join in a line.",
+   "what_works": [
+    "Clear counting in rhythm with the music",
+    "Demonstration in front of a mirror"
+   ],
+   "what_hinders": [
+    "No verbal breakdown or step-by-step explanation"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 15,
+     "topic": "movement",
+     "observation": "Instructor performs steps facing a large mirror in a dance studio",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "7_kele6tedo",
@@ -465,6 +532,6 @@
   "polished": false,
   "file": "episodes/sirtaki.json"
  },
- "fingerprint": "32ed6450b6d2d666",
- "updated": "2026-12-04"
+ "fingerprint": "8aae0ecd1b11a0e9",
+ "updated": "2026-12-05"
 }

@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "theatrical stage with a painted backdrop of a rural landscape",
   "dancers": "one male solo dancer",
@@ -57,5 +57,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:13:00Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a male solo Gopak dance",
+    "why": "The video shows a Gopak, a Ukrainian folk dance, whereas Bulba is a specific Belarusian theatrical dance portraying the potato harvest.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Gopak dance",
+    "why": "The video title and movements, such as deep squats and high jumps in red trousers, show a Gopak, not the Bulba potato dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

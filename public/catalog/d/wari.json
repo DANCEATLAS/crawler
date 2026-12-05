@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "wari",
  "name": "Wari",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PE"
@@ -35,13 +35,13 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Wari_(dance)",
   "wikidata_qid": "Q30905489",
   "unesco": false,
-  "hero_video_youtube_id": "ZLnzRHqyhYw",
+  "hero_video_youtube_id": "LOVV7xUtpdM",
   "video_stack": [
    {
-    "youtube_id": "ZLnzRHqyhYw",
+    "youtube_id": "LOVV7xUtpdM",
     "role": "hero",
-    "title": "Sammi mere waar main wari Kidz Best Dance Performance",
-    "channel": "Saraiki Hungama",
+    "title": "HUARIDANZA DE HUARI  - Sumaq Raymi Peru  (Full HD)",
+    "channel": "SUMAQ RAYMI PERU (BELLA FIESTA DEL PERÚ)",
     "hd": true
    }
   ],
@@ -73,10 +73,10 @@
   "sacred_note": "Performed as a religious devotion and penance honoring the Cross and local saints, requiring respectful observation by outsiders.",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-04T19:35:03Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-05T19:33:17Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -203,25 +203,19 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "Performed as a religious devotion and penance honoring the Cross and local saints, requiring respectful observation by outsiders.",
  "episodes": {
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/wari.json"
  },
- "fingerprint": "ff6e1bdeb1f05bee",
- "updated": "2026-12-04"
+ "fingerprint": "28f7f2a8295c88bd",
+ "updated": "2026-12-05"
 }

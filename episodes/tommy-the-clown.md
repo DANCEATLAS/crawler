@@ -1,8 +1,8 @@
 # Tommy the Clown — episode pack
 
-*Status: draft · built 2026-12-04 · judge 8.5 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 8.5 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; the music & instruments section; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; the music & instruments section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic South Central veteran mentor who emphasizes discipline, schoolwork, and comedic showmanship over aggression.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: From South Central to the Battle Zone
 NARRATION: This is Tommy the Clown. 1990s to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (2AWVn12tJPw)
 ON SCREEN: Title card: Tommy the Clown · United States · 1990s to present
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Clowning.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (2AWVn12tJPw)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circle gatherings at parties and frontal head-to-head staging during Academy and Battle Zone contests
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -291,7 +291,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Costuming combines clown face paint with contemporary street apparel, originating the aesthetic known as hip-hop clowns. Settings range from domestic backyards and neighborhood birthday parties in South Central Los Angeles to formal school auditoriums, competitive arenas at the Tommy the Clown Academy, public Battle Zone stages, and high-profile entertainment showcases.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '2AWVn12tJPw', 'checked_by_vision_model': True, 'title': 'All In Tsquad vs Doc (Part 1) Battle I FOLLOW @TOMMYTHECLOWN ON INSTAGRAM \u200b'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Custom airbrushed clown face paint juxtaposed with urban streetwear, Crowded living rooms and backyards packed with dancing children, Packed audiences surrounding battle stages at the Tommy the Clown Academy, Fast-cutting documentary footage from David LaChapelle's Rize
@@ -301,7 +301,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 117 tutorial(s) of the street-urban family studied · videos studied: 117
+Source: 125 tutorial(s) of the street-urban family studied · videos studied: 125
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
 Cues: 5-6-7-8; step touch; drop; one two three four; bend your knees; cross; one and two; let's go; lock your arms; side step; slide to close; collect your legs

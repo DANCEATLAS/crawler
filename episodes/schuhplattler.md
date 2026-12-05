@@ -1,6 +1,6 @@
 # Schuhplattler — episode pack
 
-*Status: draft · built 2026-12-04 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; what to avoid / common mistakes
 
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2 / 1-2-3
-Demonstration: views used by most teachers: front; tempo progression: slow → full
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
 Cues: lembrando que batida no p  sempre na sola do p; thigh's and feet only; if you still don't know how to do it repeat the video
 
 Sources (7): https://en.wikipedia.org/wiki/Schuhplattler; https://www.wikidata.org/wiki/Q254866; https://de.wikipedia.org/wiki/Schuhplattler; https://es.wikipedia.org/wiki/Schuhplattler; https://fr.wikipedia.org/wiki/Schuhplattler; https://it.wikipedia.org/wiki/Schuhplattler; https://archive.org/details/ERIC_ED286362

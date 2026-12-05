@@ -1,6 +1,6 @@
 # Electric Slide — episode pack
 
-*Status: draft · built 2026-12-02 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; posture, arms and hands; the occasions & meaning section; signature moves; the costume & setting section; lineage; two or more connections; teaching steps written out
 

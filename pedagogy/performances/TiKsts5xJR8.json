@@ -52,5 +52,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:20:32Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "traditional Saudi Al Ardah group dance with swords and drums",
+    "why": "The description matches the traditional formation, props, and cultural context of the UNESCO-recognized Alardah Alnajdiyah dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

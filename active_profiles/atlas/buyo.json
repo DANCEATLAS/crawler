@@ -1,13 +1,98 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex kimono tying",
+          "Long periods of stillness",
+          "Heavy props"
+        ],
+        "counts": "Simple 1-2-3-4 rhythmic steps.",
+        "duration_minutes": "15",
+        "game_version": "The 'Fan Mimic' game: children must guess what object the teacher is portraying with the fan."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep squats",
+          "Rapid head turns",
+          "Rhythmic stamping"
+        ],
+        "counts": "Use 4-beat counts for slow sliding steps.",
+        "seated_version": "Focus entirely on 'furi' (gestures) and fan manipulation while seated in a chair.",
+        "standing_version": "Perform 'mai' movements with a chair nearby for balance; reduce the depth of the knee bend.",
+        "tempo_and_range": "Slow the shamisen accompaniment; limit arm extensions to shoulder height."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Fluid and controlled; the hands often hold a fan or manipulate kimono sleeves to extend the line of the gesture.",
+      "difficulty": "advanced",
+      "footwork": "Suri-ashi (sliding steps) where the heels rarely leave the floor; rhythmic stamping in 'odori' sections.",
+      "formation_and_space": "Often performed on a square stage; Kamigata-mai is restricted to a single tatami mat.",
+      "hips_and_torso": "The torso remains relatively stable and 'quiet', with movement originating from the hips and lower body.",
+      "levels_and_jumps": "Primarily low to medium levels; jumps are rare and usually small, rhythmic hops (odori).",
+      "partnering": "Usually solo; in group dances, performers maintain synchronized spacing without physical contact.",
+      "posture": "Low center of gravity, knees slightly bent, back straight but tilted slightly forward depending on the role.",
+      "signature_moves": [
+        {
+          "description": "Moving with the stiff, jointed mechanics of a bunraku puppet.",
+          "name": "Ningyo-buri"
+        },
+        {
+          "description": "Rapid character transformation through costume and movement style changes.",
+          "name": "Henge"
+        }
+      ],
+      "tempo_feel": "Deliberate and restrained, with sudden bursts of rhythmic energy during 'odori' sequences.",
+      "what_to_avoid": "Avoid bouncing or bobbing the head; the upper body should remain level during sliding steps."
+    },
+    "music_profile": {
+      "instruments": [
+        "Shamisen",
+        "Fue (flute)",
+        "Taiko (drums)",
+        "Kotsuzumi (shoulder drum)"
+      ],
+      "meter": "Commonly 2/4 or 4/4 in rhythmic sections; flexible/unmetered in ritual sections",
+      "mood_keywords": [
+        "elegant",
+        "dramatic",
+        "melancholic",
+        "ritualistic"
+      ],
+      "musical_form": "Sectional, following the Jo-Ha-Kyu (introduction-exposure-climax) structure",
+      "reference_recordings": [
+        {
+          "artist": "Traditional Nagauta Ensemble",
+          "title": "Kyoganoko Musume Dojoji"
+        }
+      ],
+      "rhythm_pattern": "Interplay between vocal narrative and shamisen plucking",
+      "sound_description": "The sound is defined by the percussive 'twang' of the shamisen and the sharp calls of the drummers, accompanying a vocal style that ranges from melodic singing to dramatic narration.",
+      "tempo_bpm": "Variable",
+      "vocal_style": "Narrative chanting (Joruri) or lyrical singing (Nagauta)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Koshi-wo-orosu (Lowering the center of gravity with slightly bent knees)",
+        "Suri-ashi (Sliding footwork maintaining contact with the floor)",
+        "Sensu-tsukai (Basic fan manipulation and opening)",
+        "Furi (Stylized gesture, e.g., 'miming drinking sake')",
+        "Mai-mawari (Slow circular walking patterns)"
+      ],
+      "formation": "Primarily solo; approximately 60% of the repertoire is for a single dancer.",
+      "level_notes": "Beginners focus on posture and walking; advanced students master 'henge' (quick-change) and gender-specific role nuances.",
+      "rhythm": "Varies between the steady, slow pulse of 'mai' and the syncopated, rhythmic 'odori' driven by shamisen."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "2cfe8a5358024d54cef55e991204d8487d185892eae9bdf38c16e10f8de2ff28",
+  "fingerprint": "2ab08e67baa216f3487a3f3b614102d9b8176d11d72d5ec2efde6982c523424f",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +100,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic counts for the 'odori' sections in the play 'Fuji Musume'? Evidence needed: https://en.wikipedia.org/wiki/Nihon-buy%C5%8D"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +117,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific hand grip variations for the 'sensu' (fan) when representing a sword versus a sake cup? Evidence needed: https://en.wikipedia.org/wiki/Nihon-buy%C5%8D"
     ]
   },
   "id": "atlas:buyo",
@@ -45,8 +129,27 @@
   ],
   "music_options": [],
   "name": "Buyo (Nihon Buyo)",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "bd47f276fcd14784",
+      "next_evidence": "https://en.wikipedia.org/wiki/Nihon-buy%C5%8D",
+      "question": "What are the specific hand grip variations for the 'sensu' (fan) when representing a sword versus a sake cup?",
+      "source": "https://en.wikipedia.org/wiki/Nihon-buy%C5%8D",
+      "status": "candidate_unreviewed",
+      "why_needed": "Accurate interactive teaching requires precise finger positioning which is not detailed in text."
+    },
+    {
+      "domain": "research",
+      "id": "be5d43c192097fb9",
+      "next_evidence": "https://en.wikipedia.org/wiki/Nihon-buy%C5%8D",
+      "question": "What are the specific rhythmic counts for the 'odori' sections in the play 'Fuji Musume'?",
+      "source": "https://en.wikipedia.org/wiki/Nihon-buy%C5%8D",
+      "status": "candidate_unreviewed",
+      "why_needed": "To create a synchronized music-movement profile for learners."
+    }
+  ],
+  "research_file": "research_results/buyo.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,9 +161,11 @@
   "slug": "buyo",
   "sources": [
     "https://en.wikipedia.org/wiki/Nihon-buy%C5%8D",
-    "https://www.hdahf.org/buyo/"
+    "https://www.wikidata.org/wiki/Q1303389",
+    "https://fr.wikipedia.org/wiki/Nihon-buyō",
+    "https://de.wikipedia.org/wiki/Nihon_Buyō"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/lgSQeK1BRBo.json",

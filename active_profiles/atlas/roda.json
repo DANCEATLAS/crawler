@@ -1,13 +1,82 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex footwork"
+        ],
+        "counts": "Simplified 2/4 rhythm.",
+        "duration_minutes": "15",
+        "game_version": "A circle game where children take turns dancing in the center."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "high-impact jumps",
+          "rapid hip movements"
+        ],
+        "counts": "Simplified 2/4 rhythm.",
+        "seated_version": "Clapping and rhythmic movement while seated in a circle.",
+        "standing_version": "Gentle swaying in a circle with reduced tempo.",
+        "tempo_and_range": "Reduced tempo."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "Syncopated steps to fill the 'absent beat'.",
+      "formation_and_space": "Circle (roda).",
+      "hips_and_torso": "Rhythmic hip movements.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Umbigada (belly-bump) to invite a new dancer.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A belly-bump gesture used to invite another dancer into the center of the circle.",
+          "name": "umbigada"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "atabaque",
+        "pandeiro",
+        "chocalho"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "festive",
+        "rhythmic",
+        "expressive"
+      ],
+      "musical_form": "Improvisational variations on common patterns.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Syncopated rhythm with an 'absent beat'.",
+      "sound_description": "A percussion-heavy sound featuring the deep resonance of the atabaque and the jingle of the pandeiro, punctuated by vocal call-and-response and rhythmic clapping.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Singing accompanied by clapping."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Form a circle with participants.",
+        "Step in time to the syncopated rhythm.",
+        "Perform the umbigada to invite a new dancer into the center."
+      ],
+      "formation": "Circle (roda).",
+      "level_notes": "Beginner: focus on the rhythm and circle movement. Intermediate: focus on the umbigada and improvisation.",
+      "rhythm": "2/4 time with a syncopated, 'absent' beat."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "95cf6a5a28fb6f6cd26fb4692161fd06585fc1dc2c6f5dae0b79785037453342",
+  "fingerprint": "767879cdf242fe6da8ef0f9d34f5b9996e363701f1926f23fe513bbb66aa654c",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +84,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: posture, what_to_avoid",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -44,9 +111,9 @@
     "Video model observations are candidates, not motion capture or expert verification."
   ],
   "music_options": [],
-  "name": "Roda",
+  "name": "Samba de Roda",
   "open_questions": [],
-  "research_file": null,
+  "research_file": "research_results/roda.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +124,9 @@
   },
   "slug": "roda",
   "sources": [
-    "https://ich.unesco.org/en/RL/samba-de-roda-of-the-reconcavo-of-bahia-00101",
-    "https://en.wikipedia.org/wiki/Samba_de_Roda"
+    "https://en.wikipedia.org/wiki/Samba_(Brazilian_dance)",
+    "https://archive.org/details/NPDP19360111"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor explains K-pop choreography step-by-step with clear counting and directional breakdown. She alternates between talking to the camera and demonstrating the steps from the front.",
   "language": "Turkish",
@@ -127,5 +127,25 @@
   ],
   "distinctive_method": "Compares her own stylistic interpretation with the original music video choreography to help learners choose their preferred version."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:19:23Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "K-pop choreography for a song titled Tozpembe",
+    "why": "The video teaches a modern K-pop dance routine, which is unrelated to the traditional Macedonian Pembe circle dance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "K-pop choreography tutorial for a pop song",
+    "why": "The video title and content show a K-pop choreography tutorial, which shares a name part but is not the Macedonian circle dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

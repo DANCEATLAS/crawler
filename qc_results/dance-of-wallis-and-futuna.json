@@ -1,6 +1,6 @@
 {
  "slug": "dance-of-wallis-and-futuna",
- "qc_at": "2026-11-28T18:50:14Z",
+ "qc_at": "2026-12-05T19:29:01Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -78,13 +78,13 @@
   },
   {
    "gate": "not_duplicate",
-   "ok": false,
-   "detail": "{\"slug\": \"fakanau\", \"score\": 1.0, \"via_alias\": \"Mako\"}"
+   "ok": true,
+   "detail": ""
   },
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ceremon', 'deities', 'ancestor', 'spirit', 'religious']"
+   "detail": "sacred=False cues=['ceremon', 'deities', 'ancestor', 'spirit', 'religious'] read=open"
   }
  ],
  "judge": {
@@ -103,18 +103,13 @@
   "verdict": "publish",
   "notes": "The profile is exceptionally detailed, fully supported by evidence, culturally respectful, and includes safe adaptations and proper musical and movement breakdowns."
  },
- "judge_reused": false,
- "duplicate_of": {
-  "slug": "fakanau",
-  "score": 1.0,
-  "via_alias": "Mako"
- },
- "is_sacred": true,
+ "judge_reused": true,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "country",
-  "not_duplicate",
-  "judge_score=10.0",
-  "sacred"
+  "judge_score=10.0"
  ],
  "citation": {
   "claims": 8,

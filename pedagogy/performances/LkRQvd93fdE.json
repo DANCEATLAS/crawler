@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "an outdoor courtyard or dirt area with brick walls, trees, and buildings visible in the background, surrounded by a group of local spectators including children and men watching the performance",
   "dancers": "one large black bear and its handler (an adult man), with another adult man observing nearby and child spectators",
@@ -53,5 +53,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:22:24Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a trained bear performance with a human handler",
+    "why": "The video shows a captive animal performance, not the Ute ceremonial dance involving human partners dancing back and forth.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A trained performing bear dancing with a handler",
+    "why": "The video shows an actual bear dancing with a handler, not the Ute Native American ceremonial spring dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

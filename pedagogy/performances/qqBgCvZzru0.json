@@ -57,5 +57,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:12:48Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Scottish Highland dance performance of 'Wilt thou go to the barracks, Johnny?'",
+    "why": "The dancers perform the specific Highland dance in traditional kilt attire to bagpipe music, matching the description of the competitive National dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

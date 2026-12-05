@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:13:38Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional group folk dance from Ulcinj, Montenegro.",
+    "why": "The video title explicitly names the dance, and the performance context and group line formation align with the described Afro-Albanian tradition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

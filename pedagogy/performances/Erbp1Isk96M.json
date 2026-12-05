@@ -59,5 +59,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:20:27Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Royal Ballet of Cambodia performing the classical Apsara dance",
+    "why": "The description matches the traditional Khmer Apsara dance, including the specific hand gestures, golden headdresses, and the context of the Royal Ballet of Cambodia.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

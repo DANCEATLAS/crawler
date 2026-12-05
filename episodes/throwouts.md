@@ -1,6 +1,6 @@
 # Throwouts — episode pack
 
-*Status: draft · built 2026-12-04 · judge 9.6 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 9.6 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the occasions & meaning section; the music & instruments section; the costume & setting section; notable figures; two or more connections; what to avoid / common mistakes
 
@@ -309,6 +309,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 30 tutorial(s) of the ballroom-partner family studied · videos studied: 30
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: slow slow quick quick; walk walk; side close side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; rock step; side step; repeat many times
+Cues: slow slow quick quick; side close side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; rock step; side step; repeat many times; let 'em hear you outside
 
 Sources (3): https://en.wikipedia.org/wiki/Throwouts_(dance); https://www.wikidata.org/wiki/Q7798562; https://archive.org/details/NPDP19330425

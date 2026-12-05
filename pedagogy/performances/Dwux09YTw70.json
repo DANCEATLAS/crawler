@@ -43,5 +43,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:23:51Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Armenian State Dance Ensemble performing the Berd folk dance",
+    "why": "The video features the characteristic human pyramid formation and traditional Armenian music, which are the defining elements of the Berd dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

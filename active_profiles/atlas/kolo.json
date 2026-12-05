@@ -1,13 +1,102 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex syncopation",
+          "Heavy stamping on hard floors"
+        ],
+        "counts": "Basic 4-count phrases.",
+        "duration_minutes": "3",
+        "game_version": "A 'follow the leader' game where the kolovođa chooses different speeds or simple foot patterns for the circle to mimic."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Rapid syncopation",
+          "Stamping"
+        ],
+        "counts": "Simple 1-2, 1-2 marching counts.",
+        "seated_version": "Dancers sit in a circle and perform the rhythmic foot tapping and side-to-side leg movements while holding hands.",
+        "standing_version": "Perform at a reduced tempo with hands resting on the backs of chairs for balance.",
+        "tempo_and_range": "Reduce tempo by 50%; limit steps to small lateral shifts."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Held low at the sides when holding hands, or placed firmly on neighbors' waists or shoulders.",
+      "difficulty": "beginner",
+      "footwork": "Small, quick steps; syncopated ornaments; rhythmic stamping in silent variants.",
+      "formation_and_space": "Circular or linear chains; can expand to dozens of people in a spiral.",
+      "hips_and_torso": "Minimal movement; the focus is entirely on the legs and feet.",
+      "levels_and_jumps": "Mostly low to the ground; some variants involve small hops or stamps.",
+      "partnering": "Collective; dancers are linked to neighbors on both sides.",
+      "posture": "Upright and rigid above the waist; almost no movement in the arms or torso.",
+      "signature_moves": [
+        {
+          "description": "A rhythmic shaking or vibrating of the body triggered by rapid footwork.",
+          "name": "Drmeš"
+        },
+        {
+          "description": "Ornamental footwork added by experienced dancers to break the basic pulse.",
+          "name": "Syncopated Step"
+        }
+      ],
+      "tempo_feel": "Very fast and precise.",
+      "what_to_avoid": "Excessive arm swinging or torso swaying which breaks the traditional aesthetic."
+    },
+    "music_profile": {
+      "instruments": [
+        "Accordion",
+        "Violin",
+        "Frula",
+        "Tamburica",
+        "Šargija",
+        "Kaval"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "energetic",
+        "communal",
+        "fast",
+        "celebratory"
+      ],
+      "musical_form": "Repetitive melodic cycles that increase in intensity",
+      "reference_recordings": [
+        {
+          "artist": "Antonín Dvořák",
+          "title": "Slavonic Dances, Op. 72, No. 7"
+        },
+        {
+          "artist": "Siniša Tufegdžič",
+          "title": "Mercedes Kolo"
+        }
+      ],
+      "rhythm_pattern": "Fast, driving eighth or sixteenth note patterns with syncopated accents",
+      "sound_description": "A high-energy, driving sound dominated by the rapid bellows-work of the accordion or the piercing trills of the frula flute, supported by rhythmic string accompaniment.",
+      "tempo_bpm": "120",
+      "vocal_style": "Generally instrumental; occasionally accompanied by communal singing in specific regions"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Join the circle by grasping the neighbors' hands or waists",
+        "Maintain a steady, upright torso with minimal upper body movement",
+        "Execute small, rhythmic steps following the lead dancer (kolovođa)",
+        "Incorporate syncopated accents or 'shaking' (drmeš) as the tempo increases"
+      ],
+      "formation": "Closed circle, semi-circle, or spiral chain",
+      "level_notes": "Beginners can join the circle easily; mastery involves complex syncopation and regional variations.",
+      "rhythm": "Fast-paced, often in 2/4 or complex Balkan meters"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "9ef4bc66f158b927cf0f4382d2c9cd6a09caa46427eeaef27994b01862ec73b3",
+  "fingerprint": "fb95c399d9f4248bc731a97de9b4a1ace84b96b30759eef9e447c2d87e26bc6f",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +104,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific counts for the 'standard step' mentioned in the narodno kolo? Evidence needed: https://en.wikipedia.org/wiki/Kolo_(dance)"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +121,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific directional patterns (clockwise vs counter-clockwise) for the most common Serbian variants? Evidence needed: https://en.wikipedia.org/wiki/Kolo_(dance)"
     ]
   },
   "id": "atlas:kolo",
@@ -45,8 +133,27 @@
   ],
   "music_options": [],
   "name": "Kolo",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "451f40a28c6741d5",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kolo_(dance)",
+      "question": "What are the specific directional patterns (clockwise vs counter-clockwise) for the most common Serbian variants?",
+      "source": "https://en.wikipedia.org/wiki/Kolo_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention circles and chains but do not specify the standard direction of travel, which is essential for teaching."
+    },
+    {
+      "domain": "research",
+      "id": "50331fa1b05bd692",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kolo_(dance)",
+      "question": "What are the specific counts for the 'standard step' mentioned in the narodno kolo?",
+      "source": "https://en.wikipedia.org/wiki/Kolo_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources describe steps as 'easy' or 'syncopated' but do not provide the rhythmic counts (e.g., 1-and-2) needed for a technical profile."
+    }
+  ],
+  "research_file": "research_results/kolo.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +165,11 @@
   "slug": "kolo",
   "sources": [
     "https://en.wikipedia.org/wiki/Kolo_(dance)",
-    "Source: Kolo (dance) on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Kolo_(dance)"
+    "https://www.wikidata.org/wiki/Q1076115",
+    "https://fr.wikipedia.org/wiki/Kolo_(danse)",
+    "https://de.wikipedia.org/wiki/Kolo_(Tanz)",
+    "https://it.wikipedia.org/wiki/Kolo_(danza)"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

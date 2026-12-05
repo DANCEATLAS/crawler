@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The teacher provides clear, step-by-step instructions while facing away from the camera to mirror the students. She breaks down the dance into manageable 8-count segments, consistently adding counts and then music to reinforce learning.",
   "language": "English",
@@ -216,15 +216,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-04T20:46:05Z",
+  "asked_at": "2026-12-05T20:10:44Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "a country-western line dance",
     "why": "The video teaches a line dance using rumba boxes and grapevines, which are unrelated to the traditional Turkish folk dance Bar.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A country line dance choreographed to a popular song",
+    "why": "The video teaches a country line dance (rumba box, grapevine) to a pop song, completely unrelated to the Turkish folk dance Bar.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
- }
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

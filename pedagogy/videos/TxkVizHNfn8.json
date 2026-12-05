@@ -1,0 +1,173 @@
+{
+ "youtube_id": "TxkVizHNfn8",
+ "slug": "cupid-shuffle",
+ "dance": "Cupid Shuffle",
+ "title": "15-MINUTE DANCE PARTY - featuring Cupid Shuffle, Wobble, Cha Cha Slide | Easy & great for beginners!",
+ "channel": "Beginner Dance Tutorials",
+ "viewer_ratio": 4.0,
+ "analysed_at": "2026-12-05T19:47:41Z",
+ "url": "https://www.youtube.com/watch?v=TxkVizHNfn8",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher leads the dance party with high energy and positive encouragement without stopping. She demonstrates the steps continuously while facing away from the camera toward the mirror.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Title screen and intro text"
+   },
+   {
+    "t": "0:10",
+    "segment": "full_demo",
+    "note": "Full demonstration of Cupid Shuffle facing the mirror"
+   },
+   {
+    "t": "3:52",
+    "segment": "full_demo",
+    "note": "Transition to Wobble dance"
+   }
+  ],
+  "counting_scheme": "1-2-3-4 / 5-6-7-8",
+  "cues": [
+   "Four steps to your right",
+   "Four steps to your left",
+   "Kick it or touch",
+   "Turn it",
+   "Now walk it by yourself"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "back",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Steps to the right",
+    "counts": "1-2-3-4",
+    "description": "Four steps moving to the right"
+   },
+   {
+    "name": "Steps to the left",
+    "counts": "1-2-3-4",
+    "description": "Four steps moving to the left"
+   },
+   {
+    "name": "Heel touches",
+    "counts": "1-2-3-4",
+    "description": "Alternating heel touches front"
+   },
+   {
+    "name": "Turn / Walk it out",
+    "counts": "1-8",
+    "description": "Walk in place while turning 90 degrees"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear visual demonstration in front of a mirror",
+    "Consistent counting and verbal cues matching the steps"
+   ],
+   "what_hinders": [
+    "No isolated breakdown or slow practice sections",
+    "Only continuous dance-along format"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:03",
+    "text": "If you're moving, you're doing it right!"
+   },
+   {
+    "t": "0:13",
+    "text": "Four steps to your right."
+   },
+   {
+    "t": "0:16",
+    "text": "Four steps to your left."
+   },
+   {
+    "t": "0:21",
+    "text": "Kick it or touch."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 10,
+    "end_s": 30,
+    "topic": "movement",
+    "observation": "Teacher demonstrates side steps and heel touches facing a mirror in a studio.",
+    "viewpoint": "back",
+    "cannot_infer": "exact weight transfer details due to distant camera angle",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Continuous party-style instruction where the teacher dances along with music from start to finish without pausing for verbal breakdowns."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-05T19:56:42Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [],
+    "pattern": "The dance is performed as a party line dance.",
+    "cannot_tell": "none",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "4 / 8",
+    "steps": [
+     {
+      "t": "0:13",
+      "name": "Cupid Shuffle",
+      "counts": "4",
+      "feet": "Step right, right, right, right, then left, left, left, left, then kick right, kick left, then turn",
+      "body": "Arms swing with the steps"
+     },
+     {
+      "t": "4:10",
+      "name": "Wobble",
+      "counts": "8",
+      "feet": "Step right, back, right, left, then rock step, cha-cha-cha",
+      "body": "Arms move with the steps"
+     }
+    ],
+    "pattern": "The steps are repeated in a sequence, with the teacher counting the steps as they are performed.",
+    "cannot_tell": "The video does not provide the specific counts for every step, and the speed of the dance is not explicitly stated.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
+}

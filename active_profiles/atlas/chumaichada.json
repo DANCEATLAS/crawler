@@ -1,0 +1,146 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Executed in partner pairs within structured group set formations during public holidays.",
+          "source": "https://en.wikipedia.org/wiki/Dance_in_Peru"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "technique not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "technique not described in sources",
+      "formation_and_space": "Couples executing set figures and quad-style patterns",
+      "hips_and_torso": "technique not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Paired dancers performing social figure exchanges",
+      "posture": "Stately and erect partner posture",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "festive",
+        "courtly",
+        "celebratory",
+        "stately"
+      ],
+      "musical_form": "Form based on indigenous melodic structure adapted for French lancers figures",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A festive regional melody of native origin structured to accompany French quadrille-style figure dance sequences.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "technique not described in sources"
+      ],
+      "formation": "Couples in structured group set (lancers figure formation)",
+      "level_notes": "Social partner dance performed by community members during Chachapoyas regional celebrations.",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "f969a56104a80d988df9288cec57cf864d39005ad1a91aaa198a71a67d4293da",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: Which specific musical instruments compose the traditional ensemble that plays La Chumaichada? Evidence needed: Ethnomusicological recordings and instrumentation surveys from the Amazonas Region of Peru."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact step counts and hand positions used in the lancers figures of La Chumaichada? Evidence needed: Field video recordings or dance notation manuals from traditional dance ensembles in Chachapoyas."
+    ]
+  },
+  "id": "atlas:chumaichada",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "La Chumaichada",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "4833ee1944768c72",
+      "next_evidence": "Field video recordings or dance notation manuals from traditional dance ensembles in Chachapoyas.",
+      "question": "What are the exact step counts and hand positions used in the lancers figures of La Chumaichada?",
+      "source": "https://en.wikipedia.org/wiki/Dance_in_Peru",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement technique is currently marked 'not described in sources', preventing instructional design."
+    },
+    {
+      "domain": "research",
+      "id": "4fd62147a5e03573",
+      "next_evidence": "Ethnomusicological recordings and instrumentation surveys from the Amazonas Region of Peru.",
+      "question": "Which specific musical instruments compose the traditional ensemble that plays La Chumaichada?",
+      "source": "https://en.wikipedia.org/wiki/Dance_in_Peru",
+      "status": "candidate_unreviewed",
+      "why_needed": "Instruments are not named in the available sources, leaving the audio reconstruction profile incomplete."
+    }
+  ],
+  "research_file": "research_results/chumaichada.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "chumaichada",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dance_in_Peru",
+    "https://www.wikidata.org/wiki/Q7171186",
+    "https://es.wikipedia.org/wiki/Danzas_del_Perú",
+    "https://fr.wikipedia.org/wiki/Danses_péruviennes"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

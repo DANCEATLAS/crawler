@@ -3463,9 +3463,28 @@
  "verbunk": {
   "version": 1,
   "fingerprint": "d41e3eb8533a008b",
-  "asked_at": "2026-12-04T19:20:07Z",
-  "readings": [],
-  "verdict": "failed"
+  "asked_at": "2026-12-05T19:26:10Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, the dance is preserved through the global Táncház movement, ensuring that the 'itching soles' of the Hungarian tradition continue to perform these historical recruitment steps in a modern, celebratory context."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as being performed today in a modern, celebratory context through the global Táncház movement.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, the dance is preserved through the global Táncház movement, ensuring that the 'itching soles' of the Hungarian tradition continue to perform these historical recruitment steps in a modern, celebratory context."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states that the dance is preserved and performed today through the global Táncház movement in a modern, celebratory context.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
  },
  "wititi": {
   "version": 1,
@@ -4427,6 +4446,1059 @@
     ],
     "quotes_not_in_the_profile": 0,
     "why": "The profile describes the dance as a professional and stage tradition today without any restrictions against outsiders learning or performing it.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "cumbia": {
+  "version": 1,
+  "fingerprint": "5820ac13d607da0b",
+  "asked_at": "2026-12-05T19:24:36Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, Cumbia exists in two primary states: the 'tradicional' folk form preserved in festivals like the Festival Nacional de la Cumbia in El Banco, and the 'moderna' or commercial form."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes Cumbia as a widely practiced folk and commercial dance performed at festivals.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, Cumbia exists in two primary states: the 'tradicional' folk form preserved in festivals like the Festival Nacional de la Cumbia in El Banco, and the 'moderna' or commercial form."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states the dance is preserved in festivals and exists in a commercial form today, with no restrictions mentioned.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "dabke": {
+  "version": 1,
+  "fingerprint": "9044547c0447b672",
+  "asked_at": "2026-12-05T19:24:45Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Dabke is a vibrant Levantine folk tradition that serves as the heartbeat of social celebrations across Lebanon, Jordan, Palestine, Syria, and Iraq.",
+     "It is a staple of joyous occasions such as weddings, circumcisions, and the return of travelers."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a social tradition performed at weddings and celebrations, with no restrictions on who may participate.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "It is a staple of joyous occasions such as weddings, circumcisions, and the return of travelers.",
+     "Dabke is performed at weddings, festivals, and national holidays."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states that Dabke is performed at joyous occasions, weddings, and festivals, and contains no restrictions against outsiders learning or performing it.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "yakshagana": {
+  "version": 1,
+  "fingerprint": "9837cc373dc59930",
+  "asked_at": "2026-12-05T19:25:53Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, it exists as both a professional commercial theatre and a ritual performance supported by temple melas, continuing to adapt to contemporary audiences while preserving its classical roots."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile explicitly states that the dance exists as a professional commercial theatre for contemporary audiences.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, it exists as both a professional commercial theatre and a ritual performance supported by temple melas, continuing to adapt to contemporary audiences while preserving its classical roots."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states that the dance exists today as a professional commercial theatre and is performed for audiences, meeting the criteria for an open dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "hobby-horse": {
+  "version": 1,
+  "fingerprint": "a3cab22b1e52f4b3",
+  "asked_at": "2026-12-05T19:25:57Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Modern festivals like Penzance's Mazey Eve have adapted historic figures such as Penglaz to midsummer celebrations.",
+     "In modern folklore revivals, Morris sides and ritual dance teams have expanded their animal tradition.",
+     "While historic 16th-century Morris dances incorporated tourney horses, modern revival sides such as the Pig Dyke Molly dancers carry imaginative variants like hobby zebras, keeping the core processional character alive within contemporary folk performance."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the hobby horse as a living tradition performed in modern festivals and by revival groups.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Modern festivals like Penzance's Mazey Eve have adapted historic figures such as Penglaz to midsummer celebrations.",
+     "In modern folklore revivals, Morris sides and ritual dance teams have expanded their animal tradition."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as part of modern festivals and folklore revivals, with nothing indicating restrictions on who may learn or perform it today.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "britannia-coconut-dancers": {
+  "version": 1,
+  "fingerprint": "da87050a1c822885",
+  "asked_at": "2026-12-05T19:26:02Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "The main annual public performance occurs on Easter Saturday (Holy Saturday, the day preceding Easter Sunday), during which the troupe dances across a seven-mile (11 km) route passing through the town of Bacup and its surrounding areas.",
+     "The troupe also processes along a route from Broadclough Mill and performs onstage during the Bacup and Stacksteads Carnival."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a public performance held annually at carnivals and along town routes.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Beyond annual public processions, weekly rehearsals take place throughout the year, serving as an important social gathering for members."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as being performed publicly and rehearsed weekly, with no restrictions mentioned against outsiders learning or performing it.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "butoh-japan": {
+  "version": 1,
+  "fingerprint": "c3c2cb849a850ea6",
+  "asked_at": "2026-12-05T19:26:06Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Since the 1980s, butoh has experienced a global renaissance, with groups like Sankai Juku and various international practitioners adapting the form to their own cultural contexts while maintaining the core philosophy of exploring the 'body that has not been robbed.'",
+     "Today, butoh continues to exist as a diverse 'tendency' rather than a singular style, with as many variations as there are choreographers."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes butoh as a global, evolving art form practiced by diverse international practitioners without any restrictions on who may learn or perform it.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Since the 1980s, butoh has experienced a global renaissance, with groups like Sankai Juku and various international practitioners adapting the form to their own cultural contexts while maintaining the core philosophy of exploring the 'body that has not been robbed.'",
+     "Today, butoh continues to exist as a diverse 'tendency' rather than a singular style, with as many variations as there are choreographers."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes butoh as being adapted and practiced globally by various international practitioners today without any restrictions.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "lorke": {
+  "version": 1,
+  "fingerprint": "88291dd1bfd94e15",
+  "asked_at": "2026-12-05T19:26:14Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Nonetheless, the dance persists as a vital marker of regional Armenian heritage, carrying memories of historical Alashkert, Van, and Shatakh into contemporary communal identity."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a living tradition that persists as part of contemporary communal identity without mentioning any restrictions.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Nonetheless, the dance persists as a vital marker of regional Armenian heritage, carrying memories of historical Alashkert, Van, and Shatakh into contemporary communal identity."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes Lorke as a living tradition that persists in contemporary communal identity without any restrictions on teaching or learning it today.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "angelica-dance": {
+  "version": 1,
+  "fingerprint": "c3bf4ce0d098d13e",
+  "asked_at": "2026-12-05T19:26:19Z",
+  "readings": [
+   {
+    "verdict": "unclear",
+    "quotes": [
+     "Because the Angelica was tied to the social, dramatic, and ritual customs of antiquity, technical details such as precise step notation, rhythmic measures, and full musical scores were not preserved in the surviving texts."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes an ancient dance for which no technical details or living tradition exist, making it impossible to determine if it could be taught today.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Because the Angelica was tied to the social, dramatic, and ritual customs of antiquity, technical details such as precise step notation, rhythmic measures, and full musical scores were not preserved in the surviving texts."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes an ancient historical dance without any contemporary restrictions or living tradition today.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "unclear"
+ },
+ "angola": {
+  "version": 1,
+  "fingerprint": "8ca57a9b64762345",
+  "asked_at": "2026-12-05T19:26:23Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "In the domain of modern music and movement, dedicated carnival unions and professional troupes across Luanda sustained masemba rhythms, translating them into celebrated national performance forms."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a celebrated national performance form practiced by professional troupes and carnival unions.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Traditional dance within this territory developed across regional communities and urban settlements as social and ceremonial institutions.",
+     "In modern documentation, scholars and linguists like Héli Chatelain recorded extensive oral traditions and Ki-mbundu tales in the nineteenth century, transcribing regional spoken texts with assistants like Jeremiah of Malange."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a social and ceremonial institution across communities and modern urban styles without mentioning any restrictions today.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "arab-folk-dances": {
+  "version": 1,
+  "fingerprint": "df1d01fbec3054a4",
+  "asked_at": "2026-12-05T19:26:37Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, Arab folk dances thrive as living cultural emblems maintained by community members, professional folkloric ensembles, and diaspora societies worldwide."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile explicitly states that these dances are maintained and performed by community members and professional ensembles today.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, Arab folk dances thrive as living cultural emblems maintained by community members, professional folkloric ensembles, and diaspora societies worldwide."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states that the dances thrive today and are maintained globally by communities, ensembles, and societies, showing they are open.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "arabic": {
+  "version": 1,
+  "fingerprint": "ed138de320932354",
+  "asked_at": "2026-12-05T19:26:41Z",
+  "readings": [
+   {
+    "verdict": "unclear",
+    "quotes": [
+     "Because all documentation strictly pertains to spoken, written, and liturgical linguistics, choreographic or bodily dance techniques under this name are not described in sources."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states that the subject is a language rather than a dance, meaning there is no information to determine if it is restricted or open as a dance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "unclear",
+    "quotes": [
+     "Dance performance occasions are not described in sources.",
+     "The provided documentation defines Arabic entirely as a Semitic macrolanguage and liturgical tongue, containing no choreographic steps, partner alignments, body mechanics, or dance footwork."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes a language and its linguistics rather than a dance, leaving its status as a dance unaddressed.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "unclear"
+ },
+ "arcan-dance": {
+  "version": 1,
+  "fingerprint": "f6626cd1f5b4458c",
+  "asked_at": "2026-12-05T19:26:45Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "On the international stage, Romanian troupes presented the Arcan in Vienna in 1908 and in London in 1937, winning awards on both occasions.",
+     "The tradition also travelled beyond Romania's borders: it was adopted by the Hutsul communities of southwestern Ukraine under the name Arkan, where it entered broader modern culture, including the choreography and music of Ruslana Lyzhichko's 2004 project Wild Dances."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as being performed on international stages and integrated into modern popular culture, indicating it is not restricted to its original ritual context.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "The tradition also travelled beyond Romania's borders: it was adopted by the Hutsul communities of southwestern Ukraine under the name Arkan, where it entered broader modern culture, including the choreography and music of Ruslana Lyzhichko's 2004 project Wild Dances.",
+     "On the international stage, Romanian troupes presented the Arcan in Vienna in 1908 and in London in 1937, winning awards on both occasions."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as having entered broader modern culture and having been presented internationally by troupes, and does not state that it is restricted today.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "armenian-dance": {
+  "version": 1,
+  "fingerprint": "678262a3b0c38efd",
+  "asked_at": "2026-12-05T19:26:50Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "While some dances have ritual or religious origins, the tradition as a whole is not classified as strictly sacred or restricted.",
+     "Initiatives such as the Gutan festival and the regular instruction evenings at Yerevan's Cascade have facilitated the transmission of traditional dances to new generations."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile explicitly states the tradition is not restricted and describes it as a living practice taught in public settings.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Initiatives such as the Gutan festival and the regular instruction evenings at Yerevan's Cascade have facilitated the transmission of traditional dances to new generations.",
+     "Contemporary ethnographic ensembles, such as Karin, Akunk, and Masunk, employ varying methodologies—ranging from rigorous internal training to public participatory events—to ensure the survival of these dances."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes public instruction evenings, festivals, and participatory events for learning and performing the dance today.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "armenian-language": {
+  "version": 1,
+  "fingerprint": "2c6dcad61708f17f",
+  "asked_at": "2026-12-05T19:26:54Z",
+  "readings": [
+   {
+    "verdict": "unclear",
+    "quotes": [
+     "the sources document 'Armenian language' exclusively as a linguistic, grammatical, and literary system.",
+     "There is no historical choreography, tempo, or dance technique associated with the language itself."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states that the subject is a language, not a dance, and therefore cannot be taught as a dance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "unclear",
+    "quotes": [
+     "There is no historical choreography, tempo, or dance technique associated with the language itself.",
+     "The entity exists within lexicographical and encyclopedic databases as a natural human language rather than a physical dance style."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes a linguistic and literary system rather than a dance, making dance-related restrictions inapplicable.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "unclear"
+ },
+ "ashkenazi-jews": {
+  "version": 1,
+  "fingerprint": "34f13a9d44a65298",
+  "asked_at": "2026-12-05T19:26:58Z",
+  "readings": [
+   {
+    "verdict": "unclear",
+    "quotes": [
+     "Dance occasions are not described in sources.",
+     "technique not described in sources"
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile explicitly states that dance occasions and techniques are not described in the sources, making it impossible to determine if the dance is restricted or open.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "unclear",
+    "quotes": [
+     "Dance occasions are not described in sources.",
+     "technique not described in sources"
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile lacks sufficient information about the dance itself to determine whether it is restricted or open.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "unclear"
+ },
+ "assam": {
+  "version": 1,
+  "fingerprint": "b759e649be235100",
+  "asked_at": "2026-12-05T19:27:02Z",
+  "readings": [
+   {
+    "verdict": "unclear",
+    "quotes": [
+     "Specific choreography, kinetic structures, movement counts, and postural systems are not documented in general historical and administrative source materials for Assam.",
+     "Consequently, technical dance instruction cannot be derived directly without conflating political geography with individual folkloric or classical traditions."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states that no specific dance technique or choreography exists in the sources, making it impossible to determine if it is taught or restricted.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "unclear",
+    "quotes": [
+     "Specific choreography, kinetic structures, movement counts, and postural systems are not documented in general historical and administrative source materials for Assam."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile lacks sufficient description of the dance and its current practice to determine whether it is restricted or open.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "unclear"
+ },
+ "batuque-music-and-dance": {
+  "version": 1,
+  "fingerprint": "11603deca0769c79",
+  "asked_at": "2026-12-05T19:27:07Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "In modern times, the genre has largely transitioned into staged performance art, featured during official state ceremonies, cultural festivals such as Expo 92 in Seville and the 1995 Smithsonian Folklife Festival, and formal folklore presentations.",
+     "Modern composers have supplemented this tradition with harmonic chord progressions, and international collaborations—such as Madonna's 2019 project featuring the Orquestra Batukadeiras—have projected the form to global stages."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a living tradition performed at festivals, on global stages, and in formal presentations.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "In modern times, the genre has largely transitioned into staged performance art, featured during official state ceremonies, cultural festivals such as Expo 92 in Seville and the 1995 Smithsonian Folklife Festival, and formal folklore presentations."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states the dance is featured in staged performances and cultural festivals today.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "bolivia": {
+  "version": 1,
+  "fingerprint": "6292ab4de0bcd5cf",
+  "asked_at": "2026-12-05T19:27:11Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Festive and ceremonial traditions occur across Bolivia's nine departments, prominently in urban centers such as La Paz, Oruro, Potosí, and Sucre, as well as in rural agricultural communities.",
+     "These expressions are brought to life during civic commemorations and indigenous feast days, where street processions unite dancers, local families, and instrumentalists."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dances as public, communal, and festive events held in urban and rural settings.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "These expressions are brought to life during civic commemorations and indigenous feast days, where street processions unite dancers, local families, and instrumentalists."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile shows people dancing communally at civic and feast day processions and contains no restrictions.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "boogaloo-funk-dance": {
+  "version": 1,
+  "fingerprint": "781b1d2b7338b852",
+  "asked_at": "2026-12-05T19:27:15Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Boogaloo emerged during the mid-1960s within the African American community in Chicago as an energetic social dance step seen at local record hops hosted by radio DJ Herb “Cool Gent” Kent.",
+     "Today, the lineage lives on through Bay Area turfing and the annual Original Boogaloo Reunion BBQ in Oakland, which preserves the community roots and physical legacy of the original dancers."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a social party dance that is performed and preserved in public settings today.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, the lineage lives on through Bay Area turfing and the annual Original Boogaloo Reunion BBQ in Oakland, which preserves the community roots and physical legacy of the original dancers."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a living tradition preserved at public events like the Original Boogaloo Reunion BBQ, with no restrictions mentioned.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "buyo": {
+  "version": 1,
+  "fingerprint": "ca7780d78b39e21e",
+  "asked_at": "2026-12-05T19:27:19Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "The first choreographers of shosagoto founded schools around 1673 to teach the art to the public.",
+     "While it draws from ancient courtly and religious traditions, its formalization occurred when Kabuki choreographers founded schools to teach theatrical dance to amateurs and professionals alike."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile explicitly states that schools were founded to teach the dance to the public and amateurs.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "While it draws from ancient courtly and religious traditions, its formalization occurred when Kabuki choreographers founded schools to teach theatrical dance to amateurs and professionals alike.",
+     "Today, the tradition is upheld by approximately 200 schools, with the 'five great schools'—Hanayagi, Fujima, Wakayanagi, Nishikawa, and Bando—forming the core of the institutional structure.",
+     "Unlike many other traditional Japanese performing arts which are historically male-dominated, Nihon-buyo is widely practiced by women."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states that schools were founded to teach the dance to amateurs and professionals alike and that it is widely practiced today.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "byzantine-dance": {
+  "version": 1,
+  "fingerprint": "7b63dafe4c50c000",
+  "asked_at": "2026-12-05T19:27:23Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Dance was integral to social life, performed at weddings, banquets, taverns, and festivals, despite occasional ecclesiastical restrictions."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a social activity performed at various public events and notes it is a continuous thread linking to modern forms.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Dance was integral to social life, performed at weddings, banquets, taverns, and festivals, despite occasional ecclesiastical restrictions."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as being performed at social events and festivals, and nothing in the text indicates that it is currently restricted.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "canaries-dance": {
+  "version": 1,
+  "fingerprint": "847d389ad4be970d",
+  "asked_at": "2026-12-05T19:27:27Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "By the late 16th and early 17th centuries, European dance masters adapted these physical motifs into a theatrical court dance characterized by rapid heel-and-toe stamps, slides, and jumps.",
+     "Choreographed primarily as a partner dance for a single couple, the Canaries dance was framed around a dramaturgical courtship motif."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a historical theatrical and social partner dance without any restrictions on who may perform it today.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "By the 18th century, the dance gradually disappeared from active social ballrooms, remaining preserved through written choreographies by theorists like Raoul-Auger Feuillet and within the classical instrumental suite."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes a historical dance that was adapted into court and theatrical styles and is now preserved through written choreographies, with no restrictions or prohibitions against anyone learning or performing i",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "candle-dance": {
+  "version": 1,
+  "fingerprint": "c47f18e19ec787e8",
+  "asked_at": "2026-12-05T19:27:32Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "In modern settings, the dance is featured on indoor stages, at cultural center exhibitions, and inside wedding venues.",
+     "In contemporary Minangkabau weddings, the dance frequently serves as an interlude performance scheduled immediately following the pasambahan welcome ceremony, as well as a centerpiece for international diplomatic and cultural displays."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a common form of entertainment and cultural performance in modern public settings.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "In modern settings, the dance is featured on indoor stages, at cultural center exhibitions, and inside wedding venues.",
+     "Over time, its role expanded into artistic entertainment and civic staging."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as being performed in modern settings for artistic entertainment and cultural displays without any restrictions.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "caribbean": {
+  "version": 1,
+  "fingerprint": "6c96224551dbab81",
+  "asked_at": "2026-12-05T19:27:36Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "In many traditions, the dance is a communal activity, often involving group formations or competitive displays.",
+     "The setting is frequently the outdoors—streets, plazas, and beaches—which shifts the power relationship during the performance, allowing 'outsiders' or the common people to take center stage."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes Caribbean dance as a communal, public, and competitive activity that welcomes outsiders.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "In many traditions, the dance is a communal activity, often involving group formations or competitive displays.",
+     "This competitive and celebratory spirit is a hallmark of the region's street and folk traditions."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes Caribbean dances as communal activities, street and folk traditions, and competitive displays performed in public spaces without mentioning any restrictions on learning or performing them.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "catalan-rumba": {
+  "version": 1,
+  "fingerprint": "3ddc5b55b53ee4e9",
+  "asked_at": "2026-12-05T19:27:40Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "As a festive urban social practice, Catalan rumba flourishes at Romani weddings, neighborhood festivals, and dance halls across Catalonia."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a festive social practice performed in public settings like festivals and dance halls.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "As a festive urban social practice, Catalan rumba flourishes at Romani weddings, neighborhood festivals, and dance halls across Catalonia."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes Catalan rumba as a festive social practice performed at weddings, festivals, and dance halls without any restrictions.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "cendrawasih-dance": {
+  "version": 1,
+  "fingerprint": "0093baaad226691c",
+  "asked_at": "2026-12-05T19:27:44Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, Cendrawasih is widely recognized as a primary diplomatic showcase for Indonesian culture globally.",
+     "Individual choreographers and troupes retain artistic freedom to incorporate custom variations into the choreography, maintaining its status as an active, living form within contemporary Balinese performing arts."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a living, theatrical performance used for international cultural diplomacy and artistic expression.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, Cendrawasih is widely recognized as a primary diplomatic showcase for Indonesian culture globally."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as an active, living form performed globally and internationally without any restrictions.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "ch-unchu-dance": {
+  "version": 1,
+  "fingerprint": "2fce4f0f8c5758d4",
+  "asked_at": "2026-12-05T19:27:48Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Ch'unchu is performed in public festive contexts in the Cusco Region of Peru, notably during the festival of Mamacha Carmen in Paucartambo and the pilgrimage of Quyllur Rit'i."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as being performed in public festive contexts and does not mention any restrictions on who may learn or perform it.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "The dance is performed during major festival occasions in the Cusco Region, including the celebrations for Mamacha Carmen in Paucartambo and the sacred pilgrimage of Quyllur Rit'i."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile shows the dance is performed publicly at major festivals and celebrations without mentioning any restrictions on learning or performing it.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "cha-cha-cha-dance": {
+  "version": 1,
+  "fingerprint": "288a0b4e88723bdb",
+  "asked_at": "2026-12-05T19:27:53Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, it thrives simultaneously as a polished fixture of global dance sport competitions, a staple of general social partner dancing, and a living street style integrated into modern salsa and Latin dance scenes worldwide."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a widely practiced social and competitive activity with no restrictions.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, it thrives simultaneously as a polished fixture of global dance sport competitions, a staple of general social partner dancing, and a living street style integrated into modern salsa and Latin dance scenes worldwide."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states that the dance thrives as a global competitive and social partner dance staple.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "chhattisgarh": {
+  "version": 1,
+  "fingerprint": "44a0e5b6b3340109",
+  "asked_at": "2026-12-05T19:28:04Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Not described as restricted in sources, though many tribal dances have ritual significance."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile explicitly states the dance is not described as restricted.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Modern settings include village squares and festival grounds across the 33 districts of the state."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The dances are performed in public festival grounds and village squares as communal expressions.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "chile": {
+  "version": 1,
+  "fingerprint": "8d08cce3c98fd8e7",
+  "asked_at": "2026-12-05T19:28:07Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, it remains a living tradition, taught to every Chilean child and practiced by professional ensembles and casual revelers alike, bridging the gap between the country's colonial past and its modern, high-income democratic present."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile explicitly states that the dance is taught to children and practiced by both professionals and casual dancers.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, it remains a living tradition, taught to every Chilean child and practiced by professional ensembles and casual revelers alike, bridging the gap between the country's colonial past and its modern, high-income democratic present."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states that the dance is taught to every child and practiced by professional ensembles and casual revelers.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "chumaichada": {
+  "version": 1,
+  "fingerprint": "ffab2465827cef49",
+  "asked_at": "2026-12-05T19:28:11Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "La Chumaichada serves primarily as a social, festive, and regional identity marker for the people of Chachapoyas.",
+     "Executed in public squares, municipal halls, and outdoor festive venues across Chachapoyas, the dance features elegant regional attire."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a social and festive activity performed in public spaces for community celebrations.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Because detailed instructional manuals for footwork counts are not described in sources, dancers learn the choreography through community participation and direct observation during civic festivities.",
+     "La Chumaichada serves primarily as a social, festive, and regional identity marker for the people of Chachapoyas."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The dance is performed at public community celebrations and learned through participation, with no restrictions mentioned.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "cumbia-colombia": {
+  "version": 1,
+  "fingerprint": "0cdd512643b97b4d",
+  "asked_at": "2026-12-05T19:28:15Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "When examining how it is danced, cumbia functions as a open courtship dance where partners execute circular movement patterns without direct physical contact."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as an open courtship dance performed in public settings like festivals and carnivals.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "When examining how it is danced, cumbia functions as a open courtship dance where partners execute circular movement patterns without direct physical contact.",
+     "Over time, cumbia transitioned from local village cumbiambas into national carnival celebrations, most prominently featured at the Carnival of Barranquilla and the National Cumbia Festival in El Banco, Magdalena."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes cumbia as an open courtship and carnival dance without any restrictions.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "dance-of-wallis-and-futuna": {
+  "version": 1,
+  "fingerprint": "2a06e9484d00be2f",
+  "asked_at": "2026-12-05T19:28:20Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, these performance forms remain vibrant across public celebrations, religious feasts, and military ceremonies, maintaining traditional island identity across generations."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dances as vibrant, living traditions performed at public celebrations and social gatherings.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, these performance forms remain vibrant across public celebrations, religious feasts, and military ceremonies, maintaining traditional island identity across generations."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states that the dances remain vibrant across public celebrations and religious feasts today.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "dappankuthu": {
+  "version": 1,
+  "fingerprint": "08fb17a31fa9cddd",
+  "asked_at": "2026-12-05T19:28:27Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "In urban settings, it is a staple of celebrations and festivals, characterized by the use of firecrackers (Pattaasu) and intense communal participation.",
+     "Today, Dappankuthu exists as both a traditional community practice and a versatile element of global hip-hop and street dance culture."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a secular, community-based street dance performed at festivals and in global pop culture.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, Dappankuthu exists as both a traditional community practice and a versatile element of global hip-hop and street dance culture."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes Dappankuthu as a traditional community practice and a versatile element of global culture with no restrictions on learning or performing it.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "dipat": {
+  "version": 1,
+  "fingerprint": "955ce04832770070",
+  "asked_at": "2026-12-05T19:28:32Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Today, the Dipat is a centerpiece of 'paniyiri' (festivals) and weddings within Pontic communities in Greece and the global diaspora.",
+     "It is often the first dance taught to children in Pontic cultural associations, serving as a gateway to the more complex rhythmic world of Black Sea traditions."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a communal folk dance performed at festivals, weddings, and taught to children in cultural associations.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "While Wikidata classifies it as a 'spiritual dance,' it is a communal folk dance and not a restricted religious rite.",
+     "It is often the first dance taught to children in Pontic cultural associations, serving as a gateway to the more complex rhythmic world of Black Sea traditions."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile explicitly states it is not a restricted religious rite and is taught to children in cultural associations.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "electric-techno-neon-gods": {
+  "version": 1,
+  "fingerprint": "c9a21a14f5f85187",
+  "asked_at": "2026-12-05T19:28:36Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "The dance is not described as sacred or restricted, allowing public performance at various events."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile explicitly states the dance is not restricted and is performed at various public events.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Over time, professional dance troupes specializing in Electric-Techno Neon Gods have emerged, performing not only at religious events but also at secular and international venues.",
+     "The dance is not described as sacred or restricted, allowing public performance at various events."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states that professional troupes perform the dance at both religious and secular events and explicitly notes it is not restricted, allowing public performance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "espringale": {
+  "version": 1,
+  "fingerprint": "e58600f7be71ac64",
+  "asked_at": "2026-12-05T19:28:40Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "As a historical tradition, it was lost for centuries until the early music and dance revival of the 20th century sought to bring these literary descriptions back to life through performance."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a secular historical tradition that has been revived for performance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "It was not a liturgical or sacred dance but a secular expression of joy."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes it as a secular courtly dance from the past that was revived for performance today.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "fanga-dance": {
+  "version": 1,
+  "fingerprint": "9047bcaed0cf26ad",
+  "asked_at": "2026-12-05T19:28:44Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "While described as an 'invocation to the earth and sky' and a 'ceremony,' the sources do not list specific restrictions for outsiders or sacred prohibitions.",
+     "Babatunde Olatunji played a crucial role in the 1960s by integrating the dance into his Harlem studio curriculum."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile explicitly states there are no restrictions for outsiders and notes that the dance is taught in studio curricula.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "While described as an 'invocation to the earth and sky' and a 'ceremony,' the sources do not list specific restrictions for outsiders or sacred prohibitions."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile states that the sources do not list specific restrictions or sacred prohibitions for outsiders.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "open"
+ },
+ "flash-dance": {
+  "version": 1,
+  "fingerprint": "72ad70d994d2f344",
+  "asked_at": "2026-12-05T19:28:49Z",
+  "readings": [
+   {
+    "verdict": "open",
+    "quotes": [
+     "Flash dance performances occurred on stage screens and film sets rather than in strictly sacred or ceremonial settings."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as a theatrical performance style and explicitly states it was not performed in sacred or ceremonial settings.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "open",
+    "quotes": [
+     "Flash dance performances occurred on stage screens and film sets rather than in strictly sacred or ceremonial settings."
+    ],
+    "quotes_not_in_the_profile": 0,
+    "why": "The profile describes the dance as theatrical and cinematic entertainment performed on stage and film without any restrictions.",
     "model": "gemini-3.5-flash-lite"
    }
   ],

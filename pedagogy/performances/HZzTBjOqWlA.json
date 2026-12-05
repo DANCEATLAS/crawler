@@ -68,5 +68,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:20:02Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group of women performing a stylized version of Acharuli.",
+    "why": "The video features the music, movements, and title associated with the traditional Georgian Acharuli dance, despite the informal setting and lack of male partners.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

@@ -381,12 +381,16 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 5,
   "of": 15,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
+   },
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
    },
    {
     "key": "posture",
@@ -401,337 +405,27 @@
     "label": "formation and use of space"
    },
    {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    },
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ],
-  "via": {
-   "footwork_counts": "lesson",
-   "signature_moves": "lesson",
-   "lesson_plan": "lesson",
-   "study_video": "lesson"
-  }
+  ]
  },
- "lessons": [
-  {
-   "youtube_id": "3iEzeww2BxA",
-   "url": "https://www.youtube.com/watch?v=3iEzeww2BxA",
-   "title": "10 Easy Tambourine Dance Steps pt. 4",
-   "channel": "CMA-Isabel Dance Team",
-   "analysed_on": "2026-11-22",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "1-2-3-go and 8-7-6-5-4-3-2-1",
-   "parts": [
-    {
-     "t": "0:18",
-     "seconds": 18,
-     "segment": "intro",
-     "note": "Instructor welcomes dancers and introduces 10 easy tambourine dance steps part 4."
-    },
-    {
-     "t": "0:47",
-     "seconds": 47,
-     "segment": "slow_practice",
-     "note": "Demonstration of Trinity A with slow count in."
-    },
-    {
-     "t": "1:22",
-     "seconds": 82,
-     "segment": "slow_practice",
-     "note": "Demonstration of Romans with slow count in."
-    },
-    {
-     "t": "2:05",
-     "seconds": 125,
-     "segment": "slow_practice",
-     "note": "Demonstration of Triumph B with slow count in."
-    },
-    {
-     "t": "2:49",
-     "seconds": 169,
-     "segment": "slow_practice",
-     "note": "Demonstration of Obey with slow count in."
-    },
-    {
-     "t": "3:34",
-     "seconds": 214,
-     "segment": "slow_practice",
-     "note": "Demonstration of Loyalty with slow count in."
-    },
-    {
-     "t": "4:24",
-     "seconds": 264,
-     "segment": "slow_practice",
-     "note": "Demonstration of Victory with slow count in."
-    },
-    {
-     "t": "5:02",
-     "seconds": 302,
-     "segment": "slow_practice",
-     "note": "Demonstration of Warfare with slow count in."
-    },
-    {
-     "t": "5:46",
-     "seconds": 346,
-     "segment": "slow_practice",
-     "note": "Demonstration of Everlasting with slow count in."
-    },
-    {
-     "t": "6:26",
-     "seconds": 386,
-     "segment": "slow_practice",
-     "note": "Demonstration of Walking with slow count in."
-    },
-    {
-     "t": "7:09",
-     "seconds": 429,
-     "segment": "slow_practice",
-     "note": "Demonstration of Trumpet with slow count in."
-    },
-    {
-     "t": "7:43",
-     "seconds": 463,
-     "segment": "recap",
-     "note": "Closing remarks and sign-off."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Trinity A",
-     "counts": "8-7-6-5-4-3-2-1",
-     "description": "First tambourine pattern set to 1 Corinthians 8:6"
-    },
-    {
-     "name": "Romans",
-     "counts": "8-7-6-5-4-3-2-1",
-     "description": "Second tambourine pattern"
-    },
-    {
-     "name": "Triumph B",
-     "counts": "8-7-6-5-4-3-2-1",
-     "description": "Third tambourine pattern set to Psalm 20:5"
-    },
-    {
-     "name": "Obey",
-     "counts": "8-7-6-5-4-3-2-1",
-     "description": "Fourth tambourine pattern set to Deuteronomy 5:33"
-    },
-    {
-     "name": "Loyalty",
-     "counts": "8-7-6-5-4-3-2-1",
-     "description": "Fifth tambourine pattern set to 1 Corinthians 4:2"
-    },
-    {
-     "name": "Victory",
-     "counts": "8-7-6-5-4-3-2-1",
-     "description": "Sixth tambourine pattern set to 1 Corinthians 15:57"
-    },
-    {
-     "name": "Warfare",
-     "counts": "8-7-6-5-4-3-2-1",
-     "description": "Seventh tambourine pattern set to Ephesians 6:11"
-    },
-    {
-     "name": "Everlasting",
-     "counts": "8-7-6-5-4-3-2-1",
-     "description": "Eighth tambourine pattern set to John 3:16"
-    },
-    {
-     "name": "Walking",
-     "counts": "8-7-6-5-4-3-2-1",
-     "description": "Ninth tambourine pattern set to Ephesians 5:8"
-    },
-    {
-     "name": "Trumpet",
-     "counts": "8-7-6-5-4-3-2-1",
-     "description": "Tenth tambourine pattern set to Revelation 8:6"
-    }
-   ],
-   "cues": [
-    "1-2-3-go",
-    "first in a slow demonstration"
-   ],
-   "teacher_style": "The instructor demonstrates 10 tambourine dance steps to music with slow count-ins. Two performers execute the choreography together in front and back angles.",
-   "distinctive_method": "Structuring the video entirely around a numbered list of scriptural memory verses paired directly with specific tambourine choreography patterns.",
-   "what_works": [
-    "Clear visual demonstration from two performers allowing students to follow both front and back views."
-   ],
-   "what_hinders": [
-    "Lacks verbal breakdown of footwork or arm placement details."
-   ],
-   "evidence": [
-    {
-     "start_s": 48,
-     "end_s": 65,
-     "topic": "movement",
-     "observation": "Two dancers perform step choreography holding ribboned tambourines in a studio setting.",
-     "viewpoint": "front view, not mirrored",
-     "cannot_infer": "exact foot weight distribution",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 128,
-     "end_s": 145,
-     "topic": "movement",
-     "observation": "Dancers execute sweeping arm movements and turns with tambourines.",
-     "viewpoint": "front view, not mirrored",
-     "cannot_infer": "precise footwork details",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  },
-  {
-   "youtube_id": "MakZ1I2yN-Y",
-   "url": "https://www.youtube.com/watch?v=MakZ1I2yN-Y",
-   "title": "10 Easy Tambourine Dance Steps pt. 1",
-   "channel": "CMA-Isabel Dance Team",
-   "analysed_on": "2026-11-21",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "1-2-3-4-5-6-7-8",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "intro",
-     "note": "Hosts welcome viewers to CMA Dance Ministries channel and provide a disclaimer."
-    },
-    {
-     "t": "0:46",
-     "seconds": 46,
-     "segment": "full_demo",
-     "note": "Full demonstration of tambourine dance steps."
-    },
-    {
-     "t": "2:16",
-     "seconds": 136,
-     "segment": "context",
-     "note": "Introduction of pattern 'Blessed' with scripture reference (Genesis 1:22)."
-    },
-    {
-     "t": "2:28",
-     "seconds": 148,
-     "segment": "count_in",
-     "note": "Count-in and demonstration of Blessed pattern."
-    },
-    {
-     "t": "2:51",
-     "seconds": 171,
-     "segment": "slow_practice",
-     "note": "Slow motion demonstration of Blessed pattern."
-    },
-    {
-     "t": "3:44",
-     "seconds": 224,
-     "segment": "context",
-     "note": "Introduction of pattern 'Zion' with scripture reference (Isaiah 8:18)."
-    },
-    {
-     "t": "3:56",
-     "seconds": 236,
-     "segment": "count_in",
-     "note": "Count-in and demonstration of Zion pattern."
-    },
-    {
-     "t": "4:22",
-     "seconds": 262,
-     "segment": "slow_practice",
-     "note": "Slow motion demonstration of Zion pattern."
-    },
-    {
-     "t": "5:27",
-     "seconds": 327,
-     "segment": "context",
-     "note": "Introduction of pattern 'Gospel' with scripture reference (Romans 1:16)."
-    },
-    {
-     "t": "5:39",
-     "seconds": 339,
-     "segment": "slow_practice",
-     "note": "Slow demonstration of Gospel pattern."
-    },
-    {
-     "t": "7:27",
-     "seconds": 447,
-     "segment": "slow_practice",
-     "note": "Slow demonstration of Gospel B pattern."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Blessed",
-     "counts": "1-8",
-     "description": "Tambourine pattern with arm movements and ribbon flourishes."
-    },
-    {
-     "name": "Zion",
-     "counts": "1-8",
-     "description": "Circle pattern with tambourine swings and steps."
-    },
-    {
-     "name": "Gospel",
-     "counts": "1-8",
-     "description": "Praise pattern with overhead and side tambourine gestures."
-    }
-   ],
-   "cues": [
-    "1-2-3 go"
-   ],
-   "teacher_style": "The instructors present structured tambourine dance routines with scripture references, demonstrating each pattern at regular and slow motion speeds. They introduce each pattern verbally before performing alongside background music or count-ins.",
-   "distinctive_method": "Associating each tambourine pattern with specific Bible verses and categorization labels like Gospel and Zion.",
-   "what_works": [
-    "Inclusion of slow motion demonstrations allows learners to follow intricate tambourine and arm placements.",
-    "Clear visual scripture references and pattern names organize the tutorial sections."
-   ],
-   "what_hinders": [
-    "Lack of verbal breakdown of footwork and individual counts during slow demonstrations."
-   ],
-   "evidence": [
-    {
-     "start_s": 2,
-     "end_s": 15,
-     "topic": "teaching",
-     "observation": "Two speakers standing side by side talking directly to the camera with text overlays.",
-     "viewpoint": "front, unknown if mirrored",
-     "cannot_infer": "instructional depth",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 226,
-     "end_s": 247,
-     "topic": "movement",
-     "observation": "Two dancers in yellow overlays performing tambourine routines with ribbon attachments.",
-     "viewpoint": "front, unknown if mirrored",
-     "cannot_infer": "weight transfer detail",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 354,
-     "end_s": 417,
-     "topic": "movement",
-     "observation": "Dancers in red overlays executing tambourine arm extensions and turns.",
-     "viewpoint": "front, unknown if mirrored",
-     "cannot_infer": "footwork precision",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -741,6 +435,6 @@
   "polished": false,
   "file": "episodes/tambourin.json"
  },
- "fingerprint": "9ee6a7f887895b70",
- "updated": "2026-12-02"
+ "fingerprint": "1fe98455ccd5203d",
+ "updated": "2026-12-05"
 }

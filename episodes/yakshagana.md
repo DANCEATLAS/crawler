@@ -1,6 +1,6 @@
 # Yakshagana — episode pack
 
-*Status: draft · built 2026-12-04 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -347,10 +347,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4 / thatto-dimmi-tat-dimmi-thatto
-Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
-Cues: thatto dimmi tat dimmi thatto; 1-2-3-4
-Common mistakes the studied teachers name: bending knees too much like bharatanatyam; tilting head down and losing focus; letting feet go too far apart causing loss of balance
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 4
+Cues: thatto dimmi tat dimmi thatto; 1-2-3-4; 1 2 3 start
+Common mistakes the studied teachers name: bending knees too much like bharatanatyam; tilting head down and losing focus; letting feet go too far apart causing loss of balance; landing heavily on feet causing knee and leg pain; losing body balance and grip during turns
 
 Sources (4): https://en.wikipedia.org/wiki/Yakshagana; https://www.wikidata.org/wiki/Q1584013; https://de.wikipedia.org/wiki/Yakshagana; https://archive.org/details/Yakshagana

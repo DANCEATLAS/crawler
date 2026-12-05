@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "dance studio with light wood floors, white walls, and a large mirror wall in the background",
   "dancers": "six women, group",
@@ -62,15 +62,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-04T20:46:56Z",
+  "asked_at": "2026-12-05T20:10:02Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "line dance choreography to a pop song",
     "why": "The video shows a choreographed line dance performed in a studio, not the traditional Cuban processional conga line involving a linked serpentine chain.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "line dance choreography to Gloria Estefan's pop song",
+    "why": "The video shows a modern line dance choreography set to a pop song in a studio, rather than the Cuban carnival processional conga line.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
- }
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

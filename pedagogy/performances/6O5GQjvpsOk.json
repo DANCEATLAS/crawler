@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:20:15Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Al-Ayyala performance featuring men in lines and women performing hair flips.",
+    "why": "The video depicts the core elements of Al-Ayyala, including the parallel lines of men with sticks, despite the inclusion of women performing hair flips.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

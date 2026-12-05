@@ -1,6 +1,6 @@
 # pas de deux — episode pack
 
-*Status: draft · built 2026-12-04 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -333,7 +333,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 2 counts off, 2 counts on
 Demonstration: views used by most teachers: front, side; tempo progression: slow
-Cues: hold your placement; floating ribs; don't grab or grip; change feet
+Cues: hold your placement; floating ribs; don't grab or grip; change feet; get hyped; setting the vibes right
 Common mistakes the studied teachers name: trying to stay on leg by oneself; grabbing or gripping the partner
 
 Sources (6): https://en.wikipedia.org/wiki/Pas_de_deux; https://www.wikidata.org/wiki/Q909781; https://fr.wikipedia.org/wiki/Pas_de_deux; https://es.wikipedia.org/wiki/Pas_de_deux; https://pt.wikipedia.org/wiki/Pas_de_Deux; https://de.wikipedia.org/wiki/Pas_de_deux

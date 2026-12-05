@@ -92,6 +92,12 @@
   ],
   "steps_taught": [
    {
+    "name": "Tuck",
+    "counts": "5-6-7-8",
+    "description": "Pull both knees to the chest.; Arms are held out to the sides, then pull the knees in and hug them.",
+    "t": "3:26"
+   },
+   {
     "name": "Backspin",
     "counts": "5-6-7-8",
     "description": "A power move where the dancer spins on their back."
@@ -185,7 +191,104 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "The teacher explicitly advises on the type of clothing (slippery jacket) to reduce friction, which is a practical, non-movement-based tip for success."
+  "distinctive_method": "The teacher explicitly advises on the type of clothing (slippery jacket) to reduce friction, which is a practical, non-movement-based tip for success.",
+  "steps_first_study": [
+   {
+    "name": "Backspin",
+    "counts": "5-6-7-8",
+    "description": "A power move where the dancer spins on their back."
+   }
+  ]
  },
- "attempts": 2
+ "attempts": 2,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-05T19:56:29Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "5-6-7-8",
+    "steps": [
+     {
+      "t": "0:27",
+      "name": "Kick",
+      "counts": "",
+      "feet": "kick one leg up and around",
+      "body": "torso turns with the leg"
+     },
+     {
+      "t": "0:59",
+      "name": "Fall to shoulder and roll",
+      "counts": "",
+      "feet": "legs open in V shape",
+      "body": "arch back, fall onto shoulder, kick leg up and roll over shoulders onto back"
+     },
+     {
+      "t": "3:18",
+      "name": "Tuck",
+      "counts": "5-6-7-8",
+      "feet": "knees pulled to chest",
+      "body": "arms straight out on floor, pull knees in and hug them"
+     }
+    ],
+    "pattern": "Kick and roll to back, spin on back and tuck knees to finish.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "5-6-7-8",
+    "steps": [
+     {
+      "t": "0:27",
+      "name": "Crescent kick",
+      "counts": "",
+      "feet": "One leg kicks up and around in a circular motion, landing back on the floor.",
+      "body": "Arms are held out to the sides for balance."
+     },
+     {
+      "t": "1:02",
+      "name": "Roll to back",
+      "counts": "",
+      "feet": "Legs are spread wide, one leg kicks up to initiate the roll.",
+      "body": "Arch the back, roll onto the shoulder, and keep the body in a round shape."
+     },
+     {
+      "t": "3:26",
+      "name": "Tuck",
+      "counts": "5-6-7-8",
+      "feet": "Pull both knees to the chest.",
+      "body": "Arms are held out to the sides, then pull the knees in and hug them."
+     }
+    ],
+    "pattern": "The move consists of a kick to initiate momentum, followed by a roll onto the back, and finishing with a tuck to speed up the rotation.",
+    "cannot_tell": "The exact speed of the spin as it varies between demonstrations.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 1.0,
+  "agree": "one_step"
+ },
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:11:31Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a tutorial on the backspin, a foundational power move in breaking",
+    "why": "The backspin is a recognized power move within the breaking dance style, and the video provides technical instruction for it.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

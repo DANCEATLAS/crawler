@@ -1,6 +1,6 @@
 # Gainjeonmokdan — episode pack
 
-*Status: draft · built 2026-12-04 · judge 8.8 · 4/4 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 8.8 · 4/4 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the music & instruments section; what to avoid / common mistakes
 
@@ -299,9 +299,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 35 tutorial(s) of the classical-court family studied · videos studied: 35
+Source: 38 tutorial(s) of the classical-court family studied · videos studied: 38
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two; shoulders down; 1; 2; 3; 4; 5; 6; add the legs; use your back; reach to the wall; neutralize your pelvis
+Cues: one two; shoulders down; 1; 2; 3; 4; 5; 6; add the legs; use your back; reach to the wall; please make sure your toe is closed
 
 Sources (2): https://en.wikipedia.org/wiki/Gainjeonmokdan; https://www.wikidata.org/wiki/Q645548

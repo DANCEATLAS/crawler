@@ -1,0 +1,882 @@
+{
+ "slug": "baladi",
+ "name": "Baladi",
+ "pack_version": "e2",
+ "built_at": "2026-12-05T20:45:01Z",
+ "researched_at": "2026-12-05T19:10:45Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An experienced 'Auntie' figure who emphasizes feeling and soul over technical perfection",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Baladi",
+   "Raqs Baladi",
+   "Beledi",
+   "Balady",
+   "Beledy"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Baladi",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Soul of the City",
+     "This is Baladi. 20th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (JyQxjRnIiS4)",
+     "Title card: Baladi · Egypt · 20th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Baladi emerged in the early 20th century as a result of mass migration from rural Egyptian villages to major cities like Cairo.",
+     "As people moved, they brought their folk traditions with them, which were then adapted to the more confined spaces of urban dwellings.",
+     "This process created a 'folkloric' style that expressed the nostalgia of the former rural population for their homeland."
+    ],
+    "on_screen": [
+     "Map: Egypt · Middle East",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Baladi is both a social folk dance and a performance art.",
+     "It is deeply associated with Egyptian identity and the concept of 'home.' Historically, specific variants like the Shamadan dance were essential parts of wedding processions (Zeffa) to provide light and symbolic enlightenment.",
+     "The music often carries themes of love, flirtation, or a melancholic longing for the countryside, earning it the nickname 'the Blues of Egypt.'",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: bug dans teknik opvarmning rutinemæssige brušný tanec techni trebušček plesnih tehnik rutinsko vatsa (https://archive.org/details/Danzaarabe-bugDansTeknikOpvarmningRutinemssigeBrunTanecTechniTrebue544)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed solo and is characterized by a stationary, grounded posture.",
+     "Unlike other forms of belly dance, there is little use of the arms; the focus is almost entirely on hip movements.",
+     "The dancer maintains a 'heavy' feeling, appearing relaxed and strongly connected to the floor.",
+     "Watch for Baladi Hip Drop, Tet."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (JyQxjRnIiS4)",
+     "Captions name each signature move as it appears",
+     "Formation: Solo performance in a small, confined space"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Traditional Baladi music features the Rubaba (spike fiddle), Mizmar (oboe), flutes, and the Darbuka or tabla (drum).",
+     "In urban settings, the accordion and saxophone became central to the Baladi sound.",
+     "Listen for the Accordion, Tabla (Darbuka), Saxophone, Ney.",
+     "The pulse is 4/4.",
+     "A soulful blend of traditional Egyptian folk instruments and urban additions like the accordion. It typically begins with a slow, melodic instrumental improvisation (taqsim) and builds through call-and-response sections into a fast, percussive finale."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: That il Shibbak — Traditional; Hassan ya Koulli — Traditional",
+     "Waveform or rhythm-pattern graphic: D-D---T-D---T--- (Masmoudi Sogheir)"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dancers wear a long dress known as a Galabija, which covers the midriff and often features long sleeves and side slits.",
+     "Common materials include striped fabrics or tulle bi-telli (tulle embroidered with metal).",
+     "A sash is worn around the hips to highlight movement, and a headscarf or headband is required."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Fifi Abdou is cited as a legendary 20th-century Egyptian belly dancer who epitomizes the Baladi style.",
+     "The music often features a dialogue between a tabla player and an accordionist or saxophonist, though specific historical names of instrumentalists are less frequently documented in general overviews.",
+     "Variants include the Iskanderani (Alexandria style), also known as Melaya Laff, where the dancer uses a large black wrap and exhibits a more dominant, flirtatious persona.",
+     "Baladi is a subclass of Egyptian music and a folk form of belly dance (Raqs Sharqi)."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Baladi is sibling of Raqs Sharqi: Baladi is the folk/social counterpart to the more theatrical Raqs Sharqi.",
+     "Baladi is variant of Iskanderani: A related urban folk style from Alexandria using the Melaya wrap."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Establish a grounded stance with knees slightly soft and weight distributed through the whole foot",
+     "Execute internal hip drops and lifts while keeping the upper body relatively still",
+     "Count it: 1-2-3-4 with doom-doom tech doom tech.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how rural migrants transformed their village traditions into the 'Blues of Egypt' in the heart of Cairo.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Finding the Weight",
+   "level": "1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Finding the Weight.",
+      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced 'Auntie' figure who emphasizes feeling and soul over technical perfection"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Relaxed, heavy, and strongly connected to the ground; stationary",
+      "Limited use; arms are kept simple and do not distract from the hips",
+      "Primary focus on hip movements, including drops, lifts, and shimmies"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 with doom-doom tech doom tech. The meter is 4/4.",
+      "Rhythm pattern: D-D---T-D---T--- (Masmoudi Sogheir).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Establish a grounded stance with knees slightly soft and weight distributed through the whole foot",
+      "Step 2: Execute internal hip drops and lifts while keeping the upper body relatively still",
+      "Footwork from the sources: Minimal travel; steps are small and keep the dancer in place",
+      "Drill: Standing with soft knees and feeling the weight in the heels"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 with doom-doom tech doom tech",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Perform small, rhythmic steps that stay close to the center of gravity",
+      "Step 4: Incorporate 'shimmies' (vibrations) of the hips while maintaining the heavy, relaxed feeling",
+      "Drill: Slow hip sways while keeping the upper body completely still"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 with doom-doom tech doom tech",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Basic 'Dum' accents with a downward hip drop"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid excessive arm movements or 'light' balletic steps that break the grounded, earthy aesthetic"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform hip lifts and torso isolations while seated in a firm chair, focusing on the rhythmic 'Dum' and 'Tek' accents. · For children: A 'Statue' game where children must dance with 'heavy feet' to the music and freeze during the silent gaps in the taqsim."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform hip lifts and torso isolations while seated in a firm chair, focusing on the rhythmic 'Dum' and 'Tek' accents.",
+      "For children: A 'Statue' game where children must dance with 'heavy feet' to the music and freeze during the silent gaps in the taqsim."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 with doom-doom tech doom tech.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Finding the Weight.",
+      "Baladi is both a social folk dance and a performance art.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Rhythmic Response",
+   "level": "2",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Rhythmic Response.",
+      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced 'Auntie' figure who emphasizes feeling and soul over technical perfection"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Relaxed, heavy, and strongly connected to the ground; stationary",
+      "Limited use; arms are kept simple and do not distract from the hips",
+      "Primary focus on hip movements, including drops, lifts, and shimmies"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 with doom-doom tech doom tech. The meter is 4/4.",
+      "Rhythm pattern: D-D---T-D---T--- (Masmoudi Sogheir).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Respond to the 'Dum' and 'Tek' beats of the Masmoudi Sogheir rhythm with sharp or fluid hip accents",
+      "Drill: Walking the Masmoudi Sogheir rhythm in place"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 with doom-doom tech doom tech",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Baladi Hip Drop: A heavy, downward accent of the hip that emphasizes the connection to the floor",
+      "Tet: Quick, staccato movements performed to the fast off-beat accents of the final musical section",
+      "Drill: Adding hip shimmies to the 'Tek' beats"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 with doom-doom tech doom tech",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Simple call-and-response drills with a drummer"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid excessive arm movements or 'light' balletic steps that break the grounded, earthy aesthetic"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform hip lifts and torso isolations while seated in a firm chair, focusing on the rhythmic 'Dum' and 'Tek' accents. · For children: A 'Statue' game where children must dance with 'heavy feet' to the music and freeze during the silent gaps in the taqsim."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform hip lifts and torso isolations while seated in a firm chair, focusing on the rhythmic 'Dum' and 'Tek' accents.",
+      "For children: A 'Statue' game where children must dance with 'heavy feet' to the music and freeze during the silent gaps in the taqsim."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 with doom-doom tech doom tech.",
+      "Full tempo, the whole sequence, twice. Formation: Solo performance in a small, confined space"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Rhythmic Response.",
+      "Fifi Abdou is cited as a legendary 20th-century Egyptian belly dancer who epitomizes the Baladi style.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "The Taqsim Flow",
+   "level": "3",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: The Taqsim Flow.",
+      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced 'Auntie' figure who emphasizes feeling and soul over technical perfection"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Relaxed, heavy, and strongly connected to the ground; stationary",
+      "Limited use; arms are kept simple and do not distract from the hips",
+      "Primary focus on hip movements, including drops, lifts, and shimmies"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 with doom-doom tech doom tech. The meter is 4/4.",
+      "Rhythm pattern: D-D---T-D---T--- (Masmoudi Sogheir).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Incorporate 'shimmies' (vibrations) of the hips while maintaining the heavy, relaxed feeling",
+      "Step 2: Respond to the 'Dum' and 'Tek' beats of the Masmoudi Sogheir rhythm with sharp or fluid hip accents",
+      "Drill: Improvising fluid movements to a slow melodic solo"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 with doom-doom tech doom tech",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Baladi Hip Drop: A heavy, downward accent of the hip that emphasizes the connection to the floor",
+      "Tet: Quick, staccato movements performed to the fast off-beat accents of the final musical section",
+      "Drill: Transitioning from fluid to staccato as the tempo increases"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 with doom-doom tech doom tech",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Executing the fast 'tet' accents on the off-beat"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid excessive arm movements or 'light' balletic steps that break the grounded, earthy aesthetic"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform hip lifts and torso isolations while seated in a firm chair, focusing on the rhythmic 'Dum' and 'Tek' accents. · For children: A 'Statue' game where children must dance with 'heavy feet' to the music and freeze during the silent gaps in the taqsim."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform hip lifts and torso isolations while seated in a firm chair, focusing on the rhythmic 'Dum' and 'Tek' accents.",
+      "For children: A 'Statue' game where children must dance with 'heavy feet' to the music and freeze during the silent gaps in the taqsim."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 with doom-doom tech doom tech.",
+      "Full tempo, the whole sequence, twice. Formation: Solo performance in a small, confined space"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Taqsim Flow.",
+      "Baladi is a subclass of Egyptian music and a folk form of belly dance (Raqs Sharqi).",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "4/4",
+  "rhythm_pattern": "D-D---T-D---T--- (Masmoudi Sogheir)",
+  "instruments": [
+   "Accordion",
+   "Tabla (Darbuka)",
+   "Saxophone",
+   "Ney",
+   "Mizmar",
+   "Rubaba"
+  ],
+  "vocal_style": "Traditional songs with verse-chorus structure; can be male or female vocals",
+  "musical_form": "Baladi Taqsim (Improvisation progression)",
+  "mood": [
+   "melancholic",
+   "grounded",
+   "soulful",
+   "earthy",
+   "nostalgic"
+  ],
+  "sound_description": "A soulful blend of traditional Egyptian folk instruments and urban additions like the accordion. It typically begins with a slow, melodic instrumental improvisation (taqsim) and builds through call-and-response sections into a fast, percussive finale.",
+  "listen_before_composing": [
+   "That il Shibbak — Traditional",
+   "Hassan ya Koulli — Traditional"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Baladi (Egypt). Meter 4/4. Rhythm pattern: D-D---T-D---T--- (Masmoudi Sogheir). Instruments: Accordion, Tabla (Darbuka), Saxophone, Ney, Mizmar, Rubaba. Vocal style: Traditional songs with verse-chorus structure; can be male or female vocals. Form: Baladi Taqsim (Improvisation progression). Mood: melancholic, grounded, soulful, earthy, nostalgic. It should sound like this: A soulful blend of traditional Egyptian folk instruments and urban additions like the accordion. It typically begins with a slow, melodic instrumental improvisation (taqsim) and builds through call-and-response sections into a fast, percussive finale. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "JyQxjRnIiS4",
+   "checked_by_vision_model": false,
+   "title": "Turkish/Egyptian belly dance at Worldfest 2010"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Dancers wear a long dress known as a Galabija, which covers the midriff and often features long sleeves and side slits. Common materials include striped fabrics or tulle bi-telli (tulle embroidered with metal). A sash is worn around the hips to highlight movement, and a headscarf or headband is required. Accessories include large gold earrings and many bracelets. In some contexts, a dancer may balance a Shamadan (candelabra) on their head.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABoudoir_Beledi_Bellydance_Troupe_-_Flickr_-_Dance_Photographer_-_Brendan_Lally_%281%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABoudoir_Beledi_Bellydance_Troupe_-_Flickr_-_Dance_Photographer_-_Brendan_Lally_%282%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABoudoir_Beledi_Bellydance_Troupe_-_Flickr_-_Dance_Photographer_-_Brendan_Lally_%284%29.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Boudoir_Beledi_Bellydance_Troupe_-_Flickr_-_Dance_Photographer_-_Brendan_Lally_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Boudoir_Beledi_Bellydance_Troupe_-_Flickr_-_Dance_Photographer_-_Brendan_Lally_%281%29.jpg/1280px-Boudoir_Beledi_Bellydance_Troupe_-_Flickr_-_Dance_Photographer_-_Brendan_Lally_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Brendan from Vancouver , Canada / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABoudoir_Beledi_Bellydance_Troupe_-_Flickr_-_Dance_Photographer_-_Brendan_Lally_%281%29.jpg",
+    "description": "View Large... love that smoke machine \nBoudoir Beledi Bellydance Troupe\nwww.facebook.com/group.php?gid=106361734687#!/group.php?g...\nVancouver Taboo Show 2011\n\n\nwww.brendanlallyphotography.com"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Boudoir_Beledi_Bellydance_Troupe_-_Flickr_-_Dance_Photographer_-_Brendan_Lally_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Boudoir_Beledi_Bellydance_Troupe_-_Flickr_-_Dance_Photographer_-_Brendan_Lally_%282%29.jpg/1280px-Boudoir_Beledi_Bellydance_Troupe_-_Flickr_-_Dance_Photographer_-_Brendan_Lally_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Brendan from Vancouver , Canada / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABoudoir_Beledi_Bellydance_Troupe_-_Flickr_-_Dance_Photographer_-_Brendan_Lally_%282%29.jpg",
+    "description": "View Large \nBoudoir Beledi Bellydance Troupe\nwww.facebook.com/group.php?gid=106361734687#!/group.php?g...\nVancouver Taboo Show 2011\n\n\nwww.brendanlallyphotography.com"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Boudoir_Beledi_Bellydance_Troupe_-_Flickr_-_Dance_Photographer_-_Brendan_Lally_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Boudoir_Beledi_Bellydance_Troupe_-_Flickr_-_Dance_Photographer_-_Brendan_Lally_%284%29.jpg/1280px-Boudoir_Beledi_Bellydance_Troupe_-_Flickr_-_Dance_Photographer_-_Brendan_Lally_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Brendan from Vancouver , Canada / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABoudoir_Beledi_Bellydance_Troupe_-_Flickr_-_Dance_Photographer_-_Brendan_Lally_%284%29.jpg",
+    "description": "View Large \nLetitia &amp; Karyn - Boudoir Beledi Bellydance Troupe\nwww.facebook.com/group.php?gid=106361734687#!/group.php?g...\nVancouver Taboo Show 2011\n\n\nwww.brendanlallyphotography.com"
+   },
+   {
+    "url": "https://live.staticflickr.com/5552/14935796377_e374bdd65e_b.jpg",
+    "thumb": "https://live.staticflickr.com/5552/14935796377_e374bdd65e_b.jpg",
+    "attribution": "\"Egyptian Baladi Dance\" by xddorox is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/26745132@N00/14935796377",
+    "license": "CC BY 2.0",
+    "source_page": "https://www.flickr.com/photos/26745132@N00/14935796377",
+    "description": ""
+   }
+  ],
+  "footage": [
+   {
+    "title": "bug dans teknik opvarmning rutinemæssige brušný tanec techni trebušček plesnih tehnik rutinsko vatsa",
+    "url": "https://archive.org/details/Danzaarabe-bugDansTeknikOpvarmningRutinemssigeBrunTanecTechniTrebue544",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Sidelines and Beyond",
+    "url": "https://archive.org/details/SideBeyodi72015a",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nd/3.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "The texture of striped Galabija fabric",
+   "Close-ups of the tabla player's hands",
+   "The dancer's feet staying close to the dusty floor",
+   "The shimmering of tulle bi-telli under warm lights"
+  ],
+  "costume_notes": "Dancers wear a long dress known as a Galabija, which covers the midriff and often features long sleeves and side slits. Common materials include striped fabrics or tulle bi-telli (tulle embroidered with metal). A sash is worn around the hips to highlight movement, and a headscarf or headband is required. Accessories include large gold earrings and many bracelets. In some contexts, a dancer may balance a Shamadan (candelabra) on their head.",
+  "setting_notes": "Baladi is both a social folk dance and a performance art. It is deeply associated with Egyptian identity and the concept of 'home.' Historically, specific variants like the Shamadan dance were essential parts of wedding processions (Zeffa) to provide light and symbolic enlightenment. The music often carries themes of love, flirtation, or a melancholic longing for the countryside, earning it the nickname 'the Blues of Egypt.'",
+  "map": {
+   "country": "Egypt",
+   "region": "Middle East",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4 with doom-doom tech doom tech",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "doom-doom tech doom tech",
+   "one and three",
+   "doom-doom",
+   "go down"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Single hip drop",
+    "counts": "doom-doom",
+    "description": "Low sharp hip drop matching the doom beats"
+   },
+   {
+    "name": "Hip circle",
+    "counts": "doom-doom tech doom tech",
+    "description": "Hip circle matched to the rhythm"
+   },
+   {
+    "name": "Hip bumps to the side",
+    "counts": "doom-doom",
+    "description": "Heavy hip bumps to the side on the doom sounds"
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "the hero video's vision check"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Baladi",
+  "https://www.wikidata.org/wiki/Q804596",
+  "https://de.wikipedia.org/wiki/Baladi",
+  "https://it.wikipedia.org/wiki/Baladi"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "62ea9d064982fd14c693814b69d8c26208023631a76d382c30ed7212098257f8",
+ "hero_checked": null
+}

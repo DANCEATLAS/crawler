@@ -174,7 +174,20 @@
    "verdict": "pass",
    "checked_at": "2026-11-15T17:57:14Z",
    "soft_fail": []
-  }
+  },
+  "tutorials": [
+   {
+    "youtube_id": "TBG7m5utCPo",
+    "title": "HULA PRACTICE | Basic Hula steps for beginners",
+    "channel": "Hula with Myriam ",
+    "level": "beginner",
+    "pos": 2,
+    "neg": 1,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ]
  },
  "profile": {
   "sections": {
@@ -345,19 +358,16 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
    "signature_moves": "lesson",
@@ -368,6 +378,131 @@
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "MA91i8kZDQ4",
+   "url": "https://www.youtube.com/watch?v=MA91i8kZDQ4",
+   "title": "HULA BASICS: HULA WARM UP #1 - HELA, KĀ‘O & KĀHOLO WITH HULA HANDS",
+   "channel": "iHula Hawaii",
+   "analysed_on": "2026-12-05",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to the iHula Hawaii channel and today's basic hula warm up."
+    },
+    {
+     "t": "0:09",
+     "seconds": 9,
+     "segment": "context",
+     "note": "Explanation of Hawaiian commands like makaukau and hoʻomakaukau."
+    },
+    {
+     "t": "0:28",
+     "seconds": 28,
+     "segment": "warmup",
+     "note": "Warm up with kaʻo swaying hips."
+    },
+    {
+     "t": "1:03",
+     "seconds": 63,
+     "segment": "breakdown",
+     "note": "Learning the hela step."
+    },
+    {
+     "t": "1:28",
+     "seconds": 88,
+     "segment": "breakdown",
+     "note": "Learning the kāholo step with counting 1-2-3-4."
+    },
+    {
+     "t": "1:53",
+     "seconds": 113,
+     "segment": "layering",
+     "note": "Adding hula hands to the steps."
+    },
+    {
+     "t": "2:23",
+     "seconds": 143,
+     "segment": "follow_along",
+     "note": "Practicing wave hands with the footwork."
+    },
+    {
+     "t": "3:01",
+     "seconds": 181,
+     "segment": "recap",
+     "note": "Ending the session with the pau command."
+    }
+   ],
+   "steps": [
+    {
+     "name": "kāholo",
+     "counts": "1-2-3-4",
+     "description": "step side right, cross left behind, step side right, touch left beside right; repeat left; hands on hips",
+     "t": "1:29",
+     "seconds": 89
+    },
+    {
+     "name": "kāholo with hula hands",
+     "counts": "1-2-3-4",
+     "description": "step side right, cross left behind, step side right, touch left; repeat left; arms extended at 45 degrees, undulating hands with alternating right and left leads",
+     "t": "1:54",
+     "seconds": 114
+    }
+   ],
+   "cues": [
+    "Makaukau",
+    "Hoʻomakaukau",
+    "Right, left, right, left",
+    "Kāholo one two three four"
+   ],
+   "teacher_style": "The instructor guides students through basic hula steps while giving clear verbal and visual cues outdoors. She breaks down movements step by step with counting and rhythm before combining them.",
+   "distinctive_method": "Incorporating traditional Hawaiian command-and-response phrases at the beginning and end of the session.",
+   "what_works": [
+    "Clear verbal explanations of Hawaiian terminology before starting",
+    "Consistent counting and rhythmic guidance"
+   ],
+   "evidence": [
+    {
+     "start_s": 28,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "Teacher demonstrates swaying hip movements with hands on hips outdoors.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 103,
+     "end_s": 120,
+     "topic": "movement",
+     "observation": "Teacher demonstrates pointing one foot forward alternately while bending the standing knee.",
+     "viewpoint": "front",
+     "cannot_infer": "subtle foot articulation",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 43,
+    "to_s": 523,
+    "asked_on": "2026-12-05",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "TBG7m5utCPo",
    "url": "https://www.youtube.com/watch?v=TBG7m5utCPo",
@@ -536,6 +671,6 @@
   "polished": false,
   "file": "episodes/hula-auana.json"
  },
- "fingerprint": "d630ff5559101335",
- "updated": "2026-12-04"
+ "fingerprint": "3b585f37e9a51b05",
+ "updated": "2026-12-05"
 }

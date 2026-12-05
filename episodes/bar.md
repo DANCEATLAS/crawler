@@ -1,6 +1,6 @@
 # Bar — episode pack
 
-*Status: draft · built 2026-12-04 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the occasions & meaning section; signature moves; notable figures; lineage; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Rhythms of the East: Unlocking the Bar
 NARRATION: This is Bar. Traditional.
-ON SCREEN: Hero video, first 10 seconds (1AfbSp-hGCs)
+ON SCREEN: Hero video, first 10 seconds (HoTUmRbspc4)
 ON SCREEN: Title card: Bar · Turkey · Traditional
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ NEEDS: occasions_and_meaning
 NARRATION: Dancers perform in groups in open spaces, standing side-by-side.
 NARRATION: The formation involves linking hands, shoulders, or arms.
 NARRATION: Men and women perform different versions of the dance.
-ON SCREEN: Hero video full screen, 30–45 s (1AfbSp-hGCs)
+ON SCREEN: Hero video full screen, 30–45 s (HoTUmRbspc4)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Side-by-side group formation in open spaces.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -98,7 +98,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8. The meter is 5/8, 9/8, 6/8, 12/8.
+NARRATION: Count: count the 5/8, 9/8, 6/8, 12/8 bar out loud, then in pairs of bars. The meter is 5/8, 9/8, 6/8, 12/8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -106,16 +106,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: count the 5/8, 9/8, 6/8, 12/8 bar out loud, then in pairs of bars · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: count the 5/8, 9/8, 6/8, 12/8 bar out loud, then in pairs of bars · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -132,7 +132,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8.
+NARRATION: Count-in: count the 5/8, 9/8, 6/8, 12/8 bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -160,7 +160,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8. The meter is 5/8, 9/8, 6/8, 12/8.
+NARRATION: Count: count the 5/8, 9/8, 6/8, 12/8 bar out loud, then in pairs of bars. The meter is 5/8, 9/8, 6/8, 12/8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -168,16 +168,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: count the 5/8, 9/8, 6/8, 12/8 bar out loud, then in pairs of bars · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: count the 5/8, 9/8, 6/8, 12/8 bar out loud, then in pairs of bars · repetitions: 3
 NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
@@ -194,7 +194,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8.
+NARRATION: Count-in: count the 5/8, 9/8, 6/8, 12/8 bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Side-by-side group formation in open spaces.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -222,7 +222,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8. The meter is 5/8, 9/8, 6/8, 12/8.
+NARRATION: Count: count the 5/8, 9/8, 6/8, 12/8 bar out loud, then in pairs of bars. The meter is 5/8, 9/8, 6/8, 12/8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -230,16 +230,16 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: count the 5/8, 9/8, 6/8, 12/8 bar out loud, then in pairs of bars · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: count the 5/8, 9/8, 6/8, 12/8 bar out loud, then in pairs of bars · repetitions: 3
 NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
@@ -256,7 +256,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8.
+NARRATION: Count-in: count the 5/8, 9/8, 6/8, 12/8 bar out loud, then in pairs of bars.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Side-by-side group formation in open spaces.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -284,7 +284,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance is performed in open-air settings.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '1AfbSp-hGCs', 'checked_by_vision_model': False, 'title': 'Riverdale 5x13 Performance. Dance in the bar (Cheryl, Betty, Veronica and Tabitha)'}
+Hero video: {'youtube_id': 'HoTUmRbspc4', 'checked_by_vision_model': False, 'title': 'Dubai bar belly dance DJ song || SR Official'}
 Images: 1 licensed — Maximilian Dörrbecker (Chumwa) / Wikimedia Commons / CC BY-SA 2.5 (CC BY-SA 2.5)
 Footage: MISSING
 Motifs: Open-air landscapes of Eastern Anatolia, Close-up of davul and zurna, Side-by-side dancers linking arms
@@ -294,9 +294,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 5-6-7-8
-Demonstration: views used by most teachers: back, front; tempo progression: slow → full
-Cues: step to the side; touch in with that left; step back with that left; bring in our right foot; step out with that left; hop out with our right heel; step to the right; right step right touch; step touch; right left right touch
+Source: 202 tutorial(s) of the folk-circle family studied · videos studied: 202
+Counting: count the 5/8, 9/8, 6/8, 12/8 bar out loud, then in pairs of bars
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
+Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4; putar; 5-6-7-8; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
 
 Sources (2): https://en.wikipedia.org/wiki/Bar_(dance); https://www.wikidata.org/wiki/Q4857863

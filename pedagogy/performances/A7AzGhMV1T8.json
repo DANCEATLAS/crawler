@@ -63,5 +63,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:16:25Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A Renaissance-style couple dance with lute music and period costumes.",
+    "why": "The movements, music, and historical costumes align with the description of the Passamezzo as a courtly Renaissance dance related to the pavane.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

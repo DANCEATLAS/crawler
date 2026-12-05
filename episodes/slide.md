@@ -1,8 +1,8 @@
 # Slide — episode pack
 
-*Status: draft · built 2026-12-04 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the occasions & meaning section; the how-it-is-danced section; signature moves; the costume & setting section; notable figures; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the occasions & meaning section; the how-it-is-danced section; signature moves; the costume & setting section; notable figures; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Sliabh Luachra Slide
 NARRATION: This is Slide. 19th century.
-ON SCREEN: Hero video, first 10 seconds (x-3WYlJVOxU)
+ON SCREEN: Hero video — MISSING
 ON SCREEN: Title card: Slide · Ireland · 19th century
 MUSIC: theme (30 s)
 
@@ -30,7 +30,7 @@ MUSIC: underscore
 NEEDS: occasions_and_meaning
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video full screen, 30–45 s (x-3WYlJVOxU)
+ON SCREEN: Hero video — MISSING
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced, signature_moves
@@ -273,7 +273,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'x-3WYlJVOxU', 'checked_by_vision_model': True, 'title': 'Slide Step Irish Dance Company'}
+Hero video: MISSING
 Images: 0 licensed
 Footage: MISSING
 Motifs: Southwest Irish landscape, Traditional set dancing groups
@@ -283,9 +283,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 200 tutorial(s) of the folk-circle family studied · videos studied: 200
+Source: 202 tutorial(s) of the folk-circle family studied · videos studied: 202
 Counting: count the 12/8 bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; putar; 1-2-3; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
+Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4; putar; 5-6-7-8; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
 
 Sources (3): https://en.wikipedia.org/wiki/Slide_(tune_type); https://www.wikidata.org/wiki/Q2232258; https://archive.org/details/ERIC_ED379200

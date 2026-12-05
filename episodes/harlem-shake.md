@@ -1,8 +1,8 @@
 # Harlem shake — episode pack
 
-*Status: draft · built 2026-12-03 · judge 8.5 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 8.5 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; two or more connections; teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Real Harlem Shake
 NARRATION: This is Harlem shake. 1981.
-ON SCREEN: Hero video, first 10 seconds (8vJiSSAMNWw)
+ON SCREEN: Hero video — MISSING
 ON SCREEN: Title card: Harlem shake · United States · 1981
 MUSIC: theme (30 s)
 
@@ -31,7 +31,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video full screen, 30–45 s (8vJiSSAMNWw)
+ON SCREEN: Hero video — MISSING
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced, signature_moves
@@ -287,7 +287,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Originally performed in basketball settings like Rucker Park and later popularized in urban hip-hop music videos.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '8vJiSSAMNWw', 'checked_by_vision_model': True, 'title': 'DO THE HARLEM SHAKE (ORIGINAL)'}
+Hero video: MISSING
 Images: 5 licensed — David cambridge / Wikimedia Commons / CC BY 3.0 (CC BY 3.0); Christopher Clabaugh / Wikimedia Commons / Public domain (Public domain); Wikimedia Commons / CC BY 3.0 (CC BY 3.0); greyloch from Washington, DC, area, U.S.A. / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); אור פ / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Basketball courts, Early 2000s hip-hop music video aesthetics

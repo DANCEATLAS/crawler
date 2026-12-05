@@ -2,9 +2,9 @@
  "slug": "yayue",
  "name": "Yayue",
  "pack_version": "e2",
- "built_at": "2026-12-04T21:12:58Z",
- "researched_at": "2026-11-26T19:59:14Z",
- "qc_score": 9.55,
+ "built_at": "2026-12-05T20:45:02Z",
+ "researched_at": "2026-12-05T19:05:09Z",
+ "qc_score": 9.85,
  "status": "withheld-chapters",
  "release_status": "not_validated",
  "sacred": true,
@@ -45,13 +45,14 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A musicologist or historian specializing in East Asian court arts.",
+   "persona": "A meticulous historian-choreographer who treats every movement as a sacred political decree.",
    "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
   },
   "pronunciation": [
    "Yayue",
    "Chinese court music",
-   "Elegant music"
+   "Elegant music",
+   "Ya-yüeh"
   ]
  },
  "episode_1": {
@@ -62,7 +63,7 @@
     "title": "Cold open",
     "duration_s": 35,
     "narration": [
-     "The Sound of Governance",
+     "In 1116, Emperor Huizong gifted 428 instruments and 572 costumes to Korea, creating a time capsule of ancient Chinese melodies that survived while the original tradition vanished in its homeland.",
      "This is Yayue. 11th century BCE to present."
     ],
     "on_screen": [
@@ -76,8 +77,9 @@
     "title": "Where and when",
     "duration_s": 70,
     "narration": [
-     "Established in the Western Zhou dynasty by the Duke of Zhou under commission from King Wu.",
-     "It evolved through the Han, Tang, and Song dynasties, eventually becoming reserved for Confucian rituals and imperial ceremonies until the end of the Qing dynasty."
+     "Established in the Western Zhou dynasty (c. 1046–771 BCE), Yayue was traditionally organized by the Duke of Zhou.",
+     "It incorporated shamanistic traditions and early folk music into a rigid courtly system.",
+     "While it declined during the Spring and Autumn period—a loss famously lamented by Confucius—it was revitalized in the Song dynasty with Neo-Confucianism, leading to orchestras of over 200 musicians."
     ],
     "on_screen": [
      "Map: China · East Asia",
@@ -90,7 +92,9 @@
     "title": "When it is danced",
     "duration_s": 60,
     "narration": [
-     "Used for ceremonies honoring Heaven, Earth, and ancestors, as well as diplomatic meetings, archery contests, and military victory celebrations.",
+     "Yayue was performed for ceremonies honoring Heaven and Earth, ancestors, and at diplomatic meetings.",
+     "It was also used for aristocratic archery contests and hunting expeditions.",
+     "Its primary meaning is the manifestation of 'Li' (ritual/propriety) and the symbolic representation of a stable, well-governed state.",
      "Today it is a revived tradition."
     ],
     "on_screen": [
@@ -103,39 +107,37 @@
     "title": "Watch it",
     "duration_s": 75,
     "narration": [
-     "Dances are divided into civil and military types.",
-     "Civil dancers hold a yue flute and feather plume; military dancers hold a shield and battleaxe.",
-     "The number of dancers is strictly determined by rank, ranging from 64 dancers for the emperor to smaller groups for officials."
+     "Dances are divided into 'civil' (Wenwu) and 'military' (Wuwu).",
+     "Dancers are arranged in square formations (Yi) where the number of rows indicates rank: 8x8 for emperors, 6x6 for nobles, and 4x4 or 2x2 for lower officials.",
+     "The movements are slow and stately, following a monophonic musical pulse.",
+     "Watch for Wenwu (Civil Dance), Wuwu (Military Dance)."
     ],
     "on_screen": [
      "Hero video — MISSING",
-     "Signature moves — MISSING",
-     "Formation: Rows of dancers (64, 36, 16, or 4) based on rank."
+     "Captions name each signature move as it appears",
+     "Formation: Strict square rows (Yi) in the courtyard, oriented toward the cardinal directions."
     ],
-    "music": "diegetic (the video's own sound), underscore under narration",
-    "needs": [
-     "signature_moves"
-    ]
+    "music": "diegetic (the video's own sound), underscore under narration"
    },
    {
     "code": "music",
     "title": "Listen",
     "duration_s": 70,
     "narration": [
-     "Orchestras are divided into dengge (terrace) and gongxian (courtyard) ensembles.",
-     "Instruments are categorized by eight materials: silk, bamboo, wood, stone, metal, clay, gourd, and hide.",
-     "Listen for the Guqin, Dizi, Xiao, Paixiao.",
-     "Slow, stately, monophonic music featuring a wide range of traditional instruments including stone chimes, bronze bells, and various flutes and zithers."
+     "Music is monophonic, slow, and follows the 'Eight Sounds' (Bayin) classification.",
+     "Key instruments include the Bianzhong (bronze bells), Bianqing (stone chimes), Qin and Se zithers, and various flutes like the Dizi and Xiao.",
+     "Listen for the Bianzhong (bronze bells), Bianqing (stone chimes), Qin (zither), Se (zither).",
+     "The pulse is 4 to 8 beats per phrase.",
+     "A sparse, monophonic soundscape dominated by the clear, sustained tones of stone chimes and bronze bells, punctuated by the sharp strikes of wooden markers and the breathy textures of bamboo flutes."
     ],
     "on_screen": [
      "Instrument names on screen as each is mentioned",
-     "Verified recording — MISSING",
-     "Waveform or rhythm-pattern graphic: monophonic with little rhythmic variety"
+     "Listen later: Nanhua University Yayue Ensemble Performance — Nanhua University",
+     "Waveform or rhythm-pattern graphic: Monophonic with little rhythmic variety"
     ],
     "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
     "needs": [
-     "tempo",
-     "meter"
+     "tempo"
     ]
    },
    {
@@ -143,8 +145,9 @@
     "title": "The costume and the setting",
     "duration_s": 60,
     "narration": [
-     "Performed in imperial courtyards and temples.",
-     "Costumes and dance objects were historically significant enough to be gifted as state treasures between dynasties and nations."
+     "Performances occur in two settings: the terrace (Dengge) for 'inside' music and the courtyard (Gongxian) for 'outside' music.",
+     "In 1116, the Song court sent 572 specific costumes to Korea for these rituals.",
+     "Dancers wear formal robes appropriate to their civil or military roles, often in colors and styles dictated by dynastic regulations."
     ],
     "on_screen": [
      "Image gallery: 4 licensed images with attribution",
@@ -157,9 +160,10 @@
     "title": "The people",
     "duration_s": 60,
     "narration": [
-     "Duke of Zhou, King Wu of Zhou, Confucius, Emperor Huizong of Song, Zhu Xi, Chen Yang.",
-     "Gagaku (Japan), Aak (Korea), Nhã nhạc (Vietnam).",
-     "Western Zhou -> Qin -> Han -> Tang -> Song -> Qing -> Modern Reconstruction (Taiwan/China)."
+     "The Duke of Zhou is credited with its creation.",
+     "Confucius is its most famous proponent, defining it as 'good and beneficial' music.",
+     "While originating in China, Yayue evolved into Aak in Korea, Gagaku in Japan, and Nhã nhạc in Vietnam.",
+     "Yayue is the ancestor of East Asian court music."
     ],
     "on_screen": [
      "Names on screen as they are spoken",
@@ -172,9 +176,9 @@
     "title": "Family tree",
     "duration_s": 40,
     "narration": [
-     "Yayue is variant of Gagaku: Japanese court music influenced by Chinese yayue.",
-     "Yayue is variant of Aak: Korean court music that preserved elements of Song dynasty yayue.",
-     "Yayue is variant of Nhã nhạc: Vietnamese court music influenced by yayue."
+     "Yayue is child of Aak: The Korean version of Yayue, which preserved Song-dynasty elements lost in China.",
+     "Yayue is sibling of Gagaku: Japanese court music that shares the same name but incorporates different regional influences.",
+     "Yayue is sibling of Nhã nhạc: The Vietnamese court music tradition influenced by Chinese Yayue."
     ],
     "on_screen": [
      "Graph: the connections with their relation labels"
@@ -186,7 +190,7 @@
     "title": "A respectful note",
     "duration_s": 30,
     "narration": [
-     "Yayue is a ritualized tradition used in Confucian ceremonies and temple rites; it is considered a formal representation of aristocratic and moral power."
+     "Yayue is performed as a ritual of worship for ancestors, Heaven, and Earth, and is central to Confucian temple ceremonies."
     ],
     "on_screen": [
      "Calm wide shot, no demonstration"
@@ -198,8 +202,8 @@
     "title": "Until next time",
     "duration_s": 25,
     "narration": [
-     "Explore the ancient Chinese ritual music that defined the moral and political order of the imperial court.",
-     "Sources: 5 references are listed with the profile."
+     "Discover the 3,000-year-old ritual of Yayue, where every bell strike and footstep was a law of the state.",
+     "Sources: 6 references are listed with the profile."
     ],
     "on_screen": [
      "Credits: sources, image and footage licences, music provenance"
@@ -215,28 +219,32 @@
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
   "tempo_bpm": null,
-  "meter": null,
-  "rhythm_pattern": "monophonic with little rhythmic variety",
+  "meter": "4 to 8 beats per phrase",
+  "rhythm_pattern": "Monophonic with little rhythmic variety",
   "instruments": [
-   "Guqin",
-   "Dizi",
-   "Xiao",
-   "Paixiao",
-   "Chi",
-   "Zhu",
-   "Bianqing",
-   "Bianzhong"
+   "Bianzhong (bronze bells)",
+   "Bianqing (stone chimes)",
+   "Qin (zither)",
+   "Se (zither)",
+   "Dizi (flute)",
+   "Xiao (flute)",
+   "Sheng (mouth organ)",
+   "Zhu (wooden percussion)"
   ],
-  "vocal_style": null,
-  "musical_form": "monophonic, ceremonial",
+  "vocal_style": "Singing included in terrace ensembles, often following the text syllable-by-syllable.",
+  "musical_form": "Divided into Dengge (terrace) and Gongxian (courtyard) ensembles.",
   "mood": [
    "stately",
    "formal",
-   "majestic"
+   "solemn",
+   "monophonic",
+   "rigid"
   ],
-  "sound_description": "Slow, stately, monophonic music featuring a wide range of traditional instruments including stone chimes, bronze bells, and various flutes and zithers.",
-  "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Yayue (China). Rhythm pattern: monophonic with little rhythmic variety. Instruments: Guqin, Dizi, Xiao, Paixiao, Chi, Zhu, Bianqing, Bianzhong. Form: monophonic, ceremonial. Mood: stately, formal, majestic. It should sound like this: Slow, stately, monophonic music featuring a wide range of traditional instruments including stone chimes, bronze bells, and various flutes and zithers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "sound_description": "A sparse, monophonic soundscape dominated by the clear, sustained tones of stone chimes and bronze bells, punctuated by the sharp strikes of wooden markers and the breathy textures of bamboo flutes.",
+  "listen_before_composing": [
+   "Nanhua University Yayue Ensemble Performance — Nanhua University"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Yayue (China). Meter 4 to 8 beats per phrase. Rhythm pattern: Monophonic with little rhythmic variety. Instruments: Bianzhong (bronze bells), Bianqing (stone chimes), Qin (zither), Se (zither), Dizi (flute), Xiao (flute), Sheng (mouth organ), Zhu (wooden percussion). Vocal style: Singing included in terrace ensembles, often following the text syllable-by-syllable.. Form: Divided into Dengge (terrace) and Gongxian (courtyard) ensembles.. Mood: stately, formal, solemn, monophonic, rigid. It should sound like this: A sparse, monophonic soundscape dominated by the clear, sustained tones of stone chimes and bronze bells, punctuated by the sharp strikes of wooden markers and the breathy textures of bamboo flutes. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -274,7 +282,7 @@
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
    "restricted_attire": true,
-   "from_sources": "Performed in imperial courtyards and temples. Costumes and dance objects were historically significant enough to be gifted as state treasures between dynasties and nations.",
+   "from_sources": "Performances occur in two settings: the terrace (Dengge) for 'inside' music and the courtyard (Gongxian) for 'outside' music. In 1116, the Song court sent 572 specific costumes to Korea for these rituals. Dancers wear formal robes appropriate to their civil or military roles, often in colors and styles dictated by dynastic regulations.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3ABianzhong.jpg",
     "https://commons.wikimedia.org/wiki/File%3ABUIMG_6172.5.JPG",
@@ -323,12 +331,13 @@
   ],
   "footage": [],
   "motifs": [
-   "Bianzhong bells",
-   "Rows of dancers in ritual robes",
-   "Courtyard architecture"
+   "The 16 bronze bells of the Bianzhong",
+   "The serrated back of the wooden tiger (Yu)",
+   "The strict geometric grid of dancers seen from above",
+   "The contrast of silk robes against stone courtyards"
   ],
-  "costume_notes": "Performed in imperial courtyards and temples. Costumes and dance objects were historically significant enough to be gifted as state treasures between dynasties and nations.",
-  "setting_notes": "Used for ceremonies honoring Heaven, Earth, and ancestors, as well as diplomatic meetings, archery contests, and military victory celebrations.",
+  "costume_notes": "Performances occur in two settings: the terrace (Dengge) for 'inside' music and the courtyard (Gongxian) for 'outside' music. In 1116, the Song court sent 572 specific costumes to Korea for these rituals. Dancers wear formal robes appropriate to their civil or military roles, often in colors and styles dictated by dynastic regulations.",
+  "setting_notes": "Yayue was performed for ceremonies honoring Heaven and Earth, ancestors, and at diplomatic meetings. It was also used for aristocratic archery contests and hunting expeditions. Its primary meaning is the manifestation of 'Li' (ritual/propriety) and the symbolic representation of a stable, well-governed state.",
   "map": {
    "country": "China",
    "region": "East Asia",
@@ -341,60 +350,59 @@
   ]
  },
  "teaching_formula": {
-  "source": "35 tutorial(s) of the classical-court family studied",
-  "videos_studied": 35,
-  "counting": "",
-  "counting_basis": "missing",
+  "source": "43 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 43,
+  "counting": "count the 4 to 8 beats per phrase bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
-   "views used by most teachers: front, side, back",
+   "views used by most teachers: front, back, side",
    "tempo progression: slow → half → full",
    "repetitions per step: about 4"
   ],
   "cues": [
-   "one two",
-   "shoulders down",
-   "1",
-   "2",
-   "3",
-   "4",
-   "5",
-   "6",
-   "add the legs",
-   "use your back",
-   "reach to the wall",
-   "neutralize your pelvis"
+   "1-2-3-4",
+   "uno dos",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "context",
-   "warmup",
    "breakdown",
    "full_demo",
    "follow_along",
    "slow_practice",
-   "music_practice"
+   "music_practice",
+   "recap"
   ],
   "steps_as_taught": []
  },
  "gaps": [
   "tempo (bpm)",
-  "meter",
   "a verified recording to listen to",
   "a hero video",
-  "licensed reference footage",
-  "signature moves"
+  "licensed reference footage"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Yayue",
   "https://www.wikidata.org/wiki/Q15056301",
   "https://es.wikipedia.org/wiki/Yayue",
   "https://fr.wikipedia.org/wiki/Yayue",
+  "https://pt.wikipedia.org/wiki/Yayue",
   "https://it.wikipedia.org/wiki/Yayue"
  ],
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "cd62181b0c6d1ab0025d16f9b734618ad5155f4bcb766befc332991b82e26258",
+ "input_fingerprint": "398f8d8938e70f4251e1c37d76bc72538dadabba170e252cff37a71e7e9101a6",
  "hero_checked": null
 }

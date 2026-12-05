@@ -2,7 +2,7 @@
  "slug": "fusion-dance",
  "name": "Fusion Dance",
  "pack_version": "e2",
- "built_at": "2026-12-04T21:12:57Z",
+ "built_at": "2026-12-05T20:45:01Z",
  "researched_at": "2026-11-20T18:46:35Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Fusion Dance. 21st century."
     ],
     "on_screen": [
-     "Hero video, first 10 seconds (82R915KChps)",
+     "Hero video — MISSING",
      "Title card: Fusion Dance · United States · 21st century"
     ],
     "music": "theme (30 s)"
@@ -106,7 +106,7 @@
      "It decouples dance roles from historically associated genders and emphasizes consent between partners."
     ],
     "on_screen": [
-     "Hero video full screen, 30–45 s (82R915KChps)",
+     "Hero video — MISSING",
      "Signature moves — MISSING",
      "Formation: partner dance formation"
     ],
@@ -687,11 +687,7 @@
   ]
  },
  "visual_brief": {
-  "hero_video": {
-   "youtube_id": "82R915KChps",
-   "checked_by_vision_model": true,
-   "title": "FUSION DANCE (Golden Jubilee Celebration of Holy Child Hr. Sec. School Shillong)"
-  },
+  "hero_video": null,
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -756,7 +752,6 @@
   ],
   "cues": [
    "slow slow quick quick",
-   "walk walk",
    "side close side",
    "triple step",
    "heel heel ball ball flat",
@@ -766,7 +761,8 @@
    "slow quick quick slow",
    "rock step",
    "side step",
-   "repeat many times"
+   "repeat many times",
+   "let 'em hear you outside"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -774,7 +770,7 @@
    "full_demo",
    "context",
    "breakdown",
-   "slow_practice",
+   "mistakes",
    "recap",
    "music_practice"
   ],
@@ -785,6 +781,7 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
+  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -802,6 +799,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "c8ec753362151ed4fac62c03f6988574626f299e22702492db7fa2ad03f56dc0",
- "hero_checked": "pass"
+ "input_fingerprint": "ae74ce462bbfbfe4b3433cb029ef0bd30737c2dd1adc23550382df98ee906f53",
+ "hero_checked": "fail"
 }

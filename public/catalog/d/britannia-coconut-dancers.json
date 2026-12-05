@@ -37,10 +37,34 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Britannia_Coconut_Dancers",
   "wikidata_qid": "Q4969277",
   "unesco": false,
+  "hero_video_youtube_id": "PDGB_dBGEE0",
+  "video_stack": [
+   {
+    "youtube_id": "PDGB_dBGEE0",
+    "role": "hero",
+    "title": "British Clog dancers are refusing to stop blacking up.",
+    "channel": "Britclip",
+    "hd": false
+   },
+   {
+    "youtube_id": "Sl58rIDNdWA",
+    "role": "rendition",
+    "title": "The Britannia Coconutters Dance, Easter Saturday 2012, Bacup, Lancashire, England",
+    "channel": "Somewhereintheworl",
+    "hd": true
+   },
+   {
+    "youtube_id": "1NMkdDHFwgA",
+    "role": "rendition",
+    "title": "Bacup Britannia Coconut Dancers 2",
+    "channel": "Chris Marriott",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-12-04",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -97,9 +121,14 @@
     "description": "Traditional dance and customs general gallery"
    }
   ],
-  "needs_eyes_on": true,
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-05T19:34:16Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "garland-dance",
    "molly-dance"
@@ -348,42 +377,98 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "File:Britannia Coconut Dancers performing at the Whitworth Rushcart celebration, Sep 2023.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Britannia_Coconut_Dancers_performing_at_the_Whitworth_Rushcart_celebration%2C_Sep_2023.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "Ridiculopathy / Wikimedia Commons / CC0",
+    "description": "The Britannia Coconut Dancers performing at the annual Whitworth Rushcart celebration, on 3rd Sep 2023. In the town of Whitworth, Lancashire (near Rochdale), north of England",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABritannia_Coconut_Dancers_performing_at_the_Whitworth_Rushcart_celebration%2C_Sep_2023.webm",
+    "source": "commons"
+   }
+  ],
   "researched_at": "2026-12-04T18:39:04Z",
   "qc_score": 9.6
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "PDGB_dBGEE0",
+   "url": "https://www.youtube.com/watch?v=PDGB_dBGEE0",
+   "analysed_on": "2026-12-05",
+   "observation": {
+    "setting": "outdoor street procession in a town, with onlookers and a accompanying brass band",
+    "dancers": "group of 8 adult men wearing blackface makeup",
+    "formation_and_space": "line formation processing down a paved road",
+    "posture": "upright torso, slight forward bends during specific movements, knees lifting high in marching steps",
+    "footwork": "marching and stepping with clogs on the beat; exact foot placement details are obscured by low resolution",
+    "arms_and_hands": "hands holding wooden discs (coconuts) at the waist, knees, and clicking them together near the head/ears",
+    "hips_and_torso": "minimal hip movement, occasional torso bends forward",
+    "partnering": "none",
+    "levels_jumps_turns": "standing level, no jumps or floor work visible",
+    "costume_and_props": "blackface makeup, dark long-sleeved tops with white sashes, white-and-red striped skirts over trousers, white socks, black clogs, and white hats adorned with red and blue ribbons/tufts; holding small wooden discs (coconuts)",
+    "cannot_infer": "exact footwork details and weight transfers are obscured by video resolution and camera cuts",
+    "music_heard": {
+     "instruments": [
+      "brass instruments",
+      "tubas",
+      "trumpets"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 13,
+      "end_s": 23,
+      "what": "dancers marching in a line, lifting knees high and tapping wooden discs together near their ears and waist"
+     },
+     {
+      "start_s": 21,
+      "end_s": 24,
+      "what": "dancers bowing forward simultaneously while clicking discs at their knees"
+     },
+     {
+      "start_s": 42,
+      "end_s": 49,
+      "what": "marching forward with high-knee steps while clicking the wooden discs together near the head"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/britannia-coconut-dancers.json"
  },
- "fingerprint": "1d410a798bbd7b80",
- "updated": "2026-12-04"
+ "fingerprint": "25903d66e85c5225",
+ "updated": "2026-12-05"
 }

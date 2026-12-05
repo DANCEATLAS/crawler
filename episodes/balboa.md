@@ -1,6 +1,6 @@
 # Balboa — episode pack
 
-*Status: draft · built 2026-12-04 · judge 9.65 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 9.65 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
 
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. 1-2: Weight shift back and side
 NARRATION: 3-4: Tap or hold
-NARRATION: Count it: 5-6-7-8 / quick-quick-slow.
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 / quick-quick-slow. The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Swing rhythm with a driving pulse.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,7 +122,7 @@ NARRATION: Drill: Pulse in place
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / quick-quick-slow · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: 5-6: Weight shift forward
@@ -130,7 +130,7 @@ NARRATION: Step 4: 7-8: Tap or hold
 NARRATION: Drill: Weight shift drills
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / quick-quick-slow · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -143,16 +143,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Wide, expansive kicks or movements that require large amounts of floor space
+NARRATION: Teachers of this dance warn against: using the arm to squeeze the follower
+NARRATION: Teachers of this dance warn against: using the down as a stop
 NARRATION: Teachers of this dance warn against: doing large steps
-NARRATION: Teachers of this dance warn against: not starting the direction change with the hold step
-NARRATION: Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform rhythmic weight shifts and upper body connection while seated. · For children: Mirroring game focusing on rhythmic shuffling.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform rhythmic weight shifts and upper body connection while seated. · For children: Mirroring game focusing on rhythmic shuffling. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 / quick-quick-slow.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 215 bpm
@@ -183,7 +183,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 / quick-quick-slow. The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Swing rhythm with a driving pulse.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -197,7 +197,7 @@ NARRATION: Drill: Throwout technique
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / quick-quick-slow · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: 5-6: Weight shift forward
@@ -208,7 +208,7 @@ NARRATION: Drill: Come around rotation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / quick-quick-slow · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -220,16 +220,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Wide, expansive kicks or movements that require large amounts of floor space
+NARRATION: Teachers of this dance warn against: using the arm to squeeze the follower
+NARRATION: Teachers of this dance warn against: using the down as a stop
 NARRATION: Teachers of this dance warn against: doing large steps
-NARRATION: Teachers of this dance warn against: not starting the direction change with the hold step
-NARRATION: Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform rhythmic weight shifts and upper body connection while seated. · For children: Mirroring game focusing on rhythmic shuffling.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform rhythmic weight shifts and upper body connection while seated. · For children: Mirroring game focusing on rhythmic shuffling. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 / quick-quick-slow.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Stationary or drifting, minimal floor space required
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 215 bpm
@@ -260,7 +260,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 / quick-quick-slow. The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Swing rhythm with a driving pulse.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -274,7 +274,7 @@ NARRATION: Drill: Paddles
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / quick-quick-slow · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Paddles: Stationary weight shifts around a standing leg
@@ -282,7 +282,7 @@ NARRATION: Drill: Ad-lib footwork
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / quick-quick-slow · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -294,16 +294,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Wide, expansive kicks or movements that require large amounts of floor space
+NARRATION: Teachers of this dance warn against: using the arm to squeeze the follower
+NARRATION: Teachers of this dance warn against: using the down as a stop
 NARRATION: Teachers of this dance warn against: doing large steps
-NARRATION: Teachers of this dance warn against: not starting the direction change with the hold step
-NARRATION: Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform rhythmic weight shifts and upper body connection while seated. · For children: Mirroring game focusing on rhythmic shuffling.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform rhythmic weight shifts and upper body connection while seated. · For children: Mirroring game focusing on rhythmic shuffling. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 / quick-quick-slow.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Stationary or drifting, minimal floor space required
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 215 bpm
@@ -342,10 +342,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 5-6-7-8 / quick-quick-slow
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: quick-quick-slow; 5-6-7-8; rock step hold step; step step hold step; hold step; 7-8 foot always left ladies right guys
-Common mistakes the studied teachers name: doing large steps; not starting the direction change with the hold step; starting walking with feet instead of leaning with the upper body/head
+Cues: gather and replace; lock into that connection; keep the toothpaste in the follower; flow through each down; quick-quick-slow; 5-6-7-8; rock step hold step; step step hold step; hold step; 7-8 foot always left ladies right guys
+Common mistakes the studied teachers name: using the arm to squeeze the follower; using the down as a stop; doing large steps; not starting the direction change with the hold step; starting walking with feet instead of leaning with the upper body/head
 
 Sources (8): https://en.wikipedia.org/wiki/Balboa_(dance); https://www.wikidata.org/wiki/Q804690; https://es.wikipedia.org/wiki/Balboa_(baile); https://fr.wikipedia.org/wiki/Balboa_(danse); https://pt.wikipedia.org/wiki/Balboa_(dança); https://de.wikipedia.org/wiki/Balboa_(Tanz); https://archive.org/details/stankentonthisis00spar; https://archive.org/details/NPTG19360929

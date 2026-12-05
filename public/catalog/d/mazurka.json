@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "mazurka",
  "name": "Mazurka",
- "state": "listed",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PL"
@@ -11,7 +11,10 @@
   "slug": "mazurka",
   "name": "Mazurka",
   "country": "Poland",
+  "country_code": "PL",
+  "flag_emoji": "🇵🇱",
   "region": "Europe",
+  "family": "folk-circle",
   "era": "19th century",
   "tagline": "Polish countryside — Chopin made the rural triple meter into European concert music.",
   "profile": "The Mazurka (Polish: mazurek, GEN. mazurka) is a Polish musical form based on stylised folk dances in triple metre, usually at a lively tempo, with character defined mostly by the prominent mazur's \"strong accents unsystematically placed on the second or third beat\". The Mazurka, alongside the polka dance, became popular at the ballrooms and salons of Europe in the 19th century, particularly through the notable works by Frédéric Chopin.",
@@ -25,7 +28,12 @@
    "Мазурка",
    "มาเซอร์กา",
    "Mazurca",
-   "Mazurek (taniec stylizowany)"
+   "Mazurek (taniec stylizowany)",
+   "mazur",
+   "mazurek",
+   "obertas",
+   "masurka",
+   "varsovienne"
   ],
   "related": [
    "bourree",
@@ -34,7 +42,15 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Mazurka",
-   "Source: Mazurka on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Mazurka"
+   "Source: Mazurka on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Mazurka",
+   "https://www.wikidata.org/wiki/Q151942",
+   "https://es.wikipedia.org/wiki/Mazurca",
+   "https://fr.wikipedia.org/wiki/Mazurka",
+   "https://pt.wikipedia.org/wiki/Mazurca",
+   "https://de.wikipedia.org/wiki/Mazurka",
+   "https://archive.org/details/danceman235",
+   "https://archive.org/details/latinamericanpia00newy",
+   "https://archive.org/details/albumoffivepiece00debu"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Mazurka",
   "wikidata_qid": "Q151942",
@@ -102,6 +118,46 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-05T19:08:13Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The mazurka originated among the Mazurs, a people living in the plains of Mazovia around Warsaw. Historically, the term 'mazurka' referred to a Mazovian woman, while 'mazurek' was the masculine diminutive; both terms eventually came to denote the dance and its musical form. In its rural roots, the mazurka was often performed as part of a suite of three dances: the moderate mazur, the melancholic and slow kujawiak, and the high-speed oberek. These dances were frequently preceded or followed by a walking dance known as the chodzony, which served as the ancestor to the polonaise. The music is written in 3/4 or 3/8 time and is instantly recognizable by its rhythmic displacement, where the strong accent is shifted away from the first beat to the second or third.\n\nIn the 19th century, the mazurka migrated from the Polish countryside to the royal courts and eventually to the urban ballrooms of Europe. It became a symbol of Polish national identity, particularly during the 1830 November Uprising against Russian rule. Frédéric Chopin was the most significant figure in this transition, composing 58 mazurkas for solo piano. Chopin’s works were not intended for actual dancing; he used classical techniques like counterpoint and chromaticism to create a complex concert genre that preserved the repetition and rhythmic soul of the original folk forms. Despite his stylization, the core elements—the triplet figures, dotted eighth notes, and the characteristic 'hop' on the third beat—remained central to the genre's identity.\n\nAs a social dance, the mazurka was performed by four or eight couples in a circle. The movement is characterized by its 'gallant' and 'majestic' attitude, requiring extreme flexibility and a proud posture. Key steps include heel-clicking (holubiec) and foot-stamping, which emphasize the music's irregular accents. In the Russian Empire, the mazurka was a staple of high-society balls, famously danced by Tsarina Maria Feodorovna and immortalized in the literature of Tolstoy and Turgenev. By the mid-19th century, the dance had reached the United States, Cape Verde, and Latin America, where it underwent various local adaptations.\n\nIn the 20th and 21st centuries, the mazurka has seen a revival in 'bal folk' scenes across Europe, particularly in France and Belgium. These modern versions, such as the Mazurka de Samatan from Gascony, often feature a more intimate, 'seductive' style with a slower tempo and fluid, non-choreographed movements. In the French Antilles, the mazurka evolved into the 'mazouk,' which eventually contributed to the development of the globally popular 'zouk' music and dance. Meanwhile, in places like County Donegal, Ireland, the mazurka remains a distinct part of the local fiddle repertoire, though it has largely disappeared as a social dance in its original Polish form.",
+  "albums": [
+   {
+    "title": "Fryderyk Chopin: The Complete Mazurkas",
+    "artist": "Arthur Rubinstein",
+    "year": null,
+    "mbid": "b63c0988-25ac-4457-abcb-2ca08810c657",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/b63c0988-25ac-4457-abcb-2ca08810c657",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Mazurka",
+    "verified": true
+   }
+  ],
+  "album_candidates": [
+   {
+    "title": "Jan Gerard Palm Music Scores",
+    "artist": "Jan Gerard Palm",
+    "source": "https://en.wikipedia.org/wiki/Mazurka",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Mazurka_1845.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Mazurka_1845.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 948,
+    "height": 1524,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Huster / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMazurka_1845.jpg",
+    "description": "Mazurka"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -143,6 +199,245 @@
    "fandango",
    "waltz"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance originated in the Mazovia plains around Warsaw, practiced by the Mazur people. It was first documented as 'mazurek' in 1345. It gained international prominence in the 19th century as a ballroom dance, often associated with Polish resistance and national identity. It spread through Europe via Paris and reached the Americas, the Philippines, and Cape Verde through colonial and migration routes.",
+   "how_it_is_danced": "The dance is performed by couples, often in a circle or square formation of four or eight pairs. It involves a 'majestic and proud' posture. Basic steps include a sliding step followed by a hop or heel-click on the second or third beat. In folk versions, dancers perform foot-stamping and rapid turns. Modern 'bal folk' versions involve a sequence of two mazurka steps followed by two waltz steps, often with a subtle elevation or 'lift' on the third beat.",
+   "music_and_instruments": "Mazurka music is in triple meter (3/4 or 3/8) with a lively tempo. It features dotted rhythms, triplets, and accents on the weak beats (2 or 3). Traditional Polish ensembles used violins and bagpipes; in Nicaragua, the 'violin de talalate' is used. In Cape Verde, acoustic bands with violin and guitar are standard. The music is known for frequent repetition of motifs and phrases.",
+   "costume_and_setting": "Historically performed in royal courts and urban ballrooms, requiring formal evening attire. In rural Poland, it was danced in traditional Mazovian folk dress. In the Russian Empire, it was the centerpiece of grand balls. Today, it is found in community centers, 'bal folk' festivals, and concert halls.",
+   "occasions_and_meaning": "Originally a social and celebratory dance, it became a powerful symbol of Polish nationalism. In the 19th century, it was a 'fashionable dance' of European capitals. In some cultures, like the French Antilles, it evolved into a dance of seduction. It is also used in classical ballet, such as in 'Coppélia' and 'Swan Lake'.",
+   "notable_figures": "Frédéric Chopin (composed 58 mazurkas); Maria Szymanowska (early piano collections); Tsarina Maria Feodorovna (noted dancer); Michel Fokine (created solo ballet mazurka); Felipe Urrutia (Nicaraguan folk collector).",
+   "regional_variants": "The Irish 'masúrca' (consistently accented on the second beat); the 'mazouk' of the French Antilles; the 'Mazurka de Samatan' in Gascony; the 'Mazurka Boholana' in the Philippines; and the 'ranchera' in Uruguay.",
+   "lineage": "Derived from the Mazur folk dance. It is the parent of the 'mazouk' and a contributor to the 'zouk' genre. It shares a common origin with the Swedish 'polska' and is closely related to the oberek and kujawiak."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Slide the leading foot forward or to the side",
+    "Bring the trailing foot to meet the leader",
+    "Hop or click heels while lifting the opposite foot",
+    "Step down firmly to reset for the next measure"
+   ],
+   "rhythm": "Triple meter (3/4) with heavy accents on beat 2 or 3",
+   "formation": "Couples in a circle or square (4 or 8 couples)",
+   "level_notes": "Beginners should focus on the 'lift' on the third beat before attempting rapid turns."
+  },
+  "claims": [
+   {
+    "text": "The mazurka features strong accents placed irregularly on the second or third beat.",
+    "source": "https://en.wikipedia.org/wiki/Mazurka"
+   },
+   {
+    "text": "The mazurka is a cycle of three folk dances: the mazur, kujawiak, and oberek.",
+    "source": "https://en.wikipedia.org/wiki/Mazurka"
+   },
+   {
+    "text": "Chopin composed 58 mazurkas, significantly stylizing the form for the concert hall.",
+    "source": "https://en.wikipedia.org/wiki/Mazurka"
+   },
+   {
+    "text": "The Irish version of the mazurka is consistently accented on the second beat.",
+    "source": "https://en.wikipedia.org/wiki/Mazurka"
+   },
+   {
+    "text": "The mazurka was a prominent dance in the ballrooms of the Russian Empire.",
+    "source": "https://en.wikipedia.org/wiki/Mazurka"
+   },
+   {
+    "text": "In the French Antilles, the mazurka evolved into the 'mazouk' and later 'zouk'.",
+    "source": "https://en.wikipedia.org/wiki/Mazurka"
+   },
+   {
+    "text": "The dance requires a majestic and proud attitude with extreme flexibility.",
+    "source": "https://archive.org/details/danceman235"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "Fryderyk Chopin: The Complete Mazurkas",
+    "artist": "Arthur Rubinstein",
+    "year": null,
+    "mbid": "b63c0988-25ac-4457-abcb-2ca08810c657",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/b63c0988-25ac-4457-abcb-2ca08810c657",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Mazurka",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "title": "File:Mazurka 1845.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Mazurka_1845.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Mazurka_1845.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 948,
+    "height": 1524,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Huster",
+    "description": "Mazurka",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMazurka_1845.jpg",
+    "attribution": "Huster / Wikimedia Commons / Public domain"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "110",
+   "meter": "3/4",
+   "rhythm_pattern": "Dotted eighth note followed by a sixteenth, or a triplet on the first beat.",
+   "instruments": [
+    "Violin",
+    "Piano",
+    "Guitar",
+    "Accordion",
+    "Violin de talalate"
+   ],
+   "vocal_style": "Often instrumental, but rural versions (mazurek) were originally sung.",
+   "musical_form": "Sectional with frequent repetition of 4 or 8-measure phrases.",
+   "mood_keywords": [
+    "lively",
+    "proud",
+    "rhythmic",
+    "gallant",
+    "capricious"
+   ],
+   "reference_recordings": [
+    {
+     "title": "58 Mazurkas",
+     "artist": "Frédéric Chopin"
+    },
+    {
+     "title": "Mazurka Maria",
+     "artist": "Cuarteto Puerto Rico"
+    }
+   ],
+   "sound_description": "A driving triple-meter sound where the pulse feels 'displaced' due to heavy accents on the second or third beat. It often features a drone-like bass (bordun) and repetitive, swirling melodic motifs."
+  },
+  "movement_profile": {
+   "posture": "Majestic and proud; upright torso with an air of dignity.",
+   "footwork": "Gliding steps punctuated by heel-clicks (holubiec) and stamps.",
+   "arms_and_hands": "In ballroom versions, standard closed hold; in folk versions, arms may be held out or on hips during solo flourishes.",
+   "hips_and_torso": "Stable torso with occasional slight leans during rapid rotations.",
+   "formation_and_space": "Circular path moving counter-clockwise; couples also rotate clockwise individually.",
+   "partnering": "Couples hold each other in a closed position, often performing synchronized turns.",
+   "tempo_feel": "Lively and energetic, but slower and more 'elastic' than a waltz.",
+   "signature_moves": [
+    {
+     "name": "Holubiec",
+     "description": "A striking of the heels together in mid-air during a hop."
+    },
+    {
+     "name": "Mazurka Step",
+     "description": "A three-beat sequence: slide, cut, and hop with a heel-click."
+    }
+   ],
+   "levels_and_jumps": "Frequent small hops and elevations on the third beat; ballet versions include grandes jetés.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid a smooth, even waltz-like flow; the dance requires sharp, irregular accents."
+  },
+  "episode_brief": {
+   "title_hook": "The Rhythm of Rebellion",
+   "logline": "Discover how a rural Polish folk dance became the heartbeat of a nation and a sensation in the world's most elegant salons.",
+   "beats": [
+    "The Mazovian plains: A violin plays a jagged rhythm as farmers dance in a circle.",
+    "Paris, 1830: Chopin sits at a piano, transforming folk memories into high art.",
+    "The Russian Court: Tsarina Maria Feodorovna leads a grand mazurka in a glittering ballroom.",
+    "Donegal, Ireland: A lone fiddler plays a 'masúrca', showing the dance's long journey.",
+    "A modern Bal Folk: Young dancers in France perform a slow, intimate version of the ancient step."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "1",
+     "goal": "Master the basic triple pulse",
+     "drills": [
+      "Clap on beats 2 and 3 while walking in 3/4 time",
+      "Practice the 'slide-close' movement without the hop"
+     ]
+    },
+    {
+     "level": "2",
+     "goal": "Incorporate the signature accent",
+     "drills": [
+      "Add a heel-click on the third beat of every measure",
+      "Practice the 'elevation' (lifting the heel) on beat 3"
+     ]
+    },
+    {
+     "level": "3",
+     "goal": "Partnered rotation",
+     "drills": [
+      "Execute a full turn over two measures of music",
+      "Combine two mazurka steps with two waltz steps in a circle"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Dust rising from a wooden floor during a stamp",
+    "The rhythmic clicking of boot heels",
+    "Chopin's handwritten musical scores with heavy accent marks",
+    "A spinning circle of couples in a candlelit hall"
+   ],
+   "instructor_persona": "A Polish cultural historian who balances technical precision with a deep sense of national pride.",
+   "music_cue": "Chopin's Mazurka Op. 68 No. 3, transitioning into a traditional folk ensemble version."
+  },
+  "connections": [
+   {
+    "name": "Oberek",
+    "relation": "sibling",
+    "note": "The fastest variant of the mazurka family."
+   },
+   {
+    "name": "Kujawiak",
+    "relation": "sibling",
+    "note": "The slowest, most melancholic variant of the mazurka family."
+   },
+   {
+    "name": "Zouk",
+    "relation": "child",
+    "note": "Developed from the creolized 'mazouk' in the French Antilles."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the 'slide-close' footwork while seated, emphasizing the heel-tap on the third beat.",
+    "standing_version": "Perform the steps without the hop, replacing it with a simple heel lift while holding a chair for balance.",
+    "tempo_and_range": "Reduce tempo to 90 BPM; limit travel across the floor.",
+    "counts": "1-2-3 (Slide-Close-Tap)",
+    "avoid": [
+     "Jumps",
+     "Rapid spinning",
+     "Heel-clicks in the air"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' circle where children must stamp or clap only when they hear the accent on beat 2.",
+    "duration_minutes": "15",
+    "counts": "1-2-CLICK!",
+    "avoid": [
+     "Complex ballroom holds",
+     "Extended duration"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-05T19:08:13Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 15,
+  "of": 15,
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -312,6 +607,15 @@
    }
   }
  ],
- "fingerprint": "2c6c972bf2965d80",
- "updated": "2026-11-29"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 2,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/mazurka.json"
+ },
+ "fingerprint": "9c8887532abdb548",
+ "updated": "2026-12-05"
 }

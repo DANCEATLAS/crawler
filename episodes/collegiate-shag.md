@@ -1,6 +1,6 @@
 # Collegiate Shag — episode pack
 
-*Status: draft · built 2026-12-02 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); the costume & setting section; what to avoid / common mistakes
 
@@ -320,9 +320,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-and-2 3-and-4 5-6
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: step step step; rock step; slow slow quick quick; double kick; kick back
+Cues: step step step; rock step; slow slow quick quick; double kick; kick back; 1 and 2 3 and 4 5 and 6
 
 Sources (4): https://en.wikipedia.org/wiki/Collegiate_shag; https://www.wikidata.org/wiki/Q9302770; https://pt.wikipedia.org/wiki/Collegiate_shag; https://de.wikipedia.org/wiki/Shag_(Tanz)

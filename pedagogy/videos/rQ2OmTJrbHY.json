@@ -137,5 +137,109 @@
   ],
   "distinctive_method": "The teacher uses text overlays exclusively for instruction, avoiding any spoken explanation or counting."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-05T19:59:05Z",
+  "window": {
+   "start_s": 185,
+   "end_s": 665,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "4:07",
+      "name": "Basic squat jump",
+      "counts": "",
+      "feet": "feet together in squat position, weight distributed evenly",
+      "body": "arms out to the sides for balance"
+     },
+     {
+      "t": "5:21",
+      "name": "Kicking into the side",
+      "counts": "",
+      "feet": "squatting, then extending one leg out to the side with heel on the ground",
+      "body": "arms out to the sides"
+     },
+     {
+      "t": "6:06",
+      "name": "Combination of side kicks and jump over legs",
+      "counts": "",
+      "feet": "squatting, extending left leg to the side, then right leg to the side, then crossing left foot in front of right foot and swinging over",
+      "body": "hands on the ground for support, then moving arms opposite to the kicking leg"
+     }
+    ],
+    "pattern": "Repeating alternating side kicks with squat jumps and transitions",
+    "cannot_tell": "musical timing / exact counts",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "04:07",
+      "name": "Squat",
+      "counts": "",
+      "feet": "Feet shoulder-width apart, knees bent, weight on the balls of the feet",
+      "body": "Torso upright, arms extended to the sides"
+     },
+     {
+      "t": "04:25",
+      "name": "Kick to the side",
+      "counts": "",
+      "feet": "One leg extended to the side, heel on the ground, other leg bent",
+      "body": "Torso leaning to the opposite side, one hand on the ground for support, other arm extended"
+     },
+     {
+      "t": "06:35",
+      "name": "Kick to the side",
+      "counts": "",
+      "feet": "One leg extended to the side, heel on the ground, other leg bent",
+      "body": "Torso leaning to the opposite side, both hands on the ground for support"
+     },
+     {
+      "t": "06:44",
+      "name": "Step in front",
+      "counts": "",
+      "feet": "Left foot placed in front of the right foot",
+      "body": "Torso upright, hands on the ground"
+     },
+     {
+      "t": "06:50",
+      "name": "Swing over",
+      "counts": "",
+      "feet": "Legs switch position, right leg moves to the side",
+      "body": "Torso shifts weight, hands on the ground"
+     },
+     {
+      "t": "06:53",
+      "name": "Kick back",
+      "counts": "",
+      "feet": "Left leg extended back, heel on the ground",
+      "body": "Torso upright, hands on the ground"
+     },
+     {
+      "t": "07:07",
+      "name": "Kick with hands",
+      "counts": "",
+      "feet": "Left leg extended to the side, heel on the ground",
+      "body": "Hands move in the opposite direction of the kick"
+     }
+    ],
+    "pattern": "The dance consists of a series of kicks to the side, followed by a step in front and a swing over to the other side, with hands moving in opposition to the kicks.",
+    "cannot_tell": "The video does not provide specific counts for the steps, and the speed of the movements varies.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

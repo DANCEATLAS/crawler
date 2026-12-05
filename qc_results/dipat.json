@@ -1,6 +1,6 @@
 {
  "slug": "dipat",
- "qc_at": "2026-11-17T20:52:46Z",
+ "qc_at": "2026-12-05T19:28:58Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'sacred', 'liturg', 'spirit', 'religious']"
+   "detail": "sacred=False cues=['ritual', 'sacred', 'liturg', 'spirit', 'religious'] read=open"
   }
  ],
  "judge": {
@@ -103,15 +103,15 @@
   "verdict": "publish",
   "notes": "Comprehensive, highly specific, and respectful profile of the Pontic Greek Dipat dance. All fields are rich and culturally grounded."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "citations",
   "sources",
   "banned_phrasing",
-  "judge_score=9.25",
-  "sacred"
+  "judge_score=9.25"
  ],
  "citation": {
   "claims": 3,

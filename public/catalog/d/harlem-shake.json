@@ -35,30 +35,6 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Harlem_shake_(dance)",
   "wikidata_qid": "Q5169794",
   "unesco": false,
-  "hero_video_youtube_id": "8vJiSSAMNWw",
-  "video_stack": [
-   {
-    "youtube_id": "8vJiSSAMNWw",
-    "role": "hero",
-    "title": "DO THE HARLEM SHAKE (ORIGINAL)",
-    "channel": "DizastaMusic",
-    "hd": false
-   },
-   {
-    "youtube_id": "hGgr8ZbeNgQ",
-    "role": "rendition",
-    "title": "Harlem Shake (Black Edition)",
-    "channel": "KSI Music",
-    "hd": true
-   },
-   {
-    "youtube_id": "7m657-K0hyk",
-    "role": "rendition",
-    "title": "SupernaturalShake (Original HD - Official Version - Harlem Shake)",
-    "channel": "SupernaturalShake",
-    "hd": true
-   }
-  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -129,10 +105,9 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "pass",
-   "checked_at": "2026-11-18T21:23:25Z",
+   "verdict": "fail",
+   "checked_at": "2026-12-04T20:36:20Z",
    "soft_fail": []
   },
   "tutorials": [
@@ -371,7 +346,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -389,6 +364,10 @@
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
@@ -644,11 +623,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 11,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/harlem-shake.json"
  },
- "fingerprint": "ce01569012743530",
- "updated": "2026-12-04"
+ "fingerprint": "9c52c1baf5eae605",
+ "updated": "2026-12-05"
 }

@@ -2,7 +2,7 @@
  "slug": "hobby-horse",
  "name": "Hobby horse",
  "pack_version": "e2",
- "built_at": "2026-12-04T21:12:57Z",
+ "built_at": "2026-12-05T20:45:02Z",
  "researched_at": "2026-12-04T18:46:37Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -68,7 +68,7 @@
      "This is Hobby horse. attested from 14th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (afrAfoTIrvI)",
      "Title card: Hobby horse · United Kingdom · attested from 14th century to present"
     ],
     "music": "theme (30 s)"
@@ -114,7 +114,7 @@
      "Watch for Skirt Swoop, Jaw Snap."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (afrAfoTIrvI)",
      "Captions name each signature move as it appears",
      "Formation: Linear processional path down narrow town streets or door-to-door house entries"
     ],
@@ -727,7 +727,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "afrAfoTIrvI",
+   "checked_by_vision_model": false,
+   "title": "Hobby Horse TikTok Compilation #5"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -832,12 +836,12 @@
   ]
  },
  "teaching_formula": {
-  "source": "40 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 40,
+  "source": "43 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 43,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
-   "views used by most teachers: front, side, back",
+   "views used by most teachers: front, back, side",
    "tempo progression: slow → half → full",
    "repetitions per step: about 4"
   ],
@@ -860,8 +864,8 @@
    "intro",
    "context",
    "breakdown",
-   "follow_along",
    "full_demo",
+   "follow_along",
    "slow_practice",
    "music_practice",
    "recap"
@@ -871,7 +875,7 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed reference footage",
   "notable figures"
  ],
@@ -882,6 +886,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "9ef0efc89920244bc09a051742fbed0852a7fe8cabefaf0713288d88b51259b5",
- "hero_checked": null
+ "input_fingerprint": "9f0aa9c2f1f804e481367a1417eb45a850686eac02434fdfe86f14b91f5e5cd4",
+ "hero_checked": "fail"
 }

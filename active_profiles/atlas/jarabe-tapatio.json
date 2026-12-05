@@ -1,13 +1,100 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex heel-toe syncopation",
+          "Heavy silver-trimmed costumes (too heavy)"
+        ],
+        "counts": "Simplified 1-2, 1-2 march counts.",
+        "duration_minutes": "3",
+        "game_version": "A 'don't touch the hat' game where children dance around sombreros without tripping."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Rapid pivoting",
+          "Deep stooping for the hat"
+        ],
+        "counts": "Focus on steady 1-2-3 waltz counts rather than rapid syncopation.",
+        "seated_version": "Perform zapateado rhythms with feet while seated; use hand fans or small cloths to mimic skirt movements.",
+        "standing_version": "Perform the circular walk at a reduced tempo; use a chair for balance during heel strikes.",
+        "tempo_and_range": "Reduce tempo by 30%; limit the height of leg swings."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Men often hold hands behind the back or on the waist; women use hands to manipulate and flourish their wide skirts.",
+      "difficulty": "intermediate",
+      "footwork": "Intricate zapateado (heel-toe striking); dancers hammer the rhythm onto the floor.",
+      "formation_and_space": "Circular displacements around a central point (the hat) and linear advances/retreats.",
+      "hips_and_torso": "Torso remains relatively stable to emphasize the speed of the feet; slight flirtatious leaning during courtship phases.",
+      "levels_and_jumps": "Mostly low to the ground; some small hops during polka sections.",
+      "partnering": "Non-contact courtship pantomime; interaction through eye contact and proximity.",
+      "posture": "Upright and proud; men keep hands behind their backs during zapateado, women hold their skirts.",
+      "signature_moves": [
+        {
+          "description": "Stepping flirtatiously around the brim of a sombrero placed on the floor.",
+          "name": "The Hat Dance"
+        },
+        {
+          "description": "The man passes his leg over the woman's head as she stoops to pick up the hat.",
+          "name": "The Leg Swing"
+        }
+      ],
+      "tempo_feel": "Shifts from moderate to very fast; the finale (Diana) is a brisk march.",
+      "what_to_avoid": "Avoid slouching; do not step on the hat itself; ensure zapateado is crisp and not muddy."
+    },
+    "music_profile": {
+      "instruments": [
+        "Violin",
+        "Guitar",
+        "Harp",
+        "Guitarrón",
+        "Trumpet"
+      ],
+      "meter": "Mixed (6/8, 3/4, 2/4)",
+      "mood_keywords": [
+        "festive",
+        "patriotic",
+        "flirtatious",
+        "triumphant"
+      ],
+      "musical_form": "Medley of various sones and aires",
+      "reference_recordings": [
+        {
+          "artist": "Mariachi Vargas de Tecalitlán",
+          "title": "Jarabe Tapatío"
+        }
+      ],
+      "rhythm_pattern": "Alternating zapateado, waltz, and polka rhythms",
+      "sound_description": "A bright, energetic medley that shifts from driving 6/8 zapateado rhythms to lyrical waltzes and bouncy polkas, characterized by the sharp staccato of violins and the deep resonance of the guitarrón.",
+      "tempo_bpm": "120",
+      "vocal_style": "Often instrumental, but can include traditional coplas"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Zapateado: Rhythmic heel and toe striking against the floor",
+        "The Invitation: The man approaches the woman with flirtatious steps",
+        "The Rejection: The woman turns away while maintaining rhythmic footwork",
+        "The Hat Toss: The man places his sombrero on the floor",
+        "The Brim Walk: Dancers step carefully around the edge of the hat",
+        "The Leg Over: The man swings his leg over the woman as she bends to the hat",
+        "The Diana: A triumphant march to conclude the dance"
+      ],
+      "formation": "Couple (man and woman) facing each other, moving in circular paths",
+      "level_notes": "Beginners focus on the basic zapateado and the hat sequence; advanced dancers add complex syncopation and speed.",
+      "rhythm": "Varies between 6/8, 2/4, and 3/4 as it transitions through different sones"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "7bac0158ce5c2e311c1be6527f2288933582ccb34e0d1b7d79c400a56a5f0fca",
+  "fingerprint": "7716010cc4a82d6af1530a7f70b9047a14d47a34fba913f070314d2449bf04bc",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +102,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific 'sones' included in the standard Rubio composition? Evidence needed: https://es.wikipedia.org/wiki/Jarabe_tapatío"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +119,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What is the precise height and arc of the 'leg over' move to ensure safety? Evidence needed: https://fr.wikipedia.org/wiki/Jarabe_tapatío"
     ]
   },
   "id": "atlas:jarabe-tapatio",
@@ -44,9 +130,28 @@
     "Video model observations are candidates, not motion capture or expert verification."
   ],
   "music_options": [],
-  "name": "Jarabe Tapatío",
-  "open_questions": [],
-  "research_file": null,
+  "name": "Jarabe Tapatio",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "9fd90e6cf58f52c1",
+      "next_evidence": "https://es.wikipedia.org/wiki/Jarabe_tapatío",
+      "question": "What are the specific 'sones' included in the standard Rubio composition?",
+      "source": "https://es.wikipedia.org/wiki/Jarabe_tapatío",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately teach the transitions between different musical and movement sections."
+    },
+    {
+      "domain": "video",
+      "id": "8e0fc8c291495f40",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Jarabe_tapatío",
+      "question": "What is the precise height and arc of the 'leg over' move to ensure safety?",
+      "source": "https://fr.wikipedia.org/wiki/Jarabe_tapatío",
+      "status": "candidate_unreviewed",
+      "why_needed": "The movement profile mentions the man swinging his leg over the woman's head, which requires exact spatial clearance."
+    }
+  ],
+  "research_file": "research_results/jarabe-tapatio.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +162,13 @@
   },
   "slug": "jarabe-tapatio",
   "sources": [
-    "https://en.wikipedia.org/wiki/Jarabe_Tapatío"
+    "https://en.wikipedia.org/wiki/Mexican_hat_dance",
+    "https://www.wikidata.org/wiki/Q1565438",
+    "https://es.wikipedia.org/wiki/Jarabe_tapatío",
+    "https://fr.wikipedia.org/wiki/Jarabe_tapatío",
+    "https://pt.wikipedia.org/wiki/Jarabe_tapatío",
+    "https://de.wikipedia.org/wiki/Jarabe_Tapatío"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

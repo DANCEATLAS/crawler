@@ -1,13 +1,75 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Damas de Paço carry the calunga with one hand; royalty may carry scepters; caboclos carry lances.",
+      "difficulty": "intermediate",
+      "footwork": "Rhythmic marching steps; the 'baque' dictates the weight shift on the first and third double crochets.",
+      "formation_and_space": "Linear street procession; the court is protected by a large parasol.",
+      "hips_and_torso": "Subtle swaying in the Baiana wings; torso remains mostly stable in the royal court to maintain the heavy costumes.",
+      "levels_and_jumps": "Mostly ground-level; Rural style includes low jumps and lunges.",
+      "partnering": "The King and Queen dance as a central pair, often under a ceremonial umbrella.",
+      "posture": "Stately and upright for the royal court; low-centered and athletic for the caboclos de lança.",
+      "signature_moves": [
+        {
+          "description": "The ritualized movement of the Dama de Paço presenting the sacred doll to the four directions.",
+          "name": "Dança da Calunga"
+        }
+      ],
+      "tempo_feel": "Heavy and grounded in Nação; frantic and driving in Rural.",
+      "what_to_avoid": "Avoid casual or 'sexy' movements; the dance is a dignified royal procession and a religious ritual."
+    },
+    "music_profile": {
+      "instruments": [
+        "alfaia",
+        "gonguê",
+        "tarol",
+        "caixa-de-guerra",
+        "abê",
+        "mineiro"
+      ],
+      "meter": "2/4 or 4/4",
+      "mood_keywords": [
+        "majestic",
+        "thunderous",
+        "devotional",
+        "rhythmic"
+      ],
+      "musical_form": "Strophic songs with percussion interludes.",
+      "reference_recordings": [
+        {
+          "artist": "Nação Estrela Brilhante do Recife",
+          "title": "Maracatu Nação Estrela Brilhante"
+        }
+      ],
+      "rhythm_pattern": "Baque virado (syncopated) or Baque solto (steady/fast)",
+      "sound_description": "A thunderous wall of low-tuned wooden drums (alfaias) providing a syncopated foundation, topped by the piercing metallic ring of the gonguê bell and the constant hiss of shakers.",
+      "tempo_bpm": "45",
+      "vocal_style": "Call and response between a solo male mestre and a female chorus."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Processional walk: A rhythmic, grounded step in time with the alfaia's heavy beat.",
+        "Ginga de Baiana: A side-to-side swaying of the hips and skirts for those in the Baiana wing.",
+        "Calunga presentation: The Dama de Paço raises and lowers the sacred doll in a ritualized greeting.",
+        "Caboclo strike: In Rural style, a low crouch followed by a rhythmic thrust of the lance."
+      ],
+      "formation": "Linear procession (cortège) with specific ranks for royalty, dancers, and drummers.",
+      "level_notes": "Beginners usually start in the percussion wing (shakers) or as part of the general court before taking on specialized roles like the Dama de Paço or King/Queen.",
+      "rhythm": "Syncopated 2/4 or 4/4 'baque' (beat)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "7d3d79dddd4b2966d2e3b2679d5f2cec5fcbc69afa41541edf98df7114b598ba",
+  "fingerprint": "0b01065eeb134eea2356c967fd67755c8d38a7347407a2c46e6cb029b56cf38d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +77,6 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +93,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How does the Dama de Paço physically manipulate the calunga during the 'dança da calunga'? Evidence needed: https://en.wikipedia.org/wiki/Maracatu"
     ]
   },
   "id": "atlas:maracatu",
@@ -45,8 +105,18 @@
   ],
   "music_options": [],
   "name": "Maracatu",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "84be4f4622397e8b",
+      "next_evidence": "https://en.wikipedia.org/wiki/Maracatu",
+      "question": "How does the Dama de Paço physically manipulate the calunga during the 'dança da calunga'?",
+      "source": "https://en.wikipedia.org/wiki/Maracatu",
+      "status": "candidate_unreviewed",
+      "why_needed": "To teach the movement, the specific grip and ritualized gestures are required."
+    }
+  ],
+  "research_file": "research_results/maracatu.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +128,13 @@
   "slug": "maracatu",
   "sources": [
     "https://en.wikipedia.org/wiki/Maracatu",
-    "http://portal.iphan.gov.br/"
+    "https://www.wikidata.org/wiki/Q1753071",
+    "https://pt.wikipedia.org/wiki/Maracatu",
+    "https://es.wikipedia.org/wiki/Maracatú",
+    "https://fr.wikipedia.org/wiki/Maracatu",
+    "https://de.wikipedia.org/wiki/Maracatu",
+    "https://ich.unesco.org/en/RL/02445"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

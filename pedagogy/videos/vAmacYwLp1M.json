@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The teacher breaks down tap dance combinations step-by-step with clear counting and verbal explanations. She frequently turns around to demonstrate from different angles to help students follow along.",
   "language": "English",
@@ -113,5 +113,25 @@
   ],
   "distinctive_method": "Turning completely around to face the back of the room so students can practice facing the same direction as the teacher."
  },
- "attempts": 2
+ "attempts": 2,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:24:05Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a tap dance routine",
+    "why": "The video teaches tap dance steps like ball changes and rhythm rolls, not the Antillean Biguine couple dance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A tap dance tutorial",
+    "why": "The video is a tap dance tutorial for 'Begin the Beguine', which is a tap routine, not the Antillean biguine dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "java",
  "name": "Java",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "FR"
@@ -14,13 +14,14 @@
   "country_code": "FR",
   "region": "Paris",
   "era": "Developed early 20th c.; peak in bal-musette c.1910-1960",
-  "tagline": "Fast, close Parisian bal-musette waltz of the early 20th century.",
-  "profile": "The java is a dance developed in France in the early 20th century, probably evolving from the valse (waltz), mainly performed in bal-musette halls between roughly 1910 and 1960 (Wikipedia). It arose from demand for an easier, faster, more sensual waltz that did not require a large hall - couples dance very close, taking small advancing steps in 3/4 time. Its provocative close hold led some 'respectable' bals-musette to ban it. It is played on the musette accordion; the name's origin is uncertain (one folk etymology links it to the Auvergnat pronunciation of 'Ca va?'). A java features in a cafe scene in Jean Vigo's film 'L'Atalante' (1934).",
-  "insight": "The java is the one wholly original dance to emerge from the bal-musette scene rather than an adaptation of an existing ballroom dance (Wikipedia, Bal-musette).",
+  "tagline": "A fast, sensual Parisian bal-musette waltz developed in the early 20th century.",
+  "profile": "The java is a dance that emerged in the popular bal-musette culture of Paris during the early 20th century. Conceived as a faster, simpler, and more sensual alternative to the traditional waltz, it requires minimal space and is characterized by a very close embrace and distinct pelvic movements. Because dancers hold each other intimately—often with the man placing his hands on his partner's buttocks—some respectable dance halls banned the java. While it peaked in popularity between 1910 and 1960, it left a lasting legacy in French popular song and cinema.",
+  "insight": "In 1934 Paris, working-class couples danced the close, provocative java in Jean Vigo's film L'Atalante to music arranged for player piano.",
   "aliases": [
    "java musette",
    "valse java",
-   "bal-musette java"
+   "bal-musette java",
+   "giava"
   ],
   "related": [
    "valse-musette",
@@ -33,12 +34,22 @@
   "updated_at": "2026-06-08",
   "sources": [
    "https://en.wikipedia.org/wiki/Java_(dance)",
-   "https://en.wikipedia.org/wiki/Bal-musette"
+   "https://en.wikipedia.org/wiki/Bal-musette",
+   "https://www.wikidata.org/wiki/Q1430334",
+   "https://fr.wikipedia.org/wiki/Java_(danse)",
+   "https://es.wikipedia.org/wiki/Java_(baile)",
+   "https://de.wikipedia.org/wiki/Java_(Tanz)",
+   "https://it.wikipedia.org/wiki/Giava_(ballo)",
+   "https://archive.org/details/ERIC_ED228446",
+   "https://archive.org/details/GAT_2013041001",
+   "https://archive.org/details/orientaltheatric00chic"
   ],
   "unesco": false,
   "_is_sacred": false,
   "lat": 48.8534,
   "lng": 2.376,
+  "flag_emoji": "🇫🇷",
+  "family": "ballroom-partner",
   "hero_video_youtube_id": "ikR0y0w8Jgw",
   "video_stack": [
    {
@@ -49,6 +60,22 @@
     "hd": false
    }
   ],
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-05T19:20:59Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The java is a French social dance that developed during the early part of the twentieth century within the vibrant bal-musette culture of Paris and its surrounding banlieues. Emerging from popular working-class milieus as a reaction against the formal rules of standard ballroom dancing, it was shaped by a demand for a dance that was easier, faster, more sensual, and adapted to the cramped spaces of crowded Parisian dance halls. The origins of its name remain uncertain; while some dictionaries link it to the island of Java following early twentieth-century tours of Indonesian dancers, other authorities consider the connection speculative, noting its presence in French working-class slang.\n\nChoreographically, the java takes the form of a rapid waltz executed in 3/4 time, but it departs significantly from traditional turning waltzes. Instead of broad rotations across the floor, couples dance very close together, taking small advancing steps with a characteristic swaying or waddling motion. The physical posture is notably intimate: the man frequently places both hands on his partner's buttocks, while the woman loops her arms around his neck. This close contact and pronounced pelvic movement earned the dance a reputation for scandal, leading several respectable bal-musette halls to ban it outright. One of its most distinctive technical innovations is 'le déroulé', a signature figure where partners maintain a closed embrace with their arms positioned in their backs and to one side, pivoting together on a strong musical phrase.\n\nMusically, the java is inextricably linked to the musette accordion. Master accordionists such as Émile Vacher, Jo Privat, and Augusto Baldi popularized the genre through lively recordings that emphasize dotted quaver-semiquaver rhythms, triplets, and heavily accented beats—particularly the first beat of the measure. The sound profile shares structural similarities with the fast waltz and the ländler, maintaining an energetic, swinging tempo that drove the nightlife of venues along streets like rue de Lappe.\n\nThroughout the interwar period and the decades following the Second World War, the java penetrated French popular culture, inspiring numerous songs by iconic artists. Famous examples include Mistinguett's 'La java' in 1922, Georgius's 'La plus bath des javas' in 1925, Fréhel's 'La Java bleue' in 1938, and works by Édith Piaf, Boris Vian, and Léo Ferré. The dance also immortalized itself on screen; a memorable java is performed in a working-class café scene in Jean Vigo's 1934 masterpiece *L'Atalante*, featuring a melody arranged by Maurice Jaubert. By the 1950s, the java had largely faded from active fashion, transitioning from a living social practice into a nostalgic touchstone of mid-century French popular heritage.",
+  "album_candidates": [
+   {
+    "title": "Stücke für das Akkordeon",
+    "artist": "Jo Privat, Augusto Baldi, Émile Vacher",
+    "source": "https://de.wikipedia.org/wiki/Java_(Tanz)",
+    "verified": false
+   }
+  ],
+  "tier": "content_ready",
+  "movie_ready": true,
+  "tradition_status": "historical",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -59,6 +86,215 @@
    "musette",
    "mazurka"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The java developed in France in the early 20th century, specifically appearing in the popular bal-musette circles of Paris around 1900 and thriving from 1910 to 1960. It arose as a reaction against the formal rigidity of the traditional waltz, designed to be simpler, faster, and more sensual while occupying less floor space in crowded dancings. Its etymology is debated: some historical dictionaries connect the name to the island of Java due to Indonesian dance troupes touring France, while slang dictionaries note its use in Parisian argot with independent meanings.",
+   "how_it_is_danced": "The java is danced in 3/4 time as a rapid waltz using very small steps to advance rather than wide rotations. Dancers maintain a remarkably close embrace: men frequently place both hands on their partner's buttocks, while women clasp their hands around the man's neck. The movement incorporates a distinct waddling or swaying hip action ('dandinés') and heavily marked beats, especially the first. A signature figure is 'le déroulé', where partners hold each other with arms placed in their backs to one side and pivot together during a strong musical phrase.",
+   "music_and_instruments": "The musical accompaniment is driven by the musette accordion, popularized by performers such as Émile Vacher, Jo Privat, and Augusto Baldi. Musically, it resembles a rapid waltz featuring dotted quaver-semiquaver rhythmic patterns, triplets, and strongly accented downbeats in 3/4 meter.",
+   "costume_and_setting": "The dance was performed in Parisian bal-musette halls, local cafes, and working-class dance spaces such as those found on rue de Lappe. Dancers wore typical urban working-class attire of the early-to-mid 20th century.",
+   "occasions_and_meaning": "The java served as a vital social release and expression of working-class identity in urban France. Because of its provocative close hold and sensual hip movements, it was viewed as indecent by conservative authorities and banned in certain respectable dance establishments.",
+   "notable_figures": "Key cultural figures associated with the java include performers and songwriters who popularized it through recordings, such as Mistinguett, Georgius, Fréhel, Édith Piaf, Boris Vian, Léo Ferré, and accordionists like Émile Vacher and Jo Privat.",
+   "regional_variants": "The dance is primarily anchored in the Parisian bal-musette tradition and the surrounding suburban banlieue culture established by migrant communities such as the Auvergnats.",
+   "lineage": "The java evolved primarily from the European waltz and the Italian mazurka, serving as a direct precursor or sibling style within the broader bal-musette musical and dance repertoire."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Small advancing steps in 3/4 time with a swaying pelvic action",
+    "Close embrace positioning with hands on partner's buttocks or around the neck",
+    "Le déroulé: holding arms in the back to one side and pivoting on a strong musical phrase"
+   ],
+   "rhythm": "3/4 time, fast tempo, featuring dotted quaver-semiquaver patterns, triplets, and heavily marked beats.",
+   "formation": "Closed-position partner dance designed for crowded rooms.",
+   "level_notes": "Requires strong core connection and comfort with close partner contact."
+  },
+  "claims": [
+   {
+    "text": "Java is a dance which was developed in France in the early part of the 20th century.",
+    "source": "https://en.wikipedia.org/wiki/Java_(dance)"
+   },
+   {
+    "text": "La java est une danse de bal musette apparue dans les années 1900 à Paris.",
+    "source": "https://fr.wikipedia.org/wiki/Java_(danse)"
+   },
+   {
+    "text": "The dance was conceived due to popular demand for a waltz that was easier, faster, and more sensual.",
+    "source": "https://en.wikipedia.org/wiki/Java_(dance)"
+   },
+   {
+    "text": "Men often place both hands on their partner's buttocks, leading some respectable halls to ban it.",
+    "source": "https://en.wikipedia.org/wiki/Java_(dance)"
+   },
+   {
+    "text": "La java comporte une figure tout à fait originale: le déroulé.",
+    "source": "https://fr.wikipedia.org/wiki/Java_(danse)"
+   },
+   {
+    "text": "Der Tanz wurde durch Stücke für das Akkordeon von Jo Privat, Augusto Baldi und Émile Vacher bekannt.",
+    "source": "https://de.wikipedia.org/wiki/Java_(Tanz)"
+   },
+   {
+    "text": "A java is danced during a key scene at a working class café in Jean Vigo's film L'Atalante (1934).",
+    "source": "https://en.wikipedia.org/wiki/Java_(dance)"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "3/4",
+   "rhythm_pattern": "Dotted quaver-semiquaver figures and triplets with strongly accented downbeats",
+   "instruments": [
+    "Musette accordion",
+    "Player piano"
+   ],
+   "vocal_style": "Popular French cabaret and bal-musette singing style",
+   "musical_form": "Rapid waltz structure",
+   "mood_keywords": [
+    "sensual",
+    "lively",
+    "swinging",
+    "fast",
+    "intimate"
+   ],
+   "reference_recordings": [
+    {
+     "title": "La java",
+     "artist": "Mistinguett"
+    },
+    {
+     "title": "La Java bleue",
+     "artist": "Fréhel"
+    }
+   ],
+   "sound_description": "A rapid, swinging 3/4 accordion-driven waltz featuring sharp dotted rhythms and powerful downbeats that propel an intimate, driving dance rhythm."
+  },
+  "movement_profile": {
+   "posture": "Very close, upright yet relaxed torso with engaged hips for swaying movements.",
+   "footwork": "Small steps used to advance across the floor in 3/4 time, avoiding large sweeping rotations.",
+   "arms_and_hands": "Men often place both hands on the partner's buttocks; women place hands around the partner's neck. For 'le déroulé', arms are placed in the back and to one side.",
+   "hips_and_torso": "Prominent swaying and waddling movement of the pelvis and hips ('dandinés').",
+   "formation_and_space": "Closed couple formation designed for cramped dance hall floors requiring minimal spatial footprint.",
+   "partnering": "Intimate, closed hold with continuous physical contact.",
+   "tempo_feel": "Fast and lively, swinging 3/4 pulse.",
+   "signature_moves": [
+    {
+     "name": "Le déroulé",
+     "description": "Couples in closed position holding arms in the back to one side pivot together on a strong musical phrase."
+    }
+   ],
+   "levels_and_jumps": "Low level, grounded steps with no jumps.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid wide, sweeping waltz rotations and incorrect arm positioning prior to 'le déroulé' which causes arms to cross and lock."
+  },
+  "episode_brief": {
+   "title_hook": "The Scandalous Waltz Paris Tried to Ban",
+   "logline": "Discover the forbidden bal-musette java, a fast and intimate Parisian dance that defied ballroom convention.",
+   "beats": [
+    "Introduction to early 20th-century Parisian bal-musette culture on rue de Lappe.",
+    "The musical explosion of the musette accordion and the demand for a faster, smaller waltz.",
+    "Breakdown of the close embrace and the infamous hand placement on buttocks.",
+    "Examining 'le déroulé' turning technique and its strict arm requirements.",
+    "Archival and film references, including Jean Vigo's L'Atalante (1934)."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the close posture and small advancing 3/4 steps.",
+     "drills": [
+      "Establish close partner hold",
+      "Practice small forward steps to a 3/4 beat",
+      "Incorporate gentle hip swaying"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Execute the marked downbeats and rhythmic phrasing.",
+     "drills": [
+      "Emphasize the first beat of each measure",
+      "Integrate dotted quaver rhythm into footwork"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Perform the signature 'le déroulé' turn safely.",
+     "drills": [
+      "Set correct arm positioning behind the back",
+      "Pivot on the strong musical phrase without crossing arms"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Working-class Parisian dance halls",
+    "The bellows of a musette accordion",
+    "Close-up of footwork in confined spaces"
+   ],
+   "instructor_persona": "A knowledgeable dance historian of Parisian popular culture.",
+   "music_cue": "An upbeat musette accordion waltz featuring prominent downbeats."
+  },
+  "connections": [
+   {
+    "name": "Valse-musette",
+    "relation": "variant",
+    "note": "Shares the bal-musette accordion heritage and 3/4 time signature."
+   },
+   {
+    "name": "Mazurka",
+    "relation": "parent",
+    "note": "Cited as an early root source for the java's development."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "historical",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated upper-body sway and foot-tapping following the 3/4 accordion rhythm.",
+    "standing_version": "Supported standing weight shifts and gentle hip sways without close partner hold.",
+    "tempo_and_range": "Reduced tempo and minimal foot travel.",
+    "counts": "3/4 time counted at a slow, manageable pace.",
+    "avoid": [
+     "Rapid spins",
+     "Close partner leaning",
+     "Complex turns like le déroulé"
+    ]
+   },
+   "children": {
+    "game_version": "A partner-matching rhythm game stepping in 3/4 time to accordion music.",
+    "duration_minutes": "5",
+    "counts": "1-2-3 steady count",
+    "avoid": [
+     "Provocative embrace holds",
+     "Fast tempo spinning"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-05T19:20:59Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "signature_moves": "performance",
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -115,6 +351,15 @@
    }
   }
  ],
- "fingerprint": "997d88ddc4d22956",
- "updated": "2026-12-02"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 4,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/java.json"
+ },
+ "fingerprint": "9d106cfe43c39b7e",
+ "updated": "2026-12-05"
 }

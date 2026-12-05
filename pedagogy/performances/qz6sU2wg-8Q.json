@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:16:58Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group performing a traditional Icelandic ring dance with ballad-singing.",
+    "why": "The video shows a communal ring dance with ballad-singing, which matches the definition of Vikivaki as a traditional Icelandic sagnadans.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

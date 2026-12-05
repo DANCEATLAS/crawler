@@ -1,6 +1,6 @@
 # Kolo (dance) — episode pack
 
-*Status: draft · built 2026-12-04 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed reference footage
 

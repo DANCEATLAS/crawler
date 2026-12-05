@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "orunyege-ntogoro",
  "name": "Orunyege-Ntogoro",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "UG"
@@ -412,15 +412,10 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "arms": "performance",
    "rhythm": "lesson",
    "study_video": "lesson"
@@ -428,6 +423,155 @@
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "QYjsMzrCoqI",
+   "url": "https://www.youtube.com/watch?v=QYjsMzrCoqI",
+   "title": "Learning the Orunyege Ntogoro Dance: Day 1 Progress & Vibrations ✨",
+   "channel": "ProLoveCreates",
+   "analysed_on": "2026-12-05",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the basic step and counts for the students."
+    },
+    {
+     "t": "0:43",
+     "seconds": 43,
+     "segment": "music_practice",
+     "note": "The group practices the steps with music."
+    },
+    {
+     "t": "1:10",
+     "seconds": 70,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the steps for the boys."
+    },
+    {
+     "t": "1:22",
+     "seconds": 82,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the steps for the girls."
+    },
+    {
+     "t": "3:15",
+     "seconds": 195,
+     "segment": "breakdown",
+     "note": "The teacher counts and demonstrates the steps again."
+    },
+    {
+     "t": "7:16",
+     "seconds": 436,
+     "segment": "music_practice",
+     "note": "The group practices the steps with music again."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic step",
+     "counts": "1-2-3-4",
+     "description": "Marching in place on toes, alternating lifting knees; Arms bent at elbows, hands up with fingers spread and waving",
+     "t": "0:01",
+     "seconds": 1
+    },
+    {
+     "name": "Moving waist with arms up",
+     "counts": "1-2-3-4",
+     "description": "Marching in place on toes, turning slowly in a circle; Arms raised to the sides with fingers spread and waving",
+     "t": "1:30",
+     "seconds": 90
+    }
+   ],
+   "cues": [
+    "Stay where you are",
+    "Don't move",
+    "Watch me",
+    "Move your waist",
+    "Stay on the line"
+   ],
+   "common_mistakes": [
+    "Moving out of position",
+    "Not moving the waist correctly"
+   ],
+   "teacher_style": "The teacher leads the group by demonstrating the steps and counting aloud to keep everyone in sync. She provides constant verbal feedback and encouragement to help the students refine their movements.",
+   "distinctive_method": "The teacher uses a combination of verbal cues, counting, and demonstration to teach the dance steps to a group of students.",
+   "what_works": [
+    "The teacher breaks down the steps for different groups",
+    "The teacher counts aloud to keep the rhythm"
+   ],
+   "what_hinders": [
+    "The video is a bit shaky",
+    "The audio is not always clear"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher is standing in front of a group of students, demonstrating the dance steps and counting aloud.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 43,
+     "end_s": 53,
+     "topic": "movement",
+     "observation": "The group is dancing to music, following the teacher's lead.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 110,
+     "end_s": 120,
+     "topic": "teaching",
+     "observation": "The teacher is demonstrating the steps specifically for the boys in the group.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 122,
+     "end_s": 132,
+     "topic": "teaching",
+     "observation": "The teacher is demonstrating the steps specifically for the girls in the group.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 315,
+     "end_s": 325,
+     "topic": "teaching",
+     "observation": "The teacher is counting and demonstrating the steps again to ensure everyone is on the same page.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.33,
+    "from_s": 0,
+    "to_s": 480,
+    "asked_on": "2026-12-05",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "nRrYXmmt1FE",
    "url": "https://www.youtube.com/watch?v=nRrYXmmt1FE",
@@ -630,6 +774,6 @@
   "polished": false,
   "file": "episodes/orunyege-ntogoro.json"
  },
- "fingerprint": "866cbac2f60b6f52",
- "updated": "2026-12-04"
+ "fingerprint": "3c0b23600db3398c",
+ "updated": "2026-12-05"
 }

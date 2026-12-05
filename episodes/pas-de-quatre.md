@@ -1,6 +1,6 @@
 # pas de quatre — episode pack
 
-*Status: draft · built 2026-11-29 · judge 9.55 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 9.55 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; licensed images (3 needed); teaching steps written out
 
@@ -55,7 +55,7 @@ NEEDS: tempo, meter
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: The setting depends on the theatrical context, ranging from nineteenth-century opera houses such as Her Majesty's Theatre in London to classical and modern stages worldwide.
 NARRATION: In Danse des petits cygnes, performers appear as cygnets in the lakeside setting of Swan Lake Act 2.
-ON SCREEN: Image gallery: 2 licensed images with attribution
+ON SCREEN: Image gallery: 1 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
@@ -312,8 +312,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': '-5Yp-vToI2E', 'checked_by_vision_model': True, 'title': 'Swan Lake - Pas de Quatre (Dance of the Little Swans) rehearsal'}
-Images: 2 licensed — Éliane Daphy / Institut Interdisciplinaire d'Anthropologie du Contemporain
- / National Center for Scientific Research / Wikimedia Commons / Public domain (Public domain); Carl Van Vechten / Wikimedia Commons / Public domain (Public domain)
+Images: 1 licensed — Carl Van Vechten / Wikimedia Commons / Public domain (Public domain)
 Footage: East Meets West- Little Swans - UCI Arts — https://archive.org/details/antetvca-East_Meets_West-_Little_Swans_UCI_Arts
 Motifs: Four pairs of pointe shoes moving in absolute unison., Cross-linked hands creating an unbroken chain across the stage., Nineteenth-century theatrical playbills and lithographs of Romantic ballerinas.
 Costume notes: The setting depends on the theatrical context, ranging from nineteenth-century opera houses such as Her Majesty's Theatre in London to classical and modern stages worldwide. In Danse des petits cygnes, performers appear as cygnets in the lakeside setting of Swan Lake Act 2.

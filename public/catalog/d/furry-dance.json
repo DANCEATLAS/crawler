@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "furry-dance",
  "name": "Furry Dance",
- "state": "active_ready",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GB"
@@ -317,179 +317,30 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 15,
+  "have": 12,
   "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
   "via": {
-   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "lesson",
-   "rhythm": "lesson",
-   "lesson_plan": "lesson",
-   "mistakes": "lesson",
-   "study_video": "lesson"
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
   }
  },
- "lessons": [
-  {
-   "youtube_id": "LLqtlKfM-pY",
-   "url": "https://www.youtube.com/watch?v=LLqtlKfM-pY",
-   "title": "Furry Dance Class - Part 1",
-   "channel": "Komickrazi",
-   "analysed_on": "2026-11-17",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "5-6-7-8",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "intro",
-     "note": "The teacher introduces the class and explains the goal of working on simple, big moves."
-    },
-    {
-     "t": "0:09",
-     "seconds": 9,
-     "segment": "warmup",
-     "note": "The teacher leads a short, simple warmup to get students moving."
-    },
-    {
-     "t": "0:23",
-     "seconds": 23,
-     "segment": "breakdown",
-     "note": "The teacher breaks down step-touches, demonstrating the movement and explaining the arm placement."
-    },
-    {
-     "t": "1:10",
-     "seconds": 70,
-     "segment": "breakdown",
-     "note": "The teacher introduces a 'drag' step, demonstrating the movement and explaining the footwork."
-    },
-    {
-     "t": "2:43",
-     "seconds": 163,
-     "segment": "breakdown",
-     "note": "The teacher explains the importance of arm movement while bouncing, emphasizing the coordination between arms and legs."
-    },
-    {
-     "t": "3:44",
-     "seconds": 224,
-     "segment": "breakdown",
-     "note": "The teacher breaks down a cross-step, emphasizing the footwork and the importance of watching the feet."
-    },
-    {
-     "t": "4:00",
-     "seconds": 240,
-     "segment": "slow_practice",
-     "note": "The teacher practices the cross-step slowly, encouraging students to follow along."
-    },
-    {
-     "t": "5:17",
-     "seconds": 317,
-     "segment": "breakdown",
-     "note": "The teacher introduces a side-to-side movement, explaining the coordination and the importance of chest movement."
-    },
-    {
-     "t": "7:27",
-     "seconds": 447,
-     "segment": "music_practice",
-     "note": "The teacher allows students to practice the moves to their own beat for a minute."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Step-touch",
-     "counts": "1-2-3-4",
-     "description": "A simple step to the side followed by a touch."
-    },
-    {
-     "name": "Drag",
-     "counts": "1-2-3-4",
-     "description": "A step followed by a dragging motion of the other foot."
-    },
-    {
-     "name": "Cross-step",
-     "counts": "1-2-3-4",
-     "description": "A step across the body followed by an unwind."
-    }
-   ],
-   "cues": [
-    "Step touch to the side",
-    "Drag your leg",
-    "Step across",
-    "Unwind",
-    "Bounce with your arms up"
-   ],
-   "images": [
-    "Imagine you are squeezing something as you go down"
-   ],
-   "common_mistakes": [
-    "Feeling awkward while bouncing, which the teacher reassures is normal"
-   ],
-   "teacher_style": "The teacher uses a friendly, encouraging tone to guide students through basic dance steps. She breaks down movements into manageable parts and provides clear, repetitive verbal cues to help students follow along.",
-   "distinctive_method": "The teacher uses a full-body costume, which adds a unique visual element to the instruction.",
-   "what_works": [
-    "Clear, repetitive verbal cues",
-    "Breaking down complex movements into smaller parts",
-    "Encouraging and friendly tone"
-   ],
-   "what_hinders": [
-    "The teacher's costume might make it difficult to see some of the finer details of the footwork"
-   ],
-   "evidence": [
-    {
-     "start_s": 0,
-     "end_s": 10,
-     "topic": "teaching",
-     "observation": "The teacher stands in front of the class, explaining the lesson plan.",
-     "viewpoint": "front",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 23,
-     "end_s": 30,
-     "topic": "movement",
-     "observation": "The teacher demonstrates a step-touch, moving side to side.",
-     "viewpoint": "mirror",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 110,
-     "end_s": 120,
-     "topic": "movement",
-     "observation": "The teacher demonstrates a drag step, showing the footwork.",
-     "viewpoint": "mirror",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 243,
-     "end_s": 250,
-     "topic": "teaching",
-     "observation": "The teacher explains the arm movement while bouncing.",
-     "viewpoint": "mirror",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 344,
-     "end_s": 355,
-     "topic": "movement",
-     "observation": "The teacher demonstrates a cross-step, showing the footwork.",
-     "viewpoint": "mirror",
-     "cannot_infer": "none",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
  "performances": [
   {
    "youtube_id": "9tPdn1b7D38",
@@ -554,11 +405,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 11,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/furry-dance.json"
  },
- "fingerprint": "170a28c14e0c1fae",
- "updated": "2026-12-01"
+ "fingerprint": "a6236a3fd4fbf988",
+ "updated": "2026-12-05"
 }

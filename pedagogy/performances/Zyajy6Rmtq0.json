@@ -54,5 +54,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:21:49Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Sanjuanero Huilense, a regional variant of the Bambuco dance",
+    "why": "The Sanjuanero is explicitly listed as an alternative name for the Bambuco, and the described courtship movements and props match the traditional style.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

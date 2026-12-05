@@ -1,6 +1,6 @@
 # tajaraste — episode pack
 
-*Status: draft · built 2026-12-04 · judge 8.35 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 8.35 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; notable figures; two or more connections; what to avoid / common mistakes
 
@@ -57,7 +57,7 @@ NEEDS: tempo, meter
 NARRATION: Performed in communal settings like festivals.
 NARRATION: Dancers typically wear traditional Canarian folk dress.
 NARRATION: In La Gomera, the large chácaras are a central visual and functional element of the dancer's equipment.
-ON SCREEN: Image gallery: 2 licensed images with attribution
+ON SCREEN: Image gallery: 1 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
@@ -304,7 +304,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': '2FeiCeuRHFY', 'checked_by_vision_model': True, 'title': 'Jota gomera (A.C. Tajaraste)'}
-Images: 2 licensed — Koppchen / Wikimedia Commons / CC BY 3.0 (CC BY 3.0); Koppchen / Wikimedia Commons / CC BY 3.0 (CC BY 3.0)
+Images: 1 licensed — Koppchen / Wikimedia Commons / CC BY 3.0 (CC BY 3.0)
 Footage: MISSING
 Motifs: Large wooden chácaras, Traditional wool capes, Volcanic landscapes of Tenerife, Circular group formations
 Costume notes: Performed in communal settings like festivals. Dancers typically wear traditional Canarian folk dress. In La Gomera, the large chácaras are a central visual and functional element of the dancer's equipment.
@@ -313,9 +313,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 200 tutorial(s) of the folk-circle family studied · videos studied: 200
+Source: 202 tutorial(s) of the folk-circle family studied · videos studied: 202
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; putar; 1-2-3; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
+Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4; putar; 5-6-7-8; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
 
 Sources (3): https://en.wikipedia.org/wiki/Tajaraste; https://www.wikidata.org/wiki/Q7676784; https://es.wikipedia.org/wiki/Tajaraste

@@ -179,5 +179,24 @@
   ],
   "distinctive_method": "Non-stop continuous fitness-oriented dance mashup with on-screen text markers indicating each new movement phase without stopping for verbal explanations."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:19:03Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "Bollywood-inspired dance fitness workout",
+    "why": "The video is a fitness routine designed for weight loss rather than a performance or instructional class of the Bollywood dance style.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "this_dance",
+    "shows": "A beginners Bollywood dance fitness workout routine",
+    "why": "The video features a beginner-friendly Bollywood dance workout with continuous dance segments and movements characteristic of Bollywood fusion.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "unsure"
+ }
 }

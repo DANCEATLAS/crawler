@@ -2,7 +2,7 @@
  "slug": "harlem-shake",
  "name": "Harlem shake",
  "pack_version": "e2",
- "built_at": "2026-12-03T14:33:23Z",
+ "built_at": "2026-12-05T20:45:02Z",
  "researched_at": "2026-11-17T20:05:28Z",
  "qc_score": 8.5,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Harlem shake. 1981."
     ],
     "on_screen": [
-     "Hero video, first 10 seconds (8vJiSSAMNWw)",
+     "Hero video — MISSING",
      "Title card: Harlem shake · United States · 1981"
     ],
     "music": "theme (30 s)"
@@ -103,7 +103,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video full screen, 30–45 s (8vJiSSAMNWw)",
+     "Hero video — MISSING",
      "Signature moves — MISSING"
     ],
     "music": "diegetic (the video's own sound), underscore under narration",
@@ -682,11 +682,7 @@
   ]
  },
  "visual_brief": {
-  "hero_video": {
-   "youtube_id": "8vJiSSAMNWw",
-   "checked_by_vision_model": true,
-   "title": "DO THE HARLEM SHAKE (ORIGINAL)"
-  },
+  "hero_video": null,
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -818,6 +814,7 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
+  "a hero video",
   "licensed reference footage",
   "posture, arms and hands",
   "the how-it-is-danced section",
@@ -835,6 +832,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "95b87eab8d5f0d82c13d9af32d7bc887282bf3c56917b802dbbe31e22c2bc9fe",
- "hero_checked": "pass"
+ "input_fingerprint": "f56e6a48a1720f5fc25b4f58c85590fb842d4c25719ce7fe438dd5b5d6fb0175",
+ "hero_checked": "fail"
 }

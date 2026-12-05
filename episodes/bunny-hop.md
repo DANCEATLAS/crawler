@@ -1,8 +1,8 @@
 # Bunny hop — episode pack
 
-*Status: draft · built 2026-12-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; the hero video's vision check; licensed images (3 needed); licensed reference footage; the costume & setting section
+**Gaps** (handed to the research queue): tempo (bpm); meter; the hero video's vision check; licensed images (3 needed); licensed reference footage; the costume & setting section; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Energetic and accessible, focusing on the social and fun aspects of the dance.
@@ -74,7 +74,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Tap right foot twice on the floor.
 NARRATION: Tap left foot twice on the floor.
-NARRATION: Count it: left-right-left.
+NARRATION: Count it: .
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -102,7 +102,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: left-right-left.
+NARRATION: Count: .
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -114,10 +114,9 @@ NARRATION: Step 1: Tap right foot twice on the floor.
 NARRATION: Step 2: Tap left foot twice on the floor.
 NARRATION: Footwork from the sources: Tap right foot twice, tap left foot twice, hop forward, hop backward, three hops forward.
 NARRATION: Drill: Practice the two-tap rhythm with the right foot.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: left-right-left · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Hop forward once.
@@ -125,7 +124,6 @@ NARRATION: Step 4: Hop backward once.
 NARRATION: Drill: Practice the two-tap rhythm with the left foot.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: left-right-left · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -137,16 +135,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: stabbing your toe pick in
-NARRATION: Teachers of this dance warn against: forgetting to step your other foot down
-NARRATION: Teachers of this dance warn against: doing too many toe picks and sliding on your face
-ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Correction withheld until evidence is available
 ON SCREEN: Options card: Seated or supported option: Perform the foot taps and hops while seated, holding the shoulders of the person in front. · For children: Play as a 'Follow the Leader' game in a line.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the foot taps and hops while seated, holding the shoulders of the person in front. · For children: Play as a 'Follow the Leader' game in a line. (options are derived teaching suggestions, not facts from the sources)
+NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: left-right-left.
+NARRATION: Count-in: .
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -176,7 +172,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: left-right-left.
+NARRATION: Count: .
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -185,17 +181,15 @@ NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hop forward three times.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: left-right-left · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Hop Sequence: A combination of foot taps and forward/backward hops.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: left-right-left · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -206,16 +200,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: stabbing your toe pick in
-NARRATION: Teachers of this dance warn against: forgetting to step your other foot down
-NARRATION: Teachers of this dance warn against: doing too many toe picks and sliding on your face
-ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Correction withheld until evidence is available
 ON SCREEN: Options card: Seated or supported option: Perform the foot taps and hops while seated, holding the shoulders of the person in front. · For children: Play as a 'Follow the Leader' game in a line.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the foot taps and hops while seated, holding the shoulders of the person in front. · For children: Play as a 'Follow the Leader' game in a line. (options are derived teaching suggestions, not facts from the sources)
+NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: left-right-left.
+NARRATION: Count-in: .
 NARRATION: Full tempo, the whole sequence, twice. Formation: Line or open circle moving around the floor.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -245,7 +237,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: left-right-left.
+NARRATION: Count: .
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -255,17 +247,15 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hop backward once.
 NARRATION: Step 2: Hop forward three times.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: left-right-left · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Hop Sequence: A combination of foot taps and forward/backward hops.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: left-right-left · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -276,16 +266,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: stabbing your toe pick in
-NARRATION: Teachers of this dance warn against: forgetting to step your other foot down
-NARRATION: Teachers of this dance warn against: doing too many toe picks and sliding on your face
-ON SCREEN: Side-by-side: source-supported correction
+ON SCREEN: Correction withheld until evidence is available
 ON SCREEN: Options card: Seated or supported option: Perform the foot taps and hops while seated, holding the shoulders of the person in front. · For children: Play as a 'Follow the Leader' game in a line.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the foot taps and hops while seated, holding the shoulders of the person in front. · For children: Play as a 'Follow the Leader' game in a line. (options are derived teaching suggestions, not facts from the sources)
+NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: left-right-left.
+NARRATION: Count-in: .
 NARRATION: Full tempo, the whole sequence, twice. Formation: Line or open circle moving around the floor.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -324,10 +312,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: left-right-left
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full
-Cues: glide; toe pick; step flat; drop your seat; meerkat position; preload; lunge forwards
-Common mistakes the studied teachers name: stabbing your toe pick in; forgetting to step your other foot down; doing too many toe picks and sliding on your face; not preloading or forcing weight downward correctly
+Source: 202 tutorial(s) of the folk-circle family studied · videos studied: 202
+Counting: 
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
+Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4; putar; 5-6-7-8; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
 
 Sources (2): https://en.wikipedia.org/wiki/Bunny_hop_(dance); https://www.wikidata.org/wiki/Q4997884

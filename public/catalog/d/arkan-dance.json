@@ -36,6 +36,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Arkan_(dance)",
   "wikidata_qid": "Q4791695",
   "unesco": false,
+  "hero_video_youtube_id": "ZUTKLM4XXYQ",
+  "video_stack": [
+   {
+    "youtube_id": "ZUTKLM4XXYQ",
+    "role": "hero",
+    "title": "Arkan Dance - Syzokryli Ukrainian Dance Ensemble Soyuzivka Labor day 2022",
+    "channel": "Vasyl Stakhyra",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -62,6 +72,12 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-05T19:34:03Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "arcan",
    "hopak"
@@ -286,7 +302,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -296,10 +312,6 @@
    {
     "key": "signature_moves",
     "label": "two or more signature moves"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
@@ -312,11 +324,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 3,
+  "gaps": 2,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/arkan-dance.json"
  },
- "fingerprint": "68bbc9a658c47777",
- "updated": "2026-12-04"
+ "fingerprint": "1022dd0493d260e4",
+ "updated": "2026-12-05"
 }

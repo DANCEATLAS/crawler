@@ -2,7 +2,7 @@
  "slug": "pony",
  "name": "Pony",
  "pack_version": "e2",
- "built_at": "2026-12-04T21:12:57Z",
+ "built_at": "2026-12-05T20:45:02Z",
  "researched_at": "2026-11-20T18:42:09Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Pony. 1960s."
     ],
     "on_screen": [
-     "Hero video, first 10 seconds (FPSJfIioFKU)",
+     "Hero video — MISSING",
      "Title card: Pony · United States · 1960s"
     ],
     "music": "theme (30 s)"
@@ -107,7 +107,7 @@
      "Watch for Horse-riding bounce."
     ],
     "on_screen": [
-     "Hero video full screen, 30–45 s (FPSJfIioFKU)",
+     "Hero video — MISSING",
      "Captions name each signature move as it appears",
      "Formation: Couples generally face each other without touching; open floor with no line-of-dance; turns and chase positions allowed."
     ],
@@ -708,11 +708,7 @@
   ]
  },
  "visual_brief": {
-  "hero_video": {
-   "youtube_id": "FPSJfIioFKU",
-   "checked_by_vision_model": true,
-   "title": "My Little Pony - Cafeteria Song dance (Helping Twilight Win the Crown)"
-  },
+  "hero_video": null,
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -747,8 +743,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "117 tutorial(s) of the street-urban family studied",
-  "videos_studied": 117,
+  "source": "125 tutorial(s) of the street-urban family studied",
+  "videos_studied": 125,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -784,6 +780,7 @@
   "steps_as_taught": []
  },
  "gaps": [
+  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "two or more connections"
@@ -798,6 +795,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "1eb288a3764746fdb4e608788e10263cc471533f8d156be31fd50282a63e32fe",
- "hero_checked": "pass"
+ "input_fingerprint": "92784580a931ce8c9a526faf87002a4b062c7fe7272bb50e72e7d3c622e6efc5",
+ "hero_checked": "fail"
 }

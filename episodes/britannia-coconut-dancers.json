@@ -2,7 +2,7 @@
  "slug": "britannia-coconut-dancers",
  "name": "Britannia Coconut Dancers",
  "pack_version": "e2",
- "built_at": "2026-12-04T21:12:56Z",
+ "built_at": "2026-12-05T20:45:01Z",
  "researched_at": "2026-12-04T18:39:04Z",
  "qc_score": 9.6,
  "status": "draft",
@@ -68,7 +68,7 @@
      "This is Britannia Coconut Dancers. 19th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (PDGB_dBGEE0)",
      "Title card: Britannia Coconut Dancers · United Kingdom · 19th century"
     ],
     "music": "theme (30 s)"
@@ -114,7 +114,7 @@
      "Watch for Ear Listening and Finger Wag, Nut Tapping, Garland Weaving."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (PDGB_dBGEE0)",
      "Captions name each signature move as it appears",
      "Formation: Processional line and circular formations across a 7-mile town route."
     ],
@@ -728,7 +728,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "PDGB_dBGEE0",
+   "checked_by_vision_model": true,
+   "title": "British Clog dancers are refusing to stop blacking up."
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -801,8 +805,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "200 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 200,
+  "source": "202 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 202,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -812,11 +816,11 @@
   ],
   "cues": [
    "1-2-3-4",
-   "5-6-7-8",
+   "1-2-3",
    "hop back",
    "1 2 3 4",
    "putar",
-   "1-2-3",
+   "5-6-7-8",
    "hajmo zajedno",
    "step together step",
    "up knee",
@@ -830,7 +834,7 @@
    "context",
    "breakdown",
    "full_demo",
-   "slow_practice",
+   "layering",
    "music_practice",
    "recap"
   ],
@@ -839,8 +843,7 @@
  "gaps": [
   "tempo (bpm)",
   "meter",
-  "a verified recording to listen to",
-  "a hero video"
+  "a verified recording to listen to"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Britannia_Coconut_Dancers",
@@ -849,6 +852,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "290c4291e39f3603e981c2dba5c066739e3e095268837ef01215b99c89d528c0",
- "hero_checked": null
+ "input_fingerprint": "235bfcd2d18c74a98fd8d902bee146d1046d7d7cd1789aa60ec69abc891942eb",
+ "hero_checked": "pass"
 }

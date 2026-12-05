@@ -1,13 +1,99 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "close torso impact",
+          "complex caprioles",
+          "high-speed running steps"
+        ],
+        "counts": "Basic 4/4 counts",
+        "duration_minutes": "5",
+        "game_version": "A playful rhythm-following partner game focusing on quick steps and responsive movement"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "sudden pulls",
+          "rapid turns",
+          "belly contact impacts",
+          "balance strain"
+        ],
+        "counts": "Simplified 4/4 counts matching the percussion pulse",
+        "seated_version": "Seated upper-body and arm framing version focusing on rhythm and shoulder gestures",
+        "standing_version": "Supported standing balance version without rapid walking or sudden pulls",
+        "tempo_and_range": "Reduced tempo with minimized torso impact and slower walking steps"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Man holds the woman by the waist; arms maintain a connected frame to pull partners together",
+      "difficulty": "intermediate",
+      "footwork": "Rapid walking steps for the woman paired with playful steps and caprioles by the man",
+      "formation_and_space": "Open social dance floor where couples navigate dynamically",
+      "hips_and_torso": "Dynamic torso movement leading to the umbigada, where bellies make contact",
+      "levels_and_jumps": "Footwork and upper body motion; complex caprioles by the lead",
+      "partnering": "Close couple connection with lead and follow dynamics",
+      "posture": "Upright yet relaxed, with partners facing each other in a close embrace",
+      "signature_moves": [
+        {
+          "description": "The man pulls his partner close by the waist until their bellies touch.",
+          "name": "Umbigada"
+        },
+        {
+          "description": "Dynamic, entertaining footwork executed by the man while the woman walks rapidly.",
+          "name": "Caprioles and playful steps"
+        }
+      ],
+      "tempo_feel": "Fast, lively, and agile",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "dikanzas",
+        "undu",
+        "kokoa",
+        "guitars",
+        "percussion"
+      ],
+      "meter": "2/4 or 4/4",
+      "mood_keywords": [
+        "lively",
+        "cheerful",
+        "witty",
+        "energetic"
+      ],
+      "musical_form": "song structure with percussive breaks and guitar melodies",
+      "reference_recordings": [
+        {
+          "artist": "Bonga",
+          "title": "Semba repertoire"
+        }
+      ],
+      "rhythm_pattern": "syncopated percussion patterns anchored by dikanza and guitar",
+      "sound_description": "A driving acoustic-percussive sound driven by scrapers, guitars, and rhythmic vocal delivery conveying both joy and cautionary storytelling.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "witty rhetoric, solo storytelling, cautionary storytelling"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Partner embrace with the man's hand on the woman's waist",
+        "Rapid forward and lateral walking steps for the woman",
+        "Playful leading steps and caprioles executed by the man",
+        "The umbigada belly-contact movement"
+      ],
+      "formation": "Couple dance in social settings",
+      "level_notes": "Requires coordination for rapid footwork and close partner connection.",
+      "rhythm": "2/4 and 4/4 syncopated percussion-driven rhythm"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "f68ddacbd6f8fac04946923a9a2a9988e55b176b3f7620c520871a2b4ca7826e",
+  "fingerprint": "b574343b54866ee4da1c10d363d8554ea588634120d12b474eb8fcd6b95ee2d4",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +101,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: what_to_avoid",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -46,7 +130,7 @@
   "music_options": [],
   "name": "Semba",
   "open_questions": [],
-  "research_file": null,
+  "research_file": "research_results/semba.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +141,13 @@
   },
   "slug": "semba",
   "sources": [
-    "https://en.wikipedia.org/wiki/Music_of_Angola",
-    "https://en.wikipedia.org/wiki/Kizomba"
+    "https://en.wikipedia.org/wiki/Semba",
+    "https://www.wikidata.org/wiki/Q1470503",
+    "https://pt.wikipedia.org/wiki/Semba",
+    "https://es.wikipedia.org/wiki/Semba",
+    "https://fr.wikipedia.org/wiki/Semba_(musique)",
+    "https://ich.unesco.org/en/RL/02420"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

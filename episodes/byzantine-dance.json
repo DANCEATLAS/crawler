@@ -1,0 +1,818 @@
+{
+ "slug": "byzantine-dance",
+ "name": "Byzantine dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-05T20:45:01Z",
+ "researched_at": "2026-11-14T16:19:13Z",
+ "qc_score": 8.95,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A historian-dancer specializing in Byzantine culture, knowledgeable in both ancient texts and modern Greek dance traditions",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Byzantine dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Byzantine dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Dancing Through Byzantium: From Sacred Circles to Imperial Courts",
+     "This is Byzantine dance. 4th to 15th century."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Byzantine dance · Byzantine Empire (centered in Constantinople) · 4th to 15th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Byzantine dance originated in the cultural milieu of Byzantium (later Constantinople) from the 4th century AD, inheriting ancient Greek dance traditions but adapting them under Christian influence.",
+     "Initially condemned for pagan associations, dance was gradually spiritualized and accepted by the Eastern Orthodox Church.",
+     "The Byzantine Empire lasted over a millennium, during which dance was practiced in both secular and sacred contexts, evolving alongside religious and social changes."
+    ],
+    "on_screen": [
+     "Map: Byzantine Empire (centered in Constantinople) · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Byzantine dance was performed at religious festivals like Easter and Christmas (sometimes inside churches), weddings, banquets, taverns, and public celebrations such as the return of victorious armies.",
+     "Soldiers danced as part of drills and amusement.",
+     "Court dances symbolized imperial order and cosmic harmony.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Watch for Circle formation, Hand wave, Kerchief or cymbal play."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Circle or procession, men and women separated, maintaining formation throughout"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music for Byzantine dance included instruments such as the organon, single or multiple flutes, sistrum (tambourine with bells), timpani (drums), psaltirio (psaltery), lyre, keras (horn), and kanonaki (zither).",
+     "Singing was integral, with professional musicians composing lyrics for occasions.",
+     "Listen for the organon, single, double, or multiple flute, sistrum (tambourine with bells), timpani (drum).",
+     "Music features melodic lines from flutes and lyres, rhythmic support from drums and tambourines, with vocal chants or songs led by a soloist and joined by the group."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dancers in Byzantine court dances wore garments marked by colors associated with chariot-racing factions (Blues and Greens), including blue and white or green and red garments with gold bands and rings on ankles.",
+     "Women’s dance depictions show them waving long strips of fabric and emphasizing long sleeves.",
+     "Public dances took place in streets, theaters, taverns, banquets, churches (on special occasions), and the Hippodrome."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Emperor Constantine Porphyrogenitus authored the Book of Ceremonies detailing court dances.",
+     "Patriarch Theophylactos permitted dancing inside churches on Easter and Christmas.",
+     "Byzantine dance is a direct descendant of ancient Greek dance traditions, transformed by Christian reinterpretation during the Byzantine Empire."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Byzantine dance is parent of Ancient Greek dance: Byzantine dance evolved directly from ancient Greek dance traditions.",
+     "Byzantine dance is shares music of Greek dances: Modern Greek dances retain many features inherited from Byzantine dance."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Form a circle with men and women separated",
+     "Raise hands high or wave them side to side",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore how Byzantine dance blended ancient Greek traditions with Christian ritual and imperial ceremony in Constantinople.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Form and maintain circle formation with basic hand gestures",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Form and maintain circle formation with basic hand gestures.",
+      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Your instructor: A historian-dancer specializing in Byzantine culture, knowledgeable in both ancient texts and modern Greek dance traditions"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, solemn, with decorous movements",
+      "Hands raised high or waving side to side; holding cymbals or kerchiefs; long sleeves emphasized"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Form a circle with men and women separated",
+      "Step 2: Raise hands high or wave them side to side",
+      "Drill: Practice walking in a circle maintaining equal spacing"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Hold cymbals or kerchiefs if available",
+      "Step 4: Follow the leader who initiates the song",
+      "Drill: Raise and wave hands in time with simple rhythm"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Follow leader’s call and repeat simple song phrases"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid mixing genders in circle contrary to tradition Avoid improvising movements that contradict solemnity"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Form and maintain circle formation with basic hand gestures.",
+      "Byzantine dance was performed at religious festivals like Easter and Christmas (sometimes inside churches), weddings, banquets, taverns, and public celebrations such as the return of victorious armies.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Incorporate kerchief or cymbal use and coordinated footwork",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Incorporate kerchief or cymbal use and coordinated footwork.",
+      "Level: Intermediate. Difficulty of the dance overall: beginner.",
+      "Your instructor: A historian-dancer specializing in Byzantine culture, knowledgeable in both ancient texts and modern Greek dance traditions"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, solemn, with decorous movements",
+      "Hands raised high or waving side to side; holding cymbals or kerchiefs; long sleeves emphasized"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Sing or repeat verses in unison or refrain",
+      "Step 2: Maintain the circle formation throughout",
+      "Drill: Hold and wave kerchiefs or cymbals while maintaining circle"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: At the end, face the dancer opposite you",
+      "Circle formation: Dancers form a circle holding hands or with hands free, maintaining the shape.",
+      "Hand wave: Waving hands left and right to emphasize movement.",
+      "Drill: Practice basic footwork emphasizing agility"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Sing in unison and respond to leader’s cues"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid mixing genders in circle contrary to tradition Avoid improvising movements that contradict solemnity"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Circle or procession, men and women separated, maintaining formation throughout"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Incorporate kerchief or cymbal use and coordinated footwork.",
+      "Emperor Constantine Porphyrogenitus authored the Book of Ceremonies detailing court dances.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Perform a full dance sequence including facing partner movements",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Perform a full dance sequence including facing partner movements.",
+      "Level: Advanced. Difficulty of the dance overall: beginner.",
+      "Your instructor: A historian-dancer specializing in Byzantine culture, knowledgeable in both ancient texts and modern Greek dance traditions"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, solemn, with decorous movements",
+      "Hands raised high or waving side to side; holding cymbals or kerchiefs; long sleeves emphasized"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Maintain the circle formation throughout",
+      "Step 2: At the end, face the dancer opposite you",
+      "Drill: Transition from circle to facing partner formation"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Kerchief or cymbal play: Using kerchiefs or cymbals in hands to accentuate rhythm.",
+      "Drill: Coordinate hand and foot movements with group"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Improvise simple verses within traditional style"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid mixing genders in circle contrary to tradition Avoid improvising movements that contradict solemnity"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Circle or procession, men and women separated, maintaining formation throughout"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Perform a full dance sequence including facing partner movements.",
+      "Byzantine dance is a direct descendant of ancient Greek dance traditions, transformed by Christian reinterpretation during the Byzantine Empire.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "organon",
+   "single, double, or multiple flute",
+   "sistrum (tambourine with bells)",
+   "timpani (drum)",
+   "psaltirio (psaltery)",
+   "lyre",
+   "keras (horn)",
+   "kanonaki (zither)"
+  ],
+  "vocal_style": "Singing in unison or refrain, sometimes improvised verses",
+  "musical_form": "Songs composed for occasions, with leader initiating and group repeating",
+  "mood": [
+   "solemn",
+   "decorous",
+   "celebratory"
+  ],
+  "sound_description": "Music features melodic lines from flutes and lyres, rhythmic support from drums and tambourines, with vocal chants or songs led by a soloist and joined by the group.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Byzantine dance (Byzantine Empire (centered in Constantinople)). Instruments: organon, single, double, or multiple flute, sistrum (tambourine with bells), timpani (drum), psaltirio (psaltery), lyre, keras (horn), kanonaki (zither). Vocal style: Singing in unison or refrain, sometimes improvised verses. Form: Songs composed for occasions, with leader initiating and group repeating. Mood: solemn, decorous, celebratory. It should sound like this: Music features melodic lines from flutes and lyres, rhythmic support from drums and tambourines, with vocal chants or songs led by a soloist and joined by the group. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Dancers in Byzantine court dances wore garments marked by colors associated with chariot-racing factions (Blues and Greens), including blue and white or green and red garments with gold bands and rings on ankles. Women’s dance depictions show them waving long strips of fabric and emphasizing long sleeves. Public dances took place in streets, theaters, taverns, banquets, churches (on special occasions), and the Hippodrome. The setting varied from solemn religious ceremonies to festive public celebrations.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AParis_psaulter_gr139_fol5v.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Paris_psaulter_gr139_fol5v.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Paris_psaulter_gr139_fol5v.jpg/1280px-Paris_psaulter_gr139_fol5v.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AParis_psaulter_gr139_fol5v.jpg",
+    "description": ""
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Long flowing sleeves waving",
+   "Colorful court garments with gold bands",
+   "Kerchiefs and cymbals in dancers’ hands",
+   "Ancient frescoes and manuscript illustrations",
+   "Musical instruments like lyres and flutes"
+  ],
+  "costume_notes": "Dancers in Byzantine court dances wore garments marked by colors associated with chariot-racing factions (Blues and Greens), including blue and white or green and red garments with gold bands and rings on ankles. Women’s dance depictions show them waving long strips of fabric and emphasizing long sleeves. Public dances took place in streets, theaters, taverns, banquets, churches (on special occasions), and the Hippodrome. The setting varied from solemn religious ceremonies to festive public celebrations.",
+  "setting_notes": "Byzantine dance was performed at religious festivals like Easter and Christmas (sometimes inside churches), weddings, banquets, taverns, and public celebrations such as the return of victorious armies. Soldiers danced as part of drills and amusement. Court dances symbolized imperial order and cosmic harmony. Some dances, like the Pyrrichios, had martial significance. Dance was both a social and spiritual activity, reflecting the fusion of Greek heritage and Christian values.",
+  "map": {
+   "country": "Byzantine Empire (centered in Constantinople)",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "202 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 202,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "hop back",
+   "1 2 3 4",
+   "putar",
+   "5-6-7-8",
+   "hajmo zajedno",
+   "step together step",
+   "up knee",
+   "1 2 3 4 5 6",
+   "shoulders back",
+   "let's go"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "layering",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "the how-it-is-danced section"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Byzantine_dance",
+  "https://www.wikidata.org/wiki/Q3556796",
+  "https://pt.wikipedia.org/wiki/Dança_bizantina",
+  "https://it.wikipedia.org/wiki/Danza_bizantina"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "53fc3f1cae8f11e3644683020836ccf5cd2bd72bbc229a7c8c5eb02869e62e3a",
+ "hero_checked": null
+}

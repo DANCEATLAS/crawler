@@ -1,9 +1,9 @@
 {
  "slug": "cha-cha-cha-dance",
- "qc_at": "2026-11-29T19:35:14Z",
+ "qc_at": "2026-12-05T19:29:01Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
+ "publish_gate": "publish",
  "qc_score": 10.0,
  "gates": [
   {
@@ -78,13 +78,13 @@
   },
   {
    "gate": "not_duplicate",
-   "ok": false,
-   "detail": "{\"slug\": \"cha-cha-cha\", \"score\": 1.0, \"via_alias\": \"cha-cha\"}"
+   "ok": true,
+   "detail": ""
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['sacred', 'religious']"
+   "ok": true,
+   "detail": "sacred=False cues=['sacred', 'religious'] read=open"
   }
  ],
  "judge": {
@@ -103,19 +103,13 @@
   "verdict": "publish",
   "notes": "Exceptional, comprehensive, and fully verified profile of the cha-cha-cha dance style."
  },
- "judge_reused": false,
- "duplicate_of": {
-  "slug": "cha-cha-cha",
-  "score": 1.0,
-  "via_alias": "cha-cha"
- },
- "is_sacred": true,
+ "judge_reused": true,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "not_duplicate",
   "banned_phrasing",
-  "sacred_handled",
-  "judge_score=10.0",
-  "sacred"
+  "judge_score=10.0"
  ],
  "citation": {
   "claims": 8,

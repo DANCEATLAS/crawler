@@ -136,16 +136,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-04T20:45:57Z",
+  "asked_at": "2026-12-05T20:10:21Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "Su Passu Torrau, a traditional Sardinian folk dance.",
     "why": "The video teaches a specific Sardinian dance from Mamoiada, which is distinct from the Greek island courtship dance known as Ballos.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Su Passu Torrau, a Sardinian traditional dance",
+    "why": "The video explicitly teaches Su Passu Torrau, a traditional Sardinian dance from Mamoiada, which is a completely different dance from the Greek Ballos.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
+  "verdict": "another"
  },
  "status_before_identity": "ok"
 }

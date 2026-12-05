@@ -46,5 +46,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:20:07Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A choir performing a gospel-style adaptation of the Agbadza dance.",
+    "why": "The rhythmic side-to-side weight shifting and use of whisks are characteristic of Agbadza, even when adapted for a gospel choir performance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

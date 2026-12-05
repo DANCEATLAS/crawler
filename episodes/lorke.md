@@ -1,8 +1,8 @@
 # Lorke — episode pack
 
-*Status: draft · built 2026-12-04 · judge 8.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 8.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the music & instruments section; the costume & setting section; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the music & instruments section; the costume & setting section; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A village elder and ethnographer from Talin preserving regional song-dance forms.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Dance of the Sacred Quail
 NARRATION: This is Lorke. Ancient / Pre-modern.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (ifJwm4WGFEw)
 ON SCREEN: Title card: Lorke · Armenia · Ancient / Pre-modern
 MUSIC: theme (30 s)
 
@@ -33,7 +33,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (ifJwm4WGFEw)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Collective circle formation (shurjpar)
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -274,7 +274,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'ifJwm4WGFEw', 'checked_by_vision_model': True, 'title': 'Լորկե - Ուսուցողական հոլովակ | Lorke - Teaching Video'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: A linked ring of dancers in a shurjpar circle, Vardavar flower gathering in alpine Armenian fields, Bridal departure rituals at a village doorstep, The quail in flight across historic Van and Alashkert landscapes
@@ -284,9 +284,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 200 tutorial(s) of the folk-circle family studied · videos studied: 200
+Source: 202 tutorial(s) of the folk-circle family studied · videos studied: 202
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; putar; 1-2-3; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
+Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4; putar; 5-6-7-8; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
 
 Sources (2): https://en.wikipedia.org/wiki/Lorke; https://www.wikidata.org/wiki/Q111915164

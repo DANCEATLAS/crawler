@@ -1,0 +1,843 @@
+{
+ "slug": "semba",
+ "name": "Semba",
+ "pack_version": "e2",
+ "built_at": "2026-12-05T20:45:02Z",
+ "researched_at": "2026-12-05T19:21:36Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic Angolan dance bearer rooted in social party traditions.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Semba",
+   "Massemba",
+   "Semba social",
+   "Zemba"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Semba",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Pulse of Luanda: Discovering Semba",
+     "This is Semba. 1950s popularization."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (CIpAf-fJa8k)",
+     "Title card: Semba · Angola · 1950s popularization"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Semba has its roots in massemba, an old syncopated rhythm and traditional dance.",
+     "It gained widespread popularity starting in the 1950s in Luanda, championed by N'gola Ritmos and guitarist Liceu Vieira Dias as a means of expressing cultural identity against Portuguese colonial dominance.",
+     "It later incorporated elements of Congolese rumba in the 1970s and served as a direct ancestor to modern styles like kizomba and kuduro."
+    ],
+    "on_screen": [
+     "Map: Angola · Africa",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The lyrics of semba function as witty rhetoric, cautionary tales, and storytelling reflections on daily life and social events.",
+     "It is versatile, performed both at joyful celebrations and at funerals, serving as a medium for a broad spectrum of human emotions.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Danced as a social couple dance, semba features rapid footwork and playful showmanship.",
+     "The man holds the woman by the waist and pulls her into the umbigada, where their bellies make contact.",
+     "The woman walks and moves with speed while the man executes humorous steps, shoulder movements, and complicated caprioles.",
+     "Watch for Umbigada, Caprioles and playful steps."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (CIpAf-fJa8k)",
+     "Captions name each signature move as it appears",
+     "Formation: Open social dance floor where couples navigate dynamically"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Traditional semba music relies heavily on percussion as a base, featuring instruments such as dikanzas (scrapers), musical bows (undu), and guitars (kokoa).",
+     "Over decades, electric instruments and influences from rumba, rock, and merengue were integrated.",
+     "Listen for the dikanzas, undu, kokoa, guitars.",
+     "The pulse is 2/4 or 4/4.",
+     "A driving acoustic-percussive sound driven by scrapers, guitars, and rhythmic vocal delivery conveying both joy and cautionary storytelling."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Semba repertoire — Bonga",
+     "Waveform or rhythm-pattern graphic: syncopated percussion patterns anchored by dikanza and guitar"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Semba is performed in a variety of settings, from informal community parties and family gatherings to formal carnival unions and public ceremonies.",
+     "Costumes reflect everyday attire or festive carnival wear depending on the specific context of the performance."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historical and modern figures include guitarist Liceu Vieira Dias of N'gola Ritmos, singer Carlos Burity, and internationally acclaimed artist Barceló de Carvalho, known as Bonga.",
+     "Semba encompasses various styles ranging from traditional semba, carnival dances, and choreographed ballroom adaptations, to specific regional expressions like the Afro-Bolivian Semba found in the Yungas of La Paz.",
+     "Semba is closely related to Kazukuta and Kabetula (carnival music), and serves as the direct predecessor to kizomba, kuduro, and Angolan rumba."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Semba is child of Kizomba: Semba is a direct musical and physical predecessor to kizomba.",
+     "Semba is child of Kuduro: Semba influenced the evolution of fast-paced energetic kuduro."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Partner embrace with the man's hand on the woman's waist",
+     "Rapid forward and lateral walking steps for the woman",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore the vibrant Angolan partner dance that birthed kizomba and global street rhythms.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Establish the basic connection and partner frame",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Establish the basic connection and partner frame.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Angolan dance bearer rooted in social party traditions."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright yet relaxed, with partners facing each other in a close embrace",
+      "Man holds the woman by the waist; arms maintain a connected frame to pull partners together",
+      "Dynamic torso movement leading to the umbigada, where bellies make contact"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.",
+      "Rhythm pattern: syncopated percussion patterns anchored by dikanza and guitar.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Partner embrace with the man's hand on the woman's waist",
+      "Step 2: Rapid forward and lateral walking steps for the woman",
+      "Footwork from the sources: Rapid walking steps for the woman paired with playful steps and caprioles by the man",
+      "Drill: Posture and hold alignment"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Playful leading steps and caprioles executed by the man",
+      "Step 4: The umbigada belly-contact movement",
+      "Drill: Basic weight transfer to rhythm"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Seated upper-body and arm framing version focusing on rhythm and shoulder gestures · For children: A playful rhythm-following partner game focusing on quick steps and responsive movement"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper-body and arm framing version focusing on rhythm and shoulder gestures",
+      "For children: A playful rhythm-following partner game focusing on quick steps and responsive movement"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Establish the basic connection and partner frame.",
+      "The lyrics of semba function as witty rhetoric, cautionary tales, and storytelling reflections on daily life and social events.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute rapid walking steps and lead dynamics",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute rapid walking steps and lead dynamics.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Angolan dance bearer rooted in social party traditions."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright yet relaxed, with partners facing each other in a close embrace",
+      "Man holds the woman by the waist; arms maintain a connected frame to pull partners together",
+      "Dynamic torso movement leading to the umbigada, where bellies make contact"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.",
+      "Rhythm pattern: syncopated percussion patterns anchored by dikanza and guitar.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Partner embrace with the man's hand on the woman's waist",
+      "Step 2: Rapid forward and lateral walking steps for the woman",
+      "Drill: Woman's rapid walking footwork"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Playful leading steps and caprioles executed by the man",
+      "Step 4: The umbigada belly-contact movement",
+      "Umbigada: The man pulls his partner close by the waist until their bellies touch.",
+      "Caprioles and playful steps: Dynamic, entertaining footwork executed by the man while the woman walks rapidly.",
+      "Drill: Man's playful steps"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Seated upper-body and arm framing version focusing on rhythm and shoulder gestures · For children: A playful rhythm-following partner game focusing on quick steps and responsive movement"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper-body and arm framing version focusing on rhythm and shoulder gestures",
+      "For children: A playful rhythm-following partner game focusing on quick steps and responsive movement"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Open social dance floor where couples navigate dynamically"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute rapid walking steps and lead dynamics.",
+      "Key historical and modern figures include guitarist Liceu Vieira Dias of N'gola Ritmos, singer Carlos Burity, and internationally acclaimed artist Barceló de Carvalho, known as Bonga.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Incorporate the umbigada and musicality",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Incorporate the umbigada and musicality.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Angolan dance bearer rooted in social party traditions."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright yet relaxed, with partners facing each other in a close embrace",
+      "Man holds the woman by the waist; arms maintain a connected frame to pull partners together",
+      "Dynamic torso movement leading to the umbigada, where bellies make contact"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.",
+      "Rhythm pattern: syncopated percussion patterns anchored by dikanza and guitar.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Playful leading steps and caprioles executed by the man",
+      "Step 2: The umbigada belly-contact movement",
+      "Drill: Timing the close-pull belly touch"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Umbigada: The man pulls his partner close by the waist until their bellies touch.",
+      "Caprioles and playful steps: Dynamic, entertaining footwork executed by the man while the woman walks rapidly.",
+      "Drill: Improvisation with percussive breaks"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Seated upper-body and arm framing version focusing on rhythm and shoulder gestures · For children: A playful rhythm-following partner game focusing on quick steps and responsive movement"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper-body and arm framing version focusing on rhythm and shoulder gestures",
+      "For children: A playful rhythm-following partner game focusing on quick steps and responsive movement"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Open social dance floor where couples navigate dynamically"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Incorporate the umbigada and musicality.",
+      "Semba is closely related to Kazukuta and Kabetula (carnival music), and serves as the direct predecessor to kizomba, kuduro, and Angolan rumba.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "2/4 or 4/4",
+  "rhythm_pattern": "syncopated percussion patterns anchored by dikanza and guitar",
+  "instruments": [
+   "dikanzas",
+   "undu",
+   "kokoa",
+   "guitars",
+   "percussion"
+  ],
+  "vocal_style": "witty rhetoric, solo storytelling, cautionary storytelling",
+  "musical_form": "song structure with percussive breaks and guitar melodies",
+  "mood": [
+   "lively",
+   "cheerful",
+   "witty",
+   "energetic"
+  ],
+  "sound_description": "A driving acoustic-percussive sound driven by scrapers, guitars, and rhythmic vocal delivery conveying both joy and cautionary storytelling.",
+  "listen_before_composing": [
+   "Semba repertoire — Bonga"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Semba (Angola). Meter 2/4 or 4/4. Rhythm pattern: syncopated percussion patterns anchored by dikanza and guitar. Instruments: dikanzas, undu, kokoa, guitars, percussion. Vocal style: witty rhetoric, solo storytelling, cautionary storytelling. Form: song structure with percussive breaks and guitar melodies. Mood: lively, cheerful, witty, energetic. It should sound like this: A driving acoustic-percussive sound driven by scrapers, guitars, and rhythmic vocal delivery conveying both joy and cautionary storytelling. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "CIpAf-fJa8k",
+   "checked_by_vision_model": false,
+   "title": "I swear this semba footworks are wonderful,,this are great dancers 🥰❤️❤️🎁🎁🎄 merry Christmas"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Semba is performed in a variety of settings, from informal community parties and family gatherings to formal carnival unions and public ceremonies. Costumes reflect everyday attire or festive carnival wear depending on the specific context of the performance.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AFestival_du_bout_du_Monde_2011_-_Bonga_en_concert_le_6_ao%C3%BBt-_006.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Festival_du_bout_du_Monde_2011_-_Bonga_en_concert_le_6_ao%C3%BBt-_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Festival_du_bout_du_Monde_2011_-_Bonga_en_concert_le_6_ao%C3%BBt-_006.jpg/1280px-Festival_du_bout_du_Monde_2011_-_Bonga_en_concert_le_6_ao%C3%BBt-_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Thesupermat / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFestival_du_bout_du_Monde_2011_-_Bonga_en_concert_le_6_ao%C3%BBt-_006.jpg",
+    "description": "Bonga, invité par Bernard Lavilliers, est  en concert sur la scène Landaoudec lors du festival du bout du Monde à Crozon dans le Finistère (France)."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Dikanza scraper percussion",
+   "Close partner embrace under warm lighting",
+   "Rapid footwork motion"
+  ],
+  "costume_notes": "Semba is performed in a variety of settings, from informal community parties and family gatherings to formal carnival unions and public ceremonies. Costumes reflect everyday attire or festive carnival wear depending on the specific context of the performance.",
+  "setting_notes": "The lyrics of semba function as witty rhetoric, cautionary tales, and storytelling reflections on daily life and social events. It is versatile, performed both at joyful celebrations and at funerals, serving as a medium for a broad spectrum of human emotions.",
+  "map": {
+   "country": "Angola",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "38 tutorial(s) of the african-diaspora family studied",
+  "videos_studied": 38,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "rock step",
+   "bend your knees",
+   "quick quick slow",
+   "side step",
+   "have fun",
+   "5-6-7-8-hold",
+   "lets build it up",
+   "now put them together",
+   "bend the knees",
+   "change the weight",
+   "turn on the heels",
+   "keep it small"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "warmup",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Semba",
+  "https://www.wikidata.org/wiki/Q1470503",
+  "https://pt.wikipedia.org/wiki/Semba",
+  "https://es.wikipedia.org/wiki/Semba",
+  "https://fr.wikipedia.org/wiki/Semba_(musique)",
+  "https://ich.unesco.org/en/RL/02420"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "a8cf4817d11a1744394760ccd66ed461f154a4eb4d2fe0039f3ecaf380f8e78d",
+ "hero_checked": null
+}

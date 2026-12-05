@@ -104,9 +104,22 @@
   ],
   "steps_taught": [
    {
-    "name": "Room Run",
-    "counts": "1-2-3-4",
-    "description": "Kick, pause, step left left, then right right."
+    "name": "Look",
+    "counts": "5-6-7-8",
+    "description": "Step left, right, left, right, left; Hand to forehead, looking left and right while moving",
+    "t": "3:16"
+   },
+   {
+    "name": "Slow motion arm",
+    "counts": "1-2",
+    "description": "Stationary; Right arm moves in slow motion",
+    "t": "3:44"
+   },
+   {
+    "name": "Touch",
+    "counts": "7-8",
+    "description": "Lift right foot, touch with right hand, touch thigh with left hand, set foot down; Upper body leans slightly",
+    "t": "4:14"
    }
   ],
   "absorbability": {
@@ -147,7 +160,146 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Combining comedic banter and partner interaction (Tara tying shoes, banter about buying flow) directly into the instructional flow."
+  "distinctive_method": "Combining comedic banter and partner interaction (Tara tying shoes, banter about buying flow) directly into the instructional flow.",
+  "steps_first_study": [
+   {
+    "name": "Room Run",
+    "counts": "1-2-3-4",
+    "description": "Kick, pause, step left left, then right right."
+   }
+  ]
  },
- "attempts": 2
+ "attempts": 2,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-05T20:00:09Z",
+  "window": {
+   "start_s": 108,
+   "end_s": 588,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4 / 5-6-7-8",
+    "steps": [
+     {
+      "t": "02:22",
+      "name": "Room Run",
+      "counts": "1-2-3-4",
+      "feet": "Kick right leg out, step back in place, then left left",
+      "body": "Arms relaxed at sides, torso slightly bent"
+     },
+     {
+      "t": "03:15",
+      "name": "Look",
+      "counts": "5-6-7-8",
+      "feet": "Left, right, left, right, left",
+      "body": "Bring right hand to head, moving left and right"
+     },
+     {
+      "t": "03:42",
+      "name": "Slow motion arm",
+      "counts": "1-2",
+      "feet": "No foot movement, feet in place",
+      "body": "Fling right arm in slow motion over two counts"
+     },
+     {
+      "t": "04:14",
+      "name": "Touch",
+      "counts": "7-8",
+      "feet": "Touch right foot, then left foot, then step down",
+      "body": "Touch right foot with right hand, then thigh with left hand"
+     },
+     {
+      "t": "07:10",
+      "name": "Unruly",
+      "counts": "1-2",
+      "feet": "Left foot forward, backward, forward, backward, then raise right foot twice",
+      "body": "Torso bent, arms relaxed"
+     },
+     {
+      "t": "08:59",
+      "name": "Homie",
+      "counts": "1-2-3-4",
+      "feet": "Weight on left foot, pointing right",
+      "body": "Roll right arm, point, and turn head"
+     }
+    ],
+    "pattern": "The dance combines steps like Room Run, Look, and Unruly, building up sequences gradually and repeating them to the rhythm.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4 / 5-6-7-8 / kick-pause-left-left / kick-pause-right-",
+    "steps": [
+     {
+      "t": "2:22",
+      "name": "Room Run",
+      "counts": "1-2-3-4 / 5-6-7-8",
+      "feet": "Kick right, step left, step left; kick left, step right, step right",
+      "body": "Arms swing naturally with the movement"
+     },
+     {
+      "t": "3:16",
+      "name": "Look",
+      "counts": "5-6-7-8",
+      "feet": "Step left, right, left, right, left",
+      "body": "Hand to forehead, looking left and right while moving"
+     },
+     {
+      "t": "3:44",
+      "name": "Slow motion arm",
+      "counts": "1-2",
+      "feet": "Stationary",
+      "body": "Right arm moves in slow motion"
+     },
+     {
+      "t": "4:14",
+      "name": "Touch",
+      "counts": "7-8",
+      "feet": "Lift right foot, touch with right hand, touch thigh with left hand, set foot down",
+      "body": "Upper body leans slightly"
+     },
+     {
+      "t": "7:11",
+      "name": "Unruly",
+      "counts": "1-2-3-4",
+      "feet": "Step left forward, backward, forward, backward",
+      "body": "Arms move in sync with the legs"
+     },
+     {
+      "t": "9:03",
+      "name": "Homie",
+      "counts": "1-2-3",
+      "feet": "Stationary",
+      "body": "Right arm rolls and points, head turns"
+     }
+    ],
+    "pattern": "The steps are taught individually and then combined into a sequence that repeats.",
+    "cannot_tell": "The video is in French, but the steps are clearly demonstrated.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 0.5,
+  "agree": "same_moments"
+ },
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:11:48Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A beginner-level dancehall choreography tutorial featuring the 'Room Run' step.",
+    "why": "The video teaches specific dancehall steps and choreography, which aligns with the instructional nature of the dancehall culture described.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

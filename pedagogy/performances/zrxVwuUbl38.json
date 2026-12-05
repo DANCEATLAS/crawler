@@ -64,5 +64,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:12:56Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A Boria song-dance performance by a troupe in a studio setting.",
+    "why": "The video features a troupe performing a choral song-dance routine, which is the defining structure of the Penang Boria theatre tradition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

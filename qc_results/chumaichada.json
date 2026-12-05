@@ -1,9 +1,9 @@
 {
  "slug": "chumaichada",
- "qc_at": "2026-11-16T21:51:57Z",
+ "qc_at": "2026-12-05T19:28:58Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
+ "publish_gate": "publish",
  "qc_score": 8.25,
  "gates": [
   {
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ritual', 'spirit']"
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,12 @@
   "verdict": "publish",
   "notes": "The profile is highly accurate and respectful. It correctly identifies the dance as a regional cultural marker. While the teaching value is low due to the lack of documented technical steps, this is handled transparently by the author. The historical synthesis is well-supported by the provided evidence."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "sacred_handled",
-  "judge_score=8.25",
-  "sacred"
+  "judge_score=8.25"
  ],
  "citation": {
   "claims": 6,

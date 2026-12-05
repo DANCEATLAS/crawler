@@ -1,6 +1,6 @@
 {
  "slug": "butoh-japan",
- "qc_at": "2026-12-04T19:34:35Z",
+ "qc_at": "2026-12-05T19:29:01Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'spirit'] read=None"
+   "detail": "sacred=False cues=['ritual', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,12 @@
   "verdict": "publish",
   "notes": "The profile is exceptionally well-researched, accurate, and respectful. It correctly identifies Butoh as a non-codified, image-based practice rather than a set of steps, and the adaptations are handled with appropriate caution regarding the form's often intense or grotesque nature."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
- "restriction": null,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.85",
-  "sacred"
+  "judge_score=9.85"
  ],
  "citation": {
   "claims": 6,

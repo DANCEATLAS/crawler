@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor explains traditional Bomba history, attire, and etiquette before demonstrating steps with live drummers. She breaks down movements for different rhythms and guides the student through practice.",
   "language": "Spanish",
@@ -199,5 +199,25 @@
   ],
   "distinctive_method": "Structuring the lesson around regional variations of Bomba rhythms and incorporating cultural etiquette such as entering the Batey and greeting the drummers."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:16:48Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "Bomba dance rhythms and steps from Loíza, Puerto Rico",
+    "why": "The video teaches Bomba, an Afro-Puerto Rican dance, whereas the library describes Seis, a Spanish-derived Jíbaro couple dance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Afro-Puerto Rican Bomba dance lesson covering rhythms like Sicá and Seis Corrido",
+    "why": "The video teaches Bomba (an Afro-Puerto Rican genre with drums and skirt movements), whereas the library dance is Seis, a jibaro couple dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

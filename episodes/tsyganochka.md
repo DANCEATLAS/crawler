@@ -1,6 +1,6 @@
 # Tsyganochka — episode pack
 
-*Status: draft · built 2026-12-04 · judge 9.45 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 9.45 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; two or more connections
 
@@ -133,6 +133,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: complicated figures during slow introduction
+NARRATION: Teachers of this dance warn against: losing balance
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -203,6 +204,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: complicated figures during slow introduction
+NARRATION: Teachers of this dance warn against: losing balance
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -272,6 +274,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: complicated figures during slow introduction
+NARRATION: Teachers of this dance warn against: losing balance
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -313,9 +316,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4
-Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
+Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 4
+Cues: 1-2-3
+Common mistakes the studied teachers name: losing balance
 
 Sources (4): https://en.wikipedia.org/wiki/Tsyganochka; https://www.wikidata.org/wiki/Q52555151; https://es.wikipedia.org/wiki/Tsyganochka; https://it.wikipedia.org/wiki/Cyganočka

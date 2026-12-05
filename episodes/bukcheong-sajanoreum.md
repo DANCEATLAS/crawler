@@ -1,6 +1,6 @@
 # Bukcheong sajanoreum — episode pack
 
-*Status: withheld-chapters · built 2026-12-04 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-05 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; the music & instruments section; two or more connections
 
@@ -103,9 +103,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 40 tutorial(s) of the ritual-sacred family studied · videos studied: 40
+Source: 43 tutorial(s) of the ritual-sacred family studied · videos studied: 43
 Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; uno dos; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
 
 Sources (3): https://en.wikipedia.org/wiki/Bukcheong_sajanoreum; https://www.wikidata.org/wiki/Q4986823; https://fr.wikipedia.org/wiki/Bukcheong_sajanoreum

@@ -280,28 +280,124 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
    "formation": "performance",
-   "rhythm": "performance",
+   "rhythm": "lesson",
    "sound": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "C2qgSPolxes",
+   "url": "https://www.youtube.com/watch?v=C2qgSPolxes",
+   "title": "Uzundərə Rəqsi - Xanımlar üçün | 1çi hissə | Milli Rəqs | Rəqs Dərsləri | Dərslik Video",
+   "channel": "Nail Kakhramanov",
+   "analysed_on": "2026-12-05",
+   "level": "beginner",
+   "language": "Azerbaijani",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces himself and the dance style"
+    },
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "breakdown",
+     "note": "Step-by-step breakdown of the first movement sequence"
+    },
+    {
+     "t": "2:38",
+     "seconds": 158,
+     "segment": "music_practice",
+     "note": "Demonstration of the taught sequence with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Foot exercise",
+     "counts": "1-2-3-4",
+     "description": "stepping lightly in place, alternating left and right; hands on hips",
+     "t": "0:32",
+     "seconds": 32
+    },
+    {
+     "name": "Turn and point",
+     "counts": "1-2-3-4",
+     "description": "turning to the left, stepping and pointing foot; arms raising up overhead and extending",
+     "t": "1:17",
+     "seconds": 77
+    }
+   ],
+   "cues": [
+    "1-2-3-4",
+    "Dayanırıq",
+    "Bir daha"
+   ],
+   "teacher_style": "The instructor demonstrates movements clearly while breaking down each part step by step. He talks directly to the camera and uses numerical counting to guide the learners through the sequence.",
+   "distinctive_method": "Breaking down traditional Azerbaijani dance into numbered counts for easy learning.",
+   "what_works": [
+    "Clear breakdown of steps with counting",
+    "Repetition of movements"
+   ],
+   "what_hinders": [
+    "Lack of back view for following along"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher stands in front of a mirror and speaks to the camera",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "unknown",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 16,
+     "end_s": 30,
+     "topic": "movement",
+     "observation": "Teacher demonstrates arm positions while counting out loud",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.22,
+    "from_s": 0,
+    "to_s": 480,
+    "asked_on": "2026-12-05",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "Ru4QHbnEuaI",
@@ -362,6 +458,6 @@
   "polished": false,
   "file": "episodes/uzundara.json"
  },
- "fingerprint": "ddee47b1ed7056d5",
- "updated": "2026-12-04"
+ "fingerprint": "efd7972d438d2eaf",
+ "updated": "2026-12-05"
 }

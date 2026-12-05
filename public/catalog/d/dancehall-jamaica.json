@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "dancehall-jamaica",
  "name": "Dancehall",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "JM"
@@ -327,24 +327,28 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Dancehall Boston VIBE STYLE Version 2a Let's Dance On One Dance By Drake",
+    "url": "https://archive.org/details/DancehallBostonVIBESTYLEVersion2aLetsDanceOnOneDanceByDrake",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "The audition for Chanel Miss 5678's Dancehall dance crew VibeStyle was a success. Subscribe and stay tuned for awesome upcoming VibeStyle events and shows where we give you the vibe and the style.",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-04T19:09:10Z",
   "qc_score": 9.7
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
+   "lesson_plan": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
   }
@@ -429,9 +433,25 @@
    ],
    "steps": [
     {
-     "name": "Room Run",
-     "counts": "1-2-3-4",
-     "description": "Kick, pause, step left left, then right right."
+     "name": "Look",
+     "counts": "5-6-7-8",
+     "description": "Step left, right, left, right, left; Hand to forehead, looking left and right while moving",
+     "t": "3:16",
+     "seconds": 196
+    },
+    {
+     "name": "Slow motion arm",
+     "counts": "1-2",
+     "description": "Stationary; Right arm moves in slow motion",
+     "t": "3:44",
+     "seconds": 224
+    },
+    {
+     "name": "Touch",
+     "counts": "7-8",
+     "description": "Lift right foot, touch with right hand, touch thigh with left hand, set foot down; Upper body leans slightly",
+     "t": "4:14",
+     "seconds": 254
     }
    ],
    "cues": [
@@ -465,6 +485,140 @@
      "observation": "Teacher demonstrates kicking out with right leg then stepping left-left, mirroring the counts.",
      "viewpoint": "front",
      "cannot_infer": "exact weight shift details due to wide camera shot",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.5,
+    "from_s": 108,
+    "to_s": 588,
+    "asked_on": "2026-12-05",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "xnddDd-2sm8",
+   "url": "https://www.youtube.com/watch?v=xnddDd-2sm8",
+   "title": "My First Dance Tutorial 😃 Learn 5 Basic Dancehall Moves| Easy to Learn🔥",
+   "channel": "Minikz Dance",
+   "analysed_on": "2026-12-05",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Instructor introduces himself and the video topic"
+    },
+    {
+     "t": "0:22",
+     "seconds": 22,
+     "segment": "full_demo",
+     "note": "Preview of the 5 dancehall moves"
+    },
+    {
+     "t": "0:57",
+     "seconds": 57,
+     "segment": "breakdown",
+     "note": "Breakdown and practice of Willie Bounce"
+    },
+    {
+     "t": "1:55",
+     "seconds": 115,
+     "segment": "breakdown",
+     "note": "Breakdown and practice of Knock It"
+    },
+    {
+     "t": "3:05",
+     "seconds": 185,
+     "segment": "breakdown",
+     "note": "Breakdown and practice of Bogle Move"
+    },
+    {
+     "t": "4:00",
+     "seconds": 240,
+     "segment": "breakdown",
+     "note": "Breakdown and practice of Out Der"
+    },
+    {
+     "t": "4:54",
+     "seconds": 294,
+     "segment": "breakdown",
+     "note": "Breakdown and practice of All Season"
+    },
+    {
+     "t": "6:37",
+     "seconds": 397,
+     "segment": "other",
+     "note": "Closing remarks and call to subscribe"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Willie Bounce",
+     "counts": "1-2",
+     "description": "Swing hands right and left while bouncing."
+    },
+    {
+     "name": "Knock It",
+     "counts": "1-2",
+     "description": "Open arms, hit forward twice, and open up."
+    },
+    {
+     "name": "Bogle Move",
+     "counts": "1-2",
+     "description": "Wave hands overhead and body flowing."
+    },
+    {
+     "name": "Out Der",
+     "counts": "1-2",
+     "description": "Pump left foot to the ground and twist."
+    },
+    {
+     "name": "All Season",
+     "counts": "1-2-3",
+     "description": "Step left foot front and back."
+    }
+   ],
+   "cues": [
+    "One, two",
+    "Just like that",
+    "Real quick",
+    "Left and right"
+   ],
+   "images": [
+    "It's like a wave",
+    "Getting something inside"
+   ],
+   "teacher_style": "The instructor teaches in an energetic and encouraging tone, demonstrating moves step-by-step outdoors. He breaks down each dancehall move and practices it with counting and music.",
+   "distinctive_method": "Structuring the tutorial into 5 distinct named dancehall moves with historical attribution to their creators.",
+   "what_works": [
+    "Clear step-by-step breakdowns",
+    "Demonstrating with and without music"
+   ],
+   "what_hinders": [
+    "Single camera angle"
+   ],
+   "evidence": [
+    {
+     "start_s": 104,
+     "end_s": 114,
+     "topic": "movement",
+     "observation": "Instructor demonstrates side-to-side arm swings with bouncing steps.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution",
      "verification": "model_candidate"
     }
    ],
@@ -550,6 +704,6 @@
   "polished": false,
   "file": "episodes/dancehall-jamaica.json"
  },
- "fingerprint": "d50aceeee4477a25",
- "updated": "2026-12-04"
+ "fingerprint": "1afbe501b1ed992b",
+ "updated": "2026-12-05"
 }

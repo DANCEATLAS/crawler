@@ -1,9 +1,9 @@
 {
  "slug": "catalan-rumba",
- "qc_at": "2026-11-07T17:28:25Z",
+ "qc_at": "2026-12-05T19:28:56Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
+ "publish_gate": "publish",
  "qc_score": 9.7,
  "gates": [
   {
@@ -78,13 +78,13 @@
   },
   {
    "gate": "not_duplicate",
-   "ok": false,
-   "detail": "{\"slug\": \"rhumba\", \"score\": 1.0, \"via_alias\": \"rumba\"}"
+   "ok": true,
+   "detail": ""
   },
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'ceremon']"
+   "detail": "sacred=False cues=['ritual', 'ceremon'] read=open"
   }
  ],
  "judge": {
@@ -103,17 +103,12 @@
   "verdict": "publish",
   "notes": "Extremely well-sourced, historically accurate, and culturally respectful profile of Catalan rumba."
  },
- "judge_reused": false,
- "duplicate_of": {
-  "slug": "rhumba",
-  "score": 1.0,
-  "via_alias": "rumba"
- },
- "is_sacred": true,
+ "judge_reused": true,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "not_duplicate",
-  "judge_score=9.7",
-  "sacred"
+  "judge_score=9.7"
  ],
  "citation": {
   "claims": 7,

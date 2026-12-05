@@ -197,6 +197,17 @@
      "Thank You so much for this video. This is going to help me get out of high school since I am doing my Senior Project on German culture.Great video. :)"
     ],
     "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "9gFe1wB0O1w",
+    "title": "Aprenda a dançar a Schuhplattler - Tradicional dança alemã.",
+    "channel": "Bauernfest",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -720,6 +731,65 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "eL8dw51Vqt0",
+   "url": "https://www.youtube.com/watch?v=eL8dw51Vqt0",
+   "title": "Haushammer - Schuhplatter Tutorial - Die Gemütlichen Schuhplattler",
+   "channel": "Die Gemütlichen Schuhplattler",
+   "analysed_on": "2026-12-05",
+   "level": "beginner",
+   "language": "en",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title card with club logo"
+    },
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "full_demo",
+     "note": "Demonstration of the Schuhplattler routine to music"
+    },
+    {
+     "t": "2:06",
+     "seconds": 126,
+     "segment": "other",
+     "note": "Ending statement asking how the Haushammer was"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Schuhplattler routine",
+     "description": "Traditional slapping, stomping and turning sequence performed to music"
+    }
+   ],
+   "teacher_style": "The instructor demonstrates the full routine to accordion music in a studio setting with mirrors. The instruction relies entirely on visual demonstration without verbal explanation or breakdown.",
+   "distinctive_method": "Silent visual demonstration of the complete routine without verbal explanation",
+   "what_works": [
+    "Clear view of full body in mirrors"
+   ],
+   "what_hinders": [
+    "No verbal breakdown or step-by-step instruction provided"
+   ],
+   "evidence": [
+    {
+     "start_s": 5,
+     "end_s": 25,
+     "topic": "movement",
+     "observation": "Dancer demonstrates steps involving clapping thighs and shoe soles to music",
+     "viewpoint": "front view",
+     "cannot_infer": "exact footwork details due to fast movement",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -777,6 +847,6 @@
   "polished": false,
   "file": "episodes/schuhplattler.json"
  },
- "fingerprint": "e8b22ead20885bee",
- "updated": "2026-12-04"
+ "fingerprint": "f4c1126dd9996b5e",
+ "updated": "2026-12-05"
 }

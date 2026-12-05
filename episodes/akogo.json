@@ -2,7 +2,7 @@
  "slug": "akogo",
  "name": "Akogo",
  "pack_version": "e2",
- "built_at": "2026-12-04T21:12:56Z",
+ "built_at": "2026-12-05T20:45:01Z",
  "researched_at": "2026-12-04T18:55:18Z",
  "qc_score": 7.65,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Akogo. 20th and 21st century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (hmSKZAU9kPk)",
      "Title card: Akogo · Uganda · 20th and 21st century"
     ],
     "music": "theme (30 s)"
@@ -103,7 +103,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (hmSKZAU9kPk)",
      "Signature moves — MISSING",
      "Formation: Often performed as a soloist leading an ensemble or within a group"
     ],
@@ -715,7 +715,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "hmSKZAU9kPk",
+   "checked_by_vision_model": false,
+   "title": "Zebra Akogo group representing Ngora district"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -750,8 +754,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "200 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 200,
+  "source": "202 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 202,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -761,11 +765,11 @@
   ],
   "cues": [
    "1-2-3-4",
-   "5-6-7-8",
+   "1-2-3",
    "hop back",
    "1 2 3 4",
    "putar",
-   "1-2-3",
+   "5-6-7-8",
    "hajmo zajedno",
    "step together step",
    "up knee",
@@ -779,7 +783,7 @@
    "context",
    "breakdown",
    "full_demo",
-   "slow_practice",
+   "layering",
    "music_practice",
    "recap"
   ],
@@ -788,7 +792,7 @@
  "gaps": [
   "tempo (bpm)",
   "meter",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage",
   "the how-it-is-danced section",
@@ -805,6 +809,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "1faa45c5e81db416d188d6c4aba6cc60566d8228e8f2b36a501c9de094d6e53c",
- "hero_checked": null
+ "input_fingerprint": "fceb8ab2017adf6134d4f373a714bdb10e65fdfebbef411baf4f21c3817d6657",
+ "hero_checked": "fail"
 }

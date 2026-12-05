@@ -1,9 +1,9 @@
 {
  "slug": "dappankuthu",
- "qc_at": "2026-11-17T20:53:05Z",
+ "qc_at": "2026-12-05T19:28:58Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
+ "publish_gate": "publish",
  "qc_score": 9.85,
  "gates": [
   {
@@ -78,13 +78,13 @@
   },
   {
    "gate": "not_duplicate",
-   "ok": false,
-   "detail": "{\"slug\": \"kuthu\", \"score\": 1.0, \"via_alias\": \"kuthu\"}"
+   "ok": true,
+   "detail": ""
   },
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'sacred', 'deity', 'offering']"
+   "detail": "sacred=False cues=['ritual', 'sacred', 'deity', 'offering'] read=open"
   }
  ],
  "judge": {
@@ -106,18 +106,13 @@
   "verdict": "publish",
   "notes": "The profile is highly accurate and well-researched. The album list correctly identifies that the provided albums are pop/fusion records featuring the style rather than traditional field recordings, which is handled correctly by the doubt flag. The teaching instructions are safe and culturally grounded."
  },
- "judge_reused": false,
- "duplicate_of": {
-  "slug": "kuthu",
-  "score": 1.0,
-  "via_alias": "kuthu"
- },
- "is_sacred": true,
+ "judge_reused": true,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "not_duplicate",
   "banned_phrasing",
-  "judge_score=9.85",
-  "sacred"
+  "judge_score=9.85"
  ],
  "citation": {
   "claims": 7,

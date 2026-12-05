@@ -2,7 +2,7 @@
  "slug": "kolo-dance",
  "name": "Kolo (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-04T21:12:57Z",
+ "built_at": "2026-12-05T20:45:02Z",
  "researched_at": "2026-12-02T03:17:26Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -822,9 +822,28 @@
   ],
   "steps_as_taught": [
    {
-    "name": "Vlasko kolo basic",
-    "counts": "1-8",
-    "description": "Three steps to the right with cross behinds, followed by hops and weight changes over 8 counts"
+    "name": "basic step",
+    "counts": "1-2-3",
+    "description": "right foot steps forward, left foot steps forward, right foot steps forward; traveling forward",
+    "t": "0:25"
+   },
+   {
+    "name": "step with poskok",
+    "counts": "1-2-3-poskok",
+    "description": "right foot steps forward, left foot steps forward, right foot steps forward, hop on right foot; traveling forward",
+    "t": "0:44"
+   },
+   {
+    "name": "step with two poskoks",
+    "counts": "1-2-3-poskok-poskok",
+    "description": "right foot steps forward, left foot steps forward, right foot steps forward, hop on right foot, hop on right foot; traveling forward",
+    "t": "1:12"
+   },
+   {
+    "name": "full sequence",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "right foot steps forward, left foot steps forward, right foot steps forward, left foot steps forward, right foot steps forward, left foot steps forward, right foot steps forward, left foot steps forwa",
+    "t": "3:03"
    }
   ]
  },
@@ -841,6 +860,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "ce41fd3ac70da3f6be64640ee225849e85cca8925bf1304185b312ef5ecfb756",
+ "input_fingerprint": "acd56fbca497ce8d2c6318cf7bea33cc191f8cdf1a5c71fe2cda12b5d6861cfe",
  "hero_checked": "pass"
 }

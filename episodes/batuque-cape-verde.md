@@ -1,8 +1,8 @@
 # Batuque (Cape Verde) — episode pack
 
-*Status: draft · built 2026-12-04 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic, encouraging Cape Verdean batukadera explaining tradition and rhythm
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Resilient Beat of Santiago's Terreru
 NARRATION: This is Batuque (Cape Verde). 18th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (NblcFPVqzDY)
 ON SCREEN: Title card: Batuque (Cape Verde) · Cape Verde · 18th century to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: A batuque performance takes place within a circular arrangement known
 NARRATION: Female performers sit in a ring while individual dancers take turns performing in the center.
 NARRATION: In the initial movement (galion), the dancer moves with gentle body sway and alternating leg movements matching the downbeat.
 NARRATION: Watch for da ku tornu.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (NblcFPVqzDY)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Terreru circle formation with solo dancer performing in center
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -326,7 +326,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'NblcFPVqzDY', 'checked_by_vision_model': True, 'title': 'Batucadeiras - Voz de Cultura - Balansa Coxa (Video Oficial )'}
 Images: 1 licensed — Jennifer Jane Smith - http://www.jennifer-jane-smith.com/ / Wikimedia Commons / CC BY-SA 2.0 de (CC BY-SA 2.0 de)
 Footage: MISSING
 Motifs: Rolled cloth (panu) wrapped around hips and held between thighs, Circular terreru gathering in a sunlit outdoor square, Close-up of quick knee flexions driving hip movement
@@ -336,9 +336,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 200 tutorial(s) of the folk-circle family studied · videos studied: 200
+Source: 202 tutorial(s) of the folk-circle family studied · videos studied: 202
 Counting: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; putar; 1-2-3; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
+Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4; putar; 5-6-7-8; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
 
 Sources (4): https://en.wikipedia.org/wiki/Batuque_(Cape_Verde); https://www.wikidata.org/wiki/Q2891921; https://pt.wikipedia.org/wiki/Batuque_(Cabo_Verde); https://fr.wikipedia.org/wiki/Batuque_(Cap-Vert)

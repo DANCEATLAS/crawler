@@ -1,0 +1,425 @@
+{
+ "slug": "maracatu",
+ "name": "Maracatu",
+ "pack_version": "e2",
+ "built_at": "2026-12-05T20:45:02Z",
+ "researched_at": "2026-12-05T19:16:28Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A respected Mestre or Queen from a traditional Nação, emphasizing lineage and respect.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Maracatu",
+   "maracatu nação",
+   "maracatu de baque virado",
+   "maracatu rural",
+   "maracatu de baque solto"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Maracatu",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Kings of the Sugar Fields",
+     "This is Maracatu. 18th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (-zphtZzsSl4)",
+     "Title card: Maracatu · Brazil · 18th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The tradition originated from the investiture ceremonies of the Kings of Congo, enslaved leaders recognized by the Portuguese administration.",
+     "The earliest written record of Maracatu Nação is from 1711.",
+     "One of the most famous historical groups, Maracatu Elefante, was founded in 1800 by Manuel Santiago, an enslaved man who led a rebellion against a previous group."
+    ],
+    "on_screen": [
+     "Map: Brazil · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "While primarily performed during Carnival, Maracatu is a year-round religious and social commitment.",
+     "It serves as a ritual of ancestral reverence, with the calunga dolls representing spiritual entities.",
+     "The 'Noite dos Tambores Silenciosos' (Night of the Silent Drums) in Recife is a key event where groups gather to honor their ancestors in silence at midnight.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Ipade Maracatu de no coreto de Pirenópolis carnaval 2026.webm (https://upload.wikimedia.org/wikipedia/commons/1/1d/Ipade_Maracatu_de_no_coreto_de_Piren%C3%B3polis_carnaval_2026.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is processional and choreographed according to specific roles.",
+     "In Maracatu Nação, the royal court moves with a stately, rhythmic gait imitating Baroque nobility.",
+     "The Dama de Paço performs a specific dance while holding the calunga doll.",
+     "Watch for Dança da Calunga."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (-zphtZzsSl4)",
+     "Captions name each signature move as it appears",
+     "Formation: Linear street procession; the court is protected by a large parasol."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Maracatu Nação (Baque Virado) uses a percussion-only ensemble: the alfaia (large wooden rope-tuned drum), gonguê (large metal cowbell), tarol (shallow snare), caixa-de-guerra (war-snare), abê (beaded gourd), and mineiro (metal shaker).",
+     "The music follows a call-and-response format between a solo singer and a female chorus.",
+     "Listen for the alfaia, gonguê, tarol, caixa-de-guerra.",
+     "The pulse is 2/4 or 4/4 at about 45 beats a minute.",
+     "A thunderous wall of low-tuned wooden drums (alfaias) providing a syncopated foundation, topped by the piercing metallic ring of the gonguê bell and the constant hiss of shakers."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Maracatu Nação Estrela Brilhante — Nação Estrela Brilhante do Recife",
+     "Waveform or rhythm-pattern graphic: Baque virado (syncopated) or Baque solto (steady/fast)"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Costumes are a central aesthetic element.",
+     "Nação participants wear 18th-century Baroque-style attire, including heavy velvet, lace, and crowns for the royalty.",
+     "Rural participants (caboclos de lança) wear large wigs of colorful synthetic fiber, sequined capes, and carry enribboned lances."
+    ],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Manuel Santiago founded Maracatu Elefante in 1800.",
+     "Dona Santa (1877–1962) was the most famous queen of Maracatu Elefante, enjoying immense prestige.",
+     "Maracatu Nação (Baque Virado) is urban and Afro-Brazilian (Recife/Olinda).",
+     "Maracatu is related to other Afro-Brazilian traditions like Candomblé, Congada, and Bumba-meu-boi."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Maracatu is parent of Candomblé: Maracatu nações are typically grouped around Candomblé terreiros and their principles infuse the dance.",
+     "Maracatu is sibling of Samba: Both share African roots and are central to Brazilian Carnival, though Maracatu is older and more ritualistic."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Traditional nações are linked to Candomblé or Jurema terreiros. The calunga dolls are sacred objects representing deities and ancestors; they should be treated with extreme respect and are typically only handled by the Dama de Paço."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Witness the transformation of Pernambuco's streets into a Baroque African court where drums wake the ancestors.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 45,
+  "meter": "2/4 or 4/4",
+  "rhythm_pattern": "Baque virado (syncopated) or Baque solto (steady/fast)",
+  "instruments": [
+   "alfaia",
+   "gonguê",
+   "tarol",
+   "caixa-de-guerra",
+   "abê",
+   "mineiro"
+  ],
+  "vocal_style": "Call and response between a solo male mestre and a female chorus.",
+  "musical_form": "Strophic songs with percussion interludes.",
+  "mood": [
+   "majestic",
+   "thunderous",
+   "devotional",
+   "rhythmic"
+  ],
+  "sound_description": "A thunderous wall of low-tuned wooden drums (alfaias) providing a syncopated foundation, topped by the piercing metallic ring of the gonguê bell and the constant hiss of shakers.",
+  "listen_before_composing": [
+   "Maracatu Nação Estrela Brilhante — Nação Estrela Brilhante do Recife"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Maracatu (Brazil). Meter 2/4 or 4/4. Tempo about 45 bpm. Rhythm pattern: Baque virado (syncopated) or Baque solto (steady/fast). Instruments: alfaia, gonguê, tarol, caixa-de-guerra, abê, mineiro. Vocal style: Call and response between a solo male mestre and a female chorus.. Form: Strophic songs with percussion interludes.. Mood: majestic, thunderous, devotional, rhythmic. It should sound like this: A thunderous wall of low-tuned wooden drums (alfaias) providing a syncopated foundation, topped by the piercing metallic ring of the gonguê bell and the constant hiss of shakers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 31
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 45
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "-zphtZzsSl4",
+   "checked_by_vision_model": true,
+   "title": "Maracatu Nação Pernambuco - Ganga Zumba"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Costumes are a central aesthetic element. Nação participants wear 18th-century Baroque-style attire, including heavy velvet, lace, and crowns for the royalty. Rural participants (caboclos de lança) wear large wigs of colorful synthetic fiber, sequined capes, and carry enribboned lances. The setting is typically the streets of Recife, Olinda, or the rural plantations of the Zona da Mata during Carnival.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABloco_de_maracatu_-_olinda.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AMaracatu_Blackface_Queen.jpg",
+    "https://commons.wikimedia.org/wiki/File%3A20%C2%BA_Encontro_Estadual_dos_Maracatus_de_Baque_Solto_-_Carnaval_2010.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Bloco_de_maracatu_-_olinda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/01/Bloco_de_maracatu_-_olinda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Tetraktys / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABloco_de_maracatu_-_olinda.jpg",
+    "description": "Bloco de Maracatu, Olinda"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Maracatu_Blackface_Queen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Maracatu_Blackface_Queen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Ronald Conner (talk) / Wikimedia Commons / CC BY 3.0",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMaracatu_Blackface_Queen.jpg",
+    "description": "Maracatu Blackface Queen - Caucaia, Ceará, Brazil - February 2009"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/20%C2%BA_Encontro_Estadual_dos_Maracatus_de_Baque_Solto_-_Carnaval_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/20%C2%BA_Encontro_Estadual_dos_Maracatus_de_Baque_Solto_-_Carnaval_2010.jpg/1280px-20%C2%BA_Encontro_Estadual_dos_Maracatus_de_Baque_Solto_-_Carnaval_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Prefeitura de Olinda / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A20%C2%BA_Encontro_Estadual_dos_Maracatus_de_Baque_Solto_-_Carnaval_2010.jpg",
+    "description": "Carnival in Olinda. Foto: Passarinho/Pref.Olinda\n\n&lt;a href=\"http://www.carnaval.olinda.pe.gov.br\" rel=\"nofollow\"&gt;www.carnaval.olinda.pe.gov.br&lt;/a&gt;"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Ipade Maracatu de no coreto de Pirenópolis carnaval 2026.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Ipade_Maracatu_de_no_coreto_de_Piren%C3%B3polis_carnaval_2026.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Gabriel Rovo Dias / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Ipade Maracatu na rua Aurora de Pirenópolis carnaval 2026.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Ipade_Maracatu_na_rua_Aurora_de_Piren%C3%B3polis_carnaval_2026.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Gabriel Rovo Dias / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Ipade Maracatu de Pirenópolis carnaval 2026.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Ipade_Maracatu_de_Piren%C3%B3polis_carnaval_2026.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Gabriel Rovo Dias / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "QUIZOMBA - FRANCISCO MIGNONE",
+    "url": "https://archive.org/details/Quizomba-FranciscoMignone_623",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "The heavy velvet of the royal capes",
+   "The sacred calunga doll's face",
+   "The rope-tuning of the wooden alfaias",
+   "The sequined capes of the rural warriors"
+  ],
+  "costume_notes": "Costumes are a central aesthetic element. Nação participants wear 18th-century Baroque-style attire, including heavy velvet, lace, and crowns for the royalty. Rural participants (caboclos de lança) wear large wigs of colorful synthetic fiber, sequined capes, and carry enribboned lances. The setting is typically the streets of Recife, Olinda, or the rural plantations of the Zona da Mata during Carnival.",
+  "setting_notes": "While primarily performed during Carnival, Maracatu is a year-round religious and social commitment. It serves as a ritual of ancestral reverence, with the calunga dolls representing spiritual entities. The 'Noite dos Tambores Silenciosos' (Night of the Silent Drums) in Recife is a key event where groups gather to honor their ancestors in silence at midnight.",
+  "map": {
+   "country": "Brazil",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "43 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 43,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "uno dos",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "slow_practice",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Maracatu",
+  "https://www.wikidata.org/wiki/Q1753071",
+  "https://pt.wikipedia.org/wiki/Maracatu",
+  "https://es.wikipedia.org/wiki/Maracatú",
+  "https://fr.wikipedia.org/wiki/Maracatu",
+  "https://de.wikipedia.org/wiki/Maracatu",
+  "https://ich.unesco.org/en/RL/02445"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "0da1b36666f99557839cdf3f9b9952754f53eccf6c05af7dd5bb32765fdc790b",
+ "hero_checked": "pass"
+}

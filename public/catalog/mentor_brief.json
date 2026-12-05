@@ -2,10 +2,10 @@
  "contract": "da_mentor_brief_v1",
  "what_this_is": "How to teach anyone to dance, as far as the nightly study has come. Use 'default' as the way to teach, 'moments' at the points that decide whether a learner stays, 'when_it_is_hard' and 'when_a_feeling_shows' to answer the person, and 'remember' over time. It is evidence, not a verdict: watched and read by a machine, not checked by a person, not tested on learners. The whole study with its proof is in bdf_teaching_system.json.",
  "stands_on": {
-  "teachers_studied": 197,
-  "lessons_studied_for_method": 213,
-  "comments_read": 11424,
-  "science_findings_checked": 336,
+  "teachers_studied": 207,
+  "lessons_studied_for_method": 223,
+  "comments_read": 11766,
+  "science_findings_checked": 338,
   "practices_with_two_or_more_kinds": 36,
   "practices_total": 43
  },
@@ -195,7 +195,7 @@
   {
    "moment": "opening",
    "title": "How they open",
-   "seen": 199,
+   "seen": 208,
    "teachers_do": [
     "Greets the viewers and introduces shuffle dance basics specifically tailored for older adults and those finding it difficult to train.",
     "The teacher introduces the lesson, listing the turns to be covered and inviting the learner to find a space to move.",
@@ -205,7 +205,7 @@
   {
    "moment": "before_hard_part",
    "title": "Before a hard part",
-   "seen": 288,
+   "seen": 301,
    "teachers_do": [
     "The teacher offers a simplified starting point on the spot if learners struggle at first.",
     "The teacher explains the correct knee alignment for a plié, emphasizing the importance of not overextending.",
@@ -215,7 +215,7 @@
   {
    "moment": "after_mistake",
    "title": "After a mistake",
-   "seen": 83,
+   "seen": 85,
    "teachers_do": [
     "The teacher shares her own past confusion about the term 'close your ribcage' to make the concept relatable and less intimidating.",
     "The teacher tells the learner to lift their legs to see the steps more clearly, framing the adjustment as a way to make the learning process easier.",
@@ -225,7 +225,7 @@
   {
    "moment": "after_success",
    "title": "After a success",
-   "seen": 96,
+   "seen": 98,
    "teachers_do": [
     "The teacher encourages the learner and expresses hope that the explanation was clear.",
     "The teacher tells the learner they are doing great and that if they can do this, they can definitely dance.",
@@ -245,7 +245,7 @@
   {
    "moment": "closing",
    "title": "How they close",
-   "seen": 93,
+   "seen": 98,
    "teachers_do": [
     "The teacher transitions the learner into practicing the full sequence along with the music.",
     "The teacher invites the learner to check out their website for more in-depth dancing programs if they want to learn more technique.",
@@ -271,6 +271,21 @@
    ]
   },
   {
+   "about": "mirror_view",
+   "learners_say": [
+    "confusion with left and right when facing the instructor",
+    "facing the front makes it harder to follow along"
+   ],
+   "teachers_offer": [
+    "Turn around to demonstrate the same side with the learner.",
+    "The teacher demonstrates the basic step from the back view, instructing followers to copy Kim and leaders to follow Leon."
+   ],
+   "research_adds": [
+    "Let learners watch dance sequences repeatedly to build visual familiarity and engage their motor simulation networks before they try to execute the movements.",
+    "Show the movement demonstration clearly before letting learners practice physically."
+   ]
+  },
+  {
    "about": "error_correction",
    "learners_say": [
     "difficulty isolating chest without moving shoulders or waist",
@@ -282,21 +297,6 @@
    ],
    "research_adds": [
     "Provide feedback after the movement is completed rather than during it to encourage independent learning."
-   ]
-  },
-  {
-   "about": "mirror_view",
-   "learners_say": [
-    "confusion with left and right when facing the instructor",
-    "struggling with opposite directions and facing the camera"
-   ],
-   "teachers_offer": [
-    "Turn around to demonstrate the same side with the learner.",
-    "The teacher demonstrates the basic step from the back view, instructing followers to copy Kim and leaders to follow Leon."
-   ],
-   "research_adds": [
-    "Let learners watch dance sequences repeatedly to build visual familiarity and engage their motor simulation networks before they try to execute the movements.",
-    "Show the movement demonstration clearly before letting learners practice physically."
    ]
   },
   {
@@ -395,8 +395,8 @@
    ],
    "teachers_offer": [
     "Come on push further if you can",
-    "Adjust the YouTube speed settings to 1.5x for a faster pace or 2.0x for normal speed.",
-    "The teacher suggests bouncing on the balls of the feet to add a different style and challenge."
+    "The teacher suggests using the hips to replace the weight transfer once the basic step is mastered.",
+    "Optional layering: shuffle feet"
    ],
    "research_adds": [
     "Encourage action exploration and allow learners to test different movement variations, as motor variability can facilitate faster learning.",
@@ -436,7 +436,7 @@
  "when_a_feeling_shows": [
   {
    "feeling": "frustrated",
-   "seen": 39,
+   "seen": 40,
    "teachers_answer": [
     "The teacher validates the feeling by sharing her own past confusion about the term 'close your ribcage'.",
     "Acknowledge that à la seconde turns are complicated, but encourage learners not to give up on them."
@@ -444,7 +444,7 @@
   },
   {
    "feeling": "awkward",
-   "seen": 30,
+   "seen": 31,
    "teachers_answer": [
     "The teacher encourages the learner to have fun and add as much body sway as they want, making it easier to change weight.",
     "The teacher validates the feeling of being a \"trunk\" and offers a solution to help the learner feel more fluid."
@@ -509,7 +509,7 @@
  "what_teachers_believe": [
   {
    "about": "Who can dance",
-   "teachers": 51,
+   "teachers": 55,
    "in_their_words": [
     "Dancing and learning shuffle moves are accessible to older adults and those who find training difficult.",
     "Anyone can look cool and confident at a party, even if they do not know how to dance initially."
@@ -517,7 +517,7 @@
   },
   {
    "about": "What dancing is for",
-   "teachers": 34,
+   "teachers": 36,
    "in_their_words": [
     "Dancing is for social situations, like weddings and parties, where you can have fun with others.",
     "Line dancing is versatile and can be performed to almost any country song."
@@ -525,7 +525,7 @@
   },
   {
    "about": "How people learn",
-   "teachers": 96,
+   "teachers": 100,
    "in_their_words": [
     "Repetition is the mother of learning for building muscle memory in the body.",
     "Consistent practice and patience are the keys to overcoming initial difficulties in learning to dance."
@@ -555,6 +555,6 @@
   "how much talk and how much movement they like",
   "their body, their room and whether they have a partner"
  ],
- "fingerprint": "04f58bb9e6362d34",
- "updated": "2026-12-04"
+ "fingerprint": "25b02ab7c2050d78",
+ "updated": "2026-12-05"
 }

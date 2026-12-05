@@ -2,7 +2,7 @@
  "slug": "tsyganochka",
  "name": "Tsyganochka",
  "pack_version": "e2",
- "built_at": "2026-12-04T21:12:57Z",
+ "built_at": "2026-12-05T20:45:02Z",
  "researched_at": "2026-11-09T20:22:54Z",
  "qc_score": 9.45,
  "status": "draft",
@@ -319,7 +319,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "complicated figures during slow introduction"
+      "complicated figures during slow introduction",
+      "Teachers of this dance warn against: losing balance"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -464,7 +465,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "complicated figures during slow introduction"
+      "complicated figures during slow introduction",
+      "Teachers of this dance warn against: losing balance"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -608,7 +610,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "complicated figures during slow introduction"
+      "complicated figures during slow introduction",
+      "Teachers of this dance warn against: losing balance"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -752,23 +755,24 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
+   "views used by most teachers: front, mirror",
    "tempo progression: slow → full",
    "repetitions per step: about 4"
   ],
   "cues": [
-   "say the count before the move",
-   "name the body part, then the direction",
-   "one correction at a time"
+   "1-2-3"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "losing balance"
+  ],
   "segment_order": [
    "intro",
+   "context",
    "breakdown",
    "music_practice",
    "recap"
@@ -778,6 +782,16 @@
     "name": "Основной шаг",
     "counts": "1-2-3-4",
     "description": "Stepping and tapping heels with arm movements"
+   },
+   {
+    "name": "vykhodka",
+    "counts": "1-2-3",
+    "description": "A step with a turn and arm movement."
+   },
+   {
+    "name": "prokhodka",
+    "counts": "1-2",
+    "description": "A walking step with a weight transfer."
    }
   ]
  },
@@ -801,6 +815,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "062f2824cd592b868ecc1e16a63b970868e6e665613d79276d683fcf60240842",
+ "input_fingerprint": "d29ff4e86dfcc7d58c8fe84399c61e444028533e18a25aecfb35df40ca3a3c15",
  "hero_checked": "pass"
 }

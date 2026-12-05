@@ -1,0 +1,824 @@
+{
+ "slug": "java",
+ "name": "Java",
+ "pack_version": "e2",
+ "built_at": "2026-12-05T20:45:02Z",
+ "researched_at": "2026-12-05T19:20:59Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A knowledgeable dance historian of Parisian popular culture.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Java",
+   "java musette",
+   "valse java",
+   "bal-musette java",
+   "giava"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Java",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Scandalous Waltz Paris Tried to Ban",
+     "This is Java. Early 20th century (c. 1910–1960)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (ikR0y0w8Jgw)",
+     "Title card: Java · France · Early 20th century (c. 1910–1960)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The java developed in France in the early 20th century, specifically appearing in the popular bal-musette circles of Paris around 1900 and thriving from 1910 to 1960.",
+     "It arose as a reaction against the formal rigidity of the traditional waltz, designed to be simpler, faster, and more sensual while occupying less floor space in crowded dancings."
+    ],
+    "on_screen": [
+     "Map: France · Europe",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The java served as a vital social release and expression of working-class identity in urban France.",
+     "Because of its provocative close hold and sensual hip movements, it was viewed as indecent by conservative authorities and banned in certain respectable dance establishments.",
+     "Today it is a historical tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The java is danced in 3/4 time as a rapid waltz using very small steps to advance rather than wide rotations.",
+     "Dancers maintain a remarkably close embrace: men frequently place both hands on their partner's buttocks, while women clasp their hands around the man's neck.",
+     "The movement incorporates a distinct waddling or swaying hip action ('dandinés') and heavily marked beats, especially the first.",
+     "Watch for Le déroulé."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (ikR0y0w8Jgw)",
+     "Captions name each signature move as it appears",
+     "Formation: Closed couple formation designed for cramped dance hall floors requiring minimal spatial footprint."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical accompaniment is driven by the musette accordion, popularized by performers such as Émile Vacher, Jo Privat, and Augusto Baldi.",
+     "Musically, it resembles a rapid waltz featuring dotted quaver-semiquaver rhythmic patterns, triplets, and strongly accented downbeats in 3/4 meter.",
+     "Listen for the Musette accordion, Player piano.",
+     "The pulse is 3/4.",
+     "A rapid, swinging 3/4 accordion-driven waltz featuring sharp dotted rhythms and powerful downbeats that propel an intimate, driving dance rhythm."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: La java — Mistinguett; La Java bleue — Fréhel",
+     "Waveform or rhythm-pattern graphic: Dotted quaver-semiquaver figures and triplets with strongly accented downbeats"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The dance was performed in Parisian bal-musette halls, local cafes, and working-class dance spaces such as those found on rue de Lappe.",
+     "Dancers wore typical urban working-class attire of the early-to-mid 20th century."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key cultural figures associated with the java include performers and songwriters who popularized it through recordings, such as Mistinguett, Georgius, Fréhel, Édith Piaf, Boris Vian, Léo Ferré, and accordionists like Émile Vacher and Jo Privat.",
+     "The dance is primarily anchored in the Parisian bal-musette tradition and the surrounding suburban banlieue culture established by migrant communities such as the Auvergnats.",
+     "The java evolved primarily from the European waltz and the Italian mazurka, serving as a direct precursor or sibling style within the broader bal-musette musical and dance repertoire."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Java is variant of Valse-musette: Shares the bal-musette accordion heritage and 3/4 time signature.",
+     "Java is parent of Mazurka: Cited as an early root source for the java's development."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Small advancing steps in 3/4 time with a swaying pelvic action",
+     "Close embrace positioning with hands on partner's buttocks or around the neck",
+     "Count it: 1-2-3, 2-2-3 (three counts a bar).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the forbidden bal-musette java, a fast and intimate Parisian dance that defied ballroom convention.",
+     "Sources: 9 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the close posture and small advancing 3/4 steps.",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the close posture and small advancing 3/4 steps..",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A knowledgeable dance historian of Parisian popular culture."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Very close, upright yet relaxed torso with engaged hips for swaying movements.",
+      "Men often place both hands on the partner's buttocks; women place hands around the partner's neck. For 'le déroulé', arms are placed in the back and to one side.",
+      "Prominent swaying and waddling movement of the pelvis and hips ('dandinés')."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.",
+      "Rhythm pattern: Dotted quaver-semiquaver figures and triplets with strongly accented downbeats.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Small advancing steps in 3/4 time with a swaying pelvic action",
+      "Step 2: Close embrace positioning with hands on partner's buttocks or around the neck",
+      "Footwork from the sources: Small steps used to advance across the floor in 3/4 time, avoiding large sweeping rotations.",
+      "Drill: Establish close partner hold"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Le déroulé: holding arms in the back to one side and pivoting on a strong musical phrase",
+      "Drill: Practice small forward steps to a 3/4 beat"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Incorporate gentle hip swaying"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid wide, sweeping waltz rotations and incorrect arm positioning prior to 'le déroulé' which causes arms to cross and lock."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated upper-body sway and foot-tapping following the 3/4 accordion rhythm. · For children: A partner-matching rhythm game stepping in 3/4 time to accordion music."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper-body sway and foot-tapping following the 3/4 accordion rhythm.",
+      "For children: A partner-matching rhythm game stepping in 3/4 time to accordion music."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the close posture and small advancing 3/4 steps..",
+      "The java served as a vital social release and expression of working-class identity in urban France.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute the marked downbeats and rhythmic phrasing.",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute the marked downbeats and rhythmic phrasing..",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A knowledgeable dance historian of Parisian popular culture."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Very close, upright yet relaxed torso with engaged hips for swaying movements.",
+      "Men often place both hands on the partner's buttocks; women place hands around the partner's neck. For 'le déroulé', arms are placed in the back and to one side.",
+      "Prominent swaying and waddling movement of the pelvis and hips ('dandinés')."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.",
+      "Rhythm pattern: Dotted quaver-semiquaver figures and triplets with strongly accented downbeats.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Small advancing steps in 3/4 time with a swaying pelvic action",
+      "Step 2: Close embrace positioning with hands on partner's buttocks or around the neck",
+      "Drill: Emphasize the first beat of each measure"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Le déroulé: holding arms in the back to one side and pivoting on a strong musical phrase",
+      "Le déroulé: Couples in closed position holding arms in the back to one side pivot together on a strong musical phrase.",
+      "Drill: Integrate dotted quaver rhythm into footwork"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid wide, sweeping waltz rotations and incorrect arm positioning prior to 'le déroulé' which causes arms to cross and lock."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated upper-body sway and foot-tapping following the 3/4 accordion rhythm. · For children: A partner-matching rhythm game stepping in 3/4 time to accordion music."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper-body sway and foot-tapping following the 3/4 accordion rhythm.",
+      "For children: A partner-matching rhythm game stepping in 3/4 time to accordion music."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: Closed couple formation designed for cramped dance hall floors requiring minimal spatial footprint."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the marked downbeats and rhythmic phrasing..",
+      "Key cultural figures associated with the java include performers and songwriters who popularized it through recordings, such as Mistinguett, Georgius, Fréhel, Édith Piaf, Boris Vian, Léo Ferré, and accordionists like Émile Vacher and Jo Privat.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Perform the signature 'le déroulé' turn safely.",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Perform the signature 'le déroulé' turn safely..",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A knowledgeable dance historian of Parisian popular culture."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Very close, upright yet relaxed torso with engaged hips for swaying movements.",
+      "Men often place both hands on the partner's buttocks; women place hands around the partner's neck. For 'le déroulé', arms are placed in the back and to one side.",
+      "Prominent swaying and waddling movement of the pelvis and hips ('dandinés')."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.",
+      "Rhythm pattern: Dotted quaver-semiquaver figures and triplets with strongly accented downbeats.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Close embrace positioning with hands on partner's buttocks or around the neck",
+      "Step 2: Le déroulé: holding arms in the back to one side and pivoting on a strong musical phrase",
+      "Drill: Set correct arm positioning behind the back"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Le déroulé: Couples in closed position holding arms in the back to one side pivot together on a strong musical phrase.",
+      "Drill: Pivot on the strong musical phrase without crossing arms"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid wide, sweeping waltz rotations and incorrect arm positioning prior to 'le déroulé' which causes arms to cross and lock."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated upper-body sway and foot-tapping following the 3/4 accordion rhythm. · For children: A partner-matching rhythm game stepping in 3/4 time to accordion music."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper-body sway and foot-tapping following the 3/4 accordion rhythm.",
+      "For children: A partner-matching rhythm game stepping in 3/4 time to accordion music."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: Closed couple formation designed for cramped dance hall floors requiring minimal spatial footprint."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Perform the signature 'le déroulé' turn safely..",
+      "The java evolved primarily from the European waltz and the Italian mazurka, serving as a direct precursor or sibling style within the broader bal-musette musical and dance repertoire.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "3/4",
+  "rhythm_pattern": "Dotted quaver-semiquaver figures and triplets with strongly accented downbeats",
+  "instruments": [
+   "Musette accordion",
+   "Player piano"
+  ],
+  "vocal_style": "Popular French cabaret and bal-musette singing style",
+  "musical_form": "Rapid waltz structure",
+  "mood": [
+   "sensual",
+   "lively",
+   "swinging",
+   "fast",
+   "intimate"
+  ],
+  "sound_description": "A rapid, swinging 3/4 accordion-driven waltz featuring sharp dotted rhythms and powerful downbeats that propel an intimate, driving dance rhythm.",
+  "listen_before_composing": [
+   "La java — Mistinguett",
+   "La Java bleue — Fréhel"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Java (France). Meter 3/4. Rhythm pattern: Dotted quaver-semiquaver figures and triplets with strongly accented downbeats. Instruments: Musette accordion, Player piano. Vocal style: Popular French cabaret and bal-musette singing style. Form: Rapid waltz structure. Mood: sensual, lively, swinging, fast, intimate. It should sound like this: A rapid, swinging 3/4 accordion-driven waltz featuring sharp dotted rhythms and powerful downbeats that propel an intimate, driving dance rhythm. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "ikR0y0w8Jgw",
+   "checked_by_vision_model": true,
+   "title": "On Danse La Java"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "The dance was performed in Parisian bal-musette halls, local cafes, and working-class dance spaces such as those found on rue de Lappe. Dancers wore typical urban working-class attire of the early-to-mid 20th century.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "Working-class Parisian dance halls",
+   "The bellows of a musette accordion",
+   "Close-up of footwork in confined spaces"
+  ],
+  "costume_notes": "The dance was performed in Parisian bal-musette halls, local cafes, and working-class dance spaces such as those found on rue de Lappe. Dancers wore typical urban working-class attire of the early-to-mid 20th century.",
+  "setting_notes": "The java served as a vital social release and expression of working-class identity in urban France. Because of its provocative close hold and sensual hip movements, it was viewed as indecent by conservative authorities and banned in certain respectable dance establishments.",
+  "map": {
+   "country": "France",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "30 tutorial(s) of the ballroom-partner family studied",
+  "videos_studied": 30,
+  "counting": "1-2-3, 2-2-3 (three counts a bar)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "slow slow quick quick",
+   "side close side",
+   "triple step",
+   "heel heel ball ball flat",
+   "side together",
+   "gentlemen left lady right",
+   "step point step point",
+   "slow quick quick slow",
+   "rock step",
+   "side step",
+   "repeat many times",
+   "let 'em hear you outside"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "full_demo",
+   "context",
+   "breakdown",
+   "mistakes",
+   "recap",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Java_(dance)",
+  "https://www.wikidata.org/wiki/Q1430334",
+  "https://fr.wikipedia.org/wiki/Java_(danse)",
+  "https://es.wikipedia.org/wiki/Java_(baile)",
+  "https://de.wikipedia.org/wiki/Java_(Tanz)",
+  "https://it.wikipedia.org/wiki/Giava_(ballo)",
+  "https://archive.org/details/ERIC_ED228446",
+  "https://archive.org/details/GAT_2013041001",
+  "https://archive.org/details/orientaltheatric00chic"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "5a10743c904db514be6fda077a93e6bab2853aec3930ae586b2c865daf253f80",
+ "hero_checked": "pass"
+}

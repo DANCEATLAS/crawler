@@ -1,8 +1,8 @@
 # Teach Me How to Dougie — episode pack
 
-*Status: draft · built 2026-12-04 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic urban street-dance historian and social dance instructor emphasizing community groove and accessibility.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: How Inglewood Took a Dallas Beat Nationwide
 NARRATION: This is Teach Me How to Dougie. 2010s.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (C1RFlyo8PgE)
 ON SCREEN: Title card: Teach Me How to Dougie · United States · 2010s
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for The Dougie.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (C1RFlyo8PgE)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Informal social group gathering, street party, or performance stage
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -291,7 +291,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance's signature visual backdrop was captured in Inglewood, California, directed by Yolande Geralds. The video documented a local street and park gathering featuring skateboarding, partying, and appearances by regional peers such as New Boyz, B-Hamp, and Teyana Taylor. Dancers wore casual California streetwear suited for outdoor block parties.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'C1RFlyo8PgE', 'checked_by_vision_model': True, 'title': 'How to Dougie | Hip-Hop Dance'}
 Images: 1 licensed — Geff Herrera / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0)
 Footage: MISSING
 Motifs: Cowbell percussion accents, Inglewood street corners and skateboards, Rucker Park basketball court
@@ -301,7 +301,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 117 tutorial(s) of the street-urban family studied · videos studied: 117
+Source: 125 tutorial(s) of the street-urban family studied · videos studied: 125
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
 Cues: 5-6-7-8; step touch; drop; one two three four; bend your knees; cross; one and two; let's go; lock your arms; side step; slide to close; collect your legs

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "cupid-shuffle",
  "name": "Cupid Shuffle",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -477,18 +477,100 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "TxkVizHNfn8",
+   "url": "https://www.youtube.com/watch?v=TxkVizHNfn8",
+   "title": "15-MINUTE DANCE PARTY - featuring Cupid Shuffle, Wobble, Cha Cha Slide | Easy & great for beginners!",
+   "channel": "Beginner Dance Tutorials",
+   "analysed_on": "2026-12-05",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4 / 5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title screen and intro text"
+    },
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "full_demo",
+     "note": "Full demonstration of Cupid Shuffle facing the mirror"
+    },
+    {
+     "t": "3:52",
+     "seconds": 232,
+     "segment": "full_demo",
+     "note": "Transition to Wobble dance"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Steps to the right",
+     "counts": "1-2-3-4",
+     "description": "Four steps moving to the right"
+    },
+    {
+     "name": "Steps to the left",
+     "counts": "1-2-3-4",
+     "description": "Four steps moving to the left"
+    },
+    {
+     "name": "Heel touches",
+     "counts": "1-2-3-4",
+     "description": "Alternating heel touches front"
+    },
+    {
+     "name": "Turn / Walk it out",
+     "counts": "1-8",
+     "description": "Walk in place while turning 90 degrees"
+    }
+   ],
+   "cues": [
+    "Four steps to your right",
+    "Four steps to your left",
+    "Kick it or touch",
+    "Turn it",
+    "Now walk it by yourself"
+   ],
+   "teacher_style": "The teacher leads the dance party with high energy and positive encouragement without stopping. She demonstrates the steps continuously while facing away from the camera toward the mirror.",
+   "distinctive_method": "Continuous party-style instruction where the teacher dances along with music from start to finish without pausing for verbal breakdowns.",
+   "what_works": [
+    "Clear visual demonstration in front of a mirror",
+    "Consistent counting and verbal cues matching the steps"
+   ],
+   "what_hinders": [
+    "No isolated breakdown or slow practice sections",
+    "Only continuous dance-along format"
+   ],
+   "evidence": [
+    {
+     "start_s": 10,
+     "end_s": 30,
+     "topic": "movement",
+     "observation": "Teacher demonstrates side steps and heel touches facing a mirror in a studio.",
+     "viewpoint": "back",
+     "cannot_infer": "exact weight transfer details due to distant camera angle",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "E-b2r19QVSQ",
@@ -544,6 +626,6 @@
   "polished": false,
   "file": "episodes/cupid-shuffle.json"
  },
- "fingerprint": "838fe820054f3635",
- "updated": "2026-12-04"
+ "fingerprint": "61f17c2e443e60cb",
+ "updated": "2026-12-05"
 }

@@ -1,13 +1,71 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "riding whips paddles",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "characteristically sparse stage with performers as the only focal points",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "acrobatic elements",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "traditional instruments"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "dramatic",
+        "symbolic"
+      ],
+      "musical_form": "arias, fixed-tune melodies and percussion patterns",
+      "reference_recordings": [],
+      "rhythm_pattern": "percussion patterns",
+      "sound_description": "Melodies include arias, fixed-tune melodies and percussion patterns, accompanied by traditional instruments with distinct Xipi and Erhuang styles.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "high pitch sequences by female Dan, high and shrill voice for xiaosheng"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "sparse stage with performers as focal points",
+      "level_notes": "not described in sources",
+      "rhythm": "xipi and erhuang styles with traditional percussion patterns"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "121b6fd58053a255bc4c9fb1fd2f37b8f7658e5e85d6d1283a285f7b3edb5028",
+  "fingerprint": "4ceb347dda02d2658c6f7526e6bc29b8a3c1e16e6e99c31b4d6f20d192a8528d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +73,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific physical training regimens are used in contemporary Jingju schools for footwork and posture? Evidence needed: Curriculum documents from Beijing Opera academies."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +103,18 @@
   ],
   "music_options": [],
   "name": "Beijing Opera",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "d9737f7626b53224",
+      "next_evidence": "Curriculum documents from Beijing Opera academies.",
+      "question": "What specific physical training regimens are used in contemporary Jingju schools for footwork and posture?",
+      "source": "https://de.wikipedia.org/wiki/Peking-Oper",
+      "status": "candidate_unreviewed",
+      "why_needed": "To bridge the gap in source-supported technical instruction for active profiles."
+    }
+  ],
+  "research_file": "research_results/beijing-opera.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +126,11 @@
   "slug": "beijing-opera",
   "sources": [
     "https://en.wikipedia.org/wiki/Peking_opera",
-    "https://www.wikidata.org/wiki/Q335101"
+    "https://www.wikidata.org/wiki/Q335101",
+    "https://es.wikipedia.org/wiki/Ópera_de_Pekín",
+    "https://fr.wikipedia.org/wiki/Opéra_de_Pékin",
+    "https://pt.wikipedia.org/wiki/Ópera_de_Pequim",
+    "https://de.wikipedia.org/wiki/Peking-Oper"
   ],
   "state": "researching",
   "video_evidence": []

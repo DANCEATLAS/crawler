@@ -30,34 +30,20 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Snap_Yo_Fingers",
   "wikidata_qid": "Q1449867",
   "unesco": false,
-  "hero_video_youtube_id": "UINGAlbhP3A",
+  "hero_video_youtube_id": "KH1_HW5ICsc",
   "video_stack": [
    {
-    "youtube_id": "UINGAlbhP3A",
+    "youtube_id": "KH1_HW5ICsc",
     "role": "hero",
-    "title": "\"SNAP YO FINGERS\" Lil Jon - Dance Choreography by Willdabeast Adams | Video by @Brazilinspires",
-    "channel": "Willda -",
+    "title": "Dance Craze: Lil' Jon \"Snap Yo Fingers\" choreography by Cesar",
+    "channel": "Cesar Garcia",
     "hd": true
    },
    {
-    "youtube_id": "5nQNcLI8Pbo",
+    "youtube_id": "zThNPZDX3o8",
     "role": "rendition",
-    "title": "Snap Yo Fingers   Lil Jon | Willdabeast & Janelle Ginestra",
-    "channel": "The BEAST Network (TBSN)",
-    "hd": true
-   },
-   {
-    "youtube_id": "LsLYNk50Zjc",
-    "role": "rendition",
-    "title": "Rie Hata X Ysabelle Capitule  Collab Class | Lil Jon - Snap Yo Fingers",
-    "channel": "Ysabellecaps Official",
-    "hd": true
-   },
-   {
-    "youtube_id": "NIWMtv-JTjc",
-    "role": "rendition",
-    "title": "\"Snap Yo Fingers\" To The Icon E-40's Performance Of \"Tell Me When To Go!\" | Hip Hop Awards '24",
-    "channel": "BETNetworks",
+    "title": "\"Snap Yo Fingers\" - Lil Jon | Ryan Mcewen Choreography",
+    "channel": "Studio North Vancouver",
     "hd": true
    }
   ],
@@ -94,10 +80,10 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-04T19:36:09Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-05T19:33:42Z",
    "soft_fail": []
   }
  },
@@ -249,7 +235,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 3,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -257,28 +243,8 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
     "key": "signature_moves",
     "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -289,28 +255,70 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "KH1_HW5ICsc",
+   "url": "https://www.youtube.com/watch?v=KH1_HW5ICsc",
+   "analysed_on": "2026-12-05",
+   "observation": {
+    "setting": "spacious dance studio with wooden floor, mirrored wall on the left, and a decorative stage curtain backdrop on the right",
+    "dancers": "group of about 20 adult dancers, mixed women and men, led by a male instructor in the center front",
+    "formation_and_space": "staggered rows facing forward, remaining in place on the dance floor",
+    "posture": "athletic stance with torso slightly inclined forward, knees bent and soft, weight shifting between feet",
+    "footwork": "stepping side to side, toe touches, weight shifts on the beat with heel drops and light bounces; exact rapid footwork details are occluded by wide camera framing",
+    "arms_and_hands": "arms moving in hip-hop choreography with simulated finger snapping gestures near the head or chest, punches, and waving patterns",
+    "hips_and_torso": "bouncing and swaying hips and torso synchronized with the rhythm",
+    "partnering": "none, solo execution in a group setting",
+    "levels_jumps_turns": "low level maintained with deep knee bends (squats) during chorus sections, no aerial jumps or complex turns",
+    "costume_and_props": "casual street dance attire including black tops, athletic pants or jeans, and plaid shirts tied around the waist; no props",
+    "cannot_infer": "exact foot placement and rapid micro-movements are obscured by wide-angle group framing and video compression",
+    "music_heard": {
+     "instruments": [
+      "electronic drums",
+      "synth bass",
+      "synthesizer"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 60,
+      "end_s": 75,
+      "what": "dancers step side to side with knees bent, raising hands near the head to mimic snapping fingers on the beat"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/snap-yo-fingers.json"
  },
- "fingerprint": "1f98042a0fd0304f",
- "updated": "2026-12-04"
+ "fingerprint": "887379394648cdd8",
+ "updated": "2026-12-05"
 }

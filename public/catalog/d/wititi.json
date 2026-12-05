@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "wititi",
  "name": "Wititi",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PE"
@@ -429,28 +429,162 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "performance",
-   "rhythm": "performance",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
    "sound": "performance",
-   "study_video": "performance"
+   "mistakes": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "p55EVBRiWsU",
+   "url": "https://www.youtube.com/watch?v=p55EVBRiWsU",
+   "title": "Tutorial de \"El Wititi\"",
+   "channel": "Cultura PUCP",
+   "analysed_on": "2026-12-05",
+   "level": "beginner",
+   "language": "es",
+   "counting_scheme": "izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa",
+   "parts": [
+    {
+     "t": "0:07",
+     "seconds": 7,
+     "segment": "intro",
+     "note": "Introduction of the teacher and the dance style"
+    },
+    {
+     "t": "0:40",
+     "seconds": 40,
+     "segment": "context",
+     "note": "Explanation of the origin and cultural significance of Wititi"
+    },
+    {
+     "t": "1:14",
+     "seconds": 74,
+     "segment": "breakdown",
+     "note": "Breakdown of the basic step and footwork (Paso del Chihuaco)"
+    },
+    {
+     "t": "1:54",
+     "seconds": 114,
+     "segment": "layering",
+     "note": "Adding shoulder movements and verbal cues (Habla Choche)"
+    },
+    {
+     "t": "3:26",
+     "seconds": 206,
+     "segment": "music_practice",
+     "note": "Practicing the basic step with music"
+    },
+    {
+     "t": "3:58",
+     "seconds": 238,
+     "segment": "breakdown",
+     "note": "Breakdown of the second step (Paso del Herido)"
+    },
+    {
+     "t": "4:46",
+     "seconds": 286,
+     "segment": "layering",
+     "note": "Adding turns and full body rotation to the sequence"
+    },
+    {
+     "t": "5:39",
+     "seconds": 339,
+     "segment": "music_practice",
+     "note": "Explanation of musical structure (graves and agudos) and practice"
+    },
+    {
+     "t": "6:30",
+     "seconds": 390,
+     "segment": "music_practice",
+     "note": "Full practice with music combining steps"
+    },
+    {
+     "t": "7:08",
+     "seconds": 428,
+     "segment": "recap",
+     "note": "Closing remarks and sign-off"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso básico / Paso del Chihuaco",
+     "counts": "izquierda, derecha, izquierda"
+    },
+    {
+     "name": "Paso del Herido",
+     "counts": "alternating right and left"
+    }
+   ],
+   "cues": [
+    "izquierda, izquierda, izquierda",
+    "Habla choche",
+    "paparapa"
+   ],
+   "images": [
+    "trabajar en media punta le da la sensación de medio trote",
+    "la pierna derecha herida cojea"
+   ],
+   "common_mistakes": [
+    "tocamos el suelo con los talones"
+   ],
+   "safety": [
+    "No tocamos el suelo con los talones"
+   ],
+   "teacher_style": "The teacher explains the cultural context and origin of the dance before breaking down each step methodically. He uses vocal mnemonics and rhythmic chants to connect upper body and lower body movements.",
+   "distinctive_method": "Using specific spoken mnemonic phrases (\"habla choche\") synchronized with shoulder touches to internalize upper body movement before combining with footwork.",
+   "what_works": [
+    "step-by-step breakdown from feet to shoulders",
+    "use of catchy mnemonic phrases (Habla choche)"
+   ],
+   "what_hinders": [
+    "lack of back-facing mirror demonstrations"
+   ],
+   "evidence": [
+    {
+     "start_s": 128,
+     "end_s": 141,
+     "topic": "movement",
+     "observation": "Teacher demonstrates marching in place on half-toe",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "exact weight distribution on the floor",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 204,
+     "end_s": 221,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates touching shoulders alternately while speaking a mnemonic phrase",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "partner interaction",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 427,
+     "end_s": 445,
+     "topic": "movement",
+     "observation": "Teacher performs limping step with side view",
+     "viewpoint": "side, unknown mirror",
+     "cannot_infer": "full spatial displacement",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "gUuUuVcHYaU",
@@ -506,11 +640,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/wititi.json"
  },
- "fingerprint": "e81a8a2c95a015c5",
- "updated": "2026-12-04"
+ "fingerprint": "abf89b67eee04094",
+ "updated": "2026-12-05"
 }

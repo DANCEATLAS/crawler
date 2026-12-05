@@ -38,10 +38,41 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hobby_horse",
   "wikidata_qid": "Q5874964",
   "unesco": false,
+  "hero_video_youtube_id": "afrAfoTIrvI",
+  "video_stack": [
+   {
+    "youtube_id": "afrAfoTIrvI",
+    "role": "hero",
+    "title": "Hobby Horse TikTok Compilation #5",
+    "channel": "Jay",
+    "hd": true
+   },
+   {
+    "youtube_id": "v_vQlw97JTQ",
+    "role": "rendition",
+    "title": "🥀Shaed & Zayn Malik - TRAMPOLINE🥀 (speed up) HOBBY HORSE MUSIC WIDEO",
+    "channel": "kht.shelvy",
+    "hd": true
+   },
+   {
+    "youtube_id": "aV8CKKkWH8I",
+    "role": "rendition",
+    "title": "Diamonds Heart II Hobby Horse Dressage music video II",
+    "channel": "Khtace_ French",
+    "hd": true
+   },
+   {
+    "youtube_id": "J3Jo-SxTVPc",
+    "role": "rendition",
+    "title": "Trustfall || Hobby Horse Music Video",
+    "channel": "FlyingHighHobbyHorse Official",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
-  "_is_sacred": true,
-  "is_sacred": true,
+  "_is_sacred": false,
+  "is_sacred": false,
   "updated_at": "2026-12-04",
   "origin": "pipeline",
   "research_gate": "publish",
@@ -139,10 +170,16 @@
     "description": "A scan from a print of a 35mm transparency which I took of the Antrobus Soul Cakers at the end of a performance in a village hall in or near Antrobus, Cheshire, England in the mid 1970s. The Soul Cakers are a traditional group of mummers, who perform around All Soul's Day (October 31st, Hallowe'en) each year. The characters are (left to right) Beelzebub, Doctor, Black Prince, Letter-In, Dairy Doub"
    }
   ],
-  "needs_eyes_on": true,
-  "sacred_note": "not described in sources",
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_qc": {
+   "verdict": "fail",
+   "checked_at": "2026-12-05T19:34:24Z",
+   "soft_fail": [
+    "not_vertical"
+   ]
+  },
   "related_slugs": [
    "morris-dance",
    "abbots-bromley-horn-dance"
@@ -475,6 +512,6 @@
   "polished": false,
   "file": "episodes/hobby-horse.json"
  },
- "fingerprint": "ad473cccaf736025",
- "updated": "2026-12-04"
+ "fingerprint": "60df9d521dd99db7",
+ "updated": "2026-12-05"
 }

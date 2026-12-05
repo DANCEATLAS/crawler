@@ -2,7 +2,7 @@
  "slug": "yakshagana",
  "name": "Yakshagana",
  "pack_version": "e2",
- "built_at": "2026-12-04T21:12:58Z",
+ "built_at": "2026-12-05T20:45:02Z",
  "researched_at": "2026-12-04T19:06:14Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -884,23 +884,26 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4 / thatto-dimmi-tat-dimmi-thatto",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
+   "views used by most teachers: front, side",
    "tempo progression: slow → full",
    "repetitions per step: about 4"
   ],
   "cues": [
    "thatto dimmi tat dimmi thatto",
-   "1-2-3-4"
+   "1-2-3-4",
+   "1 2 3 start"
   ],
   "common_mistakes": [
    "bending knees too much like bharatanatyam",
    "tilting head down and losing focus",
-   "letting feet go too far apart causing loss of balance"
+   "letting feet go too far apart causing loss of balance",
+   "landing heavily on feet causing knee and leg pain",
+   "losing body balance and grip during turns"
   ],
   "segment_order": [
    "intro",
@@ -908,6 +911,7 @@
    "breakdown",
    "mistakes",
    "slow_practice",
+   "follow_along",
    "full_demo",
    "recap"
   ],
@@ -921,6 +925,21 @@
     "name": "First Hejje (Speed 1)",
     "counts": "1-2-3-4",
     "description": "Very slow first step with thatto dimmi counts"
+   },
+   {
+    "name": "Dhigina (Single jump in place)",
+    "counts": "1-2-3",
+    "description": "Jump up with both feet and land softly with good grip"
+   },
+   {
+    "name": "Dhigina (Four directions turn)",
+    "counts": "1-2-3",
+    "description": "Turning jumps across four distinct directional points"
+   },
+   {
+    "name": "Dhigina (Full circle turn)",
+    "counts": "1-2-3-start",
+    "description": "Continuous spinning jumps completing a full rotation"
    }
   ]
  },
@@ -937,6 +956,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "c6dd6c0477cbeaa1fd07c39ecfbacef7301f5736cfa14f5a71c6941e79bcb715",
+ "input_fingerprint": "cd9499e4f6d108fb229a9a97b6915acb333572351d34a7d481451a02f9c5458b",
  "hero_checked": "pass"
 }

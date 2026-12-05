@@ -1,8 +1,8 @@
 # Hoodening — episode pack
 
-*Status: draft · built 2026-12-04 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A traditional English folklore historian and mummer guiding viewers through regional masking customs.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Wooden Horse of East Kent
 NARRATION: This is Hoodening. 18th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (ZciSac0uhfw)
 ON SCREEN: Title card: Hoodening · United Kingdom · 18th century to present
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 NARRATION: The physical performance takes place as an interactive processional drama within streets, doorways, and private rooms.
 NARRATION: A concealed operator stands under a dark horse-cloth, holding a wooden horse head mounted on a four-foot pole and pulling a string to snap the hinged jaw in rhythm.
 NARRATION: Watch for Jaw Snapping, Broom Sweeping.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (ZciSac0uhfw)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Door-to-door processional entry expanding into living rooms or pub interiors
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -308,7 +308,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The defining physical prop is the hooden horse, traditionally carved from wood with a hinged lower jaw connected to a cord, affixed to a pole approximately four feet in length. The carrier is draped beneath a dark cloth or sackcloth. Other team members wear grotesque or character costume: the Mollie wears female garments and carries a broom, while the Waggoner or Groom carries a whip and bridle. Historically performed door-to-door in East Kent towns and rural parishes at Christmas time, performances took place in village streets, private houses, and public houses.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'ZciSac0uhfw', 'checked_by_vision_model': False, 'title': 'East Kent Morris Dance The Bell, Adderbury in Canterbury Cathedral 2023'}
 Images: 6 licensed — Des Blenkinsopp / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); Doyle of London / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Doyle of London / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Doyle of London / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Doyle of London / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Carved wooden horse head with glass eyes and horse-cloth, Mollie character carrying broom, Hand-bells ringing at twilight on a village road
@@ -318,9 +318,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 40 tutorial(s) of the ritual-sacred family studied · videos studied: 40
+Source: 43 tutorial(s) of the ritual-sacred family studied · videos studied: 43
 Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; uno dos; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
 
 Sources (2): https://en.wikipedia.org/wiki/Hoodening; https://www.wikidata.org/wiki/Q5897568

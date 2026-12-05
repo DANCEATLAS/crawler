@@ -192,8 +192,6 @@
     "description": "The main Cumbia regions accross the continent"
    }
   ],
-  "is_sacred": true,
-  "needs_eyes_on": true,
   "movie_ready": true,
   "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
@@ -202,6 +200,37 @@
    "checked_at": "2026-11-07T17:41:52Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "l5SjNK-Gi_4",
+    "title": "Cumbia Basics (Part 1) - 5 Ways to Improve Instantly in 2018 | How 2 Dance",
+    "channel": "How 2 Dance",
+    "level": "beginner",
+    "pos": 5,
+    "neg": 0,
+    "ratio": 5.0,
+    "evidence": [
+     "BEST Cumbia tutorial on the internet--great teachers!  Thank you!",
+     "was helpful.  My learning style is to mirror from the back.  Very easy to follow.  Heading to the next video.",
+     "WOW! Thank you so much for this dance tutorial!🕺🏾💃🏽 I needed this! I am from Sacramento, California and will be making my first ever trip to Colombia this Decem"
+    ],
+    "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "DQ8-zIMHKRI",
+    "title": "How to dance Cumbia / Hip Technique with Gustavo Ferman",
+    "channel": "Gustavo Ferman",
+    "level": "general",
+    "pos": 2,
+    "neg": 0,
+    "ratio": 2.0,
+    "evidence": [
+     "Thank you so much!!! This really helped!! 😭👌🏻💯🔥",
+     "wow you're a great teacher... i wish i can take a few clases..wheres your studio?"
+    ],
+    "lesson_status": "in_review"
+   }
+  ],
   "related_slugs": [
    "porro",
    "mexican-cumbia"
@@ -493,6 +522,18 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "File:Traditional Dancing in Cartagena, Colombia -- Cumbia.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Traditional_Dancing_in_Cartagena%2C_Colombia_--_Cumbia.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "MrPiettu / Wikimedia Commons / CC BY 3.0",
+    "description": "Cumbia is a music style that originated in Colombia's Caribbean coastal region. Cumbia began as a courtship dance practiced among the African slave population that was later mixed with European instruments and musical characteristics. Cumbia started in the northern coast of South America, what is no",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATraditional_Dancing_in_Cartagena%2C_Colombia_--_Cumbia.webm",
+    "source": "commons"
+   }
+  ],
   "researched_at": "2026-12-04T19:03:24Z",
   "qc_score": 10.0
  },
@@ -619,63 +660,6 @@
    }
   }
  ],
- "performances": [
-  {
-   "youtube_id": "J4XPyvfThCQ",
-   "url": "https://www.youtube.com/watch?v=J4XPyvfThCQ",
-   "analysed_on": "2026-11-26",
-   "observation": {
-    "setting": "an outdoor paved public plaza in front of a historic building, with many onlookers sitting and standing",
-    "dancers": "a large group of mixed couples and individual dancers of various ages, including teenagers, adults, and seniors",
-    "formation_and_space": "couples scattered across the plaza dancing independently in closed space, some moving in circular pathways or small rotations",
-    "posture": "upright torso, relaxed knees with continuous weight shifts",
-    "footwork": "repetitive side-to-side stepping on the beat, low to the ground; exact heel-toe action and weight changes are partially occluded",
-    "arms_and_hands": "couples mostly in closed ballroom hold, some couples holding hands apart, others dancing solo with arms moving naturally",
-    "hips_and_torso": "gentle hip motion and swaying following the rhythm of the step",
-    "partnering": "closed dance hold with partners embracing, lead and follow via frame and torso connection",
-    "levels_jumps_turns": "low level, no jumps, occasional simple turns of the follower under the arm",
-    "costume_and_props": "casual everyday clothing including jeans, shirts, dresses, cowboy hats, caps, and face masks",
-    "cannot_infer": "exact foot placement and weight transfer cannot be determined precisely due to camera distance and wide-angle crowd perspective",
-    "music_heard": {
-     "instruments": [
-      "accordion",
-      "percussion",
-      "bass"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 2,
-      "end_s": 12,
-      "what": "dancers stepping side to side in close embrace with subtle hip movement"
-     },
-     {
-      "start_s": 13,
-      "end_s": 25,
-      "what": "couples turning together in closed hold while maintaining continuous step rhythm"
-     },
-     {
-      "start_s": 42,
-      "end_s": 55,
-      "what": "couples rotating in a circle while stepping side-to-side on the beat"
-     },
-     {
-      "start_s": 130,
-      "end_s": 145,
-      "what": "a couple performing a spin under connected hands followed by returning to close embrace"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
-   }
-  }
- ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -685,6 +669,6 @@
   "polished": false,
   "file": "episodes/cumbia.json"
  },
- "fingerprint": "3423b6e6f007eda2",
- "updated": "2026-12-04"
+ "fingerprint": "a9e6c096acbcd111",
+ "updated": "2026-12-05"
 }

@@ -1,0 +1,844 @@
+{
+ "slug": "black-bottom-dance",
+ "name": "Black Bottom (dance)",
+ "pack_version": "e2",
+ "built_at": "2026-12-05T20:45:01Z",
+ "researched_at": "2026-12-05T18:25:27Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic vernacular jazz dance historian and stage performer who blends historical precision with infectious 1920s comedic timing.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Black Bottom (dance)",
+   "Original Black Bottom Dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Black Bottom (dance)",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "When the Black Bottom Shook Broadway",
+     "This is Black Bottom (dance). 1920s."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Black Bottom (dance) · United States · 1920s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The Black Bottom originated among African Americans in the rural and semirural South during the first decade of the 20th century, with historical accounts pointing to origins in New Orleans, Atlanta, and the port area of Nashville, Tennessee.",
+     "It was widely performed in tent shows, where acts like Bradford and Jeanette used it as an ensemble finale."
+    ],
+    "on_screen": [
+     "Map: United States · North America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally an exuberant social and stage tradition in southern African American communities and traveling tent shows, the Black Bottom became an emblem of Jazz Age youth culture and rebellion against social restraint.",
+     "With its forward pelvic drives, hip rolls, and posterior slapping, conservative commentators and critics viewed it as provocative, daring, and overtly sexualized.",
+     "Today it is a revived tradition."
+    ],
+    "on_screen": [
+     "Footage: Black Bottom (https://archive.org/details/the-real-black-bottom-dance-1927)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The Black Bottom is danced solo or by couples, executed to a syncopated 4/4 jazz meter structurally related to the Charleston.",
+     "According to the original sheet music instructions written by Perry Bradford, the sequence opens with a hop forward ('hop down front') followed by a sliding retreat ('doodle back').",
+     "Dancers then execute the 'mooch' to the left and to the right, a shuffle step driven forward by pushing the hips out before the feet follow.",
+     "Watch for The Mooch, Mess Around, Break a Leg."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Solo floor space or coupled linear paths across a dance floor or stage apron."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The dance is performed to uptempo, syncopated 1920s jazz and traditional jazz ensemble arrangements.",
+     "Central instruments include stride piano, cornet or trumpet, trombone, clarinet, banjo, tuba, and early jazz trap drums.",
+     "Listen for the piano, cornet, trumpet, trombone.",
+     "The pulse is 4/4 at about 220 beats a minute.",
+     "Bright, driving 1920s jazz defined by two-beat ragtime bass patterns, syncopated horn fanfares, and jaunty stride piano lines. The rhythm drives dancers forward with crisp drum accents and sudden pauses tailored for physical comedic breaks."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Black Bottom Stomp — Jelly Roll Morton; Black Bottom — Ray Henderson, Buddy DeSylva, Lew Brown; Original Black Bottom Dance — Perry Bradford, Gus Horsley",
+     "Waveform or rhythm-pattern graphic: Syncopated 4/4 with Charleston-derived offbeat accents and ragtime stride pulses"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "During its peak in the mid-1920s, the Black Bottom was danced in theatrical revues, cabarets, and mainstream social ballrooms.",
+     "On stage, performers such as Ann Pennington wore flapper fringe dresses, short silk skirts, and dance shoes suited for energetic floorwork, while male partners such as Tom Patricola wore tuxedos or tailored stage suits.",
+     "Stella Doyle, featured on the cover of the 1926 sheet music, represented the cabaret performance style of the era."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historical figures include African American dancer-choreographer Billy Pierce, who introduced the dance to Broadway; choreographer Buddy Bradley, who developed routines for Broadway performers; and songwriter Perry Bradford, who documented the choreography in print.",
+     "Ziegfeld Follies star Ann Pennington and dancer Tom Patricola turned the dance into a national craze in George White's Scandals of 1926.",
+     "Regional expressions emerged from southern tent shows and minstrel circuits in Georgia, Tennessee, and Louisiana before adapting to northern urban centers.",
+     "The Black Bottom evolved out of African American social dances, minstrel dance forms, and tent show finale routines in the early 20th-century American South."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Black Bottom (dance) is sibling of Charleston: Shared rhythmic foundation, 1920s craze status, and exuberant solo/couple formats, though the Black Bottom emphasizes pelvic drives over knee swivels.",
+     "Black Bottom (dance) is child of Lindy Hop: Vernacular jazz movements like the mess around and syncopated breaks fed directly into Savoy Ballroom swing dances."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Hop down front: Take a spring or hop forward onto the balls of the feet.",
+     "Doodle back: Slide both feet backward along the floor.",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "From southern tent shows to 1926 Manhattan revues, explore the provocative jazz dance that dethroned the Charleston with slapstick hips and muddy shuffles.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the initial forward hop and sliding recovery in syncopated 4/4 time.",
+   "level": "Level 1: The Bounce and Doodle",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the initial forward hop and sliding recovery in syncopated 4/4 time..",
+      "Level: Level 1: The Bounce and Doodle. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic vernacular jazz dance historian and stage performer who blends historical precision with infectious 1920s comedic timing."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low-slung, grounded stance with bent knees, an articulated torso, and mobile hips capable of rapid pelvic tilts.",
+      "Hands placed firmly on hips during the mess around, pumping freely during hops, and using one hand to slap the rear.",
+      "Strong forward and backward pelvic tilts, circular hip rotations during the mess around, and forward-thrusting hip drives leading the mooch."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Syncopated 4/4 with Charleston-derived offbeat accents and ragtime stride pulses.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 154 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Hop down front: Take a spring or hop forward onto the balls of the feet.",
+      "Step 2: Doodle back: Slide both feet backward along the floor.",
+      "Footwork from the sources: Hopping forward on counts 1-2, sliding backwards (doodling) on 3-4, shuffling forward with hips leading on the mooch, and stepping into a deep hobbling break.",
+      "Drill: Practice 8 counts of relaxed, bent-knee forward hops landing softly on the balls of the feet."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Mooch left and right: Shuffle forward to the left and right, initiating movement with the hips leading before the feet.",
+      "Step 4: Mess around: Place both hands firmly on hips and rotate the pelvis and torso in a circular motion.",
+      "Drill: Execute the 'doodle back' slide, dragging feet backward while maintaining a grounded center."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Combine the hop down front with the doodle back across four 8-counts at 100 BPM."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff, upright posture without hip engagement; do not perform the hobbling drop without proper knee alignment."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the routine seated on a sturdy chair: tap toes forward for the hop, slide heels back for the doodle, articulate hip shifts from the chair for the mooch, and circle the torso for the mess around. · For children: 'Muddy River Shuffle': Children pretend they are walking through sticky mud along the river, sliding forward on the mooch and hobbling to pull their feet free before giving a loud rear slap on freeze counts."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the routine seated on a sturdy chair: tap toes forward for the hop, slide heels back for the doodle, articulate hip shifts from the chair for the mooch, and circle the torso for the mess around.",
+      "For children: 'Muddy River Shuffle': Children pretend they are walking through sticky mud along the river, sliding forward on the mooch and hobbling to pull their feet free before giving a loud rear slap on freeze counts."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 220 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the initial forward hop and sliding recovery in syncopated 4/4 time..",
+      "Originally an exuberant social and stage tradition in southern African American communities and traveling tent shows, the Black Bottom became an emblem of Jazz Age youth culture and rebellion against social restraint.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Isolate hip movements to lead the shuffle and execute smooth pelvic circles.",
+   "level": "Level 2: The Mooch and Mess Around",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Isolate hip movements to lead the shuffle and execute smooth pelvic circles..",
+      "Level: Level 2: The Mooch and Mess Around. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic vernacular jazz dance historian and stage performer who blends historical precision with infectious 1920s comedic timing."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low-slung, grounded stance with bent knees, an articulated torso, and mobile hips capable of rapid pelvic tilts.",
+      "Hands placed firmly on hips during the mess around, pumping freely during hops, and using one hand to slap the rear.",
+      "Strong forward and backward pelvic tilts, circular hip rotations during the mess around, and forward-thrusting hip drives leading the mooch."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Syncopated 4/4 with Charleston-derived offbeat accents and ragtime stride pulses.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 154 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Break a leg: Step down into a low, hobbling stance near the ground, mimicking pulling feet out of heavy mud.",
+      "Step 2: Rear slap: Conclude the sequence with a crisp slap on the rear end.",
+      "Drill: Practice shifting hips left and right before allowing the feet to follow in a forward shuffle."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "The Mooch: A forward shuffle step to the left and right where the hips lead out before the feet follow.",
+      "Mess Around: A circular swirling of the pelvis and hips executed with hands anchored on the hips.",
+      "Drill: Anchor hands on waist and drill 8-count circular hip rotations ('mess around')."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Link mooch shuffles directly into two rotations of the mess around."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff, upright posture without hip engagement; do not perform the hobbling drop without proper knee alignment."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the routine seated on a sturdy chair: tap toes forward for the hop, slide heels back for the doodle, articulate hip shifts from the chair for the mooch, and circle the torso for the mess around. · For children: 'Muddy River Shuffle': Children pretend they are walking through sticky mud along the river, sliding forward on the mooch and hobbling to pull their feet free before giving a loud rear slap on freeze counts."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the routine seated on a sturdy chair: tap toes forward for the hop, slide heels back for the doodle, articulate hip shifts from the chair for the mooch, and circle the torso for the mess around.",
+      "For children: 'Muddy River Shuffle': Children pretend they are walking through sticky mud along the river, sliding forward on the mooch and hobbling to pull their feet free before giving a loud rear slap on freeze counts."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Solo floor space or coupled linear paths across a dance floor or stage apron."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 220 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Isolate hip movements to lead the shuffle and execute smooth pelvic circles..",
+      "Key historical figures include African American dancer-choreographer Billy Pierce, who introduced the dance to Broadway; choreographer Buddy Bradley, who developed routines for Broadway performers; and songwriter Perry Bradford, who documented the choreography in print.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Integrate the low hobble step and posterior slap into a continuous stage-ready routine.",
+   "level": "Level 3: Breaking a Leg and Finishing Touches",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Integrate the low hobble step and posterior slap into a continuous stage-ready routine..",
+      "Level: Level 3: Breaking a Leg and Finishing Touches. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic vernacular jazz dance historian and stage performer who blends historical precision with infectious 1920s comedic timing."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low-slung, grounded stance with bent knees, an articulated torso, and mobile hips capable of rapid pelvic tilts.",
+      "Hands placed firmly on hips during the mess around, pumping freely during hops, and using one hand to slap the rear.",
+      "Strong forward and backward pelvic tilts, circular hip rotations during the mess around, and forward-thrusting hip drives leading the mooch."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Syncopated 4/4 with Charleston-derived offbeat accents and ragtime stride pulses.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 154 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Break a leg: Step down into a low, hobbling stance near the ground, mimicking pulling feet out of heavy mud.",
+      "Step 2: Rear slap: Conclude the sequence with a crisp slap on the rear end.",
+      "Drill: Drill the 'break a leg' hobble, lowering the center of gravity while stepping side-to-side."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Break a Leg: An exaggerated hobbling step taking the dancer low to the ground as if extricating boots from deep mud.",
+      "Rear Slap: A signature sharp hand slap against the dancer's posterior to accent a rhythmic beat.",
+      "Drill: Incorporate the comedic rear slap precisely on the final upbeat."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Run the full historic six-part Bradford routine up to tempo at 200 BPM."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff, upright posture without hip engagement; do not perform the hobbling drop without proper knee alignment."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the routine seated on a sturdy chair: tap toes forward for the hop, slide heels back for the doodle, articulate hip shifts from the chair for the mooch, and circle the torso for the mess around. · For children: 'Muddy River Shuffle': Children pretend they are walking through sticky mud along the river, sliding forward on the mooch and hobbling to pull their feet free before giving a loud rear slap on freeze counts."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the routine seated on a sturdy chair: tap toes forward for the hop, slide heels back for the doodle, articulate hip shifts from the chair for the mooch, and circle the torso for the mess around.",
+      "For children: 'Muddy River Shuffle': Children pretend they are walking through sticky mud along the river, sliding forward on the mooch and hobbling to pull their feet free before giving a loud rear slap on freeze counts."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Solo floor space or coupled linear paths across a dance floor or stage apron."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 220 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Integrate the low hobble step and posterior slap into a continuous stage-ready routine..",
+      "The Black Bottom evolved out of African American social dances, minstrel dance forms, and tent show finale routines in the early 20th-century American South.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 220,
+  "meter": "4/4",
+  "rhythm_pattern": "Syncopated 4/4 with Charleston-derived offbeat accents and ragtime stride pulses",
+  "instruments": [
+   "piano",
+   "cornet",
+   "trumpet",
+   "trombone",
+   "clarinet",
+   "banjo",
+   "tuba",
+   "drums"
+  ],
+  "vocal_style": "Vaudeville-style musical revue vocals or blues vocal refrains",
+  "musical_form": "32-bar verse-chorus form or multi-strain jazz stomp structure",
+  "mood": [
+   "exuberant",
+   "humorous",
+   "syncopated",
+   "provocative",
+   "boisterous"
+  ],
+  "sound_description": "Bright, driving 1920s jazz defined by two-beat ragtime bass patterns, syncopated horn fanfares, and jaunty stride piano lines. The rhythm drives dancers forward with crisp drum accents and sudden pauses tailored for physical comedic breaks.",
+  "listen_before_composing": [
+   "Black Bottom Stomp — Jelly Roll Morton",
+   "Black Bottom — Ray Henderson, Buddy DeSylva, Lew Brown",
+   "Original Black Bottom Dance — Perry Bradford, Gus Horsley",
+   "Black Bottom Stomp / The Chant — Jelly Roll Morton’s Red Hot Peppers (1926)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Black Bottom (dance) (United States). Meter 4/4. Tempo about 220 bpm. Rhythm pattern: Syncopated 4/4 with Charleston-derived offbeat accents and ragtime stride pulses. Instruments: piano, cornet, trumpet, trombone, clarinet, banjo, tuba, drums. Vocal style: Vaudeville-style musical revue vocals or blues vocal refrains. Form: 32-bar verse-chorus form or multi-strain jazz stomp structure. Mood: exuberant, humorous, syncopated, provocative, boisterous. It should sound like this: Bright, driving 1920s jazz defined by two-beat ragtime bass patterns, syncopated horn fanfares, and jaunty stride piano lines. The rhythm drives dancers forward with crisp drum accents and sudden pauses tailored for physical comedic breaks. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 154
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 220
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "During its peak in the mid-1920s, the Black Bottom was danced in theatrical revues, cabarets, and mainstream social ballrooms. On stage, performers such as Ann Pennington wore flapper fringe dresses, short silk skirts, and dance shoes suited for energetic floorwork, while male partners such as Tom Patricola wore tuxedos or tailored stage suits. Stella Doyle, featured on the cover of the 1926 sheet music, represented the cabaret performance style of the era. Later film representations depicted ballrooms crowded with flappers and tuxedo-clad partners executing exuberant hops and slides.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3A%22The_U.S.A._is_Black_Bottom_Crazy%22_%22Let%27s_Do_Black_Bottom%22_%22The_Latest_Dance_Sensation%22_ad_in_The_Film_Daily%2C_Jul-Dec_1926_%28page_1409_crop%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ASinger-actress_Edith_Wilson_performing_the_Black_Bottom_%28dance%29_in_the_London_stage_production_of_Lew_Leslie%27s_%22Blackbirds%22_%281926%29_%28cropped%29.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/%22The_U.S.A._is_Black_Bottom_Crazy%22_%22Let%27s_Do_Black_Bottom%22_%22The_Latest_Dance_Sensation%22_ad_in_The_Film_Daily%2C_Jul-Dec_1926_%28page_1409_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/48/%22The_U.S.A._is_Black_Bottom_Crazy%22_%22Let%27s_Do_Black_Bottom%22_%22The_Latest_Dance_Sensation%22_ad_in_The_Film_Daily%2C_Jul-Dec_1926_%28page_1409_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "New York, Wid's Films and Film Folks, Inc. / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%22The_U.S.A._is_Black_Bottom_Crazy%22_%22Let%27s_Do_Black_Bottom%22_%22The_Latest_Dance_Sensation%22_ad_in_The_Film_Daily%2C_Jul-Dec_1926_%28page_1409_crop%29.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Singer-actress_Edith_Wilson_performing_the_Black_Bottom_%28dance%29_in_the_London_stage_production_of_Lew_Leslie%27s_%22Blackbirds%22_%281926%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/52/Singer-actress_Edith_Wilson_performing_the_Black_Bottom_%28dance%29_in_the_London_stage_production_of_Lew_Leslie%27s_%22Blackbirds%22_%281926%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "NYPL Photo Archives - Helen Armstead-Johnson photograph collection - William Davis, photographer. More metadata at image link https://digitalcollections.nypl.org/items/56650ee0-cfbd-0131-5a8b-58d385a7bbd0 / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASinger-actress_Edith_Wilson_performing_the_Black_Bottom_%28dance%29_in_the_London_stage_production_of_Lew_Leslie%27s_%22Blackbirds%22_%281926%29_%28cropped%29.jpg",
+    "description": "Newspaper clipping with caption \"In the hotsy-totsy cabaret: Miss Edith Wilson in the Black Bottom Dance\""
+   }
+  ],
+  "footage": [
+   {
+    "title": "Black Bottom",
+    "url": "https://archive.org/details/the-real-black-bottom-dance-1927",
+    "year": 1927,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "1926 Perry Bradford sheet music cover showing Stella Doyle",
+   "Flapper fringed skirts swinging during pelvic isolations",
+   "Muddy riverbank imagery contrasting with sparkling Broadway prosceniums",
+   "Vintage 78-RPM shellac records spinning on a phonograph"
+  ],
+  "costume_notes": "During its peak in the mid-1920s, the Black Bottom was danced in theatrical revues, cabarets, and mainstream social ballrooms. On stage, performers such as Ann Pennington wore flapper fringe dresses, short silk skirts, and dance shoes suited for energetic floorwork, while male partners such as Tom Patricola wore tuxedos or tailored stage suits. Stella Doyle, featured on the cover of the 1926 sheet music, represented the cabaret performance style of the era. Later film representations depicted ballrooms crowded with flappers and tuxedo-clad partners executing exuberant hops and slides.",
+  "setting_notes": "Originally an exuberant social and stage tradition in southern African American communities and traveling tent shows, the Black Bottom became an emblem of Jazz Age youth culture and rebellion against social restraint. With its forward pelvic drives, hip rolls, and posterior slapping, conservative commentators and critics viewed it as provocative, daring, and overtly sexualized. The dance provided a commercial platform for African American dancers and choreographers like Billy Pierce, Buddy Bradley, and Freddie Taylor to shape American musical theater.",
+  "map": {
+   "country": "United States",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "38 tutorial(s) of the african-diaspora family studied",
+  "videos_studied": 38,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "rock step",
+   "bend your knees",
+   "quick quick slow",
+   "side step",
+   "have fun",
+   "5-6-7-8-hold",
+   "lets build it up",
+   "now put them together",
+   "bend the knees",
+   "change the weight",
+   "turn on the heels",
+   "keep it small"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "warmup",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a hero video",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Black_Bottom_(dance)",
+  "https://www.wikidata.org/wiki/Q608451",
+  "https://es.wikipedia.org/wiki/Black_bottom",
+  "https://de.wikipedia.org/wiki/Black_Bottom",
+  "https://it.wikipedia.org/wiki/Black_bottom_(danza)"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "db9b7456ffe375792d01328f37cacd0cd7118d2cafbe96ac961d148c4a3d17e1",
+ "hero_checked": null
+}

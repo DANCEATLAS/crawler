@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The teacher provides clear, step-by-step instructions while demonstrating the movements with a partner. He emphasizes the importance of hand placement and timing to ensure the students understand the mechanics of the dance.",
   "language": "English",
@@ -188,15 +188,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-04T20:45:51Z",
+  "asked_at": "2026-12-05T20:10:13Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "American Smooth Ballroom Tango",
     "why": "The video teaches American Smooth Ballroom Tango, a competitive style with specific figures like chasses and rock steps, distinct from the historical Argentine Tango Liso.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "American smooth ballroom tango",
+    "why": "The video teaches American Smooth ballroom tango with figures like rock steps and chasses, which is a different style from Argentine Tango Liso.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
- }
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

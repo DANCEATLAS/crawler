@@ -11,61 +11,74 @@
       "social_formats": []
     },
     "movement_profile": {
-      "arms_and_hands": "Civil: yue flute (left), feather plume (right). Military: shield (left), battleaxe (right).",
-      "difficulty": "beginner",
-      "footwork": "not described in sources",
-      "formation_and_space": "Rows of dancers (64, 36, 16, or 4) based on rank.",
-      "hips_and_torso": "not described in sources",
-      "levels_and_jumps": "not described in sources",
-      "partnering": "not described in sources",
-      "posture": "not described in sources",
-      "signature_moves": [],
-      "tempo_feel": "stately",
-      "what_to_avoid": "not described in sources"
+      "arms_and_hands": "Holding ritual objects: flute and plume (civil) or shield and axe (military).",
+      "difficulty": "intermediate",
+      "footwork": "Slow, deliberate steps synchronized with the pulse of the bells and chimes.",
+      "formation_and_space": "Strict square rows (Yi) in the courtyard, oriented toward the cardinal directions.",
+      "hips_and_torso": "Rigid and upright; no swaying or fluid torso movement described.",
+      "levels_and_jumps": "None; movements are grounded and level.",
+      "partnering": "None; dancers move in unison within a collective formation.",
+      "posture": "Stately and formal, reflecting aristocratic status.",
+      "signature_moves": [
+        {
+          "description": "Dancers hold a flute in the left hand and a feather plume in the right.",
+          "name": "Wenwu (Civil Dance)"
+        },
+        {
+          "description": "Dancers hold a shield in the left hand and a battleaxe in the right.",
+          "name": "Wuwu (Military Dance)"
+        }
+      ],
+      "tempo_feel": "Extremely slow and majestic.",
+      "what_to_avoid": "Avoid excessive rhythmic variety, fluid modern dance aesthetics, or breaking the rigid square formation."
     },
     "music_profile": {
       "instruments": [
-        "Guqin",
-        "Se",
-        "Dizi",
-        "Xiao",
-        "Paixiao",
-        "Chi",
-        "Zhu",
-        "Yu",
-        "Bianqing",
-        "Bianzhong",
-        "Fangxiang",
-        "Xun",
-        "Sheng",
-        "Yu",
-        "Gu"
+        "Bianzhong (bronze bells)",
+        "Bianqing (stone chimes)",
+        "Qin (zither)",
+        "Se (zither)",
+        "Dizi (flute)",
+        "Xiao (flute)",
+        "Sheng (mouth organ)",
+        "Zhu (wooden percussion)",
+        "Yu (wooden tiger)"
       ],
-      "meter": "not described in sources",
+      "meter": "4 to 8 beats per phrase",
       "mood_keywords": [
         "stately",
         "formal",
-        "majestic"
+        "solemn",
+        "monophonic",
+        "rigid"
       ],
-      "musical_form": "monophonic, ceremonial",
-      "reference_recordings": [],
-      "rhythm_pattern": "monophonic with little rhythmic variety",
-      "sound_description": "Slow, stately, monophonic music featuring a wide range of traditional instruments including stone chimes, bronze bells, and various flutes and zithers.",
-      "tempo_bpm": "not described in sources",
-      "vocal_style": "not described in sources"
+      "musical_form": "Divided into Dengge (terrace) and Gongxian (courtyard) ensembles.",
+      "reference_recordings": [
+        {
+          "artist": "Nanhua University",
+          "title": "Nanhua University Yayue Ensemble Performance"
+        }
+      ],
+      "rhythm_pattern": "Monophonic with little rhythmic variety",
+      "sound_description": "A sparse, monophonic soundscape dominated by the clear, sustained tones of stone chimes and bronze bells, punctuated by the sharp strikes of wooden markers and the breathy textures of bamboo flutes.",
+      "tempo_bpm": "",
+      "vocal_style": "Singing included in terrace ensembles, often following the text syllable-by-syllable."
     },
     "teaching": {
       "basic_steps": [
-        "Civil dance: Hold yue flute in left hand and feather plume in right.",
-        "Military dance: Hold shield in left hand and battleaxe in right."
+        "Assume a formal, upright posture representing aristocratic dignity.",
+        "For Civil Dance: Hold the Yue flute in the left hand and the feather plume in the right.",
+        "For Military Dance: Hold the shield in the left hand and the battleaxe in the right.",
+        "Execute slow, deliberate steps in synchronization with the monophonic beat.",
+        "Maintain the square formation (Yi) throughout the sequence."
       ],
-      "formation": "Rows of dancers (e.g., 8x8, 6x6, 4x4) determined by social rank.",
-      "level_notes": "Technique not described in sources.",
-      "rhythm": "Monophonic with little rhythmic variety; 4 to 8 beats per phrase."
+      "formation": "Square grid (Yi) of 2x2, 4x4, 6x6, or 8x8 dancers.",
+      "level_notes": "Focus is on precision, stillness, and ritual intent rather than athletic virtuosity.",
+      "rhythm": "Slow, stately, and monophonic with little rhythmic variety."
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "6f5d563d275d7c6b46cd989f07315a6ecd66a72a9961e7d05326001b45afc649",
+  "fingerprint": "f93cd8a5b60f1a39bea0290eab32b3fa23ce3747f185380abd1358d216121b81",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -73,10 +86,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture, what_to_avoid",
-      "music_structure: meter",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites",
-      "Investigate: What are the specific footwork patterns for the civil and military dances? Evidence needed: Historical dance manuals or modern reconstruction choreography notes."
+      "Investigate: What are the specific footwork patterns for the civil and military dances? Evidence needed: https://en.wikipedia.org/wiki/Yayue"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -92,7 +103,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there archival videos of the 1960s Taiwan Confucian ritual revivals? Evidence needed: https://en.wikipedia.org/wiki/Yayue"
     ]
   },
   "id": "atlas:yayue",
@@ -106,12 +118,21 @@
   "open_questions": [
     {
       "domain": "research",
-      "id": "b62fd47f3d38a12d",
-      "next_evidence": "Historical dance manuals or modern reconstruction choreography notes.",
+      "id": "e592bdc78be94ff8",
+      "next_evidence": "https://en.wikipedia.org/wiki/Yayue",
       "question": "What are the specific footwork patterns for the civil and military dances?",
       "source": "https://en.wikipedia.org/wiki/Yayue",
       "status": "candidate_unreviewed",
-      "why_needed": "To provide actionable movement instructions for learners."
+      "why_needed": "The sources mention 'slow steps' but do not provide the specific floor patterns or weight transfers needed for teaching."
+    },
+    {
+      "domain": "video",
+      "id": "e4a88627d963997f",
+      "next_evidence": "https://en.wikipedia.org/wiki/Yayue",
+      "question": "Are there archival videos of the 1960s Taiwan Confucian ritual revivals?",
+      "source": "https://en.wikipedia.org/wiki/Yayue",
+      "status": "candidate_unreviewed",
+      "why_needed": "To verify the continuity of movement style between the 1960s revival and modern reconstructions."
     }
   ],
   "research_file": "research_results/yayue.json",
@@ -129,6 +150,7 @@
     "https://www.wikidata.org/wiki/Q15056301",
     "https://es.wikipedia.org/wiki/Yayue",
     "https://fr.wikipedia.org/wiki/Yayue",
+    "https://pt.wikipedia.org/wiki/Yayue",
     "https://it.wikipedia.org/wiki/Yayue"
   ],
   "state": "teaching_withheld",

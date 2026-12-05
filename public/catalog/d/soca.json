@@ -351,7 +351,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -361,115 +361,71 @@
    {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
    "posture": "performance",
    "arms": "performance",
    "signature_moves": "performance",
-   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
   {
-   "youtube_id": "NWnn2c8plbs",
-   "url": "https://www.youtube.com/watch?v=NWnn2c8plbs",
-   "title": "SOCA WORKOUT | EASY TO FOLLOW | 20 MINUTES | FUN CARDIO",
-   "channel": "Tara's body",
-   "analysed_on": "2026-11-27",
-   "level": "beginner",
-   "language": "French",
-   "counting_scheme": "1-2-3-4",
+   "youtube_id": "UJ9OUu35igU",
+   "url": "https://www.youtube.com/watch?v=UJ9OUu35igU",
+   "title": "MR KILLA OIL IT - SOCA DANCE CLASS | CARNIVAL VIBES",
+   "channel": "Zaiah Arts",
+   "analysed_on": "2026-12-05",
+   "level": "mixed",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
    "parts": [
     {
-     "t": "0:12",
-     "seconds": 12,
-     "segment": "warmup",
-     "note": "Head rolls, upper body warm-up and stretches"
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "Group dancing together to music"
     },
     {
-     "t": "0:26",
-     "seconds": 26,
-     "segment": "breakdown",
-     "note": "Introducing head and neck movements"
-    },
-    {
-     "t": "0:47",
-     "seconds": 47,
+     "t": "0:06",
+     "seconds": 6,
      "segment": "follow_along",
-     "note": "Cardio dance workout routine sequence"
-    },
-    {
-     "t": "1:17",
-     "seconds": 77,
-     "segment": "other",
-     "note": "Hip isolation and waistline movement practice"
-    },
-    {
-     "t": "1:56",
-     "seconds": 116,
-     "segment": "warmup",
-     "note": "Floor stretches and lunges"
-    },
-    {
-     "t": "3:33",
-     "seconds": 213,
-     "segment": "follow_along",
-     "note": "High knees and repeating dance combinations"
+     "note": "Participants following the instructor in the studio"
     }
    ],
    "steps": [
     {
-     "name": "Coup de genou",
+     "name": "wine",
      "counts": "1-2-3-4",
-     "description": "Knee raise with arm coordination"
+     "description": "Rhythmic hip and waist circular movements"
     }
    ],
    "cues": [
-    "Let's go",
-    "Ici",
-    "Encore",
-    "Et les deux"
+    "wine",
+    "oil it"
    ],
-   "safety": [
-    "Même à la maison, vous pouvez mettre des chaussures"
-   ],
-   "teacher_style": "The instructor guides an energetic, continuous follow-along workout session outdoors on sand. She demonstrates moves directly while maintaining constant vocal motivation and pacing.",
-   "distinctive_method": "Integrating traditional dance aerobic conditioning directly onto an outdoor sandy surface with no prior slow breakdown.",
+   "teacher_style": "The instructor leads a high-energy group dance class with enthusiastic encouragement. She dances alongside and amongst the participants to music.",
+   "distinctive_method": "A continuous follow-along group class format set to music without verbal breakdowns.",
    "what_works": [
-    "Continuous energetic demonstration",
-    "Clear visual cues and counting"
+    "Clear visual demonstration by the instructor",
+    "Energetic group environment"
    ],
    "what_hinders": [
-    "No slow breakdown of steps before starting"
+    "No verbal breakdown or slow practice shown in the clip"
    ],
    "evidence": [
     {
      "start_s": 0,
-     "end_s": 14,
-     "topic": "teaching",
-     "observation": "Instructor standing on sandy beach welcoming viewers with hands in prayer position",
-     "viewpoint": "front, unknown mirror",
-     "cannot_infer": "audio is spoken instruction in French",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 26,
-     "end_s": 34,
+     "end_s": 10,
      "topic": "movement",
-     "observation": "Instructor counts out loud while demonstrating head rolls to the side",
-     "viewpoint": "front, unknown mirror",
-     "cannot_infer": "exact muscular tension",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 47,
-     "end_s": 54,
-     "topic": "movement",
-     "observation": "Instructor shifts weight side to side with arm swings",
-     "viewpoint": "front, unknown mirror",
-     "cannot_infer": "precise foot placement under sand",
+     "observation": "Group of dancers performing hip and waist wining movements in a studio setting",
+     "viewpoint": "front view with mirror reflection, unknown if mirrored",
+     "cannot_infer": "exact footwork or weight shifts due to wide angle and speed",
      "verification": "model_candidate"
     }
    ],
@@ -551,6 +507,6 @@
   "polished": false,
   "file": "episodes/soca.json"
  },
- "fingerprint": "959267bc6eccddc2",
- "updated": "2026-12-02"
+ "fingerprint": "5e980779efc84fc5",
+ "updated": "2026-12-05"
 }

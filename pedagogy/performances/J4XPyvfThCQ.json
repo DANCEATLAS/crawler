@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "an outdoor paved public plaza in front of a historic building, with many onlookers sitting and standing",
   "dancers": "a large group of mixed couples and individual dancers of various ages, including teenagers, adults, and seniors",
@@ -59,5 +59,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:11:13Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "social ballroom-style dancing to cumbia music",
+    "why": "The video shows couples in closed ballroom embrace, whereas traditional Cumbia is a courtship dance where partners do not touch.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "modern popular cumbia social dancing in a plaza",
+    "why": "Couples dance in a closed ballroom hold with casual clothes, unlike the traditional courting circle with candles and skirts.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

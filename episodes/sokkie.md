@@ -1,6 +1,6 @@
 # Sokkie — episode pack
 
-*Status: draft · built 2026-12-04 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage
 
@@ -336,10 +336,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Source: 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: push with the palm; use your right arm; slightly activate the arm; keep shuffling; push your partner out; send your partner out; keep maintaining that same rhythm; weight on my toes; keep your feet on the ground; natural sway
-Common mistakes the studied teachers name: using your left arm to do the leading work; extending too much and losing grip; follower is too floppy and has to catch up with her arm; partner is too stiff with a stiff arm; partner feels like yanking each other; walking instead of shuffling; shifting shoulders back and forth or up and down
+Cues: push with the palm; use your right arm; slightly activate the arm; keep shuffling; push your partner out; send your partner out; keep maintaining that same rhythm; send her out; hand behind my back; step across; lift left arm; weight on my toes
+Common mistakes the studied teachers name: using your left arm to do the leading work; extending too much and losing grip; follower is too floppy and has to catch up with her arm; partner is too stiff with a stiff arm; partner feels like yanking each other; indicating too late to the follower about grabbing the hand; yanking partner around and dislocating shoulders; doing the move too fast too soon; finishing with an uncontrolled dip; walking instead of shuffling; shifting shoulders back and forth or up and down
 
 Sources (2): https://en.wikipedia.org/wiki/Sokkie; https://www.wikidata.org/wiki/Q7555120

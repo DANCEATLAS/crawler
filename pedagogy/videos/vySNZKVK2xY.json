@@ -115,5 +115,66 @@
   ],
   "distinctive_method": "The teacher focuses exclusively on hand movements, emphasizing the importance of hand placement relative to the face."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-05T19:55:51Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:16",
+      "name": "wrist relaxation",
+      "counts": "",
+      "feet": "out of frame",
+      "body": "relax hands and make wrists really relaxed while keeping fingers open"
+     },
+     {
+      "t": "0:25",
+      "name": "cross and open arms",
+      "counts": "",
+      "feet": "out of frame",
+      "body": "cross and open arms around face, keeping hands around the face"
+     },
+     {
+      "t": "0:40",
+      "name": "shoulder touching",
+      "counts": "",
+      "feet": "out of frame",
+      "body": "alternate right and left hands touching shoulders"
+     },
+     {
+      "t": "1:09",
+      "name": "arm trowels",
+      "counts": "",
+      "feet": "out of frame",
+      "body": "trowel arms outside and inside, bringing wrists to front and straightening elbows"
+     }
+    ],
+    "pattern": "A series of basic Vogue fem hand movements and arm positions practiced sequentially.",
+    "cannot_tell": "feet are out of frame throughout the tutorial",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "pop-pop-pop-pop",
+    "steps": [],
+    "pattern": "The steps are variations of arm movements that can be combined and repeated in any order.",
+    "cannot_tell": "The feet are not visible in the video, and the speed of the movements is not specified.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

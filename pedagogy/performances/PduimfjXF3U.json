@@ -42,5 +42,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:12:27Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Sherpa community performing a traditional Syabru circle dance in traditional attire.",
+    "why": "The video features the characteristic communal circle formation, traditional Sherpa attire, and the use of a stringed lute, consistent with the Syabru dance description.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

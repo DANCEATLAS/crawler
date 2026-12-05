@@ -1,13 +1,107 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex emotional interpretation",
+          "Heavy jewelry that may fall off",
+          "Long dresses that could cause tripping"
+        ],
+        "counts": "Use the 4/4 rhythm with simple 'Down-Down-Up' hip patterns.",
+        "duration_minutes": "15",
+        "game_version": "A 'Statue' game where children must dance with 'heavy feet' to the music and freeze during the silent gaps in the taqsim."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid shimmies that may cause dizziness",
+          "Floor work or splits",
+          "Sharp twisting of the spine"
+        ],
+        "counts": "Focus on the 1 and 3 'Dum' beats for stability.",
+        "seated_version": "Perform hip lifts and torso isolations while seated in a firm chair, focusing on the rhythmic 'Dum' and 'Tek' accents.",
+        "standing_version": "Maintain a grounded stance with feet wider apart for balance; use a chair or barre for support during hip drops.",
+        "tempo_and_range": "Keep movements small and internal; maintain a consistent slow-to-medium tempo."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Limited use; arms are kept simple and do not distract from the hips",
+      "difficulty": "intermediate",
+      "footwork": "Minimal travel; steps are small and keep the dancer in place",
+      "formation_and_space": "Solo performance in a small, confined space",
+      "hips_and_torso": "Primary focus on hip movements, including drops, lifts, and shimmies",
+      "levels_and_jumps": "Low levels; no jumps; some variants (Shamadan) include floor work like splits",
+      "partnering": "None (solo), though it involves a close musical dialogue with the lead instrumentalist",
+      "posture": "Relaxed, heavy, and strongly connected to the ground; stationary",
+      "signature_moves": [
+        {
+          "description": "A heavy, downward accent of the hip that emphasizes the connection to the floor",
+          "name": "Baladi Hip Drop",
+          "name_en": "Baladi Hip Drop"
+        },
+        {
+          "description": "Quick, staccato movements performed to the fast off-beat accents of the final musical section",
+          "name": "Tet",
+          "name_en": "Fast Finale"
+        }
+      ],
+      "tempo_feel": "Starts with a slow, fluid feel and transitions to a fast, staccato 'tet' finale",
+      "what_to_avoid": "Avoid excessive arm movements or 'light' balletic steps that break the grounded, earthy aesthetic"
+    },
+    "music_profile": {
+      "instruments": [
+        "Accordion",
+        "Tabla (Darbuka)",
+        "Saxophone",
+        "Ney",
+        "Mizmar",
+        "Rubaba"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "melancholic",
+        "grounded",
+        "soulful",
+        "earthy",
+        "nostalgic"
+      ],
+      "musical_form": "Baladi Taqsim (Improvisation progression)",
+      "reference_recordings": [
+        {
+          "artist": "Traditional",
+          "title": "That il Shibbak"
+        },
+        {
+          "artist": "Traditional",
+          "title": "Hassan ya Koulli"
+        }
+      ],
+      "rhythm_pattern": "D-D---T-D---T--- (Masmoudi Sogheir)",
+      "sound_description": "A soulful blend of traditional Egyptian folk instruments and urban additions like the accordion. It typically begins with a slow, melodic instrumental improvisation (taqsim) and builds through call-and-response sections into a fast, percussive finale.",
+      "tempo_bpm": "Variable (starts slow, ends fast)",
+      "vocal_style": "Traditional songs with verse-chorus structure; can be male or female vocals"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Establish a grounded stance with knees slightly soft and weight distributed through the whole foot",
+        "Execute internal hip drops and lifts while keeping the upper body relatively still",
+        "Perform small, rhythmic steps that stay close to the center of gravity",
+        "Incorporate 'shimmies' (vibrations) of the hips while maintaining the heavy, relaxed feeling",
+        "Respond to the 'Dum' and 'Tek' beats of the Masmoudi Sogheir rhythm with sharp or fluid hip accents"
+      ],
+      "formation": "Solo",
+      "level_notes": "Beginners should focus on the 'heavy' feeling and isolation of the hips before attempting the complex musicality of a taqsim improvisation.",
+      "rhythm": "Masmoudi Sogheir (D-D---T-D---T---)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "bfe942b90924e4c68378a7d4e14d564c230645a64bf6458b61a6bdcbc234d284",
+  "fingerprint": "a66c96e4ab1c8c1d0c97faf47144e4de574df481c49b006d52efe6181978475e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +109,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific 'traditional structures' for each section of a baladi taqsim mentioned in the sources? Evidence needed: https://en.wikipedia.org/wiki/Baladi"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +126,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there specific instructional videos demonstrating the 'tet' staccato accents in the final section of a baladi taqsim? Evidence needed: https://en.wikipedia.org/wiki/Baladi"
     ]
   },
   "id": "atlas:baladi",
@@ -45,8 +138,27 @@
   ],
   "music_options": [],
   "name": "Baladi",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "c71078accddc62c1",
+      "next_evidence": "https://en.wikipedia.org/wiki/Baladi",
+      "question": "Are there specific instructional videos demonstrating the 'tet' staccato accents in the final section of a baladi taqsim?",
+      "source": "https://en.wikipedia.org/wiki/Baladi",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately teach the transition from fluid to staccato movement required for the finale."
+    },
+    {
+      "domain": "research",
+      "id": "e0f746a7fd7fe0ea",
+      "next_evidence": "https://en.wikipedia.org/wiki/Baladi",
+      "question": "What are the specific 'traditional structures' for each section of a baladi taqsim mentioned in the sources?",
+      "source": "https://en.wikipedia.org/wiki/Baladi",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions sections have a traditional structure but does not define the rules for each, which is necessary for teaching improvisation."
+    }
+  ],
+  "research_file": "research_results/baladi.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +170,9 @@
   "slug": "baladi",
   "sources": [
     "https://en.wikipedia.org/wiki/Baladi",
-    "Source: Baladi on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Baladi"
+    "https://www.wikidata.org/wiki/Q804596",
+    "https://de.wikipedia.org/wiki/Baladi",
+    "https://it.wikipedia.org/wiki/Baladi"
   ],
   "state": "researching",
   "video_evidence": [

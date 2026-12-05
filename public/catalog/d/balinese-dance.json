@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "balinese-dance",
  "name": "Balinese dance",
- "state": "listed",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -12,11 +12,13 @@
   "name": "Balinese dance",
   "country": "Indonesia",
   "country_code": "ID",
+  "flag_emoji": "🇮🇩",
   "region": "Bali",
+  "family": "ritual-sacred",
   "era": "Ancient tradition; three genres UNESCO-inscribed 2015",
-  "tagline": "Umbrella tradition of Bali's sacred and secular dances",
-  "profile": "Balinese dance is an ancient tradition central to the religious and artistic expression of the Balinese people, characterized by dynamic, angular and intensely expressive movement of fingers, hands, head and eyes (Wikipedia). This is the umbrella/parent category encompassing specific dances such as legong, baris, kecak and the ritual Sanghyang Dedari. Most are connected to Balinese Hindu or animist ritual. UNESCO classifies traditional Balinese dance into three genres: Wali (sacred temple dances), Bebali (semi-sacred ceremonial dances) and Balih-balihan (secular entertainment dances).",
-  "insight": "The three genres of traditional dance in Bali - represented by nine dances including Rejang, Sanghyang Dedari, Baris Upacara, Topeng Sidakarya, Gambuh, Wayang Wong and Legong - were inscribed on UNESCO's Representative List on 2 December 2015 (10.COM, Windhoek, Namibia) (UNESCO; Jakarta Post).",
+  "tagline": "A dynamic, angular tradition of expressive mudras and rhythmic gamelan coordination",
+  "profile": "Balinese dance is an ancient tradition central to the religious and artistic identity of the Balinese people, characterized by dynamic, angular movements and intense facial expressions. The practice is deeply integrated with Balinese Hinduism, where dance accompanies the perpetual dissolving and reforming of the world. In 2015, UNESCO recognized three distinct genres: Wali (sacred), Bebali (semi-sacred), and Balih-balihan (entertainment). These genres encompass a wide variety of forms, from the trance-inducing Sanghyang Dedari to the heroic Baris war dances and the refined Legong.",
+  "insight": "Balinese dancers are taught to dance with their hands before they can walk, beginning official training at age seven to master the intricate coordination of eyes, fingers, and feet.",
   "aliases": [
    "Tarian Bali",
    "Igelan Bali",
@@ -31,14 +33,20 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Balinese_dance",
-   "https://ich.unesco.org/en/RL/three-genres-of-traditional-dance-in-bali-00617"
+   "https://ich.unesco.org/en/RL/three-genres-of-traditional-dance-in-bali-00617",
+   "https://www.wikidata.org/wiki/Q713965",
+   "https://es.wikipedia.org/wiki/Danza_balinesa",
+   "https://pt.wikipedia.org/wiki/Dança_balinesa",
+   "https://de.wikipedia.org/wiki/Balinesischer_Tanz",
+   "https://archive.org/details/20131117program"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Balinese_dance",
+  "wikidata_qid": "Q713965",
   "unesco": true,
   "hero_video_youtube_id": "8AVLwWfGju4",
   "lat": -8.34,
   "lng": 115.09,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_albums": [
    {
@@ -52,6 +60,114 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-05T19:13:38Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Balinese dance is an ancient performance tradition that serves as a primary vehicle for religious and artistic expression on the island of Bali. It is defined by a dynamic and angular aesthetic, where every movement of the fingers, hands, head, and eyes carries specific narrative or symbolic weight. The tradition is not a single style but a complex ecosystem of genres categorized by their ritual function. The most sacred tier, known as Wali, includes dances like the Rejang and Sanghyang Dedari, which are performed in the inner courtyards of temples to invoke spirits or counteract negative supernatural forces. These dances often involve trance states, where performers are believed to be possessed by benevolent hyang spirits.\n\nThe second tier, Bebali, consists of semi-sacred ceremonial dances such as the Gambuh dance-drama and Topeng Sidhakarya mask dances. These serve as accompaniment to rituals, bridging the gap between the divine and the human. The third tier, Balih-balihan, encompasses secular entertainment such as the popular Legong Kraton and the social Joged Bumbung. Despite their entertainment value, many of these dances still draw from epic Hindu literatures like the Mahabharata and Ramayana. A recurring motif in Balinese performance is the battle between Barong, a lion-like creature representing good, and Rangda, a witch representing evil. Rather than a final defeat of evil, these performances typically conclude in a restoration of balance between the two opposing forces.\n\nTechnique in Balinese dance is rigorous and begins in early childhood. Movements are precisely synchronized with the rhythms of the gamelan, a percussive musical ensemble. Dancers must coordinate multiple levels of articulation, from the subtle shifting of the eyes to the specific placement of the feet. The basic posture, known as agem, is characterized by an asymmetrical tilt of the body's vertical axis. In male roles, particularly the 'rudo' or coarse characters, the posture involves a wide opening of the arms and legs, while refined female roles utilize more closed, 90-degree angles with the wrists flexed backward. While Balinese dance shares the use of mudras (codified hand gestures) with Indian classical traditions, the Balinese forms have evolved into a distinct ornamental style that emphasizes delicate complexity and rhythmic precision.",
+  "album_candidates": [
+   {
+    "title": "Rare Balinese court music and dance",
+    "artist": "Mekar Bhuana",
+    "source": "https://archive.org/details/20131117program",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Bali-Danse_0705a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Bali-Danse_0705a.jpg/1280px-Bali-Danse_0705a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3504,
+    "height": 2336,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0705a.jpg",
+    "description": "Bali Ubud Jeune danseur"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3504,
+    "height": 2336,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "description": "bali ubud danseur"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Bali-Danse_0721a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Bali-Danse_0721a.jpg/1280px-Bali-Danse_0721a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3504,
+    "height": 2336,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0721a.jpg",
+    "description": "bali ubud danse du kesak"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Bali-Danse_0726a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Bali-Danse_0726a.jpg/1280px-Bali-Danse_0726a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3504,
+    "height": 2336,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0726a.jpg",
+    "description": "Bali route d'Ubud danseur de la danse du barong"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Angklung_%282315119130%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Angklung_%282315119130%29.jpg/1280px-Angklung_%282315119130%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1417,
+    "height": 946,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "dicky satarman from bandung, indonesia / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAngklung_%282315119130%29.jpg",
+    "description": "Angklung."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/17_Years_of_Sekar_Jepun_2014-11-01_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/17_Years_of_Sekar_Jepun_2014-11-01_01.jpg/1280px-17_Years_of_Sekar_Jepun_2014-11-01_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2765,
+    "height": 4048,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Crisco 1492 / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A17_Years_of_Sekar_Jepun_2014-11-01_01.jpg",
+    "description": "Sanata Dharma University's Sekar Jepun, a Balinese dance troupe, celebrates its 17th anniversary. Shown here is poet Monika N. Arundhati, who danced the Legong Bapang Saba."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/17_Years_of_Sekar_Jepun_2014-11-01_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/17_Years_of_Sekar_Jepun_2014-11-01_03.jpg/1280px-17_Years_of_Sekar_Jepun_2014-11-01_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2765,
+    "height": 4147,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Crisco 1492 / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A17_Years_of_Sekar_Jepun_2014-11-01_03.jpg",
+    "description": "Sanata Dharma University's Sekar Jepun, a Balinese dance troupe, celebrates its 17th anniversary.  Here the Legong Bapang Saba is danced."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/17_Years_of_Sekar_Jepun_2014-11-01_32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/17_Years_of_Sekar_Jepun_2014-11-01_32.jpg/1280px-17_Years_of_Sekar_Jepun_2014-11-01_32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2329,
+    "height": 1553,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Crisco 1492 / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A17_Years_of_Sekar_Jepun_2014-11-01_32.jpg",
+    "description": "Sanata Dharma University's Sekar Jepun, a Balinese dance troupe, celebrates its 17th anniversary. Here the Oleg dance is performed."
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Wali dances are sacred and traditionally performed only in temples; certain movements, such as holding a ceremonial dulang below the shoulders, are considered improper for sacred contexts.",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
    "verdict": "pass",
@@ -64,59 +180,234 @@
    "kecak"
   ]
  },
- "performances": [
-  {
-   "youtube_id": "8AVLwWfGju4",
-   "url": "https://www.youtube.com/watch?v=8AVLwWfGju4",
-   "analysed_on": "2026-11-25",
-   "observation": {
-    "setting": "on a wooden stage decorated with traditional Balinese floral arrangements, offerings, and umbrellas, in front of an ornate temple gateway with stone guardian statues; musicians seated on the right side",
-    "dancers": "two female dancers, performing as a pair",
-    "formation_and_space": "symmetric side-by-side positioning, mirroring each other's movements across the stage space",
-    "posture": "low, wide stance with deep knee bends, torso upright with pronounced lower back curve and chest lifted",
-    "footwork": "frequent quick shuffles and steps on the balls of the feet coordinated with rapid percussive changes in weight; precise rhythmic foot placement matching the gamelan beats",
-    "arms_and_hands": "arms held wide with elbows bent at shoulder height, wrists flexed sharply, and fingers articulated in expressive gestures (mudras); holding traditional gold folding fans in one hand",
-    "hips_and_torso": "sharp lateral hip shifts and torso twists, matching the angular movements of head and eyes",
-    "partnering": "none; independent synchronized movement",
-    "levels_jumps_turns": "transitions between standing in deep plié and kneeling low to the ground; subtle turns and pivots without jumps",
-    "costume_and_props": "ornate gold and purple patterned traditional Balinese dance costumes with elaborate collars and long sashes (stagen), elaborate gilded headdresses adorned with yellow and white flowers, heavy makeup with expressive eyebrow styling; holding gold folding fans",
-    "cannot_infer": "exact subtleties of footwork articulation and fast toe-heel weight shifts obscured by distance and stage lighting",
-    "music_heard": {
-     "instruments": [
-      "gamelan percussion ensemble",
-      "gongs",
-      "drums",
-      "cymbals"
-     ],
-     "vocals": "none",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 21,
-      "end_s": 28,
-      "what": "dancers enter from the gateway in a low, wide squat, arms extended wide with fluttering fan gestures and rapid eye movements"
-     },
-     {
-      "start_s": 36,
-      "end_s": 47,
-      "what": "synchronous descent to a low kneeling position while keeping fans and fingers articulating sharply to the music"
-     },
-     {
-      "start_s": 130,
-      "end_s": 145,
-      "what": "prolonged kneeling sequence with intricate hand articulation and sharp head turns to right and left"
-     }
-    ]
+ "profile": {
+  "sections": {
+   "origins_and_history": "Balinese dance is an ancient tradition rooted in Balinese Hinduism and animist folk rituals. It has historically served as an accompaniment to the spiritual cycles of the world, personified through figures like Durga and Shiva. In the early 20th century, specific forms like the Legong Condong were developed for the pleasure of royal families. The tradition gained international formal recognition in 2015 when UNESCO inscribed three genres and nine specific dances onto the Representative List of the Intangible Cultural Heritage of Humanity.",
+   "how_it_is_danced": "The dance is performed with a focus on 'agem', a basic asymmetrical posture where the body weight shifts between legs. Dancers use intense eye movements and intricate finger gestures. Movements are angular and dynamic, reflecting the percussive layers of the gamelan music. In refined roles, arms are flexed at 90-degree angles with wrists lower than elbows and hands flexed back. Male 'rudo' characters use wider stances and more open arm positions. The coordination involves the face, eyes, hands, arms, hips, and feet moving in sync with specific percussive cues.",
+   "music_and_instruments": "The primary accompaniment is the gamelan, a traditional percussive ensemble specific to Bali and Java. The music consists of layers of percussive sounds that the dancer must reflect through bodily articulation. Some forms, like the Kecak, replace the instrumental gamelan with a 'monkey chant' performed by a large chorus of men. In social dances like Joged Bumbung, the music provides a rhythmic backdrop for couple interactions.",
+   "costume_and_setting": "Costumes vary by genre: Wali dances like Rejang feature young women in traditional ceremonial dress, while Topeng involves the use of masks to represent different characters or spirits. The setting is often dictated by the dance's sacredness; Wali dances are traditionally restricted to temple inner courtyards, while newer choreographies like Tari Sekar Jagat are performed in more public or tourist-oriented spaces. Sacred objects like the 'dulang' (a ceremonial pedestal) are featured, with their height relative to the body indicating the level of sanctity.",
+   "occasions_and_meaning": "Dances are performed for temple ceremonies, harvest seasons, and to restore spiritual balance during epidemics. The Barong and Rangda dramas represent the struggle between good and evil, aiming for harmony rather than total victory. Social dances like Joged Bumbung are performed for entertainment on important days, while welcoming dances like Pendet are used to greet guests or precede temple offerings.",
+   "notable_figures": "The sources mention Putu Evie Suyadnyani as a contemporary dancer and teacher who performs Legong Condong and works to document rare Balinese court music and dance through the Mekar Bhuana center.",
+   "regional_variants": "Variants are often tied to specific districts: Rejang is associated with Klungkung, Sanghyang Dedari with Karangasem, Baris Upacara with Bangli, Topeng Sidhakarya with Tabanan, Gambuh with Gianyar, and Wayang Wong and Joged Bumbung with Buleleng.",
+   "lineage": "Balinese dance shares historical roots with Indian dance traditions, particularly in the use of mudras, though it has developed its own unique codified system. It is closely related to Javanese dance but maintains distinct angularity and tempo. Specific dances like Legong Kraton evolved from earlier forms such as Sanghyang Dedari and Gambuh."
+  },
+  "claims": [
+   {
+    "text": "Balinese dance is characterized by dynamic, angular, and intensely expressive movements of the fingers, hands, head, and eyes.",
+    "source": "https://en.wikipedia.org/wiki/Balinese_dance"
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "text": "UNESCO recognized three genres of traditional Balinese dance in 2015.",
+    "source": "https://en.wikipedia.org/wiki/Balinese_dance"
+   },
+   {
+    "text": "The basic body position, agem, involves an asymmetrical tilt of the body's vertical axis.",
+    "source": "https://es.wikipedia.org/wiki/Danza_balinesa"
+   },
+   {
+    "text": "Training for Balinese dancers officially begins as young as seven years old.",
+    "source": "https://en.wikipedia.org/wiki/Balinese_dance"
+   },
+   {
+    "text": "The battle between Barong and Rangda represents a balance of forces rather than a defeat of evil.",
+    "source": "https://en.wikipedia.org/wiki/Balinese_dance"
+   },
+   {
+    "text": "Legong Condong is considered one of the most difficult Balinese female dances.",
+    "source": "https://archive.org/details/20131117program"
    }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Bali-Danse 0705a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Bali-Danse_0705a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Bali-Danse_0705a.jpg/1280px-Bali-Danse_0705a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3504,
+    "height": 2336,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Yves Picq http://veton.picq.fr",
+    "description": "Bali Ubud Jeune danseur",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0705a.jpg",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Bali-Danse 0710a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3504,
+    "height": 2336,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Yves Picq http://veton.picq.fr",
+    "description": "bali ubud danseur",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Bali-Danse 0721a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Bali-Danse_0721a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Bali-Danse_0721a.jpg/1280px-Bali-Danse_0721a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3504,
+    "height": 2336,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Yves Picq http://veton.picq.fr",
+    "description": "bali ubud danse du kesak",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0721a.jpg",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Bali-Danse 0726a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Bali-Danse_0726a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Bali-Danse_0726a.jpg/1280px-Bali-Danse_0726a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3504,
+    "height": 2336,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Yves Picq http://veton.picq.fr",
+    "description": "Bali route d'Ubud danseur de la danse du barong",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0726a.jpg",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Angklung (2315119130).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Angklung_%282315119130%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Angklung_%282315119130%29.jpg/1280px-Angklung_%282315119130%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1417,
+    "height": 946,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "dicky satarman from bandung, indonesia",
+    "description": "Angklung.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAngklung_%282315119130%29.jpg",
+    "attribution": "dicky satarman from bandung, indonesia / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:17 Years of Sekar Jepun 2014-11-01 01.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/17_Years_of_Sekar_Jepun_2014-11-01_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/17_Years_of_Sekar_Jepun_2014-11-01_01.jpg/1280px-17_Years_of_Sekar_Jepun_2014-11-01_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2765,
+    "height": 4048,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Crisco 1492",
+    "description": "Sanata Dharma University's Sekar Jepun, a Balinese dance troupe, celebrates its 17th anniversary. Shown here is poet Monika N. Arundhati, who danced the Legong Bapang Saba.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A17_Years_of_Sekar_Jepun_2014-11-01_01.jpg",
+    "attribution": "Crisco 1492 / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:17 Years of Sekar Jepun 2014-11-01 03.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/17_Years_of_Sekar_Jepun_2014-11-01_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/17_Years_of_Sekar_Jepun_2014-11-01_03.jpg/1280px-17_Years_of_Sekar_Jepun_2014-11-01_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2765,
+    "height": 4147,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Crisco 1492",
+    "description": "Sanata Dharma University's Sekar Jepun, a Balinese dance troupe, celebrates its 17th anniversary.  Here the Legong Bapang Saba is danced.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A17_Years_of_Sekar_Jepun_2014-11-01_03.jpg",
+    "attribution": "Crisco 1492 / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:17 Years of Sekar Jepun 2014-11-01 32.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/17_Years_of_Sekar_Jepun_2014-11-01_32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/17_Years_of_Sekar_Jepun_2014-11-01_32.jpg/1280px-17_Years_of_Sekar_Jepun_2014-11-01_32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2329,
+    "height": 1553,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Crisco 1492",
+    "description": "Sanata Dharma University's Sekar Jepun, a Balinese dance troupe, celebrates its 17th anniversary. Here the Oleg dance is performed.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A17_Years_of_Sekar_Jepun_2014-11-01_32.jpg",
+    "attribution": "Crisco 1492 / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "Variable",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Layers of percussive sounds reflecting multiple levels of articulation",
+   "instruments": [
+    "Gamelan",
+    "Voice (in Kecak and Janger)"
+   ],
+   "vocal_style": "Chanting (Kecak) or traditional Balinese vocal singing",
+   "musical_form": "Cyclical percussive layers",
+   "mood_keywords": [
+    "dynamic",
+    "heroic",
+    "sacred",
+    "lively"
+   ],
+   "reference_recordings": [
+    {
+     "title": "O Gamelan",
+     "artist": "José Evangelista"
+    }
+   ],
+   "sound_description": "A complex ensemble of percussive bronze instruments (gamelan) creating interlocking rhythmic patterns that dictate the dancer's movements."
+  },
+  "episode_brief": {
+   "title_hook": "The Language of the Eyes",
+   "logline": "Discover how Balinese children master a complex language of gestures where every finger flick and eye dart tells a story of gods and demons.",
+   "beats": [
+    "A 7-year-old student begins their first official lesson in a village pavilion.",
+    "Close-up on the 'seledet' eye movement synchronized with a sudden gamelan strike.",
+    "The contrast between the 'refined' Legong and the 'heroic' Baris movements.",
+    "A community preparing for a Barong vs. Rangda performance to restore village balance.",
+    "The transformation of a dancer entering a trance state in Sanghyang Dedari.",
+    "A modern performance of Tari Sekar Jagat showing how the tradition adapts for today."
+   ],
+   "visual_motifs": [
+    "Gold-leafed headdresses",
+    "The flickering eyes of a dancer",
+    "The bronze surfaces of the gamelan",
+    "Incense smoke in a temple courtyard"
+   ],
+   "music_cue": "A sudden, sharp 'gong' followed by rapid, interlocking metallophone patterns."
+  },
+  "connections": [
+   {
+    "name": "Javanese dance",
+    "relation": "sibling",
+    "note": "Both share the use of gamelan and mudras, though Balinese is generally more angular and faster."
+   },
+   {
+    "name": "Legong",
+    "relation": "child",
+    "note": "A refined entertainment dance that developed from the sacred Sanghyang Dedari and Gambuh."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-05T19:13:38Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 6,
+  "of": 6,
+  "via": {
+   "study_video": "performance"
   }
- ],
- "fingerprint": "2011e6553779166d",
- "updated": "2026-11-25"
+ },
+ "teaching_withheld": "Wali dances are sacred and traditionally performed only in temples; certain movements, such as holding a ceremonial dulang below the shoulders, are considered improper for sacred contexts.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 3,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/balinese-dance.json"
+ },
+ "fingerprint": "e1f004049e4c5336",
+ "updated": "2026-12-05"
 }

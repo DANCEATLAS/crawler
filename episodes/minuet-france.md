@@ -1,6 +1,6 @@
 # Minuet — episode pack
 
-*Status: draft · built 2026-12-04 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Reverence (bow) to partner and audience.
 NARRATION: Demi-coupé (knee bend) on the upbeat.
-NARRATION: Count it: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count it: 1-2-3-4-5-6.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.
+NARRATION: Count: 1-2-3-4-5-6. The meter is 3/4.
 NARRATION: Rhythm pattern: Moderate triple meter, often beginning on an upbeat..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -118,10 +118,10 @@ NARRATION: Step 1: Reverence (bow) to partner and audience.
 NARRATION: Step 2: Demi-coupé (knee bend) on the upbeat.
 NARRATION: Footwork from the sources: Pas de menuet (four steps over six beats), demi-coupé, pas élevé.
 NARRATION: Drill: Weight shifting to the beat.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 6
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Pas de menuet (four steps over six beats).
@@ -129,7 +129,7 @@ NARRATION: Step 4: Z-pattern floor path.
 NARRATION: Drill: Basic demi-coupé practice.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -147,7 +147,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the arm gestures and torso movements while seated. · For children: Z-pattern walking game with music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: 1-2-3-4-5-6.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 60 bpm
@@ -177,7 +177,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.
+NARRATION: Count: 1-2-3-4-5-6. The meter is 3/4.
 NARRATION: Rhythm pattern: Moderate triple meter, often beginning on an upbeat..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -187,10 +187,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hand-giving (right, left, both).
 NARRATION: Drill: Walking the Z-path.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 6
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pas de menuet: A sequence of four steps distributed over six beats.
@@ -199,7 +199,7 @@ NARRATION: Drill: Partner coordination.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -217,7 +217,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the arm gestures and torso movements while seated. · For children: Z-pattern walking game with music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: 1-2-3-4-5-6.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Rectangular area, Z-pattern floor path.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 60 bpm
@@ -247,7 +247,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.
+NARRATION: Count: 1-2-3-4-5-6. The meter is 3/4.
 NARRATION: Rhythm pattern: Moderate triple meter, often beginning on an upbeat..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -258,10 +258,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Z-pattern floor path.
 NARRATION: Step 2: Hand-giving (right, left, both).
 NARRATION: Drill: Adding arm carriage.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 6
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pas de menuet: A sequence of four steps distributed over six beats.
@@ -270,7 +270,7 @@ NARRATION: Drill: Integrating the reverence.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3-4-5-6 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -288,7 +288,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the arm gestures and torso movements while seated. · For children: Z-pattern walking game with music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: 1-2-3-4-5-6.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Rectangular area, Z-pattern floor path.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 60 bpm
@@ -327,9 +327,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 35 tutorial(s) of the classical-court family studied · videos studied: 35
-Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two; shoulders down; 1; 2; 3; 4; 5; 6; add the legs; use your back; reach to the wall; neutralize your pelvis
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6
+Demonstration: views used by most teachers: front, back; tempo progression: full; repetitions per step: about 6
+Cues: put your feet into the first position; bend the knees slightly on the upbeat; rise into the ball of the foot; lower the heel down
 
 Sources (9): https://en.wikipedia.org/wiki/Minuet; https://www.wikidata.org/wiki/Q205734; https://fr.wikipedia.org/wiki/Menuet; https://es.wikipedia.org/wiki/Minueto; https://pt.wikipedia.org/wiki/Minueto; https://de.wikipedia.org/wiki/Menuett; https://archive.org/details/317a9a27-3bf5-4cef-9091-c355f71b7122; https://archive.org/details/ElementsOfMusic

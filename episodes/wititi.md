@@ -1,8 +1,8 @@
 # Wititi — episode pack
 
-*Status: draft · built 2026-12-04 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; posture, arms and hands; signature moves; the music & instruments section; notable figures; lineage; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; posture, arms and hands; signature moves; the music & instruments section; notable figures; lineage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A local Colca Valley dancer and cultural educator.
@@ -69,7 +69,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Form rows of male and female couples.
 NARRATION: Perform steps in synchronization with the band's beat.
-NARRATION: Count it: .
+NARRATION: Count it: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -96,7 +96,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -107,15 +107,17 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Form rows of male and female couples.
 NARRATION: Step 2: Perform steps in synchronization with the band's beat.
 NARRATION: Drill: Practice walking in rows.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Engage in courtship-style movements.
 NARRATION: Drill: Listen to the band's beat.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -127,12 +129,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: tocamos el suelo con los talones
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -161,7 +163,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -171,14 +173,16 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Form rows of male and female couples.
 NARRATION: Step 2: Perform steps in synchronization with the band's beat.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Engage in courtship-style movements.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -189,12 +193,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: tocamos el suelo con los talones
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Troupes with rows of male and female couples.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -222,7 +226,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -232,13 +236,15 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform steps in synchronization with the band's beat.
 NARRATION: Step 2: Engage in courtship-style movements.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa · repetitions: 3
 NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
@@ -250,12 +256,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: tocamos el suelo con los talones
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Troupes with rows of male and female couples.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -291,9 +297,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 200 tutorial(s) of the folk-circle family studied · videos studied: 200
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; putar; 1-2-3; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: izquierda-derecha-izquierda / habla choche / pa-pa-ra-pa-pa
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full
+Cues: izquierda izquierda izquierda; habla choche; paparapa
+Common mistakes the studied teachers name: tocamos el suelo con los talones
 
 Sources (7): https://en.wikipedia.org/wiki/Carnaval_de_Oruro; https://www.wikidata.org/wiki/Q1500828; https://es.wikipedia.org/wiki/Carnaval_de_Oruro; https://fr.wikipedia.org/wiki/Carnaval_d'Oruro; https://pt.wikipedia.org/wiki/Carnaval_de_Oruro; https://ich.unesco.org/en/RL/01056; https://archive.org/details/RCD45

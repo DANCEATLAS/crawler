@@ -54,5 +54,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:12:14Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A competitive Irish solo step dance performance.",
+    "why": "The library definition explicitly includes solo competitive step dance as one of the two related forms of Irish set dancing.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

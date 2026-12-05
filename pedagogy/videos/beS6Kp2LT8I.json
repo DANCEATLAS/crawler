@@ -74,9 +74,28 @@
   "safety": [],
   "steps_taught": [
    {
-    "name": "Vlasko kolo basic",
-    "counts": "1-8",
-    "description": "Three steps to the right with cross behinds, followed by hops and weight changes over 8 counts"
+    "name": "basic step",
+    "counts": "1-2-3",
+    "description": "right foot steps forward, left foot steps forward, right foot steps forward; traveling forward",
+    "t": "0:25"
+   },
+   {
+    "name": "step with poskok",
+    "counts": "1-2-3-poskok",
+    "description": "right foot steps forward, left foot steps forward, right foot steps forward, hop on right foot; traveling forward",
+    "t": "0:44"
+   },
+   {
+    "name": "step with two poskoks",
+    "counts": "1-2-3-poskok-poskok",
+    "description": "right foot steps forward, left foot steps forward, right foot steps forward, hop on right foot, hop on right foot; traveling forward",
+    "t": "1:12"
+   },
+   {
+    "name": "full sequence",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "right foot steps forward, left foot steps forward, right foot steps forward, left foot steps forward, right foot steps forward, left foot steps forward, right foot steps forward, left foot steps forwa",
+    "t": "3:03"
    }
   ],
   "absorbability": {
@@ -122,12 +141,19 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "The instructor performs every step facing away from the camera in the same direction as the viewer, matching feet directly without mirror image confusion."
+  "distinctive_method": "The instructor performs every step facing away from the camera in the same direction as the viewer, matching feet directly without mirror image confusion.",
+  "steps_first_study": [
+   {
+    "name": "Vlasko kolo basic",
+    "counts": "1-8",
+    "description": "Three steps to the right with cross behinds, followed by hops and weight changes over 8 counts"
+   }
+  ]
  },
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-04T20:09:31Z",
+  "asked_at": "2026-12-05T19:57:36Z",
   "window": {
    "start_s": 0,
    "end_s": 480,
@@ -138,70 +164,103 @@
    {
     "teaches_steps": true,
     "counts_aloud": true,
-    "counting": "1-2-3-poskok-poskok",
+    "counting": "1-2-3 / 1-2-3-4-5-6-7-8",
     "steps": [
      {
       "t": "0:25",
-      "name": "Basic step",
+      "name": "three steps right with back cross",
       "counts": "1-2-3",
-      "feet": "Right cross behind, left cross behind, right cross behind",
-      "body": "Hands on hips"
+      "feet": "right foot steps right, left behind, right right",
+      "body": "hands on hips"
      },
      {
       "t": "0:43",
-      "name": "Basic step with poskok",
+      "name": "three steps right and a poskok",
       "counts": "1-2-3-poskok",
-      "feet": "Right cross behind, left cross behind, right cross behind, poskok on right foot",
-      "body": "Hands on hips"
+      "feet": "right foot steps right, left behind, right right, then left foot poskok (hop on right)",
+      "body": "hands on hips"
      },
      {
       "t": "1:11",
-      "name": "Basic step with two poskoks",
+      "name": "three steps right and two poskok",
       "counts": "1-2-3-poskok-poskok",
-      "feet": "Right cross behind, left cross behind, right cross behind, poskok on right foot, poskok on left foot",
-      "body": "Hands on hips"
-     },
-     {
-      "t": "1:41",
-      "name": "Basic step with three poskoks",
-      "counts": "1-2-3-poskok-poskok-poskok",
-      "feet": "Right cross behind, left cross behind, right cross behind, poskok on right, left, right",
-      "body": "Hands on hips"
+      "feet": "three steps right, then two poskoks on left foot",
+      "body": "hands on hips"
      },
      {
       "t": "2:04",
-      "name": "Basic step with three poskoks and back",
+      "name": "three steps right and three poskok",
       "counts": "1-2-3-poskok-poskok-poskok",
-      "feet": "Right cross behind, left cross behind, right cross behind, poskok on right, left, right, stepping back",
-      "body": "Hands on hips"
-     },
-     {
-      "t": "2:16",
-      "name": "Basic step with three poskoks",
-      "counts": "1-2-3-poskok-poskok-poskok",
-      "feet": "Right cross behind, left cross behind, right cross behind, poskok on right, left, right",
-      "body": "Hands on hips"
+      "feet": "three steps right, three poskoks on left foot",
+      "body": "hands on hips"
      },
      {
       "t": "3:03",
-      "name": "Full sequence",
+      "name": "eight counts of steps",
       "counts": "1-2-3-4-5-6-7-8",
-      "feet": "Right cross behind, left cross behind, right cross behind, poskok on right, left, right, left",
-      "body": "Hands on hips"
-     },
-     {
-      "t": "3:43",
-      "name": "Full sequence with weight change",
-      "counts": "1-2-3-4-5-6-7-8",
-      "feet": "Right cross behind, left cross behind, right cross behind, poskok on right, left, right, left, shifting weight",
-      "body": "Hands on hips"
+      "feet": "right-left-right-poskok-poskok-poskok-poskok-poskok",
+      "body": "hands on hips"
      }
     ],
-    "pattern": "The steps build up from a basic three-step cross behind to a full sequence of 8 counts with poskoks, repeating.",
+    "pattern": "The dance combines traveling steps to the right with consecutive poskok hops.",
     "cannot_tell": "",
     "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3 / 1-2-3-poskok / 1-2-3-poskok-poskok / 1-2-3-poskok-po",
+    "steps": [
+     {
+      "t": "0:25",
+      "name": "basic step",
+      "counts": "1-2-3",
+      "feet": "right foot steps forward, left foot steps forward, right foot steps forward",
+      "body": "traveling forward"
+     },
+     {
+      "t": "0:44",
+      "name": "step with poskok",
+      "counts": "1-2-3-poskok",
+      "feet": "right foot steps forward, left foot steps forward, right foot steps forward, hop on right foot",
+      "body": "traveling forward"
+     },
+     {
+      "t": "1:12",
+      "name": "step with two poskoks",
+      "counts": "1-2-3-poskok-poskok",
+      "feet": "right foot steps forward, left foot steps forward, right foot steps forward, hop on right foot, hop on right foot",
+      "body": "traveling forward"
+     },
+     {
+      "t": "1:41",
+      "name": "step with three poskoks",
+      "counts": "1-2-3-poskok-poskok-poskok",
+      "feet": "right foot steps forward, left foot steps forward, right foot steps forward, hop on right foot, hop on right foot, hop on right foot",
+      "body": "traveling forward"
+     },
+     {
+      "t": "2:42",
+      "name": "step with three poskoks and a left foot step",
+      "counts": "1-2-3-poskok-poskok-poskok-7",
+      "feet": "right foot steps forward, left foot steps forward, right foot steps forward, hop on right foot, hop on right foot, hop on right foot, left foot steps forward",
+      "body": "traveling forward"
+     },
+     {
+      "t": "3:03",
+      "name": "full sequence",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "right foot steps forward, left foot steps forward, right foot steps forward, left foot steps forward, right foot steps forward, left foot steps forward, right foot steps forward, left foot steps forwa",
+      "body": "traveling forward"
+     }
+    ],
+    "pattern": "The dance is a sequence of steps traveling forward, often ending with a hop (poskok) or a step with the other foot.",
+    "cannot_tell": "The video is in Serbian, which I cannot follow, but the counting is clear.",
+    "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "one_reading"
+  "status": "ok",
+  "likeness": 0.8,
+  "agree": "same_moments"
  }
 }

@@ -1,8 +1,8 @@
 # Agwara — episode pack
 
-*Status: draft · built 2026-12-04 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed reference footage; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A respected Alur elder or lead dancer who emphasizes the connection between the dance and the history of the home.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: From Mud Walls to Royal Courts
 NARRATION: This is Agwara. Pre-colonial to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (5zkeepMiErg)
 ON SCREEN: Title card: Agwara · Uganda · Pre-colonial to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Dancers perform in linear and circular formations.
 NARRATION: The technique focuses on twisting the waist and legs.
 NARRATION: Ankle bells are worn to highlight the footwork, which must synchronize with the drum beats and the long agwara horns.
 NARRATION: Watch for Mud-smearing twist.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (5zkeepMiErg)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Linear and circular formations
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -306,7 +306,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '5zkeepMiErg', 'checked_by_vision_model': True, 'title': 'Heritage Club members at Nyaravur SS performing "Agwara" dance'}
 Images: 3 licensed — Ngumenawe / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Ngumenawe / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Kayiwa Allan Benjamin / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Long wooden agwara horns, Mud-walled traditional houses, Metallic ankle bells, The Rwot's royal regalia
@@ -316,9 +316,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 200 tutorial(s) of the folk-circle family studied · videos studied: 200
+Source: 202 tutorial(s) of the folk-circle family studied · videos studied: 202
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; putar; 1-2-3; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
+Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4; putar; 5-6-7-8; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
 
 Sources (2): https://en.wikipedia.org/wiki/Agwara_(dance); https://www.wikidata.org/wiki/Q124485431

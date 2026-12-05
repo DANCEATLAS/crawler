@@ -1,9 +1,9 @@
 {
  "slug": "fanga-dance",
- "qc_at": "2026-11-29T19:36:17Z",
+ "qc_at": "2026-12-05T19:29:01Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
+ "publish_gate": "publish",
  "qc_score": 9.7,
  "gates": [
   {
@@ -78,13 +78,13 @@
   },
   {
    "gate": "not_duplicate",
-   "ok": false,
-   "detail": "{\"slug\": \"fanga\", \"score\": 1.0}"
+   "ok": true,
+   "detail": ""
   },
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'ceremon', 'spirit']"
+   "detail": "sacred=False cues=['ritual', 'ceremon', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -103,16 +103,12 @@
   "verdict": "publish",
   "notes": "Comprehensive, well-sourced profile adhering strictly to evidence claims."
  },
- "judge_reused": false,
- "duplicate_of": {
-  "slug": "fanga",
-  "score": 1.0
- },
- "is_sacred": true,
+ "judge_reused": true,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "not_duplicate",
-  "judge_score=9.7",
-  "sacred"
+  "judge_score=9.7"
  ],
  "citation": {
   "claims": 6,

@@ -413,7 +413,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 6,
   "of": 15,
   "missing": [
    {
@@ -421,8 +421,24 @@
     "label": "the steps with their counts"
    },
    {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "formation",
+    "label": "formation and use of space"
+   },
+   {
     "key": "signature_moves",
     "label": "two or more signature moves"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -431,56 +447,13 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   }
-  ],
-  "via": {
-   "posture": "performance",
-   "arms": "performance",
-   "formation": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
-  }
- },
- "performances": [
-  {
-   "youtube_id": "GnkIe6s6pv0",
-   "url": "https://www.youtube.com/watch?v=GnkIe6s6pv0",
-   "analysed_on": "2026-11-25",
-   "observation": {
-    "setting": "outdoor stage at a public festival",
-    "dancers": "group of men",
-    "formation_and_space": "line formation, moving in unison",
-    "posture": "torso bent forward, knees bent, low center of gravity",
-    "footwork": "rhythmic stepping, stomping, and jumping; exact footwork is obscured by distance and camera angle",
-    "arms_and_hands": "arms held out to the sides, hands holding shields and spears",
-    "hips_and_torso": "torso remains bent forward throughout the dance",
-    "partnering": "none",
-    "levels_jumps_turns": "low level, frequent jumps and squats",
-    "costume_and_props": "white headwraps, white loincloths with black and white striped sashes, shields, and spears",
-    "cannot_infer": "exact footwork and weight transfer are obscured by distance and camera angle",
-    "music_heard": {
-     "instruments": [
-      "drums"
-     ],
-     "vocals": "solo",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 0,
-      "end_s": 5,
-      "what": "group of men in a line, bent forward, holding shields and spears, performing rhythmic stomps and jumps in unison"
-     }
-    ]
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  }
- ],
+  ]
+ },
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -490,6 +463,6 @@
   "polished": false,
   "file": "episodes/maringa.json"
  },
- "fingerprint": "9e738f8a9f027fc9",
- "updated": "2026-11-25"
+ "fingerprint": "b4f451d72a2aaa55",
+ "updated": "2026-12-05"
 }

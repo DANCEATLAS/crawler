@@ -1,0 +1,163 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex rhythmic syncopation",
+          "Long periods of standing still"
+        ],
+        "counts": "Simple 1-2-3-4 marching counts.",
+        "duration_minutes": "5",
+        "game_version": "A 'follow the leader' game where children mimic the invocation gestures and shout 'Alafia!'"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep bending to the floor",
+          "Rapid weight shifts"
+        ],
+        "counts": "Use a simple 4-count pulse for the arm movements.",
+        "seated_version": "Perform the invocation gestures to the earth and sky while seated, focusing on arm extension and torso alignment.",
+        "standing_version": "Perform the greeting steps with a chair for balance, reducing the depth of the reach to the earth.",
+        "tempo_and_range": "Slow the drum rhythm to allow for deliberate, mindful gestures."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Gestures of invocation to the earth and sky",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "None",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A symbolic gesture directed toward the ground as part of the opening ceremony.",
+          "name": "Invocation to the Earth"
+        },
+        {
+          "description": "A symbolic gesture directed toward the heavens.",
+          "name": "Invocation to the Sky"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Drums"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "welcoming",
+        "ceremonial",
+        "invocational"
+      ],
+      "musical_form": "Uses the melody of Li'l Liza Jane",
+      "reference_recordings": [
+        {
+          "artist": "Babatunde Olatunji",
+          "title": "Fanga"
+        }
+      ],
+      "rhythm_pattern": "Fanga rhythm",
+      "sound_description": "The sound is characterized by prominent drumming (fanga) and a vocal melody derived from the American folk song Li'l Liza Jane. Lyrics include the words alafia and ashe.",
+      "tempo_bpm": "",
+      "vocal_style": "Call and response using Yoruba and Vai words"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Invocation gesture to the sky",
+        "Invocation gesture to the earth",
+        "Rhythmic greeting movement",
+        "Vocal response 'Alafia' or 'Ashe'"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "Accessible as a welcome dance, but requires understanding of the rhythmic relationship with the drum.",
+      "rhythm": "Based on the Fanga drum rhythm"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "931dfab7e2b3a07cb8d68b2feeb0941aa15cd876edafea6f0e8a5b3b760f5fe4",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific rhythmic patterns for the 'fanga' drum that distinguish it from other Liberian rhythms? Evidence needed: https://en.wikipedia.org/wiki/Fanga_(dance)"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns used in the 1959 Primus version versus the Olatunji version? Evidence needed: https://en.wikipedia.org/wiki/Fanga_(dance)"
+    ]
+  },
+  "id": "atlas:fanga-dance",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Fanga",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "caa69737ba20e3a2",
+      "next_evidence": "https://en.wikipedia.org/wiki/Fanga_(dance)",
+      "question": "What are the specific footwork patterns used in the 1959 Primus version versus the Olatunji version?",
+      "source": "https://en.wikipedia.org/wiki/Fanga_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate instructional material for the movement profile."
+    },
+    {
+      "domain": "research",
+      "id": "b20e804b75e0c1fd",
+      "next_evidence": "https://en.wikipedia.org/wiki/Fanga_(dance)",
+      "question": "Are there specific rhythmic patterns for the 'fanga' drum that distinguish it from other Liberian rhythms?",
+      "source": "https://en.wikipedia.org/wiki/Fanga_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To allow a composer or drummer to recreate the specific sound profile."
+    }
+  ],
+  "research_file": "research_results/fanga-dance.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "fanga-dance",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Fanga_(dance)",
+    "https://www.wikidata.org/wiki/Q5433812"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

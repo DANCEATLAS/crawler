@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor uses direct, humorous demonstration and clear breakdown steps to teach ice skating. He combines practical barrier-supported practice with verbal warnings about potential errors.",
   "language": "English",
@@ -200,5 +200,25 @@
   ],
   "status": "no_counts",
   "likeness": 0.0
- }
+ },
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:13:05Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "an ice skating jump move",
+    "why": "The video teaches a figure skating jump technique, which is a specific athletic move, not the 1952 social novelty line dance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "an ice skating jump called bunny hop",
+    "why": "The video is an instructional tutorial for an ice skating jump, not the 1952 novelty social dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

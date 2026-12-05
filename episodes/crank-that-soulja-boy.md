@@ -1,6 +1,6 @@
 # Crank That (Soulja Boy) — episode pack
 
-*Status: draft · built 2026-12-04 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed); two or more connections
 
@@ -328,7 +328,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full
 Cues: soldier boy up in it oh; watch me crank it watch me roll; superman; watch me crank that soldier boy; crank that soulja boy; watch me crank; watch me roll; watch me superman

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "minuet-france",
  "name": "Minuet",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "FR"
@@ -313,23 +313,162 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "File:Modern menuet.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Modern_menuet.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Polygoon Hollands Nieuws (producent) / Nederlands Instituut voor Beeld en Geluid (beheerder) / Wikimedia Commons / Public domain",
+    "description": "Modern menuet; Weekjournaal van Polygoon Hollands Nieuws van week 20 uit 1933.; -Div. shots menuet dat wordt gedanst door damesdansgroep in voortuin van huize 'Nieuw Amelisweerd', totaal 01'41'.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AModern_menuet.webm",
+    "source": "commons"
+   }
+  ],
   "researched_at": "2026-12-04T19:13:52Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "rR5s339qbC4",
+   "url": "https://www.youtube.com/watch?v=rR5s339qbC4",
+   "title": "Dancing in the Garden: Minuet Video Tutorial",
+   "channel": "Les Danses Antiques",
+   "analysed_on": "2026-12-05",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6",
+   "parts": [
+    {
+     "t": "0:23",
+     "seconds": 23,
+     "segment": "intro",
+     "note": "Teacher introduces herself and the minuet tutorial in her backyard."
+    },
+    {
+     "t": "0:43",
+     "seconds": 43,
+     "segment": "context",
+     "note": "Historical background on the minuet with illustrations and Rameau sources."
+    },
+    {
+     "t": "1:42",
+     "seconds": 102,
+     "segment": "breakdown",
+     "note": "Breakdown of Pas de Minuet Forward starting from first position."
+    },
+    {
+     "t": "3:13",
+     "seconds": 193,
+     "segment": "breakdown",
+     "note": "Explanation and demonstration of Pas de Minuet Backwards."
+    },
+    {
+     "t": "4:34",
+     "seconds": 274,
+     "segment": "breakdown",
+     "note": "Demonstration of Pas de Minuet Sideways to the Right."
+    },
+    {
+     "t": "5:50",
+     "seconds": 350,
+     "segment": "breakdown",
+     "note": "Demonstration of Pas de Minuet Sideways to the Left."
+    },
+    {
+     "t": "7:01",
+     "seconds": 421,
+     "segment": "music_practice",
+     "note": "Square exercise practicing all four directions of pas de minuet in sequence."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Pas de Minuet Forward",
+     "counts": "1-2-3-4-5-6",
+     "description": "1: step forward on right foot rising on the ball; 2: lower right heel, bend knees, left foot beside right; 3: step forward on left rising on ball; 4: step forward on right; 5: step on left; 6: lower l",
+     "t": "2:24",
+     "seconds": 144
+    },
+    {
+     "name": "Pas de Minuet Backwards",
+     "counts": "1-2-3-4-5-6",
+     "description": "1: step backwards on right foot rising on the ball; 2: lower right heel, bend knees, left foot beside right; 3: step backwards on left rising on ball; 4: step backwards on right; 5: step on left; 6: l",
+     "t": "3:45",
+     "seconds": 225
+    },
+    {
+     "name": "Pas de Minuet Sideways: Left",
+     "counts": "1-2-3-4-5-6",
+     "description": "1: right foot in front of left, rising on ball; 2: lower right heel, move left foot to first position without weight; 3: left foot sideways into second position, rising; 4: right foot into fifth posit",
+     "t": "6:12",
+     "seconds": 372
+    }
+   ],
+   "cues": [
+    "Put your feet into the first position",
+    "Bend the knees slightly on the upbeat",
+    "Rise into the ball of the foot",
+    "Lower the heel down"
+   ],
+   "teacher_style": "The teacher explains historical context and step breakdowns in a calm, precise manner from an outdoor courtyard. She uses split screens with archival illustrations and dance diagrams to connect practice with historical sources.",
+   "distinctive_method": "Structuring the practice into a four-directional square formation (forward, right, backwards, left) as a continuous drill.",
+   "what_works": [
+    "Clear verbal instructions correlated directly with footwork counts",
+    "Combination of front and back camera angles for viewing posture and foot placement",
+    "Integration of historical diagrams and treatises"
+   ],
+   "what_hinders": [
+    "Shoes worn on stone paving can obscure subtle foot articulation"
+   ],
+   "evidence": [
+    {
+     "start_s": 195,
+     "end_s": 218,
+     "topic": "movement",
+     "observation": "Teacher demonstrates foot positions and counts 1 through 6 while facing front and then turning to show the back view.",
+     "viewpoint": "front and back, unknown if mirrored",
+     "cannot_infer": "exact weight distribution on the balls of the feet due to outdoor footwear",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 321,
+     "end_s": 343,
+     "topic": "movement",
+     "observation": "Teacher demonstrates backward step variation corresponding to counts 1-6.",
+     "viewpoint": "front and back, unknown if mirrored",
+     "cannot_infer": "precise ankle articulation inside shoes",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.75,
+    "from_s": 82,
+    "to_s": 562,
+    "asked_on": "2026-12-05",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "UUIfggcILEk",
@@ -390,6 +529,6 @@
   "polished": false,
   "file": "episodes/minuet-france.json"
  },
- "fingerprint": "967e5244b70f9117",
- "updated": "2026-12-04"
+ "fingerprint": "ab4df439edf2b893",
+ "updated": "2026-12-05"
 }

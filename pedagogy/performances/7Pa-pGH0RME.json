@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "fitness studio with wooden floor, mirrors on the wall, gym equipment and exercise balls visible",
   "dancers": "group of women and one man, mixed ages, dancing together in formation",
@@ -53,5 +53,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:21:07Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a choreographed line dance routine",
+    "why": "Bachatango is a partner dance involving close contact and tango-inspired leg wraps, whereas this is a solo line dance performed in formation.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "a line dance choreography to fusion music",
+    "why": "The video shows a choreographed group line dance with no partners, whereas bachatango is a partner dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

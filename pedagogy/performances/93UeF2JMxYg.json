@@ -54,5 +54,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:13:46Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A choreographed stage performance of the Russian folk dance Kamarinskaya.",
+    "why": "The performance features the characteristic squatting (Kazatsky) and rapid leg movements associated with Kamarinskaya, performed by a traditional Russian folk ensemble.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

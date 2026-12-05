@@ -1,9 +1,9 @@
 {
  "slug": "byzantine-dance",
- "qc_at": "2026-11-14T17:26:09Z",
+ "qc_at": "2026-12-05T19:28:58Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
+ "publish_gate": "publish",
  "qc_score": 8.95,
  "gates": [
   {
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ritual', 'sacred', 'ceremon', 'spirit', 'religious']"
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'sacred', 'ceremon', 'spirit', 'religious'] read=open"
   }
  ],
  "judge": {
@@ -103,14 +103,13 @@
   "verdict": "publish",
   "notes": "A well-researched profile that successfully navigates the historical scarcity of Byzantine dance records by relying on primary textual and visual evidence. The distinction between courtly, religious, and secular contexts is clear. The teaching section is appropriately framed as a reconstruction based on historical descriptions rather than a living, unbroken lineage."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "tagline_len",
-  "sacred_handled",
-  "judge_score=8.95",
-  "sacred"
+  "judge_score=8.95"
  ],
  "citation": {
   "claims": 7,

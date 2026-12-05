@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "yuka",
  "name": "Yuka",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CU"
@@ -12,7 +12,9 @@
   "name": "Yuka",
   "country": "Cuba",
   "country_code": "CU",
+  "flag_emoji": "🇨🇺",
   "region": "Pinar del Rio / western Cuba",
+  "family": "african-diaspora",
   "era": "Colonial to present",
   "tagline": "Cuban-Congo (Bantu) secular drum-dance, ancestor of rumba.",
   "profile": "Yuka is a secular Afro-Cuban tradition of drumming, singing and dancing developed in western Cuba (Matanzas, Pinar del Rio) by enslaved Kongo (Bantu) people during colonial times. The Bantu word yuka means 'to beat' and also names the three drums used (caja, mula, and the smallest). The secular couple dance is a stylized courtship contest - the man pursues, the woman avoids - featuring the vacunao pelvic thrust and movements imitating roosters and hens. Yuka predates rumba and gave rise to the yambu style; it survives in Kongo communities of Pinar del Rio (English Wikipedia).",
@@ -29,7 +31,8 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Yuka_(music)",
-   "https://en.wikipedia.org/wiki/Cuban_rumba"
+   "https://en.wikipedia.org/wiki/Cuban_rumba",
+   "https://www.wikidata.org/wiki/Q3573134"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Yuka_(music)",
   "wikidata_qid": "Q3573134",
@@ -65,6 +68,13 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.7,
+  "last_researched_at": "2026-12-05T19:18:54Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Yuka is a secular Afro-Cuban musical tradition encompassing drumming, singing, and dancing. Developed in western Cuba by Kongo slaves during colonial times, yuka predates other Afro-Cuban genres of dance music like rumba. The tradition has survived in specific Kongo communities of Pinar del Río, notably in El Guayabo and Barbacoa, San Luis. Since the 1940s, yuka performances have been documented and recorded by researchers including Harold Courlander and María Teresa Linares. The Bantu word yuka translates to \"to beat\" and simultaneously names the drums utilized in performances. According to Fernando Ortiz, yuka drums were historically known in the Kongo language as ngóma bobóla mámbu, where ngóma signifies drum, bobóla denotes a deep sound, and mámbu refers to collective business. These instruments are meticulously constructed from the hollowed-out trunks of the avocado tree. Leather is securely nailed to one of the open ends, and the musician strikes the skin using both hands while the drum is slanted between their legs. The instrument ensemble comprises three distinct sizes: the caja, which is the largest and lowest-pitched yuka drum; the mula, representing the medium-sized instrument; and the cachimbo, which is the smallest and highest-pitched drum, also recognized as tumba, tumbador, llamador, or tahona. Furthermore, modern conga drums, alternatively known as tumbadoras, may directly descend from these traditional yuka drums. Additional rhythmic complexity is achieved when rhythms are played directly on the drum body, with the drummer wielding a small mallet or a stave in one hand while slapping the leather surface with the other. Performers wear two small wrist rattles called nkembí, crafted from metal or gourds. The drums are accompanied by staves striking a guagua, which is a hollow wooden slit drum, as well as percussion beaten against a piece of iron known as the muela, or a guataca, a repurposed hoe pick originally used for plowing. When a guataca bell accompanies the yuka ensemble, it executes a variation of the widely recognized tresillo pattern. Singing in yuka performances adheres to a traditional call-and-response framework. The songs feature a simple structural design wherein the sung phrases remain generally short. A primary musical motif serves as the foundation, allowing individual singers to improvise over it. The secular dance associated with yuka is executed by a pair of dancers functioning as a stylized courtship contest, characterized by the man pursuing while the woman actively avoids him. The geographic origin of yuka spans western Cuba, specifically referencing Matanzas and Pinar del Río, and it directly gave rise to the yambú style of rumba. Within yuka choreography, several specific dance moves exist that do not appear in rumba, including the ronquido, which consists of side steps, and the campanero, executed as a figure eight. The cultural lineage of yuka is closely intertwined with other Bantu-derived traditions in Cuba, sharing historical ties with the Makuta drum. Through its preservation in rural Pinar del Río communities, yuka maintains a direct connection to the African diaspora's historical impact on Cuban musical evolution, continuing to stand as a distinct historical pillar of the island's artistic landscape.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -72,6 +82,243 @@
    "soft_fail": []
   }
  },
- "fingerprint": "c6c44aeca7a9de6b",
- "updated": "2026-12-01"
+ "profile": {
+  "sections": {
+   "origins_and_history": "Developed in western Cuba by Kongo slaves during colonial times; predates rumba; survived in Pinar del Río, specifically in El Guayabo and Barbacoa, San Luis; recorded since the 1940s by Harold Courlander and María Teresa Linares.",
+   "how_it_is_danced": "Performed by a couple as a stylized contest: the man chases, the woman avoids. Features specific movements like ronquido (side steps) and campanero (figure eight).",
+   "music_and_instruments": "Drums made from hollowed avocado tree trunks with nailed leather, played by hand while slanted between the legs. Three sizes: caja, mula, cachimbo. Accompanied by nkembí wrist rattles, guagua slit drums, muela iron pieces, and guataca hoe picks playing tresillo variations.",
+   "costume_and_setting": "Not described in sources beyond the use of wrist rattles (nkembí) worn by drummers.",
+   "occasions_and_meaning": "Secular Afro-Cuban musical tradition involving drumming, singing, and dancing performed as a stylized courtship contest.",
+   "notable_figures": "Fernando Ortiz (scholar), Harold Courlander and María Teresa Linares (researchers).",
+   "regional_variants": "Developed in western Cuba, particularly Matanzas and Pinar del Río (including El Guayabo and Barbacoa, San Luis).",
+   "lineage": "Kongo (Bantu) roots; ancestral precursor to rumba (specifically yambú) and modern conga/tumbadora drums; related to Makuta."
+  },
+  "teaching": {
+   "basic_steps": [
+    "ronquido (side steps)",
+    "campanero (figure eight)",
+    "man chasing and woman avoiding couple pattern"
+   ],
+   "rhythm": "variation of the commonly used tresillo pattern played on a guataca bell",
+   "formation": "couple dance",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "Yuka is a secular Afro-Cuban musical tradition which involves drumming, singing and dancing.",
+    "source": "https://en.wikipedia.org/wiki/Yuka_(music)"
+   },
+   {
+    "text": "It was developed in western Cuba by Kongo slaves during colonial times.",
+    "source": "https://en.wikipedia.org/wiki/Yuka_(music)"
+   },
+   {
+    "text": "The Bantu word yuka means 'to beat' and is also used to refer to the drums used in yuka performances.",
+    "source": "https://en.wikipedia.org/wiki/Yuka_(music)"
+   },
+   {
+    "text": "Yuka drums include the caja, mula, and cachimbo in descending order of size and pitch.",
+    "source": "https://en.wikipedia.org/wiki/Yuka_(music)"
+   },
+   {
+    "text": "The secular dance is performed by a couple as a stylized contest where the man chases and the woman avoids.",
+    "source": "https://en.wikipedia.org/wiki/Yuka_(music)"
+   },
+   {
+    "text": "Yuka features specific dance movements such as ronquido side steps and campanero figure eights.",
+    "source": "https://en.wikipedia.org/wiki/Yuka_(music)"
+   },
+   {
+    "text": "Performances have been recorded by researchers such as Harold Courlander and María Teresa Linares since the 1940s.",
+    "source": "https://en.wikipedia.org/wiki/Yuka_(music)"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Exact tempo and meter measurements",
+   "Detailed step-by-step footwork instructions",
+   "Costume specifications"
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "not described in sources",
+   "rhythm_pattern": "tresillo pattern variation played on a guataca bell",
+   "instruments": [
+    "caja",
+    "mula",
+    "cachimbo",
+    "guagua",
+    "muela",
+    "guataca",
+    "nkembí"
+   ],
+   "vocal_style": "call and response with simple structure, short sung phrases, and improvisation over a main motif",
+   "musical_form": "call and response",
+   "mood_keywords": [
+    "secular"
+   ],
+   "reference_recordings": [],
+   "sound_description": "Deep-toned avocado-trunk drums struck with hands and mallets, accompanied by metal wrist rattles, a hollow wooden slit drum, and an iron hoe pick playing a tresillo variation."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "side steps (ronquido) and figure eight (campanero)",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "performed by a couple in a stylized contest format",
+   "partnering": "man chases, woman avoids",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "ronquido",
+     "description": "side steps"
+    },
+    {
+     "name": "campanero",
+     "description": "figure eight"
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Kongo Drumbeat That Built Rumba",
+   "logline": "Explore yuka, the secular Afro-Cuban drum-dance from Pinar del Río that predates rumba.",
+   "beats": [
+    "Introduction to the Kongo roots in western Cuba",
+    "Examining the avocado-trunk drums: caja, mula, and cachimbo",
+    "Demonstrating the guataca bell and tresillo variation",
+    "Learning the couple chase dynamic and the ronquido side steps",
+    "Executing the campanero figure eight movement"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Learn the couple chase dynamic and basic footwork",
+     "drills": [
+      "Step-avoidance rhythm tracking",
+      "Basic side steps (ronquido)"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "avocado tree drums slanted between player legs",
+    "metal or gourd wrist rattles",
+    "guataca hoe pick bell"
+   ],
+   "instructor_persona": "A grounded cultural historian focusing on Afro-Cuban Bantu lineages",
+   "music_cue": "Call and response vocal opening with deep-pitched drum entry"
+  },
+  "connections": [
+   {
+    "name": "Cuban rumba (yambu)",
+    "relation": "parent",
+    "note": "Yuka gave rise to the yambú style of rumba."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-05T19:18:54Z",
+  "qc_score": 9.7
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
+ },
+ "performances": [
+  {
+   "youtube_id": "chny7VhSZ5o",
+   "url": "https://www.youtube.com/watch?v=chny7VhSZ5o",
+   "analysed_on": "2026-12-05",
+   "observation": {
+    "setting": "Dance studio with wooden floor, dark curtains at the back, and blue string lights",
+    "dancers": "One male adult solo dancer",
+    "formation_and_space": "Solo in the center of the room, facing forward and turning",
+    "posture": "Torso upright with a slight forward lean, knees slightly bent and soft",
+    "footwork": "Stepping side to side, weight shifting between feet in time with the rhythm",
+    "arms_and_hands": "Hands placed on hips, elbows pointing out; arms relaxed by sides or gesturing",
+    "hips_and_torso": "Subtle hip movement and shifting weight from side to side with the torso",
+    "partnering": "None, solo demonstration",
+    "levels_jumps_turns": "Standing level, turning around to face the back and returning",
+    "costume_and_props": "White tank top, grey loose trousers, and dark shoes",
+    "cannot_infer": "Precise footwork details obstructed by camera angle and loose clothing",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "vocals"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 6,
+      "what": "Standing with hands on hips, stepping side to side with a bent-knee posture and rhythmic hip weight shifts"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 10,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/yuka.json"
+ },
+ "fingerprint": "4f1f653bc5fc27b9",
+ "updated": "2026-12-05"
 }

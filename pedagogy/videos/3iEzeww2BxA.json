@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor demonstrates 10 tambourine dance steps to music with slow count-ins. Two performers execute the choreography together in front and back angles.",
   "language": "English",
@@ -200,5 +200,25 @@
   ],
   "distinctive_method": "Structuring the video entirely around a numbered list of scriptural memory verses paired directly with specific tambourine choreography patterns."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:18:41Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "Christian praise and worship tambourine choreography",
+    "why": "The video teaches religious-themed choreography using a hand-held tambourine, which is distinct from the traditional Provençal folk dance accompanied by a drum.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Christian worship dance using hand tambourines",
+    "why": "The video teaches Christian worship choreography with hand tambourines, not the traditional Provençal Provençal tambourin dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

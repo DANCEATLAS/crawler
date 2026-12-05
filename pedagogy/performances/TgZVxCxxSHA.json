@@ -59,5 +59,24 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:24:17Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A modern romantic stage performance with ballroom-style lifts and dips",
+    "why": "The video shows a modern romantic couple's performance with ballroom-style lifts and dips, which differs from the traditional group-based Chakma Bizhu dance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "this_dance",
+    "shows": "A stage performance of Chakma Bizu dance at a festival",
+    "why": "The video features a Chakma dance performed at a Bizu festival event, representing a modern stage variant of traditional Bizhu celebrations.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "unsure"
+ }
 }

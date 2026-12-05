@@ -1,0 +1,833 @@
+{
+ "slug": "mazurka",
+ "name": "Mazurka",
+ "pack_version": "e2",
+ "built_at": "2026-12-05T20:45:02Z",
+ "researched_at": "2026-12-05T19:08:13Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A Polish cultural historian who balances technical precision with a deep sense of national pride.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Mazurka",
+   "mazur",
+   "mazurek",
+   "obertas",
+   "masurka"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Mazurka",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Rhythm of Rebellion",
+     "This is Mazurka. 16th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (8Sb7gp98wAc)",
+     "Title card: Mazurka · Poland · 16th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance originated in the Mazovia plains around Warsaw, practiced by the Mazur people.",
+     "It was first documented as 'mazurek' in 1345.",
+     "It gained international prominence in the 19th century as a ballroom dance, often associated with Polish resistance and national identity."
+    ],
+    "on_screen": [
+     "Map: Poland · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally a social and celebratory dance, it became a powerful symbol of Polish nationalism.",
+     "In the 19th century, it was a 'fashionable dance' of European capitals.",
+     "In some cultures, like the French Antilles, it evolved into a dance of seduction.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed by couples, often in a circle or square formation of four or eight pairs.",
+     "It involves a 'majestic and proud' posture.",
+     "Basic steps include a sliding step followed by a hop or heel-click on the second or third beat.",
+     "Watch for Holubiec, Mazurka Step."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (8Sb7gp98wAc)",
+     "Captions name each signature move as it appears",
+     "Formation: Circular path moving counter-clockwise; couples also rotate clockwise individually."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Mazurka music is in triple meter (3/4 or 3/8) with a lively tempo.",
+     "It features dotted rhythms, triplets, and accents on the weak beats (2 or 3).",
+     "Listen for the Violin, Piano, Guitar, Accordion.",
+     "The pulse is 3/4 at about 110 beats a minute.",
+     "A driving triple-meter sound where the pulse feels 'displaced' due to heavy accents on the second or third beat. It often features a drone-like bass (bordun) and repetitive, swirling melodic motifs."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: 58 Mazurkas — Frédéric Chopin; Mazurka Maria — Cuarteto Puerto Rico; Fryderyk Chopin: The Complete Mazurkas — Arthur Rubinstein (year unknown)",
+     "Waveform or rhythm-pattern graphic: Dotted eighth note followed by a sixteenth, or a triplet on the first beat."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Historically performed in royal courts and urban ballrooms, requiring formal evening attire.",
+     "In rural Poland, it was danced in traditional Mazovian folk dress.",
+     "In the Russian Empire, it was the centerpiece of grand balls."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Frédéric Chopin (composed 58 mazurkas); Maria Szymanowska (early piano collections); Tsarina Maria Feodorovna (noted dancer); Michel Fokine (created solo ballet mazurka); Felipe Urrutia (Nicaraguan folk collector).",
+     "The Irish 'masúrca' (consistently accented on the second beat); the 'mazouk' of the French Antilles; the 'Mazurka de Samatan' in Gascony; the 'Mazurka Boholana' in the Philippines; and the 'ranchera' in Uruguay.",
+     "Derived from the Mazur folk dance."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Mazurka is sibling of Oberek: The fastest variant of the mazurka family.",
+     "Mazurka is sibling of Kujawiak: The slowest, most melancholic variant of the mazurka family.",
+     "Mazurka is child of Zouk: Developed from the creolized 'mazouk' in the French Antilles."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Slide the leading foot forward or to the side",
+     "Bring the trailing foot to meet the leader",
+     "Count it: 1-2-3 / mazurka-mazurka-mazurka.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a rural Polish folk dance became the heartbeat of a nation and a sensation in the world's most elegant salons.",
+     "Sources: 9 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic triple pulse",
+   "level": "1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic triple pulse.",
+      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A Polish cultural historian who balances technical precision with a deep sense of national pride."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Majestic and proud; upright torso with an air of dignity.",
+      "In ballroom versions, standard closed hold; in folk versions, arms may be held out or on hips during solo flourishes.",
+      "Stable torso with occasional slight leans during rapid rotations."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3 / mazurka-mazurka-mazurka. The meter is 3/4.",
+      "Rhythm pattern: Dotted eighth note followed by a sixteenth, or a triplet on the first beat..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Slide the leading foot forward or to the side",
+      "Step 2: Bring the trailing foot to meet the leader",
+      "Footwork from the sources: Gliding steps punctuated by heel-clicks (holubiec) and stamps.",
+      "Drill: Clap on beats 2 and 3 while walking in 3/4 time"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 / mazurka-mazurka-mazurka",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Hop or click heels while lifting the opposite foot",
+      "Step 4: Step down firmly to reset for the next measure",
+      "Drill: Practice the 'slide-close' movement without the hop"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 / mazurka-mazurka-mazurka",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid a smooth, even waltz-like flow; the dance requires sharp, irregular accents."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'slide-close' footwork while seated, emphasizing the heel-tap on the third beat. · For children: A 'follow the leader' circle where children must stamp or clap only when they hear the accent on beat 2."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'slide-close' footwork while seated, emphasizing the heel-tap on the third beat.",
+      "For children: A 'follow the leader' circle where children must stamp or clap only when they hear the accent on beat 2."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3 / mazurka-mazurka-mazurka.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic triple pulse.",
+      "Originally a social and celebratory dance, it became a powerful symbol of Polish nationalism.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Incorporate the signature accent",
+   "level": "2",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Incorporate the signature accent.",
+      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A Polish cultural historian who balances technical precision with a deep sense of national pride."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Majestic and proud; upright torso with an air of dignity.",
+      "In ballroom versions, standard closed hold; in folk versions, arms may be held out or on hips during solo flourishes.",
+      "Stable torso with occasional slight leans during rapid rotations."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3 / mazurka-mazurka-mazurka. The meter is 3/4.",
+      "Rhythm pattern: Dotted eighth note followed by a sixteenth, or a triplet on the first beat..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Slide the leading foot forward or to the side",
+      "Step 2: Bring the trailing foot to meet the leader",
+      "Drill: Add a heel-click on the third beat of every measure"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 / mazurka-mazurka-mazurka",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Hop or click heels while lifting the opposite foot",
+      "Step 4: Step down firmly to reset for the next measure",
+      "Holubiec: A striking of the heels together in mid-air during a hop.",
+      "Mazurka Step: A three-beat sequence: slide, cut, and hop with a heel-click.",
+      "Drill: Practice the 'elevation' (lifting the heel) on beat 3"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 / mazurka-mazurka-mazurka",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid a smooth, even waltz-like flow; the dance requires sharp, irregular accents."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'slide-close' footwork while seated, emphasizing the heel-tap on the third beat. · For children: A 'follow the leader' circle where children must stamp or clap only when they hear the accent on beat 2."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'slide-close' footwork while seated, emphasizing the heel-tap on the third beat.",
+      "For children: A 'follow the leader' circle where children must stamp or clap only when they hear the accent on beat 2."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3 / mazurka-mazurka-mazurka.",
+      "Full tempo, the whole sequence, twice. Formation: Circular path moving counter-clockwise; couples also rotate clockwise individually."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Incorporate the signature accent.",
+      "Frédéric Chopin (composed 58 mazurkas); Maria Szymanowska (early piano collections); Tsarina Maria Feodorovna (noted dancer); Michel Fokine (created solo ballet mazurka); Felipe Urrutia (Nicaraguan folk collector).",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Partnered rotation",
+   "level": "3",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Partnered rotation.",
+      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A Polish cultural historian who balances technical precision with a deep sense of national pride."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Majestic and proud; upright torso with an air of dignity.",
+      "In ballroom versions, standard closed hold; in folk versions, arms may be held out or on hips during solo flourishes.",
+      "Stable torso with occasional slight leans during rapid rotations."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3 / mazurka-mazurka-mazurka. The meter is 3/4.",
+      "Rhythm pattern: Dotted eighth note followed by a sixteenth, or a triplet on the first beat..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Hop or click heels while lifting the opposite foot",
+      "Step 2: Step down firmly to reset for the next measure",
+      "Drill: Execute a full turn over two measures of music"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 / mazurka-mazurka-mazurka",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Holubiec: A striking of the heels together in mid-air during a hop.",
+      "Mazurka Step: A three-beat sequence: slide, cut, and hop with a heel-click.",
+      "Drill: Combine two mazurka steps with two waltz steps in a circle"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3 / mazurka-mazurka-mazurka",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid a smooth, even waltz-like flow; the dance requires sharp, irregular accents."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'slide-close' footwork while seated, emphasizing the heel-tap on the third beat. · For children: A 'follow the leader' circle where children must stamp or clap only when they hear the accent on beat 2."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'slide-close' footwork while seated, emphasizing the heel-tap on the third beat.",
+      "For children: A 'follow the leader' circle where children must stamp or clap only when they hear the accent on beat 2."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3 / mazurka-mazurka-mazurka.",
+      "Full tempo, the whole sequence, twice. Formation: Circular path moving counter-clockwise; couples also rotate clockwise individually."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Partnered rotation.",
+      "Derived from the Mazur folk dance.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 110,
+  "meter": "3/4",
+  "rhythm_pattern": "Dotted eighth note followed by a sixteenth, or a triplet on the first beat.",
+  "instruments": [
+   "Violin",
+   "Piano",
+   "Guitar",
+   "Accordion",
+   "Violin de talalate"
+  ],
+  "vocal_style": "Often instrumental, but rural versions (mazurek) were originally sung.",
+  "musical_form": "Sectional with frequent repetition of 4 or 8-measure phrases.",
+  "mood": [
+   "lively",
+   "proud",
+   "rhythmic",
+   "gallant",
+   "capricious"
+  ],
+  "sound_description": "A driving triple-meter sound where the pulse feels 'displaced' due to heavy accents on the second or third beat. It often features a drone-like bass (bordun) and repetitive, swirling melodic motifs.",
+  "listen_before_composing": [
+   "58 Mazurkas — Frédéric Chopin",
+   "Mazurka Maria — Cuarteto Puerto Rico",
+   "Fryderyk Chopin: The Complete Mazurkas — Arthur Rubinstein (year unknown)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Mazurka (Poland). Meter 3/4. Tempo about 110 bpm. Rhythm pattern: Dotted eighth note followed by a sixteenth, or a triplet on the first beat.. Instruments: Violin, Piano, Guitar, Accordion, Violin de talalate. Vocal style: Often instrumental, but rural versions (mazurek) were originally sung.. Form: Sectional with frequent repetition of 4 or 8-measure phrases.. Mood: lively, proud, rhythmic, gallant, capricious. It should sound like this: A driving triple-meter sound where the pulse feels 'displaced' due to heavy accents on the second or third beat. It often features a drone-like bass (bordun) and repetitive, swirling melodic motifs. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 77
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 110
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "8Sb7gp98wAc",
+   "checked_by_vision_model": true,
+   "title": "Bolshoi Ballet- Coppelia: Mazurka"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Historically performed in royal courts and urban ballrooms, requiring formal evening attire. In rural Poland, it was danced in traditional Mazovian folk dress. In the Russian Empire, it was the centerpiece of grand balls. Today, it is found in community centers, 'bal folk' festivals, and concert halls.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AMazurka_1845.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Mazurka_1845.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Mazurka_1845.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Huster / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMazurka_1845.jpg",
+    "description": "Mazurka"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Dust rising from a wooden floor during a stamp",
+   "The rhythmic clicking of boot heels",
+   "Chopin's handwritten musical scores with heavy accent marks",
+   "A spinning circle of couples in a candlelit hall"
+  ],
+  "costume_notes": "Historically performed in royal courts and urban ballrooms, requiring formal evening attire. In rural Poland, it was danced in traditional Mazovian folk dress. In the Russian Empire, it was the centerpiece of grand balls. Today, it is found in community centers, 'bal folk' festivals, and concert halls.",
+  "setting_notes": "Originally a social and celebratory dance, it became a powerful symbol of Polish nationalism. In the 19th century, it was a 'fashionable dance' of European capitals. In some cultures, like the French Antilles, it evolved into a dance of seduction. It is also used in classical ballet, such as in 'Coppélia' and 'Swan Lake'.",
+  "map": {
+   "country": "Poland",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3 / mazurka-mazurka-mazurka",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, back",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "down up ba di ra dum ba",
+   "mazurka mazurka mazurka",
+   "1 2 3"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "slow_practice",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Mazurka rhythm",
+    "counts": "1-2-3",
+    "description": "A rhythmic step with accent on the second or third beat involving a bounce."
+   },
+   {
+    "name": "Walking step",
+    "counts": "1-2-3",
+    "description": "Three walking steps alternating with the mazurka rhythm."
+   }
+  ]
+ },
+ "gaps": [
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mazurka",
+  "https://www.wikidata.org/wiki/Q151942",
+  "https://es.wikipedia.org/wiki/Mazurca",
+  "https://fr.wikipedia.org/wiki/Mazurka",
+  "https://pt.wikipedia.org/wiki/Mazurca",
+  "https://de.wikipedia.org/wiki/Mazurka",
+  "https://archive.org/details/danceman235",
+  "https://archive.org/details/latinamericanpia00newy",
+  "https://archive.org/details/albumoffivepiece00debu"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "98088150ace3dd6991e5ee2ea90fc4ed63bf8bc47bf9b8d56bedfa718a440b3b",
+ "hero_checked": "pass"
+}

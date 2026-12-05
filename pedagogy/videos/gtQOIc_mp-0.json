@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor explains bolero technique clearly while demonstrating with a partner in a studio setting. He breaks down footwork, body sway, and upper body rotation step-by-step.",
   "language": "English",
@@ -147,5 +147,25 @@
   ],
   "distinctive_method": "Combining detailed upper body torso rotation mechanics with traditional rhythm footwork instructions."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:24:25Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "American Rhythm style ballroom bolero",
+    "why": "The video teaches American ballroom bolero, which is a distinct dance style from the Cuban bolero song-and-dance genre described.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "American rhythm ballroom bolero dance",
+    "why": "The video teaches American Rhythm ballroom bolero, which is a different dance style from the Cuban romantic bolero-son.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

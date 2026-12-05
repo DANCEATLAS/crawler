@@ -1,13 +1,102 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex ballroom holds",
+          "Extended duration"
+        ],
+        "counts": "1-2-CLICK!",
+        "duration_minutes": "15",
+        "game_version": "A 'follow the leader' circle where children must stamp or clap only when they hear the accent on beat 2."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Rapid spinning",
+          "Heel-clicks in the air"
+        ],
+        "counts": "1-2-3 (Slide-Close-Tap)",
+        "seated_version": "Perform the 'slide-close' footwork while seated, emphasizing the heel-tap on the third beat.",
+        "standing_version": "Perform the steps without the hop, replacing it with a simple heel lift while holding a chair for balance.",
+        "tempo_and_range": "Reduce tempo to 90 BPM; limit travel across the floor."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "In ballroom versions, standard closed hold; in folk versions, arms may be held out or on hips during solo flourishes.",
+      "difficulty": "intermediate",
+      "footwork": "Gliding steps punctuated by heel-clicks (holubiec) and stamps.",
+      "formation_and_space": "Circular path moving counter-clockwise; couples also rotate clockwise individually.",
+      "hips_and_torso": "Stable torso with occasional slight leans during rapid rotations.",
+      "levels_and_jumps": "Frequent small hops and elevations on the third beat; ballet versions include grandes jetés.",
+      "partnering": "Couples hold each other in a closed position, often performing synchronized turns.",
+      "posture": "Majestic and proud; upright torso with an air of dignity.",
+      "signature_moves": [
+        {
+          "description": "A striking of the heels together in mid-air during a hop.",
+          "name": "Holubiec"
+        },
+        {
+          "description": "A three-beat sequence: slide, cut, and hop with a heel-click.",
+          "name": "Mazurka Step"
+        }
+      ],
+      "tempo_feel": "Lively and energetic, but slower and more 'elastic' than a waltz.",
+      "what_to_avoid": "Avoid a smooth, even waltz-like flow; the dance requires sharp, irregular accents."
+    },
+    "music_profile": {
+      "instruments": [
+        "Violin",
+        "Piano",
+        "Guitar",
+        "Accordion",
+        "Violin de talalate"
+      ],
+      "meter": "3/4",
+      "mood_keywords": [
+        "lively",
+        "proud",
+        "rhythmic",
+        "gallant",
+        "capricious"
+      ],
+      "musical_form": "Sectional with frequent repetition of 4 or 8-measure phrases.",
+      "reference_recordings": [
+        {
+          "artist": "Frédéric Chopin",
+          "title": "58 Mazurkas"
+        },
+        {
+          "artist": "Cuarteto Puerto Rico",
+          "title": "Mazurka Maria"
+        }
+      ],
+      "rhythm_pattern": "Dotted eighth note followed by a sixteenth, or a triplet on the first beat.",
+      "sound_description": "A driving triple-meter sound where the pulse feels 'displaced' due to heavy accents on the second or third beat. It often features a drone-like bass (bordun) and repetitive, swirling melodic motifs.",
+      "tempo_bpm": "110",
+      "vocal_style": "Often instrumental, but rural versions (mazurek) were originally sung."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Slide the leading foot forward or to the side",
+        "Bring the trailing foot to meet the leader",
+        "Hop or click heels while lifting the opposite foot",
+        "Step down firmly to reset for the next measure"
+      ],
+      "formation": "Couples in a circle or square (4 or 8 couples)",
+      "level_notes": "Beginners should focus on the 'lift' on the third beat before attempting rapid turns.",
+      "rhythm": "Triple meter (3/4) with heavy accents on beat 2 or 3"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "19af51a0e4ebd9b3e33c13c040202c1df118d3ed55351d2fdc90e6a9d6b42e7d",
+  "fingerprint": "9a491cbf461f80d98f898d44b8b713814dd787f263d56a7c4793f7210e25adf5",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +104,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How do the 32 tracked Irish mazurkas differ in step from the Polish originals beyond the musical accent? Evidence needed: https://en.wikipedia.org/wiki/Mazurka"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +120,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific visual differences between the 'mazur', 'oberek', and 'kujawiak' footwork in a living rural context? Evidence needed: https://en.wikipedia.org/wiki/Mazurka"
     ]
   },
   "id": "atlas:mazurka",
@@ -44,8 +132,27 @@
   ],
   "music_options": [],
   "name": "Mazurka",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "a86afa1b9ad0e700",
+      "next_evidence": "https://en.wikipedia.org/wiki/Mazurka",
+      "question": "What are the specific visual differences between the 'mazur', 'oberek', and 'kujawiak' footwork in a living rural context?",
+      "source": "https://en.wikipedia.org/wiki/Mazurka",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources describe them as a cycle but do not detail the mechanical transitions between them for a learner."
+    },
+    {
+      "domain": "research",
+      "id": "0761ffab67279a75",
+      "next_evidence": "https://en.wikipedia.org/wiki/Mazurka",
+      "question": "How do the 32 tracked Irish mazurkas differ in step from the Polish originals beyond the musical accent?",
+      "source": "https://en.wikipedia.org/wiki/Mazurka",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate instruction for the Irish variant 'masúrca'."
+    }
+  ],
+  "research_file": "research_results/mazurka.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +164,14 @@
   "slug": "mazurka",
   "sources": [
     "https://en.wikipedia.org/wiki/Mazurka",
-    "Source: Mazurka on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Mazurka"
+    "https://www.wikidata.org/wiki/Q151942",
+    "https://es.wikipedia.org/wiki/Mazurca",
+    "https://fr.wikipedia.org/wiki/Mazurka",
+    "https://pt.wikipedia.org/wiki/Mazurca",
+    "https://de.wikipedia.org/wiki/Mazurka",
+    "https://archive.org/details/danceman235",
+    "https://archive.org/details/latinamericanpia00newy",
+    "https://archive.org/details/albumoffivepiece00debu"
   ],
   "state": "researching",
   "video_evidence": [

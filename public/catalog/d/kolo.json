@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kolo",
  "name": "Kolo",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "RS"
@@ -11,7 +11,10 @@
   "slug": "kolo",
   "name": "Kolo",
   "country": "Serbia",
+  "country_code": "RS",
+  "flag_emoji": "🇷🇸",
   "region": "Southeast Europe",
+  "family": "folk-circle",
   "era": "Medieval · UNESCO 2017",
   "tagline": "The Slavic circle dance — opens every Serbian wedding, closes every village festival.",
   "profile": "Kolo (Serbian Cyrillic: Коло) is a South Slavic circle dance, found under this name in Bosnia and Herzegovina, Croatia, and Serbia. It is inscribed on the UNESCO List of Intangible Cultural Heritage for Serbia.",
@@ -30,7 +33,9 @@
    "Kolo (Tanz)",
    "Kolo (danse)",
    "Kolo (tari)",
-   "Kolo (danza)"
+   "Kolo (danza)",
+   "Horo",
+   "Oro"
   ],
   "related": [
    "an-dro",
@@ -46,7 +51,11 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Kolo_(dance)",
-   "Source: Kolo (dance) on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Kolo_(dance)"
+   "Source: Kolo (dance) on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Kolo_(dance)",
+   "https://www.wikidata.org/wiki/Q1076115",
+   "https://fr.wikipedia.org/wiki/Kolo_(danse)",
+   "https://de.wikipedia.org/wiki/Kolo_(Tanz)",
+   "https://it.wikipedia.org/wiki/Kolo_(danza)"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Kolo_(dance)",
   "wikidata_qid": "Q1076115",
@@ -128,33 +137,61 @@
    }
   ],
   "_is_sacred": false,
-  "tutorials": [
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-05T19:11:47Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Kolo is the definitive collective folk dance of the South Slavic peoples, serving as a living expression of communal identity across Serbia, Croatia, Bosnia and Herzegovina, and Montenegro. The name itself translates to 'circle' or 'round,' reflecting its primary formation where participants link together to form a continuous chain. This chain can manifest as a closed circle, a single line, or complex parallel structures, depending on the regional variant and the space available. Historically, the dance has transcended mere entertainment; during the socialist era in Yugoslavia, it was promoted as a symbol of 'brotherhood and unity' among the diverse ethnic groups of the region.\n\nThe physical execution of Kolo is characterized by a striking contrast between the upper and lower body. In most traditional variants, there is almost no movement above the waist. The torso remains upright and steady while the feet perform intricate work below. Beginners start with basic steps that are easily accessible, allowing anyone to join the circle regardless of age. However, experienced dancers distinguish themselves through virtuosity, adding ornamental flourishes and syncopated rhythms that are difficult to master. Because each region maintains its own unique Kolo, it is said that even the most seasoned performers cannot master every variant across the Balkans.\n\nMusic for the Kolo is typically fast-paced and energetic. While the accordion has become the most recognizable lead instrument in modern times, traditional ensembles utilize a wide array of instruments including the frula (a traditional flute), the violin, and the tamburica (a long-necked lute). In specific regions like the northern Timočka Krajina in Serbia, the instrumental music is supplemented by singing. Perhaps the most famous variant is the 'Silent Glamoč Kolo' (Nemo Glamočko kolo), which is performed entirely without instruments. In this version, the dancers provide their own percussion by rhythmically stamping their feet on the ground, a practice that historically allowed observers to judge the stamina and health of young men and women.\n\nCostumes play a vital role in the visual identity of the dance, with each region boasting specific embroidery and cuts. In Serbian and Bosnian traditions, men often wear wide-cut trousers that taper at the ankle, paired with embroidered vests. Women wear long white dresses layered with heavy velvet aprons, often richly decorated with floral motifs. A unifying element across many regions is the 'opanci'—traditional leather footwear with upturned toes, specifically designed to handle the rapid footwork and stamping required by the dance. Today, the tradition is preserved both through spontaneous participation at village gatherings and through the rigorous work of professional state ensembles like 'Kolo' in Serbia and 'Lado' in Croatia.",
+  "images": [
    {
-    "youtube_id": "HdcACqkWwg4",
-    "title": "Kolo Dance Lesson",
-    "channel": "SimplySlavic",
-    "level": "general",
-    "pos": 2,
-    "neg": 0,
-    "ratio": 2.0,
-    "evidence": [
-     "This is sooo good thank you so much!! I know the steps approximately but always start stumbling at some point, it really helped to hear the weight distribution",
-     "Thank you so much for sharing! Could you please let me know the name of the song? Many thanks"
-    ],
-    "lesson_status": "in_review"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Sumadija.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Sumadija.jpg/1280px-Sumadija.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2048,
+    "height": 1536,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Sasa.mazinjanin / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASumadija.jpg",
+    "description": "Godišnji koncert 24. decembar 2005./ Nova Pazova"
    },
    {
-    "youtube_id": "zHcutlTy5EA",
-    "title": "TUTORIAL: Uzicko Kolo, Western, Serbia",
-    "channel": "Folklor Wonder",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Igre_iz_Timocke_krajine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Igre_iz_Timocke_krajine.jpg/1280px-Igre_iz_Timocke_krajine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2048,
+    "height": 1536,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Sasa.mazinjanin / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIgre_iz_Timocke_krajine.jpg",
+    "description": "Godišnji koncert 24. decembar 2005./ Nova Pazova"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Narodnja_nosnja_Vranje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Narodnja_nosnja_Vranje.jpg/1280px-Narodnja_nosnja_Vranje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2592,
+    "height": 3888,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Dmitry Boyarin from Russia / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ANarodnja_nosnja_Vranje.jpg",
+    "description": "Traditional dance from Vranje, Serbia"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Bosnian_dance.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Bosnian_dance.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 897,
+    "height": 583,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Danko Durbić / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABosnian_dance.png",
+    "description": "Bosnian girls dancing."
    }
   ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "movie_ready": true,
+  "tradition_status": "living",
   "related_slugs": [
    "an-dro",
    "antikristos",
@@ -167,6 +204,286 @@
    "dabke"
   ]
  },
- "fingerprint": "cca81fa8dff186de",
- "updated": "2026-11-24"
+ "profile": {
+  "sections": {
+   "origins_and_history": "Kolo is a medieval South Slavic tradition that has evolved into a national symbol for several Balkan states. During the 20th century, it was utilized as a cultural tool for Yugoslav unity. It was formally recognized by UNESCO as part of Serbia's intangible heritage in 2017, following the 1982 inscription of the Silent Glamoč Kolo from Bosnia and Herzegovina.",
+   "how_it_is_danced": "Dancers link by holding hands, waists, or shoulders to form a circle or chain. The technique focuses on the lower body; the upper body remains still while the feet execute steps ranging from simple walks to complex syncopations. In variants like the 'drmeš', a standard step is followed by a shaking motion. The dance can be performed in closed circles, semi-circles, or spirals.",
+   "music_and_instruments": "The music is generally fast-paced and instrumental. Primary instruments include the accordion, violin, frula (flute), kaval, and stringed instruments like the tamburica and šargija. In some regions, brass bands or saxophones are used, while the Glamoč variant uses no instruments at all, relying on the rhythmic sound of footsteps.",
+   "costume_and_setting": "Performers wear regional folk costumes. In Serbia and Bosnia, this typically includes 'opanci' leather shoes. Men wear vests and trousers with a 'puff' at the thigh, while women wear white dresses with heavy, floral-embroidered velvet aprons. The dance occurs at weddings, village fairs, and religious ceremonies.",
+   "occasions_and_meaning": "Kolo is performed at major life transitions and communal celebrations, including weddings and religious feasts. It represents social integration, as the circle is often open to all members of the community. Historically, specific variants served as courtship rituals to test the physical fitness of potential partners.",
+   "notable_figures": "Professional ensembles such as 'Kolo' and 'Venac' (Serbia), 'Lado' (Croatia), and 'Tanec' (North Macedonia) are central to its preservation. Composers like Antonín Dvořák incorporated Kolo into classical works, while accordionists like Mirko Kodić and Ljubiša Pavković have composed modern Kolo pieces.",
+   "regional_variants": "Variants include the 'Nemo Glamočko kolo' (Silent Kolo) from Bosnia, the 'drmeš' (shaking dance) common in Croatia and Serbia, and the 'Kolo of Saint Tryphon'. In Hungary, a related version known as 'Kalala' is practiced by ethnic Croatian communities.",
+   "lineage": "Kolo belongs to the broader family of Balkan circle dances, sharing structural similarities with the Romanian 'hora', Bulgarian 'horo', Macedonian 'oro', and Ukrainian 'kolomyika'."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Join the circle by grasping the neighbors' hands or waists",
+    "Maintain a steady, upright torso with minimal upper body movement",
+    "Execute small, rhythmic steps following the lead dancer (kolovođa)",
+    "Incorporate syncopated accents or 'shaking' (drmeš) as the tempo increases"
+   ],
+   "rhythm": "Fast-paced, often in 2/4 or complex Balkan meters",
+   "formation": "Closed circle, semi-circle, or spiral chain",
+   "level_notes": "Beginners can join the circle easily; mastery involves complex syncopation and regional variations."
+  },
+  "claims": [
+   {
+    "text": "Kolo is a South Slavic circle dance found in Bosnia and Herzegovina, Croatia, and Serbia.",
+    "source": "https://en.wikipedia.org/wiki/Kolo_(dance)"
+   },
+   {
+    "text": "The dance requires almost no movement above the waist.",
+    "source": "https://en.wikipedia.org/wiki/Kolo_(dance)"
+   },
+   {
+    "text": "The Silent Glamoč Kolo is performed without instrumental accompaniment.",
+    "source": "https://de.wikipedia.org/wiki/Kolo_(Tanz)"
+   },
+   {
+    "text": "Dancers wear traditional leather shoes called opanci.",
+    "source": "https://it.wikipedia.org/wiki/Kolo_(danza)"
+   },
+   {
+    "text": "The dance can be performed in a closed circle, a single chain, or multiple parallel lines.",
+    "source": "https://en.wikipedia.org/wiki/Kolo_(dance)"
+   },
+   {
+    "text": "The Silent Kolo was historically used to test the physical endurance of potential marriage partners.",
+    "source": "https://de.wikipedia.org/wiki/Kolo_(Tanz)"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Sumadija.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Sumadija.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Sumadija.jpg/1280px-Sumadija.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2048,
+    "height": 1536,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Sasa.mazinjanin",
+    "description": "Godišnji koncert 24. decembar 2005./ Nova Pazova",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASumadija.jpg",
+    "attribution": "Sasa.mazinjanin / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Igre iz Timocke krajine.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Igre_iz_Timocke_krajine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Igre_iz_Timocke_krajine.jpg/1280px-Igre_iz_Timocke_krajine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2048,
+    "height": 1536,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Sasa.mazinjanin",
+    "description": "Godišnji koncert 24. decembar 2005./ Nova Pazova",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIgre_iz_Timocke_krajine.jpg",
+    "attribution": "Sasa.mazinjanin / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Narodnja nosnja Vranje.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Narodnja_nosnja_Vranje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Narodnja_nosnja_Vranje.jpg/1280px-Narodnja_nosnja_Vranje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2592,
+    "height": 3888,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Dmitry Boyarin from Russia",
+    "description": "Traditional dance from Vranje, Serbia",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ANarodnja_nosnja_Vranje.jpg",
+    "attribution": "Dmitry Boyarin from Russia / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Bosnian dance.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Bosnian_dance.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Bosnian_dance.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 897,
+    "height": 583,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Danko Durbić",
+    "description": "Bosnian girls dancing.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABosnian_dance.png",
+    "attribution": "Danko Durbić / Wikimedia Commons / CC BY 2.0"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "120",
+   "meter": "2/4",
+   "rhythm_pattern": "Fast, driving eighth or sixteenth note patterns with syncopated accents",
+   "instruments": [
+    "Accordion",
+    "Violin",
+    "Frula",
+    "Tamburica",
+    "Šargija",
+    "Kaval"
+   ],
+   "vocal_style": "Generally instrumental; occasionally accompanied by communal singing in specific regions",
+   "musical_form": "Repetitive melodic cycles that increase in intensity",
+   "mood_keywords": [
+    "energetic",
+    "communal",
+    "fast",
+    "celebratory"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Slavonic Dances, Op. 72, No. 7",
+     "artist": "Antonín Dvořák"
+    },
+    {
+     "title": "Mercedes Kolo",
+     "artist": "Siniša Tufegdžič"
+    }
+   ],
+   "sound_description": "A high-energy, driving sound dominated by the rapid bellows-work of the accordion or the piercing trills of the frula flute, supported by rhythmic string accompaniment."
+  },
+  "movement_profile": {
+   "posture": "Upright and rigid above the waist; almost no movement in the arms or torso.",
+   "footwork": "Small, quick steps; syncopated ornaments; rhythmic stamping in silent variants.",
+   "arms_and_hands": "Held low at the sides when holding hands, or placed firmly on neighbors' waists or shoulders.",
+   "hips_and_torso": "Minimal movement; the focus is entirely on the legs and feet.",
+   "formation_and_space": "Circular or linear chains; can expand to dozens of people in a spiral.",
+   "partnering": "Collective; dancers are linked to neighbors on both sides.",
+   "tempo_feel": "Very fast and precise.",
+   "signature_moves": [
+    {
+     "name": "Drmeš",
+     "description": "A rhythmic shaking or vibrating of the body triggered by rapid footwork."
+    },
+    {
+     "name": "Syncopated Step",
+     "description": "Ornamental footwork added by experienced dancers to break the basic pulse."
+    }
+   ],
+   "levels_and_jumps": "Mostly low to the ground; some variants involve small hops or stamps.",
+   "difficulty": "beginner",
+   "what_to_avoid": "Excessive arm swinging or torso swaying which breaks the traditional aesthetic."
+  },
+  "episode_brief": {
+   "title_hook": "The Circle That Never Breaks",
+   "logline": "From the silent mountains of Glamoč to the wedding halls of Belgrade, discover how a simple circle dance holds the Balkan spirit together.",
+   "beats": [
+    "A village wedding in Serbia where the music starts and the circle forms instantly.",
+    "Close-up on the 'opanci' shoes hitting the dust in a synchronized rhythm.",
+    "The 'Silent Kolo' in Bosnia: dancers moving in total silence except for the sound of their feet.",
+    "A professional rehearsal at the 'Kolo' ensemble in Belgrade showing the virtuosity of syncopated steps.",
+    "The 'kolovođa' (leader) guiding a spiral of fifty people through a crowded square."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "The Link",
+     "goal": "Master the grip and the circle formation",
+     "drills": [
+      "Hand-holding vs waist-holding positions",
+      "Maintaining circle spacing while walking",
+      "Following the direction of the leader"
+     ]
+    },
+    {
+     "level": "The Pulse",
+     "goal": "Basic 2/4 footwork",
+     "drills": [
+      "Small side-steps in rhythm",
+      "Keeping the upper body still while legs move",
+      "The 'drmeš' shaking technique"
+     ]
+    },
+    {
+     "level": "The Ornament",
+     "goal": "Syncopation and speed",
+     "drills": [
+      "Adding double-time steps",
+      "Stamping patterns for the silent variant",
+      "Leading the chain as the kolovođa"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Interlocked hands",
+    "Embroidered velvet aprons",
+    "Dust rising from stamping feet",
+    "The circular geometry of the dancers"
+   ],
+   "instructor_persona": "A veteran member of a state folklore ensemble, emphasizing precision and communal pride.",
+   "music_cue": "A solo frula melody that is suddenly joined by a high-speed accordion and bass."
+  },
+  "connections": [
+   {
+    "name": "Horo",
+    "relation": "sibling",
+    "note": "The Bulgarian equivalent of the circle dance."
+   },
+   {
+    "name": "Hora",
+    "relation": "sibling",
+    "note": "The Romanian variant of the South Slavic circle dance."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Dancers sit in a circle and perform the rhythmic foot tapping and side-to-side leg movements while holding hands.",
+    "standing_version": "Perform at a reduced tempo with hands resting on the backs of chairs for balance.",
+    "tempo_and_range": "Reduce tempo by 50%; limit steps to small lateral shifts.",
+    "counts": "Simple 1-2, 1-2 marching counts.",
+    "avoid": [
+     "Jumps",
+     "Rapid syncopation",
+     "Stamping"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' game where the kolovođa chooses different speeds or simple foot patterns for the circle to mimic.",
+    "duration_minutes": "3",
+    "counts": "Basic 4-count phrases.",
+    "avoid": [
+     "Complex syncopation",
+     "Heavy stamping on hard floors"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-05T19:11:47Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ],
+  "ritual_context": true
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 1,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/kolo.json"
+ },
+ "fingerprint": "bed64cb6f2043a41",
+ "updated": "2026-12-05"
 }

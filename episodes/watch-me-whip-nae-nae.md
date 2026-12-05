@@ -1,8 +1,8 @@
 # Watch Me (Whip/Nae Nae) — episode pack
 
-*Status: draft · built 2026-12-04 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); posture, arms and hands; the how-it-is-danced section; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); posture, arms and hands; the how-it-is-danced section; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic urban dance instructor focused on rhythm, enthusiasm, and accessible group participation.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Gym Floor Dance That Conquered the Internet
 NARRATION: This is Watch Me (Whip/Nae Nae). 2015.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (mOnzahcTGus)
 ON SCREEN: Title card: Watch Me (Whip/Nae Nae) · United States · 2015
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for The Whip, The Nae Nae, Stanky Legg.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (mOnzahcTGus)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Group lines, dance crews, cheerleader formations, and open gymnasium floors
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -300,7 +300,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance's primary visual setting is a high school gymnasium, as depicted in the official music video filmed in Atlanta, Georgia. Dancers appear in casual streetwear, high school athletic wear, and cheerleader uniforms, alongside everyday fan attire shown in user-submitted clips.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'mOnzahcTGus', 'checked_by_vision_model': True, 'title': "Silento - Watch Me (Whip/NaeNae) | @YAKfilms x TURFinc, Bague Boyz, Phoenix Lil'Mini #WatchMeDanceOn"}
 Images: 0 licensed
 Footage: Labor Day Dance Party, Watch Me Whip Nae Nae Nick Remix | Silentó | Nick — https://archive.org/details/weeweedance; Silentó - Watch Me (Whip/Nae Nae) (Official) — https://archive.org/details/youtube-vjW8wmF5VWc; File:Watch Me Nae Nae - Tutorial.webm — https://upload.wikimedia.org/wikipedia/commons/c/ca/Watch_Me_Nae_Nae_-_Tutorial.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; File:Watch Me Whip - Tutorial.webm — https://upload.wikimedia.org/wikipedia/commons/0/08/Watch_Me_Whip_-_Tutorial.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Polished wood of a high school basketball gymnasium, Cheerleader pom-poms and varsity athletic uniforms, Smartphone camera screens displaying user-generated dance videos
@@ -310,7 +310,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 117 tutorial(s) of the street-urban family studied · videos studied: 117
+Source: 125 tutorial(s) of the street-urban family studied · videos studied: 125
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
 Cues: 5-6-7-8; step touch; drop; one two three four; bend your knees; cross; one and two; let's go; lock your arms; side step; slide to close; collect your legs

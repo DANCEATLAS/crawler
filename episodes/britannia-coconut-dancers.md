@@ -1,8 +1,8 @@
 # Britannia Coconut Dancers — episode pack
 
-*Status: draft · built 2026-12-04 · judge 9.6 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 9.6 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A respectful, detail-oriented Lancashire folklorist focused on processional endurance, percussive accuracy, and community history.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Seven-Mile Clog Rhythm of Bacup
 NARRATION: This is Britannia Coconut Dancers. 19th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (PDGB_dBGEE0)
 ON SCREEN: Title card: Britannia Coconut Dancers · United Kingdom · 19th century
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance is performed by eight dancers controlled by a leader known 
 NARRATION: It begins with dancers cocking a hand to their ear to listen, followed by wagging a finger at one another.
 NARRATION: Dancers step into active routines involving clog stamping, circling, and tapping wooden bobbin nuts attached to their wrists, knees, and waists to create dextrous percussive rhythms.
 NARRATION: Watch for Ear Listening and Finger Wag, Nut Tapping, Garland Weaving.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (PDGB_dBGEE0)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Processional line and circular formations across a 7-mile town route.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -319,7 +319,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Dancers wear blackface, white turbans with blue plumes, dark jerseys and trews, a white baldric across the chest, red and white skirts, white hose, and black clogs. Wooden nuts made from bobbin tops are mounted at the knees, waists, and wrists. Historically used as protective gear in mining crawling, the waist nut acts as a spare.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'PDGB_dBGEE0', 'checked_by_vision_model': True, 'title': 'British Clog dancers are refusing to stop blacking up.'}
 Images: 3 licensed — Jimfbleak / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Jimfbleak / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Bryan Ledgard / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: File:Britannia Coconut Dancers performing at the Whitworth Rushcart celebration, Sep 2023.webm — https://upload.wikimedia.org/wikipedia/commons/7/7c/Britannia_Coconut_Dancers_performing_at_the_Whitworth_Rushcart_celebration%2C_Sep_2023.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Wooden bobbin nuts mounted at knees, waists, and wrists, White turbans with blue plumes and red-and-white skirts, Black clogs striking the pavement along a 7-mile route, Bent floral wands with red, white, and blue rosettes
@@ -329,9 +329,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 200 tutorial(s) of the folk-circle family studied · videos studied: 200
+Source: 202 tutorial(s) of the folk-circle family studied · videos studied: 202
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; putar; 1-2-3; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
+Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4; putar; 5-6-7-8; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
 
 Sources (2): https://en.wikipedia.org/wiki/Britannia_Coconut_Dancers; https://www.wikidata.org/wiki/Q4969277

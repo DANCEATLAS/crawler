@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "conga-line",
  "name": "Conga line",
- "state": "active_ready",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CU"
@@ -107,22 +107,6 @@
    "checked_at": "2026-10-29T17:34:36Z",
    "soft_fail": []
   },
-  "tutorials": [
-   {
-    "youtube_id": "ZsscN0QaMyY",
-    "title": "Conga Line/ Tutorial/ 설명영상",
-    "channel": "김기주라인댄스Linedancekijukim",
-    "level": "general",
-    "pos": 2,
-    "neg": 0,
-    "ratio": 2.0,
-    "evidence": [
-     "Another high quality tutorial video. Very well explained. The individual dance steps are all very easy to recognize. Well done. I wish teacher Kiju a nice and p",
-     "Thank you so much for sharing ☺️"
-    ],
-    "lesson_status": "in_review"
-   }
-  ],
   "related_slugs": [
    "mambo"
   ]
@@ -370,69 +354,15 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 15,
+  "have": 14,
   "of": 15,
-  "via": {
-   "study_video": "performance"
-  }
- },
- "performances": [
-  {
-   "youtube_id": "UTjAqxmEUfA",
-   "url": "https://www.youtube.com/watch?v=UTjAqxmEUfA",
-   "analysed_on": "2026-11-26",
-   "observation": {
-    "setting": "dance studio with light wood floors, white walls, and a large mirror wall in the background",
-    "dancers": "six women, group",
-    "formation_and_space": "horizontal line facing the front mirror, performing synchronized choreography in place and turning",
-    "posture": "upright torso with soft knees, weight shifting between feet",
-    "footwork": "step-touches, side steps, and rhythmic weight shifts coordinated with the beat; exact foot placement occluded by camera distance",
-    "arms_and_hands": "arms move dynamically, extending outwards, placing hands on hips, or raising overhead with fluid gestures",
-    "hips_and_torso": "gentle hip sways and rhythmic movement corresponding to the step weight shifts",
-    "partnering": "none, solo line dance formation",
-    "levels_jumps_turns": "standing level with occasional quarter and half turns to change facing walls",
-    "costume_and_props": "matching black long-sleeved tops, short skirts (some white, some yellow with fringe), yellow flowers in hair, and heeled dance shoes",
-    "cannot_infer": "exact foot placement and weight transfer details are obscured by video resolution and distance",
-    "music_heard": {
-     "instruments": [
-      "percussion",
-      "keyboard",
-      "horns"
-     ],
-     "vocals": "solo",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 18,
-      "end_s": 24,
-      "what": "dancers raise one arm overhead with a styled hand gesture while swaying hips and stepping side to side"
-     },
-     {
-      "start_s": 40,
-      "end_s": 46,
-      "what": "dancers extend arms horizontally to the sides and step rhythmically"
-     },
-     {
-      "start_s": 60,
-      "end_s": 66,
-      "what": "dancers step and point with arms framing the face before opening outward"
-     },
-     {
-      "start_s": 128,
-      "end_s": 134,
-      "what": "dancers extend both arms wide while stepping across with a slight hip twist"
-     }
-    ]
-   },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+  "missing": [
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  }
- ],
+  ]
+ },
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -442,6 +372,6 @@
   "polished": false,
   "file": "episodes/conga-line.json"
  },
- "fingerprint": "92b2c2a2abf61b81",
- "updated": "2026-12-04"
+ "fingerprint": "d44ea6b12b0c8fa4",
+ "updated": "2026-12-05"
 }

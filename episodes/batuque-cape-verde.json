@@ -2,7 +2,7 @@
  "slug": "batuque-cape-verde",
  "name": "Batuque (Cape Verde)",
  "pack_version": "e2",
- "built_at": "2026-12-04T21:12:56Z",
+ "built_at": "2026-12-05T20:45:01Z",
  "researched_at": "2026-11-29T19:15:30Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Batuque (Cape Verde). 18th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (NblcFPVqzDY)",
      "Title card: Batuque (Cape Verde) · Cape Verde · 18th century to present"
     ],
     "music": "theme (30 s)"
@@ -111,7 +111,7 @@
      "Watch for da ku tornu."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (NblcFPVqzDY)",
      "Captions name each signature move as it appears",
      "Formation: Terreru circle formation with solo dancer performing in center"
     ],
@@ -730,7 +730,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "NblcFPVqzDY",
+   "checked_by_vision_model": true,
+   "title": "Batucadeiras - Voz de Cultura - Balansa Coxa (Video Oficial )"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -776,8 +780,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "200 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 200,
+  "source": "202 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 202,
   "counting": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -787,11 +791,11 @@
   ],
   "cues": [
    "1-2-3-4",
-   "5-6-7-8",
+   "1-2-3",
    "hop back",
    "1 2 3 4",
    "putar",
-   "1-2-3",
+   "5-6-7-8",
    "hajmo zajedno",
    "step together step",
    "up knee",
@@ -805,7 +809,7 @@
    "context",
    "breakdown",
    "full_demo",
-   "slow_practice",
+   "layering",
    "music_practice",
    "recap"
   ],
@@ -813,7 +817,6 @@
  },
  "gaps": [
   "tempo (bpm)",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -826,6 +829,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "5bd25cd735fa19a4d2a89b61340543449a1ac395f7cb78ce57c7d6f565e4b251",
- "hero_checked": null
+ "input_fingerprint": "4702765c88c6190c43b696afc44886e77cfbfe660e3432cc7a068076c103283d",
+ "hero_checked": "pass"
 }

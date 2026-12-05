@@ -140,7 +140,7 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-04T20:17:34Z",
+  "asked_at": "2026-12-05T20:01:30Z",
   "window": {
    "start_s": 8,
    "end_s": 488,
@@ -148,6 +148,30 @@
   },
   "human_verified": false,
   "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "0:45",
+      "name": "Basic step",
+      "counts": "1-2-3-4",
+      "feet": "Alternating steps with heel kicks behind",
+      "body": "Arms open wide, slight torso turns"
+     },
+     {
+      "t": "2:16",
+      "name": "Step with jumps",
+      "counts": "1-2-3-4",
+      "feet": "Steps and jumps in place",
+      "body": "Hands on hips or arms open wide"
+     }
+    ],
+    "pattern": "The steps are performed in counts of four, repeating symmetrically.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
    {
     "teaches_steps": true,
     "counts_aloud": true,
@@ -171,15 +195,16 @@
       "t": "2:16",
       "name": "Jump step",
       "counts": "1-2-3-4",
-      "feet": "Step right, step left, jump on both feet, lift right leg",
-      "body": "Hands on hips, then arms extend to the side"
+      "feet": "Step right, step left, jump on both feet, step right, step left, jump on both feet",
+      "body": "Hands on hips or arms extended to the side"
      }
     ],
-    "pattern": "The steps are performed in a sequence and repeated.",
-    "cannot_tell": "The video is in Russian, but the steps are clear.",
+    "pattern": "The steps are performed in a sequence and repeated throughout the dance.",
+    "cannot_tell": "The video is in Russian, which I cannot understand, but the steps are clearly demonstrated.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "one_reading"
+  "status": "differ",
+  "likeness": 0.8
  }
 }

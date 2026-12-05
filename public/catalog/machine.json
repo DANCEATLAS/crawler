@@ -1,42 +1,25 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-12-04T21:14:11Z",
+ "generated_at": "2026-12-05T20:46:05Z",
  "last_night": {
-  "date": "2026-12-04",
-  "started": "2026-12-04T18:06:33Z",
-  "finished": "2026-12-04T21:14:10Z",
-  "minutes": 188,
-  "questions": 711,
-  "unanswered": 5,
+  "date": "2026-12-05",
+  "started": "2026-12-05T18:08:03Z",
+  "finished": "2026-12-05T20:46:03Z",
+  "minutes": 158,
+  "questions": 730,
+  "unanswered": 1,
   "stages": 15,
   "errors": [],
   "trouble": [
-   "research: model trouble: waited_seconds 45, overloaded 13, day_quota_used_up 5, model_gone 2",
-   "qc: model trouble: waited_seconds 360, overloaded 10, model_gone 1, timeout_or_network 1",
-   "hero_qc: model trouble: overloaded 2",
-   "teaching: model trouble: waited_seconds 127, overloaded 8, model_gone 2",
-   "pedagogy: model trouble: waited_seconds 678, overloaded 35, timeout_or_network 3, model_gone 2, unusable_answer 2, rate_limited 1",
-   "footage: model trouble: overloaded 1",
-   "pictures: model trouble: overloaded 4",
-   "episodes: model trouble: overloaded 1",
-   "translate: model trouble: overloaded 1"
+   "research: model trouble: overloaded 6, day_quota_used_up 5, unusable_answer 3, timeout_or_network 1, model_gone 1",
+   "qc: model trouble: waited_seconds 8",
+   "teaching: model trouble: waited_seconds 408, overloaded 7, rate_limited 2, model_gone 2",
+   "pedagogy: model trouble: waited_seconds 36, unusable_answer 4, overloaded 2",
+   "pictures: model trouble: waited_seconds 15",
+   "episodes: model trouble: day_quota_used_up 1"
   ]
  },
  "nights": [
-  {
-   "date": "2026-11-09",
-   "minutes": 123,
-   "questions": 169,
-   "unanswered": 0,
-   "errors": 0
-  },
-  {
-   "date": "2026-11-10",
-   "minutes": 142,
-   "questions": 172,
-   "unanswered": 4,
-   "errors": 0
-  },
   {
    "date": "2026-11-11",
    "minutes": 101,
@@ -207,23 +190,30 @@
   },
   {
    "date": "2026-12-04",
-   "minutes": 188,
+   "minutes": 189,
    "questions": 711,
    "unanswered": 5,
+   "errors": 0
+  },
+  {
+   "date": "2026-12-05",
+   "minutes": 158,
+   "questions": 730,
+   "unanswered": 1,
    "errors": 0
   }
  ],
  "counts": {
-  "listed": 1534,
-  "researched": 1054,
-  "published": 901,
-  "active_ready": 120,
-  "one_short": 110,
-  "two_short": 88,
-  "three_to_five_short": 185,
-  "story_ready_teaching_withheld": 108,
-  "lessons_studied": 572,
-  "performances_observed": 706
+  "listed": 1548,
+  "researched": 1086,
+  "published": 931,
+  "active_ready": 128,
+  "one_short": 114,
+  "two_short": 85,
+  "three_to_five_short": 199,
+  "story_ready_teaching_withheld": 113,
+  "lessons_studied": 585,
+  "performances_observed": 746
  },
  "line": [
   {
@@ -387,56 +377,65 @@
    "active_ready": 120,
    "lessons_studied": 572,
    "performances_observed": 706
+  },
+  {
+   "date": "2026-12-05",
+   "listed": 1548,
+   "researched": 1086,
+   "published": 931,
+   "active_ready": 128,
+   "lessons_studied": 585,
+   "performances_observed": 746
   }
  ],
  "pace": {
   "days": 14,
   "per_night": {
-   "listed": 20.7,
-   "published": 30.4,
-   "active_ready": 6.3
+   "listed": 19.7,
+   "published": 29.9,
+   "active_ready": 6.5
   }
  },
  "blockers": [
   {
    "key": "footwork_counts",
    "label": "the steps with their counts",
-   "profiles": 465
+   "profiles": 479
   },
   {
    "key": "mistakes",
    "label": "what to avoid: common mistakes or safety",
-   "profiles": 287
+   "profiles": 300
   },
   {
    "key": "hero_video",
    "label": "a hero video that passed the vision check",
-   "profiles": 253
+   "profiles": 269
   },
   {
    "key": "study_video",
    "label": "a lesson or performance the machine studied, with timestamps",
-   "profiles": 225
+   "profiles": 243
   },
   {
    "key": "picture",
    "label": "a licensed picture or licensed footage",
-   "profiles": 205
+   "profiles": 212
   },
   {
    "key": "signature_moves",
    "label": "two or more signature moves",
-   "profiles": 170
+   "profiles": 176
   },
   {
    "key": "lesson_plan",
    "label": "ordered basic steps or a lesson ladder",
-   "profiles": 145
+   "profiles": 152
   },
   {
    "key": "posture",
    "label": "posture",
-   "profiles": 144
+   "profiles": 145
   },
   {
    "key": "rhythm",
@@ -446,7 +445,7 @@
   {
    "key": "arms",
    "label": "arms and hands",
-   "profiles": 119
+   "profiles": 120
   },
   {
    "key": "sound",
@@ -456,12 +455,12 @@
   {
    "key": "story",
    "label": "origins, meaning and occasions, dress and setting — written from sources",
-   "profiles": 94
+   "profiles": 98
   },
   {
    "key": "formation",
    "label": "formation and use of space",
-   "profiles": 55
+   "profiles": 57
   },
   {
    "key": "status",
@@ -531,6 +530,16 @@
    ]
   },
   {
+   "slug": "baladi",
+   "name": "Baladi",
+   "needs": [
+    "a hero video that passed the vision check"
+   ],
+   "need_keys": [
+    "hero_video"
+   ]
+  },
+  {
    "slug": "balboa",
    "name": "Balboa",
    "needs": [
@@ -581,8 +590,8 @@
    ]
   },
   {
-   "slug": "breaking-usa",
-   "name": "Breaking (B-boying)",
+   "slug": "britannia-coconut-dancers",
+   "name": "Britannia Coconut Dancers",
    "needs": [
     "the steps with their counts"
    ],
@@ -721,6 +730,16 @@
    ]
   },
   {
+   "slug": "conga-line",
+   "name": "Conga line",
+   "needs": [
+    "a lesson or performance the machine studied, with timestamps"
+   ],
+   "need_keys": [
+    "study_video"
+   ]
+  },
+  {
    "slug": "contact-improvisation",
    "name": "Contact Improvisation",
    "needs": [
@@ -748,16 +767,6 @@
    ],
    "need_keys": [
     "picture"
-   ]
-  },
-  {
-   "slug": "cupid-shuffle",
-   "name": "Cupid Shuffle",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
    ]
   },
   {
@@ -851,23 +860,13 @@
    ]
   },
   {
-   "slug": "entogoro",
-   "name": "Entogoro",
+   "slug": "english-country-dance",
+   "name": "English country dance",
    "needs": [
     "the steps with their counts"
    ],
    "need_keys": [
     "footwork_counts"
-   ]
-  },
-  {
-   "slug": "fancy-shawl-dance",
-   "name": "Fancy Shawl Dance",
-   "needs": [
-    "what to avoid: common mistakes or safety"
-   ],
-   "need_keys": [
-    "mistakes"
    ]
   }
  ],
@@ -883,25 +882,25 @@
    "topics": 24,
    "read": 18
   },
-  "papers_read": 36,
-  "lessons_studied": 213,
-  "teachers_studied": 197,
-  "findings_checked": 336,
+  "papers_read": 37,
+  "lessons_studied": 223,
+  "teachers_studied": 207,
+  "findings_checked": 338,
   "practices": 43,
   "practices_in_dna": 36
  },
  "last_crawl": {
-  "at": "2026-12-04T16:59:30Z",
+  "at": "2026-12-05T17:15:15Z",
   "hero": {
-   "to_try": 23,
-   "tried": 23,
-   "found": 16
+   "to_try": 36,
+   "tried": 36,
+   "found": 22
   },
   "lessons": {
-   "due": 19,
-   "looked_at": 19,
-   "found": 12,
-   "second_looks": 0,
+   "due": 49,
+   "looked_at": 49,
+   "found": 23,
+   "second_looks": 2,
    "one_more_lesson": 3,
    "without_a_wider_articles_names": 0
   },

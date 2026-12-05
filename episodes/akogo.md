@@ -1,8 +1,8 @@
 # Akogo — episode pack
 
-*Status: draft · built 2026-12-04 · judge 7.65 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 7.65 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a hero video; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; the hero video's vision check; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An ethnomusicologist who is also a master performer, blending academic precision with rhythmic vitality.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Thumb Piano's Pulse
 NARRATION: This is Akogo. 20th and 21st century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (hmSKZAU9kPk)
 ON SCREEN: Title card: Akogo · Uganda · 20th and 21st century
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (hmSKZAU9kPk)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Often performed as a soloist leading an ensemble or within a group
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -290,7 +290,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'hmSKZAU9kPk', 'checked_by_vision_model': False, 'title': 'Zebra Akogo group representing Ngora district'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Close-ups of thumbs plucking metal keys, The red soil of Gayaza village, The contrast between traditional instruments and modern university stages
@@ -300,9 +300,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 200 tutorial(s) of the folk-circle family studied · videos studied: 200
+Source: 202 tutorial(s) of the folk-circle family studied · videos studied: 202
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; putar; 1-2-3; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
+Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4; putar; 5-6-7-8; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
 
 Sources (2): https://en.wikipedia.org/wiki/James_Makubuya; https://www.wikidata.org/wiki/Q16212968

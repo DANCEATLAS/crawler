@@ -1,0 +1,112 @@
+{
+ "youtube_id": "ERsLz-L_-lU",
+ "slug": "twist",
+ "dance": "Twist",
+ "title": "Let's Twist Again Line Dance Music Demo Beginner (Taniec Liniowy)",
+ "channel": "LineDancePL",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-05T19:51:23Z",
+ "url": "https://www.youtube.com/watch?v=ERsLz-L_-lU",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor leads a group line dance demonstration to music without verbal instruction or breakdown. The video functions as a music demonstration or follow-along performance.",
+  "language": "en",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Title slide with song name and choreographer information"
+   },
+   {
+    "t": "0:10",
+    "segment": "full_demo",
+    "note": "Group performs the line dance to Let's Twist Again"
+   }
+  ],
+  "counting_scheme": "32 count 4 wall",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [
+    "Clear view of the group from front and back"
+   ],
+   "what_hinders": [
+    "No verbal breakdown or instruction provided"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:02",
+    "text": "Let's Twist Again"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 10,
+    "end_s": 40,
+    "topic": "movement",
+    "observation": "Group of dancers in uniform outfits performing line dance steps facing the front.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact footwork details due to distance",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Music demo performance featuring a large group of dancers in a studio setting."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-05T19:58:43Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video is a dance performance / demo without breakdown or steps instruction.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The video is a performance of a line dance, not a tutorial.",
+    "cannot_tell": "The video does not contain a breakdown of the steps.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

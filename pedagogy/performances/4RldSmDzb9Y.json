@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:15:30Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Instruction for the Tangoette, a standard New Vogue sequence dance.",
+    "why": "The Tangoette is a recognized New Vogue sequence dance, and the video demonstrates the characteristic ballroom hold, sequence structure, and progressive movement.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

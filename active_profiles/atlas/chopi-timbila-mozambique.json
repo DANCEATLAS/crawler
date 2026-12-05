@@ -3,25 +3,25 @@
     "adaptations": {
       "children": {
         "avoid": [
-          "Sharp spears (use wooden sticks)",
-          "Complex polyrhythmic expectations",
-          "Long endurance sets"
+          "Heavy wooden shields",
+          "Sharp spears",
+          "Extended one-hour performances"
         ],
-        "counts": "Basic 1-2-3-4 counts to match the primary xylophone.",
-        "duration_minutes": "10",
-        "game_version": "A 'follow the leader' game where children mimic the warrior steps of the elders."
+        "counts": "Simplified 4-count warrior steps.",
+        "duration_minutes": "15",
+        "game_version": "A 'follow the master' game where children mimic the shield movements of the elders."
       },
       "derived": true,
       "seniors": {
         "avoid": [
-          "Jumping",
-          "Rapid weight shifts",
-          "Heavy shield maneuvers"
+          "Jumps",
+          "Rapid head-breaker pivots",
+          "Deep lunges"
         ],
-        "counts": "Simple 4/4 pulse instead of complex polyrhythms.",
-        "seated_version": "Perform the rhythmic arm movements and shield placements while seated; focus on the m'zeno singing.",
-        "standing_version": "Slow-tempo warrior steps with the support of a spear used as a staff.",
-        "tempo_and_range": "Reduced to the slow m'zeno tempo; avoid fast rhythmic shifts."
+        "counts": "Focus on the primary 1-2 pulse rather than the complex polyrhythms.",
+        "seated_version": "Perform the rhythmic arm movements and shield positioning while seated, focusing on the upper body warrior gestures.",
+        "standing_version": "Reduced range warrior steps without high-impact stomping; use a stable staff instead of a heavy spear for balance.",
+        "tempo_and_range": "Perform during the slower m'zeno sections; limit the range of spear thrusts to shoulder height."
       }
     },
     "interaction_profile": {
@@ -31,65 +31,59 @@
       "social_formats": []
     },
     "movement_profile": {
-      "arms_and_hands": "Carrying and maneuvering shields, spears, and head-breakers.",
+      "arms_and_hands": "Holding shields, spears, and head-breakers",
       "difficulty": "advanced",
-      "footwork": "Rhythmic 'warrior steps' (pas de danses guerriers) that respond to the xylophone strikes.",
-      "formation_and_space": "Linear or small group formation (2-12 people) positioned in front of the seated orchestra.",
+      "footwork": "Warrior steps (pas guerriers)",
+      "formation_and_space": "Dancers perform in front of the orchestra",
       "hips_and_torso": "not described in sources",
       "levels_and_jumps": "not described in sources",
-      "partnering": "None; individual movements within a group formation.",
-      "posture": "Martial and upright; ready for combat-inspired movements.",
+      "partnering": "None",
+      "posture": "Warrior-like, alert",
       "signature_moves": [
         {
-          "description": "Martial footwork inspired by 19th-century Zulu conflicts.",
+          "description": "Rhythmic steps inspired by 19th-century military maneuvers",
           "name": "Warrior Step"
-        },
-        {
-          "description": "Slow, solemn movement performed while singing satirical lyrics.",
-          "name": "M'zeno Song Accompaniment"
         }
       ],
-      "tempo_feel": "Alternates between slow, solemn movements and high-tempo rhythmic sections.",
-      "what_to_avoid": "Avoid generic 'folk' movements; the dance must maintain its specific martial and historical character."
+      "tempo_feel": "Alternating between slow (m'zeno) and fast rhythmic sections",
+      "what_to_avoid": "Avoid generic movements; the dance must strictly follow the complex orchestral rhythms."
     },
     "music_profile": {
       "instruments": [
-        "Chilanzane (xylophone)",
-        "Debiinda (xylophone)",
-        "Chikhulu (xylophone)",
+        "Timbila (xylophone)",
         "Calabash resonators",
         "Beeswax",
         "Nkuso oil"
       ],
-      "meter": "Complex/Polyrhythmic",
+      "meter": "not described in sources",
       "mood_keywords": [
         "nasal",
         "vibrant",
         "solemn",
-        "sarcastic",
-        "complex"
+        "humorous",
+        "sarcastic"
       ],
-      "musical_form": "Ngodo (9-10 sets/movements)",
+      "musical_form": "Ngodo (9-10 movements)",
       "reference_recordings": [],
-      "rhythm_pattern": "Independent rhythms for left and right hands; 9-10 movement structure (ngodo)",
-      "sound_description": "A rich, buzzing nasal sound produced by wooden slats over calabash resonators. The music is characterized by dense polyrhythms where the orchestra creates a wall of sound with varying pitches and registers.",
-      "tempo_bpm": "Varying (alternating between slow m'zeno and fast orchestral sets)",
-      "vocal_style": "Call-and-response; solemn, humorous, and sarcastic lyrics"
+      "rhythm_pattern": "Polyrhythmic; left hand often plays a different rhythm than the right hand",
+      "sound_description": "A rich, nasal orchestral sound produced by 5-30 wooden xylophones. The timbre is characterized by the vibrations of calabash resonators and the complex interplay of independent rhythmic lines.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Humorous and sarcastic solo and choral singing (m'zeno)"
     },
     "teaching": {
       "basic_steps": [
-        "Warrior stance with shield and spear held ready",
-        "Rhythmic footwork synchronized with the lead xylophone (chilanzane)",
-        "Coordinated shield strikes or spear thrusts on specific counts",
-        "Slow, solemn walking during the m'zeno song section"
+        "Warrior step (pas guerriers)",
+        "Shield positioning",
+        "Spear thrusting rhythm",
+        "M'zeno slow movement"
       ],
-      "formation": "Two to twelve dancers in a line or group in front of the orchestra.",
-      "level_notes": "Requires high rhythmic coordination to match the varying tempi of the ngodo sets.",
-      "rhythm": "Complex polyrhythms; left and right hands of musicians play different patterns."
+      "formation": "Two to twelve dancers in a line or group in front of the orchestra",
+      "level_notes": "Requires high rhythmic precision to match the independent rhythms of the xylophone players' hands.",
+      "rhythm": "Complex polyrhythms with alternating tempi"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "6e5319bda3d8e9ee950815699b4b6b5ecd9e9423428cdfae427b2958faa3f44d",
+  "fingerprint": "f1969964e6c9dde9f903c71bbb7c435485b93cf0b5aad1ca2a46ec4ac1c74b70",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -97,8 +91,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
-      "Investigate: Are there specific rhythmic counts for the 9-10 movements of the ngodo? Evidence needed: https://fr.wikipedia.org/wiki/Timbila"
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -114,8 +108,7 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods",
-      "Investigate: What are the specific footwork patterns for the 'warrior steps' mentioned in the French and Spanish sources? Evidence needed: https://ich.unesco.org/en/RL/00133"
+      "Compare independent teachers/variants; preserve unique methods"
     ]
   },
   "id": "atlas:chopi-timbila-mozambique",
@@ -126,26 +119,7 @@
   ],
   "music_options": [],
   "name": "Chopi Timbila",
-  "open_questions": [
-    {
-      "domain": "video",
-      "id": "ee6dd8dbe892f073",
-      "next_evidence": "https://ich.unesco.org/en/RL/00133",
-      "question": "What are the specific footwork patterns for the 'warrior steps' mentioned in the French and Spanish sources?",
-      "source": "https://ich.unesco.org/en/RL/00133",
-      "status": "candidate_unreviewed",
-      "why_needed": "The sources describe the steps as 'warrior-like' but do not provide the specific mechanics needed for teaching."
-    },
-    {
-      "domain": "research",
-      "id": "eb3a539523086948",
-      "next_evidence": "https://fr.wikipedia.org/wiki/Timbila",
-      "question": "Are there specific rhythmic counts for the 9-10 movements of the ngodo?",
-      "source": "https://fr.wikipedia.org/wiki/Timbila",
-      "status": "candidate_unreviewed",
-      "why_needed": "To create a structured learning ladder, the exact rhythmic relationship between the dancers and the 10 sets must be defined."
-    }
-  ],
+  "open_questions": [],
   "research_file": "research_results/chopi-timbila-mozambique.json",
   "runtime_active": false,
   "scope": {
@@ -165,6 +139,6 @@
     "https://de.wikipedia.org/wiki/Mbila",
     "https://ich.unesco.org/en/RL/00133"
   ],
-  "state": "teaching_withheld",
+  "state": "researching",
   "video_evidence": []
 }

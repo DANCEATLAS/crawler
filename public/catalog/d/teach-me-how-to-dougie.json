@@ -36,6 +36,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Teach_Me_How_to_Dougie",
   "wikidata_qid": "Q7691169",
   "unesco": false,
+  "hero_video_youtube_id": "C1RFlyo8PgE",
+  "video_stack": [
+   {
+    "youtube_id": "C1RFlyo8PgE",
+    "role": "hero",
+    "title": "How to Dougie | Hip-Hop Dance",
+    "channel": "Howcast",
+    "hd": true
+   },
+   {
+    "youtube_id": "sN60vm4wfjI",
+    "role": "rendition",
+    "title": "Teach Me How To Dougie 2020",
+    "channel": "MUNICHGOTSAUCE",
+    "hd": true
+   },
+   {
+    "youtube_id": "6meLfQFjIZI",
+    "role": "rendition",
+    "title": "TEACH ME HOW TO DOUGIE (full version) #Kenmoves",
+    "channel": "KEN MOVES",
+    "hd": true
+   },
+   {
+    "youtube_id": "bsanlPxs77A",
+    "role": "rendition",
+    "title": "Dance Central 3 - Teach Me How To Dougie - 5 Gold Stars",
+    "channel": "RyeGuy115",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -59,8 +90,43 @@
     "verified": true
    }
   ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/PUSO_Dance_Crew_dougie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/PUSO_Dance_Crew_dougie.jpg/1280px-PUSO_Dance_Crew_dougie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2733,
+    "height": 4100,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Geff Herrera / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APUSO_Dance_Crew_dougie.jpg",
+    "description": "PUSO Dance Crew (PDC) at the 1st Annual D3 SO YOU THINK YOU CAN SAYAW!, Stony Brook University. Stony Brook, NY.\n\nDescribed as \"...cat daddy while you dougie\"."
+   }
+  ],
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_weak",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-05T19:34:58Z",
+   "soft_fail": []
+  },
+  "tutorials": [
+   {
+    "youtube_id": "g-OwDRTPNOQ",
+    "title": "Learn Hip Hop Dance: The Dougie",
+    "channel": "MahaloDance",
+    "level": "general",
+    "pos": 2,
+    "neg": 0,
+    "ratio": 2.0,
+    "evidence": [
+     "I've watched few of your videos recently, and I have to say- I'm a complete begginer with two left feet, but I'm making some progress since I've started wathing",
+     "great teacher"
+    ],
+    "lesson_status": "in_review"
+   }
+  ]
  },
  "profile": {
   "sections": {
@@ -126,6 +192,23 @@
     "type": "Album",
     "source": "https://en.wikipedia.org/wiki/Teach_Me_How_to_Dougie",
     "verified": true
+   }
+  ],
+  "images": [
+   {
+    "title": "File:PUSO Dance Crew dougie.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/PUSO_Dance_Crew_dougie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/PUSO_Dance_Crew_dougie.jpg/1280px-PUSO_Dance_Crew_dougie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2733,
+    "height": 4100,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Geff Herrera",
+    "description": "PUSO Dance Crew (PDC) at the 1st Annual D3 SO YOU THINK YOU CAN SAYAW!, Stony Brook University. Stony Brook, NY.\n\nDescribed as \"...cat daddy while you dougie\".",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APUSO_Dance_Crew_dougie.jpg",
+    "attribution": "Geff Herrera / Wikimedia Commons / CC BY-SA 2.0",
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "A young man dancing energetically on a stage."
    }
   ],
   "gaps": [
@@ -254,28 +337,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -284,26 +351,82 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "C1RFlyo8PgE",
+   "url": "https://www.youtube.com/watch?v=C1RFlyo8PgE",
+   "analysed_on": "2026-12-05",
+   "observation": {
+    "setting": "white studio backdrop with video production equipment visible on the sides",
+    "dancers": "one male instructor initially, joined by a mixed group of several men and women",
+    "formation_and_space": "group forms a loose horizontal line across the studio, swaying and stepping in place without traveling",
+    "posture": "relaxed upper body, torso leaning slightly side to side, knees bent in a casual bounce",
+    "footwork": "weight shifting side to side stepping right and left to the beat; exact foot mechanics obscured by wide stance pants and low-resolution frames",
+    "arms_and_hands": "arms swing side to side across the body, hands gesturing near the head or hips with a loose, relaxed rhythm",
+    "hips_and_torso": "gentle side-to-side sway matching the weight shifts of the lower body",
+    "partnering": "none, individual solo dancing in a group",
+    "levels_jumps_turns": "upright posture with slight knee bends, no jumps or floor work",
+    "costume_and_props": "casual streetwear including jackets, sweaters, shirts, jeans, and sneakers",
+    "cannot_infer": "exact foot placement and weight transfer cannot be determined due to loose clothing and camera framing",
+    "music_heard": {
+     "instruments": [
+      "electronic beat",
+      "cowbell",
+      "synthesizer"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 38,
+      "end_s": 44,
+      "what": "instructor swaying hips and swinging arms side to side to the right and left"
+     },
+     {
+      "start_s": 51,
+      "end_s": 57,
+      "what": "instructor passing hand over the head while body sways"
+     },
+     {
+      "start_s": 121,
+      "end_s": 128,
+      "what": "instructor demonstrating the basic side-to-side sway solo"
+     },
+     {
+      "start_s": 128,
+      "end_s": 153,
+      "what": "group of dancers joining in, swaying and gesturing together in a line"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 9,
+  "gaps": 8,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/teach-me-how-to-dougie.json"
  },
- "fingerprint": "a3d4b98b066bb526",
- "updated": "2026-12-04"
+ "fingerprint": "76528260082bf487",
+ "updated": "2026-12-05"
 }

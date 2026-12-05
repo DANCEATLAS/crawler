@@ -2,19 +2,29 @@
  "contract": "da_dance_v1",
  "slug": "baladi",
  "name": "Baladi",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
-  "GB"
+  "EG"
  ],
  "card": {
   "slug": "baladi",
   "name": "Baladi",
-  "country": "United Kingdom",
-  "region": "Europe",
-  "tagline": "United Kingdom — Baladi (Arabic: بلدي baladī; relative-adjective 'of town', 'local', comparable to English folk, with a lower-c",
-  "profile": "Baladi (Arabic: بلدي baladī; relative-adjective 'of town', 'local', comparable to English folk, with a lower-class connotation) can refer to an Egyptian musical style, the folk style of Egyptian belly dance (Raqs Baladi), or the Masmoudi Sogheir rhythm, which is frequently used in baladi music. It is also sometimes spelled in English as 'beledi' or 'baladee'. In Egypt, the term baladi does not only apply to local music and dance, and can also apply to many other things that are considered native, rustic or traditional, for example 'baladi bread' or 'Aish Baladi\".",
-  "insight": "Baladi (Arabic: بلدي baladī; relative-adjective 'of town', 'local', comparable to English folk, with a lower-class connotation) can refer to an Egyptian musical style, the folk style of Egyptian belly dance (Raqs Baladi), or the Masmoudi Sogheir rhythm, which is frequently used in baladi music.",
+  "country": "Egypt",
+  "country_code": "EG",
+  "flag_emoji": "🇪🇬",
+  "region": "Middle East",
+  "family": "folk-circle",
+  "era": "20th century to present",
+  "tagline": "The soulful, grounded folk dance of urban Egypt",
+  "profile": "Baladi is an Egyptian folk dance and musical style that evolved in the early 20th century as rural populations migrated to urban centers like Cairo. The term literally means 'of the country' or 'local,' reflecting a cultural identity rooted in traditional, rustic life. Unlike the more expansive Raqs Sharqi, Baladi is characterized by a 'heavy' feeling where the dancer remains strongly connected to the ground, focusing on intricate hip movements with minimal use of the arms. It is a living tradition often performed in a long Galabija dress, frequently featuring structured musical improvisation between a dancer and an accordionist or tabla player.",
+  "insight": "Known as the 'Blues of Egypt,' Baladi emerged when rural migrants moved to Cairo, bringing a heavy, grounded dance style that prioritizes internal hip movements over flashy stage acrobatics.",
+  "aliases": [
+   "Raqs Baladi",
+   "Beledi",
+   "Balady",
+   "Beledy"
+  ],
   "related": [
    "belly-dance",
    "raqs-sharqi",
@@ -24,7 +34,10 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Baladi",
-   "Source: Baladi on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Baladi"
+   "Source: Baladi on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Baladi",
+   "https://www.wikidata.org/wiki/Q804596",
+   "https://de.wikipedia.org/wiki/Baladi",
+   "https://it.wikipedia.org/wiki/Baladi"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Baladi",
   "wikidata_qid": "Q804596",
@@ -39,7 +52,7 @@
     "viral_score": 0
    }
   ],
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "_albums": [
    {
     "title": "Baladi Plus",
@@ -55,6 +68,24 @@
    }
   ],
   "_is_sacred": false,
+  "country_before_research": "United Kingdom",
+  "region_before_research": "Europe",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-05T19:10:45Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Baladi represents a vital bridge between rural Egyptian traditions and the urban landscape of the 20th century. The term 'baladi' functions as a relative adjective in Arabic, denoting things that are native, traditional, or 'of the town.' In the context of dance, Raqs Baladi is the social and folk form of belly dance that developed when rural migrants moved to large cities and adapted their movements to smaller, urban spaces. This transition created a style that is more stationary and internal than its stage-oriented cousin, Raqs Sharqi. The dance is defined by a 'heavy' aesthetic; the performer appears relaxed yet powerfully anchored to the earth, with the primary energy concentrated in the hips rather than the limbs.\n\nAt the heart of the tradition is the Baladi improvisation, a structured musical dialogue typically featuring a tabla player and an accordionist or saxophonist. This progression, sometimes called a baladi taqsim, follows a loose but traditional sequence. It often begins with a melodic instrumental solo (taqsim), followed by a call-and-response section between the lead instrument and the drummer. As the piece develops, it moves through slow rhythmic sections, potentially incorporating melodies from popular songs or Saidi styles, before culminating in a high-tempo finale known as the 'tet,' characterized by staccato off-beat accents. This musical structure demands a high degree of sensitivity from the dancer, who must interpret the shifting moods and rhythms in real-time.\n\nThe costuming for Baladi is distinct and reinforces its grounded nature. Dancers typically wear a Galabija, a long dress that covers the midriff, which may be simple or heavily embellished with sequins or metallic thread (tulle bi-telli). A sash is tied around the hips to accentuate movement, and a headscarf is often worn to complete the traditional look. While the dance is primarily a solo female form, it can incorporate props such as the assaya (cane) or sagat (finger cymbals). One specific variant, Raqs el Shamadan, involves balancing a lit candelabra on the head, a tradition originally used to light the way during wedding processions.\n\nBeyond the dance floor, 'baladi' is a pervasive cultural descriptor in Egypt, applied to everything from 'Aish Baladi' (traditional flatbread) to local cultivars of fruits and vegetables. This broader meaning imbues the dance with a sense of authenticity and nostalgia. It is often described as the 'Blues of Egypt' because the music frequently carries a sense of melancholy or 'wehmut,' reflecting the longing of the urbanized population for their rural roots. Despite its folk origins, Baladi has been elevated to a sophisticated art form by legendary performers like Fifi Abdou, who became a symbol of the style's earthy power and expressive depth.",
+  "album_candidates": [
+   {
+    "title": "Traditional Baladi Songs",
+    "artist": "Various Artists",
+    "source": "https://en.wikipedia.org/wiki/Baladi",
+    "verified": false
+   }
+  ],
+  "publish_gate": "publish",
+  "movie_ready": true,
+  "tradition_status": "living",
   "tutorials": [
    {
     "youtube_id": "RjtdYTHWDlo",
@@ -78,6 +109,233 @@
    "sword-dance",
    "pop-goes-the-weasel"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Baladi emerged in the early 20th century as a result of mass migration from rural Egyptian villages to major cities like Cairo. As people moved, they brought their folk traditions with them, which were then adapted to the more confined spaces of urban dwellings. This process created a 'folkloric' style that expressed the nostalgia of the former rural population for their homeland. The music evolved in the urban environment of Northern Egypt, integrating modern instruments like the accordion and saxophone into traditional structures.",
+   "how_it_is_danced": "The dance is performed solo and is characterized by a stationary, grounded posture. Unlike other forms of belly dance, there is little use of the arms; the focus is almost entirely on hip movements. The dancer maintains a 'heavy' feeling, appearing relaxed and strongly connected to the floor. It often involves a structured improvisation where the dancer responds to a musical progression, moving from slow, melodic sections to fast, rhythmic finales with staccato accents.",
+   "music_and_instruments": "Traditional Baladi music features the Rubaba (spike fiddle), Mizmar (oboe), flutes, and the Darbuka or tabla (drum). In urban settings, the accordion and saxophone became central to the Baladi sound. The music often follows a 'baladi progression' or taqsim, starting with a solo and moving into call-and-response patterns. The 'Masmoudi Sogheir' rhythm is so synonymous with the style that it is frequently referred to simply as the 'Baladi rhythm.'",
+   "costume_and_setting": "Dancers wear a long dress known as a Galabija, which covers the midriff and often features long sleeves and side slits. Common materials include striped fabrics or tulle bi-telli (tulle embroidered with metal). A sash is worn around the hips to highlight movement, and a headscarf or headband is required. Accessories include large gold earrings and many bracelets. In some contexts, a dancer may balance a Shamadan (candelabra) on their head.",
+   "occasions_and_meaning": "Baladi is both a social folk dance and a performance art. It is deeply associated with Egyptian identity and the concept of 'home.' Historically, specific variants like the Shamadan dance were essential parts of wedding processions (Zeffa) to provide light and symbolic enlightenment. The music often carries themes of love, flirtation, or a melancholic longing for the countryside, earning it the nickname 'the Blues of Egypt.'",
+   "notable_figures": "Fifi Abdou is cited as a legendary 20th-century Egyptian belly dancer who epitomizes the Baladi style. The music often features a dialogue between a tabla player and an accordionist or saxophonist, though specific historical names of instrumentalists are less frequently documented in general overviews.",
+   "regional_variants": "Variants include the Iskanderani (Alexandria style), also known as Melaya Laff, where the dancer uses a large black wrap and exhibits a more dominant, flirtatious persona. Another variant is Raqs el Shamadan, the candelabra dance, which involves balancing a lit leuchter on the head and may include a 'floor work' section where the dancer performs shimmies while sitting or lying down.",
+   "lineage": "Baladi is a subclass of Egyptian music and a folk form of belly dance (Raqs Sharqi). It is closely related to other Egyptian rhythms like Maqsoum, Saiidi, and Fellahi. It shares cultural roots with the Iskanderani dance of Alexandria, which also developed from urbanized rural populations."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Establish a grounded stance with knees slightly soft and weight distributed through the whole foot",
+    "Execute internal hip drops and lifts while keeping the upper body relatively still",
+    "Perform small, rhythmic steps that stay close to the center of gravity",
+    "Incorporate 'shimmies' (vibrations) of the hips while maintaining the heavy, relaxed feeling",
+    "Respond to the 'Dum' and 'Tek' beats of the Masmoudi Sogheir rhythm with sharp or fluid hip accents"
+   ],
+   "rhythm": "Masmoudi Sogheir (D-D---T-D---T---)",
+   "formation": "Solo",
+   "level_notes": "Beginners should focus on the 'heavy' feeling and isolation of the hips before attempting the complex musicality of a taqsim improvisation."
+  },
+  "claims": [
+   {
+    "text": "Baladi is a style of Egyptian folk dance from the early 20th century.",
+    "source": "https://en.wikipedia.org/wiki/Baladi"
+   },
+   {
+    "text": "The dance is more stationary than Raqs Sharqi and focuses on hip movements.",
+    "source": "https://en.wikipedia.org/wiki/Baladi"
+   },
+   {
+    "text": "The dancer maintains a heavy, grounded feeling.",
+    "source": "https://en.wikipedia.org/wiki/Baladi"
+   },
+   {
+    "text": "A Baladi improvisation typically follows a structured progression.",
+    "source": "https://en.wikipedia.org/wiki/Baladi"
+   },
+   {
+    "text": "The Masmoudi Sogheir rhythm is frequently referred to as the Baladi rhythm.",
+    "source": "https://en.wikipedia.org/wiki/Baladi"
+   },
+   {
+    "text": "The dance is considered the 'Blues of Egypt' due to its melancholic nature.",
+    "source": "https://de.wikipedia.org/wiki/Baladi"
+   },
+   {
+    "text": "The Shamadan variant involves balancing a candelabra on the head.",
+    "source": "https://de.wikipedia.org/wiki/Baladi"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific historical dates for the introduction of the accordion into Baladi music are not provided.",
+   "Detailed footwork patterns beyond 'stationary' and 'small steps' are not described in the sources."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "Variable (starts slow, ends fast)",
+   "meter": "4/4",
+   "rhythm_pattern": "D-D---T-D---T--- (Masmoudi Sogheir)",
+   "instruments": [
+    "Accordion",
+    "Tabla (Darbuka)",
+    "Saxophone",
+    "Ney",
+    "Mizmar",
+    "Rubaba"
+   ],
+   "vocal_style": "Traditional songs with verse-chorus structure; can be male or female vocals",
+   "musical_form": "Baladi Taqsim (Improvisation progression)",
+   "mood_keywords": [
+    "melancholic",
+    "grounded",
+    "soulful",
+    "earthy",
+    "nostalgic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "That il Shibbak",
+     "artist": "Traditional"
+    },
+    {
+     "title": "Hassan ya Koulli",
+     "artist": "Traditional"
+    }
+   ],
+   "sound_description": "A soulful blend of traditional Egyptian folk instruments and urban additions like the accordion. It typically begins with a slow, melodic instrumental improvisation (taqsim) and builds through call-and-response sections into a fast, percussive finale."
+  },
+  "movement_profile": {
+   "posture": "Relaxed, heavy, and strongly connected to the ground; stationary",
+   "footwork": "Minimal travel; steps are small and keep the dancer in place",
+   "arms_and_hands": "Limited use; arms are kept simple and do not distract from the hips",
+   "hips_and_torso": "Primary focus on hip movements, including drops, lifts, and shimmies",
+   "formation_and_space": "Solo performance in a small, confined space",
+   "partnering": "None (solo), though it involves a close musical dialogue with the lead instrumentalist",
+   "tempo_feel": "Starts with a slow, fluid feel and transitions to a fast, staccato 'tet' finale",
+   "signature_moves": [
+    {
+     "name": "Baladi Hip Drop",
+     "name_en": "Baladi Hip Drop",
+     "description": "A heavy, downward accent of the hip that emphasizes the connection to the floor"
+    },
+    {
+     "name": "Tet",
+     "name_en": "Fast Finale",
+     "description": "Quick, staccato movements performed to the fast off-beat accents of the final musical section"
+    }
+   ],
+   "levels_and_jumps": "Low levels; no jumps; some variants (Shamadan) include floor work like splits",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid excessive arm movements or 'light' balletic steps that break the grounded, earthy aesthetic"
+  },
+  "episode_brief": {
+   "title_hook": "The Soul of the City",
+   "logline": "Discover how rural migrants transformed their village traditions into the 'Blues of Egypt' in the heart of Cairo.",
+   "beats": [
+    "A busy Cairo street market where 'Baladi' bread and produce are sold",
+    "A dancer putting on a traditional Galabija and tying a hip sash",
+    "The first notes of an accordion taqsim in a small, intimate room",
+    "The dancer demonstrating the 'heavy' feeling of being grounded to the earth",
+    "A call-and-response sequence between the dancer's hips and the tabla player",
+    "The transition into the high-energy 'tet' finale",
+    "Archival footage of Fifi Abdou performing the style"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "1",
+     "goal": "Finding the Weight",
+     "drills": [
+      "Standing with soft knees and feeling the weight in the heels",
+      "Slow hip sways while keeping the upper body completely still",
+      "Basic 'Dum' accents with a downward hip drop"
+     ]
+    },
+    {
+     "level": "2",
+     "goal": "Rhythmic Response",
+     "drills": [
+      "Walking the Masmoudi Sogheir rhythm in place",
+      "Adding hip shimmies to the 'Tek' beats",
+      "Simple call-and-response drills with a drummer"
+     ]
+    },
+    {
+     "level": "3",
+     "goal": "The Taqsim Flow",
+     "drills": [
+      "Improvising fluid movements to a slow melodic solo",
+      "Transitioning from fluid to staccato as the tempo increases",
+      "Executing the fast 'tet' accents on the off-beat"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The texture of striped Galabija fabric",
+    "Close-ups of the tabla player's hands",
+    "The dancer's feet staying close to the dusty floor",
+    "The shimmering of tulle bi-telli under warm lights"
+   ],
+   "instructor_persona": "An experienced 'Auntie' figure who emphasizes feeling and soul over technical perfection",
+   "music_cue": "A classic Baladi progression starting with a soulful accordion solo"
+  },
+  "connections": [
+   {
+    "name": "Raqs Sharqi",
+    "relation": "sibling",
+    "note": "Baladi is the folk/social counterpart to the more theatrical Raqs Sharqi."
+   },
+   {
+    "name": "Iskanderani",
+    "relation": "variant",
+    "note": "A related urban folk style from Alexandria using the Melaya wrap."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform hip lifts and torso isolations while seated in a firm chair, focusing on the rhythmic 'Dum' and 'Tek' accents.",
+    "standing_version": "Maintain a grounded stance with feet wider apart for balance; use a chair or barre for support during hip drops.",
+    "tempo_and_range": "Keep movements small and internal; maintain a consistent slow-to-medium tempo.",
+    "counts": "Focus on the 1 and 3 'Dum' beats for stability.",
+    "avoid": [
+     "Rapid shimmies that may cause dizziness",
+     "Floor work or splits",
+     "Sharp twisting of the spine"
+    ]
+   },
+   "children": {
+    "game_version": "A 'Statue' game where children must dance with 'heavy feet' to the music and freeze during the silent gaps in the taqsim.",
+    "duration_minutes": "15",
+    "counts": "Use the 4/4 rhythm with simple 'Down-Down-Up' hip patterns.",
+    "avoid": [
+     "Complex emotional interpretation",
+     "Heavy jewelry that may fall off",
+     "Long dresses that could cause tripping"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-05T19:10:45Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   }
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -196,6 +454,15 @@
    }
   }
  ],
- "fingerprint": "a6ed2df1b14df081",
- "updated": "2026-11-28"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 3,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/baladi.json"
+ },
+ "fingerprint": "f9d7c6f13f544363",
+ "updated": "2026-12-05"
 }

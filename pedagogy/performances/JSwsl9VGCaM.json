@@ -64,5 +64,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:21:15Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a group performance of the modern Sundanese dance Bajidor Kahot",
+    "why": "The video features four women in traditional kebaya performing synchronized movements with fans and scarves, matching the description of the modern Sundanese dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

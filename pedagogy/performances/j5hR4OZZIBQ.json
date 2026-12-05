@@ -64,5 +64,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:11:18Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Palestinian dabke performed by men in a wedding setting",
+    "why": "The description confirms a line dance with linked hands, synchronized stomping, and high-stepping, which are the core characteristics of Levantine dabke.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

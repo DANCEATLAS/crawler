@@ -1,13 +1,80 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms flexed at 90 degrees; wrists lower than elbows; hands flexed backward; intricate finger gestures (mudras)",
+      "difficulty": "advanced",
+      "footwork": "Weight on one leg (e.g., right), with the other (left) at a 45-degree angle and slightly advanced",
+      "formation_and_space": "Varies: even numbers for Baris, rows for Janger, circles for Kecak",
+      "hips_and_torso": "Coordinated with percussive sounds; torso follows the tilt of the agem",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Social dances like Joged Bumbung involve couples; Legong involves 2-3 girls",
+      "posture": "Agem: an asymmetrical stance with a tilted vertical axis",
+      "signature_moves": [
+        {
+          "description": "The basic asymmetrical body position with weight shifted to one side",
+          "name": "Agem"
+        },
+        {
+          "description": "Sharp, rhythmic movements of the eyes",
+          "name": "Seledet"
+        },
+        {
+          "description": "Codified hand and finger positions",
+          "name": "Mudra"
+        }
+      ],
+      "tempo_feel": "Dynamic and fast in dances like Legong Condong",
+      "what_to_avoid": "Holding sacred objects like the dulang below shoulder level in a sacred context; improper eye or hand coordination that breaks the gamelan rhythm."
+    },
+    "music_profile": {
+      "instruments": [
+        "Gamelan",
+        "Voice (in Kecak and Janger)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "dynamic",
+        "heroic",
+        "sacred",
+        "lively"
+      ],
+      "musical_form": "Cyclical percussive layers",
+      "reference_recordings": [
+        {
+          "artist": "José Evangelista",
+          "title": "O Gamelan"
+        }
+      ],
+      "rhythm_pattern": "Layers of percussive sounds reflecting multiple levels of articulation",
+      "sound_description": "A complex ensemble of percussive bronze instruments (gamelan) creating interlocking rhythmic patterns that dictate the dancer's movements.",
+      "tempo_bpm": "Variable",
+      "vocal_style": "Chanting (Kecak) or traditional Balinese vocal singing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Agem: Establish the basic asymmetrical posture with weight on one leg",
+        "Seledet: Practice the sharp, rhythmic eye movements",
+        "Mudra: Position the fingers in specific ornamental gestures",
+        "Flexion: Bend the wrists backward with elbows held high",
+        "Coordination: Sync foot steps with the primary percussive beat of the gamelan"
+      ],
+      "formation": "Varies by dance: pairs for Legong, large circles for Kecak, and rows for Janger.",
+      "level_notes": "Training typically begins at age 7; Legong Condong is noted as one of the most difficult female dances.",
+      "rhythm": "Closely associated with percussive gamelan rhythms; multi-layered and polyrhythmic."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "c54369872223831335bc0e61783349413d8a9c2209a7ac69b7ad23cf589644ef",
+  "fingerprint": "f35bfd3dd3edb0d0562cc9476b88ead9fdc8f9d7a445955daf8086eecf6f11eb",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +82,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic counts for the 'seledet' eye movement in relation to the gamelan's 'kendang' drum? Evidence needed: https://es.wikipedia.org/wiki/Danza_balinesa"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +100,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do the specific mudras vary between the nine UNESCO-recognized dances? Evidence needed: https://en.wikipedia.org/wiki/Balinese_dance"
     ]
   },
   "id": "atlas:balinese-dance",
@@ -45,8 +112,27 @@
   ],
   "music_options": [],
   "name": "Balinese dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "5d23d39c3269d488",
+      "next_evidence": "https://en.wikipedia.org/wiki/Balinese_dance",
+      "question": "How do the specific mudras vary between the nine UNESCO-recognized dances?",
+      "source": "https://en.wikipedia.org/wiki/Balinese_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate visual cues for different genres (Wali vs. Balih-balihan)."
+    },
+    {
+      "domain": "research",
+      "id": "37185a43d18a01ce",
+      "next_evidence": "https://es.wikipedia.org/wiki/Danza_balinesa",
+      "question": "What are the specific rhythmic counts for the 'seledet' eye movement in relation to the gamelan's 'kendang' drum?",
+      "source": "https://es.wikipedia.org/wiki/Danza_balinesa",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention coordination but not the specific timing required for interactive feedback."
+    }
+  ],
+  "research_file": "research_results/balinese-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +144,12 @@
   "slug": "balinese-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Balinese_dance",
-    "https://ich.unesco.org/en/RL/three-genres-of-traditional-dance-in-bali-00617"
+    "https://www.wikidata.org/wiki/Q713965",
+    "https://es.wikipedia.org/wiki/Danza_balinesa",
+    "https://pt.wikipedia.org/wiki/Dança_balinesa",
+    "https://de.wikipedia.org/wiki/Balinesischer_Tanz",
+    "https://archive.org/details/20131117program"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

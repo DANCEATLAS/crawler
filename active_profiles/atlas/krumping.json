@@ -1,13 +1,81 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Rapid jabs and sweeping arm swings; hands often clenched or expressive.",
+      "difficulty": "advanced",
+      "footwork": "Heavy stomps and rhythmic driving of the feet into the floor.",
+      "formation_and_space": "Danced in a tight circle (cypher); movements are designed to 'occupy space' aggressively.",
+      "hips_and_torso": "Explosive chest pops and 'bang-outs' (rapid chest movements).",
+      "levels_and_jumps": "Primarily upright; includes 'buck hops' and occasional 'groundmoves' (distinct from breaking).",
+      "partnering": "Non-contact battling; dancers 'feed' off each other's energy.",
+      "posture": "Upright but grounded; knees slightly bent in a 'buck' stance.",
+      "signature_moves": [
+        {
+          "description": "A sequence so intense it ends the battle by overwhelming the opponent.",
+          "name": "Kill-off"
+        },
+        {
+          "description": "A rapid set of foundations used to conclude a dancer's round.",
+          "name": "Get-off"
+        }
+      ],
+      "tempo_feel": "Intense, fast-paced, and sharp.",
+      "what_to_avoid": "Avoid actual physical violence or striking the opponent; despite the aggressive appearance, it is a non-violent form."
+    },
+    "music_profile": {
+      "instruments": [
+        "Drum machine",
+        "Synthesizer",
+        "Heavy bass"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "Aggressive",
+        "Intense",
+        "Powerful",
+        "Raw"
+      ],
+      "musical_form": "Repetitive, high-energy loops designed for freestyle.",
+      "reference_recordings": [
+        {
+          "artist": "Flii Stylz",
+          "title": "Rize Soundtrack"
+        },
+        {
+          "artist": "Krump Kings",
+          "title": "Krumpology"
+        }
+      ],
+      "rhythm_pattern": "Heavy, aggressive downbeats with sharp, staccato electronic or hip-hop textures.",
+      "sound_description": "A gritty, bass-heavy electronic sound characterized by rapid-fire percussion and industrial textures that mirror the 'rugged' nature of the dance.",
+      "tempo_bpm": "100-140",
+      "vocal_style": "Often instrumental; if vocal, includes 'buck talk' or hype shouting."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stomp: Rhythmically drive the foot into the ground to 'pull energy' upward.",
+        "Jab: Extend the arm sharply from the chest and snap it back with equal energy.",
+        "Chest Pop: An upward, staccato motion of the chest, similar to a sharp inhalation.",
+        "Arm Swing: A sweeping motion of the arm, either small (like pitching) or big (like batting).",
+        "Buck Hop: A powerful, grounded jump or hop used to transition or emphasize rhythm."
+      ],
+      "formation": "Cypher (semi-circle) for sessions; head-to-head for battles.",
+      "level_notes": "Beginners focus on the five foundations; advanced dancers master 'storylines' and 'kill-offs'.",
+      "rhythm": "Fast-paced, upbeat, and highly syncopated."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "f831d0b66501e1f12dbc6c602e77d77d5aa37adaa461e8ce9f141e562b338b10",
+  "fingerprint": "00f58460c1dcfd218c5a3bdb49431851ca7a83c20644a8dc103933357b5f794d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +83,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific 'groundmoves' that distinguish Krump from Breaking? Evidence needed: https://de.wikipedia.org/wiki/Krumping"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +100,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How does the 'spazz meter' manifest visually in a dancer's technique? Evidence needed: https://en.wikipedia.org/wiki/Krumping"
     ]
   },
   "id": "atlas:krumping",
@@ -45,8 +112,27 @@
   ],
   "music_options": [],
   "name": "Krumping",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "8d0728efc40d59ee",
+      "next_evidence": "https://de.wikipedia.org/wiki/Krumping",
+      "question": "What are the specific 'groundmoves' that distinguish Krump from Breaking?",
+      "source": "https://de.wikipedia.org/wiki/Krumping",
+      "status": "candidate_unreviewed",
+      "why_needed": "The German source mentions groundmoves exist but are 'stark von Breaking unterscheiden' (strongly different from Breaking); specific mechanics are needed for teaching."
+    },
+    {
+      "domain": "video",
+      "id": "18f3fc056f9478c3",
+      "next_evidence": "https://en.wikipedia.org/wiki/Krumping",
+      "question": "How does the 'spazz meter' manifest visually in a dancer's technique?",
+      "source": "https://en.wikipedia.org/wiki/Krumping",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources describe it as a level of hype, but a visual reference is needed to define the threshold for a 'kill-off'."
+    }
+  ],
+  "research_file": "research_results/krumping.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +144,12 @@
   "slug": "krumping",
   "sources": [
     "https://en.wikipedia.org/wiki/Krumping",
-    "Source: Krumping on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Krumping"
+    "https://www.wikidata.org/wiki/Q595772",
+    "https://es.wikipedia.org/wiki/Krumping",
+    "https://fr.wikipedia.org/wiki/Krump",
+    "https://pt.wikipedia.org/wiki/Krumping",
+    "https://de.wikipedia.org/wiki/Krumping"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

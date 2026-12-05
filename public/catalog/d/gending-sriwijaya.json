@@ -140,6 +140,19 @@
     "hd"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "o3khvkbDV3Y",
+    "title": "TARI GENDING SRIWIJAYA (Palembang) | TUTORIAL TARI TRADISIONAL",
+    "channel": "Kamubisatari",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "melinting-dance"
   ]
@@ -409,25 +422,105 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
    }
   ],
   "via": {
+   "signature_moves": "lesson",
    "rhythm": "performance",
    "study_video": "lesson"
   },
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "m7t5XA2lWg0",
+   "url": "https://www.youtube.com/watch?v=m7t5XA2lWg0",
+   "title": "Tutorial Tari Gending Sriwijaya",
+   "channel": "hey ronaldo",
+   "analysed_on": "2026-12-05",
+   "level": "beginner",
+   "language": "Indonesian",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title card showing video tutorial details."
+    },
+    {
+     "t": "0:08",
+     "seconds": 8,
+     "segment": "follow_along",
+     "note": "Full demonstration of the dance choreography with on-screen text captions for steps."
+    },
+    {
+     "t": "4:41",
+     "seconds": 281,
+     "segment": "recap",
+     "note": "Final ending screen with closing message."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Hormat",
+     "description": "Greeting or bow movement with crossed hands and head turned toward the active side."
+    },
+    {
+     "name": "Kecubung bawah arah dalam",
+     "description": "Lower hand flower motion inward with crossed feet."
+    },
+    {
+     "name": "Kecubung bawah arah luar",
+     "description": "Lower hand flower motion outward with crossed feet."
+    },
+    {
+     "name": "Kecubung atas arah dalam",
+     "description": "Upper hand flower motion inward with crossed feet."
+    },
+    {
+     "name": "Gerakan Borobudur",
+     "description": "Borobudur statue-inspired hand and body movement."
+    },
+    {
+     "name": "Gerakan Tafakur",
+     "description": "Contemplative or meditation movement facing outward."
+    },
+    {
+     "name": "Gerakan Sembah",
+     "description": "Devotional bowing or respectful gesture."
+    }
+   ],
+   "teacher_style": "The instructors demonstrate the Gending Sriwijaya dance choreography side-by-side with on-screen text descriptions detailing the steps. They perform the routine from start to finish without speaking.",
+   "distinctive_method": "Relying entirely on on-screen textual subtitles for step names and descriptions while demonstrating silently.",
+   "what_works": [
+    "Clear on-screen text explanations matching the movements step-by-step."
+   ],
+   "what_hinders": [
+    "Lack of verbal instruction, breakdown, or counts makes it hard to follow for absolute beginners without dance experience."
+   ],
+   "evidence": [
+    {
+     "start_s": 8,
+     "end_s": 15,
+     "topic": "movement",
+     "observation": "Two instructors performing a kneeling greeting motion with synchronized hand and head movements.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact foot placement during transition",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "o3khvkbDV3Y",
    "url": "https://www.youtube.com/watch?v=o3khvkbDV3Y",
@@ -535,6 +628,6 @@
   "polished": false,
   "file": "episodes/gending-sriwijaya.json"
  },
- "fingerprint": "7bc6dd71868bbcbe",
- "updated": "2026-12-04"
+ "fingerprint": "9647e0f534cf436d",
+ "updated": "2026-12-05"
 }

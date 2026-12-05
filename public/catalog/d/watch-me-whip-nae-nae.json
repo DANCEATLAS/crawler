@@ -37,6 +37,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Watch_Me_(Whip/Nae_Nae)",
   "wikidata_qid": "Q20648595",
   "unesco": false,
+  "hero_video_youtube_id": "mOnzahcTGus",
+  "video_stack": [
+   {
+    "youtube_id": "mOnzahcTGus",
+    "role": "hero",
+    "title": "Silento - Watch Me (Whip/NaeNae) | @YAKfilms x TURFinc, Bague Boyz, Phoenix Lil'Mini #WatchMeDanceOn",
+    "channel": "YAKfilms",
+    "hd": true
+   },
+   {
+    "youtube_id": "N6M1i0wb5tU",
+    "role": "rendition",
+    "title": "Silento - WATCH ME WHIP / NAE NAE #WatchMeDanceOn | @MattSteffanina Dance Video",
+    "channel": "Matt Steffanina",
+    "hd": true
+   },
+   {
+    "youtube_id": "yFlFPe2-Qj0",
+    "role": "rendition",
+    "title": "Watch Me - Silento (Whip / Nae Nae) / Junsun Yoo Choreography",
+    "channel": "1MILLION Dance Studio",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -58,6 +82,12 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-05T19:35:06Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "stanky-legg"
   ]
@@ -254,12 +284,54 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Labor Day Dance Party, Watch Me Whip Nae Nae Nick Remix | Silentó | Nick",
+    "url": "https://archive.org/details/weeweedance",
+    "year": 2015,
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "Internet Archive",
+    "description": "Now watch us whip, now watch us cray cray! Get ready to party with Nickelodeon & Silentó all Labor Day weekend, where we'll air all your favorite Nicktoons episodes and lead up to new episodes of SpongeBob, Harvey Beaks, Sanjay and Craig, and Pig Goat Banana Cricket on Monday, Sept 7 at 6pm/5c! Unti",
+    "source": "archive"
+   },
+   {
+    "title": "Silentó - Watch Me (Whip/Nae Nae) (Official)",
+    "url": "https://archive.org/details/youtube-vjW8wmF5VWc",
+    "year": 2015,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Download \"Watch Me (Whip/Nae Nae)\" here: http://smarturl.it/WatchMeSingle Listen to Watch Me (Whip/Nae Nae)\" on Spotify: http://smarturl.it/WatchMeSpotify Official video for “Watch Me (Whip/Nae Nae)” directed by Marc Klasfeld and produced by Cisco Newman and Danny Lockwood Follow Silentó: Twiiter: h",
+    "source": "archive"
+   },
+   {
+    "title": "File:Watch Me Nae Nae - Tutorial.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Watch_Me_Nae_Nae_-_Tutorial.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "El Martial / Wikimedia Commons / CC BY 3.0",
+    "description": "Tutorial on how to do the Nae Nae dance",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWatch_Me_Nae_Nae_-_Tutorial.webm",
+    "source": "commons"
+   },
+   {
+    "title": "File:Watch Me Whip - Tutorial.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Watch_Me_Whip_-_Tutorial.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "El Martial / Wikimedia Commons / CC BY 3.0",
+    "description": "Tutorial for the whip dance",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWatch_Me_Whip_-_Tutorial.webm",
+    "source": "commons"
+   }
+  ],
   "researched_at": "2026-12-04T18:33:06Z",
   "qc_score": 9.7
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -267,40 +339,77 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "mOnzahcTGus",
+   "url": "https://www.youtube.com/watch?v=mOnzahcTGus",
+   "analysed_on": "2026-12-05",
+   "observation": {
+    "setting": "outdoor public street scene in the daytime, with people walking by, buildings, and graffiti art murals in the background",
+    "dancers": "a group of children and youths, both boys and girls, starting with a solo male dancer and growing to a group of four",
+    "formation_and_space": "informal solo performance transitioning to a small group dancing in a loose line across the center of the street",
+    "posture": "relaxed upper body with knees slightly bent and torso leaning forward slightly over a low center of gravity",
+    "footwork": "quick shifting of weight between feet, side steps, and leg extensions synchronized to the heavy beat",
+    "arms_and_hands": "arms moving actively in coordination with hip hop gestures, punching motions, and directional pointing",
+    "hips_and_torso": "bouncing and swaying of torso with rhythmic dips and hip shifts on the beat",
+    "partnering": "none",
+    "levels_jumps_turns": "incorporates low-level floor work including a handstand freeze and drop-down spin, jumping steps, and occasional pivots",
+    "costume_and_props": "casual street wear including athletic jerseys, black joggers, caps, beanies, and sneakers; no props",
+    "cannot_infer": "exact foot placement details and precise weight distribution are obscured by fast camera cuts and movement speed",
+    "music_heard": {
+     "instruments": [
+      "electronic drums",
+      "synth bass"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 6,
+      "end_s": 11,
+      "what": "solo dancer leaning into a sideways arm swing and punch motion"
+     },
+     {
+      "start_s": 27,
+      "end_s": 33,
+      "what": "two dancers stepping sideways with alternating leg lifts and arm swings"
+     },
+     {
+      "start_s": 54,
+      "end_s": 61,
+      "what": "dancer dropping to the pavement into a handstand freeze and floor spin"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 9,
+  "gaps": 8,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/watch-me-whip-nae-nae.json"
  },
- "fingerprint": "101e8968935952fc",
- "updated": "2026-12-04"
+ "fingerprint": "4f8fdb9de84a27f6",
+ "updated": "2026-12-05"
 }

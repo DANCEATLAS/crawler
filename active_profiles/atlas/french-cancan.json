@@ -1,13 +1,135 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Provocative gestures",
+          "Extreme flexibility moves without supervision",
+          "Heavy corsetry"
+        ],
+        "counts": "Simple 1-2-3-4 counts.",
+        "duration_minutes": "3",
+        "game_version": "A 'follow the leader' line where children mimic animal sounds (like the 'coincoin' duck) during the chorus."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jump splits",
+          "Rapid spinning",
+          "High kicks"
+        ],
+        "counts": "Focus on 1-2, 1-2 marching counts.",
+        "seated_version": "Perform rhythmic skirt manipulation and low leg extensions while seated.",
+        "standing_version": "Use a barre for support during slow battements; avoid jumps and splits.",
+        "tempo_and_range": "Reduce tempo by 50%; limit kicks to knee height."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Correction for 'stiff legs' during the rond de jambe; the lower leg must rotate freely.",
+          "source": "https://en.wikipedia.org/wiki/Can-can"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "The Battement: Mastering the high kick while maintaining torso stability.",
+          "source": "https://en.wikipedia.org/wiki/Can-can"
+        },
+        {
+          "description": "Skirt Manipulation: Rhythmic shaking and lifting of the petticoats.",
+          "source": "https://en.wikipedia.org/wiki/Can-can"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "High level of hamstring flexibility for kicks and splits.",
+          "source": "https://pt.wikipedia.org/wiki/Cancã"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Chorus line formation with synchronized movements.",
+          "source": "https://es.wikipedia.org/wiki/Cancán"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Vigorous manipulation of skirts; one arm may be raised or used to hold a leg in 'port d'armes'",
+      "difficulty": "advanced",
+      "footwork": "High kicks (battements), rapid steps in place, and jumping into splits",
+      "formation_and_space": "A linear chorus line facing the audience, moving forward in 'pas de charge'",
+      "hips_and_torso": "Pronounced hip swaying (the 'duck' walk) and torso flexibility for acrobatic finishes",
+      "levels_and_jumps": "Frequent jumps, cartwheels, and floor-level splits",
+      "partnering": "Historically danced in couples; modern version is a synchronized group",
+      "posture": "Upright torso, often leaning slightly back during high kicks to maintain balance",
+      "signature_moves": [
+        {
+          "description": "A high kick where the leg is thrown toward the face",
+          "name": "Battement"
+        },
+        {
+          "description": "A flying or jump split landing on the floor",
+          "name": "Grand Écart"
+        },
+        {
+          "description": "Turning on one leg while holding the other vertically by the ankle",
+          "name": "Port d'armes"
+        },
+        {
+          "description": "Quick rotary movement of the lower leg with the knee raised",
+          "name": "Rond de jambe"
+        }
+      ],
+      "tempo_feel": "Extremely fast and breathless",
+      "what_to_avoid": "Avoid stiff skirts; movement must be fluid. Ensure proper warm-up to prevent hamstring tears during splits."
+    },
+    "music_profile": {
+      "instruments": [
+        "Trombone",
+        "Cornet",
+        "Cymbals",
+        "Triangle",
+        "Orchestral strings"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "frenetic",
+        "scandalous",
+        "joyous",
+        "energetic"
+      ],
+      "musical_form": "Galop or fast Quadrille finale",
+      "reference_recordings": [
+        {
+          "artist": "Jacques Offenbach",
+          "title": "Galop Infernal from Orphée aux Enfers"
+        },
+        {
+          "artist": "Henry Sayers",
+          "title": "Ta-ra-ra Boom-de-ay"
+        }
+      ],
+      "rhythm_pattern": "Driving, repetitive eighth-note pulse with heavy accents on the downbeat",
+      "sound_description": "A brass-heavy, galloping orchestral sound characterized by a rapid 2/4 beat, crashing cymbals, and high-pitched woodwind runs that mimic the chaotic energy of the dance.",
+      "tempo_bpm": "160",
+      "vocal_style": "Shouted yelps, screams, and trills by the dancers"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Lift the knee high while holding the skirt edges",
+        "Perform a battement (high kick) extending the leg toward the face",
+        "Execute a rond de jambe by rotating the lower leg from the knee",
+        "Shake the layered petticoats rhythmically",
+        "Finish with a grand écart (jump splits)"
+      ],
+      "formation": "Chorus line (modern) or individual couples (historical)",
+      "level_notes": "Requires high flexibility and cardiovascular endurance.",
+      "rhythm": "Fast 2/4 time"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "47a8a520716ca27ff5e98f7e112c9849a357f219dbf329b012e671c7b23fde02",
+  "fingerprint": "3993a0f04141d0a5d52d5d27427c27554e6827c02447ec29c87bae4078507d65",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +137,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "Investigate: Are there specific 'specialities' or solo improvisations still taught in modern cabaret schools that differ from the Sandrini choreography? Evidence needed: https://es.wikipedia.org/wiki/Cancán"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +153,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific hand-grip techniques used to manipulate the heavy layers of a 19th-century style skirt without losing rhythm? Evidence needed: https://en.wikipedia.org/wiki/Can-can"
     ]
   },
   "id": "atlas:french-cancan",
@@ -45,8 +165,27 @@
   ],
   "music_options": [],
   "name": "French Cancan",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "0416a8d0be4b4d27",
+      "next_evidence": "https://en.wikipedia.org/wiki/Can-can",
+      "question": "What are the specific hand-grip techniques used to manipulate the heavy layers of a 19th-century style skirt without losing rhythm?",
+      "source": "https://en.wikipedia.org/wiki/Can-can",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention 'vigorous manipulation' but not the specific grip or wrist action required for the weight of the fabric."
+    },
+    {
+      "domain": "research",
+      "id": "921dde6afb2e5b9e",
+      "next_evidence": "https://es.wikipedia.org/wiki/Cancán",
+      "question": "Are there specific 'specialities' or solo improvisations still taught in modern cabaret schools that differ from the Sandrini choreography?",
+      "source": "https://es.wikipedia.org/wiki/Cancán",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources mention individuals displaying 'specialities' but do not list them beyond the standard battement/splits."
+    }
+  ],
+  "research_file": "research_results/french-cancan.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +197,11 @@
   "slug": "french-cancan",
   "sources": [
     "https://en.wikipedia.org/wiki/Can-can",
-    "https://www.britannica.com/art/cancan"
+    "https://www.wikidata.org/wiki/Q333009",
+    "https://fr.wikipedia.org/wiki/Cancan",
+    "https://es.wikipedia.org/wiki/Cancán",
+    "https://pt.wikipedia.org/wiki/Cancã",
+    "https://de.wikipedia.org/wiki/Cancan"
   ],
   "state": "researching",
   "video_evidence": [

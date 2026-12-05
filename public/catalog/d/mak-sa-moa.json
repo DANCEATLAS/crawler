@@ -34,23 +34,6 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Mak_Sa%CA%BBmoa",
   "wikidata_qid": "Q6738541",
   "unesco": false,
-  "hero_video_youtube_id": "GEKkZa6yJDQ",
-  "video_stack": [
-   {
-    "youtube_id": "GEKkZa6yJDQ",
-    "role": "hero",
-    "title": "Siva Samoa - Samoan Men's Dance",
-    "channel": "CK in OZ",
-    "hd": true
-   },
-   {
-    "youtube_id": "VrHtTOLRm1c",
-    "role": "rendition",
-    "title": "Siva Samoa - Samoan Group Dance Performance",
-    "channel": "Pride of the Pacific",
-    "hd": false
-   }
-  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -64,10 +47,9 @@
   "profile_long": "Mak Sa'moa is an informal Rotuman dance tradition whose name translates directly as 'Samoan dance' in the Rotuman language. For generations, the dance was integrated into local custom and held to be an original Rotuman tradition. It was only after contact with Christian missionaries—specifically representatives from the London Missionary Society and the Methodist Church of Fiji and Rotuma—that Rotumans recognized the form had been inherited from early Samoan ancestors, including the legendary founder Raho, to whom islanders attribute the founding of Rotuma.\n\nThe dance movement draws directly from the movement repertoire of the Siva Samoa. Dancers execute a characteristic footwork pattern involving the inward and outward shuffling and twisting of the feet. Hand movements are performed in an interactive style between men and women, establishing a rhythmic visual counterpoint to the leg work. Compared to other regional forms, Mak Sa'moa is characterized by a measured and generally slower pace.\n\nIn contemporary practice, Mak Sa'moa is particularly popular among older generations of Rotuman people. Older dancers appreciate its unhurried tempo and the traditional style of its music and lyrics, which stand in contrast to faster borrowing styles like Mak Rarotoga, whose accelerated rhythms emulate Tahitian otea and Rarotongan tamure dances. Mak Sa'moa remains a fixture during the av' mane'a season, performed prominently during the community festivities of the Rotuman fara.",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
-   "verdict": "pass",
-   "checked_at": "2026-11-26T20:41:00Z",
+   "verdict": "fail",
+   "checked_at": "2026-12-04T20:52:17Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -232,7 +214,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 5,
   "of": 15,
   "missing": [
    {
@@ -264,6 +246,10 @@
     "label": "ordered basic steps or a lesson ladder"
    },
    {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -277,11 +263,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 9,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/mak-sa-moa.json"
  },
- "fingerprint": "662965fec39dd9c2",
- "updated": "2026-12-04"
+ "fingerprint": "b4a8cb7604be1afc",
+ "updated": "2026-12-05"
 }

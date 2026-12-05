@@ -132,16 +132,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-04T20:46:18Z",
+  "asked_at": "2026-12-05T20:11:00Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "a 48-count country line dance",
     "why": "The video teaches a complex country line dance with specific steps like jazz boxes and rock crosses, unrelated to the 1970s disco hip-bumping couple dance.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A country line dance tutorial",
+    "why": "The video is a line dance tutorial with slide steps and rock crosses, not the 1970s disco couple dance 'The Bump'.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
+  "verdict": "another"
  },
  "status_before_identity": "ok"
 }

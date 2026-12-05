@@ -1,6 +1,6 @@
 {
  "slug": "hobby-horse",
- "qc_at": "2026-12-04T19:32:17Z",
+ "qc_at": "2026-12-05T19:29:01Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'ceremon', 'trance', 'purification'] read=None"
+   "detail": "sacred=False cues=['ritual', 'ceremon', 'trance', 'purification'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,12 @@
   "verdict": "publish",
   "notes": "Comprehensive, well-evidenced profile of British hobby horse processional traditions and dances with clear historical and cultural context."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
- "restriction": null,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.1",
-  "sacred"
+  "judge_score=9.1"
  ],
  "citation": {
   "claims": 7,

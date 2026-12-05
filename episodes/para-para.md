@@ -1,6 +1,6 @@
 # Para Para — episode pack
 
-*Status: draft · built 2026-11-29 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed); what to avoid / common mistakes
 
@@ -334,9 +334,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-7-8
-Demonstration: views used by most teachers: mirror; tempo progression: slow → half → full
+Demonstration: views used by most teachers: front, mirror; tempo progression: slow → half → full
 Cues: crazy train; come on; don't be late; no baby no; let's go; get it right now; can you dig it; move it
 
 Sources (6): https://en.wikipedia.org/wiki/Para_Para; https://www.wikidata.org/wiki/Q1331500; https://es.wikipedia.org/wiki/ParaPara; https://fr.wikipedia.org/wiki/Para_Para; https://pt.wikipedia.org/wiki/Para_Para; https://de.wikipedia.org/wiki/Para_Para

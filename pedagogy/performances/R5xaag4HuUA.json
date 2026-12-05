@@ -54,5 +54,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:17:04Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A stage performance of the Thracian folk dance Zonaradikos.",
+    "why": "The performance features the characteristic side-to-side steps, knee lifts, and line formation typical of the Thracian Zonaradikos, despite minor variations in hand-holding style.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

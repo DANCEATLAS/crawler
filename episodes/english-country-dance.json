@@ -1,0 +1,895 @@
+{
+ "slug": "english-country-dance",
+ "name": "English country dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-05T20:45:01Z",
+ "researched_at": "2026-12-05T19:07:12Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A knowledgeable but welcoming 'caller' who emphasizes that the dance is a conversation between neighbors.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "English country dance",
+   "ECD",
+   "Playford dance",
+   "Country dance",
+   "Contredanse"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet English country dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Geometry of Flirtation",
+     "This is English country dance. 17th to 19th century (Revived 20th century)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (fqCJ3Za4toA)",
+     "Title card: English country dance · United Kingdom · 17th to 19th century (Revived 20th century)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "While country dances influenced English courtly dance as early as the 15th century, they became a hallmark of the Elizabethan era.",
+     "The publication of John Playford's 'The English Dancing Master' in 1651 provided the first major documentation, listing over a hundred tunes.",
+     "In 1684, the dance reached the court of Louis XIV, where it was termed 'anglaise' and later 'contredanse.' By the 1720s, the longways set became the normative form."
+    ],
+    "on_screen": [
+     "Map: United Kingdom · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Country dancing was intended for general participation and social interaction.",
+     "Historically, it served as a 'refreshing finale' to evenings of more formal, stately dances like the minuet.",
+     "It represents a democratic form of social dance where participants interact with the entire set rather than just their partner.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:English country dancing in Manhattan in May 2024.webm (https://upload.wikimedia.org/wikipedia/commons/a/a3/English_country_dancing_in_Manhattan_in_May_2024.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers typically form a 'set,' most commonly a 'longways' formation of two parallel lines.",
+     "A 'figure' is a specific floor pattern, such as a circle, a lead-down, or a 'hey' (a weaving figure).",
+     "Dancers move through a sequence of these figures designed to fit a 32-bar musical phrase.",
+     "Watch for The Hey, Hands Six Round, Sir Roger de Coverley."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (fqCJ3Za4toA)",
+     "Captions name each signature move as it appears",
+     "Formation: Longways sets (two lines), squares (four couples), or circles. Lines are typically 4.5 feet apart."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is primarily composed of 32-bar jigs (6/8 time) or reels (2/4 or 4/4 time).",
+     "Historical manuals also mention 3/2 and common time.",
+     "Listen for the Fiddle, Piano, Flute, Accordion.",
+     "The pulse is 2/4, 6/8, 3/2, or 4/4 at about 110 beats a minute.",
+     "The sound is defined by clear, melodic phrasing in 8-bar blocks. Jigs provide a bouncy, triple-feel (6/8), while reels offer a driving, steady pulse (2/4). The music is designed to cue specific figure changes at the start of each strain."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: The English Dancing Master — John Playford (Historical Publication)",
+     "Waveform or rhythm-pattern graphic: Standard 8-bar phrases (A and B strains), often AABB or AABBCC"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Historically performed on village greens and in aristocratic ballrooms, the setting dictated the attire, from rural folk dress to formal courtly wear.",
+     "In modern revival settings, dancers typically wear comfortable, casual clothing or 'period' dress for formal balls.",
+     "The floor is a critical element; historical manuals emphasize a distance of about four and a half feet between the two lines of dancers to allow for the execution of figures."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "John Playford is the most significant historical figure for his 1651 manual.",
+     "Thomas Wilson (1808) and Barclay Dun (1818) were influential 19th-century dancing masters who documented the system.",
+     "Variants include the Scottish country dance, which developed its own distinct style and footwork; the American contra dance; and the Irish set dance.",
+     "ECD is the direct ancestor of the French contredanse, the American contra dance, and the quadrille."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "English country dance is child of Contra dance: The American evolution of the longways country dance.",
+     "English country dance is child of Quadrille: A square-set dance that evolved from the French contredanse.",
+     "English country dance is sibling of Scottish country dance: A parallel tradition that maintained distinct footwork and popularity."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Walk with a rhythmic, springy step",
+     "Circle Left/Right (joining hands in a ring)",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a 17th-century manual of 'village' dances conquered the royal ballrooms of Europe and gave birth to the modern square dance.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Understand the longways formation",
+   "level": "The Set",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Understand the longways formation.",
+      "Level: The Set. Difficulty of the dance overall: beginner.",
+      "Your instructor: A knowledgeable but welcoming 'caller' who emphasizes that the dance is a conversation between neighbors."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and elegant, reflecting both folk and courtly influences; 'general carriage and deportment' are emphasized.",
+      "Hands are held at waist height when joining; 'giving place frankly' and 'polite attention' are required during passes.",
+      "Stable and facing the direction of travel or the partner; minimal hip movement."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 6/8, 3/2, or 4/4.",
+      "Rhythm pattern: Standard 8-bar phrases (A and B strains), often AABB or AABBCC.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Walk with a rhythmic, springy step",
+      "Step 2: Circle Left/Right (joining hands in a ring)",
+      "Footwork from the sources: Varies by period; generally a rhythmic walking step, though historical versions included more complex baroque-influenced steps.",
+      "Drill: Finding your line"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Lead Down the middle and back",
+      "Step 4: Cast Off (turning away from the set to move down)",
+      "Drill: Honoring your partner"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintaining the 4.5-foot gap"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid 'simple, trifling' execution; maintain proper distance in the lines to avoid colliding during figures."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Dancers sit in two facing rows; hand figures (stars, circles) are performed with arm movements; 'progression' is simulated by passing an object down the line. · For children: The 'Sir Roger de Coverley' can be taught as a game of 'follow the leader' through the lines."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Dancers sit in two facing rows; hand figures (stars, circles) are performed with arm movements; 'progression' is simulated by passing an object down the line.",
+      "For children: The 'Sir Roger de Coverley' can be taught as a game of 'follow the leader' through the lines."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Understand the longways formation.",
+      "Country dancing was intended for general participation and social interaction.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Master basic floor patterns",
+   "level": "The Figures",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Master basic floor patterns.",
+      "Level: The Figures. Difficulty of the dance overall: beginner.",
+      "Your instructor: A knowledgeable but welcoming 'caller' who emphasizes that the dance is a conversation between neighbors."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and elegant, reflecting both folk and courtly influences; 'general carriage and deportment' are emphasized.",
+      "Hands are held at waist height when joining; 'giving place frankly' and 'polite attention' are required during passes.",
+      "Stable and facing the direction of travel or the partner; minimal hip movement."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 6/8, 3/2, or 4/4.",
+      "Rhythm pattern: Standard 8-bar phrases (A and B strains), often AABB or AABBCC.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Right and Left Hands Across (star figure)",
+      "Step 2: Hey (weaving pattern between dancers)",
+      "Drill: Circle left and right for 8 counts"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "The Hey: A serpentine weaving pattern where dancers pass each other without touching hands.",
+      "Hands Six Round: Six dancers join hands and circle to the left and back to the right.",
+      "Drill: Right-hand star"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: The cast-off"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid 'simple, trifling' execution; maintain proper distance in the lines to avoid colliding during figures."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Dancers sit in two facing rows; hand figures (stars, circles) are performed with arm movements; 'progression' is simulated by passing an object down the line. · For children: The 'Sir Roger de Coverley' can be taught as a game of 'follow the leader' through the lines."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Dancers sit in two facing rows; hand figures (stars, circles) are performed with arm movements; 'progression' is simulated by passing an object down the line.",
+      "For children: The 'Sir Roger de Coverley' can be taught as a game of 'follow the leader' through the lines."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Longways sets (two lines), squares (four couples), or circles. Lines are typically 4.5 feet apart."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master basic floor patterns.",
+      "John Playford is the most significant historical figure for his 1651 manual.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Move through the set",
+   "level": "The Progression",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Move through the set.",
+      "Level: The Progression. Difficulty of the dance overall: beginner.",
+      "Your instructor: A knowledgeable but welcoming 'caller' who emphasizes that the dance is a conversation between neighbors."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and elegant, reflecting both folk and courtly influences; 'general carriage and deportment' are emphasized.",
+      "Hands are held at waist height when joining; 'giving place frankly' and 'polite attention' are required during passes.",
+      "Stable and facing the direction of travel or the partner; minimal hip movement."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 6/8, 3/2, or 4/4.",
+      "Rhythm pattern: Standard 8-bar phrases (A and B strains), often AABB or AABBCC.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Right and Left Hands Across (star figure)",
+      "Step 2: Hey (weaving pattern between dancers)",
+      "Drill: Lead down the middle and back"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Sir Roger de Coverley: A specific finishing dance with an 'unalterable figure' involving the whole company.",
+      "Drill: Changing places with the second couple"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: The full 32-bar sequence"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid 'simple, trifling' execution; maintain proper distance in the lines to avoid colliding during figures."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Dancers sit in two facing rows; hand figures (stars, circles) are performed with arm movements; 'progression' is simulated by passing an object down the line. · For children: The 'Sir Roger de Coverley' can be taught as a game of 'follow the leader' through the lines."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Dancers sit in two facing rows; hand figures (stars, circles) are performed with arm movements; 'progression' is simulated by passing an object down the line.",
+      "For children: The 'Sir Roger de Coverley' can be taught as a game of 'follow the leader' through the lines."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Longways sets (two lines), squares (four couples), or circles. Lines are typically 4.5 feet apart."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Move through the set.",
+      "ECD is the direct ancestor of the French contredanse, the American contra dance, and the quadrille.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 110,
+  "meter": "2/4, 6/8, 3/2, or 4/4",
+  "rhythm_pattern": "Standard 8-bar phrases (A and B strains), often AABB or AABBCC",
+  "instruments": [
+   "Fiddle",
+   "Piano",
+   "Flute",
+   "Accordion",
+   "Recorder"
+  ],
+  "vocal_style": "Instrumental (rarely sung during the dance)",
+  "musical_form": "Binary or Ternary dance tunes with repeated strains",
+  "mood": [
+   "Bright",
+   "Rhythmic",
+   "Stately",
+   "Social",
+   "Driving"
+  ],
+  "sound_description": "The sound is defined by clear, melodic phrasing in 8-bar blocks. Jigs provide a bouncy, triple-feel (6/8), while reels offer a driving, steady pulse (2/4). The music is designed to cue specific figure changes at the start of each strain.",
+  "listen_before_composing": [
+   "The English Dancing Master — John Playford (Historical Publication)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of English country dance (United Kingdom). Meter 2/4, 6/8, 3/2, or 4/4. Tempo about 110 bpm. Rhythm pattern: Standard 8-bar phrases (A and B strains), often AABB or AABBCC. Instruments: Fiddle, Piano, Flute, Accordion, Recorder. Vocal style: Instrumental (rarely sung during the dance). Form: Binary or Ternary dance tunes with repeated strains. Mood: Bright, Rhythmic, Stately, Social, Driving. It should sound like this: The sound is defined by clear, melodic phrasing in 8-bar blocks. Jigs provide a bouncy, triple-feel (6/8), while reels offer a driving, steady pulse (2/4). The music is designed to cue specific figure changes at the start of each strain. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 77
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 110
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "fqCJ3Za4toA",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Historically performed on village greens and in aristocratic ballrooms, the setting dictated the attire, from rural folk dress to formal courtly wear. In modern revival settings, dancers typically wear comfortable, casual clothing or 'period' dress for formal balls. The floor is a critical element; historical manuals emphasize a distance of about four and a half feet between the two lines of dancers to allow for the execution of figures.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ALa_Tr%C3%A9nis_1805.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AStateLibQld_1_201235_Country_dance%2C_Helenvale%2C_ca._1910.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AA_country_dance_in_a_long_hall%3B_the_elegance_of_the_couple_o_Wellcome_V0049213.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/La_Tr%C3%A9nis_1805.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/20/La_Tr%C3%A9nis_1805.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "unknown 1805 Le Bon Genre artist / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALa_Tr%C3%A9nis_1805.jpg",
+    "description": "Rather lively dancing of the \"La Trénis\" figure of the Contredanse, an illustration from Le Bon Genre, Paris, 1805.\n\nBoth the women have flowers in their low necklines..."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/StateLibQld_1_201235_Country_dance%2C_Helenvale%2C_ca._1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fb/StateLibQld_1_201235_Country_dance%2C_Helenvale%2C_ca._1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AStateLibQld_1_201235_Country_dance%2C_Helenvale%2C_ca._1910.jpg",
+    "description": "Country dance, Helenvale, ca. 1910.\nMen and women dancing in a circle in front of the Lion's Den Hotel at Helenvale, south of Cooktown in north Queensland. There are five couples dancing in a circle while a group of people watch the performance from a distance."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/A_country_dance_in_a_long_hall%3B_the_elegance_of_the_couple_o_Wellcome_V0049213.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/A_country_dance_in_a_long_hall%3B_the_elegance_of_the_couple_o_Wellcome_V0049213.jpg/1280px-A_country_dance_in_a_long_hall%3B_the_elegance_of_the_couple_o_Wellcome_V0049213.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Engraving by William Hogarth / Wikimedia Commons / CC BY 4.0",
+    "license": "CC BY 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AA_country_dance_in_a_long_hall%3B_the_elegance_of_the_couple_o_Wellcome_V0049213.jpg",
+    "description": "A country dance in a long hall; the elegance of the couple on the left contrasts with the ridiculous poses of the more rustic figures beyond representing \"unidealized\" humanity; straight, angular and round shapes. \n\nIconographic Collections\nKeywords: William Hogarth"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Country_dance%2C_performed_by_villagers._Engraving_by_Abraham_Wellcome_V0049745.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Country_dance%2C_performed_by_villagers._Engraving_by_Abraham_Wellcome_V0049745.jpg/1280px-Country_dance%2C_performed_by_villagers._Engraving_by_Abraham_Wellcome_V0049745.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Wikimedia Commons / CC BY 4.0",
+    "license": "CC BY 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACountry_dance%2C_performed_by_villagers._Engraving_by_Abraham_Wellcome_V0049745.jpg",
+    "description": "Country dance, performed by villagers. Engraving by Abraham Bosse, 1633.\n\nIconographic Collections\nKeywords: Abraham Bosse"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:English country dancing in Manhattan in May 2024.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/English_country_dancing_in_Manhattan_in_May_2024.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Sdkb / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Softly Good Tummas at YDW 2024.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Softly_Good_Tummas_at_YDW_2024.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "Harris Lapiroff / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:\"The Hop Ground\" at Youth Dance Weekend 2025.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/%22The_Hop_Ground%22_at_Youth_Dance_Weekend_2025.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Sdkb / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Sapphire Sea being danced at Pinewoods.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Sapphire_Sea_being_danced_at_Pinewoods.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Sdkb / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "English Country Dance",
+    "url": "https://archive.org/details/1912.englishcountrydance",
+    "year": 2016,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Borrowdale Exchange",
+    "url": "https://archive.org/details/borrowdale-exchange",
+    "year": null,
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Overhead shots of geometric floor patterns",
+   "Close-ups of hands meeting and releasing",
+   "The contrast between rustic village greens and gilded ballrooms",
+   "The 'caller's' rhythmic prompting"
+  ],
+  "costume_notes": "Historically performed on village greens and in aristocratic ballrooms, the setting dictated the attire, from rural folk dress to formal courtly wear. In modern revival settings, dancers typically wear comfortable, casual clothing or 'period' dress for formal balls. The floor is a critical element; historical manuals emphasize a distance of about four and a half feet between the two lines of dancers to allow for the execution of figures.",
+  "setting_notes": "Country dancing was intended for general participation and social interaction. Historically, it served as a 'refreshing finale' to evenings of more formal, stately dances like the minuet. It represents a democratic form of social dance where participants interact with the entire set rather than just their partner. In modern contexts, it is practiced in folk clubs and at specialized 'balls' as a community-building activity.",
+  "map": {
+   "country": "United Kingdom",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "202 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 202,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "hop back",
+   "1 2 3 4",
+   "putar",
+   "5-6-7-8",
+   "hajmo zajedno",
+   "step together step",
+   "up knee",
+   "1 2 3 4 5 6",
+   "shoulders back",
+   "let's go"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "layering",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Country_dance",
+  "https://www.wikidata.org/wiki/Q4763331",
+  "https://fr.wikipedia.org/wiki/Danse_country",
+  "https://it.wikipedia.org/wiki/Country_dance",
+  "https://archive.org/details/danceman168",
+  "https://archive.org/details/atranslationnin00trangoog",
+  "https://archive.org/details/danceman171"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "97c9ffc9a277f4336c40498170c30eb37176d24f9da809b1a189ab69f8055ece",
+ "hero_checked": "pass"
+}

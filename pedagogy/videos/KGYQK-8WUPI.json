@@ -121,5 +121,101 @@
   ],
   "distinctive_method": "uses tape floor markers shaped like Y-intersections combined with props like dollar bills and comedy skits to explain dance concepts"
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-05T19:59:29Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6",
+    "steps": [
+     {
+      "t": "0:12",
+      "name": "Footwork",
+      "counts": "",
+      "feet": "Leader starts stepping back on left foot",
+      "body": "Standing facing partner"
+     },
+     {
+      "t": "2:32",
+      "name": "Timing",
+      "counts": "1-2-3-a-4-5-6",
+      "feet": "Stepping through the foot positions on counts",
+      "body": "Leader showing floor markings"
+     },
+     {
+      "t": "4:46",
+      "name": "Posture",
+      "counts": "",
+      "feet": "Basic jive steps",
+      "body": "Standing upright with good posture"
+     },
+     {
+      "t": "6:04",
+      "name": "Leg Action",
+      "counts": "",
+      "feet": "Straighten one leg and bend the other, then switch",
+      "body": "Knees pumping back and forth"
+     },
+     {
+      "t": "7:39",
+      "name": "Knee Pumps",
+      "counts": "",
+      "feet": "Knee lifts and leg hops",
+      "body": "Warm up with loose legs"
+     }
+    ],
+    "pattern": "Basic Jive pattern consisting of rock step followed by triple steps, repeated.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6",
+    "steps": [
+     {
+      "t": "0:38",
+      "name": "Leader's footwork",
+      "counts": "1-2 / 3&4 / 5-6",
+      "feet": "Step back on left, replace weight to right, side step left, close right to left, side step left",
+      "body": "The leader moves in a basic pattern on the Y-shaped floor marking."
+     },
+     {
+      "t": "1:53",
+      "name": "Follower's footwork",
+      "counts": "1-2 / 3&4 / 5-6",
+      "feet": "Step back on right, replace weight to left, side step right, close left to right, side step right",
+      "body": "The follower moves in a basic pattern on the Y-shaped floor marking."
+     }
+    ],
+    "pattern": "The basic jive pattern is a 6-count step that repeats continuously.",
+    "cannot_tell": "The exact tempo of the music is not provided, and the video uses a non-standard counting method (1-2-3-4-5-6) instead of the traditional jive count (1-2-3&4-5&6).",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ },
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:11:49Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a structured instructional lesson on basic jive footwork and timing",
+    "why": "The video teaches the fundamental rock step and chasse combination characteristic of the ballroom jive, using standard counts and technical instruction.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

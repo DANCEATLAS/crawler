@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "semba",
  "name": "Semba",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AO"
@@ -12,15 +12,18 @@
   "name": "Semba",
   "country": "Angola",
   "country_code": "AO",
+  "flag_emoji": "🇦🇴",
   "region": "Central Africa",
+  "family": "african-diaspora",
   "era": "Rose to popularity in the 1950s; older roots",
-  "tagline": "Angola's playful partner dance, ancestor of samba and kizomba",
-  "profile": "Semba is a traditional Angolan music and social partner dance that rose in popularity in the 1950s with the development of modern Angolan music led by the group Ngola Ritmos (Kizomba/Wikipedia; Music of Angola). The name derives from the Kimbundu \"massemba,\" referring to the umbigada — a move in which the man pulls his partner close until their bellies touch. It is a lively, fast-footed couple dance full of improvisation and showmanship, danced for entertainment at parties rather than as ritual.",
-  "insight": "Semba is widely cited as the direct predecessor of several major styles — Brazilian samba, kizomba and kuduro — making it a foundational pillar of Angolan musical identity and a living link between Africa and the wider Lusophone and Latin American worlds (Music of Angola).",
+  "tagline": "Angola's lively partner dance featuring fast footwork and the iconic umbigada.",
+  "profile": "Semba is a traditional music and social partner dance from Angola that rose to broad popularity in the 1950s. The name originates from the Kimbundu word massemba, denoting the umbigada or belly-button touch where partners bring their torsos together. Danced at family events, parties, and even funerals, it combines witty storytelling with rapid footwork and playful showmanship. It serves as a direct musical and physical ancestor to modern styles such as kizomba and kuduro.",
+  "insight": "In 1950s Luanda, the group N'gola Ritmos fused ancient rhythms with modern guitars to forge semba, planting the seed for global genres like kizomba.",
   "aliases": [
    "Massemba",
    "Semba social",
-   "Rebita-derived semba"
+   "Rebita-derived semba",
+   "Zemba"
   ],
   "related": [
    "Kizomba",
@@ -30,7 +33,13 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Music_of_Angola",
-   "https://en.wikipedia.org/wiki/Kizomba"
+   "https://en.wikipedia.org/wiki/Kizomba",
+   "https://en.wikipedia.org/wiki/Semba",
+   "https://www.wikidata.org/wiki/Q1470503",
+   "https://pt.wikipedia.org/wiki/Semba",
+   "https://es.wikipedia.org/wiki/Semba",
+   "https://fr.wikipedia.org/wiki/Semba_(musique)",
+   "https://ich.unesco.org/en/RL/02420"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Semba",
   "wikidata_qid": "Q1470503",
@@ -76,7 +85,7 @@
   },
   "lat": -8.84,
   "lng": 13.23,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_albums": [
    {
@@ -102,6 +111,37 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-05T19:21:36Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Semba stands as a pillar of Angolan musical and cultural identity, rooted deeply in the historical tradition of massemba. In the 1950s, the genre underwent a significant urban evolution in Luanda, spearheaded by pioneering groups like N'gola Ritmos, including guitarist Liceu Vieira Dias. Seeking to forge a modern Angolan sound distinct from the dominant Portuguese colonial culture, these artists crafted lyrics in Kimbundu that addressed day-to-day life, social events, and cautionary tales with a witty, rhetorical flair. Musically, semba evolved through a complex fusion of ancient percussive rhythms, guitars, and later electric instrumentation, drawing inspiration from or interacting with Congolese rumba, merengue, and samba.\n\nThe choreography of semba is characterized by its dynamic interaction between partners. The central movement is the umbigada, a touch of the belly buttons where the cavalheiro (man) holds his partner by the waist and pulls her close, triggering a sudden meeting of their torsos. While dancing, the woman moves with speed and agility, while the man leads with playful steps, witty gestures, and complicated caprioles. The tempo is rapid and cheerful, though meters and tempos can vary across different subgenres and regional adaptations. Beyond Angola, the dance spread internationally, notably popularized by world music artist Barceló de Carvalho, widely known as Bonga, and has found a thriving presence in Europe alongside kizomba.\n\nSemba's versatility ensures its presence across a diverse array of social gatherings in Angola, ranging from festive parties and family celebrations to somber events like funerals. Bearers of the tradition—including composers, singers, dancers, instrument makers, and carnival unions—transmit the genre across generations. While urban and modern adaptations exist, the dance retains its foundational vitality, maintaining a living bridge between historical Angolan roots and contemporary international partner dance scenes. In addition to its primary Angolan context, historical traces of related semba traditions exist in regions such as the Yungas of La Paz in Bolivia, carried by enslaved Africans during the colonial era.",
+  "album_candidates": [
+   {
+    "title": "International Semba repertoire",
+    "artist": "Bonga",
+    "source": "https://en.wikipedia.org/wiki/Semba",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Festival_du_bout_du_Monde_2011_-_Bonga_en_concert_le_6_ao%C3%BBt-_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Festival_du_bout_du_Monde_2011_-_Bonga_en_concert_le_6_ao%C3%BBt-_006.jpg/1280px-Festival_du_bout_du_Monde_2011_-_Bonga_en_concert_le_6_ao%C3%BBt-_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4752,
+    "height": 3168,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Thesupermat / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFestival_du_bout_du_Monde_2011_-_Bonga_en_concert_le_6_ao%C3%BBt-_006.jpg",
+    "description": "Bonga, invité par Bernard Lavilliers, est  en concert sur la scène Landaoudec lors du festival du bout du Monde à Crozon dans le Finistère (France)."
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "not a sacred or restricted dance, performed socially and at public gatherings",
+  "movie_ready": true,
+  "tradition_status": "living",
   "related_slugs": [
    "kizomba",
    "kuduro",
@@ -109,6 +149,244 @@
    "rebita"
   ]
  },
- "fingerprint": "840f242de81d1425",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "Semba has its roots in massemba, an old syncopated rhythm and traditional dance. It gained widespread popularity starting in the 1950s in Luanda, championed by N'gola Ritmos and guitarist Liceu Vieira Dias as a means of expressing cultural identity against Portuguese colonial dominance. It later incorporated elements of Congolese rumba in the 1970s and served as a direct ancestor to modern styles like kizomba and kuduro.",
+   "how_it_is_danced": "Danced as a social couple dance, semba features rapid footwork and playful showmanship. The man holds the woman by the waist and pulls her into the umbigada, where their bellies make contact. The woman walks and moves with speed while the man executes humorous steps, shoulder movements, and complicated caprioles.",
+   "music_and_instruments": "Traditional semba music relies heavily on percussion as a base, featuring instruments such as dikanzas (scrapers), musical bows (undu), and guitars (kokoa). Over decades, electric instruments and influences from rumba, rock, and merengue were integrated. Meters include 2/4 and 4/4 time.",
+   "costume_and_setting": "Semba is performed in a variety of settings, from informal community parties and family gatherings to formal carnival unions and public ceremonies. Costumes reflect everyday attire or festive carnival wear depending on the specific context of the performance.",
+   "occasions_and_meaning": "The lyrics of semba function as witty rhetoric, cautionary tales, and storytelling reflections on daily life and social events. It is versatile, performed both at joyful celebrations and at funerals, serving as a medium for a broad spectrum of human emotions.",
+   "notable_figures": "Key historical and modern figures include guitarist Liceu Vieira Dias of N'gola Ritmos, singer Carlos Burity, and internationally acclaimed artist Barceló de Carvalho, known as Bonga.",
+   "regional_variants": "Semba encompasses various styles ranging from traditional semba, carnival dances, and choreographed ballroom adaptations, to specific regional expressions like the Afro-Bolivian Semba found in the Yungas of La Paz.",
+   "lineage": "Semba is closely related to Kazukuta and Kabetula (carnival music), and serves as the direct predecessor to kizomba, kuduro, and Angolan rumba."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Partner embrace with the man's hand on the woman's waist",
+    "Rapid forward and lateral walking steps for the woman",
+    "Playful leading steps and caprioles executed by the man",
+    "The umbigada belly-contact movement"
+   ],
+   "rhythm": "2/4 and 4/4 syncopated percussion-driven rhythm",
+   "formation": "Couple dance in social settings",
+   "level_notes": "Requires coordination for rapid footwork and close partner connection."
+  },
+  "claims": [
+   {
+    "text": "Semba derives its name from massemba, meaning a touch of belly buttons.",
+    "source": "https://en.wikipedia.org/wiki/Semba"
+   },
+   {
+    "text": "Semba was popularized in the 1950s by the group N'gola Ritmos in Luanda.",
+    "source": "https://fr.wikipedia.org/wiki/Semba_(musique)"
+   },
+   {
+    "text": "Barceló de Carvalho, known as Bonga, is a successful international artist who popularized semba.",
+    "source": "https://en.wikipedia.org/wiki/Semba"
+   },
+   {
+    "text": "The dance involves the man holding the woman by the waist and pulling her to touch bellies.",
+    "source": "https://pt.wikipedia.org/wiki/Semba"
+   },
+   {
+    "text": "The woman walks quickly while the man executes playful steps and complicated caprioles.",
+    "source": "https://es.wikipedia.org/wiki/Semba"
+   },
+   {
+    "text": "Semba is the direct predecessor to kizomba and kuduro.",
+    "source": "https://en.wikipedia.org/wiki/Semba"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Festival du bout du Monde 2011 - Bonga en concert le 6 août- 006.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Festival_du_bout_du_Monde_2011_-_Bonga_en_concert_le_6_ao%C3%BBt-_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Festival_du_bout_du_Monde_2011_-_Bonga_en_concert_le_6_ao%C3%BBt-_006.jpg/1280px-Festival_du_bout_du_Monde_2011_-_Bonga_en_concert_le_6_ao%C3%BBt-_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4752,
+    "height": 3168,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Thesupermat",
+    "description": "Bonga, invité par Bernard Lavilliers, est  en concert sur la scène Landaoudec lors du festival du bout du Monde à Crozon dans le Finistère (France).",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFestival_du_bout_du_Monde_2011_-_Bonga_en_concert_le_6_ao%C3%BBt-_006.jpg",
+    "attribution": "Thesupermat / Wikimedia Commons / CC BY-SA 3.0"
+   }
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "2/4 or 4/4",
+   "rhythm_pattern": "syncopated percussion patterns anchored by dikanza and guitar",
+   "instruments": [
+    "dikanzas",
+    "undu",
+    "kokoa",
+    "guitars",
+    "percussion"
+   ],
+   "vocal_style": "witty rhetoric, solo storytelling, cautionary storytelling",
+   "musical_form": "song structure with percussive breaks and guitar melodies",
+   "mood_keywords": [
+    "lively",
+    "cheerful",
+    "witty",
+    "energetic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Semba repertoire",
+     "artist": "Bonga"
+    }
+   ],
+   "sound_description": "A driving acoustic-percussive sound driven by scrapers, guitars, and rhythmic vocal delivery conveying both joy and cautionary storytelling."
+  },
+  "movement_profile": {
+   "posture": "Upright yet relaxed, with partners facing each other in a close embrace",
+   "footwork": "Rapid walking steps for the woman paired with playful steps and caprioles by the man",
+   "arms_and_hands": "Man holds the woman by the waist; arms maintain a connected frame to pull partners together",
+   "hips_and_torso": "Dynamic torso movement leading to the umbigada, where bellies make contact",
+   "formation_and_space": "Open social dance floor where couples navigate dynamically",
+   "partnering": "Close couple connection with lead and follow dynamics",
+   "tempo_feel": "Fast, lively, and agile",
+   "signature_moves": [
+    {
+     "name": "Umbigada",
+     "description": "The man pulls his partner close by the waist until their bellies touch."
+    },
+    {
+     "name": "Caprioles and playful steps",
+     "description": "Dynamic, entertaining footwork executed by the man while the woman walks rapidly."
+    }
+   ],
+   "levels_and_jumps": "Footwork and upper body motion; complex caprioles by the lead",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Pulse of Luanda: Discovering Semba",
+   "logline": "Explore the vibrant Angolan partner dance that birthed kizomba and global street rhythms.",
+   "beats": [
+    "Introduction to Luanda's street culture and the roots in massemba",
+    "Listening to the interplay of dikanza scrapers and guitars",
+    "Breaking down the close embrace and posture",
+    "Practicing the rapid walking footwork and playful lead",
+    "Mastering the iconic umbigada belly-touch movement"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Establish the basic connection and partner frame",
+     "drills": [
+      "Posture and hold alignment",
+      "Basic weight transfer to rhythm"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Execute rapid walking steps and lead dynamics",
+     "drills": [
+      "Woman's rapid walking footwork",
+      "Man's playful steps"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Incorporate the umbigada and musicality",
+     "drills": [
+      "Timing the close-pull belly touch",
+      "Improvisation with percussive breaks"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Dikanza scraper percussion",
+    "Close partner embrace under warm lighting",
+    "Rapid footwork motion"
+   ],
+   "instructor_persona": "An energetic Angolan dance bearer rooted in social party traditions.",
+   "music_cue": "A driving acoustic guitar and dikanza rhythm opening at a cheerful tempo."
+  },
+  "connections": [
+   {
+    "name": "Kizomba",
+    "relation": "child",
+    "note": "Semba is a direct musical and physical predecessor to kizomba."
+   },
+   {
+    "name": "Kuduro",
+    "relation": "child",
+    "note": "Semba influenced the evolution of fast-paced energetic kuduro."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated upper-body and arm framing version focusing on rhythm and shoulder gestures",
+    "standing_version": "Supported standing balance version without rapid walking or sudden pulls",
+    "tempo_and_range": "Reduced tempo with minimized torso impact and slower walking steps",
+    "counts": "Simplified 4/4 counts matching the percussion pulse",
+    "avoid": [
+     "sudden pulls",
+     "rapid turns",
+     "belly contact impacts",
+     "balance strain"
+    ]
+   },
+   "children": {
+    "game_version": "A playful rhythm-following partner game focusing on quick steps and responsive movement",
+    "duration_minutes": "5",
+    "counts": "Basic 4/4 counts",
+    "avoid": [
+     "close torso impact",
+     "complex caprioles",
+     "high-speed running steps"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-05T19:21:36Z",
+  "qc_score": 9.85
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ],
+  "ritual_context": true
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 6,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/semba.json"
+ },
+ "fingerprint": "b191caa0014332e0",
+ "updated": "2026-12-05"
 }

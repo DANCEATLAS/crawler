@@ -84,7 +84,20 @@
    "verdict": "pass",
    "checked_at": "2026-11-17T21:00:37Z",
    "soft_fail": []
-  }
+  },
+  "tutorials": [
+   {
+    "youtube_id": "XicfyLrBnrU",
+    "title": "Видео урок Цыганочка с выходом",
+    "channel": "SergeyKuzovchikov",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ]
  },
  "profile": {
   "sections": {
@@ -286,20 +299,17 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
    }
   ],
   "via": {
-   "signature_moves": "performance",
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -414,6 +424,131 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "lw5yWyhMZ74",
+   "url": "https://www.youtube.com/watch?v=lw5yWyhMZ74",
+   "title": "Цыганочка для начинающих: выходка и проходка. Урок №1 | Gypsy dance begginers class N1: Introduction",
+   "channel": "Corso Gitamo I Gypsy Dance",
+   "analysed_on": "2026-12-05",
+   "level": "beginner",
+   "language": "Russian",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "The teacher introduces the dance and its history."
+    },
+    {
+     "t": "0:52",
+     "seconds": 52,
+     "segment": "context",
+     "note": "The teacher explains the structure of the lessons."
+    },
+    {
+     "t": "1:11",
+     "seconds": 71,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the 'vykhodka' (entrance) step."
+    },
+    {
+     "t": "2:25",
+     "seconds": 145,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the 'prokhodka' (walk) step."
+    }
+   ],
+   "steps": [
+    {
+     "name": "vykhodka",
+     "counts": "1-2-3",
+     "description": "A step with a turn and arm movement."
+    },
+    {
+     "name": "prokhodka",
+     "counts": "1-2",
+     "description": "A walking step with a weight transfer."
+    }
+   ],
+   "cues": [
+    "1-2-3"
+   ],
+   "images": [
+    "grounding yourself",
+    "as if you are grounding yourself"
+   ],
+   "common_mistakes": [
+    "losing balance"
+   ],
+   "safety": [
+    "keep your balance"
+   ],
+   "teacher_style": "The teacher explains the cultural context and history of the dance before breaking down the steps. She focuses on teaching sequences that can be immediately applied to the dance.",
+   "distinctive_method": "The teacher focuses on teaching sequences that can be immediately applied to the dance, rather than teaching individual steps in isolation.",
+   "what_works": [
+    "The teacher breaks down the steps into simple, manageable parts.",
+    "The teacher provides clear, step-by-step instructions."
+   ],
+   "what_hinders": [
+    "The video is in Russian, which may be a barrier for non-Russian speakers."
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 4,
+     "topic": "movement",
+     "observation": "The teacher performs a sequence of steps involving a turn and a final pose.",
+     "viewpoint": "front, mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 112,
+     "end_s": 115,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'vykhodka' step, including a turn and arm movement.",
+     "viewpoint": "front, mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 139,
+     "end_s": 143,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the footwork for the 'vykhodka' step.",
+     "viewpoint": "front, mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 154,
+     "end_s": 158,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the arm movement for the 'vykhodka' step.",
+     "viewpoint": "front, mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 254,
+     "end_s": 258,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the footwork for the 'prokhodka' step.",
+     "viewpoint": "front, mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 312,
+     "end_s": 316,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'prokhodka' step in motion.",
+     "viewpoint": "front, mirrored",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -475,6 +610,6 @@
   "polished": false,
   "file": "episodes/tsyganochka.json"
  },
- "fingerprint": "6fa081d9fe05d9c0",
- "updated": "2026-12-04"
+ "fingerprint": "49a95e552e266341",
+ "updated": "2026-12-05"
 }

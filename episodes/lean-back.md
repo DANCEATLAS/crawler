@@ -1,6 +1,6 @@
 # Lean Back — episode pack
 
-*Status: draft · built 2026-12-04 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; the hero video's vision check; licensed images (3 needed); licensed reference footage; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Shoulder Lean That Ruled 2004
 NARRATION: This is Lean Back. 2004.
-ON SCREEN: Hero video, first 10 seconds (rPo4Zqzuz7c)
+ON SCREEN: Hero video, first 10 seconds (oW_6DBwQcDM)
 ON SCREEN: Title card: Lean Back · United States · 2004
 MUSIC: theme (30 s)
 
@@ -33,7 +33,7 @@ MUSIC: underscore
 ### 4. Watch it (75 s) · `watch`
 NARRATION: The dance centers on a minimalist upper-body movement where the dancer throws back their right shoulder to the beat of the song, drawing inspiration from the rhythmic style of the "Rockaway."
 NARRATION: Watch for Shoulder Lean.
-ON SCREEN: Hero video full screen, 30–45 s (rPo4Zqzuz7c)
+ON SCREEN: Hero video full screen, 30–45 s (oW_6DBwQcDM)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Informal party or club floor configuration
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -298,7 +298,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Set in a Los Angeles mansion and urban streets in the music video, artists wear casual streetwear, including a t-shirt featuring The Notorious B.I.G., accompanied by luxury vehicles like a BMW 745i.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'rPo4Zqzuz7c', 'checked_by_vision_model': False, 'title': 'Lean Back | Fat Joe, Remy Ma & Terror Squad'}
+Hero video: {'youtube_id': 'oW_6DBwQcDM', 'checked_by_vision_model': False, 'title': 'The Hip Hop Dance Experience Lean Back'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: A Los Angeles mansion exterior, A Notorious B.I.G. t-shirt, A BMW 745i driving through night streets, Dancers throwing their right shoulders back in a packed club
@@ -308,7 +308,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 117 tutorial(s) of the street-urban family studied · videos studied: 117
+Source: 125 tutorial(s) of the street-urban family studied · videos studied: 125
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
 Cues: 5-6-7-8; step touch; drop; one two three four; bend your knees; cross; one and two; let's go; lock your arms; side step; slide to close; collect your legs

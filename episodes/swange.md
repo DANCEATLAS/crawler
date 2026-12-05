@@ -1,6 +1,6 @@
 # Swange — episode pack
 
-*Status: draft · built 2026-12-04 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section
 
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Form a circle with both men and women
 NARRATION: Initiate undulating, flowing movements through the torso
-NARRATION: Count it: .
+NARRATION: Count it: 1-2.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -104,7 +104,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2.
 NARRATION: Rhythm pattern: Highlife dance rhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -116,9 +116,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Form a circle with both men and women
 NARRATION: Step 2: Initiate undulating, flowing movements through the torso
 NARRATION: Drill: Isolate the torso for side-to-side undulations
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Alternate body rhythm between slow and fast tempos
@@ -126,6 +127,7 @@ NARRATION: Step 4: Step in time with the gbande drum pulse
 NARRATION: Drill: Practice the basic circle walk to a highlife beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -138,13 +140,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid overly rigid posture; the dance requires fluid, water-like movement.
+NARRATION: Teachers of this dance warn against: some people say it's a snake dance
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms. · For children: A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms. · For children: A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -173,7 +176,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2.
 NARRATION: Rhythm pattern: Highlife dance rhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -184,9 +187,10 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Perform solo improvisation in dialogue with the lead drummer
 NARRATION: Drill: Transition from slow-motion undulation to rapid-fire steps
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Rhythmic Dialogue: A solo dancer improvises movements in direct response to the lead drummer's patterns.
@@ -194,6 +198,7 @@ NARRATION: Drill: Maintain the circle formation while changing speed
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -206,13 +211,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid overly rigid posture; the dance requires fluid, water-like movement.
+NARRATION: Teachers of this dance warn against: some people say it's a snake dance
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms. · For children: A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms. · For children: A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Mixed-gender circle formation
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -241,7 +247,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2.
 NARRATION: Rhythm pattern: Highlife dance rhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -253,9 +259,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Step in time with the gbande drum pulse
 NARRATION: Step 2: Perform solo improvisation in dialogue with the lead drummer
 NARRATION: Drill: Listen for specific drum cues to trigger a solo
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Rhythmic Dialogue: A solo dancer improvises movements in direct response to the lead drummer's patterns.
@@ -263,6 +270,7 @@ NARRATION: Drill: Improvise a 4-bar movement phrase in response to a rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -275,13 +283,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid overly rigid posture; the dance requires fluid, water-like movement.
+NARRATION: Teachers of this dance warn against: some people say it's a snake dance
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms. · For children: A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on upper body and torso undulations while seated, mimicking the 'flowing' quality with arms. · For children: A 'follow the leader' circle game where children mimic the 'water flow' movements of the leader. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Mixed-gender circle formation
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -318,9 +327,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 200 tutorial(s) of the folk-circle family studied · videos studied: 200
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; putar; 1-2-3; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full
+Cues: move one step to the right; move one step to the left; keep a smiling face; go slowly; steady
+Common mistakes the studied teachers name: some people say it's a snake dance
 
 Sources (2): https://en.wikipedia.org/wiki/Swange; https://www.wikidata.org/wiki/Q141684002

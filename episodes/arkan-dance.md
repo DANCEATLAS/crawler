@@ -1,8 +1,8 @@
 # Arkan — episode pack
 
-*Status: draft · built 2026-12-04 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A seasoned Hutsul elder with a commanding presence and a shepherd's axe in hand.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Lasso of the Carpathians
 NARRATION: This is Arkan. 19th century (documented ritual roots).
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (ZUTKLM4XXYQ)
 ON SCREEN: Title card: Arkan · Ukraine · 19th century (documented ritual roots)
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Dancers form a circle or semi-circle with their arms placed on each o
 NARRATION: The basic step follows a 2/4 rhythm: the right foot steps side (or double stamps), the left foot crosses behind, the right foot steps side again, and the left foot hops with a bent knee raised in front.
 NARRATION: A leader provides vocal cues to change the tempo or movement patterns.
 NARRATION: Watch for Arkan Step.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (ZUTKLM4XXYQ)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: A tight circle or semi-circle rotating around a central point (traditionally a fire)
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -325,7 +325,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'ZUTKLM4XXYQ', 'checked_by_vision_model': True, 'title': 'Arkan Dance - Syzokryli Ukrainian Dance Ensemble Soyuzivka Labor day 2022'}
 Images: 1 licensed — Freshkernels / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: The central bonfire, The 'bartka' shepherd's axe, Wide leather 'kresania' belts, Dust rising from synchronized stamps
@@ -335,9 +335,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 200 tutorial(s) of the folk-circle family studied · videos studied: 200
+Source: 202 tutorial(s) of the folk-circle family studied · videos studied: 202
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; putar; 1-2-3; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
+Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4; putar; 5-6-7-8; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
 
 Sources (4): https://en.wikipedia.org/wiki/Arkan_(dance); https://www.wikidata.org/wiki/Q4791695; https://fr.wikipedia.org/wiki/Arkan_(danse); https://it.wikipedia.org/wiki/Arkan_(danza)

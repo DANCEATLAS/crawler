@@ -1,8 +1,8 @@
 # Tatsia — episode pack
 
-*Status: draft · built 2026-12-04 · judge 9.25 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 9.25 · 6/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed reference footage; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An authoritative master of traditional Cypriot folk dance who emphasizes physics, precision, continuous motion, and calm control.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Balancing Wine on a Spinning Sieve
 NARRATION: This is Tatsia. Traditional.
-ON SCREEN: Hero video, first 10 seconds (L1hfMo4Y1Gc)
+ON SCREEN: Hero video — MISSING
 ON SCREEN: Title card: Tatsia · Cyprus · Traditional
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: The dancer holds a sieve with four main fingers on the top of the ins
 NARRATION: A glass of wine, filled no higher than the middle, is placed on the bottom inside rim.
 NARRATION: The dancer maintains continuous, non-stop motion to prevent the glass from falling or spilling.
 NARRATION: Watch for The 8, The Reverse 8, The Change.
-ON SCREEN: Hero video full screen, 30–45 s (L1hfMo4Y1Gc)
+ON SCREEN: Hero video — MISSING
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Solo dancer in place or spinning on axis, requiring enough clear space for arm-length sieve arcs.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -315,7 +315,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Tatsia is performed with a traditional wooden sieve (tatsia) and wine glasses filled to mid-level. For advanced demonstrations, dancers use a larger sieve fitted with a small piece of wooden planking laid across three base glasses to create an elevated platform for additional glasses. The glasses must never touch the top perimeter of the sieve.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'L1hfMo4Y1Gc', 'checked_by_vision_model': True, 'title': 'HoneywellIncentives Cyprus Traditional Dance (Tatsia- Zeimbekiko- Sousta)'}
+Hero video: MISSING
 Images: 3 licensed — Angeliki Giorgalli / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Angeliki Giorgalli / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Angeliki Giorgalli / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Close-up of fingers gripping the wooden rim of the sieve., The red wine maintaining its angle inside the glass via centrifugal motion., Slow-motion tracking of the sieve passing directly beneath the armpit., A complete behind-the-back hand swap during a full body spin.
@@ -325,9 +325,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 200 tutorial(s) of the folk-circle family studied · videos studied: 200
+Source: 202 tutorial(s) of the folk-circle family studied · videos studied: 202
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; hop back; 1 2 3 4; putar; 1-2-3; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
+Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4; putar; 5-6-7-8; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
 
 Sources (2): https://en.wikipedia.org/wiki/Tatsia; https://www.wikidata.org/wiki/Q7688253

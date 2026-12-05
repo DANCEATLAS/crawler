@@ -57,5 +57,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:13:34Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a dance class teaching Djolé rhythm and movement",
+    "why": "The video teaches the Djolé rhythm adapted for djembe, which the library confirms is a common modern adaptation of the traditional dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

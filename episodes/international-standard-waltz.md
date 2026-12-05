@@ -1,6 +1,6 @@
 # International Standard Waltz — episode pack
 
-*Status: draft · built 2026-12-04 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -338,6 +338,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 30 tutorial(s) of the ballroom-partner family studied · videos studied: 30
 Counting: 1-2-3, 2-2-3 (three counts a bar)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: slow slow quick quick; walk walk; side close side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; rock step; side step; repeat many times
+Cues: slow slow quick quick; side close side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; rock step; side step; repeat many times; let 'em hear you outside
 
 Sources (5): https://en.wikipedia.org/wiki/International_standard_waltz; https://www.wikidata.org/wiki/Q1087985; https://fr.wikipedia.org/wiki/Valse_anglaise; https://de.wikipedia.org/wiki/Langsamer_Walzer; https://it.wikipedia.org/wiki/Valzer_lento

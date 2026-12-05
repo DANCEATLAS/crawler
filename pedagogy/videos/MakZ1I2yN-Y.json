@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructors present structured tambourine dance routines with scripture references, demonstrating each pattern at regular and slow motion speeds. They introduce each pattern verbally before performing alongside background music or count-ins.",
   "language": "English",
@@ -169,5 +169,25 @@
   ],
   "distinctive_method": "Associating each tambourine pattern with specific Bible verses and categorization labels like Gospel and Zion."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:18:52Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "Christian praise dance using tambourines as props",
+    "why": "The video teaches modern religious praise dance routines, not the traditional Provençal folk dance accompanied by a galoubet and tambourin drum.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Christian praise dance using a tambourine",
+    "why": "The video teaches a Christian praise dance routine using tambourines with scripture references, not the traditional Provençal Tambourin dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

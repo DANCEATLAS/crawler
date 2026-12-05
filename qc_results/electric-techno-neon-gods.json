@@ -1,6 +1,6 @@
 {
  "slug": "electric-techno-neon-gods",
- "qc_at": "2026-11-09T21:24:11Z",
+ "qc_at": "2026-12-05T19:28:56Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ritual', 'sacred', 'ceremon', 'temple', 'deity', 'deities', 'god', 'religious']"
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'sacred', 'ceremon', 'temple', 'deity', 'deities', 'god', 'religious'] read=open"
   }
  ],
  "judge": {
@@ -106,15 +106,14 @@
   "verdict": "publish",
   "notes": "The profile is well-researched and captures the cultural significance of the Electric-Techno Neon Gods. It maintains a respectful tone regarding the fusion of sacred deity figures and modern pop culture. Minor inaccuracies in evidence mapping (e.g., specific costume details) do not detract from the overall quality."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "citations",
-  "sacred_handled",
   "judge_score=8.6",
-  "doubts=2",
-  "sacred"
+  "doubts=2"
  ],
  "citation": {
   "claims": 10,

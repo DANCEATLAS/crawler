@@ -41,7 +41,6 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Country_dance",
   "wikidata_qid": "Q4763331",
   "unesco": false,
-  "hero_video_youtube_id": "vOKpizJ_9RE",
   "tier": "content_ready",
   "_albums": [
    {
@@ -117,10 +116,9 @@
   "publish_gate": "publish",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "pass",
-   "checked_at": "2026-10-29T17:21:51Z",
+   "verdict": "fail",
+   "checked_at": "2026-12-04T20:43:19Z",
    "soft_fail": []
   },
   "tutorials": [
@@ -152,17 +150,6 @@
      "Quick quick slow slow\nThank you so much ❤"
     ],
     "lesson_status": "in_review"
-   },
-   {
-    "youtube_id": "gpVwcpFDbAA",
-    "title": "COUNTRY DANCE: Beginners Start Here!",
-    "channel": "Country Dance X",
-    "level": "beginner",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -444,7 +431,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -460,6 +447,10 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -469,11 +460,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 3,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/country-dance.json"
  },
- "fingerprint": "a88cb3b21f347ff0",
- "updated": "2026-12-04"
+ "fingerprint": "84245114ca2da533",
+ "updated": "2026-12-05"
 }

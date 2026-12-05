@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "breaking-usa",
  "name": "Breaking (B-boying)",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -511,24 +511,112 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Timothy Two Shoes getting down Street Waving Dance - Popping, Locking and B-boying.",
+    "url": "https://archive.org/details/timothy-two-shoes-getting-down-street-dance-popping-locking-and-b-boying",
+    "year": 2009,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Iron Skill-it Crew, Just another practice, free-styling.",
+    "source": "archive"
+   },
+   {
+    "title": "Galaxy Buds Live Challenge, Part 1: Keeping Up with a B-Boy Dancer",
+    "url": "https://archive.org/details/youtube-H5CZu1VtbJk",
+    "year": 2020,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "B-boy dance, or breakdancing, is one of the most athletic forms of dance out there, often featuring gravity-defying stunts that see dancers executing near-acrobatic moves on the dancefloor. Given the style’s powerful and demanding nature, B-boying is a natural first choice for ascertaining whether o",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-04T19:02:15Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "TDwSu2nfSXw",
+   "url": "https://www.youtube.com/watch?v=TDwSu2nfSXw",
+   "title": "How to Breakdance | Indian Step | Top Rock Basics",
+   "channel": "VincaniTV",
+   "analysed_on": "2026-12-05",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:15",
+     "seconds": 15,
+     "segment": "intro",
+     "note": "Introduction by Bboy Vincanity"
+    },
+    {
+     "t": "0:25",
+     "seconds": 25,
+     "segment": "breakdown",
+     "note": "Breaking down the Indian Step without counts"
+    },
+    {
+     "t": "1:11",
+     "seconds": 71,
+     "segment": "count_in",
+     "note": "Practicing the step with counts"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Indian Step",
+     "counts": "1-8",
+     "description": "Kick forward, step down, step over, step back in a circular motion."
+    }
+   ],
+   "cues": [
+    "kick your leg forward",
+    "step down",
+    "step over",
+    "step back"
+   ],
+   "images": [
+    "circular motion"
+   ],
+   "teacher_style": "The teacher introduces himself clearly and breaks down the steps step-by-step from a front-facing perspective. He then demonstrates the combination with counting to help the student follow along.",
+   "distinctive_method": "Breaking down the footwork movement slowly before adding counts for practice.",
+   "what_works": [
+    "Clear verbal instructions paired with slow breakdown",
+    "Counting along with the steps"
+   ],
+   "what_hinders": [
+    "Only a front-facing angle is shown"
+   ],
+   "evidence": [
+    {
+     "start_s": 25,
+     "end_s": 70,
+     "topic": "movement",
+     "observation": "Teacher demonstrates Indian step slowly explaining foot placements",
+     "viewpoint": "front",
+     "cannot_infer": "weight transfer specifics",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "izg50nID8as",
    "url": "https://www.youtube.com/watch?v=izg50nID8as",
@@ -589,6 +677,13 @@
     }
    ],
    "steps": [
+    {
+     "name": "Tuck",
+     "counts": "5-6-7-8",
+     "description": "Pull both knees to the chest.; Arms are held out to the sides, then pull the knees in and hug them.",
+     "t": "3:26",
+     "seconds": 206
+    },
     {
      "name": "Backspin",
      "counts": "5-6-7-8",
@@ -677,6 +772,18 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 0,
+    "to_s": 480,
+    "asked_on": "2026-12-05",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -760,6 +867,6 @@
   "polished": false,
   "file": "episodes/breaking-usa.json"
  },
- "fingerprint": "1e6b901867e01829",
- "updated": "2026-12-04"
+ "fingerprint": "9e6cf31f93f828b4",
+ "updated": "2026-12-05"
 }

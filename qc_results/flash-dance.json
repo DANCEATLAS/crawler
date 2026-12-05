@@ -1,6 +1,6 @@
 {
  "slug": "flash-dance",
- "qc_at": "2026-11-16T21:53:49Z",
+ "qc_at": "2026-12-05T19:28:58Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['sacred', 'ceremon']"
+   "detail": "sacred=False cues=['sacred', 'ceremon'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,13 @@
   "verdict": "publish",
   "notes": "Accurate and well-supported by the evidence claims. It correctly identifies the historical context and key performers. Teaching value is lower because the specific mechanics of the acrobatics are not detailed in the source text, but the profile remains honest about these limitations."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "country",
-  "judge_score=8.85",
-  "sacred"
+  "judge_score=8.85"
  ],
  "citation": {
   "claims": 6,

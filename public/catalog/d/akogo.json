@@ -32,6 +32,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/James_Makubuya",
   "wikidata_qid": "Q16212968",
   "unesco": false,
+  "hero_video_youtube_id": "hmSKZAU9kPk",
+  "video_stack": [
+   {
+    "youtube_id": "hmSKZAU9kPk",
+    "role": "hero",
+    "title": "Zebra Akogo group representing Ngora district",
+    "channel": "Akogo Festival",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -70,7 +80,13 @@
    }
   ],
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_qc": {
+   "verdict": "fail",
+   "checked_at": "2026-12-05T19:33:59Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -302,6 +318,6 @@
   "polished": false,
   "file": "episodes/akogo.json"
  },
- "fingerprint": "0ee3be1d4ffd407e",
- "updated": "2026-12-04"
+ "fingerprint": "b89e98bd9c7c264f",
+ "updated": "2026-12-05"
 }

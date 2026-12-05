@@ -472,6 +472,75 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "v5MephovnTg",
+   "url": "https://www.youtube.com/watch?v=v5MephovnTg",
+   "title": "How to Dab | Viral Dance Moves 2023",
+   "channel": "KAFQA Dance",
+   "analysed_on": "2026-12-05",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:14",
+     "seconds": 14,
+     "segment": "intro",
+     "note": "Instructor introduces himself and the dance style"
+    },
+    {
+     "t": "0:26",
+     "seconds": 26,
+     "segment": "breakdown",
+     "note": "Instructor demonstrates and explains how to perform the dab"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Dab",
+     "description": "Drop head into inner elbow of one arm while extending the opposite arm diagonally."
+    }
+   ],
+   "cues": [
+    "Look at my dab",
+    "Imagine you are sneezing"
+   ],
+   "images": [
+    "Sneezing under your armpit"
+   ],
+   "teacher_style": "The instructor gives a brief history of the dance and then breaks down the move step-by-step with casual demonstration. He provides clear spatial instructions while facing the camera directly.",
+   "distinctive_method": "Explaining the gesture through a relatable sneezing action.",
+   "what_works": [
+    "Clear and simple breakdown of a single move"
+   ],
+   "what_hinders": [
+    "Lacks structured counts or musical breakdown"
+   ],
+   "evidence": [
+    {
+     "start_s": 14,
+     "end_s": 26,
+     "topic": "teaching",
+     "observation": "Instructor stands outdoors speaking to camera and gesturing with hands.",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "unknown",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 26,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "Instructor demonstrates the dab movement slowly, showing arm placement.",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "exact weight transfer",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -483,6 +552,6 @@
   "polished": false,
   "file": "episodes/dab.json"
  },
- "fingerprint": "d66774f2ad76c34d",
- "updated": "2026-12-04"
+ "fingerprint": "3ebd35e85248411a",
+ "updated": "2026-12-05"
 }

@@ -2,7 +2,7 @@
  "slug": "arkan-dance",
  "name": "Arkan",
  "pack_version": "e2",
- "built_at": "2026-12-04T21:12:56Z",
+ "built_at": "2026-12-05T20:45:01Z",
  "researched_at": "2026-11-30T23:04:51Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Arkan. 19th century (documented ritual roots)."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (ZUTKLM4XXYQ)",
      "Title card: Arkan · Ukraine · 19th century (documented ritual roots)"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Arkan Step."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (ZUTKLM4XXYQ)",
      "Captions name each signature move as it appears",
      "Formation: A tight circle or semi-circle rotating around a central point (traditionally a fire)"
     ],
@@ -718,7 +718,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "ZUTKLM4XXYQ",
+   "checked_by_vision_model": true,
+   "title": "Arkan Dance - Syzokryli Ukrainian Dance Ensemble Soyuzivka Labor day 2022"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -765,8 +769,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "200 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 200,
+  "source": "202 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 202,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -776,11 +780,11 @@
   ],
   "cues": [
    "1-2-3-4",
-   "5-6-7-8",
+   "1-2-3",
    "hop back",
    "1 2 3 4",
    "putar",
-   "1-2-3",
+   "5-6-7-8",
    "hajmo zajedno",
    "step together step",
    "up knee",
@@ -794,14 +798,13 @@
    "context",
    "breakdown",
    "full_demo",
-   "slow_practice",
+   "layering",
    "music_practice",
    "recap"
   ],
   "steps_as_taught": []
  },
  "gaps": [
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -814,6 +817,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "48d8e88cae0df18a713aa28c779fd71e314d29e446e8ea731532a978b08a52b2",
- "hero_checked": null
+ "input_fingerprint": "a5650901876e7ee740f0d828f80c3fd6cfd90d50062a0600bd79c6898fee57b3",
+ "hero_checked": "pass"
 }

@@ -57,16 +57,22 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-04T20:46:14Z",
+  "asked_at": "2026-12-05T20:10:56Z",
   "readings": [
    {
     "verdict": "another",
     "shows": "a choreographed line dance routine to a song",
     "why": "The video shows independent line dancing without the communal formations, social interaction, or traditional bush band music characteristic of Australian bush dance.",
     "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A line dance or country fitness routine",
+    "why": "The video shows independent line dancing with step-touches and kick-steps, not Australian community social bush dance sets or quadrilles.",
+    "model": "gemini-3.5-flash-lite"
    }
   ],
-  "verdict": "one_reading"
+  "verdict": "another"
  },
  "status_before_identity": "ok"
 }

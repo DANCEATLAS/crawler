@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kolo-dance",
  "name": "Kolo (dance)",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "RS"
@@ -154,7 +154,7 @@
   ],
   "related_slugs": [
    "bulgarian-folk-dance",
-   "pembe",
+   "kolo",
    "hora"
   ]
  },
@@ -424,15 +424,10 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -487,9 +482,32 @@
    ],
    "steps": [
     {
-     "name": "Vlasko kolo basic",
-     "counts": "1-8",
-     "description": "Three steps to the right with cross behinds, followed by hops and weight changes over 8 counts"
+     "name": "basic step",
+     "counts": "1-2-3",
+     "description": "right foot steps forward, left foot steps forward, right foot steps forward; traveling forward",
+     "t": "0:25",
+     "seconds": 25
+    },
+    {
+     "name": "step with poskok",
+     "counts": "1-2-3-poskok",
+     "description": "right foot steps forward, left foot steps forward, right foot steps forward, hop on right foot; traveling forward",
+     "t": "0:44",
+     "seconds": 44
+    },
+    {
+     "name": "step with two poskoks",
+     "counts": "1-2-3-poskok-poskok",
+     "description": "right foot steps forward, left foot steps forward, right foot steps forward, hop on right foot, hop on right foot; traveling forward",
+     "t": "1:12",
+     "seconds": 72
+    },
+    {
+     "name": "full sequence",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "right foot steps forward, left foot steps forward, right foot steps forward, left foot steps forward, right foot steps forward, left foot steps forward, right foot steps forward, left foot steps forwa",
+     "t": "3:03",
+     "seconds": 183
     }
    ],
    "cues": [
@@ -518,6 +536,18 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.8,
+    "from_s": 0,
+    "to_s": 480,
+    "asked_on": "2026-12-05",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -584,6 +614,6 @@
   "polished": false,
   "file": "episodes/kolo-dance.json"
  },
- "fingerprint": "5869639d2cc3875f",
- "updated": "2026-12-04"
+ "fingerprint": "e7182f492e46e23d",
+ "updated": "2026-12-05"
 }

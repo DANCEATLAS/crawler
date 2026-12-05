@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The teacher explains the choreography step by step with cheerful encouragement and personal commentary. She frequently links movements to song lyrics and breaks down complex counts into simple directional cues.",
   "language": "Turkish",
@@ -108,5 +108,25 @@
   ],
   "distinctive_method": "Integrating song lyrics directly into the physical timing and verbal explanations."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-05T20:19:25Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a modern pop song choreography",
+    "why": "The video teaches a pop song choreography titled 'Toz Pembe' by Manifest, which is unrelated to the traditional Macedonian folk dance 'Pembe'.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "a pop song choreography or fitness routine",
+    "why": "The video teaches a modern pop song choreography to 'Toz Pembe' by Manifest, not the traditional Macedonian circle dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

@@ -1,6 +1,6 @@
 # Sean-nós dance — episode pack
 
-*Status: draft · built 2026-11-29 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-05 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; two or more connections; teaching steps written out
 
@@ -53,7 +53,7 @@ NEEDS: tempo, meter
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Dancers wear casual everyday clothing without standardized costuming.
 NARRATION: Traditionally, performances take place on tight wooden surfaces such as a door taken off its hinges, a table, a barrel, or a stool.
-ON SCREEN: Image gallery: 6 licensed images with attribution
+ON SCREEN: Image gallery: 4 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 
@@ -309,7 +309,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'zcYMvXDKLlY', 'checked_by_vision_model': True, 'title': "Emma O'Sullivan Sean Nos dancing"}
-Images: 6 licensed — Benjicarter / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Benjicarter / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Benjicarter / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Benjicarter / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Benjicarter / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
+Images: 4 licensed — Benjicarter / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Benjicarter / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Benjicarter / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Benjicarter / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: A half-door on the floor, A crowded pub corner, Loose, casual clothing
 Costume notes: Dancers wear casual everyday clothing without standardized costuming. Traditionally, performances take place on tight wooden surfaces such as a door taken off its hinges, a table, a barrel, or a stool.

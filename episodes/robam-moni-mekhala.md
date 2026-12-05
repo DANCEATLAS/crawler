@@ -1,8 +1,8 @@
 # Robam Moni Mekhala — episode pack
 
-*Status: withheld-chapters · built 2026-12-04 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-05 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A master artist from the Royal University of Fine Arts or Royal Ballet of Cambodia dedicated to classical ritual preservation.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Summoning the Monsoons of Angkor
 NARRATION: This is Robam Moni Mekhala. 7th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (6kKdDLMTM60)
 ON SCREEN: Title card: Robam Moni Mekhala · Cambodia · 7th century to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance is performed as a dramatic confrontation between Moni Mekha
 NARRATION: Moni Mekhala executes evasive maneuvers and counter-movements, reacting with composed compassion rather than terror while dodging the demon's attacks.
 NARRATION: As Reamso strikes with his axe, she ducks the blows and casts her crystal ball into the air to blind him.
 NARRATION: Watch for Crystal ball toss, Axe strike and evasion.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (6kKdDLMTM60)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Duel pairing across an open floor, moving between aggressive pursuit, dynamic dodges, and skyward flight projections
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -101,7 +101,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '6kKdDLMTM60', 'checked_by_vision_model': True, 'title': 'Ream Eyso and Moni Mekhala Dance show - Khmer Tradition dance - Visit Cambodia'}
 Images: 3 licensed — Dmitry A. Mottl / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Alf Ouan / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Alf Ouan / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Glittering keo moni crystal ball reflecting stage light, Upward-swept inthanu epaulettes and carved demon mask of Reamso, Golden mokut ksatrei crown adorned with fresh flowers, Dewdrops trickling from a silk handkerchief into a glass vessel
@@ -111,9 +111,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 35 tutorial(s) of the classical-court family studied · videos studied: 35
+Source: 38 tutorial(s) of the classical-court family studied · videos studied: 38
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two; shoulders down; 1; 2; 3; 4; 5; 6; add the legs; use your back; reach to the wall; neutralize your pelvis
+Cues: one two; shoulders down; 1; 2; 3; 4; 5; 6; add the legs; use your back; reach to the wall; please make sure your toe is closed
 
 Sources (2): https://en.wikipedia.org/wiki/Robam_Moni_Mekhala; https://www.wikidata.org/wiki/Q96402134

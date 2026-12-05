@@ -88,19 +88,6 @@
    "checked_at": "2026-11-16T21:56:21Z",
    "soft_fail": []
   },
-  "tutorials": [
-   {
-    "youtube_id": "AL79MP6yauY",
-    "title": "Online Class - Tanztheater",
-    "channel": "Tanztheater Adrian Look",
-    "level": "general",
-    "pos": 1,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "expressionist-dance"
   ]
@@ -322,9 +309,92 @@
    "posture": "performance",
    "arms": "performance",
    "rhythm": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "-2iGBTaQH3E",
+   "url": "https://www.youtube.com/watch?v=-2iGBTaQH3E",
+   "title": "WAAPA Dance Students Learning From Tanztheater Wuppertal Pina Bausch Company Dancers",
+   "channel": "Edith Cowan University",
+   "analysed_on": "2026-12-05",
+   "level": "mixed",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "follow_along",
+     "note": "Students perform a repetitive, expressive movement sequence in a studio."
+    },
+    {
+     "t": "0:09",
+     "seconds": 9,
+     "segment": "context",
+     "note": "A lecturer introduces the workshop with members of the Tanztheater Wuppertal."
+    },
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "other",
+     "note": "A teacher provides feedback on the students' responsiveness and concentration."
+    },
+    {
+     "t": "0:34",
+     "seconds": 34,
+     "segment": "other",
+     "note": "A teacher explains the internal, emotional motivation behind the movement."
+    }
+   ],
+   "cues": [
+    "Just be open",
+    "Open lungs",
+    "Open eyes",
+    "Open ears",
+    "Open senses",
+    "Open and awake"
+   ],
+   "images": [
+    "Open lungs",
+    "Longing for something"
+   ],
+   "teacher_style": "The teachers emphasize emotional connection and internal state over technical precision. They guide students to explore movement through personal expression and sensory awareness.",
+   "distinctive_method": "The teachers explicitly discourage labeling or naming the movements, prioritizing the internal emotional state over the external form.",
+   "what_works": [
+    "The focus on internal state makes the movement accessible to all levels.",
+    "The emphasis on repetition allows students to internalize the movement."
+   ],
+   "what_hinders": [
+    "The lack of specific technical instructions or counts may be confusing for some."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 6,
+     "topic": "movement",
+     "observation": "Students perform a repetitive, expressive movement sequence involving arm and torso engagement.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 34,
+     "end_s": 46,
+     "topic": "teaching",
+     "observation": "A teacher explains the internal, emotional motivation behind the movement while demonstrating with his hands.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "N1ohT4_tSNs",
@@ -379,6 +449,6 @@
   "polished": false,
   "file": "episodes/tanztheater.json"
  },
- "fingerprint": "a4d4e92d3f8b533a",
- "updated": "2026-12-04"
+ "fingerprint": "290d0ccc72626a88",
+ "updated": "2026-12-05"
 }

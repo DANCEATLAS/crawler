@@ -1,0 +1,147 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands raised high or waving side to side; holding cymbals or kerchiefs; long sleeves emphasized",
+      "difficulty": "beginner",
+      "footwork": "Not described in sources beyond 'deft footwork' and bodily agility",
+      "formation_and_space": "Circle or procession, men and women separated, maintaining formation throughout",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "No close partnering; group dance with leader guiding",
+      "posture": "Upright, solemn, with decorous movements",
+      "signature_moves": [
+        {
+          "description": "Dancers form a circle holding hands or with hands free, maintaining the shape.",
+          "name": "Circle formation"
+        },
+        {
+          "description": "Waving hands left and right to emphasize movement.",
+          "name": "Hand wave"
+        },
+        {
+          "description": "Using kerchiefs or cymbals in hands to accentuate rhythm.",
+          "name": "Kerchief or cymbal play"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Avoid mixing genders in circle contrary to tradition Avoid improvising movements that contradict solemnity"
+    },
+    "music_profile": {
+      "instruments": [
+        "organon",
+        "single, double, or multiple flute",
+        "sistrum (tambourine with bells)",
+        "timpani (drum)",
+        "psaltirio (psaltery)",
+        "lyre",
+        "keras (horn)",
+        "kanonaki (zither)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "solemn",
+        "decorous",
+        "celebratory"
+      ],
+      "musical_form": "Songs composed for occasions, with leader initiating and group repeating",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Music features melodic lines from flutes and lyres, rhythmic support from drums and tambourines, with vocal chants or songs led by a soloist and joined by the group.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Singing in unison or refrain, sometimes improvised verses"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Form a circle with men and women separated",
+        "Raise hands high or wave them side to side",
+        "Hold cymbals or kerchiefs if available",
+        "Follow the leader who initiates the song",
+        "Sing or repeat verses in unison or refrain",
+        "Maintain the circle formation throughout",
+        "At the end, face the dancer opposite you"
+      ],
+      "formation": "Circle or procession with gender separation",
+      "level_notes": "Beginners start by learning to maintain circle formation and follow hand gestures; singing along is encouraged.",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "f747391e76d263e064cce5ebe25ad6f0b0a6dc9f4507145058266119618546f5",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:byzantine-dance",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Byzantine dance",
+  "open_questions": [],
+  "research_file": "research_results/byzantine-dance.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "byzantine-dance",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Byzantine_dance",
+    "https://www.wikidata.org/wiki/Q3556796",
+    "https://pt.wikipedia.org/wiki/Dança_bizantina",
+    "https://it.wikipedia.org/wiki/Danza_bizantina"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}
