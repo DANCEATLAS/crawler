@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "dappankuthu",
  "name": "Dappankuthu",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -36,6 +36,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Dappankuthu",
   "wikidata_qid": "Q5221793",
   "unesco": false,
+  "hero_video_youtube_id": "nwGt5rBDx6Q",
+  "video_stack": [
+   {
+    "youtube_id": "nwGt5rBDx6Q",
+    "role": "hero",
+    "title": "semma kuthu song 2024💃🕺#dance #kulasaidasaradance",
+    "channel": "Kulasai Dasara PJ Creation",
+    "hd": true
+   },
+   {
+    "youtube_id": "F2L5-ej3HN4",
+    "role": "rendition",
+    "title": "Kuthu dance workshop Part 2 | Lingesh (Lee.the.master) | Vinatha Sreeramkumar & students | Chennai",
+    "channel": "Vinatha Sreeramkumar",
+    "hd": true
+   },
+   {
+    "youtube_id": "MBA4ORK8LDQ",
+    "role": "rendition",
+    "title": "World best tamil Kuthu dance video - Tamil Song | Dance TV",
+    "channel": "𝕀 𝕥𝕒𝕞𝕚𝕝𝕒𝕟",
+    "hd": false
+   },
+   {
+    "youtube_id": "wCuMBEKCxf8",
+    "role": "rendition",
+    "title": "girls kuthu dance performance / mass beats dance of 4",
+    "channel": "B p tamil",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -61,7 +92,57 @@
    }
   ],
   "movie_ready": true,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-06T19:41:10Z",
+   "soft_fail": []
+  },
+  "tutorials": [
+   {
+    "youtube_id": "UHvQNPsCgoU",
+    "title": "Kuthu dance tutorial | 5 easy and fun Kuthu dance moves for you | Vinatha Sreeramkumar",
+    "channel": "Vinatha Sreeramkumar",
+    "level": "beginner",
+    "pos": 2,
+    "neg": 0,
+    "ratio": 2.0,
+    "evidence": [
+     "Just started a few days ago to watch your video, I was just addicted and started dancing automatically. Thank you so much ka.",
+     "Very eloquent and easy to follow. Is it possible to come up with a song that uses these steps in a song for a minute or so?"
+    ],
+    "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "CvOX5mAZ2PY",
+    "title": "Kuthu tutorial part 2 | 5 more easy and fun Kuthu dance moves for you | Vinatha Sreeramkumar",
+    "channel": "Vinatha Sreeramkumar",
+    "level": "beginner",
+    "pos": 2,
+    "neg": 0,
+    "ratio": 2.0,
+    "evidence": [
+     "Simply superb... miss where have u been so long !!! finally I got a great master... thank you so much, pls keep going ....",
+     "Thank you so much for such a wonderful dance training. Very easy to grasp."
+    ],
+    "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "4fRgfh58mKc",
+    "title": "Premam Sai Pallavi Kuthu Dance Tutorial | Malar Teacher Dance | By Pradeep | The Dance hype",
+    "channel": "The Dance Hype",
+    "level": "general",
+    "pos": 2,
+    "neg": 0,
+    "ratio": 2.0,
+    "evidence": [
+     "Thank you so much 💕was looking for this😍😍",
+     "Thank you so much it was so helpful I was able to do with u thank you brother"
+    ],
+    "lesson_status": "in_review"
+   }
+  ]
  },
  "profile": {
   "sections": {
@@ -288,33 +369,220 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "UHvQNPsCgoU",
+   "url": "https://www.youtube.com/watch?v=UHvQNPsCgoU",
+   "title": "Kuthu dance tutorial | 5 easy and fun Kuthu dance moves for you | Vinatha Sreeramkumar",
+   "channel": "Vinatha Sreeramkumar",
+   "analysed_on": "2026-12-06",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4 / 5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title screen and introduction to Kuthu dance tutorial"
+    },
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "context",
+     "note": "Teacher introduces herself and background of Kuthu dance"
+    },
+    {
+     "t": "1:16",
+     "seconds": 76,
+     "segment": "breakdown",
+     "note": "Breakdown and practice of move 1 with counting"
+    },
+    {
+     "t": "2:30",
+     "seconds": 150,
+     "segment": "breakdown",
+     "note": "Breakdown and practice of move 2 with counting"
+    },
+    {
+     "t": "3:22",
+     "seconds": 202,
+     "segment": "breakdown",
+     "note": "Breakdown and practice of move 3 with counting"
+    },
+    {
+     "t": "4:55",
+     "seconds": 295,
+     "segment": "breakdown",
+     "note": "Breakdown and practice of move 4 with counting"
+    },
+    {
+     "t": "6:13",
+     "seconds": 373,
+     "segment": "breakdown",
+     "note": "Breakdown and practice of move 5 with counting"
+    },
+    {
+     "t": "7:20",
+     "seconds": 440,
+     "segment": "recap",
+     "note": "Closing remarks and social media call to action"
+    }
+   ],
+   "steps": [
+    {
+     "name": "first move",
+     "counts": "1-2-3-4",
+     "description": "jump forward and back with knees bent, thrusting pelvis out and in; hands alternate going up",
+     "t": "2:13",
+     "seconds": 133
+    },
+    {
+     "name": "second move",
+     "counts": "1-2-3-4",
+     "description": "bend knees and bounce on heels; closed fist, right on top, left elbow guiding hip, head moving",
+     "t": "2:59",
+     "seconds": 179
+    },
+    {
+     "name": "third move",
+     "counts": "1-2-3-4",
+     "description": "crouch down with heels up, stretch right leg out, bounce on knees; hands move from waist to overhead",
+     "t": "4:22",
+     "seconds": 262
+    },
+    {
+     "name": "fourth move",
+     "counts": "1-2-3-4",
+     "description": "bounce on feet, moving forward and back; cross hands diagonally, body up and down",
+     "t": "5:28",
+     "seconds": 328
+    }
+   ],
+   "cues": [
+    "one two three four",
+    "bounce up",
+    "forward back"
+   ],
+   "images": [
+    "It's a little bit like salsa"
+   ],
+   "teacher_style": "The teacher is enthusiastic and structured, breaking down five distinct Kuthu moves step-by-step. She speaks in English while demonstrating movements with high energy in a dance studio.",
+   "distinctive_method": "Explaining how each move can be adapted for solo practice, partner work, or stage performance.",
+   "what_works": [
+    "Clear verbal explanations paired with counting",
+    "Demonstrating both solo and partner variations"
+   ],
+   "what_hinders": [
+    "Rapid transitions between moves without slow-motion repetition"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 6,
+     "topic": "movement",
+     "observation": "Teacher demonstrates high energy jumps and squatting postures facing forward in a studio with mirror reflection",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot placement details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 213,
+     "end_s": 218,
+     "topic": "teaching",
+     "observation": "Teacher counts aloud while demonstrating arm raises and jumping steps",
+     "viewpoint": "front",
+     "cannot_infer": "weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.8,
+    "from_s": 56,
+    "to_s": 536,
+    "asked_on": "2026-12-06",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "nwGt5rBDx6Q",
+   "url": "https://www.youtube.com/watch?v=nwGt5rBDx6Q",
+   "analysed_on": "2026-12-06",
+   "observation": {
+    "setting": "Outdoor public square at night with a large crowd gathered around the dancing area, paved with patterned paving stones.",
+    "dancers": "A group of young women, mixed with a few men joining in occasionally; group formation.",
+    "formation_and_space": "Informal open group formation facing forward or slightly angled, shifting positions freely.",
+    "posture": "Upright torso with slight forward lean, knees bent and relaxed.",
+    "footwork": "Rhythmic stepping and bouncing on the beats, shifting weight from side to side and tapping heels.",
+    "arms_and_hands": "Arms held up with elbows bent, hands moving freely, sometimes clapping or raising above the head.",
+    "hips_and_torso": "Loose hip sways and torso bouncing in time with the heavy beat.",
+    "partnering": "None, solo dancing in a group context.",
+    "levels_jumps_turns": "Low level bounces and occasional small steps, no major jumps or floor work, slight turning.",
+    "costume_and_props": "Casual modern clothing including sarees, trousers, crop tops, and jeans.",
+    "cannot_infer": "Exact foot placement details and precise weight distribution are obscured by crowd movement and low video resolution.",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "electronic beat"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 44,
+      "end_s": 52,
+      "what": "Dancers bounce with knees bent while raising arms high and waving hands side to side on the fast beat."
+     },
+     {
+      "start_s": 140,
+      "end_s": 147,
+      "what": "Group raises arms overhead and sways hips side to side synchronously to the percussive rhythm."
+     },
+     {
+      "start_s": 232,
+      "end_s": 240,
+      "what": "Lively stepping side to side with vigorous arm pumps overhead and hip bounces."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 3,
+  "gaps": 2,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/dappankuthu.json"
  },
- "fingerprint": "255fbedc29a9b571",
- "updated": "2026-12-05"
+ "fingerprint": "82f774a42d1509f8",
+ "updated": "2026-12-06"
 }

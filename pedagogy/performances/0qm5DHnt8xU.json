@@ -48,5 +48,24 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:22:34Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "Gomira (Mukha Nach) mask dance",
+    "why": "Gomira is a distinct mask dance tradition of North Bengal, separate from the satirical musical theatre and dialogue-based performance of Gombhira.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "this_dance",
+    "shows": "Gomira mask dance of West Bengal",
+    "why": "The video shows masked dancers performing in West Bengal with traditional dhak and shehnai music, which is a regional variant/closely related folk tradition.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "unsure"
+ }
 }

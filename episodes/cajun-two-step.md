@@ -1,8 +1,8 @@
 # Cajun Two Step — episode pack
 
-*Status: draft · built 2026-12-05 · judge 9.6 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 9.6 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); the occasions & meaning section; the music & instruments section; the costume & setting section; notable figures
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); the occasions & meaning section; the music & instruments section; the costume & setting section; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An inviting, grounded social dance instructor emphasizing natural foot rhythm and smooth partner connection.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Stepping with the Cajun Beat
 NARRATION: This is Cajun Two Step. 20th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (DIANDM5ek3c)
 ON SCREEN: Title card: Cajun Two Step · United States · 20th century
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: Dance positioning begins in either an open-handed position or a cross
 NARRATION: In the open-handed hold, partners face each other and join right hand to left and left hand to right slightly below waist level.
 NARRATION: In the cross-handed hold, the hands cross with right hands joined on top and left hands below.
 NARRATION: Watch for Hobble Step.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (DIANDM5ek3c)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Couples dancing together in open or cross-handed hold.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -303,7 +303,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'DIANDM5ek3c', 'checked_by_vision_model': True, 'title': 'Cajun Two Step'}
 Images: 2 licensed — "DSC07020" by johnwk is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/54366380@N00/567203752 (CC BY 2.0); "DSC07019" by johnwk is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/54366380@N00/567201152 (CC BY 2.0)
 Footage: How to Cajun Two Step — https://archive.org/details/youtube-gF7OpI7TtwM
 Motifs: Close-ups of crossed and open hand holds below waist level., Foot-level shots highlighting the subtle leg weighting and stepping motion.
@@ -313,9 +313,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 202 tutorial(s) of the folk-circle family studied · videos studied: 202
+Source: 213 tutorial(s) of the folk-circle family studied · videos studied: 213
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4; putar; 5-6-7-8; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; putar; hop back; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno; kanan; kiri
 
 Sources (2): https://en.wikipedia.org/wiki/Cajun_Jitterbug; https://www.wikidata.org/wiki/Q5018008

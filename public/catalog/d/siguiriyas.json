@@ -111,6 +111,17 @@
   },
   "tutorials": [
    {
+    "youtube_id": "6NRHUNNjSi0",
+    "title": "Seguiriyas- beginner class by Judith Garcia",
+    "channel": "Judith Garcia",
+    "level": "beginner",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "AkvA5pdFJxM",
     "title": "Ritmo Flamenco master class siguiriyas",
     "channel": "Anjelica Scannura",
@@ -540,6 +551,79 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "kQMbs2Q8d2s",
+   "url": "https://www.youtube.com/watch?v=kQMbs2Q8d2s",
+   "title": "Flamenco Paso a Paso Vol.63 | Marcaje y remate en Seguiriyas sin detener el baile",
+   "channel": "BG FLAMENCO",
+   "analysed_on": "2026-12-06",
+   "level": "intermediate",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4-5-6-7-8-9-10-11-12",
+   "parts": [
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates footwork and body placement for marcaje y remate"
+    },
+    {
+     "t": "0:44",
+     "seconds": 44,
+     "segment": "slow_practice",
+     "note": "Breaking down footwork step by step with slower tempo and counts"
+    },
+    {
+     "t": "1:10",
+     "seconds": 70,
+     "segment": "full_demo",
+     "note": "Demonstrating the sequence with arm movements and footwork combined"
+    },
+    {
+     "t": "1:47",
+     "seconds": 107,
+     "segment": "recap",
+     "note": "Repeating the sequence from another angle or with counts"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Marcaje y remate",
+     "counts": "12-beat compas",
+     "description": "Footwork and arm coordination sequence in Seguiriyas"
+    }
+   ],
+   "cues": [
+    "Ese piececito hay que levantarlo",
+    "Ese bracito"
+   ],
+   "teacher_style": "The teacher demonstrates footwork and body positioning step by step, using verbal counts and clapping to guide the students. He performs the movements facing away from the camera in front of a mirror while explaining details.",
+   "distinctive_method": "Combining detailed footwork breakdowns with mirror-guided group practice",
+   "what_works": [
+    "Clear visual demonstration facing the mirror",
+    "Repetition of footwork sequences at a slower pace"
+   ],
+   "what_hinders": [
+    "Limited verbal explanation of counts",
+    "Fast transitions between steps"
+   ],
+   "evidence": [
+    {
+     "start_s": 12,
+     "end_s": 42,
+     "topic": "movement",
+     "observation": "Teacher demonstrates footwork pattern while facing the mirror with students behind him",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight transfer",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -602,6 +686,6 @@
   "polished": false,
   "file": "episodes/siguiriyas.json"
  },
- "fingerprint": "70543b48e9db97cf",
- "updated": "2026-12-05"
+ "fingerprint": "85730f0b7b0ef896",
+ "updated": "2026-12-06"
 }

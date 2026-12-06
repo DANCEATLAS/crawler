@@ -29,6 +29,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Fanga_(dance)",
   "wikidata_qid": "Q5433812",
   "unesco": false,
+  "hero_video_youtube_id": "CsX_jGr5ylk",
+  "video_stack": [
+   {
+    "youtube_id": "CsX_jGr5ylk",
+    "role": "hero",
+    "title": "African Dance 💖 \"FANGA ALAFIA' WELCOME SONG DANCE Black History Month Dance #BlackHistoryMonthDance",
+    "channel": "His Hem Dance Ministry",
+    "hd": true
+   },
+   {
+    "youtube_id": "g2I7D7sMaqs",
+    "role": "rendition",
+    "title": "2016 Noel Night at DSA - Dance Department \"Fanga\"",
+    "channel": "Detroit School of Arts Online",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -49,7 +66,13 @@
    }
   ],
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-06T19:41:14Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -236,7 +259,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -244,45 +267,81 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "formation": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "CsX_jGr5ylk",
+   "url": "https://www.youtube.com/watch?v=CsX_jGr5ylk",
+   "analysed_on": "2026-12-06",
+   "observation": {
+    "setting": "on a stage indoors with a painted tropical sunset backdrop during a school or community program",
+    "dancers": "a group of children, predominantly young girls, mixed ages",
+    "formation_and_space": "group arranged in rows across the stage, moving across the stage and traveling in a line off stage",
+    "posture": "upright torso with soft knees, slight forward lean during energetic stepping",
+    "footwork": "bouncing steps on the beat with side-to-side weight shifts and traveling steps",
+    "arms_and_hands": "arms raised overhead or extended outward, clapping and gesturing rhythmically",
+    "hips_and_torso": "subtle torso bends and hip movement coordinated with arm gestures",
+    "partnering": "none, solo dancing within a group formation",
+    "levels_jumps_turns": "low level leaps and small jumps, staying mostly upright with grounded steps",
+    "costume_and_props": "children wear dark leggings and tops with colorful patterned wraps or skirts of different colors",
+    "cannot_infer": "exact foot placement and rapid weight changes are obscured by wide shots and video resolution",
+    "music_heard": {
+     "instruments": [
+      "drum"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 30,
+      "end_s": 42,
+      "what": "dancers step side to side while raising and waving arms overhead to the rhythm"
+     },
+     {
+      "start_s": 46,
+      "end_s": 60,
+      "what": "group bounces on knees while clapping hands and turning in place"
+     },
+     {
+      "start_s": 105,
+      "end_s": 115,
+      "what": "dancers perform higher knee-lifts and energetic leaps while traveling across the stage"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/fanga-dance.json"
  },
- "fingerprint": "0d6c46a7569357d5",
- "updated": "2026-12-05"
+ "fingerprint": "16d5b605dc3844b7",
+ "updated": "2026-12-06"
 }

@@ -43,7 +43,6 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Music_of_the_Democratic_Republic_of_the_Congo",
   "wikidata_qid": "Q1955040",
   "unesco": false,
-  "hero_video_youtube_id": "GnkIe6s6pv0",
   "image_significance": "The hip-sway that became rumba. A representative image shows drum-driven communal movement, often in a circle with vivid textiles — Lower Congo (Bakongo), Congo/Angola.",
   "lat": -4.79,
   "lng": 11.86,
@@ -148,13 +147,10 @@
   ],
   "movie_ready": false,
   "tradition_status": "historical",
-  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "pass",
-   "checked_at": "2026-11-04T19:02:28Z",
-   "soft_fail": [
-    "camera_ok"
-   ]
+   "verdict": "fail",
+   "checked_at": "2026-12-05T20:15:30Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "soukous",
@@ -413,7 +409,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 5,
   "of": 15,
   "missing": [
    {
@@ -449,6 +445,10 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -458,11 +458,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 11,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/maringa.json"
  },
- "fingerprint": "b4f451d72a2aaa55",
- "updated": "2026-12-05"
+ "fingerprint": "c6879b2d9942fe61",
+ "updated": "2026-12-06"
 }

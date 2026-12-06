@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bolero",
  "name": "Bolero",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CU"
@@ -12,7 +12,9 @@
   "name": "Bolero",
   "country": "Cuba",
   "country_code": "CU",
+  "flag_emoji": "🇨🇺",
   "region": "Caribbean",
+  "family": "latin-caribbean",
   "era": "From 1883 (Santiago de Cuba)",
   "tagline": "Cuba's slow romantic song-and-dance genre.",
   "profile": "The Cuban bolero is a slow, romantic vocal/song genre (also danced) that originated in Santiago de Cuba in the late 19th century - distinct from the older Spanish bolero in 3/4. 'Tristezas' by Jose 'Pepe' Sanchez (composed 1883) is regarded as the first bolero. It grew from the trova tradition of itinerant guitar-playing trovadores; in Cuba it is usually written in 2/4 with a son-related rhythm (bolero-son). It spread via the Trio Matamoros and Mexico's Trio Los Panchos across Latin America (English Wikipedia; UNESCO).",
@@ -29,35 +31,19 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Bolero",
-   "https://ich.unesco.org/en/RL/bolero-identity-emotion-and-poetry-turned-into-song-01990"
+   "https://ich.unesco.org/en/RL/bolero-identity-emotion-and-poetry-turned-into-song-01990",
+   "https://www.wikidata.org/wiki/Q15830404",
+   "https://es.wikipedia.org/wiki/Bolero",
+   "https://fr.wikipedia.org/wiki/Boléro_cubain",
+   "https://pt.wikipedia.org/wiki/Bolero",
+   "https://de.wikipedia.org/wiki/Bolero_(Musikstil)",
+   "https://ich.unesco.org/en/RL/01990",
+   "https://archive.org/details/dancesongsofnati00marz",
+   "https://archive.org/details/b47857523"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bolero",
   "wikidata_qid": "Q15830404",
   "unesco": true,
-  "hero_video_youtube_id": "sQ2chcGOJgY",
-  "video_stack": [
-   {
-    "youtube_id": "m8IF92ioIpM",
-    "role": "hero",
-    "title": "BOLERO DANCE, Dos Gardenias | Dakhóta y Edwin",
-    "channel": "Areíto Arts",
-    "viral_score": 3221
-   },
-   {
-    "youtube_id": "75VBO-UF380",
-    "role": "challenger",
-    "title": "The First Bachata (Bolero Campesino Dance) 🇩🇴",
-    "channel": "Areíto Arts",
-    "viral_score": 2951
-   },
-   {
-    "youtube_id": "Qo9YjAJL6Mk",
-    "role": "challenger",
-    "title": "Un bolero-son bien bailado #Shorts #Baile #sonoramatancera #bolero  #musicacubana",
-    "channel": "Nando Melómano ",
-    "viral_score": 1168
-   }
-  ],
   "image_significance": {
    "schema_version": "imgsig-v1",
    "status": "pending",
@@ -108,26 +94,75 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
-  "hero_source": "crawler:crowd_wisdom_confident",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-06T19:20:45Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The bolero stands as one of Latin America's most enduring and widely embraced musical and dance traditions, originating in the eastern provinces of Cuba during the late 19th century. Distinct from the older Spanish dance of the same name, the Cuban bolero emerged directly from the itinerant trova tradition of Santiago de Cuba. Untrained natural talent Pepe Sánchez is universally credited as the father of this movement, composing 'Tristezas' in 1883 as the foundational piece of the genre. Originally performed by solo troubadours accompanying themselves on acoustic guitars, the tradition quickly evolved as musicians gathered in cantinas, parks, and private homes to share romantic poetry set to music. As the genre matured, practitioners began organizing into vocal groups such as duos, trios, and quartets, creating a signature vocal intimacy characterized by soft, bright, and harmonious timbres.\n\nThroughout the early decades of the 20th century, legendary figures like Sindo Garay and Alberto Villalón carried the bolero beyond Cuba's shores, introducing it to Mexico via Veracruz and subsequently across Puerto Rico and the wider Caribbean. The 1930s marked a golden age of diffusion propelled by international radio broadcasts, cinema, and iconic ensembles such as Trío Matamoros and Trío Los Panchos. In Mexico, composers like Agustín Lara and Consuelo Velázquez elevated the form, producing immortal standards like 'Bésame Mucho' and 'María Bonita'. The adaptability of the bolero allowed it to merge seamlessly with other regional rhythms, generating a rich taxonomy of subgenres including the bolero-son, bolero-mambo, bolero-cha, bolero-moruno in Spain, and the bolero ranchero in Mexico.\n\nAs a dance form, the bolero reflects the intense emotional intimacy of its lyrics. In its slower traditional iterations, it is danced in a closed embrace known as 'con abrazo cerrado', where couples barely move from a single spot, famously described as dancing on a single floor tile ('bailar en un solo ladrillo'). Faster adaptations incorporate an open embrace ('con abrazo abierto') featuring characteristic Cuban hip motion and syncopated footwork drawn from rumba and son. In international ballroom and American Rhythm divisions, the dance is interpreted with specific weight transfers across a 4/4 meter, requiring subtle rise-and-fall mechanics and graceful postural control.\n\nInstrumentally, the traditional bolero relies on acoustic guitars, requintos, and delicate percussion such as bongos, maracas, claves, and the güiro. In later decades, large orchestras, big bands, and trios added pianos, muted trumpets, and string sections, enhancing its sophisticated melodic palette. The performance settings span from intimate household serenades and beachside gatherings to bustling cabarets, radio studios, and grand concert halls, such as those featured during the annual Festival Boleros de Oro in Santiago de Cuba. Recognized globally for its emotional depth, the bolero served as a vital vehicle for personal expression and romantic escapism through decades of social upheaval and political change, ultimately earning joint binational inscription by Cuba and Mexico on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity in December 2023.",
+  "albums": [
+   {
+    "title": "Romance",
+    "artist": "Luis Miguel",
+    "year": "1991",
+    "mbid": "6db57c92-e40f-36ab-9090-a51438b06e9e",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/6db57c92-e40f-36ab-9090-a51438b06e9e",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Bolero",
+    "verified": true
+   }
+  ],
+  "album_candidates": [
+   {
+    "title": "Bésame Mucho & Other Bolero Classics",
+    "artist": "Trío Los Panchos",
+    "source": "https://en.wikipedia.org/wiki/Bolero",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Julio_jaramillo_laurido2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/58/Julio_jaramillo_laurido2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 954,
+    "height": 862,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Maty1206 / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJulio_jaramillo_laurido2.jpg",
+    "description": "This is a picture of the singer Julio Jaramillo Laurido, taken more than 38 years ago, it is an original picture from my camera."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Bolero_Bass_line.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Bolero_Bass_line.jpg/1280px-Bolero_Bass_line.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2433,
+    "height": 942,
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "attribution": "Serolillo / Wikimedia Commons / CC BY 2.5",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABolero_Bass_line.jpg",
+    "description": "Bolero bass line: I-vi-IV-ii-V"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_qc": {
-   "verdict": "pass",
-   "checked_at": "2026-11-07T17:34:39Z",
-   "soft_fail": [
-    "hd"
-   ]
+   "verdict": "fail",
+   "checked_at": "2026-12-05T20:24:35Z",
+   "soft_fail": []
   },
   "tutorials": [
    {
-    "youtube_id": "gtQOIc_mp-0",
-    "title": "How to bolero Basics | Easy to follow steps & technique | American Rhythm",
-    "channel": "I Can Cha Cha",
-    "level": "beginner",
-    "pos": 2,
-    "neg": 0,
-    "ratio": 2.0,
+    "youtube_id": "oTMtI_0wDnQ",
+    "title": "how to: crochet bolero",
+    "channel": "Kamryn Cain",
+    "level": "general",
+    "pos": 13,
+    "neg": 3,
+    "ratio": 3.25,
     "evidence": [
-     "Wow! That was amazing thank you so much!",
-     "OMG SO GRATEFUL FOR THIS VIDEO!!! Thank you so much!!! 🙏🙏🙏🙏 I just learned FAR MORE in this 6 minute video than in the 4 hours of dance classes we’ve had trying"
+     "such a good tutorial! it was so easy to follow, just started crocheting about 4 days ago and this was a great project for beginners",
+     "this is such an easy project! thank you so much! i love my bolero! very very beginner friendly :)",
+     "Tyyy.....I'm gonna make it ..I've been searching for many tuts but everything was very confusing....but this is so  easy to follow"
     ],
     "lesson_status": "in_review"
    }
@@ -137,6 +172,274 @@
    "cha-cha-cha"
   ]
  },
- "fingerprint": "95bdd8db5d1a3539",
- "updated": "2026-12-05"
+ "profile": {
+  "sections": {
+   "origins_and_history": "The bolero originated in the eastern Cuban province of Oriente, specifically Santiago de Cuba, during the last quarter of the 19th century as an offshoot of the trova tradition. Unlike the 3/4 Spanish bolero, the Cuban variant developed a 2/4 and 4/4 rhythm. Pepe Sánchez is recognized as its creator, composing 'Tristezas' in 1883. The genre spread to Havana, Mexico, and Puerto Rico early in the 20th century, catalyzed by pioneers like Sindo Garay and Alberto Villalón, and achieved global mass popularity through radio, cinema, and legendary trios during the 1930s to 1950s. In December 2023, the tradition was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity as a joint element of Cuba and Mexico.",
+   "how_it_is_danced": "Slow boleros are danced in a closed embrace ('con abrazo cerrado'), allowing partners to move sensually in place ('bailar en un solo ladrillo'). Faster arrangements utilize an open embrace ('con abrazo abierto') with Caribbean hip movement and fusion steps from rumba, cha-cha-cha, and mambo. In international ballroom and American Rhythm categories, the dance involves precise weight transfers across 4/4 time, typically executing three steps across four beats with distinct Cuban motion and subtle rise-and-fall dynamics.",
+   "music_and_instruments": "Composed primarily in 2/4 or 4/4 time, the bolero features a gentle syncopated rhythm rooted in cinquillo and tresillo patterns. Traditional instrumentation centers on acoustic guitars and the smaller requinto, accompanied by subtle percussion including bongos, maracas, claves, and the güiro. Mid-century developments introduced pianos, large string sections, and muted trumpets to create lush arrangements. Vocal styles favor bright, soft, and intimate timbres that underscore the romantic and poetic lyrics.",
+   "costume_and_setting": "Boleros are performed across diverse environments, ranging from intimate household serenades and street-side trova gatherings to upscale cabarets, radio broadcast studios, and international concert halls. Costumes vary according to setting, from casual everyday attire in traditional settings to elegant evening wear, vintage 1950s cabaret dresses, and formal suits for stage and competitive ballroom performances.",
+   "occasions_and_meaning": "The bolero serves as Latin America's quintessential vehicle for expressing love, longing, heartbreak, and emotional intimacy ('amor y desamor'). Historically performed during serenades and family gatherings, it also functioned as an emotional escape during 20th-century political dictatorships. Today, it stands as a profound symbol of cultural identity in Cuba, Mexico, and across the Spanish-speaking world, celebrated in dedicated events like the Festival Boleros de Oro.",
+   "notable_figures": "Key foundational figures include Pepe Sánchez, Sindo Garay, and Alberto Villalón. Mid-century icons who popularized the genre globally include Trío Matamoros, Trío Los Panchos, Agustín Lara, Consuelo Velázquez, Olga Guillot, Lucho Gatica, and Puerto Rican composer Rafael Hernández.",
+   "regional_variants": "The adaptability of the bolero has generated numerous subgenres and regional styles, including the Cuban bolero-son, bolero-mambo, and bolero-cha; the Mexican bolero ranchero accompanied by mariachi; the Spanish bolero-moruno infused with flamenco elements; the Dominican bachata; and the distinctive Vietnamese bolero developed during the mid-20th century.",
+   "lineage": "The bolero descends directly from the Cuban trova tradition, absorbing rhythmic influences from the habanera and danzón. In turn, it heavily influenced subsequent Latin music forms, inspiring the creation of the bolero-son, mambo, cha-cha-cha, samba-canção in Brazil, American ballroom rumba, and contemporary Latin balladry."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Step on the left foot on the second beat of the measure",
+    "Transfer weight to the standing foot while executing a gentle lateral Cuban hip movement",
+    "Take remaining steps in accordance with the 4/4 or 2/4 meter without foot-flicks"
+   ],
+   "rhythm": "Gentle Cuban rhythm in 2/4 or 4/4 time featuring syncopated phrasing",
+   "formation": "Partner dance in closed or open embrace",
+   "level_notes": "Emphasize internal connection, smooth weight transfer, and subtle hip motion rather than large traveling steps"
+  },
+  "claims": [
+   {
+    "text": "Bolero is a music genre which originated in eastern Cuba in the late 19th century as part of the trova tradition.",
+    "source": "https://en.wikipedia.org/wiki/Bolero"
+   },
+   {
+    "text": "Pepe Sánchez is considered the father of this movement and the author of the first bolero, \"Tristezas\", written in 1883.",
+    "source": "https://en.wikipedia.org/wiki/Bolero"
+   },
+   {
+    "text": "Bolero is an indispensable part of the Latin American sentimental song, with a strong lyrical character deeply rooted in Cuba and Mexico.",
+    "source": "https://ich.unesco.org/en/RL/01990"
+   },
+   {
+    "text": "Slow boleros are danced in a closed embrace (con abrazo cerrado), sinnlich wie Stehblues quasi auf einer Stelle.",
+    "source": "https://de.wikipedia.org/wiki/Bolero_(Musikstil)"
+   },
+   {
+    "text": "Like some other Cuban dances, there are three steps to four beats, with the first step of a figure on the second beat, not the first.",
+    "source": "https://en.wikipedia.org/wiki/Bolero"
+   },
+   {
+    "text": "En termes de rythme, il est plutôt étroitement lié au danzón et à la habanera, bien qu'il soit plus proche du son cubain.",
+    "source": "https://fr.wikipedia.org/wiki/Boléro_cubain"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "Romance",
+    "artist": "Luis Miguel",
+    "year": "1991",
+    "mbid": "6db57c92-e40f-36ab-9090-a51438b06e9e",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/6db57c92-e40f-36ab-9090-a51438b06e9e",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Bolero",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "title": "File:Julio jaramillo laurido2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Julio_jaramillo_laurido2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/58/Julio_jaramillo_laurido2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 954,
+    "height": 862,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Maty1206",
+    "description": "This is a picture of the singer Julio Jaramillo Laurido, taken more than 38 years ago, it is an original picture from my camera.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJulio_jaramillo_laurido2.jpg",
+    "attribution": "Maty1206 / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Bolero Bass line.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Bolero_Bass_line.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Bolero_Bass_line.jpg/1280px-Bolero_Bass_line.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2433,
+    "height": 942,
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "artist": "Serolillo",
+    "description": "Bolero bass line: I-vi-IV-ii-V",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABolero_Bass_line.jpg",
+    "attribution": "Serolillo / Wikimedia Commons / CC BY 2.5"
+   }
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "120",
+   "meter": "2/4 or 4/4",
+   "rhythm_pattern": "Cinquillo and slow son-related syncopation",
+   "instruments": [
+    "Guitar",
+    "Requinto",
+    "Piano",
+    "Bongos",
+    "Maracas",
+    "Claves",
+    "Güiro",
+    "Trumpet",
+    "Flute"
+   ],
+   "vocal_style": "Intimate, bright, and soft timbres with emotionally expressive phrasing",
+   "musical_form": "Strophic song form, frequently structured in four-line poetic stanzas",
+   "mood_keywords": [
+    "romantic",
+    "sensual",
+    "nostalgic",
+    "melancholic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Tristezas",
+     "artist": "Pepe Sánchez"
+    },
+    {
+     "title": "Bésame Mucho",
+     "artist": "Consuelo Velázquez"
+    }
+   ],
+   "sound_description": "A slow, passionate song style driven by plucked acoustic guitars and gentle percussion like bongos and maracas, anchored by smooth, expressive vocal harmonies dealing with love and heartbreak."
+  },
+  "movement_profile": {
+   "posture": "Upright and relaxed torso, incorporating subtle Cuban hip motion (cuban motion)",
+   "footwork": "Three steps across four beats, stepping on beat two for traditional bolero-son or beat one for American rhythm",
+   "arms_and_hands": "Closed embrace (abrazo cerrado) for slow tempos or open embrace (abrazo abierto) for faster fusion styles",
+   "hips_and_torso": "Gentle lateral hip movement executed over the standing foot with no foot-flicks",
+   "formation_and_space": "Partner dance executed either in place ('bailar en un solo ladrillo') or moving through open spatial figures",
+   "partnering": "Close physical connection maintaining a shared axis and responsive lead-follow dynamic",
+   "tempo_feel": "Slow, measured, and deeply sensual",
+   "signature_moves": [
+    {
+     "name": "Solo ladrillo step",
+     "description": "Sensual stepping in place on a single imaginary floor tile during slow, intimate boleros"
+    }
+   ],
+   "levels_and_jumps": "Low level, grounded footwork with no jumps",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid harsh, rigid posture, abrupt weight shifts, or exaggerated foot-flicks"
+  },
+  "episode_brief": {
+   "title_hook": "The Soul of Latin Romance: Unlocking the Bolero",
+   "logline": "Discover how a 19th-century Cuban troubadour's quiet melody became Latin America's ultimate language of love.",
+   "beats": [
+    "Introduction to Santiago de Cuba and the trova roots established by Pepe Sánchez in 1883",
+    "The evolution of guitar trios and how groups like Trío Los Panchos spread the bolero across continents",
+    "Musical anatomy: analyzing the 2/4 and 4/4 rhythms, guitars, and maracas",
+    "Learning the basic step: dancing on 'a single floor tile' in closed embrace",
+    "Exploring regional fusions from bolero-son to Mexican bolero and ballroom adaptations"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master basic weight transfer and closed embrace posture",
+     "drills": [
+      "Weight shift on standing foot",
+      "Basic side-to-side step",
+      "Closed embrace posture hold"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Integrate Cuban hip motion and rhythmic timing",
+     "drills": [
+      "Cuban hip isolation drill",
+      "Step-on-beat-two timing practice",
+      "Single-tile stationary turn"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Combine open-embrace figures with syncopated rhythms",
+     "drills": [
+      "Open embrace basic turn",
+      "Rumba-bolero transition drill",
+      "Expressive lyrical phrasing"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "A weathered acoustic guitar resting on a wooden chair",
+    "Warm cabaret lighting reflecting off polished dance floor tiles",
+    "Close-up of hands holding maracas and güiro",
+    "Couples dancing in close embrace under soft tropical lamplight"
+   ],
+   "instructor_persona": "A warm, knowledgeable Caribbean dance ethnographer focusing on emotional nuance and musical storytelling.",
+   "music_cue": "A soft, plucked guitar intro leading into a romantic vocal harmony with a subtle bongo pulse."
+  },
+  "connections": [
+   {
+    "name": "Son cubano",
+    "relation": "parent",
+    "note": "Provided foundational rhythms and ensembles that merged with bolero to create bolero-son."
+   },
+   {
+    "name": "Danzon",
+    "relation": "sibling",
+    "note": "Shared rhythmic cells like the cinquillo and early Cuban salon history."
+   },
+   {
+    "name": "Cha-cha-cha",
+    "relation": "child",
+    "note": "Gave rise to the bolero-cha fusion in the 1950s."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated upper-body sway with gentle arm extensions matching the slow 4/4 meter",
+    "standing_version": "Supported stationary weight shifts holding a stable chair back",
+    "tempo_and_range": "Reduced tempo with minimized lateral range",
+    "counts": "4 counts per cycle, stepping or swaying on beats 2 and 4",
+    "avoid": [
+     "Sudden pivots",
+     "Deep knee bends",
+     "Rapid spins"
+    ]
+   },
+   "children": {
+    "game_version": "Partner matching game stepping to guitar counts with maracas",
+    "duration_minutes": "3",
+    "counts": "4 counts per measure, stepping on count 2",
+    "avoid": [
+     "Complex hip isolations",
+     "Tight closed embrace endurance"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-06T19:20:45Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ]
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 2,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/bolero.json"
+ },
+ "fingerprint": "054a11d1bd7fb1a5",
+ "updated": "2026-12-06"
 }

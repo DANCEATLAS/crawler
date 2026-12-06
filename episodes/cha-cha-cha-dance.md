@@ -1,8 +1,8 @@
 # Cha-cha-cha (dance) — episode pack
 
-*Status: draft · built 2026-12-05 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed images (3 needed)
+**Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced Latin social and competitive maestro who values Cuban musical roots as deeply as technical foot articulation.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Havana Shuffle That Conquered the World
 NARRATION: This is Cha-cha-cha (dance). Early 1950s.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (2EiTvchR-o8)
 ON SCREEN: Title card: Cha-cha-cha (dance) · Cuba · Early 1950s
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The cha-cha-cha is danced in pairs, using either closed or open Latin
 NARRATION: The standard rhythmic count is two, three, four-and, one (or two, three, cha-cha-one).
 NARRATION: In the International Latin style, the leader initiates the basic pattern on count two by taking a checked forward step on the left foot while keeping the right knee bent behind the left; full weight returns to the right foot on count three.
 NARRATION: Watch for Cha-cha Chassé, Checked Forward Step, Cross Body Lead.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (2EiTvchR-o8)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Stationary couple dance remaining largely in place on the dance floor without traveling around the room.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -82,7 +82,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Leader steps forward with left foot on count two, keeping right knee bent close behind left knee
 NARRATION: Full weight returns back onto the right foot on count three
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count it: 2-3-4-and-1.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -111,7 +111,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 2-3-4-and-1. The meter is 4/4.
 NARRATION: Rhythm pattern: Unsyncopated downbeat accent with continuous eighths or split fourth beat: 1, 2, 3, 4-and.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,10 +123,10 @@ NARRATION: Step 1: Leader steps forward with left foot on count two, keeping rig
 NARRATION: Step 2: Full weight returns back onto the right foot on count three
 NARRATION: Footwork from the sources: Steps taken on the ball of the foot with heels lowering upon full weight transfer; toes retain contact when releasing weight; lateral chassé on counts 4-and-1.
 NARRATION: Drill: Clapping the split 4-and-1 rhythm against a steady 4/4 pulse
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 2-3-4-and-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step left foot sideways to the left on count four
@@ -134,7 +134,7 @@ NARRATION: Step 4: Half-close right foot toward left foot on count and
 NARRATION: Drill: Solo lateral chassés stepping side, half-close, side
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 2-3-4-and-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -147,13 +147,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid counting 1-2-cha-cha-cha which shifts timing off the authentic downbeat; avoid lifting feet high or bouncing vertically.
+NARRATION: Teachers of this dance warn against: rocking on 1 in cha cha
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé. · For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé. · For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 2-3-4-and-1.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 124 bpm
@@ -184,7 +185,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 2-3-4-and-1. The meter is 4/4.
 NARRATION: Rhythm pattern: Unsyncopated downbeat accent with continuous eighths or split fourth beat: 1, 2, 3, 4-and.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -195,10 +196,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step left foot sideways to the left on count one to complete the chassé
 NARRATION: Step 2: Step back on right foot on count two while follower moves forward
 NARRATION: Drill: Ball-flat foot pressure drills along a straight floorboard
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 2-3-4-and-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Return weight to left foot on count three
@@ -209,7 +210,7 @@ NARRATION: Drill: Knee straightening and hip settling on slow counts two and thr
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 2-3-4-and-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -222,13 +223,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid counting 1-2-cha-cha-cha which shifts timing off the authentic downbeat; avoid lifting feet high or bouncing vertically.
+NARRATION: Teachers of this dance warn against: rocking on 1 in cha cha
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé. · For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé. · For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 2-3-4-and-1.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Stationary couple dance remaining largely in place on the dance floor without traveling around the room.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 124 bpm
@@ -259,7 +261,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 2-3-4-and-1. The meter is 4/4.
 NARRATION: Rhythm pattern: Unsyncopated downbeat accent with continuous eighths or split fourth beat: 1, 2, 3, 4-and.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -270,10 +272,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Return weight to left foot on count three
 NARRATION: Step 2: Execute lateral chassé to the right (right-left-right) across counts four-and-one
 NARRATION: Drill: Cross Body Lead transitions with Cuban-style grounded contact
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 2-3-4-and-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Cross Body Lead: A Cuban-style rotational figure allowing partners to exchange places along a line.
@@ -281,7 +283,7 @@ NARRATION: Drill: Speed checks maintaining crisp upper body stillness
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 2-3-4-and-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -294,13 +296,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid counting 1-2-cha-cha-cha which shifts timing off the authentic downbeat; avoid lifting feet high or bouncing vertically.
+NARRATION: Teachers of this dance warn against: rocking on 1 in cha cha
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé. · For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé. · For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 2-3-4-and-1.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Stationary couple dance remaining largely in place on the dance floor without traveling around the room.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 124 bpm
@@ -329,7 +332,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Historically danced in Havana social dance halls such as the Silver Star Club, as well as New York's Palladium Ballroom, the cha-cha-cha developed primarily in social dance halls and cabarets. In its modern social form, dancers wear standard casual or evening social attire. In competitive dance sport environments, performers wear formal Latin competition costumes: lightweight, flexible attire designed to accentuate rapid leg actions, clean hip settlement, and torso shaping, accompanied by Latin dance shoes featuring suede soles to facilitate floor contact and turning.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '2EiTvchR-o8', 'checked_by_vision_model': False, 'title': 'Sway - Michael Bublé - Wedding Dance Choreography | Chacha Tutorial Online | Dance Lesson'}
 Images: 2 licensed — Ailura / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Ailura / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: File:Cha cha cha(Dance).webm — https://upload.wikimedia.org/wikipedia/commons/d/de/Cha_cha_cha%28Dance%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; The Cuban Legend David de Alba - Volume One — https://archive.org/details/daviddealba_live_vol1; File:Dance reedit 2.webm — https://upload.wikimedia.org/wikipedia/commons/3/38/Dance_reedit_2.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; File:Dancing-Cha cha cha.webm — https://upload.wikimedia.org/wikipedia/commons/3/31/Dancing-Cha_cha_cha.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; File:Federation of Market Vendors Association Christmas Party.webm — https://upload.wikimedia.org/wikipedia/commons/f/f1/Federation_of_Market_Vendors_Association_Christmas_Party.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; Shall We Dance: Cha Cha — https://archive.org/details/shallwedance7
 Motifs: Close-up of leather soles scraping the floor boards in a crisp triple step, Vintage charanga flutes and violins in a warm Havana ballroom, Split-screen comparison of Cuban social foot-sliding versus competitive Latin locked knees
@@ -339,9 +342,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 30 tutorial(s) of the ballroom-partner family studied · videos studied: 30
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: slow slow quick quick; side close side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; rock step; side step; repeat many times; let 'em hear you outside
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 2-3-4-and-1
+Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full
+Cues: rock replace side together side; weight on the left foot
+Common mistakes the studied teachers name: rocking on 1 in cha cha
 
 Sources (6): https://en.wikipedia.org/wiki/Cha-cha-cha_(dance); https://www.wikidata.org/wiki/Q208370; https://es.wikipedia.org/wiki/Chachachá_(baile); https://fr.wikipedia.org/wiki/Cha-cha-cha_(danse); https://pt.wikipedia.org/wiki/Chá-chá-chá_(dança); https://de.wikipedia.org/wiki/Cha-Cha-Cha

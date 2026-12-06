@@ -48,5 +48,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:27:19Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A street procession of the traditional Minahasan Kabasaran warrior dance.",
+    "why": "The video features dancers in traditional red costumes with feathered headdresses and swords, consistent with the described Minahasan warrior dance tradition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

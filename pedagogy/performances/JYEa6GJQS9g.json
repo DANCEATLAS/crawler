@@ -64,5 +64,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:16:04Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A performance of the Argentine folk dance Chacarera.",
+    "why": "The video features a couple performing traditional Chacarera elements like zapateo, zarandeo, and non-contact partnering in authentic folk attire to guitar and violin music.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

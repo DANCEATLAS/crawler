@@ -2,7 +2,7 @@
  "slug": "fanga-dance",
  "name": "Fanga",
  "pack_version": "e2",
- "built_at": "2026-12-05T20:45:01Z",
+ "built_at": "2026-12-06T20:49:17Z",
  "researched_at": "2026-11-29T19:19:37Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Fanga. 1959 (Modern codification)."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (CsX_jGr5ylk)",
      "Title card: Fanga · Liberia · 1959 (Modern codification)"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Invocation to the Earth, Invocation to the Sky."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (CsX_jGr5ylk)",
      "Captions name each signature move as it appears"
     ],
     "music": "diegetic (the video's own sound), underscore under narration"
@@ -719,7 +719,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "CsX_jGr5ylk",
+   "checked_by_vision_model": true,
+   "title": "African Dance 💖 \"FANGA ALAFIA' WELCOME SONG DANCE Black History Month Dance #BlackHistoryMonthDance"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -754,8 +758,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "202 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 202,
+  "source": "213 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 213,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -766,16 +770,16 @@
   "cues": [
    "1-2-3-4",
    "1-2-3",
-   "hop back",
    "1 2 3 4",
+   "1-2-3-4-5-6-7-8",
    "putar",
+   "hop back",
    "5-6-7-8",
-   "hajmo zajedno",
-   "step together step",
-   "up knee",
    "1 2 3 4 5 6",
-   "shoulders back",
-   "let's go"
+   "step together step",
+   "hajmo zajedno",
+   "kanan",
+   "kiri"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -783,7 +787,7 @@
    "context",
    "breakdown",
    "full_demo",
-   "layering",
+   "follow_along",
    "music_practice",
    "recap"
   ],
@@ -793,7 +797,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "two or more connections",
@@ -806,6 +809,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "c1af236fa7e515e3e8971fe7c9a964108bc356c8bb308e58bb16fd4f1bd5fe19",
- "hero_checked": null
+ "input_fingerprint": "300e857717c10b3212f16845df62bfad7a208e2e9553a806726fbb699366d960",
+ "hero_checked": "pass"
 }

@@ -2,19 +2,26 @@
  "contract": "da_dance_v1",
  "slug": "beguine",
  "name": "Beguine",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
-  "IT"
+  "FR"
  ],
  "card": {
   "slug": "beguine",
   "name": "Beguine",
-  "country": "Italy",
-  "region": "Europe",
-  "tagline": "Italy — dance and music form, similar to a slow rhumba",
-  "profile": "The beguine ( bə-GHEEN) is a dance and music form, similar to a slow rhumba. It was popular in the 1930s, coming from the islands of Guadeloupe and Martinique, where, in the local Antillean Creole language, beke or begue means a White man while beguine is the female form. It is a combination of Latin folk dance and French ballroom dance, and is a spirited yet slow, close dance with a roll of the hips, a movement inherited from rhumba. After Cole Porter wrote the song \"Begin the Beguine\", the dance became more widely known beyond the Caribbean.",
-  "insight": "In 1984, Italian pop music duo Al Bano and Romina Power released the song \"Al ritmo di beguine (Ti amo)\" from their album Effetto amore.",
+  "country": "France / Caribbean",
+  "country_code": "FR",
+  "flag_emoji": "🇫🇷",
+  "region": "Caribbean",
+  "family": "latin-caribbean",
+  "era": "19th-20th century",
+  "tagline": "A slow, close couple dance born in the Caribbean and popularized worldwide in 1935.",
+  "profile": "The beguine is a slow, close partner dance and music form originating in the islands of Martinique, Guadeloupe, and Saint Lucia. Emerging from a fusion of local Caribbean elements, French ballroom styles, and African-derived bélé rhythms, it features a distinctive roll of the hips inherited from the rumba. Though popular locally in the 19th and early 20th centuries, it achieved international fame following Cole Porter's 1935 hit song 'Begin the Beguine.' Today, it exists as both a historical ballroom footprint and a vibrant Caribbean traditional form.",
+  "insight": "In 1935, Cole Porter introduced the beguine to Broadway in his musical Jubilee, forever linking a Caribbean island rhythm to global ballroom culture.",
+  "aliases": [
+   "biguine"
+  ],
   "related": [
    "Ballroom dance",
    "Dance",
@@ -22,13 +29,18 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Beguine_(dance)",
-   "Source: Beguine (dance) on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Beguine_(dance)"
+   "Source: Beguine (dance) on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Beguine_(dance)",
+   "https://www.wikidata.org/wiki/Q17080629",
+   "https://it.wikipedia.org/wiki/Beguine",
+   "https://es.wikipedia.org/wiki/Beguine",
+   "https://de.wikipedia.org/wiki/Beguine",
+   "https://archive.org/details/GAT_1987031701"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Beguine_(dance)",
   "wikidata_qid": "Q17080629",
   "unesco": false,
   "hero_video_youtube_id": "hln5pmiuqDE",
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "_albums": [
    {
     "title": "Begin the Beguine / Begin the Beguine",
@@ -44,29 +56,217 @@
    }
   ],
   "_is_sacred": false,
+  "country_before_research": "Italy",
+  "region_before_research": "Europe",
+  "research_gate": "publish",
+  "qc_score": 9.3,
+  "last_researched_at": "2026-12-06T19:23:12Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The beguine is a dance and music form characterized by a spirited yet slow tempo and a close embrace, closely linked to the aesthetic of a slow rumba. The history of the dance traces back to the Lesser Antilles, specifically the islands of Martinique, Guadeloupe, and Saint Lucia. In the local Antillean Creole language, terms like beke or begue historically referred to a White person, with beguine serving as the feminine form, while other linguistic roots point toward the French verb s'embéguiner, meaning to flirt or woo someone. The dance itself developed as a cultural synthesis, combining local Caribbean elements, African-derived rhythmic practices such as the bélé, and French ballroom traditions.\n\nThroughout the 19th century and into the early decades of the 20th century, the beguine evolved into three primary variants: the béguine de salon, the béguine de bal, and the béguine de rue. These forms accommodated different social settings, ranging from formal gatherings to lively street dances in Caribbean towns. As colonial ties linked the islands directly to mainland France, the dance made its way to Paris, gaining substantial visibility during events like the 1931 Colonial Exhibition. In European urban dance halls and café-concerts, it offered dancers a slower, more intimate alternative to the rapid pace of standard rumba music.\n\nThe global trajectory of the beguine changed dramatically when American composer Cole Porter visited Paris, heard a Martinican band, and was inspired to write 'Begin the Beguine.' Introduced in Porter's 1935 Broadway musical Jubilee and later propelled to monumental success by Artie Shaw's 1938 swing orchestral recording, the tune transformed the beguine into an international sensation. Hollywood quickly embraced the trend, featuring Fred Astaire and Eleanor Powell dancing to the rhythm in musical films such as Broadway Melody of 1940. Other notable musical interpretations followed over the subsequent decades, including Richard Rodgers's composition 'Beneath The Southern Cross' for the 1952 television series Victory at Sea, and pop adaptations like Al Bano and Romina Power's 1984 release 'Al ritmo di beguine (Ti amo).' \n\nTechnically, the dance relies on a fluid, rolling movement of the hips inherited from the rumba family, executed within a closed couple formation. While early 20th-century American ballroom syllabi occasionally classified the beguine alongside the rumba rhythm, its traditional Caribbean roots maintain a distinct rhythmic and cultural identity tied to French-creole expression. From its roots in Lesser Antilles community gatherings to its codification on Broadway stages and cinematic screens, the beguine remains a remarkable example of transnational musical exchange.",
+  "publish_gate": "publish",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-10-28T06:40:04Z",
    "soft_fail": []
   },
-  "tutorials": [
-   {
-    "youtube_id": "vAmacYwLp1M",
-    "title": "Fred and Eleanor Tutorial--Begin the Beguine",
-    "channel": "Garage Tapper",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "ballroom-dance",
    "latin-dance"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The beguine originated in the 19th century on the French-administered islands of the Lesser Antilles, specifically Martinique, Guadeloupe, and Saint Lucia. It developed from a fusion of local Caribbean elements, French ballroom dances, and African-derived rhythms like the bélé. The dance expanded to Paris through colonial channels and found international fame in 1935 when Cole Porter featured 'Begin the Beguine' in his Broadway musical Jubilee.",
+   "how_it_is_danced": "The beguine is performed as a close couple dance featuring a spirited yet slow tempo. A defining physical characteristic is a sensual roll of the hips, a movement inherited from the rumba. It historically manifested in three primary forms: béguine de salon, béguine de bal, and béguine de rue. Specific footwork counts and step patterns are not described in sources.",
+   "music_and_instruments": "Beguine music is structured around a lively 4/4 meter or a slow, relaxed rumba rhythm. It functions both as a dance accompaniment and an independent orchestral style. Reference recordings include Cole Porter's compositions, Artie Shaw's 1938 swing arrangement, Richard Rodgers's television themes, and Al Bano and Romina Power's 1984 pop release.",
+   "costume_and_setting": "Historically performed in local Caribbean dance halls, street gatherings, and later in Parisian café-concerts, elite ballrooms, and American theatrical stages as depicted in 1930s Hollywood musical films.",
+   "occasions_and_meaning": "The beguine served as both a communal folk expression in the Caribbean and a popular ballroom and theatrical dance in Europe and North America. Its name derives from Antillean Creole terms related to social identity or the French concept of courtship and flirting.",
+   "notable_figures": "Cole Porter, Artie Shaw, Richard Rodgers, Fred Astaire, Eleanor Powell, Al Bano, and Romina Power.",
+   "regional_variants": "Variants include the traditional distinctions in the Lesser Antilles—béguine de salon, béguine de bal, and béguine de rue—as well as roots separating contre-danse derivatives from afro-descendant beguine-beguine forms.",
+   "lineage": "The beguine shares deep roots with the rumba and the African-derived bélé tradition of the Caribbean, subsequently influencing 20th-century American swing orchestration, Broadway revue staging, and European pop music."
+  },
+  "teaching": {
+   "basic_steps": [
+    "not described in sources"
+   ],
+   "rhythm": "lively 4/4-takt or slow rumba rhythm",
+   "formation": "ballo di coppia (couple dance)",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "The beguine is a dance and music form similar to a slow rumba that gained popularity in the 1930s.",
+    "source": "https://en.wikipedia.org/wiki/Beguine_(dance)"
+   },
+   {
+    "text": "Al Bano and Romina Power released a beguine song in 1984 on their album Effetto amore.",
+    "source": "https://en.wikipedia.org/wiki/Beguine_(dance)"
+   },
+   {
+    "text": "The dance emerged in the 1930s in the Caribbean, specifically Martinique and Guadeloupe.",
+    "source": "https://it.wikipedia.org/wiki/Beguine"
+   },
+   {
+    "text": "The beguine fused local, Latin, and French rhythms and was performed in social dance venues.",
+    "source": "https://es.wikipedia.org/wiki/Beguine"
+   },
+   {
+    "text": "The dance originated in the 19th century in the Lesser Antilles territories belonging to France.",
+    "source": "https://de.wikipedia.org/wiki/Beguine"
+   },
+   {
+    "text": "Beguine refers to a popular dance of Saint Lucia and Martinique.",
+    "source": "https://archive.org/details/GAT_1987031701"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Detailed footwork counts and step patterns",
+   "Specific instrumentation of traditional Caribbean performances"
+  ],
+  "confidence": 0.9,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "4/4",
+   "rhythm_pattern": "slow rumba rhythm / bélé matrix",
+   "instruments": [],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "spirited yet slow",
+    "romantic",
+    "lively"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Begin the Beguine",
+     "artist": "Cole Porter / Artie Shaw"
+    },
+    {
+     "title": "Al ritmo di beguine (Ti amo)",
+     "artist": "Al Bano and Romina Power"
+    },
+    {
+     "title": "Beneath The Southern Cross",
+     "artist": "Richard Rodgers"
+    }
+   ],
+   "sound_description": "A slow, swaying rhythm resembling a relaxed rumba in 4/4 time, blending Caribbean folk percussion structures with French ballroom phrasing."
+  },
+  "movement_profile": {
+   "posture": "close dance embrace",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "a roll of the hips, a movement inherited from rhumba",
+   "formation_and_space": "ballo di coppia",
+   "partnering": "close dance",
+   "tempo_feel": "spirited yet slow",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Island Rhythm That Conquered Broadway",
+   "logline": "Trace the beguine from the 19th-century French Antilles to the golden age of American musicals.",
+   "beats": [
+    "Introduction to the Caribbean roots in Martinique and Guadeloupe",
+    "The linguistic connection to the Antillean Creole term beke",
+    "The evolution into three distinct styles: salon, bal, and rue",
+    "Cole Porter's discovery in Paris and the 1935 Broadway debut",
+    "Artie Shaw's swing adaptation and Hollywood cinema appearances"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "beginner",
+     "goal": "Understand the basic embrace and sway",
+     "drills": [
+      "not described in sources"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "A Parisian café-concert in the 1930s",
+    "Caribbean coastal village scenes in Martinique",
+    "Sheet music for Cole Porter's Begin the Beguine"
+   ],
+   "instructor_persona": "A dance historian specializing in Caribbean-European ballroom crosscurrents",
+   "music_cue": "Artie Shaw's 1938 swing orchestral version of Begin the Beguine"
+  },
+  "connections": [
+   {
+    "name": "Rumba",
+    "relation": "influence",
+    "note": "Shared slow rhythm and hip movement characteristics."
+   },
+   {
+    "name": "Bélé",
+    "relation": "parent",
+    "note": "Early African-derived Caribbean rhythmic foundation from the Lesser Antilles."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": [
+     "not derivable yet"
+    ]
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "0",
+    "counts": "not derivable yet",
+    "avoid": [
+     "not derivable yet"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-06T19:23:12Z",
+  "qc_score": 9.3
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -116,6 +316,15 @@
    }
   }
  ],
- "fingerprint": "66a0541c1dd1cb39",
- "updated": "2026-11-30"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 8,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/beguine.json"
+ },
+ "fingerprint": "e60428ff9dbbb6f1",
+ "updated": "2026-12-06"
 }

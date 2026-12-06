@@ -1,9 +1,9 @@
 {
  "slug": "kerala-natanam",
- "qc_at": "2026-11-22T19:59:07Z",
+ "qc_at": "2026-12-06T19:34:16Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
+ "publish_gate": "publish",
  "qc_score": 9.5,
  "gates": [
   {
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['temple', 'spirit', 'religious']"
+   "ok": true,
+   "detail": "sacred=False cues=['temple', 'spirit', 'religious'] read=open"
   }
  ],
  "judge": {
@@ -103,14 +103,13 @@
   "verdict": "publish",
   "notes": "The profile is highly accurate and well-structured. The minor discrepancy in the evidence claim regarding the co-creation by Thankamani Gopinath is a matter of historical nuance rather than a factual error, as she was a foundational partner in the development of the style at Kerala Kalamandalam."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "banned_phrasing",
-  "sacred_handled",
-  "judge_score=9.5",
-  "sacred"
+  "judge_score=9.5"
  ],
  "citation": {
   "claims": 7,

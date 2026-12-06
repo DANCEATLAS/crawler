@@ -52,5 +52,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:25:26Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "competitive Highland Fling performance by two dancers at a Highland Games event",
+    "why": "The movements, attire, and music are characteristic of the competitive Highland Fling as governed by the Scottish Official Board of Highland Dancing.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:19:23Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A stage performance of Domkach folk dance with traditional props.",
+    "why": "The video depicts a performance of Domkach using traditional props like winnowing baskets and brooms, consistent with the satirical nature of the wedding dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

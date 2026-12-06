@@ -88,5 +88,66 @@
   ],
   "distinctive_method": "The teacher uses a purely observational, follow-along approach without any verbal explanation or breakdown of the steps."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-06T20:02:02Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video is a full performance or demonstration with no step breakdown or teaching.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:21",
+      "name": "Arms extension",
+      "counts": "",
+      "feet": "Feet are planted, shoulder-width apart",
+      "body": "Arms are extended to the sides at shoulder height, palms facing down, fingers spread"
+     },
+     {
+      "t": "0:33",
+      "name": "Right arm extension",
+      "counts": "",
+      "feet": "Feet are planted, shoulder-width apart",
+      "body": "Right arm is extended to the side, left arm is bent at the elbow with the hand near the chest"
+     },
+     {
+      "t": "0:48",
+      "name": "Arms wave",
+      "counts": "",
+      "feet": "Feet are planted, shoulder-width apart",
+      "body": "Arms are bent at the elbows, hands are waving in a circular motion"
+     },
+     {
+      "t": "3:11",
+      "name": "Walking in a circle",
+      "counts": "",
+      "feet": "Small, deliberate steps in a circle",
+      "body": "Arms are extended to the sides, moving in a wave-like motion as they walk"
+     }
+    ],
+    "pattern": "The dance consists of a series of arm movements and small steps, performed in a repetitive pattern.",
+    "cannot_tell": "The video does not provide any counts, and the steps are not clearly broken down into individual counts. The language spoken is not English.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

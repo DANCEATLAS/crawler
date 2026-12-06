@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "spacious hall with marble floors, pillars, large staircase, and multiple crystal chandeliers",
   "dancers": "one female solo dancer",
@@ -55,5 +55,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:22:17Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "Bollywood film-style choreography to the song Ghoomar from Padmaavat",
+    "why": "The video is a choreographed Bollywood performance to a film song, not the traditional Rajasthani folk dance described.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Bollywood dance choreography",
+    "why": "The video title and description explicitly state it is a Bollywood dance choreography to the song from Padmaavat, not traditional folk Ghoomar.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

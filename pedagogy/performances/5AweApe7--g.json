@@ -52,5 +52,24 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:19:18Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "Venda traditional social dances including Malende",
+    "why": "The video shows individual performance-based social dancing, whereas the Domba is a specific, ritualized, communal snake-line initiation dance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "this_dance",
+    "shows": "Venda traditional dances including Domba performance by youths",
+    "why": "The video title and description explicitly feature Venda traditional dance including Domba, matching the geographic and cultural context.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "unsure"
+ }
 }

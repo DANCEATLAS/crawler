@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:19:30Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A stage performance of the traditional Manobo Dugso dance.",
+    "why": "The description matches the traditional Bukidnon Manobo Dugso, including the feathered headdresses, line formation, and rhythmic stepping to percussion.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

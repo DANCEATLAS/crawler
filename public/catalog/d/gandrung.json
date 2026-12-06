@@ -142,6 +142,17 @@
     "ratio": 0.5,
     "evidence": [],
     "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "NEcy5-Ei5_4",
+    "title": "TUTORIAL Tari Jejer Gandrung Kembang Dermo",
+    "channel": "Sanggar Seni Gandrung Arum",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -501,6 +512,79 @@
    }
   },
   {
+   "youtube_id": "apJkqOsTagc",
+   "url": "https://www.youtube.com/watch?v=apJkqOsTagc",
+   "title": "Tutorial tari gandrung kembang menur",
+   "channel": "Nanik Lampung",
+   "analysed_on": "2026-12-06",
+   "level": "intermediate",
+   "language": "Indonesian",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Instructor introduces herself and the dance"
+    },
+    {
+     "t": "0:09",
+     "seconds": 9,
+     "segment": "breakdown",
+     "note": "Instructor demonstrates and counts the movements section by section"
+    }
+   ],
+   "steps": [
+    {
+     "name": "jongkok",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Squatting position with traditional hand and body posture"
+    },
+    {
+     "name": "jinjit",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Walking or standing on tiptoes"
+    },
+    {
+     "name": "sampur",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Shawl manipulation and throwing movements"
+    }
+   ],
+   "cues": [
+    "jongkok",
+    "jinjit",
+    "sampur",
+    "lempar",
+    "ngayun",
+    "kepala"
+   ],
+   "teacher_style": "The instructor demonstrates the choreography continuously while counting along out loud. She provides step-by-step guidance in Indonesian, maintaining a steady rhythm throughout.",
+   "distinctive_method": "Full continuous demonstration of choreography with vocalized counting rather than slow verbal breakdowns.",
+   "what_works": [
+    "Clear counting synchronized with physical demonstrations"
+   ],
+   "what_hinders": [
+    "Lack of verbal explanation for foot placements and hand angles"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 5,
+     "topic": "teaching",
+     "observation": "Instructor stands facing the camera outdoors, introducing herself.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact foot placement",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "ba2D-wAXbWU",
    "url": "https://www.youtube.com/watch?v=ba2D-wAXbWU",
    "title": "Tutorial Tari Gandrung",
@@ -746,6 +830,6 @@
   "polished": false,
   "file": "episodes/gandrung.json"
  },
- "fingerprint": "2b763a21ca535073",
- "updated": "2026-12-05"
+ "fingerprint": "4255632d2270e4d5",
+ "updated": "2026-12-06"
 }

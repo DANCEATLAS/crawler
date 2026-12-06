@@ -6,7 +6,7 @@
  "teacher": "Addicted2Salsa",
  "teacher_key": "addicted2salsa",
  "teacher_score": 55.6,
- "analysed_at": "2026-11-19T20:46:15Z",
+ "analysed_at": "2026-12-06T19:44:00Z",
  "url": "https://www.youtube.com/watch?v=aVtWSZOttC0",
  "comments_read": 60,
  "schema": 3,
@@ -17,8 +17,8 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher introduces the basic salsa step by comparing it to walking. He then breaks down the steps for both partners, explains how to lead and follow, and introduces turns. He emphasizes practicing each piece before moving on.",
-  "signature": "The teacher uses a 'neutral position' with feet together to simplify the basic step, and explicitly teaches the 'lead' and 'follow' mechanics for each move.",
+  "teacher_system": "First, the teacher demonstrates the basic step breakdown from a neutral position with counts. Next, they add partner connection for the basic step and introduce foundational turns and cross-body leads.",
+  "signature": "",
   "screen": {
    "views": [
     "front",
@@ -28,74 +28,60 @@
     "step_names",
     "captions"
    ],
-   "editing": [
-    "loop_replay"
-   ]
+   "editing": []
   },
   "practices": [
    {
     "tag": "chunking",
     "t": "1:17",
-    "what": "The teacher breaks down the basic salsa step into counts, focusing on weight transfer without lifting feet."
-   },
-   {
-    "tag": "repetition",
-    "t": "3:00",
-    "what": "The teacher repeats the basic step sequence multiple times to help the learner internalize the rhythm."
+    "what": "The teacher breaks down the basic salsa steps on 'on 1' timing starting from a neutral position."
    },
    {
     "tag": "layering",
     "t": "3:20",
-    "what": "The teacher adds partner connection to the basic step, explaining hand placement and lead/follow roles."
-   },
-   {
-    "tag": "error_correction",
-    "t": "4:06",
-    "what": "The teacher advises checking with the partner to ensure the lead is clear and adjusting intensity accordingly."
+    "what": "The teacher combines the basic step into partner work by establishing closed position hand placement."
    },
    {
     "tag": "chunking",
     "t": "4:27",
-    "what": "The teacher breaks down the right turn into specific footwork and upper body movement."
+    "what": "The teacher demonstrates the footwork for a right turn step by step."
+   },
+   {
+    "tag": "layering",
+    "t": "5:17",
+    "what": "The teacher shows how to lead the right turn starting from the closed position."
    },
    {
     "tag": "chunking",
     "t": "6:19",
-    "what": "The teacher breaks down the cross-body lead into separate parts for the lead and the follow."
+    "what": "The teacher breaks down the cross-body lead footwork for both lead and follow parts."
    },
    {
-    "tag": "chunking",
-    "t": "9:12",
-    "what": "The teacher breaks down the 'shanay' turn, focusing on the counter-clockwise rotation."
+    "tag": "layering",
+    "t": "8:11",
+    "what": "The teacher puts the cross-body lead into full partner work with proper hand signals."
+   },
+   {
+    "tag": "from_what_you_already_do",
+    "t": "9:13",
+    "what": "The teacher introduces chaine turns borrowed from ballet as a stylish variation for follows."
    }
   ],
   "adaptations": [
    {
-    "t": "4:06",
-    "difficulty": "The lead may not be clear to the partner.",
-    "adjustment": "Adjust the intensity of the push/pull signal.",
-    "kind": "other"
-   },
-   {
-    "t": "5:32",
-    "difficulty": "The turn may be difficult to execute.",
-    "adjustment": "Apply more force on the fingers to guide the turn.",
-    "kind": "other"
-   },
-   {
-    "t": "5:48",
-    "difficulty": "The lead move may be too subtle.",
-    "adjustment": "Exaggerate the 'J' lead movement to help the learner understand.",
-    "kind": "easier"
+    "t": "2:52",
+    "difficulty": "Counting every single beat of the eight counts when steps only occur on certain beats",
+    "adjustment": "Drop counting the four and eight pauses since there are no required steps on those beats",
+    "kind": "slower"
    }
   ],
   "entry_points": [
-   "rhythm_first",
-   "feet_first"
+   "feet_first",
+   "rhythm_first"
   ],
   "pace": {
    "talk_vs_move": "balanced",
-   "seconds_before_first_movement": 11,
+   "seconds_before_first_movement": 117,
    "pieces_taught": 4
   },
   "mentor": {
@@ -145,29 +131,24 @@
   "learner_voice": {
    "struggles": [
     {
-     "theme": "Difficulty with the steps",
+     "theme": "Finding it hard to learn salsa turns and footwork",
      "tag": "other",
-     "count": 2
+     "count": 5
     },
     {
-     "theme": "No partner to practice with",
+     "theme": "Not having a dance partner to practice with at home",
      "tag": "other",
-     "count": 1
+     "count": 3
     }
    ],
    "clicked": [
     {
-     "theme": "Clear breakdown of steps",
-     "tag": "chunking",
-     "count": 3
-    },
-    {
-     "theme": "Easy to follow",
+     "theme": "Clear and simple breakdown makes the steps easy to understand",
      "tag": "other",
-     "count": 4
+     "count": 12
     },
     {
-     "theme": "Helpful lead/follow explanation",
+     "theme": "Tip about slowing down video speed in YouTube settings helps immensely",
      "tag": "other",
      "count": 2
     }
@@ -175,22 +156,17 @@
    "requests": [],
    "meant": [
     {
-     "theme": "Fun and enjoyable",
-     "tag": "fun_and_energy",
-     "count": 2
-    },
-    {
-     "theme": "Feeling like a dancer",
-     "tag": "learner_as_dancer",
-     "count": 1
+     "theme": "Excited to use the steps for upcoming weddings, quinceañeras, or trips",
+     "tag": "other",
+     "count": 6
     }
    ]
   },
-  "limits": "The video does not show how to practice without a partner, although some learners mention this struggle. It also does not provide music for practice."
+  "limits": "The video does not show music playing during the core instructional breakdown parts, only counts spoken by the teacher."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-19T20:53:03Z",
   "attempts": 1,

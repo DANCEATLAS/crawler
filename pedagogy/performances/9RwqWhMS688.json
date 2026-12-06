@@ -48,5 +48,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:27:27Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Shinto ritual dance performed by shrine maidens at Heian Jingu.",
+    "why": "The performance features traditional miko attire, ritual props, and music consistent with satokagura performed at a Shinto shrine.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

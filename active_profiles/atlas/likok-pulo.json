@@ -1,13 +1,71 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "functioning of the hands together forwards, to the left or right side, up, and circular from front to back",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "sitting cross-legged, in line, or shoulder to shoulder with a main player called Cèh in the middle and two Rapa'i players on the back or left and right sides",
+      "hips_and_torso": "upper limbs, body, and head function in movement",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "sitting cross-legged, in line, or shoulder to shoulder",
+      "signature_moves": [
+        {
+          "description": "Moving hands together forwards, left or right side, up, and in a circular motion from front to back while sitting",
+          "name": "Uniform Upper Body and Hand Movements"
+        }
+      ],
+      "tempo_feel": "tempo slow to fast",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Rapa'i"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Accompanied by two Rapa'i players positioned at the back or sides supporting the physical movements.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Sitting cross-legged in a line shoulder to shoulder",
+        "Functioning hands together forwards, to the left or right side, up",
+        "Performing circular hand movements from front to back"
+      ],
+      "formation": "sitting cross-legged, in line, or shoulder to shoulder with a Cèh in the middle and Rapa'i players on the back or sides",
+      "level_notes": "not described in sources",
+      "rhythm": "tempo slow to fast"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "bbd39087d972a7a5017becc50b03d81b52deaceb17f9c5736d57d2ea15062f0a",
+  "fingerprint": "de3d1f96cd7ce38a3d340859c17a6369f9cac3f51bd266c5d20794a0de09916c",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +73,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific vocal chants or lyrical themes are performed by the Cèh and dancers during Likok Pulo? Evidence needed: Ethnographic documentation or field recordings from Pulo Aceh cultural archives."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +103,18 @@
   ],
   "music_options": [],
   "name": "Likok Pulo",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "240d11f936d10323",
+      "next_evidence": "Ethnographic documentation or field recordings from Pulo Aceh cultural archives.",
+      "question": "What specific vocal chants or lyrical themes are performed by the Cèh and dancers during Likok Pulo?",
+      "source": "https://en.wikipedia.org/wiki/Likok_Pulo",
+      "status": "candidate_unreviewed",
+      "why_needed": "Current sources detail physical positioning and tempo changes but lack documentation of the vocal and lyrical component."
+    }
+  ],
+  "research_file": "research_results/likok-pulo.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +126,7 @@
   "slug": "likok-pulo",
   "sources": [
     "https://en.wikipedia.org/wiki/Likok_Pulo",
-    "https://isbiaceh.ac.id/tari-likok-pulo/"
+    "https://www.wikidata.org/wiki/Q6547319"
   ],
   "state": "researching",
   "video_evidence": []

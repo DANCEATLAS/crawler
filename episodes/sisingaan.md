@@ -1,8 +1,8 @@
 # Sisingaan — episode pack
 
-*Status: draft · built 2026-12-05 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; posture, arms and hands; notable figures; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; posture, arms and hands; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A local Subang artist or cultural historian.
@@ -134,9 +134,10 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: lifting the leg too high during kicks
+NARRATION: Teachers of this dance warn against: not moving together as a group
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a verbal counting scheme, relying o.
@@ -200,9 +201,10 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: lifting the leg too high during kicks
+NARRATION: Teachers of this dance warn against: not moving together as a group
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a verbal counting scheme, relying o.
@@ -264,9 +266,10 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: lifting the leg too high during kicks
+NARRATION: Teachers of this dance warn against: not moving together as a group
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher does not use a verbal counting scheme, relying o.
@@ -306,9 +309,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: the teacher does not use a verbal counting scheme, relying o
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
+Cues: 7-8; depan belakang; ke atas ke bawah; jangan diangkat segini
+Common mistakes the studied teachers name: lifting the leg too high during kicks; not moving together as a group
 
 Sources (2): https://en.wikipedia.org/wiki/Sisingaan; https://www.wikidata.org/wiki/Q12515442

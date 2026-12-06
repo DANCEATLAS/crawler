@@ -69,5 +69,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:18:52Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group performing a Bulgarian folk circle dance.",
+    "why": "The description of a rhythmic, bouncy step-hop pattern in a circle formation with accordion music matches the characteristics of the Daychovo horo.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

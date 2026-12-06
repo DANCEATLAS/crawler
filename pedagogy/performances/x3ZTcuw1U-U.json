@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:20:04Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional flamenco performance in Granada with guitar, singing, and footwork.",
+    "why": "The video features characteristic flamenco elements: rhythmic heel-tapping, fluid wrist rolls, ruffled skirts, and accompaniment by guitar and cajon in an Andalusian setting.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

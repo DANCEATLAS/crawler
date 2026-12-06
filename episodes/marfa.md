@@ -1,6 +1,6 @@
 # Marfa — episode pack
 
-*Status: draft · built 2026-11-30 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
@@ -327,7 +327,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 8
-Cues: 5-6-7-go; 1-2-3-4; right leg; left leg; 1 2 3 4; ready start
+Cues: 1 2 3 4; ready start; 5-6-7-go; 1-2-3-4; right leg; left leg
 Common mistakes the studied teachers name: ఎక్కువ ఎగరొద్దండి (do not jump too much)
 
 Sources (2): https://en.wikipedia.org/wiki/Marfa_(music); https://www.wikidata.org/wiki/Q6759033

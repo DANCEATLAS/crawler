@@ -2,7 +2,7 @@
  "slug": "boston",
  "name": "Boston",
  "pack_version": "e2",
- "built_at": "2026-12-05T20:45:01Z",
+ "built_at": "2026-12-06T20:49:16Z",
  "researched_at": "2026-11-27T20:10:18Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -68,7 +68,7 @@
      "This is Boston. Late 19th to early 20th century."
     ],
     "on_screen": [
-     "Hero video, first 10 seconds (OXjyeKwXp3o)",
+     "Hero video — MISSING",
      "Title card: Boston · United States · Late 19th to early 20th century"
     ],
     "music": "theme (30 s)"
@@ -113,7 +113,7 @@
      "Watch for Boston Dip."
     ],
     "on_screen": [
-     "Hero video full screen, 30–45 s (OXjyeKwXp3o)",
+     "Hero video — MISSING",
      "Captions name each signature move as it appears",
      "Formation: Straight lines or turning"
     ],
@@ -716,11 +716,7 @@
   ]
  },
  "visual_brief": {
-  "hero_video": {
-   "youtube_id": "OXjyeKwXp3o",
-   "checked_by_vision_model": true,
-   "title": null
-  },
+  "hero_video": null,
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -756,8 +752,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "30 tutorial(s) of the ballroom-partner family studied",
-  "videos_studied": 30,
+  "source": "31 tutorial(s) of the ballroom-partner family studied",
+  "videos_studied": 31,
   "counting": "1-2-3, 2-2-3 (three counts a bar)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -769,15 +765,15 @@
    "slow slow quick quick",
    "side close side",
    "triple step",
+   "one beat per step",
+   "five six seven and",
+   "push with the palm",
+   "use your right arm",
+   "slightly activate the arm",
+   "rock replace side together side",
+   "weight on the left foot",
    "heel heel ball ball flat",
-   "side together",
-   "gentlemen left lady right",
-   "step point step point",
-   "slow quick quick slow",
-   "rock step",
-   "side step",
-   "repeat many times",
-   "let 'em hear you outside"
+   "side together"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -795,6 +791,7 @@
   "tempo (bpm)",
   "instruments",
   "a verified recording to listen to",
+  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "notable figures",
@@ -812,6 +809,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "5ed2992eb237f1dbf5064ec19255c72efe9ec33551ed33cee64ec2f2f05e7082",
- "hero_checked": "pass"
+ "input_fingerprint": "cacf5c70a10c41c540897fb0b61d817f09228ebc11751dcd9e9bacbad8f18ef4",
+ "hero_checked": "fail"
 }

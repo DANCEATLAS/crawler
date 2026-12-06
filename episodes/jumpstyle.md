@@ -1,6 +1,6 @@
 # Jumpstyle — episode pack
 
-*Status: draft · built 2026-12-03 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed); the costume & setting section
 
@@ -75,7 +75,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. 5-touch basic step (oldschool)
 NARRATION: 6-touch basic step (hardjump)
-NARRATION: Count it: 1-2-3-4-5.
+NARRATION: Count it: 1-2-3-4-5-6-7.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -103,7 +103,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5. The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7. The meter is 4/4.
 NARRATION: Rhythm pattern: Four-on-the-floor 909 kick drum..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -118,14 +118,14 @@ NARRATION: Drill: Rhythmic stepping
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: 4-touch basic step (sidejump)
 NARRATION: Drill: Torso stabilization
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -144,7 +144,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Seated rhythmic leg extensions and torso stabilization. · For children: Jump-and-freeze game using basic 4-touch steps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5.
+NARRATION: Count-in: 1-2-3-4-5-6-7.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 150 bpm
@@ -174,7 +174,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5. The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7. The meter is 4/4.
 NARRATION: Rhythm pattern: Four-on-the-floor 909 kick drum..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -188,7 +188,7 @@ NARRATION: Drill: 6-touch footwork
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: 4-touch basic step (sidejump)
@@ -198,7 +198,7 @@ NARRATION: Drill: Rotational kicks
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -217,7 +217,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Seated rhythmic leg extensions and torso stabilization. · For children: Jump-and-freeze game using basic 4-touch steps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5.
+NARRATION: Count-in: 1-2-3-4-5-6-7.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo, duo, or group; performed in clubs, parks, or online videos.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 150 bpm
@@ -247,7 +247,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5. The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7. The meter is 4/4.
 NARRATION: Rhythm pattern: Four-on-the-floor 909 kick drum..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -261,7 +261,7 @@ NARRATION: Drill: Aerial spins
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Duo-kick: Two dancers face each other and synchronize kicks.
@@ -270,7 +270,7 @@ NARRATION: Drill: Hybrid transitions
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -289,7 +289,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Seated rhythmic leg extensions and torso stabilization. · For children: Jump-and-freeze game using basic 4-touch steps. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5.
+NARRATION: Count-in: 1-2-3-4-5-6-7.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo, duo, or group; performed in clubs, parks, or online videos.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 150 bpm
@@ -329,8 +329,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4-5
+Counting: 1-2-3-4-5-6-7
 Demonstration: views used by most teachers: side, front; tempo progression: slow → full; repetitions per step: about 5
-Cues: feet parallel; relax  breath; right foot out; kick it twice; left foot out; bring that foot back
+Cues: right foot out; kick it twice; left foot out; bring that foot back; feet parallel; relax  breath
 
 Sources (5): https://en.wikipedia.org/wiki/Jumpstyle; https://www.wikidata.org/wiki/Q389631; https://es.wikipedia.org/wiki/Jumpstyle; https://fr.wikipedia.org/wiki/Jumpstyle; https://de.wikipedia.org/wiki/Jumpstyle

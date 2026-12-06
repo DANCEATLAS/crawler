@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:21:54Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "An elderly woman performing traditional Garba in a group setting.",
+    "why": "The description of circular movement, clapping, and traditional attire aligns with the ritualistic folk dance of Garba performed during Navaratri.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

@@ -1,0 +1,123 @@
+{
+ "slug": "cocolo-dance",
+ "qc_at": "2026-12-06T19:35:02Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "review",
+ "qc_score": 9.55,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Cocolo (dance)"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "61"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "188"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "Mid-19th-century British Caribbean sugar migrants carried Christmas carolling, s"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "600"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "3100"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "8/8 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Dominican Republic"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Caribbean"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "5 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": false,
+   "detail": "{\"slug\": \"cocolo\", \"score\": 1.0}"
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=['ceremon'] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 10,
+  "teaching_value": 7,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 9.8,
+  "verdict": "publish",
+  "notes": "Extremely well-sourced and respectful profile of an endangered migrant performance tradition. Teaching values and adaptations correctly handle the lack of detailed technical source material without inventing steps."
+ },
+ "judge_reused": false,
+ "duplicate_of": {
+  "slug": "cocolo",
+  "score": 1.0
+ },
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "not_duplicate",
+  "judge_score=9.55"
+ ],
+ "citation": {
+  "claims": 8,
+  "supported": 8,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-06T18:26:39Z"
+}

@@ -1,6 +1,6 @@
 # Gandrung — episode pack
 
-*Status: draft · built 2026-12-05 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; notable figures; lineage; what to avoid / common mistakes
 
@@ -312,9 +312,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8 and tu-wa-ga-pat-ma-nam-ju-pan
 Demonstration: views used by most teachers: front, back, side; tempo progression: full
-Cues: kanan; kiri; sampur; lempar; kepala; pundak
+Cues: sampur; lempar; kepala; kanan; kiri; pundak; jongkok; jinjit; ngayun
 
 Sources (2): https://en.wikipedia.org/wiki/Gandrung; https://www.wikidata.org/wiki/Q797450

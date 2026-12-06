@@ -186,6 +186,17 @@
     "ratio": 0.5,
     "evidence": [],
     "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "MA91i8kZDQ4",
+    "title": "HULA BASICS: HULA WARM UP #1 - HELA, KĀ‘O & KĀHOLO WITH HULA HANDS",
+    "channel": "iHula Hawaii",
+    "level": "beginner",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ]
  },
@@ -609,6 +620,149 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "jXZN41z3dgM",
+   "url": "https://www.youtube.com/watch?v=jXZN41z3dgM",
+   "title": "HULA PRACTICE FOR BEGINNERS (Basic Hula Steps)",
+   "channel": "Hula with Myriam ",
+   "analysed_on": "2026-12-06",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4 / 5-6-7-8",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "breakdown",
+     "note": "Kalakaua step demonstration and practice"
+    },
+    {
+     "t": "1:01",
+     "seconds": 61,
+     "segment": "breakdown",
+     "note": "Double Kalakaua step demonstration and practice"
+    },
+    {
+     "t": "2:18",
+     "seconds": 138,
+     "segment": "breakdown",
+     "note": "Uwehe step demonstration and practice"
+    },
+    {
+     "t": "3:10",
+     "seconds": 190,
+     "segment": "breakdown",
+     "note": "Ki'i Wawae step demonstration and practice"
+    },
+    {
+     "t": "3:57",
+     "seconds": 237,
+     "segment": "breakdown",
+     "note": "Lele Uwehe step demonstration and practice"
+    },
+    {
+     "t": "4:43",
+     "seconds": 283,
+     "segment": "breakdown",
+     "note": "Oniu step demonstration and practice"
+    },
+    {
+     "t": "5:33",
+     "seconds": 333,
+     "segment": "breakdown",
+     "note": "Ka'apuni step demonstration and practice"
+    },
+    {
+     "t": "6:19",
+     "seconds": 379,
+     "segment": "breakdown",
+     "note": "Ami Poe Poe step demonstration and practice"
+    },
+    {
+     "t": "7:14",
+     "seconds": 434,
+     "segment": "breakdown",
+     "note": "Ami Kuku step demonstration and practice"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Kalakaua",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Side to side hula basic step"
+    },
+    {
+     "name": "Double Kalakaua",
+     "counts": "1 to 8",
+     "description": "Extended side to side step pattern"
+    },
+    {
+     "name": "Uwehe",
+     "counts": "1 to 8",
+     "description": "Heel lift and knee push forward step"
+    },
+    {
+     "name": "Ki'i Wawae",
+     "counts": "1 to 8",
+     "description": "Foot pointing step variation"
+    },
+    {
+     "name": "Lele Uwehe",
+     "counts": "1 to 8",
+     "description": "Stepping uwehe movement"
+    },
+    {
+     "name": "Oniu",
+     "counts": "1 to 8",
+     "description": "Hip movement variation"
+    },
+    {
+     "name": "Ka'apuni",
+     "counts": "1 to 8",
+     "description": "Circular movement step"
+    },
+    {
+     "name": "Ami Poe Poe",
+     "counts": "1 to 8",
+     "description": "Smooth circular hip rotation"
+    },
+    {
+     "name": "Ami Kuku",
+     "counts": "1 to 8",
+     "description": "Accentuated hip rotation step"
+    }
+   ],
+   "cues": [
+    "Four more",
+    "One more time"
+   ],
+   "teacher_style": "The teacher demonstrates basic hula steps clearly from the front, announcing each step name verbally. She practices alongside musical accompaniment provided by an off-camera or seated assistant playing an ipu drum.",
+   "distinctive_method": "Structuring the video as a continuous sequence of titled step demonstrations accompanied live by a percussionist playing an ipu gourd.",
+   "what_works": [
+    "Clear title cards introducing each step",
+    "Consistent musical rhythm from the ipu drum",
+    "Repetitive practice of each step"
+   ],
+   "what_hinders": [
+    "Lack of verbal explanations or breakdown of footwork mechanics"
+   ],
+   "evidence": [
+    {
+     "start_s": 14,
+     "end_s": 25,
+     "topic": "movement",
+     "observation": "Teacher demonstrates Kalakaua step moving side to side with arm positioning",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "exact weight distribution on feet",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -671,6 +825,6 @@
   "polished": false,
   "file": "episodes/hula-auana.json"
  },
- "fingerprint": "3b585f37e9a51b05",
- "updated": "2026-12-05"
+ "fingerprint": "3c922fe44de4dd8c",
+ "updated": "2026-12-06"
 }

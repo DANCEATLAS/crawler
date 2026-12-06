@@ -1,6 +1,6 @@
 # French Cancan — episode pack
 
-*Status: complete · built 2026-12-05 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: complete · built 2026-12-06 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A veteran 'Meneuse de Revue' who demands military precision and infectious joy.
@@ -339,10 +339,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: lift the knee up a little bit; keep the kicks at which height you are comfortable with; add the jump or bounce
+Cues: lift the knee up a little bit; keep the kicks at which height you are comfortable with; add the jump or bounce; en flex
 Common mistakes the studied teachers name: straining or injuring hamstrings from high kicks; kicking walls or items in the room
 
 Sources (6): https://en.wikipedia.org/wiki/Can-can; https://www.wikidata.org/wiki/Q333009; https://fr.wikipedia.org/wiki/Cancan; https://es.wikipedia.org/wiki/Cancán; https://pt.wikipedia.org/wiki/Cancã; https://de.wikipedia.org/wiki/Cancan

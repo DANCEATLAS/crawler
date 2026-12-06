@@ -1,6 +1,6 @@
 # Laridé — episode pack
 
-*Status: draft · built 2026-12-05 · judge 8.55 · 4/4 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 8.55 · 4/4 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the how-it-is-danced section; signature moves; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -291,9 +291,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 202 tutorial(s) of the folk-circle family studied · videos studied: 202
+Source: 213 tutorial(s) of the folk-circle family studied · videos studied: 213
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4; putar; 5-6-7-8; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; putar; hop back; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno; kanan; kiri
 
 Sources (5): https://en.wikipedia.org/wiki/Balfolk; https://www.wikidata.org/wiki/Q804560; https://fr.wikipedia.org/wiki/Bal_folk; https://de.wikipedia.org/wiki/Bal_Folk; https://it.wikipedia.org/wiki/Balfolk

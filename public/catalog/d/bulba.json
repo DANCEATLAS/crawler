@@ -30,16 +30,6 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bulba",
   "wikidata_qid": "Q4987247",
   "unesco": false,
-  "hero_video_youtube_id": "ocFrDqy0zSE",
-  "video_stack": [
-   {
-    "youtube_id": "ocFrDqy0zSE",
-    "role": "hero",
-    "title": "Gopak de Taras Bulba - Denis Medvedev",
-    "channel": "Gina Milroy",
-    "hd": true
-   }
-  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -53,10 +43,9 @@
   "profile_long": "Bulba represents a rare phenomenon in stage choreography where an authored theatrical composition entered the collective consciousness as traditional heritage. The piece was created by choreographer Igor Moiseyev following his travels across Belarus in the late 1930s, during which he encountered local folk culture and overheard the lively traditional song of the same title. Taking inspiration from the agricultural backbone of Belarusian rural life, Moiseyev sought to recreate Belarusian folklore for the theatrical stage. The word 'bulba' translates directly to 'potato' in both Belarusian and Ukrainian, anchoring the performance in an everyday staple of village life.\n\nThe resulting choreography is a concert dance that humorously portrays the complete agricultural process of potato production, moving from the labor of planting and cultivating to the harvesting and processing of the crop. Moiseyev combined theatrical folk staging with popular rural motifs, translating rural work into rhythmic stage performance. Rather than remaining an isolated piece within Moiseyev's own repertoire, Bulba quickly spread throughout the performing arts landscape, becoming an established national dance featured across Belarusian national folk dance ensembles.\n\nMusical accompaniment for the dance comes from the vibrant Belarusian folk melody also titled 'Bulba.' Moiseyev had overheard the tune during his late 1930s visit and built the choreographic staging around its vivid pacing and humor. The lyrics and melody of the song match the narrative of the choreography, reinforcing the lighthearted theatrical depiction of village labor and community food cultivation.\n\nThe widespread adoption of Bulba demonstrates how rapidly staged concert folklore can become assimilated into broad cultural identity. Moiseyev recalled in his memoirs that when he returned to Belarus fifteen years after creating the piece, he observed Bulba being danced everywhere across the region. When he questioned dancers about where the choreography came from, they told him that it had always been around. While contemporary folklorists confirmed to Moiseyev that the dance only appeared in Belarus following his late 1930s choreography, Moiseyev viewed this seamless public adoption as the highest possible form of creative recognition.",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "pass",
-   "checked_at": "2026-11-17T21:10:54Z",
+   "verdict": "fail",
+   "checked_at": "2026-12-05T20:13:05Z",
    "soft_fail": []
   }
  },
@@ -203,7 +192,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 3,
   "of": 15,
   "missing": [
    {
@@ -243,6 +232,10 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -256,11 +249,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 13,
+  "gaps": 14,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/bulba.json"
  },
- "fingerprint": "258235608e95dcff",
- "updated": "2026-12-05"
+ "fingerprint": "6a703f5a8356485a",
+ "updated": "2026-12-06"
 }

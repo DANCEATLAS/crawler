@@ -1,8 +1,8 @@
 # Fusion Dance — episode pack
 
-*Status: draft · built 2026-12-05 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A contemporary social dance organizer
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Breaking the Rules of Partner Dance
 NARRATION: This is Fusion Dance. 21st century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (LjL2VlfftfU)
 ON SCREEN: Title card: Fusion Dance · United States · 21st century
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Fusion dance is an improvised social partner dance utilizing a lead-follow approach, physical connection, extension-compression, and frame.
 NARRATION: It decouples dance roles from historically associated genders and emphasizes consent between partners.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (LjL2VlfftfU)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: partner dance formation
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -281,7 +281,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Fusion dances take place in public events, private gatherings, and multi-day festivals across cities in Europe and the United States.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'LjL2VlfftfU', 'checked_by_vision_model': False, 'title': 'Sri Lankan  Fusion Dance  | kandyan Dance | low country dance | Beat Drummers @dancewithrangika822'}
 Images: 2 licensed — Sdkb / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); DanceNinjas / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Dancers transitioning between blues and popping, Partner connection grips
@@ -291,9 +291,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 30 tutorial(s) of the ballroom-partner family studied · videos studied: 30
+Source: 31 tutorial(s) of the ballroom-partner family studied · videos studied: 31
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: slow slow quick quick; side close side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; rock step; side step; repeat many times; let 'em hear you outside
+Cues: slow slow quick quick; side close side; triple step; one beat per step; five six seven and; push with the palm; use your right arm; slightly activate the arm; rock replace side together side; weight on the left foot; heel heel ball ball flat; side together
 
 Sources (3): https://en.wikipedia.org/wiki/Fusion_dance; https://www.wikidata.org/wiki/Q17081177; https://es.wikipedia.org/wiki/Baile_fusión

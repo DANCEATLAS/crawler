@@ -146,5 +146,74 @@
   ],
   "distinctive_method": "Dedicated advice segments specifically addressed to followers regarding arm tension and rhythm maintenance during turns."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-06T20:01:38Z",
+  "window": {
+   "start_s": 4,
+   "end_s": 484,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:40",
+      "name": "Inside turn",
+      "counts": "",
+      "feet": "shuffle/step-touch while turning",
+      "body": "leader lets go of right hand, lifts left hand, and guides follower in a turn"
+     },
+     {
+      "t": "1:04",
+      "name": "Outside turn",
+      "counts": "",
+      "feet": "shuffle/step-touch while turning",
+      "body": "leader turns follower under arm in opposite direction"
+     }
+    ],
+    "pattern": "from basic shuffle/step-touch hold, push partner out, execute inside or outside turns, and return to hold.",
+    "cannot_tell": "musical rhythm or counts of the steps",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:29",
+      "name": "Push partner out",
+      "counts": "",
+      "feet": "The partners shuffle in place, then the leader pushes the follower away to arm's length.",
+      "body": "The leader holds the follower's hands and pushes them away to create distance."
+     },
+     {
+      "t": "0:37",
+      "name": "Inside turn",
+      "counts": "",
+      "feet": "The partners continue to shuffle in place.",
+      "body": "The leader releases their right hand, lifts their left hand, and guides the follower to turn under their arm, crossing in front of the leader."
+     },
+     {
+      "t": "0:58",
+      "name": "Outside turn",
+      "counts": "",
+      "feet": "The partners continue to shuffle in place.",
+      "body": "The leader guides the follower to turn under their arm, moving to the leader's right side."
+     }
+    ],
+    "pattern": "The dance consists of a basic shuffle step, with turns initiated by the leader pushing the follower to arm's length and then guiding them through inside or outside turns.",
+    "cannot_tell": "The specific rhythm or counts are not spoken or written on screen. The video is in English.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

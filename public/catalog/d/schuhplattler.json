@@ -208,6 +208,17 @@
     "ratio": 0.5,
     "evidence": [],
     "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "eL8dw51Vqt0",
+    "title": "Haushammer - Schuhplatter Tutorial - Die Gemütlichen Schuhplattler",
+    "channel": "Die Gemütlichen Schuhplattler",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -790,6 +801,86 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "vRBSs2Lc6kk",
+   "url": "https://www.youtube.com/watch?v=vRBSs2Lc6kk",
+   "title": "EASY Schuhplattler Dance | Austrian Folk Dance for Kids",
+   "channel": "kodomo kids",
+   "analysed_on": "2026-12-06",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8 / 1-2-3 / eins-zwei-drei",
+   "parts": [
+    {
+     "t": "0:02",
+     "seconds": 2,
+     "segment": "intro",
+     "note": "Teacher introduces herself and welcomes viewers"
+    },
+    {
+     "t": "0:19",
+     "seconds": 19,
+     "segment": "context",
+     "note": "Teacher introduces the dance name and origin"
+    },
+    {
+     "t": "0:39",
+     "seconds": 39,
+     "segment": "full_demo",
+     "note": "Demonstration of the dance sequence"
+    },
+    {
+     "t": "0:57",
+     "seconds": 57,
+     "segment": "breakdown",
+     "note": "Breaking down the steps together"
+    },
+    {
+     "t": "6:04",
+     "seconds": 364,
+     "segment": "music_practice",
+     "note": "Practicing the full sequence faster"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Stomping and Slapping",
+     "counts": "1 to 8",
+     "description": "Stomping feet and slapping thighs and shoes with flat hands"
+    }
+   ],
+   "cues": [
+    "1-2-3-4-5-6-7-8",
+    "eins, zwei, drei"
+   ],
+   "images": [
+    "touchdown position"
+   ],
+   "teacher_style": "The teacher introduces cultural context and breaks down steps using numbered counts and repetition. She encourages practice by guiding the learner through full sequences at varying speeds.",
+   "distinctive_method": "Uses German numbers (eins, zwei, drei) interspersed with English counts to connect to the dance's cultural origin.",
+   "what_works": [
+    "Clear breakdown of steps with repetition"
+   ],
+   "what_hinders": [
+    "No slow tempo practice mode before full speed"
+   ],
+   "evidence": [
+    {
+     "start_s": 39,
+     "end_s": 57,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the full sequence with stomping, knee lifts, and shoe slaps.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -847,6 +938,6 @@
   "polished": false,
   "file": "episodes/schuhplattler.json"
  },
- "fingerprint": "f4c1126dd9996b5e",
- "updated": "2026-12-05"
+ "fingerprint": "9d0dfdc9bee09c78",
+ "updated": "2026-12-06"
 }

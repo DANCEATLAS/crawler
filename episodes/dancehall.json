@@ -2,7 +2,7 @@
  "slug": "dancehall",
  "name": "Dancehall",
  "pack_version": "e2",
- "built_at": "2026-12-05T20:45:01Z",
+ "built_at": "2026-12-06T20:49:17Z",
  "researched_at": "2026-12-02T07:32:41Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -282,7 +282,7 @@
       "Drill: Continuous vertical bounce on the beat"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -432,7 +432,7 @@
       "Drill: Isolating torso and hip movements"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -585,7 +585,7 @@
       "Drill: Executing dynamic arm gestures"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -797,40 +797,57 @@
   ]
  },
  "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back",
-   "tempo progression: slow → full"
+   "views used by most teachers: front, mirror, back",
+   "tempo progression: slow → full",
+   "repetitions per step: about 8"
   ],
   "cues": [
-   "log on",
-   "online",
-   "step forward",
+   "chest roll",
+   "tick tock",
+   "slow wine",
+   "fast wine",
+   "add your own flavor",
    "move your legs like this",
    "take it from the foundation",
    "slowly again",
-   "jump into it"
+   "jump into it",
+   "log on",
+   "online",
+   "step forward"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "breakdown",
    "music_practice",
+   "follow_along",
    "recap"
   ],
   "steps_as_taught": [
    {
-    "name": "Log On",
-    "counts": "1-8",
-    "description": "Stepping forward with the knee coming inward then outward."
+    "name": "Chest Roll",
+    "counts": "8 counts",
+    "description": "Rolling the chest in a circular motion while maintaining a low stance."
    },
    {
-    "name": "Online",
-    "counts": "1-8",
-    "description": "Lifting and lowering the leg in an up and back motion."
+    "name": "Tick Tock",
+    "counts": "8 counts",
+    "description": "Swinging hips side to side at a steady tempo."
+   },
+   {
+    "name": "Slow Wine",
+    "counts": "8 counts",
+    "description": "A slower hip rotation/whining movement."
+   },
+   {
+    "name": "Fast Wine",
+    "counts": "1 count",
+    "description": "Rapid hip bouncing/whining movement."
    },
    {
     "name": "Needle Eye",
@@ -851,6 +868,16 @@
     "name": "All Season",
     "counts": "1-2-3-4",
     "description": ""
+   },
+   {
+    "name": "Log On",
+    "counts": "1-8",
+    "description": "Stepping forward with the knee coming inward then outward."
+   },
+   {
+    "name": "Online",
+    "counts": "1-8",
+    "description": "Lifting and lowering the leg in an up and back motion."
    }
   ]
  },
@@ -872,6 +899,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "d4c73c8114ede029304145fb72c295676793966f47b4b9875b5add08cb458b91",
+ "input_fingerprint": "1c0d83afac50dc735ef41c91e077fc1d365047c774cf41264b680631157e601e",
  "hero_checked": null
 }

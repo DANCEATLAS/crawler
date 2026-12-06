@@ -54,5 +54,24 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:16:17Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a modern group folk-style stage performance",
+    "why": "The video shows a group of seven dancers in modern attire, lacking the specific ritual characters, costumes, and traditional context of Chennu Nalike.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "this_dance",
+    "shows": "A staged folk dance performance of Chennu Nalike",
+    "why": "The video title matches the dance name and the performance features traditional South Indian folk dance movements and group formation.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "unsure"
+ }
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bear-dance",
  "name": "Bear Dance",
- "state": "story_ready_teaching_withheld",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -35,7 +35,6 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bear_Dance",
   "wikidata_qid": "Q55605087",
   "unesco": false,
-  "hero_video_youtube_id": "LkRQvd93fdE",
   "tier": "content_ready",
   "_is_sacred": false,
   "country_before_research": "Spain",
@@ -64,10 +63,9 @@
   "sacred_note": "The Bear Dance is a sacred Ute ceremony involving spiritual respect for bear spirits; some traditions dictate that menstruating or pregnant women should not attend, and outsiders must respect community rules and ceremonial boundaries.",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "pass",
-   "checked_at": "2026-11-02T21:14:41Z",
+   "verdict": "fail",
+   "checked_at": "2026-12-05T20:23:34Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -203,19 +201,25 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
-  "of": 6
+  "have": 5,
+  "of": 6,
+  "missing": [
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   }
+  ]
  },
  "teaching_withheld": "The Bear Dance is a sacred Ute ceremony involving spiritual respect for bear spirits; some traditions dictate that menstruating or pregnant women should not attend, and outsiders must respect community rules and ceremonial boundaries.",
  "episodes": {
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 5,
+  "gaps": 6,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/bear-dance.json"
  },
- "fingerprint": "e8bc6234012f05e6",
- "updated": "2026-12-05"
+ "fingerprint": "a6466f8307fa54e7",
+ "updated": "2026-12-06"
 }

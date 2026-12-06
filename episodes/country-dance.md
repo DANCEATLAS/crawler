@@ -1,8 +1,8 @@
 # Country dance — episode pack
 
-*Status: draft · built 2026-12-05 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable dance historian or experienced caller.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Social Geometry of the Country Dance
 NARRATION: This is Country dance. 15th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (91t7SEH6dEg)
 ON SCREEN: Title card: Country dance · United Kingdom · 15th century to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Dancers form sets, most commonly longways lines or squares.
 NARRATION: The dance consists of a series of figures linked together to fit the music.
 NARRATION: Dancers progress through the set to interact with different partners.
 NARRATION: Watch for Circle Left, Strip the Willow.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (91t7SEH6dEg)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: longways lines or squares
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -304,7 +304,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Historically associated with village greens and courtly ballrooms. Modern practice occurs in clubs, festivals, and social gatherings. No specific costume is mandated by the tradition.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '91t7SEH6dEg', 'checked_by_vision_model': True, 'title': 'The Postie’s Jig - Scottish Country Dance'}
 Images: 4 licensed — unknown 1805 Le Bon Genre artist / Wikimedia Commons / Public domain (Public domain); Wikimedia Commons / Public domain (Public domain); Engraving by William Hogarth / Wikimedia Commons / CC BY 4.0 (CC BY 4.0); Wikimedia Commons / CC BY 4.0 (CC BY 4.0)
 Footage: File:English country dancing in Manhattan in May 2024.webm — https://upload.wikimedia.org/wikipedia/commons/a/a3/English_country_dancing_in_Manhattan_in_May_2024.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; File:Softly Good Tummas at YDW 2024.webm — https://upload.wikimedia.org/wikipedia/commons/8/80/Softly_Good_Tummas_at_YDW_2024.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; File:"The Hop Ground" at Youth Dance Weekend 2025.webm — https://upload.wikimedia.org/wikipedia/commons/e/eb/%22The_Hop_Ground%22_at_Youth_Dance_Weekend_2025.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; File:Sapphire Sea being danced at Pinewoods.webm — https://upload.wikimedia.org/wikipedia/commons/a/a4/Sapphire_Sea_being_danced_at_Pinewoods.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; English Country Dance — https://archive.org/details/1912.englishcountrydance
 Motifs: Long lines of dancers, 17th-century dance manuals, Village green settings
@@ -314,9 +314,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 202 tutorial(s) of the folk-circle family studied · videos studied: 202
+Source: 213 tutorial(s) of the folk-circle family studied · videos studied: 213
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4; putar; 5-6-7-8; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; putar; hop back; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno; kanan; kiri
 
 Sources (4): https://en.wikipedia.org/wiki/Country_dance; https://www.wikidata.org/wiki/Q4763331; https://fr.wikipedia.org/wiki/Danse_country; https://it.wikipedia.org/wiki/Country_dance

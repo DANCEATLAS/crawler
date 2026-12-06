@@ -1,6 +1,6 @@
 # Watch Me (Whip/Nae Nae) — episode pack
 
-*Status: draft · built 2026-12-05 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); posture, arms and hands; the how-it-is-danced section; teaching steps written out; what to avoid / common mistakes
 
@@ -115,7 +115,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Crank That movement
 NARRATION: Step 2: Stanky Legg movement
 NARRATION: Drill: Listen to the vocal cues identifying the Whip and the Nae Nae
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -179,7 +179,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Crank That movement
 NARRATION: Step 2: Stanky Legg movement
 NARRATION: Drill: Perform the Whip movement on cue
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -245,7 +245,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Crank That movement
 NARRATION: Step 2: Stanky Legg movement
 NARRATION: Drill: Chain the Whip, Nae Nae, Stanky Legg, and Crank That in sequence
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -310,9 +310,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 125 tutorial(s) of the street-urban family studied · videos studied: 125
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; step touch; drop; one two three four; bend your knees; cross; one and two; let's go; lock your arms; side step; slide to close; collect your legs
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: watch me whip; watch me nae nae; do the stanky leg; break your legs
 
 Sources (5): https://en.wikipedia.org/wiki/Watch_Me_(Whip/Nae_Nae); https://www.wikidata.org/wiki/Q20648595; https://es.wikipedia.org/wiki/Watch_Me_(Whip/Nae_Nae); https://de.wikipedia.org/wiki/Watch_Me_(Whip/Nae_Nae); https://it.wikipedia.org/wiki/Watch_Me_(Whip/Nae_Nae)

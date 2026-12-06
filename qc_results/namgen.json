@@ -1,6 +1,6 @@
 {
  "slug": "namgen",
- "qc_at": "2026-11-26T20:38:59Z",
+ "qc_at": "2026-12-06T19:34:16Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'temple', 'deity', 'deities', 'spirit']"
+   "detail": "sacred=False cues=['ritual', 'temple', 'deity', 'deities', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -103,14 +103,14 @@
   "verdict": "publish",
   "notes": "Well-structured profile of the Kinnauri harvest dance. Claims match the provided text and regional context."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "citations",
   "sources",
-  "judge_score=8.5",
-  "sacred"
+  "judge_score=8.5"
  ],
  "citation": {
   "claims": 6,

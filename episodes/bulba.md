@@ -1,8 +1,8 @@
 # Bulba — episode pack
 
-*Status: draft · built 2026-12-05 · judge 8.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 8.85 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; the music & instruments section; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; the music & instruments section; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An archival dance historian specializing in Soviet-era theatrical folk choreographies.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Potato Dance That Fooled History
 NARRATION: This is Bulba. Late 1930s.
-ON SCREEN: Hero video, first 10 seconds (ocFrDqy0zSE)
+ON SCREEN: Hero video — MISSING
 ON SCREEN: Title card: Bulba · Belarus · Late 1930s
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Potato production pantomime.
-ON SCREEN: Hero video full screen, 30–45 s (ocFrDqy0zSE)
+ON SCREEN: Hero video — MISSING
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Concert stage ensemble formation
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -278,7 +278,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'ocFrDqy0zSE', 'checked_by_vision_model': True, 'title': 'Gopak de Taras Bulba - Denis Medvedev'}
+Hero video: MISSING
 Images: 0 licensed
 Footage: MISSING
 Motifs: Concert stages of national folk dance ensembles, Field tools and agricultural pantomime gestures, Sheet music and folk arrangements of the song Bulba
@@ -291,6 +291,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 16 tutorial(s) of the stage-contemporary family studied · videos studied: 16
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
-Cues: split your legs; just be open; open lungs; open eyes; open ears; open senses; open and awake; push three and four; up seven down eight; roll six up seven; keep your feet pointed; use your core
+Cues: split your legs; be completely present; share weight; reach into the negative space; reach with your hands; lets warm up; lets start with arms; shoulders roll; shoulder pull; spot running; swing your elbow back; punch up punch down
 
 Sources (2): https://en.wikipedia.org/wiki/Bulba; https://www.wikidata.org/wiki/Q4987247

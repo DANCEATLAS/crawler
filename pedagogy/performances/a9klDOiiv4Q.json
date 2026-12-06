@@ -54,5 +54,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:16:53Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Portuguese folk dance Corridinho performed by a group in traditional attire",
+    "why": "The video features the characteristic circular movement, accordion music, and traditional Algarve-style attire associated with the Corridinho, despite the Goa context.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

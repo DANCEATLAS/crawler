@@ -1,8 +1,8 @@
 # Cat Daddy — episode pack
 
-*Status: draft · built 2026-12-05 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); two or more connections; teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** High-energy street dance instructor rooted in West Coast hip-hop history.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Buckle Up: How The Rej3ctz Created a Viral Sensation
 NARRATION: This is Cat Daddy. 2010s.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (lplv8B-RupA)
 ON SCREEN: Title card: Cat Daddy · United States · 2010s
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ MUSIC: underscore
 NARRATION: The Cat Daddy is described as a movement combination of buckling a seatbelt and rolling a wheelchair.
 NARRATION: Dancers execute stylized upper-body arm gestures, pulling an imaginary seatbelt strap across the body while simultaneously or sequentially simulating the hand motions of pushing the wheels of a wheelchair.
 NARRATION: Watch for Seatbelt Buckle, Wheelchair Roll.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (lplv8B-RupA)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Solo or informal group line in social dance settings.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -313,7 +313,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance originated in informal urban settings and music videos, famously recorded at Venice Beach. Costumes in prominent media appearances range from casual West Coast streetwear in the official video to bikini attire in viral photoshoot clips and formal attire on televised talk shows.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'lplv8B-RupA', 'checked_by_vision_model': True, 'title': 'Ian Eastwood-Rej3ctz-"Cat Daddy"'}
 Images: 1 licensed — Geff Herrera / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0)
 Footage: The Rej3ctz - Cat Daddy (Starring Chris Brown) — https://archive.org/details/youtube-JWZwLCKyR1Q
 Motifs: Venice Beach boardwalk background, Iconic 2010s street fashion accents
@@ -323,9 +323,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 125 tutorial(s) of the street-urban family studied · videos studied: 125
+Source: 135 tutorial(s) of the street-urban family studied · videos studied: 135
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; step touch; drop; one two three four; bend your knees; cross; one and two; let's go; lock your arms; side step; slide to close; collect your legs
+Cues: 5-6-7-8; one two three four; anchor in place; bend your knees; one and two; step touch; drop; lock your arms; cross; jump at the same time; play with your arms; hit other people
 
 Sources (2): https://en.wikipedia.org/wiki/Cat_Daddy; https://www.wikidata.org/wiki/Q5051017

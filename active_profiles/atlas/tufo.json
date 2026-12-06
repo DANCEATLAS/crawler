@@ -1,13 +1,73 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "prolonged kneeling on hard surfaces"
+        ],
+        "counts": "not described in sources",
+        "duration_minutes": "5",
+        "game_version": "A simplified group movement activity copying the leader's upper-body rhythms"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "deep kneeling",
+          "sudden torso twists"
+        ],
+        "counts": "not described in sources",
+        "seated_version": "Perform upper body rhythmic movements while seated comfortably in a chair",
+        "standing_version": "Stand with stable support, omitting deep kneeling positions",
+        "tempo_and_range": "Reduced range of upper body movement at a comfortable tempo"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Groups comprise 15-20 women",
+      "hips_and_torso": "rhythmically moving the top halves of their bodies",
+      "levels_and_jumps": "Traditionally kneeling, more recently standing",
+      "partnering": "not described in sources",
+      "posture": "Traditionally kneeling down, moving the top halves of their bodies; more recently standing and moving whole bodies",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "flat tambourine-like drums"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "celebratory",
+        "devotional"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Accompanied by songs and flat tambourine-like drums, the music carries oral compositions in Emakhuwa, Arabic, or Portuguese.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "All dancers sing with lead singers, transmitting songs orally in Emakhuwa, Arabic, or Portuguese"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Kneeling on the ground while rhythmically moving the upper body",
+        "Standing up and moving the whole body with choreography"
+      ],
+      "formation": "Groups of 15 to 20 women accompanied by four drummers",
+      "level_notes": "Traditional execution requires kneeling posture with upper-body isolation; modern evolution permits full standing movement.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b938e3d111bfe195315427f37fd1fb8d8b9a55207516e1d54bb0463b276d1458",
+  "fingerprint": "7da412ed737c760324f66a1750ca25ac3a5f06dc92cf4261fa9c96048c7eeed4",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +75,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the exact rhythmic patterns and meter played on the flat tambourine-like drums? Evidence needed: Ethnomusicological field recordings from Nampula or Cabo Delgado."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +105,18 @@
   ],
   "music_options": [],
   "name": "Tufo",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "118d1d401b50c54b",
+      "next_evidence": "Ethnomusicological field recordings from Nampula or Cabo Delgado.",
+      "question": "What are the exact rhythmic patterns and meter played on the flat tambourine-like drums?",
+      "source": "https://en.wikipedia.org/wiki/Tufo_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Needed for precise musical transcription and instructional audio cues."
+    }
+  ],
+  "research_file": "research_results/tufo.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +128,9 @@
   "slug": "tufo",
   "sources": [
     "https://en.wikipedia.org/wiki/Tufo_(dance)",
-    "Source: Tufo (dance) on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Tufo_(dance)"
+    "https://www.wikidata.org/wiki/Q7851509",
+    "https://pt.wikipedia.org/wiki/Tufo_(dança)"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

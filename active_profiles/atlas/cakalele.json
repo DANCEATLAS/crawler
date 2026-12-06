@@ -1,13 +1,81 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "captains wield a spear (sanokat) and long parang (lopu) supporters use a lopu parang in the right hand and a long shield in the left hand",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "two opposing captains or leaders positioned among supporting warriors",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "mock-duel between two opposing captains",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Captains engage in a mock-duel with a spear and a long parang following an opening ritual.",
+          "name": "captain mock-duel"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "tifa drum",
+        "gong",
+        "fife (suling)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "war",
+        "ceremonial",
+        "festive"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Backed by the rhythm of the drum (tifa), gong, and fife (suling).",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "opening ritual movement",
+        "captain mock-duel with spear and long parang",
+        "supporting warrior movement with lopu parang and salawaku shield"
+      ],
+      "formation": "two opposing captains with supporting warriors",
+      "level_notes": "not described in sources",
+      "rhythm": "tifa drum rhythm"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "38c214efd840343c67cd3edd1e554b483d13e013dcd3776ddc08117ba3ca321e",
+  "fingerprint": "bc0507104cf4a8386da4b0e5ecc6732c8620106252937b313721efef156ec794",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +83,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +101,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the precise footwork patterns and spatial trajectories during the captain mock-duels? Evidence needed: Field recordings and ethnographic documentation of Maluku dance practitioners."
     ]
   },
   "id": "atlas:cakalele",
@@ -45,8 +113,18 @@
   ],
   "music_options": [],
   "name": "Cakalele",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "c271c5430c38d190",
+      "next_evidence": "Field recordings and ethnographic documentation of Maluku dance practitioners.",
+      "question": "What are the precise footwork patterns and spatial trajectories during the captain mock-duels?",
+      "source": "https://en.wikipedia.org/wiki/Cakalele_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Needed for accurate instructional reconstruction beyond general weapon handling."
+    }
+  ],
+  "research_file": "research_results/cakalele.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],

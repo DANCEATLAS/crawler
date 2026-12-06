@@ -1,0 +1,848 @@
+{
+ "slug": "tahtib",
+ "name": "Tahtib (Tahteeb)",
+ "pack_version": "e2",
+ "built_at": "2026-12-06T20:49:17Z",
+ "researched_at": "2026-12-06T19:28:01Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A grounded martial arts practitioner and folk dance custodian from Upper Egypt who emphasizes mutual respect, control, and historical heritage.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Tahtib (Tahteeb)",
+   "tahteeb",
+   "tahtyb",
+   "stick game",
+   "asa dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Tahtib (Tahteeb)",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Way of the Stick: Inside Egypt's Ancient Tahtib",
+     "This is Tahtib (Tahteeb). Ancient (Old Kingdom roots) to modern."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (OMVHFduY_Eo)",
+     "Title card: Tahtib (Tahteeb) · Egypt · Ancient (Old Kingdom roots) to modern"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The oldest traces of tahtib appear on Old Kingdom reliefs from the Pyramid of Sahure at Abusir around 2500 BC, where it served as military training.",
+     "Further engravings are found in Beni Hassan tombs (1900-1700 BC) and Tell el Amarna.",
+     "Festive representations emerged during the New Empire (1500-1000 BC) on the walls of Luxor and Saqqâra."
+    ],
+    "on_screen": [
+     "Map: Egypt · Africa",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Performed during weddings, village celebrations, festivals, and Ramadan.",
+     "It embodies values of mutual respect, friendship, courage, strength, chivalry, and pride, serving historically as military training, sport, and festive social bonding.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Traditional tahtib features two men engaging in a non-violent mock combat exchange with four-foot wooden sticks, executing figure-eight air displacements while strictly avoiding strikes.",
+     "Female adaptations include male impersonation and the flirtatious ra's el assaya cane dance.",
+     "Modern tahtib introduces mixed-gender sparring and codified tashkilas.",
+     "Watch for Figure-eight swish, Head protection guard."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (OMVHFduY_Eo)",
+     "Captions name each signature move as it appears",
+     "Formation: Two opposing participants facing each other in open village spaces or festive performance circles"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music features the tabl bass drum and mizmar folk oboe.",
+     "The right hand uses a heavy hooked stick to beat the deep dum center, and the left hand uses a light twig switch for rapid-fire staccato taks on the edge.",
+     "Listen for the tabl, mizmar.",
+     "The music is anchored by the tabl bass drum, where the right hand drives a deep dum heartbeat using a heavy hooked stick while the left hand taps rapid-fire staccato taks with a twig switch, accompanied by the piercing melody of the mizmar folk oboe."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Dum (deep sound from center struck with heavy hooked stick) alternating with rapid-fire staccato taks (edge struck with light twig switch)"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Traditional practitioners wear white trousers, galabiyyas, turbans with falling ends, and sandals or boots.",
+     "Modern tahtib practitioners wear specific athletic gear and belts instead of the traditional galabiyya.",
+     "Performances occur in Upper Egypt, rural celebrations, weddings, and tourist venues in Luxor and Aswan."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Upper Egypt traditional festive tahtib, Modern Tahtib (codified, mixed-gender, athletic variant), and the women's ra's el assaya (cane dance) incorporated into cabaret and Raqs sharqi.",
+     "Rooted in pharaonic military training and ancestral to the women's ra's el assaya cane dance and regional stick games."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Tahtib (Tahteeb) is child of raqs al-assaya: The women's cane dance derived from the imitation of tahtib combat.",
+     "Tahtib (Tahteeb) is variant of Saidi: Folk dance tradition of Upper Egypt associated with stick movements."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Flailing the four-foot stick (asa) in large figure-eight patterns across the body",
+     "Greeting the public with an inclination and lowering sticks while placing the left hand to the forehead",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore the millennial evolution of tahtib from Old Kingdom military training to a vibrant festive stick-fighting dance in Upper Egypt.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Learn basic stick grip and figure-eight air displacement",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Learn basic stick grip and figure-eight air displacement.",
+      "Level: Beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: A grounded martial arts practitioner and folk dance custodian from Upper Egypt who emphasizes mutual respect, control, and historical heritage."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, combat-ready stance with intense focus and structural control",
+      "Holding a four-foot wooden stick (asa, asaya, nabboot) with both hands, swinging and flailing in large figure-eight patterns",
+      "Upper body engaged in parrying, blocking, and maintaining defensive guards"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Dum (deep sound from center struck with heavy hooked stick) alternating with rapid-fire staccato taks (edge struck with light twig switch).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Flailing the four-foot stick (asa) in large figure-eight patterns across the body",
+      "Step 2: Greeting the public with an inclination and lowering sticks while placing the left hand to the forehead",
+      "Drill: Hold the four-foot asa stick securely with both hands"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Attacking or defending in alternate turns with precise control to avoid striking the partner",
+      "Drill: Practice slow figure-eight motions across the body"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Listen to the tabl rhythm to time stick movements"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Striking the opponent (in traditional form, hitting is prohibited and complete control must be shown)"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated stick-handling drill focusing on upper body figure-eight patterns with a lightweight cane. · For children: A playful mirroring game where children use lightweight foam sticks or twigs to mimic teacher-led figure-eight patterns in pairs."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated stick-handling drill focusing on upper body figure-eight patterns with a lightweight cane.",
+      "For children: A playful mirroring game where children use lightweight foam sticks or twigs to mimic teacher-led figure-eight patterns in pairs."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Learn basic stick grip and figure-eight air displacement.",
+      "Performed during weddings, village celebrations, festivals, and Ramadan.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute traditional greeting and alternating attack-defense turns",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute traditional greeting and alternating attack-defense turns.",
+      "Level: Intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: A grounded martial arts practitioner and folk dance custodian from Upper Egypt who emphasizes mutual respect, control, and historical heritage."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, combat-ready stance with intense focus and structural control",
+      "Holding a four-foot wooden stick (asa, asaya, nabboot) with both hands, swinging and flailing in large figure-eight patterns",
+      "Upper body engaged in parrying, blocking, and maintaining defensive guards"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Dum (deep sound from center struck with heavy hooked stick) alternating with rapid-fire staccato taks (edge struck with light twig switch).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Flailing the four-foot stick (asa) in large figure-eight patterns across the body",
+      "Step 2: Greeting the public with an inclination and lowering sticks while placing the left hand to the forehead",
+      "Drill: Perform the formal bow with the left hand to the forehead"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Attacking or defending in alternate turns with precise control to avoid striking the partner",
+      "Figure-eight swish: Flailing the four-foot stick in large figure-eight patterns across the body with high speed",
+      "Head protection guard: Guarding the fragile head area while reaching toward the opponent's target zone",
+      "Drill: Practice parrying and blocking imaginary strikes"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintain safe distance from a partner without striking"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Striking the opponent (in traditional form, hitting is prohibited and complete control must be shown)"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated stick-handling drill focusing on upper body figure-eight patterns with a lightweight cane. · For children: A playful mirroring game where children use lightweight foam sticks or twigs to mimic teacher-led figure-eight patterns in pairs."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated stick-handling drill focusing on upper body figure-eight patterns with a lightweight cane.",
+      "For children: A playful mirroring game where children use lightweight foam sticks or twigs to mimic teacher-led figure-eight patterns in pairs."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Two opposing participants facing each other in open village spaces or festive performance circles"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute traditional greeting and alternating attack-defense turns.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Master modern codified tashkilas and precise target control",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Master modern codified tashkilas and precise target control.",
+      "Level: Advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: A grounded martial arts practitioner and folk dance custodian from Upper Egypt who emphasizes mutual respect, control, and historical heritage."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, combat-ready stance with intense focus and structural control",
+      "Holding a four-foot wooden stick (asa, asaya, nabboot) with both hands, swinging and flailing in large figure-eight patterns",
+      "Upper body engaged in parrying, blocking, and maintaining defensive guards"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Dum (deep sound from center struck with heavy hooked stick) alternating with rapid-fire staccato taks (edge struck with light twig switch).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Greeting the public with an inclination and lowering sticks while placing the left hand to the forehead",
+      "Step 2: Attacking or defending in alternate turns with precise control to avoid striking the partner",
+      "Drill: Drill head-protection guards against incoming stick motions"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Figure-eight swish: Flailing the four-foot stick in large figure-eight patterns across the body with high speed",
+      "Head protection guard: Guarding the fragile head area while reaching toward the opponent's target zone",
+      "Drill: Execute rapid-fire rhythmic striking sequences"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Perform mixed-group drills under modern sporting rules"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Striking the opponent (in traditional form, hitting is prohibited and complete control must be shown)"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated stick-handling drill focusing on upper body figure-eight patterns with a lightweight cane. · For children: A playful mirroring game where children use lightweight foam sticks or twigs to mimic teacher-led figure-eight patterns in pairs."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated stick-handling drill focusing on upper body figure-eight patterns with a lightweight cane.",
+      "For children: A playful mirroring game where children use lightweight foam sticks or twigs to mimic teacher-led figure-eight patterns in pairs."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Two opposing participants facing each other in open village spaces or festive performance circles"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master modern codified tashkilas and precise target control.",
+      "Rooted in pharaonic military training and ancestral to the women's ra's el assaya cane dance and regional stick games.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Dum (deep sound from center struck with heavy hooked stick) alternating with rapid-fire staccato taks (edge struck with light twig switch)",
+  "instruments": [
+   "tabl",
+   "mizmar"
+  ],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "festive",
+   "energetic",
+   "percussive"
+  ],
+  "sound_description": "The music is anchored by the tabl bass drum, where the right hand drives a deep dum heartbeat using a heavy hooked stick while the left hand taps rapid-fire staccato taks with a twig switch, accompanied by the piercing melody of the mizmar folk oboe.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Tahtib (Tahteeb) (Egypt). Rhythm pattern: Dum (deep sound from center struck with heavy hooked stick) alternating with rapid-fire staccato taks (edge struck with light twig switch). Instruments: tabl, mizmar. Mood: festive, energetic, percussive. It should sound like this: The music is anchored by the tabl bass drum, where the right hand drives a deep dum heartbeat using a heavy hooked stick while the left hand taps rapid-fire staccato taks with a twig switch, accompanied by the piercing melody of the mizmar folk oboe. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "OMVHFduY_Eo",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Traditional practitioners wear white trousers, galabiyyas, turbans with falling ends, and sandals or boots. Modern tahtib practitioners wear specific athletic gear and belts instead of the traditional galabiyya. Performances occur in Upper Egypt, rural celebrations, weddings, and tourist venues in Luxor and Aswan.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AEgypte_louvre_105.jpg",
+    "https://commons.wikimedia.org/wiki/File%3A%D8%B1%D8%AC%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D9%88%D9%86_%D9%85%D9%86_%D8%B5%D8%B9%D9%8A%D8%AF_%D9%85%D8%B5%D8%B1_%D9%8A%D9%85%D8%A7%D8%B1%D8%B3%D9%88%D9%86_%D9%84%D8%B9%D8%A8%D8%A9_%D8%A7%D9%84%D8%AA%D8%AD%D8%B7%D9%8A%D8%A8.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Egypte_louvre_105.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/89/Egypte_louvre_105.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Wikimedia Commons / CC BY-SA 1.0",
+    "license": "CC BY-SA 1.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEgypte_louvre_105.jpg",
+    "description": "French: Antiquité égyptienne du Musée du Louvre"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/%D8%B1%D8%AC%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D9%88%D9%86_%D9%85%D9%86_%D8%B5%D8%B9%D9%8A%D8%AF_%D9%85%D8%B5%D8%B1_%D9%8A%D9%85%D8%A7%D8%B1%D8%B3%D9%88%D9%86_%D9%84%D8%B9%D8%A8%D8%A9_%D8%A7%D9%84%D8%AA%D8%AD%D8%B7%D9%8A%D8%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/%D8%B1%D8%AC%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D9%88%D9%86_%D9%85%D9%86_%D8%B5%D8%B9%D9%8A%D8%AF_%D9%85%D8%B5%D8%B1_%D9%8A%D9%85%D8%A7%D8%B1%D8%B3%D9%88%D9%86_%D9%84%D8%B9%D8%A8%D8%A9_%D8%A7%D9%84%D8%AA%D8%AD%D8%B7%D9%8A%D8%A8.jpg/1280px-%D8%B1%D8%AC%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D9%88%D9%86_%D9%85%D9%86_%D8%B5%D8%B9%D9%8A%D8%AF_%D9%85%D8%B5%D8%B1_%D9%8A%D9%85%D8%A7%D8%B1%D8%B3%D9%88%D9%86_%D9%84%D8%B9%D8%A8%D8%A9_%D8%A7%D9%84%D8%AA%D8%AD%D8%B7%D9%8A%D8%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Yasser Elrasoul / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%D8%B1%D8%AC%D8%A7%D9%84_%D9%85%D8%B5%D8%B1%D9%8A%D9%88%D9%86_%D9%85%D9%86_%D8%B5%D8%B9%D9%8A%D8%AF_%D9%85%D8%B5%D8%B1_%D9%8A%D9%85%D8%A7%D8%B1%D8%B3%D9%88%D9%86_%D9%84%D8%B9%D8%A8%D8%A9_%D8%A7%D9%84%D8%AA%D8%AD%D8%B7%D9%8A%D8%A8.jpg",
+    "description": "This is an image with the theme \"Play\" from: Egypt"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Four-foot wooden asa sticks carving figure-eight patterns in dusty sunlight",
+   "White galabiyyas and turbans worn by Upper Egyptian practitioners",
+   "Close-ups of the tabl bass drum struck with a heavy hooked stick and twig switch"
+  ],
+  "costume_notes": "Traditional practitioners wear white trousers, galabiyyas, turbans with falling ends, and sandals or boots. Modern tahtib practitioners wear specific athletic gear and belts instead of the traditional galabiyya. Performances occur in Upper Egypt, rural celebrations, weddings, and tourist venues in Luxor and Aswan.",
+  "setting_notes": "Performed during weddings, village celebrations, festivals, and Ramadan. It embodies values of mutual respect, friendship, courage, strength, chivalry, and pride, serving historically as military training, sport, and festive social bonding.",
+  "map": {
+   "country": "Egypt",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "48 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 48,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "uno dos",
+   "dong-gi-dong",
+   "dong-dong-dong",
+   "dong-ta-dong",
+   "loosen those hips",
+   "connect with the earth",
+   "knees have to be bent",
+   "arms and your hands are free",
+   "always smile",
+   "always hopping",
+   "shoulder movement"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "notable figures"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tahtib",
+  "https://www.wikidata.org/wiki/Q254093",
+  "https://es.wikipedia.org/wiki/Esgrima_con_palos_egipcia",
+  "https://fr.wikipedia.org/wiki/Tahtib",
+  "https://pt.wikipedia.org/wiki/Tahtib",
+  "https://de.wikipedia.org/wiki/Ägyptischer_Stockkampf"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "a4e2110d236b9cbd7c9dc7510722a5526872621c7ce73f52a4b344ad5a51d3e0",
+ "hero_checked": "pass"
+}

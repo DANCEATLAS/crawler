@@ -1,13 +1,71 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "Not derivable yet",
+        "duration_minutes": "Not derivable yet",
+        "game_version": "Not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "Not derivable yet",
+        "seated_version": "Not derivable yet",
+        "standing_version": "Not derivable yet",
+        "tempo_and_range": "Not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms and hands move dynamically; fans and scarves are used as accessories.",
+      "difficulty": "beginner",
+      "footwork": "Footsteps are incorporated into the dance.",
+      "formation_and_space": "Dancers move in shifting formations of interest.",
+      "hips_and_torso": "Hips move dynamically; shoulder movement is intentionally minimized compared to Ketuk Tilu and Jaipongan.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Excessive shoulder movement, which is a characteristic of the parent dances but not Bajidor Kahot."
+    },
+    "music_profile": {
+      "instruments": [
+        "Sundanese kendang",
+        "Balinese gamelan"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "dynamic",
+        "rhythmic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "The music is characterized by the rhythmic complexity of Sundanese kendang drumming combined with the melodic textures of Balinese gamelan.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Dynamic hip movement",
+        "Arm and hand coordination with fan or scarf",
+        "Integrated footwork",
+        "Group formation shifts"
+      ],
+      "formation": "Four to eight dancers in shifting formations.",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "7d06b011886099416a9d2e917ed80ab1da5fbe39e4bf9dff71a36707ee27833b",
+  "fingerprint": "b69783112417065f4fea1db8a9b6eb73aaaffc95abbfe2cd1221ae7c46b9ddff",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +73,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific named footwork patterns or sequences used in Bajidor Kahot? Evidence needed: Instructional manuals or dance notation for Sundanese contemporary dance."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +103,18 @@
   ],
   "music_options": [],
   "name": "Bajidor Kahot",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "9f01541b22f41a98",
+      "next_evidence": "Instructional manuals or dance notation for Sundanese contemporary dance.",
+      "question": "Are there specific named footwork patterns or sequences used in Bajidor Kahot?",
+      "source": "https://en.wikipedia.org/wiki/Bajidor_Kahot",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current source only mentions that footsteps are incorporated, which is insufficient for teaching."
+    }
+  ],
+  "research_file": "research_results/bajidor-kahot.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +126,7 @@
   "slug": "bajidor-kahot",
   "sources": [
     "https://en.wikipedia.org/wiki/Bajidor_Kahot",
-    "https://budaya-indonesia.org/SINOPSIS-TARI-BAJIDOR-KAHOT"
+    "https://www.wikidata.org/wiki/Q25138436"
   ],
   "state": "researching",
   "video_evidence": []

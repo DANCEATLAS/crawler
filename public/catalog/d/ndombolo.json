@@ -418,13 +418,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
@@ -435,11 +431,129 @@
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "rhythm": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "hqporZvRQ1M",
+   "url": "https://www.youtube.com/watch?v=hqporZvRQ1M",
+   "title": "Ndombolo Tutorial | Acalebor ( Party Dance ) #1 | Brotha.E",
+   "channel": "BrothaEnock",
+   "analysed_on": "2026-12-06",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "and-1-and-2-and-3-and-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces himself and background on Ndombolo"
+    },
+    {
+     "t": "1:26",
+     "seconds": 86,
+     "segment": "context",
+     "note": "Teacher introduces the Akalebor dance and its pioneers"
+    },
+    {
+     "t": "2:27",
+     "seconds": 147,
+     "segment": "breakdown",
+     "note": "Teacher breaks the dance down into three parts: legs, arms, and hips"
+    },
+    {
+     "t": "2:39",
+     "seconds": 159,
+     "segment": "slow_practice",
+     "note": "Demonstrating leg and arm coordination slowly"
+    },
+    {
+     "t": "3:03",
+     "seconds": 183,
+     "segment": "layering",
+     "note": "Explaining posture, bending, and leaning forward"
+    },
+    {
+     "t": "3:30",
+     "seconds": 210,
+     "segment": "breakdown",
+     "note": "Step-by-step leg movement breakdown"
+    },
+    {
+     "t": "5:54",
+     "seconds": 354,
+     "segment": "follow_along",
+     "note": "Doing the steps at normal speed along with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Akalebor legs",
+     "counts": "and-1-and-2",
+     "description": "Stepping back with slight bounce and groove"
+    },
+    {
+     "name": "Akalebor arms",
+     "counts": "and-1-and-2",
+     "description": "Arm swinging forward matching leg movement"
+    }
+   ],
+   "cues": [
+    "Bend and lean forward",
+    "Same leg same arm",
+    "We never stay up"
+   ],
+   "safety": [
+    "Always bending the knees and maintaining a low posture"
+   ],
+   "teacher_style": "The teacher breaks down moves anatomically into distinct body parts like legs, arms, and hips. He maintains an enthusiastic and encouraging tone throughout the tutorial.",
+   "distinctive_method": "Breaking down dances explicitly into anatomical sections (legs, arms, hips) before combining them.",
+   "what_works": [
+    "Dividing the body into clear sections (legs, arms, hips)",
+    "Progressing from slow to normal speed"
+   ],
+   "what_hinders": [
+    "Lack of counts during early demonstrations"
+   ],
+   "evidence": [
+    {
+     "start_s": 232,
+     "end_s": 249,
+     "topic": "teaching",
+     "observation": "Teacher points to legs, arms, and torso to show body part breakdown",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot placement details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 315,
+     "end_s": 326,
+     "topic": "movement",
+     "observation": "Teacher turns to the side to demonstrate upper body lean and knee bend",
+     "viewpoint": "side",
+     "cannot_infer": "exact spine alignment",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 412,
+     "end_s": 425,
+     "topic": "movement",
+     "observation": "Teacher turns around to show footwork and back posture from behind",
+     "viewpoint": "back",
+     "cannot_infer": "exact weight distribution on toes vs heels",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "rz7x3j7UKCg",
    "url": "https://www.youtube.com/watch?v=rz7x3j7UKCg",
@@ -581,6 +695,6 @@
   "polished": false,
   "file": "episodes/ndombolo.json"
  },
- "fingerprint": "ad628327f9f501d2",
- "updated": "2026-12-03"
+ "fingerprint": "48548889dfd07e30",
+ "updated": "2026-12-06"
 }

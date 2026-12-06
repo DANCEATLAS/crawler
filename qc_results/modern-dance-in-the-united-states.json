@@ -1,9 +1,9 @@
 {
  "slug": "modern-dance-in-the-united-states",
- "qc_at": "2026-11-26T20:38:34Z",
+ "qc_at": "2026-12-06T19:34:16Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
+ "publish_gate": "publish",
  "qc_score": 10.0,
  "gates": [
   {
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ritual', 'spirit']"
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -103,14 +103,13 @@
   "verdict": "publish",
   "notes": "Comprehensive, highly specific, and fully verified profile of American modern dance."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "banned_phrasing",
-  "sacred_handled",
-  "judge_score=10.0",
-  "sacred"
+  "judge_score=10.0"
  ],
  "citation": {
   "claims": 7,

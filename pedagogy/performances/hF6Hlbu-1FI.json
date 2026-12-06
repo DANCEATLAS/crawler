@@ -52,5 +52,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:24:43Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a group performing a Gurdjieff movement sequence",
+    "why": "The description of synchronized, precise arm movements and stationary weight shifts in uniform attire aligns with the practice of Gurdjieff movements.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

@@ -1,6 +1,6 @@
 # Abbots Bromley Horn Dance — episode pack
 
-*Status: draft · built 2026-12-05 · judge 10.0 · 6/6 claims verified · narration polished by the model and verified*
+*Status: draft · built 2026-12-06 · judge 10.0 · 6/6 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; the origins & history section; two or more connections; teaching steps written out
 
@@ -12,7 +12,7 @@
 
 ### 1. Cold open (35 s) · `hook`
 NARRATION: These are the 1,000-year-old antlers of Abbots Bromley.
-NARRATION: This is the Abbots Bromley Horn Dance, originating in the medieval and 17th century periods.
+NARRATION: This is the Abbots Bromley Horn Dance, dating from medieval and 17th century times.
 ON SCREEN: Hero video, first 10 seconds (q5qCfQlipqE)
 ON SCREEN: Title card: Abbots Bromley Horn Dance · United Kingdom · Medieval / 17th century
 MUSIC: theme (30 s)
@@ -46,7 +46,7 @@ NARRATION: The performance is accompanied by a musician playing an accordion and
 NARRATION: The dancers use the hobby horse's jaw and the bow and arrow as percussion instruments to keep time with the music.
 NARRATION: Listen for the accordion, triangle, hobby horse jaw percussion, and bow and arrow percussion.
 NARRATION: The pulse is 4/4.
-NARRATION: An accordion, a triangle, and the percussive clatter of a hobby horse's jaw and a bow and arrow mark time in a steady processional rhythm.
+NARRATION: It is accompanied by an accordion, a triangle, and the percussive clatter of a hobby horse's jaw and a bow and arrow marking time in a steady processional rhythm.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 
@@ -56,13 +56,13 @@ NEEDS: tempo
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Until the 1880s, dancers wore their ordinary clothes decorated with ribbons.
 NARRATION: At that time, the vicar's wife designed costumes for the dancers in a mock-medieval style.
-NARRATION: The dancers now wear either green or red jackets, with green breeches featuring an oak leaf pattern.
+NARRATION: The dancers now wear either green or red jackets, with green breeches with an oak leaf pattern.
 ON SCREEN: Image gallery: 8 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 
 ### 7. The people (60 s) · `people`
-NARRATION: Historical figures associated with the documentation and preservation of the dance include Robert Plot, who detailed the custom in 1686, Richard Wilkes, Cecil Sharp, who published its music in 1912, and Violet Alford, who analyzed its folklore characteristics.
+NARRATION: Historical figures associated with the documentation and preservation of the dance include Robert Plot, who detailed the custom in 1686, Richard Wilkes, Cecil Sharp who published its music in 1912, and Violet Alford who analyzed its folklore characteristics.
 NARRATION: Shortly after Sharp recorded the Abbots Bromley horn dance, versions of it began to be performed outside of the village by members of the English Folk Dance Society.
 NARRATION: According to local tradition, the dance has been led by the same family throughout the period since its 18th-century re-establishment, passing from the Bentley family to the Fowells in the early 20th century.
 ON SCREEN: Names on screen as they are spoken
@@ -77,7 +77,7 @@ NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, try one step: process in a circle and circle back.
-NARRATION: Face off in two rows, dance together and apart, cross over, and turn around.
+NARRATION: Face off in two rows, dancing together and apart, crossing over and turning around.
 NARRATION: Count it: 1-2-3-4 then 5-6-7-8, spanning eight counts across two bars.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
@@ -86,7 +86,7 @@ MUSIC: lesson_slow
 
 ### 10. Until next time (25 s) · `close`
 NARRATION: Twelve performers march through an English village carrying medieval reindeer antlers in a living rural ritual.
-NARRATION: Sources: 3 references are listed with the profile.
+NARRATION: Sources list three references with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
 
@@ -100,7 +100,7 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Perform a steady rhythmical plod.
+NARRATION: Maintain a steady rhythmical plod.
 NARRATION: Hold wooden poles mounted with heavy reindeer antlers.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
@@ -115,8 +115,8 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Process in a circle and circle back.
-NARRATION: Step 2: Face off in two rows, dance together and apart, cross over, and turn around.
-NARRATION: Drill: Marching in time to 4/4 meter.
+NARRATION: Step 2: Face off in two rows, dancing together and apart, crossing over and turning around.
+NARRATION: Drill: March in time to 4/4 meter.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -130,9 +130,9 @@ COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Perform Step A, then Step B without stopping, starting slow.
+NARRATION: Put Step A and Step B together without stopping, starting slowly.
 NARRATION: Now move to half tempo, then full tempo.
-NARRATION: Mirror the instructor, who faces you so your right is your right.
+NARRATION: Mirror the instructor as they face you, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -152,9 +152,9 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now learn the steady processional walk.
+NARRATION: You can now: Learn the steady processional walk..
 NARRATION: The Horn Dance takes place on Wakes Monday, the day following the first Sunday after 4 September.
-NARRATION: Next is Chapter 2.
+NARRATION: Next: Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
@@ -169,7 +169,7 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Perform a steady rhythmical plod.
+NARRATION: Keep a steady rhythmical plod.
 NARRATION: Hold wooden poles mounted with heavy reindeer antlers.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
@@ -184,7 +184,7 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Process in a circle and circle back.
-NARRATION: Step 2: Face off in two rows, dance together and apart, cross over, and turn around.
+NARRATION: Step 2: Face off in two rows, dancing together and apart, crossing over and turning around.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -198,9 +198,9 @@ MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Perform Step A, then Step B without stopping, starting slow.
-NARRATION: Now move to half tempo, then full tempo.
-NARRATION: Mirror the instructor, who faces you so your right is your right.
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -220,9 +220,9 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now build the Abbots Bromley Horn Dance.
-NARRATION: Historical figures associated with the documentation and preservation of the dance include Robert Plot, who detailed the custom in 1686, Richard Wilkes, Cecil Sharp, who published its music in 1912, and Violet Alford, who analyzed its folklore characteristics.
-NARRATION: Next is Chapter 3.
+NARRATION: You can now: the building the dance of Abbots Bromley Horn Dance.
+NARRATION: Historical figures associated with the documentation and preservation of the dance include Robert Plot, who detailed the custom in 1686, Richard Wilkes, Cecil Sharp who published its music in 1912, and Violet Alford who analyzed its folklore characteristics.
+NARRATION: Next: Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
@@ -237,7 +237,7 @@ ON SCREEN: Instructor front view, name of the chapter, the three things you will
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Perform a steady rhythmical plod.
+NARRATION: Maintain a steady rhythmical plod.
 NARRATION: Hold wooden poles mounted with heavy reindeer antlers.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
@@ -252,7 +252,7 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Process in a circle and circle back.
-NARRATION: Step 2: Face off in two rows, dance together and apart, cross over, and turn around.
+NARRATION: Step 2: Face off in two rows, dancing together and apart, crossing over and turning around.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
@@ -266,15 +266,15 @@ MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Perform Step A, then Step B without stopping, starting slow.
-NARRATION: Now move to half tempo, then full tempo.
-NARRATION: Mirror the instructor, who faces you so your right is your right.
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
+NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid moving the authentic 11th-century horns outside the parish.
+NARRATION: Do not move the authentic 11th-century horns outside the parish.
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body rhythm marching to 4/4 accordion music · For children: Processional circle game using lightweight replica props
 MUSIC: silence
@@ -288,7 +288,7 @@ ON SCREEN: Track: lesson_full (tempo MISSING)
 MUSIC: lesson_full
 
 ### 9. Recap (40 s) · `close`
-NARRATION: You can now perform the Abbots Bromley Horn Dance fully.
+NARRATION: You can now: the dancing it fully of Abbots Bromley Horn Dance.
 NARRATION: According to local tradition, the dance has been led by the same family throughout the period since its 18th-century re-establishment, passing from the Bentley family to the Fowells in the early 20th century.
 NARRATION: You know the dance. Go and dance it with people.
 ON SCREEN: Recap card with the counts
@@ -318,9 +318,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 43 tutorial(s) of the ritual-sacred family studied · videos studied: 43
+Source: 48 tutorial(s) of the ritual-sacred family studied · videos studied: 48
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; uno dos; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
+Cues: 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; always smile; always hopping; shoulder movement
 
 Sources (3): https://en.wikipedia.org/wiki/Abbots_Bromley_Horn_Dance; https://www.wikidata.org/wiki/Q4664265; https://fr.wikipedia.org/wiki/Abbots_Bromley_Horn_Dance

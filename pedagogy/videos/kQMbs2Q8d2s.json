@@ -1,0 +1,186 @@
+{
+ "youtube_id": "kQMbs2Q8d2s",
+ "slug": "siguiriyas",
+ "dance": "siguiriyas",
+ "title": "Flamenco Paso a Paso Vol.63 | Marcaje y remate en Seguiriyas sin detener el baile",
+ "channel": "BG FLAMENCO",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-06T19:53:02Z",
+ "url": "https://www.youtube.com/watch?v=kQMbs2Q8d2s",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher demonstrates footwork and body positioning step by step, using verbal counts and clapping to guide the students. He performs the movements facing away from the camera in front of a mirror while explaining details.",
+  "language": "Spanish",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:12",
+    "segment": "breakdown",
+    "note": "Teacher demonstrates footwork and body placement for marcaje y remate"
+   },
+   {
+    "t": "0:44",
+    "segment": "slow_practice",
+    "note": "Breaking down footwork step by step with slower tempo and counts"
+   },
+   {
+    "t": "1:10",
+    "segment": "full_demo",
+    "note": "Demonstrating the sequence with arm movements and footwork combined"
+   },
+   {
+    "t": "1:47",
+    "segment": "recap",
+    "note": "Repeating the sequence from another angle or with counts"
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8-9-10-11-12",
+  "cues": [
+   "Ese piececito hay que levantarlo",
+   "Ese bracito"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Marcaje y remate",
+    "counts": "12-beat compas",
+    "description": "Footwork and arm coordination sequence in Seguiriyas"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear visual demonstration facing the mirror",
+    "Repetition of footwork sequences at a slower pace"
+   ],
+   "what_hinders": [
+    "Limited verbal explanation of counts",
+    "Fast transitions between steps"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:21",
+    "text": "Ese piececito hay que levantarlo"
+   },
+   {
+    "t": "0:46",
+    "text": "Ese bracito"
+   },
+   {
+    "t": "1:10",
+    "text": "Podemos hacerlo por aquí"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 12,
+    "end_s": 42,
+    "topic": "movement",
+    "observation": "Teacher demonstrates footwork pattern while facing the mirror with students behind him",
+    "viewpoint": "front",
+    "cannot_infer": "exact weight transfer",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Combining detailed footwork breakdowns with mirror-guided group practice"
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-06T20:00:47Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:12",
+      "name": "marcaje part 1",
+      "counts": "",
+      "feet": "weight shifting, tapping heels and sliding feet with rhythm",
+      "body": "arms move gently, upper body twisting slightly"
+     },
+     {
+      "t": "0:45",
+      "name": "marcaje variation",
+      "counts": "",
+      "feet": "lifting and striking heels, shifting weight between feet",
+      "body": "hands in pockets initially, then opening arms"
+     },
+     {
+      "t": "1:10",
+      "name": "marcaje turns and footwork",
+      "counts": "",
+      "feet": "rapid heel taps and weight changes",
+      "body": "arms raised and moving outward, torso turning"
+     },
+     {
+      "t": "1:47",
+      "name": "remate combination",
+      "counts": "",
+      "feet": "complex heelwork, stepping and stamping",
+      "body": "arms sweeping overhead and framing the body"
+     }
+    ],
+    "pattern": "The teacher demonstrates several variations of marcaje and a remate combination in siguiriyas style, repeating sequences slowly for practice.",
+    "cannot_tell": "precise music counts and exact names of steps in flamenco terminology",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8-9-10-11-12",
+    "steps": [
+     {
+      "t": "0:13",
+      "name": "Marcaje",
+      "counts": "1-2-3-4-5-6-7-8-9-10-11-12",
+      "feet": "Alternating heel taps and stamps, moving weight between feet",
+      "body": "Arms move in circular motions, torso sways"
+     },
+     {
+      "t": "1:11",
+      "name": "Remate",
+      "counts": "1-2-3-4-5-6-7-8-9-10-11-12",
+      "feet": "Series of rapid heel and toe taps, ending with a strong stamp",
+      "body": "Arms raised above head, then brought down with force"
+     }
+    ],
+    "pattern": "The teacher demonstrates a marcaje sequence followed by a remate, which are then repeated.",
+    "cannot_tell": "The specific rhythm or tempo of the music, as it is not clearly audible.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
+}

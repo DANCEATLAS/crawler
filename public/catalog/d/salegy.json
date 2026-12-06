@@ -340,7 +340,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -350,14 +350,96 @@
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "5KB9o3LfpNI",
+   "url": "https://www.youtube.com/watch?v=5KB9o3LfpNI",
+   "title": "3/6 - Cours de danse en ligne avec Carine Bahanag - Technique de base de Salegy de Madagascar",
+   "channel": "Carine bahanag",
+   "analysed_on": "2026-12-06",
+   "level": "beginner",
+   "language": "French",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:14",
+     "seconds": 14,
+     "segment": "intro",
+     "note": "Welcomes viewers to the third online dance session."
+    },
+    {
+     "t": "0:26",
+     "seconds": 26,
+     "segment": "other",
+     "note": "Shows student video submissions dancing."
+    },
+    {
+     "t": "1:46",
+     "seconds": 106,
+     "segment": "warmup",
+     "note": "Introduces stretching and loosening exercises."
+    },
+    {
+     "t": "2:20",
+     "seconds": 140,
+     "segment": "full_demo",
+     "note": "Demonstrates the Salegy dance routine with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Salegy basic technique",
+     "counts": "unspecified",
+     "description": "Upper body and arm movement coordinated with rhythmic stepping."
+    }
+   ],
+   "cues": [
+    "on va entamer",
+    "on va y aller ensemble"
+   ],
+   "teacher_style": "Carine Bahanag teaches in a welcoming, community-focused manner, frequently thanking participants for shared videos. She transitions smoothly from warmups directly into full-speed demonstration and practice.",
+   "distinctive_method": "Showcasing student video submissions at the beginning of the tutorial to create an interactive community feel.",
+   "what_works": [
+    "Clear visual demonstration from multiple angles.",
+    "Inclusion of student submission examples to build community connection."
+   ],
+   "what_hinders": [
+    "Lack of slow-tempo breakdown for specific footwork."
+   ],
+   "evidence": [
+    {
+     "start_s": 14,
+     "end_s": 25,
+     "topic": "teaching",
+     "observation": "Teacher speaks directly to the camera with welcoming hand gestures.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact foot placement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 220,
+     "end_s": 235,
+     "topic": "movement",
+     "observation": "Teacher performs arm movements and upper body isolation facing forward.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "precise weight transfer of feet",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -367,6 +449,6 @@
   "polished": false,
   "file": "episodes/salegy.json"
  },
- "fingerprint": "f6847ed097279a48",
- "updated": "2026-12-01"
+ "fingerprint": "925fed6983361cc7",
+ "updated": "2026-12-06"
 }

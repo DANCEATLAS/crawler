@@ -63,5 +63,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:27:57Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Turkish Kaşık Oyunu performed by men with wooden spoons.",
+    "why": "The video features men dancing with wooden spoons in a traditional Turkish style, matching the description of the Kaşık Oyunu from Konya.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

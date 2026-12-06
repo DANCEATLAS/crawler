@@ -166,5 +166,122 @@
   ],
   "distinctive_method": "Teaching skirt manipulation and air skirt imagery alongside footwork so students without costumes can practice the choreography properly."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-06T19:57:35Z",
+  "window": {
+   "start_s": 39,
+   "end_s": 519,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:39",
+      "name": "Cancan march",
+      "counts": "",
+      "feet": "March in place, lifting the heel and touching the toe to the floor",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "1:58",
+      "name": "Straight forward can-can kick",
+      "counts": "",
+      "feet": "Lift knee up then kick straight forward, pointing the toe",
+      "body": "Hands on hips, or arms moving with skirt"
+     }
+    ],
+    "pattern": "Marches and kicks build into sequences of straight and modest can-can kicks.",
+    "cannot_tell": "Music tempo and exact rhythmic counts are not spoken aloud.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:40",
+      "name": "Cancan march",
+      "counts": "",
+      "feet": "Lift heel and touch toe to floor, alternating feet",
+      "body": "Hands on hips, standing straight"
+     },
+     {
+      "t": "1:02",
+      "name": "Knee lift",
+      "counts": "",
+      "feet": "Lift one knee up, foot off the floor",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "1:38",
+      "name": "Straight kick",
+      "counts": "",
+      "feet": "Kick one leg straight forward, toes pointed",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "2:30",
+      "name": "Straight kick with skirt",
+      "counts": "",
+      "feet": "Lift knee then kick leg straight forward",
+      "body": "Hold skirt with both hands, swishing it to the side of the bent knee"
+     },
+     {
+      "t": "2:55",
+      "name": "Kick with jump",
+      "counts": "",
+      "feet": "Jump or bounce while kicking",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "3:10",
+      "name": "Crossed knee lift",
+      "counts": "",
+      "feet": "Lift knee and cross it in front of the other leg",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "3:28",
+      "name": "Crossed kick",
+      "counts": "",
+      "feet": "Sweep leg across the other leg and kick",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "3:40",
+      "name": "Crossed kick with skirt",
+      "counts": "",
+      "feet": "Lift knee, cross it, then kick",
+      "body": "Hold skirt with both hands, swishing it to the side of the bent knee"
+     }
+    ],
+    "pattern": "The dance consists of two sequences: a straight kick sequence and a crossed kick sequence, both can be performed with or without a skirt and with or without a jump.",
+    "cannot_tell": "The speed of the dance is not specified, and the teacher does not count the steps aloud.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ },
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:14:03Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A tutorial teaching basic Cancan kicks and leg movements.",
+    "why": "The video teaches the fundamental kicks and leg extensions characteristic of the French Cancan, including specific techniques for skirt manipulation.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

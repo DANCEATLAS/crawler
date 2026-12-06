@@ -1,6 +1,6 @@
 {
  "slug": "music-of-prince-qin-breaking-up-the-enemy-s-front",
- "qc_at": "2026-11-09T21:24:01Z",
+ "qc_at": "2026-12-06T19:34:16Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'worship']"
+   "detail": "sacred=True cues=['ritual', 'worship'] read=None"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "review",
   "notes": "Historically accurate and well-supported by evidence claims, but lacks actionable teaching and movement data due to being a reconstructed historical court dance with no surviving choreography."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": true,
+ "restriction": null,
  "reasons": [
   "sections_filled",
   "judge_score=8.4",

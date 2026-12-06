@@ -1,8 +1,8 @@
 # Seungmu — episode pack
 
-*Status: draft · built 2026-12-05 · judge 9.5 · 5/5 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 9.5 · 5/5 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A formal, respectful practitioner of Korean traditional dance.
@@ -140,11 +140,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: rolling the eyes instead of looking in the direction of the sleeve movement
+NARRATION: Teachers of this dance warn against: moving the eyes too much instead of keeping a steady gaze
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on upper body and sleeve movements while seated. · For children: Sleeve-tracing game mimicking nature.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on upper body and sleeve movements while seated. · For children: Sleeve-tracing game mimicking nature. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher uses rhythmic vocalizations like 'dong-gi-dong' .
@@ -211,11 +212,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: rolling the eyes instead of looking in the direction of the sleeve movement
+NARRATION: Teachers of this dance warn against: moving the eyes too much instead of keeping a steady gaze
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on upper body and sleeve movements while seated. · For children: Sleeve-tracing game mimicking nature.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on upper body and sleeve movements while seated. · For children: Sleeve-tracing game mimicking nature. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher uses rhythmic vocalizations like 'dong-gi-dong' .
@@ -280,11 +282,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: rolling the eyes instead of looking in the direction of the sleeve movement
+NARRATION: Teachers of this dance warn against: moving the eyes too much instead of keeping a steady gaze
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on upper body and sleeve movements while seated. · For children: Sleeve-tracing game mimicking nature.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on upper body and sleeve movements while seated. · For children: Sleeve-tracing game mimicking nature. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: the teacher uses rhythmic vocalizations like 'dong-gi-dong' .
@@ -324,9 +327,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: the teacher uses rhythmic vocalizations like 'dong-gi-dong' 
-Demonstration: views used by most teachers: side; tempo progression: full
-Cues: dong-gi-dong; dong-dong-dong; dong-ta-dong
+Demonstration: views used by most teachers: side, front, mirror; tempo progression: slow → full
+Cues: dong-gi-dong; dong-dong-dong; dong-ta-dong; ddong-ttak-go-mit-ttak-go; ddong-ttak-go-an-jyeo-ra
+Common mistakes the studied teachers name: rolling the eyes instead of looking in the direction of the sleeve movement; moving the eyes too much instead of keeping a steady gaze
 
 Sources (3): https://en.wikipedia.org/wiki/Seungmu; https://www.wikidata.org/wiki/Q625558; https://es.wikipedia.org/wiki/Seungmu

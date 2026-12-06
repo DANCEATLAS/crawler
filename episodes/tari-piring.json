@@ -1,0 +1,436 @@
+{
+ "slug": "tari-piring",
+ "name": "Tari Piring (Plate dance)",
+ "pack_version": "e2",
+ "built_at": "2026-12-06T20:49:17Z",
+ "researched_at": "2026-12-06T19:23:35Z",
+ "qc_score": 9.85,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A Minangkabau dance practitioner emphasizing traditional poise, ceramic balance, and cultural heritage.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Tari Piring (Plate dance)",
+   "Piring dance",
+   "Tari Piriang",
+   "Plate dance",
+   "Tari Lilin"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Tari Piring (Plate dance)",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Whirling Plates of Solok",
+     "This is Tari Piring (Plate dance). Pre-Islamic / Traditional."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (ON8RixWMxvk)",
+     "Title card: Tari Piring (Plate dance) · Indonesia · Pre-Islamic / Traditional"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Traditionally originating from Solok, West Sumatra, Tari Piring began as a fertility ceremony and a ritual of gratitude to the gods for an abundant harvest, involving food offerings carried on plates.",
+     "After the entry of Islam to Minangkabau, it transitioned from a religious ritual into public entertainment."
+    ],
+    "on_screen": [
+     "Map: Indonesia · Southeast Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally served as a fertility ceremony and ritual thanksgiving to the gods.",
+     "Today, it functions as a ceremonial welcoming dance for guests and elders, as well as a cultural performance for festivals and public entertainment.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Indonesian Folk Dance | Tari Piriang (https://archive.org/details/indonesian-folk-dance-tari-piriang-www.-etoile.-app)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers hold a plate in each hand, resting them on the palms and swinging them wildly using inertia to prevent falling.",
+     "They vigorously rotate the plates in fast movements across formations of odd numbers (three to seven people), couples, women, or men.",
+     "Dancers wear a ring on one finger to tap the plates for sonic accompaniment, and the performance typically concludes with plates thrown to the floor so dancers can step on broken shards.",
+     "Watch for Inertial Plate Rotation, Shard Finale."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (ON8RixWMxvk)",
+     "Captions name each signature move as it appears",
+     "Formation: Various formations performed by odd groups of three to seven people, women, men, or couples."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Accompanied by a combination of talempong and saluang musical instruments.",
+     "The tempo of the music begins regularly and gradually accelerates.",
+     "Listen for the talempong, saluang.",
+     "A combination of talempong and saluang instruments where the tempo begins regular and steady before gradually accelerating, punctuated by the clinking sound of rings striking ceramic plates."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dancers wear brightly colored clothing in shades of red and yellow, along with headgear.",
+     "It is performed at public events, traditional ceremonies to welcome guests and elders, and international festivals promoting Indonesian culture."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Includes tari lilin (candle dance), which sometimes involves lit candles placed on the plate.",
+     "Rooted in Minangkabau traditional arts, with related forms including randai, saman, pendet, jaipongan, pasambahan, and payung dance."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Tari Piring (Plate dance) is variant of Candle dance: Involves lit candles placed on plates instead of rapid spinning and shard stepping.",
+     "Tari Piring (Plate dance) is sibling of randai: Performed alongside other popular Minangkabau traditional performance arts."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Originally functioned as a sacred fertility ceremony and ritual of gratitude to the gods before transitioning into ceremonial welcoming and entertainment."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore the Minangkabau plate dance of West Sumatra, where performers balance spinning porcelain and step onto broken shards.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "talempong",
+   "saluang"
+  ],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "dynamic",
+   "festive",
+   "ceremonial"
+  ],
+  "sound_description": "A combination of talempong and saluang instruments where the tempo begins regular and steady before gradually accelerating, punctuated by the clinking sound of rings striking ceramic plates.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Tari Piring (Plate dance) (Indonesia). Instruments: talempong, saluang. Mood: dynamic, festive, ceremonial. It should sound like this: A combination of talempong and saluang instruments where the tempo begins regular and steady before gradually accelerating, punctuated by the clinking sound of rings striking ceramic plates. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "ON8RixWMxvk",
+   "checked_by_vision_model": true,
+   "title": "Plate Dance - Tari piring di sun stage expo 2020 Dubai"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Dancers wear brightly colored clothing in shades of red and yellow, along with headgear. It is performed at public events, traditional ceremonies to welcome guests and elders, and international festivals promoting Indonesian culture.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ATari_Piring%2C_Bukittinggi_1.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ATari_Piring_Bergelut_Kaca.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "description": "bali ubud danseur"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Tari_Piring%2C_Bukittinggi_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Tari_Piring%2C_Bukittinggi_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Malekhanif at Malay Wikipedia / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Piring%2C_Bukittinggi_1.jpg",
+    "description": "Acara pijak piring dalam Tarian Piring tidak menggunakan ilmu magis."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Tari_Piring_Bergelut_Kaca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Tari_Piring_Bergelut_Kaca.jpg/1280px-Tari_Piring_Bergelut_Kaca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Erisonjkambari / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Piring_Bergelut_Kaca.jpg",
+    "description": "\"Plate Dance\" (Tari Piring) performance from Sumatra (Indonesia) that may include dancing on broken plates and 'face washing' with plate shards."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Tari_Piring_dan_Pecahan_Kaca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Tari_Piring_dan_Pecahan_Kaca.jpg/1280px-Tari_Piring_dan_Pecahan_Kaca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Syofiardi Bachyul Jb / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Piring_dan_Pecahan_Kaca.jpg",
+    "description": "Tari piring dengan menginjak pecahan kaca piring pada acara budaya di Kabupaten Sijunjung, Sumatera Barat. Tari Piring atau Tari Piriang adalah tari khas suku Minangkabau dengan melakukan gerakan tari sambil kedua tangan menggenggam piring. Seringkali puncak pertunjukan tari piring dilakukan dengan menginjak-injak pecahan kaca tanpa melukai kaki penarinya."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/DSC_0243-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/DSC_0243-01.jpg/1280px-DSC_0243-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Tommybandza / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADSC_0243-01.jpg",
+    "description": "plate dance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Tari_Lengger.jpg/1280px-Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Haridi123 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Lengger.jpg",
+    "description": "kesenian khas kabupaten wonosobo salah satunya adalah Tari lengger. kesenian ini hampir dimainkan di dalam berbagai acara budaya di setiap daerah di Wonosobo"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Seni_Tari_Piring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Seni_Tari_Piring.jpg/1280px-Seni_Tari_Piring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Goverment of Jakarta Special Capital Region / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASeni_Tari_Piring.jpg",
+    "description": "Seni Tari Piring"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Sendratari_gandrung_sewu_banyuwangi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sendratari_gandrung_sewu_banyuwangi.jpg/1280px-Sendratari_gandrung_sewu_banyuwangi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Ferry pepenk / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASendratari_gandrung_sewu_banyuwangi.jpg",
+    "description": "Tari Gandrung sendiri merupakan tarian khas Banyuwangi yang telah ditetapkan sebagai Warisan Budaya Tak Benda Indonesia. Disebut Gandrung Sewu karena dibawakan oleh seribu lebih penari Gandrung. \nEvent ini masuk dalam \"10 Best Calendar of Event Wonderful Indonesia\" Kemenpar. Artinya, Gandrung Sewu dinilai layak menjadi satu dari 10 terbaik atraksi wisata Indonesia.\nPada saat ini Gandrung Sewu suda"
+   }
+  ],
+  "footage": [
+   {
+    "title": "Indonesian Folk Dance | Tari Piriang",
+    "url": "https://archive.org/details/indonesian-folk-dance-tari-piriang-www.-etoile.-app",
+    "year": 2020,
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Brightly colored red and yellow costumes with headgear",
+   "Ceramic plates spinning in open palms",
+   "Finger rings striking plate rims",
+   "Broken plate shards scattered on the floor"
+  ],
+  "costume_notes": "Dancers wear brightly colored clothing in shades of red and yellow, along with headgear. It is performed at public events, traditional ceremonies to welcome guests and elders, and international festivals promoting Indonesian culture.",
+  "setting_notes": "Originally served as a fertility ceremony and ritual thanksgiving to the gods. Today, it functions as a ceremonial welcoming dance for guests and elders, as well as a cultural performance for festivals and public entertainment.",
+  "map": {
+   "country": "Indonesia",
+   "region": "Southeast Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "48 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 48,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "uno dos",
+   "dong-gi-dong",
+   "dong-dong-dong",
+   "dong-ta-dong",
+   "loosen those hips",
+   "connect with the earth",
+   "knees have to be bent",
+   "arms and your hands are free",
+   "always smile",
+   "always hopping",
+   "shoulder movement"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "notable figures"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Piring_dance",
+  "https://www.wikidata.org/wiki/Q3869424"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "7d0f0be909a32f7ef89931f0a926035edd653e748330dd9f2910a6fe31ce28f7",
+ "hero_checked": "pass"
+}

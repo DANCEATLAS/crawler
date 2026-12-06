@@ -1,6 +1,6 @@
 {
  "slug": "semba",
- "qc_at": "2026-12-05T19:32:48Z",
+ "qc_at": "2026-12-06T19:34:28Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ceremon', 'funeral', 'ancestor'] read=None"
+   "detail": "sacred=False cues=['ceremon', 'funeral', 'ancestor'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,12 @@
   "verdict": "publish",
   "notes": "Comprehensive, highly specific, and well-supported profile on Angolan semba."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
- "restriction": null,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=9.85",
-  "sacred"
+  "judge_score=9.85"
  ],
  "citation": {
   "claims": 6,

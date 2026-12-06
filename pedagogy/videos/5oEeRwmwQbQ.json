@@ -61,5 +61,66 @@
   ],
   "distinctive_method": ""
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-06T20:01:28Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a dance demonstration and practice with music, but no breakdown of steps or counts is provided by the instructor.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:00",
+      "name": "Basic step",
+      "counts": "",
+      "feet": "Step side to side, shifting weight",
+      "body": "Arms extended to sides, swaying hips"
+     },
+     {
+      "t": "0:33",
+      "name": "Close hold",
+      "counts": "",
+      "feet": "Step side to side, shifting weight",
+      "body": "Partners in close hold, swaying hips"
+     },
+     {
+      "t": "0:53",
+      "name": "Deep squat",
+      "counts": "",
+      "feet": "Feet planted, knees bent",
+      "body": "Partners in close hold, lowering body into a deep squat"
+     },
+     {
+      "t": "1:53",
+      "name": "Solo hip movement",
+      "counts": "",
+      "feet": "Feet planted, knees bent",
+      "body": "Arms extended to sides, rotating hips in a circular motion"
+     }
+    ],
+    "pattern": "The basic step is a side-to-side weight shift, which can be performed solo or in a close hold, and is punctuated by deep squats and hip rotations.",
+    "cannot_tell": "The video does not contain any verbal counting or specific step names.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

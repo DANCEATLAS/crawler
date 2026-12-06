@@ -1,6 +1,6 @@
 # Disco — episode pack
 
-*Status: draft · built 2026-12-05 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed reference footage
 
@@ -75,7 +75,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Freestyle hang loose body movement
 NARRATION: Four-on-the-floor foot tapping to the beat
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -104,7 +104,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Four-on-the-floor bass drum with an open hissing hi-hat on the off-beat and heavy syncopated basslines..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -116,10 +116,10 @@ NARRATION: Step 1: Freestyle hang loose body movement
 NARRATION: Step 2: Four-on-the-floor foot tapping to the beat
 NARRATION: Footwork from the sources: Stepping steadily to the beat with improvised variations or structured counts depending on the specific dance style (e.g., Hustle).
 NARRATION: Drill: Foot tapping on the quarter-note beat
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Basic Hustle step pattern
@@ -127,7 +127,7 @@ NARRATION: Step 4: Off-beat hi-hat body accentuation
 NARRATION: Drill: Hip sway isolation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,13 +140,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stiff upper-body posture, ignoring the four-on-the-floor beat, and uncoordinated rapid movements in confined spaces.
+NARRATION: Teachers of this dance warn against: losing the hitchhiker hand coordination
+NARRATION: Teachers of this dance warn against: forgetting to commit to the freeze
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body groove focusing on shoulder rolls, gentle arm extensions, and foot taps to the 4/4 beat. · For children: Musical freeze-dance game where children move freely to disco tracks and freeze in dynamic poses when the music stops.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body groove focusing on shoulder rolls, gentle arm extensions, and foot taps to the 4/4 beat. · For children: Musical freeze-dance game where children move freely to disco tracks and freeze in dynamic poses when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 125 bpm
@@ -177,7 +179,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Four-on-the-floor bass drum with an open hissing hi-hat on the off-beat and heavy syncopated basslines..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -188,10 +190,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Freestyle hang loose body movement
 NARRATION: Step 2: Four-on-the-floor foot tapping to the beat
 NARRATION: Drill: Loose shoulder rolls to rhythm guitars
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Basic Hustle step pattern
@@ -202,7 +204,7 @@ NARRATION: Drill: Continuous weight shifts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -215,13 +217,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stiff upper-body posture, ignoring the four-on-the-floor beat, and uncoordinated rapid movements in confined spaces.
+NARRATION: Teachers of this dance warn against: losing the hitchhiker hand coordination
+NARRATION: Teachers of this dance warn against: forgetting to commit to the freeze
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body groove focusing on shoulder rolls, gentle arm extensions, and foot taps to the 4/4 beat. · For children: Musical freeze-dance game where children move freely to disco tracks and freeze in dynamic poses when the music stops.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body groove focusing on shoulder rolls, gentle arm extensions, and foot taps to the 4/4 beat. · For children: Musical freeze-dance game where children move freely to disco tracks and freeze in dynamic poses when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Fluid spatial positioning on crowded club dance floors or aligned rows for line dances.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 125 bpm
@@ -252,7 +256,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Four-on-the-floor bass drum with an open hissing hi-hat on the off-beat and heavy syncopated basslines..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -263,10 +267,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Basic Hustle step pattern
 NARRATION: Step 2: Off-beat hi-hat body accentuation
 NARRATION: Drill: Basic side-to-side step counts
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Robot: Executing rigid, mechanical isolations that contrast sharply with fluid disco grooves.
@@ -274,7 +278,7 @@ NARRATION: Drill: Partner connection and tension drills
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -287,13 +291,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Stiff upper-body posture, ignoring the four-on-the-floor beat, and uncoordinated rapid movements in confined spaces.
+NARRATION: Teachers of this dance warn against: losing the hitchhiker hand coordination
+NARRATION: Teachers of this dance warn against: forgetting to commit to the freeze
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body groove focusing on shoulder rolls, gentle arm extensions, and foot taps to the 4/4 beat. · For children: Musical freeze-dance game where children move freely to disco tracks and freeze in dynamic poses when the music stops.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body groove focusing on shoulder rolls, gentle arm extensions, and foot taps to the 4/4 beat. · For children: Musical freeze-dance game where children move freely to disco tracks and freeze in dynamic poses when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Fluid spatial positioning on crowded club dance floors or aligned rows for line dances.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 125 bpm
@@ -332,9 +338,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 125 tutorial(s) of the street-urban family studied · videos studied: 125
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; step touch; drop; one two three four; bend your knees; cross; one and two; let's go; lock your arms; side step; slide to close; collect your legs
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full
+Cues: push the hip; hold here; hit it; try it again; duck walk
+Common mistakes the studied teachers name: losing the hitchhiker hand coordination; forgetting to commit to the freeze
 
 Sources (9): https://en.wikipedia.org/wiki/Disco; https://www.wikidata.org/wiki/Q58339; https://es.wikipedia.org/wiki/Música_disco; https://fr.wikipedia.org/wiki/Disco; https://pt.wikipedia.org/wiki/Música_disco; https://de.wikipedia.org/wiki/Disco_(Musik); https://archive.org/details/smash-hits-1981-01-08; https://archive.org/details/smash-hits-1979-03-22

@@ -1,6 +1,6 @@
 {
  "slug": "grossvater-tanz",
- "qc_at": "2026-11-20T19:48:52Z",
+ "qc_at": "2026-12-06T19:34:16Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ritual', 'spirit']"
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -103,14 +103,13 @@
   "verdict": "publish",
   "notes": "Exceptional historical detail, completely supported by evidence."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "citations",
-  "sacred_handled",
-  "judge_score=10.0",
-  "sacred"
+  "judge_score=10.0"
  ],
  "citation": {
   "claims": 7,

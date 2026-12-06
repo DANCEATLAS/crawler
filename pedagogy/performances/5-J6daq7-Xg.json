@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:15:06Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A synchronized group performance of Burmese dance by women in longyi.",
+    "why": "The performance features traditional Burmese longyi, synchronized group movement (Yein), and characteristic arm gestures, consistent with the described Burmese dance repertoire.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

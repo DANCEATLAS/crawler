@@ -120,6 +120,17 @@
   },
   "tutorials": [
    {
+    "youtube_id": "ERsLz-L_-lU",
+    "title": "Let's Twist Again Line Dance Music Demo Beginner (Taniec Liniowy)",
+    "channel": "LineDancePL",
+    "level": "beginner",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "XGGm3QK0OWQ",
     "title": "Twist Dance | 60s Style | Beginner Dance Steps | Step By Step Tutorial | Twists | Learn Simple Moves",
     "channel": "Begin Dance Now ",
@@ -399,6 +410,93 @@
  },
  "lessons": [
   {
+   "youtube_id": "7Aee2eDMr44",
+   "url": "https://www.youtube.com/watch?v=7Aee2eDMr44",
+   "title": "How to do the Twist! | DANCE at The Children's Museum of Indianapolis",
+   "channel": "The Children's Museum of Indianapolis",
+   "analysed_on": "2026-12-06",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces himself and the dance topic using 1950s/60s slang"
+    },
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "context",
+     "note": "Historical background footage and narration about Chubby Checker and the 1960 craze"
+    },
+    {
+     "t": "0:26",
+     "seconds": 26,
+     "segment": "breakdown",
+     "note": "Step-by-step instruction starting with tip-toes, feet, hips, and arms"
+    },
+    {
+     "t": "0:45",
+     "seconds": 45,
+     "segment": "layering",
+     "note": "Adding a variation with a leg lift for confident dancers"
+    },
+    {
+     "t": "0:59",
+     "seconds": 59,
+     "segment": "music_practice",
+     "note": "Full demonstration of the Twist with upbeat music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "The Twist",
+     "description": "Standing on tiptoes, rotating feet and hips back and forth while moving arms independently."
+    }
+   ],
+   "cues": [
+    "Get up on your tip-toes",
+    "Move your feet back and forth",
+    "Get those hips going back and forth",
+    "Add those arms in"
+   ],
+   "teacher_style": "The teacher uses an energetic, character-driven persona with period slang to engage viewers. He demonstrates steps sequentially from a front-facing perspective while verbally explaining body and foot positioning.",
+   "distinctive_method": "Employs a persona and historical context to frame a simple, single-move social dance lesson.",
+   "what_works": [
+    "Clear breakdown starting from feet up to hips and arms",
+    "Visual demonstration matching verbal instructions"
+   ],
+   "what_hinders": [
+    "No slow-tempo breakdown or counting scheme provided"
+   ],
+   "evidence": [
+    {
+     "start_s": 27,
+     "end_s": 32,
+     "topic": "movement",
+     "observation": "Teacher lifts heels to demonstrate being on tiptoes and shifts weight side to side",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact foot placement details due to podium obstruction",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 33,
+     "end_s": 39,
+     "topic": "movement",
+     "observation": "Teacher rotates hips and torso while moving arms at elbow height",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "internal muscle engagement",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "ERsLz-L_-lU",
    "url": "https://www.youtube.com/watch?v=ERsLz-L_-lU",
    "title": "Let's Twist Again Line Dance Music Demo Beginner (Taniec Liniowy)",
@@ -664,6 +762,6 @@
   "polished": false,
   "file": "episodes/twist.json"
  },
- "fingerprint": "d1423aade032fb25",
- "updated": "2026-12-05"
+ "fingerprint": "36898f130d8aa95e",
+ "updated": "2026-12-06"
 }

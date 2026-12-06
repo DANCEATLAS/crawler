@@ -47,7 +47,6 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Boston_(dance)",
   "wikidata_qid": "Q841788",
   "unesco": false,
-  "hero_video_youtube_id": "OXjyeKwXp3o",
   "tier": "content_ready",
   "_albums": [
    {
@@ -102,10 +101,9 @@
   "publish_gate": "publish",
   "movie_ready": false,
   "tradition_status": "historical",
-  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "pass",
-   "checked_at": "2026-10-31T16:43:56Z",
+   "verdict": "fail",
+   "checked_at": "2026-12-05T20:10:56Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -290,7 +288,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 6,
   "of": 15,
   "missing": [
    {
@@ -318,6 +316,10 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -331,11 +333,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 8,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/boston.json"
  },
- "fingerprint": "940af9d6a1207dec",
- "updated": "2026-12-05"
+ "fingerprint": "4743a823f9bfe0aa",
+ "updated": "2026-12-06"
 }

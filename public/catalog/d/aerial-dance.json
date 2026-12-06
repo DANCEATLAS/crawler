@@ -558,7 +558,7 @@
    "url": "https://www.youtube.com/watch?v=QPL0pohBeUo",
    "title": "Aerial Hammock Basic - 10 Beginner Tricks | aerial practice",
    "channel": "Aerial Practice",
-   "analysed_on": "2026-11-06",
+   "analysed_on": "2026-12-06",
    "level": "beginner",
    "language": "English",
    "parts": [
@@ -566,56 +566,92 @@
      "t": "0:00",
      "seconds": 0,
      "segment": "intro",
-     "note": "Welcomes viewers and introduces 10 basic beginner aerial hammock tricks"
+     "note": "Introduction to 10 basic beginner aerial hammock tricks"
     },
     {
      "t": "0:38",
      "seconds": 38,
      "segment": "warmup",
-     "note": "Demonstrates warm-up stretches and exercises on a mat and with the hammock"
+     "note": "Floor lunges, leg lifts, and stretches using the hammock"
     },
     {
      "t": "2:03",
      "seconds": 123,
      "segment": "breakdown",
-     "note": "Demonstrates tricks 1 through 10 with verbal explanation"
+     "note": "Demonstration and breakdown of 10 beginner aerial hammock tricks"
     }
    ],
    "steps": [
     {
      "name": "Flipping into the hammock",
-     "description": "Standing below rigging, bring knees to chest and flip back to land in the hammock."
+     "description": "Tucking knees to chest and flipping back to land in the hammock"
     },
     {
-     "name": "Sitting position",
-     "description": "Put one leg through the hammock, bend and straighten legs to sit up."
+     "name": "Superman pose",
+     "description": "Straightening legs and bringing body up in the hammock"
     },
     {
-     "name": "Mermaid pose",
-     "description": "Open arm and move hip to mermaid pose."
+     "name": "Sitting position variations",
+     "description": "Threading one leg through the hammock and sitting up"
     }
    ],
    "cues": [
-    "knees to chest",
+    "bringing my knees to chest",
     "straightening my legs",
-    "bringing my body up",
-    "bend both legs",
-    "opening my left arm",
-    "straightening my left leg",
-    "bringing my top leg down"
+    "bring the left leg in",
+    "bending both legs",
+    "opening my left arm"
    ],
-   "images": [
-    "mermaid pose"
-   ],
-   "teacher_style": "The teacher introduces 10 basic beginner aerial hammock tricks with clear visual demonstrations and verbal walkthroughs. She guides the viewer from warmups on the floor and hammock to sequential trick breakdowns.",
+   "teacher_style": "The instructor is clear, friendly, and methodical, guiding students through warm-up stretches, individual beginner tricks, and progressive pose combinations. She demonstrates each movement calmly while explaining body positioning and muscle engagement step-by-step.",
+   "distinctive_method": "Progressive structuring of 10 distinct beginner tricks leading directly into fluid variations and combinations.",
    "what_works": [
-    "Numbered tricks make it easy to follow along",
-    "Voiceover explains body positioning clearly during movement"
+    "Clear verbal explanations paired with visual demonstrations",
+    "Breaking down multi-step tricks into manageable components"
    ],
    "what_hinders": [
-    "No slow-motion replay of complex transitions"
+    "Lack of multiple camera angles for complex inversions"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Teacher speaks directly to camera introducing the lesson topic",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 38,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "Performer executes floor lunges on a mat next to the aerial hammock",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "weight distribution details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 212,
+     "end_s": 220,
+     "topic": "movement",
+     "observation": "Performer flips upside down into the aerial hammock",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact grip pressure",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 231,
+     "end_s": 242,
+     "topic": "movement",
+     "observation": "Performer extends body horizontally in superman position suspended by hammock",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "muscle tension intensity",
+     "verification": "model_candidate"
+    }
    ],
    "seen": {
+    "from_s": 0,
+    "to_s": 480,
     "checked_by_a_person": false
    }
   },
@@ -951,9 +987,9 @@
   "scenes": 37,
   "gaps": 2,
   "runtime_min": 50,
-  "polished": true,
+  "polished": false,
   "file": "episodes/aerial-dance.json"
  },
- "fingerprint": "b7aa234e6f158c24",
- "updated": "2026-11-21"
+ "fingerprint": "c42387a4cf413f3b",
+ "updated": "2026-12-06"
 }

@@ -63,5 +63,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:15:31Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A choreographed Caporales dance routine performed by three women.",
+    "why": "The video features traditional Caporales costumes, hats, and characteristic movements like high kicks and rhythmic footwork, consistent with the folkloric dance style.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

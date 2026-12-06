@@ -1,6 +1,6 @@
 # Peabody — episode pack
 
-*Status: draft · built 2026-12-01 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Adopt the right-outside (English) partner position.
 NARRATION: Initiate forward progress with long, smooth, gliding strides around the room.
-NARRATION: Count it: 1-2-3-4-5-6-7-8 / 1-2.
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8 / 1-2. The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Brisk ragtime or fast one-step beat with steady accents and optional syncopation..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,7 +121,7 @@ NARRATION: Drill: Practice holding right-outside frame while walking in straight
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 / 1-2 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute simple promenade walks while maintaining right-side alignment.
@@ -129,7 +129,7 @@ NARRATION: Step 4: Incorporate simple left and right turns along the floor patte
 NARRATION: Drill: Execute continuous forward gliding steps to a moderate 2/4 rhythm.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 / 1-2 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -142,16 +142,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy heel stomping, breaking frame in the right-outside hold, or stopping momentum on crowded floors.
+NARRATION: Teachers of this dance warn against: follows leaning in and not providing enough resistance
 NARRATION: Teachers of this dance warn against: using contemporary ballroom technique for a vintage form
 NARRATION: Teachers of this dance warn against: getting confused by 2/4 versus 4/4 time signature timing
-NARRATION: Teachers of this dance warn against: follows leaning in and not providing enough resistance
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform upper-body frame holds and rhythmic foot taps in 2/4 ragtime tempo while seated. · For children: 'Traffic Cop Glide' game where children mirror officer signals while gliding in right-outside pairs around a marked track.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform upper-body frame holds and rhythmic foot taps in 2/4 ragtime tempo while seated. · For children: 'Traffic Cop Glide' game where children mirror officer signals while gliding in right-outside pairs around a marked track. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8 / 1-2.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -182,7 +182,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8 / 1-2. The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Brisk ragtime or fast one-step beat with steady accents and optional syncopation..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -195,7 +195,7 @@ NARRATION: Drill: Perform promenade walks transitioning into basic turns.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 / 1-2 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Right-Outside Glide: Continuous fast forward gliding strides taken while holding partner offset on the right side.
@@ -204,7 +204,7 @@ NARRATION: Drill: Practice leader side-changes without disrupting forward veloci
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 / 1-2 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -217,16 +217,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy heel stomping, breaking frame in the right-outside hold, or stopping momentum on crowded floors.
+NARRATION: Teachers of this dance warn against: follows leaning in and not providing enough resistance
 NARRATION: Teachers of this dance warn against: using contemporary ballroom technique for a vintage form
 NARRATION: Teachers of this dance warn against: getting confused by 2/4 versus 4/4 time signature timing
-NARRATION: Teachers of this dance warn against: follows leaning in and not providing enough resistance
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform upper-body frame holds and rhythmic foot taps in 2/4 ragtime tempo while seated. · For children: 'Traffic Cop Glide' game where children mirror officer signals while gliding in right-outside pairs around a marked track.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform upper-body frame holds and rhythmic foot taps in 2/4 ragtime tempo while seated. · For children: 'Traffic Cop Glide' game where children mirror officer signals while gliding in right-outside pairs around a marked track. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8 / 1-2.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Progressive partner travel covering large areas of the ballroom floor.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -257,7 +257,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8 / 1-2. The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Brisk ragtime or fast one-step beat with steady accents and optional syncopation..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -271,7 +271,7 @@ NARRATION: Drill: Drill syncopated step patterns within long gliding runs.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 / 1-2 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Peabody Upper-Body Dip: A subtle dipping motion of the upper body integrated into the continuous gliding movement.
@@ -279,7 +279,7 @@ NARRATION: Drill: Incorporate upper-body dips while maintaining balance and fram
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 / 1-2 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -292,16 +292,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid heavy heel stomping, breaking frame in the right-outside hold, or stopping momentum on crowded floors.
+NARRATION: Teachers of this dance warn against: follows leaning in and not providing enough resistance
 NARRATION: Teachers of this dance warn against: using contemporary ballroom technique for a vintage form
 NARRATION: Teachers of this dance warn against: getting confused by 2/4 versus 4/4 time signature timing
-NARRATION: Teachers of this dance warn against: follows leaning in and not providing enough resistance
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform upper-body frame holds and rhythmic foot taps in 2/4 ragtime tempo while seated. · For children: 'Traffic Cop Glide' game where children mirror officer signals while gliding in right-outside pairs around a marked track.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform upper-body frame holds and rhythmic foot taps in 2/4 ragtime tempo while seated. · For children: 'Traffic Cop Glide' game where children mirror officer signals while gliding in right-outside pairs around a marked track. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8 / 1-2.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Progressive partner travel covering large areas of the ballroom floor.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -341,9 +341,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4-5-6-7-8 / 1-2
+Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, side; tempo progression: full
-Cues: 1-2-3-4-5-6-7-8; one-two one-two; one beat per step; five six seven and
-Common mistakes the studied teachers name: using contemporary ballroom technique for a vintage form; getting confused by 2/4 versus 4/4 time signature timing; follows leaning in and not providing enough resistance
+Cues: one beat per step; five six seven and; 1-2-3-4-5-6-7-8; one-two one-two
+Common mistakes the studied teachers name: follows leaning in and not providing enough resistance; using contemporary ballroom technique for a vintage form; getting confused by 2/4 versus 4/4 time signature timing
 
 Sources (5): https://en.wikipedia.org/wiki/Peabody_(dance); https://www.wikidata.org/wiki/Q7157219; https://archive.org/details/childrensliterat0000curr; https://archive.org/details/childrenslitera00currgoog; https://archive.org/details/oldgreekfolkstor00peab

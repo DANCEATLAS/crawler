@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:16:30Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Khmer processional drum dance (Skor Chhayam) performed on stage.",
+    "why": "The video features the specific Skor Chhayam drums and the characteristic combination of male drummers and graceful female dancers described in the library entry.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

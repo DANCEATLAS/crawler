@@ -1225,7 +1225,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Bachatango",
   "country": "Argentina",
   "publish": true,
-  "has_hero": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {
@@ -1839,7 +1839,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Bear_Dance",
   "country": "United States",
   "publish": true,
-  "has_hero": true,
+  "has_hero": false,
   "is_sacred": true
  },
  {
@@ -1873,14 +1873,16 @@
   "country": "Indonesia",
   "publish": true,
   "has_hero": true,
-  "is_sacred": false
+  "is_sacred": true
  },
  {
   "slug": "beguine",
   "name": "Beguine",
-  "aliases": [],
+  "aliases": [
+   "biguine"
+  ],
   "wikipedia": "https://en.wikipedia.org/wiki/Beguine_(dance)",
-  "country": "Italy",
+  "country": "France / Caribbean",
   "publish": true,
   "has_hero": true,
   "is_sacred": false
@@ -2282,13 +2284,17 @@
   "aliases": [
    "Bikutsi moderne",
    "Biakut si",
-   "Beti dance music"
+   "Beti dance music",
+   "Bikud-si",
+   "Bikudsi",
+   "Bikut-si",
+   "Tipi"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Bikutsi",
   "country": "Cameroon",
   "publish": true,
   "has_hero": true,
-  "is_sacred": false
+  "is_sacred": true
  },
  {
   "slug": "binasuan",
@@ -2438,7 +2444,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Bolero",
   "country": "Cuba",
   "publish": true,
-  "has_hero": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {
@@ -2650,7 +2656,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Boston_(dance)",
   "country": "United States",
   "publish": true,
-  "has_hero": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {
@@ -2948,7 +2954,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Bulba",
   "country": "Belarus",
   "publish": true,
-  "has_hero": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {
@@ -3340,13 +3346,26 @@
   "is_sacred": false
  },
  {
+  "slug": "cajun-music",
+  "name": "Cajun music",
+  "aliases": [
+   "Musique cadienne",
+   "Cajun dance music"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Cajun_music",
+  "country": "United States",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
   "slug": "cajun-two-step",
   "name": "Cajun Two Step",
   "aliases": [],
   "wikipedia": "https://en.wikipedia.org/wiki/Cajun_Jitterbug",
   "country": "United States",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -3673,7 +3692,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Cat_Daddy",
   "country": "United States",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -3686,7 +3705,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Catalan_rumba",
   "country": "Spain",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -4636,7 +4655,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Conga_line",
   "country": "Cuba",
   "publish": true,
-  "has_hero": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {
@@ -4743,7 +4762,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Country_dance",
   "country": "United Kingdom",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -4833,6 +4852,18 @@
   "is_sacred": false
  },
  {
+  "slug": "crnogorka-dance",
+  "name": "Crnogorka (dance)",
+  "aliases": [
+   "Црногорка"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Crnogorka_(dance)",
+  "country": "North Macedonia",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
   "slug": "crow-hop",
   "name": "Crow Hop",
   "aliases": [
@@ -4917,7 +4948,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Cumbia_(Colombia)",
   "country": "Colombia",
   "publish": true,
-  "has_hero": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {
@@ -5401,7 +5432,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Dappankuthu",
   "country": "India",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -5850,7 +5881,7 @@
   "country": "China",
   "publish": true,
   "has_hero": true,
-  "is_sacred": false
+  "is_sacred": true
  },
  {
   "slug": "drui",
@@ -6387,7 +6418,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Fanga_(dance)",
   "country": "Liberia",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -6682,7 +6713,8 @@
    "クレズマー",
    "Клезмер",
    "克莱兹默",
-   "Klezmer"
+   "Klezmer",
+   "Freylekh"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Klezmer",
   "country": "France",
@@ -6727,7 +6759,9 @@
   "aliases": [
    "Badju di gaita",
    "Funana",
-   "Fungagá"
+   "Fungagá",
+   "fuc-fuc",
+   "badju l' gaita"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Funaná",
   "country": "Cape Verde",
@@ -6884,6 +6918,18 @@
   "country": "Indonesia",
   "publish": true,
   "has_hero": true,
+  "is_sacred": false
+ },
+ {
+  "slug": "gamelan-joged-bumbung",
+  "name": "gamelan joged bumbung",
+  "aliases": [
+   "joged bumbung"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Gamelan_joged_bumbung",
+  "country": "Indonesia",
+  "publish": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {
@@ -8289,6 +8335,23 @@
   "is_sacred": false
  },
  {
+  "slug": "hora-dance",
+  "name": "Hora (dance)",
+  "aliases": [
+   "horo",
+   "oro",
+   "horă",
+   "horah",
+   "khoro",
+   "khora"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Hora_(dance)",
+  "country": "Romania",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
   "slug": "hornpipe",
   "name": "Hornpipe",
   "aliases": [],
@@ -8320,6 +8383,20 @@
   "country": "Turkey",
   "publish": true,
   "has_hero": true,
+  "is_sacred": false
+ },
+ {
+  "slug": "horos",
+  "name": "Horos",
+  "aliases": [
+   "Greek dance",
+   "choros",
+   "χορός"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Greek_dances",
+  "country": "Greece",
+  "publish": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {
@@ -9012,7 +9089,7 @@
   "country": "Mexico",
   "publish": true,
   "has_hero": true,
-  "is_sacred": true
+  "is_sacred": false
  },
  {
   "slug": "jarana-yucateca",
@@ -10007,6 +10084,19 @@
   "is_sacred": false
  },
  {
+  "slug": "kerala-natanam",
+  "name": "Kerala Natanam",
+  "aliases": [
+   "Kerala Nadanam",
+   "Keraleeya Shaastriya Sargaathmaka Nrittham"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Kerala_Natanam",
+  "country": "India",
+  "publish": true,
+  "has_hero": true,
+  "is_sacred": false
+ },
+ {
   "slug": "kete-akan",
   "name": "Kete",
   "aliases": [
@@ -10369,6 +10459,20 @@
   "is_sacred": false
  },
  {
+  "slug": "kolattam-ap",
+  "name": "Kolattam AP",
+  "aliases": [
+   "Kolannalu",
+   "Kolanna",
+   "Kolata"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Kolattam",
+  "country": "India",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
   "slug": "kolbasti",
   "name": "Kolbastı",
   "aliases": [
@@ -10408,7 +10512,7 @@
   "country": "Serbia",
   "publish": true,
   "has_hero": true,
-  "is_sacred": true
+  "is_sacred": false
  },
  {
   "slug": "kolo-dance",
@@ -11036,7 +11140,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Lean_Back",
   "country": "United States",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -11612,6 +11716,16 @@
   "is_sacred": false
  },
  {
+  "slug": "maach",
+  "name": "Maach",
+  "aliases": [],
+  "wikipedia": "https://en.wikipedia.org/wiki/Maach",
+  "country": "India",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
   "slug": "maculele",
   "name": "Maculele",
   "aliases": [
@@ -11864,6 +11978,21 @@
   "is_sacred": false
  },
  {
+  "slug": "mambo-dance",
+  "name": "Mambo (dance)",
+  "aliases": [
+   "Mambo on 2",
+   "Salsa on 2",
+   "Modern mambo",
+   "Palladium mambo"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Mambo_(dance)",
+  "country": "Cuba",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
   "slug": "manau",
   "name": "Manau",
   "aliases": [
@@ -11889,6 +12018,19 @@
   "publish": true,
   "has_hero": true,
   "is_sacred": true
+ },
+ {
+  "slug": "mandilatos",
+  "name": "Mandilatos",
+  "aliases": [
+   "Sygkathistos",
+   "Mandra"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Music_of_Thrace",
+  "country": "Greece",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
  },
  {
   "slug": "mangaliba",
@@ -12080,7 +12222,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Music_of_the_Democratic_Republic_of_the_Congo",
   "country": "Republic of the Congo / Angola",
   "publish": true,
-  "has_hero": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {
@@ -12477,6 +12619,20 @@
   "is_sacred": false
  },
  {
+  "slug": "merak-dance",
+  "name": "Merak dance",
+  "aliases": [
+   "Tari Merak",
+   "Peafowl dance",
+   "Peacock dance of West Java"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Peacock_dance",
+  "country": "Indonesia",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
   "slug": "merengue",
   "name": "Merengue",
   "aliases": [
@@ -12693,6 +12849,16 @@
   "country": "United States",
   "publish": true,
   "has_hero": true,
+  "is_sacred": false
+ },
+ {
+  "slug": "modern-dance-in-the-united-states",
+  "name": "modern dance in the United States",
+  "aliases": [],
+  "wikipedia": "https://en.wikipedia.org/wiki/Modern_dance_in_the_United_States",
+  "country": "United States",
+  "publish": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {
@@ -13709,6 +13875,23 @@
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Oleg_dance",
   "country": "Indonesia",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
+  "slug": "omal",
+  "name": "Omal",
+  "aliases": [
+   "Omal monon",
+   "Omal aplon",
+   "Omal garasaris",
+   "Omal trapezountas",
+   "Dipat",
+   "Omalin"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Pontic_Greek_folk_dance",
+  "country": "Greece",
   "publish": true,
   "has_hero": false,
   "is_sacred": false
@@ -15694,7 +15877,7 @@
   "country": "Brazil",
   "publish": true,
   "has_hero": true,
-  "is_sacred": true
+  "is_sacred": false
  },
  {
   "slug": "rodat",
@@ -16454,7 +16637,7 @@
   "country": "Angola",
   "publish": true,
   "has_hero": true,
-  "is_sacred": true
+  "is_sacred": false
  },
  {
   "slug": "sequence-dance",
@@ -16492,7 +16675,7 @@
   "country": "Indonesia",
   "publish": true,
   "has_hero": true,
-  "is_sacred": false
+  "is_sacred": true
  },
  {
   "slug": "serpentine-dance",
@@ -17044,7 +17227,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Slide_(tune_type)",
   "country": "Ireland",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -17786,13 +17969,14 @@
    "tahteeb",
    "tahtyb",
    "stick game",
-   "asa dance"
+   "asa dance",
+   "fan a'nazaha wa-tahtib"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Tahtib",
   "country": "Egypt",
   "publish": true,
   "has_hero": true,
-  "is_sacred": false
+  "is_sacred": true
  },
  {
   "slug": "tajaraste",
@@ -18056,13 +18240,14 @@
    "Piring dance",
    "Tari Piriang",
    "Plate dance",
-   "Tari Lilin (candle variant)"
+   "Tari Lilin (candle variant)",
+   "Tari Lilin"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Piring_dance",
   "country": "Indonesia",
   "publish": true,
   "has_hero": true,
-  "is_sacred": false
+  "is_sacred": true
  },
  {
   "slug": "tarraxinha",
@@ -18581,7 +18766,7 @@
   "country": "Indonesia",
   "publish": true,
   "has_hero": true,
-  "is_sacred": false
+  "is_sacred": true
  },
  {
   "slug": "toumblak",
@@ -18876,7 +19061,7 @@
   "country": "Mozambique",
   "publish": true,
   "has_hero": true,
-  "is_sacred": false
+  "is_sacred": true
  },
  {
   "slug": "tuljak",

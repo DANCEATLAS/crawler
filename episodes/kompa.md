@@ -1,6 +1,6 @@
 # Compas — episode pack
 
-*Status: draft · built 2026-12-05 · judge 8.9 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 8.9 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; licensed images (3 needed); licensed reference footage; what to avoid / common mistakes
 

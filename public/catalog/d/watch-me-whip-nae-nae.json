@@ -347,9 +347,157 @@
    "posture": "performance",
    "arms": "performance",
    "rhythm": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "fI8PDrrTU4M",
+   "url": "https://www.youtube.com/watch?v=fI8PDrrTU4M",
+   "title": "Silentó's How To: Watch Me (Whip/Nae Nae) Official Tutorial",
+   "channel": "Silento Tv",
+   "analysed_on": "2026-12-06",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "Teacher introduces himself and talks about his viral song."
+    },
+    {
+     "t": "0:21",
+     "seconds": 21,
+     "segment": "breakdown",
+     "note": "Whip/Nae Nae step demonstrated"
+    },
+    {
+     "t": "0:31",
+     "seconds": 31,
+     "segment": "breakdown",
+     "note": "Watch Me step demonstrated"
+    },
+    {
+     "t": "0:41",
+     "seconds": 41,
+     "segment": "breakdown",
+     "note": "Stanky Leg step demonstrated"
+    },
+    {
+     "t": "0:51",
+     "seconds": 51,
+     "segment": "breakdown",
+     "note": "Break your Legs step demonstrated"
+    },
+    {
+     "t": "1:02",
+     "seconds": 62,
+     "segment": "breakdown",
+     "note": "Bop step demonstrated"
+    },
+    {
+     "t": "1:13",
+     "seconds": 73,
+     "segment": "breakdown",
+     "note": "Superman step demonstrated"
+    },
+    {
+     "t": "1:26",
+     "seconds": 86,
+     "segment": "breakdown",
+     "note": "Duff step demonstrated"
+    },
+    {
+     "t": "1:35",
+     "seconds": 95,
+     "segment": "breakdown",
+     "note": "Second Bop step demonstrated"
+    },
+    {
+     "t": "1:46",
+     "seconds": 106,
+     "segment": "other",
+     "note": "Teacher gives social media info and outro remarks"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Whip/Nae Nae",
+     "description": "Swinging arm over head and stepping side to side."
+    },
+    {
+     "name": "Stanky Leg",
+     "description": "Swiveling one leg outward while shifting weight."
+    },
+    {
+     "name": "Break your Legs",
+     "description": "Stepping and shifting legs inward."
+    },
+    {
+     "name": "Bop",
+     "description": "Bouncing side to side."
+    },
+    {
+     "name": "Superman",
+     "description": "Flying motion leaning side to side."
+    },
+    {
+     "name": "Duff",
+     "description": "Stepping and stepping in place."
+    }
+   ],
+   "cues": [
+    "Watch me whip",
+    "Watch me Nae Nae",
+    "Do the stanky leg",
+    "Break your legs"
+   ],
+   "teacher_style": "The instructor demonstrates moves directly to the camera in front of a brick wall, introducing each step verbally before performing it. He speaks directly to the viewer in an encouraging, casual manner.",
+   "distinctive_method": "The artist of the viral song teaches the exact choreography step-by-step using on-screen text labels matching the song lyrics.",
+   "what_works": [
+    "Clear text labels on screen for each move",
+    "Step-by-step sequential breakdown of individual moves"
+   ],
+   "what_hinders": [
+    "No slow-motion demonstration or verbal count breakdown"
+   ],
+   "evidence": [
+    {
+     "start_s": 21,
+     "end_s": 31,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the Whip and Nae Nae facing the camera in front of a brick wall.",
+     "viewpoint": "front",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 42,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the Stanky Leg step with text overlay on screen.",
+     "viewpoint": "front",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 51,
+     "end_s": 61,
+     "topic": "movement",
+     "observation": "Teacher demonstrates breaking legs step facing the camera.",
+     "viewpoint": "front",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "mOnzahcTGus",
@@ -410,6 +558,6 @@
   "polished": false,
   "file": "episodes/watch-me-whip-nae-nae.json"
  },
- "fingerprint": "4f8fdb9de84a27f6",
- "updated": "2026-12-05"
+ "fingerprint": "b8fedb52bd7eb1e6",
+ "updated": "2026-12-06"
 }

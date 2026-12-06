@@ -41,6 +41,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cha-cha-cha_(dance)",
   "wikidata_qid": "Q208370",
   "unesco": false,
+  "hero_video_youtube_id": "2EiTvchR-o8",
+  "video_stack": [
+   {
+    "youtube_id": "2EiTvchR-o8",
+    "role": "hero",
+    "title": "Sway - Michael Bublé - Wedding Dance Choreography | Chacha Tutorial Online | Dance Lesson",
+    "channel": "Wedding Dance at Home",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -86,6 +96,58 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_qc": {
+   "verdict": "fail",
+   "checked_at": "2026-12-06T19:41:07Z",
+   "soft_fail": []
+  },
+  "tutorials": [
+   {
+    "youtube_id": "O5_s1OUizfQ",
+    "title": "Basic Cha Cha TOP TEN STEPS & Routine",
+    "channel": "Dance Insanity",
+    "level": "general",
+    "pos": 5,
+    "neg": 0,
+    "ratio": 5.0,
+    "evidence": [
+     "This is the best chanel I have ever found! Thank you so much",
+     "OMG ! You guys are so good! Great teachers ! Incredible dancers!",
+     "All your videos are so good because it is easy to follow and understand and most of all, it is very entertaining. It really helped me alot. I'm so glad i found "
+    ],
+    "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "PWiLi22Cq8w",
+    "title": "4 Basic Elements of Cha-Cha | Cha-Cha Dance",
+    "channel": "HowcastArtsRec",
+    "level": "general",
+    "pos": 3,
+    "neg": 1,
+    "ratio": 1.5,
+    "evidence": [
+     "Love your teaching! Very precise and easy to follow. \nThank you!",
+     "Thank you for this video. Very well explained.",
+     "Thank you so much for your videos.  They have been very helpful.  It would be even more helpful if you did your videos from behind you.  This would make it much"
+    ],
+    "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "YnQ0vJnfKqU",
+    "title": "BEST Cha Cha lesson EVER - 5 STEPS to get it down | Dance Insanity",
+    "channel": "Dance Insanity",
+    "level": "general",
+    "pos": 3,
+    "neg": 1,
+    "ratio": 1.5,
+    "evidence": [
+     "First off this is the coolest visual of a dance instruction video of its kind. 2- This finally clicked after 2 years and I felt so dumb but now feel so validate",
+     "Wilmamanzanillo\nBest teachers ever"
+    ],
+    "lesson_status": "in_review"
+   }
+  ],
   "related_slugs": [
    "mambo",
    "cuban-rumba",
@@ -407,20 +469,170 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "O5_s1OUizfQ",
+   "url": "https://www.youtube.com/watch?v=O5_s1OUizfQ",
+   "title": "Basic Cha Cha TOP TEN STEPS & Routine",
+   "channel": "Dance Insanity",
+   "analysed_on": "2026-12-06",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "2-3-4-and-1",
+   "parts": [
+    {
+     "t": "0:14",
+     "seconds": 14,
+     "segment": "intro",
+     "note": "Introduction of the top 10 steps in International Cha Cha."
+    },
+    {
+     "t": "0:58",
+     "seconds": 58,
+     "segment": "context",
+     "note": "Explanation of learning in 3 levels: footwork/patterns, technique, and performance."
+    },
+    {
+     "t": "1:28",
+     "seconds": 88,
+     "segment": "breakdown",
+     "note": "Teaching Step 1: Basic for both leader and follower with timing explanation."
+    },
+    {
+     "t": "2:27",
+     "seconds": 147,
+     "segment": "context",
+     "note": "History lesson on timing and mambo connection."
+    },
+    {
+     "t": "3:03",
+     "seconds": 183,
+     "segment": "breakdown",
+     "note": "Teaching Step 2: New Yorker."
+    },
+    {
+     "t": "4:00",
+     "seconds": 240,
+     "segment": "breakdown",
+     "note": "Teaching Step 3: Under Arm Turn."
+    },
+    {
+     "t": "5:38",
+     "seconds": 338,
+     "segment": "breakdown",
+     "note": "Teaching Step 4: Hand to Hand."
+    },
+    {
+     "t": "7:01",
+     "seconds": 421,
+     "segment": "breakdown",
+     "note": "Teaching Step 5: Spot Turn."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic",
+     "counts": "2-3-4-and-1",
+     "description": "Fundamental forward and backward rock step followed by a side chassé."
+    },
+    {
+     "name": "New Yorker",
+     "counts": "2-3-4-and-1",
+     "description": "Checked forward rock step turning to open lines."
+    },
+    {
+     "name": "Under Arm Turn",
+     "counts": "2-3-4-and-1",
+     "description": "Turning the follower under the lead's raised arm during the chassé."
+    },
+    {
+     "name": "Hand to Hand",
+     "counts": "2-3-4-and-1",
+     "description": "Rocking back in open facing position with hand connection."
+    },
+    {
+     "name": "Spot Turn",
+     "counts": "2-3-4-and-1",
+     "description": "Turning on the spot with cross-foot steps."
+    }
+   ],
+   "cues": [
+    "Rock, replace, side together side",
+    "Weight on the left foot"
+   ],
+   "images": [
+    "Triple mambo"
+   ],
+   "common_mistakes": [
+    "Rocking on 1 in Cha Cha"
+   ],
+   "teacher_style": "The instructors break down International Cha Cha into a structured 10-step curriculum, alternating between instructional voiceovers and live demonstrations. They emphasize footwork, timing, and posture while breaking down each movement for both leaders and followers.",
+   "distinctive_method": "Structuring learning into three distinct layers (footwork, technique, performance) before tackling each specific routine step.",
+   "what_works": [
+    "Separating leader and follower footwork explanations",
+    "Breaking down movements into three clear learning levels"
+   ],
+   "what_hinders": [
+    "Rapid transitions between multiple steps"
+   ],
+   "evidence": [
+    {
+     "start_s": 130,
+     "end_s": 137,
+     "topic": "movement",
+     "observation": "Leader and follower performing the basic cha cha step holding both hands.",
+     "viewpoint": "front view, unknown mirror status",
+     "cannot_infer": "exact subtle weight distribution in feet",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 140,
+     "end_s": 154,
+     "topic": "movement",
+     "observation": "Follower demonstrating solo footwork for the basic step facing away from the camera.",
+     "viewpoint": "back view with mirror, unknown mirror status",
+     "cannot_infer": "exact floor pressure",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 306,
+     "end_s": 314,
+     "topic": "movement",
+     "observation": "Demonstrating the New Yorker partner connection and synchronized hip action.",
+     "viewpoint": "front view, unknown mirror status",
+     "cannot_infer": "tension in hand connection",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 402,
+     "end_s": 422,
+     "topic": "movement",
+     "observation": "Executing the Under Arm Turn with hand lead adjustment.",
+     "viewpoint": "front view, unknown mirror status",
+     "cannot_infer": "exact fingertip pressure",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -430,6 +642,6 @@
   "polished": false,
   "file": "episodes/cha-cha-cha-dance.json"
  },
- "fingerprint": "5c280ad394cb3c42",
- "updated": "2026-12-05"
+ "fingerprint": "8187e198c927550d",
+ "updated": "2026-12-06"
 }

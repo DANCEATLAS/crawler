@@ -1,13 +1,88 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "hand movement accompanied by looking at the direction of the fingers",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "movement focuses on the legs, arms, body, and also the head",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "The opening sequence accompanied by Gendhing Pangkur.",
+          "name": "Awal (Beginning)"
+        },
+        {
+          "description": "The main choreographic body focusing on legs, arms, body, and head.",
+          "name": "Isi (Content)"
+        },
+        {
+          "description": "The concluding movements of the dance.",
+          "name": "Akhir (End)"
+        }
+      ],
+      "tempo_feel": "flexible",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "kendang"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "smooth",
+        "graceful",
+        "flexible"
+      ],
+      "musical_form": "gendhing Pangkur",
+      "reference_recordings": [],
+      "rhythm_pattern": "kendang drum patterns",
+      "sound_description": "The music opens with a gendhing Pangkur, utilizing flexible rhythms and kendang drum patterns that closely follow every movement of the dancer.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "beginning (awal) movement",
+        "content (isi) movement",
+        "end (akhir) movement",
+        "hand movement following finger direction"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "Gendhing Pangkur rhythm with kendang patterns"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "3f9a54def1c8e3d75a5703d9867307c19b993bf21dc780460e3de2be5ea24a20",
+  "fingerprint": "32991b7e754ffbc6cc48bf510307de1ecef1e8e0960ce6647bd792d411ea606c",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +90,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "music_structure: meter",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +108,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact footwork counts for the awal, isi, and akhir sections of Gambyong Pareanom? Evidence needed: Detailed video documentation of Mangkunegaran Palace dance curriculum."
     ]
   },
   "id": "atlas:gambyong",
@@ -45,8 +120,18 @@
   ],
   "music_options": [],
   "name": "Gambyong",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "f14e5d9dd239a4cc",
+      "next_evidence": "Detailed video documentation of Mangkunegaran Palace dance curriculum.",
+      "question": "What are the exact footwork counts for the awal, isi, and akhir sections of Gambyong Pareanom?",
+      "source": "https://en.wikipedia.org/wiki/Gambyong",
+      "status": "candidate_unreviewed",
+      "why_needed": "Footwork is not described in textual sources, which prevents precise instructional replication without visual reference."
+    }
+  ],
+  "research_file": "research_results/gambyong.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +143,8 @@
   "slug": "gambyong",
   "sources": [
     "https://en.wikipedia.org/wiki/Gambyong",
-    "https://scholarworks.iu.edu/journals/index.php/emt/issue/download/2337/276"
+    "https://www.wikidata.org/wiki/Q16739175"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

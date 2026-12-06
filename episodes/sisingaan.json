@@ -2,7 +2,7 @@
  "slug": "sisingaan",
  "name": "Sisingaan",
  "pack_version": "e2",
- "built_at": "2026-12-05T20:45:02Z",
+ "built_at": "2026-12-06T20:49:17Z",
  "researched_at": "2026-11-10T17:40:09Z",
  "qc_score": 9.45,
  "status": "draft",
@@ -319,16 +319,16 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: lifting the leg too high during kicks",
+      "Teachers of this dance warn against: not moving together as a group"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -463,16 +463,16 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: lifting the leg too high during kicks",
+      "Teachers of this dance warn against: not moving together as a group"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -605,16 +605,16 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: lifting the leg too high during kicks",
+      "Teachers of this dance warn against: not moving together as a group"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -811,8 +811,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "the teacher does not use a verbal counting scheme, relying o",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -820,23 +820,40 @@
    "tempo progression: slow → full"
   ],
   "cues": [
-   "say the count before the move",
-   "name the body part, then the direction",
-   "one correction at a time"
+   "7-8",
+   "depan belakang",
+   "ke atas ke bawah",
+   "jangan diangkat segini"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "lifting the leg too high during kicks",
+   "not moving together as a group"
+  ],
   "segment_order": [
    "full_demo",
+   "intro",
    "breakdown",
    "follow_along",
    "slow_practice",
-   "music_practice"
+   "music_practice",
+   "recap"
   ],
   "steps_as_taught": [
    {
     "name": "Basic Sisingaan step",
     "counts": "",
     "description": "A rhythmic, swaying movement with the arms and legs."
+   },
+   {
+    "name": "Squat step",
+    "counts": "1 to 8",
+    "description": "Feet apart in place, bending knees up and down on each count; Hands in fists up at shoulder height, bobbing up and down with knees",
+    "t": "0:47"
+   },
+   {
+    "name": "Gotong Sisingaan Basic Step",
+    "counts": "7-8",
+    "description": "Stepping forward and backward with arms raised and coordinated leg lifts."
    }
   ]
  },
@@ -847,8 +864,7 @@
   "licensed reference footage",
   "posture, arms and hands",
   "notable figures",
-  "two or more connections",
-  "what to avoid / common mistakes"
+  "two or more connections"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Sisingaan",
@@ -857,6 +873,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "061114d825476f341f6ec3802d5ba9b000748952c8aaa96ac1ec0b64e16907d8",
+ "input_fingerprint": "0a698fafda7519e3f6380ac4abd8628894aa9dbbb62c637ec6e56b6c2b0979ee",
  "hero_checked": "pass"
 }

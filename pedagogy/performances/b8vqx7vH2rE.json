@@ -58,5 +58,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:26:15Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a performance of Hula auana",
+    "why": "The dancers use traditional Hula footwork, fluid hand gestures, and attire consistent with modern Hawaiian Hula auana.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

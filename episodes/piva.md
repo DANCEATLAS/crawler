@@ -1,6 +1,6 @@
 # Piva — episode pack
 
-*Status: draft · built 2026-12-05 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; teaching steps written out; what to avoid / common mistakes
 
@@ -297,9 +297,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 38 tutorial(s) of the classical-court family studied · videos studied: 38
+Source: 39 tutorial(s) of the classical-court family studied · videos studied: 39
 Counting: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two; shoulders down; 1; 2; 3; 4; 5; 6; add the legs; use your back; reach to the wall; please make sure your toe is closed
+Cues: shoulders down; one two; 1 2 3 start; grab some space; start with a nice tandu devant; rise onto the ball of the foot; straighten both legs; slide the right foot along; come down into first position; right hand in the nice forked hand position; left hand has droopy fingers situation; fold those up behind your head
 
 Sources (3): https://en.wikipedia.org/wiki/Piva_(dance); https://www.wikidata.org/wiki/Q2097439; https://de.wikipedia.org/wiki/Piva_(Tanz)

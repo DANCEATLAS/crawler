@@ -1,6 +1,6 @@
 # Jarabe Tapatio — episode pack
 
-*Status: draft · built 2026-12-05 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
@@ -121,7 +121,7 @@ NARRATION: Step 1: Zapateado: Rhythmic heel and toe striking against the floor
 NARRATION: Step 2: The Invitation: The man approaches the woman with flirtatious steps
 NARRATION: Footwork from the sources: Intricate zapateado (heel-toe striking); dancers hammer the rhythm onto the floor.
 NARRATION: Drill: Single heel strikes in 6/8 time
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Mixed (6/8, 3/4, 2/4) bar out loud, then in pairs of bars · repetitions: 3
@@ -193,7 +193,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: The Brim Walk: Dancers step carefully around the edge of the hat
 NARRATION: Step 2: The Leg Over: The man swings his leg over the woman as she bends to the hat
 NARRATION: Drill: Skirt manipulation for women
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Mixed (6/8, 3/4, 2/4) bar out loud, then in pairs of bars · repetitions: 3
@@ -267,7 +267,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: The Leg Over: The man swings his leg over the woman as she bends to the hat
 NARRATION: Step 2: The Diana: A triumphant march to conclude the dance
 NARRATION: Drill: Stepping around the brim without touching the hat
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Mixed (6/8, 3/4, 2/4) bar out loud, then in pairs of bars · repetitions: 3
@@ -337,9 +337,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 202 tutorial(s) of the folk-circle family studied · videos studied: 202
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: count the Mixed (6/8, 3/4, 2/4) bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4; putar; 5-6-7-8; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
+Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full
+Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (6): https://en.wikipedia.org/wiki/Mexican_hat_dance; https://www.wikidata.org/wiki/Q1565438; https://es.wikipedia.org/wiki/Jarabe_tapatío; https://fr.wikipedia.org/wiki/Jarabe_tapatío; https://pt.wikipedia.org/wiki/Jarabe_tapatío; https://de.wikipedia.org/wiki/Jarabe_Tapatío

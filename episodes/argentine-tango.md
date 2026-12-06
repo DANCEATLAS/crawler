@@ -1,6 +1,6 @@
 # Argentine Tango — episode pack
 
-*Status: draft · built 2026-12-05 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); teaching steps written out; what to avoid / common mistakes
 
@@ -311,9 +311,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 125 tutorial(s) of the street-urban family studied · videos studied: 125
+Source: 135 tutorial(s) of the street-urban family studied · videos studied: 135
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; step touch; drop; one two three four; bend your knees; cross; one and two; let's go; lock your arms; side step; slide to close; collect your legs
+Cues: 5-6-7-8; one two three four; anchor in place; bend your knees; one and two; step touch; drop; lock your arms; cross; jump at the same time; play with your arms; hit other people
 
 Sources (3): https://en.wikipedia.org/wiki/Argentine_tango; https://www.wikidata.org/wiki/Q25116; https://de.wikipedia.org/wiki/Tango_Argentino

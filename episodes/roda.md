@@ -1,6 +1,6 @@
 # Samba de Roda — episode pack
 
-*Status: draft · built 2026-12-05 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; notable figures; what to avoid / common mistakes
 
@@ -320,6 +320,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 38 tutorial(s) of the african-diaspora family studied · videos studied: 38
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: rock step; bend your knees; quick quick slow; side step; have fun; 5-6-7-8-hold; lets build it up; now put them together; bend the knees; change the weight; turn on the heels; keep it small
+Cues: rock step; bend your knees; quick quick slow; one two; just like that; real quick; left and right; triple step; pop out; circle; charleston time; step back one
 
 Sources (2): https://en.wikipedia.org/wiki/Samba_(Brazilian_dance); https://archive.org/details/NPDP19360111

@@ -1,13 +1,93 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "fast spinning",
+          "crowded pushing in the circle"
+        ],
+        "counts": "Basic 4 or 8 counts.",
+        "duration_minutes": "3",
+        "game_version": "Simplified circle game stepping to the beat."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "rapid turns",
+          "sharp pivots",
+          "over-exertion"
+        ],
+        "counts": "8/8 split into slow pulses.",
+        "seated_version": "Seated hand-clapping and upper body sway following the 3+3+2 rhythm.",
+        "standing_version": "Supported standing side-steps without circular rotation.",
+        "tempo_and_range": "Reduced tempo, minimal range of motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Held in a circle or resting on neighbors' shoulders",
+      "difficulty": "beginner",
+      "footwork": "Stepping patterns adapted to 8/8 meter (3+3+2)",
+      "formation_and_space": "Circle dance",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Low to moderate levels, grounded footwork",
+      "partnering": "Group dance in a circle rather than closed couples",
+      "posture": "Upright, energetic, geared toward circular movement holding partners' hands or shoulders",
+      "signature_moves": [
+        {
+          "description": "Moving together in a circle following the 3+3+2 rhythm.",
+          "name": "Circle step"
+        }
+      ],
+      "tempo_feel": "Lively, upbeat, adapting to the energy of the celebration",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Violin",
+        "Clarinet",
+        "Cimbalom",
+        "Piano",
+        "Accordion",
+        "Bass"
+      ],
+      "meter": "8/8",
+      "mood_keywords": [
+        "joyful",
+        "lively",
+        "expressive"
+      ],
+      "musical_form": "Strophic dance tunes in Ahava Rabbah mode",
+      "reference_recordings": [
+        {
+          "artist": "Abe Elenkrig's Yiddishe Orchestra",
+          "title": "Fon der choope"
+        }
+      ],
+      "rhythm_pattern": "3+3+2 with oom-pah accompaniment",
+      "sound_description": "Lively and expressive instrumental music featuring clarinet and violin melodies over a steady oom-pah rhythm in 8/8 time.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Instrumental primarily, mimicking human crying and laughter (krekhts)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Circle formation holding hands or shoulders",
+        "Stepping in 8/8 time (3+3+2 rhythm)",
+        "Chassé or grapevine steps traveling in a circle",
+        "Upbeat footwork matching the oom-pah bass"
+      ],
+      "formation": "Circle dance",
+      "level_notes": "Beginner-friendly community dance focusing on collective movement and rhythm.",
+      "rhythm": "8/8 (3+3+2)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "f0eee3e0698781a1fa07baabe14a85f455b33a604621bc46ad09beba0d148394",
+  "fingerprint": "4efe112a806be9733957b80a6c6356fc466b19ae61a092367cb036a28ef757e1",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +95,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What historical regional variations exist specifically for Freilekhs choreography across Eastern European shtetls? Evidence needed: Archival Yiddish dance ethnographies."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +124,18 @@
   ],
   "music_options": [],
   "name": "Freilekhs",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "a68aadba227d58a5",
+      "next_evidence": "Archival Yiddish dance ethnographies.",
+      "question": "What historical regional variations exist specifically for Freilekhs choreography across Eastern European shtetls?",
+      "source": "https://fr.wikipedia.org/wiki/Klezmer",
+      "status": "candidate_unreviewed",
+      "why_needed": "To capture authentic local styling nuances."
+    }
+  ],
+  "research_file": "research_results/freilekhs.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +146,12 @@
   },
   "slug": "freilekhs",
   "sources": [
-    "https://en.wikipedia.org/wiki/Klezmer",
-    "Source: Klezmer on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Klezmer"
+    "https://www.wikidata.org/wiki/Q212944",
+    "https://fr.wikipedia.org/wiki/Klezmer",
+    "https://es.wikipedia.org/wiki/Klezmer",
+    "https://pt.wikipedia.org/wiki/Klezmer",
+    "https://de.wikipedia.org/wiki/Klezmer"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

@@ -55,5 +55,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:26:03Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A theatrical performance of the Peruvian Huayno dance.",
+    "why": "The movements, traditional Andean attire, and instrumentation (charango, guitar) are characteristic of the Huayno, a popular dance genre from the Peruvian Andes.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

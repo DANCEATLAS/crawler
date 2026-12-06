@@ -1,13 +1,72 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Both hands grip the supporting pole at regular intervals, actively pushing, pulling, and swinging to create vertical wave motions.",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Linear serpentine formation traversing streets, squares, or competition floors, executing spirals, whirlpools, and pillar encirclements.",
+      "hips_and_torso": "Flexible and engaged to support bending, twisting, and running during serpentine and spiral formations.",
+      "levels_and_jumps": "Ranges from low undulating waves to high acrobatic maneuvers where performers jump over dragon sections or stand on legs and shoulders.",
+      "partnering": "Close team coordination where adjacent dancers must synchronize their timing perfectly to avoid breaking the wave motion of the dragon body.",
+      "posture": "Athletic and upright with an active grip on vertical poles, requiring readiness for sudden lifts and swift directional changes.",
+      "signature_moves": [
+        {
+          "description": "A choreographed pattern where the dragon weaves through a designated spatial formation.",
+          "name": "Cloud Cave"
+        },
+        {
+          "description": "The dragon continually pursues a spherical object held by a leader, symbolizing the quest for wisdom.",
+          "name": "Dragon Chasing the Pearl"
+        }
+      ],
+      "tempo_feel": "Energetic and brisk, varying from stately processional pacing to rapid acrobatic snapping during competitions.",
+      "what_to_avoid": "Any mistiming or uncoordinated movement that breaks the smooth wave progression and spoils the performance."
+    },
+    "music_profile": {
+      "instruments": [
+        "gongs",
+        "platillos",
+        "tambores",
+        "drums"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "joyous",
+        "exciting",
+        "auspicious",
+        "bouncy"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Loud, energetic percussion featuring clashing cymbals, resonant gongs, and driving drums that dictate the synchronized movements of the dragon puppet.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Grip the pole with both hands at designated intervals along the dragon body.",
+        "Execute a vertical wave-like swing by lifting and lowering the pole in succession with adjacent dancers.",
+        "Travel in a synchronized serpentine path following the lead of the dragon head.",
+        "Execute spiral formations by running in circular loops to twist the dragon body."
+      ],
+      "formation": "Linear column of pole-holders forming a continuous serpentine path behind a head dancer and a pearl-runner.",
+      "level_notes": "Basic pole swinging and walking are simple to learn, but complex formations, speed agility, and acrobatic jumps require extensive team coordination and physical conditioning.",
+      "rhythm": "Driven by a steady, pulsing percussion beat from drums, gongs, and cymbals."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "9b8f6674bbab4ed17d01bf863b003564a758afe04332067fa5609ef4ea7336e4",
+  "fingerprint": "e2f72fbd1a41486428df7b2367aad9f15d0a258f45eaf9d119571b68539cf62d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +74,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific rhythmic meter and traditional percussion patterns are played during standard competition routines? Evidence needed: Musical transcriptions of competition percussion accompaniments."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +93,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact footwork patterns and lower-body weight shifts used by dragon dance team members while executing rapid spiral formations? Evidence needed: Instructional choreography manuals or video breakdown analyses of competitive dragon dance troupes."
     ]
   },
   "id": "atlas:dragon-dance",
@@ -45,8 +105,27 @@
   ],
   "music_options": [],
   "name": "Dragon Dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "96c7705888b15187",
+      "next_evidence": "Instructional choreography manuals or video breakdown analyses of competitive dragon dance troupes.",
+      "question": "What are the exact footwork patterns and lower-body weight shifts used by dragon dance team members while executing rapid spiral formations?",
+      "source": "https://en.wikipedia.org/wiki/Dragon_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Essential for teaching accurate locomotion to beginners without relying solely on upper-body pole manipulation."
+    },
+    {
+      "domain": "research",
+      "id": "fbaad0d07569eb39",
+      "next_evidence": "Musical transcriptions of competition percussion accompaniments.",
+      "question": "What specific rhythmic meter and traditional percussion patterns are played during standard competition routines?",
+      "source": "https://en.wikipedia.org/wiki/Dragon_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Allows composers and instructors to align training drills with authentic musical phrasing."
+    }
+  ],
+  "research_file": "research_results/dragon-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +137,12 @@
   "slug": "dragon-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Dragon_dance",
-    "https://asia-archive.si.edu/learn/for-educators/teaching-china-with-the-smithsonian/videos/dragon-dance/"
+    "https://www.wikidata.org/wiki/Q636304",
+    "https://es.wikipedia.org/wiki/Danza_del_dragón",
+    "https://fr.wikipedia.org/wiki/Danse_du_dragon",
+    "https://pt.wikipedia.org/wiki/Dança_do_dragão",
+    "https://de.wikipedia.org/wiki/Drachentanz"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

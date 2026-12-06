@@ -163,7 +163,7 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-04T20:16:25Z",
+  "asked_at": "2026-12-06T19:59:49Z",
   "window": {
    "start_s": 43,
    "end_s": 523,
@@ -177,11 +177,56 @@
     "counting": "1-2-3-4",
     "steps": [
      {
+      "t": "1:23",
+      "name": "Le Manu Samoa E",
+      "counts": "1-2-3-4",
+      "feet": "Wide stance, bent knees",
+      "body": "Four thigh slaps with hands, chanting"
+     },
+     {
+      "t": "1:33",
+      "name": "Foot lift and stomp",
+      "counts": "",
+      "feet": "Lift one foot in the air, then stomp back down into stance",
+      "body": "Fists up, aggressive facial expression"
+     },
+     {
+      "t": "1:41",
+      "name": "Show muscles",
+      "counts": "",
+      "feet": "Wide stance, bent knees",
+      "body": "Flex arms, show muscles, stare forward"
+     },
+     {
+      "t": "2:06",
+      "name": "Uo sau nei",
+      "counts": "",
+      "feet": "Wide stance, bent knees",
+      "body": "Arms out to sides, then flexing and punching"
+     },
+     {
+      "t": "2:34",
+      "name": "Ia e faatafa",
+      "counts": "",
+      "feet": "Shift weight, step aside",
+      "body": "Swinging arms, stepping away"
+     }
+    ],
+    "pattern": "The dance is performed as a sequential war challenge (Siva Tau) with vocal calls, slaps, stomps, and powerful arm gestures repeating in sections.",
+    "cannot_tell": "None",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
       "t": "1:14",
       "name": "Call out",
       "counts": "",
       "feet": "Feet apart, knees bent",
-      "body": "Arms raised above head, then brought down to chest level"
+      "body": "Arms raised above head, then brought down to chest"
      },
      {
       "t": "1:19",
@@ -194,7 +239,7 @@
       "t": "1:33",
       "name": "Stomp",
       "counts": "",
-      "feet": "Lift one foot in the air, then stomp it back down",
+      "feet": "Lift one foot in the air, then stomp it down firmly",
       "body": "Arms bent at elbows, fists clenched, moving in a rhythmic motion"
      },
      {
@@ -206,17 +251,18 @@
      },
      {
       "t": "3:20",
-      "name": "Arm strikes",
+      "name": "Forearm shield",
       "counts": "",
       "feet": "Feet apart, knees bent",
-      "body": "Arms bent at elbows, fists clenched, striking the air in front of the body"
+      "body": "Forearms held up in front of face, then brought down to chest"
      }
     ],
-    "pattern": "The dance consists of a series of rhythmic movements, including thigh slaps, stomps, and arm strikes, which are repeated throughout the performance.",
-    "cannot_tell": "The exact speed of the dance and the meaning of the words in the chant.",
+    "pattern": "The steps are performed in a sequence, starting with a call out, followed by thigh slaps, a stomp, a muscle display, and a forearm shield, which is then repeated.",
+    "cannot_tell": "The exact speed of the dance and the specific meaning of the Samoan words used in the chant.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "one_reading"
+  "status": "no_counts",
+  "likeness": 0.0
  }
 }

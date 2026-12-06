@@ -1,13 +1,100 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex hip isolations",
+          "Tight closed embrace endurance"
+        ],
+        "counts": "4 counts per measure, stepping on count 2",
+        "duration_minutes": "3",
+        "game_version": "Partner matching game stepping to guitar counts with maracas"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Sudden pivots",
+          "Deep knee bends",
+          "Rapid spins"
+        ],
+        "counts": "4 counts per cycle, stepping or swaying on beats 2 and 4",
+        "seated_version": "Seated upper-body sway with gentle arm extensions matching the slow 4/4 meter",
+        "standing_version": "Supported stationary weight shifts holding a stable chair back",
+        "tempo_and_range": "Reduced tempo with minimized lateral range"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Closed embrace (abrazo cerrado) for slow tempos or open embrace (abrazo abierto) for faster fusion styles",
+      "difficulty": "intermediate",
+      "footwork": "Three steps across four beats, stepping on beat two for traditional bolero-son or beat one for American rhythm",
+      "formation_and_space": "Partner dance executed either in place ('bailar en un solo ladrillo') or moving through open spatial figures",
+      "hips_and_torso": "Gentle lateral hip movement executed over the standing foot with no foot-flicks",
+      "levels_and_jumps": "Low level, grounded footwork with no jumps",
+      "partnering": "Close physical connection maintaining a shared axis and responsive lead-follow dynamic",
+      "posture": "Upright and relaxed torso, incorporating subtle Cuban hip motion (cuban motion)",
+      "signature_moves": [
+        {
+          "description": "Sensual stepping in place on a single imaginary floor tile during slow, intimate boleros",
+          "name": "Solo ladrillo step"
+        }
+      ],
+      "tempo_feel": "Slow, measured, and deeply sensual",
+      "what_to_avoid": "Avoid harsh, rigid posture, abrupt weight shifts, or exaggerated foot-flicks"
+    },
+    "music_profile": {
+      "instruments": [
+        "Guitar",
+        "Requinto",
+        "Piano",
+        "Bongos",
+        "Maracas",
+        "Claves",
+        "Güiro",
+        "Trumpet",
+        "Flute"
+      ],
+      "meter": "2/4 or 4/4",
+      "mood_keywords": [
+        "romantic",
+        "sensual",
+        "nostalgic",
+        "melancholic"
+      ],
+      "musical_form": "Strophic song form, frequently structured in four-line poetic stanzas",
+      "reference_recordings": [
+        {
+          "artist": "Pepe Sánchez",
+          "title": "Tristezas"
+        },
+        {
+          "artist": "Consuelo Velázquez",
+          "title": "Bésame Mucho"
+        }
+      ],
+      "rhythm_pattern": "Cinquillo and slow son-related syncopation",
+      "sound_description": "A slow, passionate song style driven by plucked acoustic guitars and gentle percussion like bongos and maracas, anchored by smooth, expressive vocal harmonies dealing with love and heartbreak.",
+      "tempo_bpm": "120",
+      "vocal_style": "Intimate, bright, and soft timbres with emotionally expressive phrasing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step on the left foot on the second beat of the measure",
+        "Transfer weight to the standing foot while executing a gentle lateral Cuban hip movement",
+        "Take remaining steps in accordance with the 4/4 or 2/4 meter without foot-flicks"
+      ],
+      "formation": "Partner dance in closed or open embrace",
+      "level_notes": "Emphasize internal connection, smooth weight transfer, and subtle hip motion rather than large traveling steps",
+      "rhythm": "Gentle Cuban rhythm in 2/4 or 4/4 time featuring syncopated phrasing"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "24d48d192d72eebad962a1f23694d03f1eedf549ffc662fa431b9ea997a2ea8c",
+  "fingerprint": "872c211d7c86c5a4ef440cc045813d657e32d5edb411f1f4bee9976cca1cfd2e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +102,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How do contemporary Cuban dance communities preserve the traditional closed-embrace style versus stage ballroom interpretations? Evidence needed: Field interviews with Santiago de Cuba dance instructors."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +130,18 @@
   ],
   "music_options": [],
   "name": "Bolero",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "8323d3bacea0f166",
+      "next_evidence": "Field interviews with Santiago de Cuba dance instructors.",
+      "question": "How do contemporary Cuban dance communities preserve the traditional closed-embrace style versus stage ballroom interpretations?",
+      "source": "https://en.wikipedia.org/wiki/Bolero",
+      "status": "candidate_unreviewed",
+      "why_needed": "Ensures authentic community representation without over-standardizing through international competition norms."
+    }
+  ],
+  "research_file": "research_results/bolero.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +153,14 @@
   "slug": "bolero",
   "sources": [
     "https://en.wikipedia.org/wiki/Bolero",
-    "https://ich.unesco.org/en/RL/bolero-identity-emotion-and-poetry-turned-into-song-01990"
+    "https://www.wikidata.org/wiki/Q15830404",
+    "https://es.wikipedia.org/wiki/Bolero",
+    "https://fr.wikipedia.org/wiki/Boléro_cubain",
+    "https://pt.wikipedia.org/wiki/Bolero",
+    "https://de.wikipedia.org/wiki/Bolero_(Musikstil)",
+    "https://ich.unesco.org/en/RL/01990",
+    "https://archive.org/details/dancesongsofnati00marz",
+    "https://archive.org/details/b47857523"
   ],
   "state": "researching",
   "video_evidence": []

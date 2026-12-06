@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "indoor hall with wooden flooring and a chandelier, audience seated around the dance floor watching a performance",
   "dancers": "one man and one woman, as a couple",
@@ -54,5 +54,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:22:05Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "Argentine tango performance",
+    "why": "The video features a couple performing Argentine tango in a closed embrace with bandoneon music, which is distinct from the folk dance Gato.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Tango couple dance performance",
+    "why": "The video shows a tango dance performance by Michael Nadtochi and Elvira Lambo to bandoneon music, sharing no features with the Argentine folk dance Gato.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

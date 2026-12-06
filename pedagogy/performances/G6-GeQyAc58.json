@@ -52,5 +52,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:27:47Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A solo performance of the traditional Kazakh Kara Jorga dance.",
+    "why": "The dancer's movements, traditional attire, and the dombra music align with the description of Kara Jorga as a horse-miming dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

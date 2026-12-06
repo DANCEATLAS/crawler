@@ -1,6 +1,6 @@
 # Alegrías — episode pack
 
-*Status: draft · built 2026-12-02 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed)
 
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Salida (entrance)
 NARRATION: Paseo (walkaround)
-NARRATION: Count it: 7-8-9-10-1-2.
+NARRATION: Count it: 1-2-3-4-5-6-7-8-9-10-1-2.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -105,7 +105,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 7-8-9-10-1-2. The meter is 12-beat cycle.
+NARRATION: Count: 1-2-3-4-5-6-7-8-9-10-1-2. The meter is 12-beat cycle.
 NARRATION: Rhythm pattern: 1 2 [3] 4 5 [6] 7 [8] 9 [10] 11 [12].
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -120,7 +120,7 @@ NARRATION: Drill: Clapping the 12-beat cycle
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 7-8-9-10-1-2 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8-9-10-1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Silencio (adagio section)
@@ -128,7 +128,7 @@ NARRATION: Step 4: Castellana (upbeat section)
 NARRATION: Drill: Walking to the beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 7-8-9-10-1-2 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8-9-10-1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -139,15 +139,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: letting the skirt drop or holding it incorrectly
 NARRATION: Teachers of this dance warn against: el codo hacia dentro que no se nos quede aquí atrás
+NARRATION: Teachers of this dance warn against: letting the skirt drop or holding it incorrectly
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Arm and hand movements performed while seated · For children: Rhythmic clapping game based on the 12-beat cycle
 MUSIC: silence
 OPTIONS: Seated or supported option: Arm and hand movements performed while seated · For children: Rhythmic clapping game based on the 12-beat cycle (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 7-8-9-10-1-2.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10-1-2.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 145 bpm
@@ -177,7 +177,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 7-8-9-10-1-2. The meter is 12-beat cycle.
+NARRATION: Count: 1-2-3-4-5-6-7-8-9-10-1-2. The meter is 12-beat cycle.
 NARRATION: Rhythm pattern: 1 2 [3] 4 5 [6] 7 [8] 9 [10] 11 [12].
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -191,7 +191,7 @@ NARRATION: Drill: Coordinating arms with the walk
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 7-8-9-10-1-2 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8-9-10-1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Zapateado: Intricate, rhythmic foot tapping
@@ -200,7 +200,7 @@ NARRATION: Drill: Practicing the paseo sequence
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 7-8-9-10-1-2 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8-9-10-1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -211,15 +211,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: letting the skirt drop or holding it incorrectly
 NARRATION: Teachers of this dance warn against: el codo hacia dentro que no se nos quede aquí atrás
+NARRATION: Teachers of this dance warn against: letting the skirt drop or holding it incorrectly
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Arm and hand movements performed while seated · For children: Rhythmic clapping game based on the 12-beat cycle
 MUSIC: silence
 OPTIONS: Seated or supported option: Arm and hand movements performed while seated · For children: Rhythmic clapping game based on the 12-beat cycle (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 7-8-9-10-1-2.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10-1-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance space
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 145 bpm
@@ -249,7 +249,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 7-8-9-10-1-2. The meter is 12-beat cycle.
+NARRATION: Count: 1-2-3-4-5-6-7-8-9-10-1-2. The meter is 12-beat cycle.
 NARRATION: Rhythm pattern: 1 2 [3] 4 5 [6] 7 [8] 9 [10] 11 [12].
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -263,7 +263,7 @@ NARRATION: Drill: Basic tap patterns
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 7-8-9-10-1-2 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8-9-10-1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Zapateado: Intricate, rhythmic foot tapping
@@ -272,7 +272,7 @@ NARRATION: Drill: Syncing footwork to the 12-beat cycle
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 7-8-9-10-1-2 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8-9-10-1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -283,15 +283,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: letting the skirt drop or holding it incorrectly
 NARRATION: Teachers of this dance warn against: el codo hacia dentro que no se nos quede aquí atrás
+NARRATION: Teachers of this dance warn against: letting the skirt drop or holding it incorrectly
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Arm and hand movements performed while seated · For children: Rhythmic clapping game based on the 12-beat cycle
 MUSIC: silence
 OPTIONS: Seated or supported option: Arm and hand movements performed while seated · For children: Rhythmic clapping game based on the 12-beat cycle (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 7-8-9-10-1-2.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8-9-10-1-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance space
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 145 bpm
@@ -331,9 +331,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 7-8-9-10-1-2
+Counting: 1-2-3-4-5-6-7-8-9-10-1-2
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
-Cues: paso delante; paso detrs; y giro; accent it goes; keep the skirts here; change direction; y un dos; tres cuatro cinco seis; golpe tacn planta
-Common mistakes the studied teachers name: letting the skirt drop or holding it incorrectly; el codo hacia dentro que no se nos quede aquí atrás
+Cues: y un dos; tres cuatro cinco seis; golpe tacn planta; paso delante; paso detrs; y giro; accent it goes; keep the skirts here; change direction
+Common mistakes the studied teachers name: el codo hacia dentro que no se nos quede aquí atrás; letting the skirt drop or holding it incorrectly
 
 Sources (5): https://en.wikipedia.org/wiki/Alegr%C3%ADas; https://www.wikidata.org/wiki/Q2164055; https://es.wikipedia.org/wiki/Alegría_(flamenco); https://de.wikipedia.org/wiki/Alegría_(Flamenco); https://it.wikipedia.org/wiki/Alegrías

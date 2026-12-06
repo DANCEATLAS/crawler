@@ -1,13 +1,63 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Clockwise circumambulation of the throne; 3x3 grid (rakit tiga-tiga)",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "kethuk",
+        "kenong",
+        "gong",
+        "kemanak",
+        "kendhang ketipung",
+        "gendhing"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "sacred",
+        "refined",
+        "solemn"
+      ],
+      "musical_form": "gendhing with long structures",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A refined, choral-led soundscape dominated by the resonance of colotomic gongs and the rhythmic precision of kemanak and drums.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "sindhenan lampah sekar (choral)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Single file entry",
+        "Clockwise circumambulation",
+        "Formation into 3x3 grid"
+      ],
+      "formation": "3x3 grid (rakit tiga-tiga)",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "d148100725179de42404ba9c378e4cf1ab17d14115a3cac039b43be7e99cf2e3",
+  "fingerprint": "4e9d254f114c5e3e53ad1b75a24b69f0f7f161adcb39ebcc8e01d431ca4d57e1",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +65,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there non-sacred, secularized versions of Bedhaya that allow for pedagogical documentation? Evidence needed: Documentation of 'artistic performance' Bedhaya variants."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,8 +94,18 @@
   ],
   "music_options": [],
   "name": "Bedhaya",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "3399b11d1d0410cf",
+      "next_evidence": "Documentation of 'artistic performance' Bedhaya variants.",
+      "question": "Are there non-sacred, secularized versions of Bedhaya that allow for pedagogical documentation?",
+      "source": "https://en.wikipedia.org/wiki/Bedhaya",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources indicate that sacred versions are restricted, but mention that more accessible forms have become popular."
+    }
+  ],
+  "research_file": "research_results/bedhaya.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +117,10 @@
   "slug": "bedhaya",
   "sources": [
     "https://en.wikipedia.org/wiki/Bedhaya",
-    "https://asiasociety.org/new-york/introduction-courtly-dances-java"
+    "https://www.wikidata.org/wiki/Q2289286",
+    "https://fr.wikipedia.org/wiki/Bedhaya"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/PSHES_NP49I.json",

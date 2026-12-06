@@ -1,13 +1,98 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "fast urban foot drags on rough surfaces",
+          "aggressive close embrace holds"
+        ],
+        "counts": "Simple 1-2 count matching the basic percussion.",
+        "duration_minutes": "3",
+        "game_version": "A rhythmic call-and-response game mimicking the ferrinho scrape and stepping to a slow beat."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "deep knee flexions",
+          "fast pivoting",
+          "loss of balance"
+        ],
+        "counts": "2-beat count marked by gentle foot taps.",
+        "seated_version": "Seated edge of chair, performing alternating heel taps and gentle knee presses to the two-beat rhythm.",
+        "standing_version": "Supported standing version near a barre or sturdy chair, focusing on gentle weight shifts without deep knee flexion.",
+        "tempo_and_range": "Reduced tempo (andante) and minimized range of motion in knees and torso."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Partners embrace each other with one arm while holding hands together with the other arm.",
+      "difficulty": "intermediate",
+      "footwork": "Rural style: feet lift off the ground. Urban style: feet drag on the ground.",
+      "formation_and_space": "Couple dance, danced in close embrace, though solo dancing is also practiced.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Close embrace with one arm and joined hands with the other.",
+      "posture": "Rural style: bodies slightly inclined forward with shoulder contact. Urban style: bodies more vertical with chest contact.",
+      "signature_moves": [
+        {
+          "description": "Rapid, strong alternating flexions of each knee marking the beats of the rhythm.",
+          "name": "Alternating Knee Flexions"
+        }
+      ],
+      "tempo_feel": "Fast and accented, marked by strong inflexions.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "diatonic accordion (gaita)",
+        "ferrinho",
+        "bass guitar",
+        "electric guitar",
+        "drum set",
+        "synthesizer"
+      ],
+      "meter": "2-beat",
+      "mood_keywords": [
+        "vivace",
+        "animated",
+        "joyful",
+        "resilient",
+        "expressive"
+      ],
+      "musical_form": "Strophes alternating with a refrain, punctuated by accordion solos",
+      "reference_recordings": [
+        {
+          "artist": "Os Tubarões",
+          "title": "Djonsinho Cabral"
+        },
+        {
+          "artist": "Bulimundo",
+          "title": "Sant’ Antoni la Belêm"
+        }
+      ],
+      "rhythm_pattern": "Driven by the rhythmic model played on the ferrinho (scraped iron rod)",
+      "sound_description": "A high-energy, driving interplay between the diatonic accordion's ascending and descending melodic lines and the rapid metallic scrape of the ferrinho, maintaining a strict two-beat pulse.",
+      "tempo_bpm": "variable from andante to vivace",
+      "vocal_style": "Monotonic singing with occasional sforzando technique on prolonged notes"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Embrace partner with one arm and hold hands with the other hand.",
+        "Execute rapid, alternating knee flexions to mark the two-beat rhythm.",
+        "Step with feet lifting off the ground (rural style) or dragging (urban style)."
+      ],
+      "formation": "Couple dance or solo",
+      "level_notes": "Beginners start with basic knee flexions to the ferrinho beat before integrating upper body posture and foot drag.",
+      "rhythm": "2-beat rhythm with variable tempo from andante to vivace"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "72898cec55513fc9c78c2f7bb2aaacc67ee1a00d7db3c7066b3245949129997e",
+  "fingerprint": "f9ce9d07637b366e021ded9ad2f7298203443285f2d2d35d9a344d8b89a05047",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +100,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How are the precise micro-timing deviations between the accordion bass hand and the ferrinho rhythmic pattern executed by master players? Evidence needed: Acoustic analysis studies of traditional gaita and ferrinho recordings."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +118,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific visual angle or framing best captures the nuanced difference between the rural foot-lift and the urban foot-drag in funaná dancing? Evidence needed: Detailed videographic breakdown of traditional Santiago versus urban Praia couple dancing."
     ]
   },
   "id": "atlas:funana",
@@ -45,8 +130,27 @@
   ],
   "music_options": [],
   "name": "Funaná",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "2d5a6c24dbea1a97",
+      "next_evidence": "Detailed videographic breakdown of traditional Santiago versus urban Praia couple dancing.",
+      "question": "What specific visual angle or framing best captures the nuanced difference between the rural foot-lift and the urban foot-drag in funaná dancing?",
+      "source": "https://en.wikipedia.org/wiki/Funan%C3%A1",
+      "status": "candidate_unreviewed",
+      "why_needed": "Essential for training computer vision models or instructors to distinguish variant-specific footwork from video."
+    },
+    {
+      "domain": "research",
+      "id": "de8218b068cfc544",
+      "next_evidence": "Acoustic analysis studies of traditional gaita and ferrinho recordings.",
+      "question": "How are the precise micro-timing deviations between the accordion bass hand and the ferrinho rhythmic pattern executed by master players?",
+      "source": "https://en.wikipedia.org/wiki/Funan%C3%A1",
+      "status": "candidate_unreviewed",
+      "why_needed": "To enable accurate musical synthesis and automated rhythm evaluation for learners."
+    }
+  ],
+  "research_file": "research_results/funana.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +162,9 @@
   "slug": "funana",
   "sources": [
     "https://en.wikipedia.org/wiki/Funan%C3%A1",
-    "https://cabo-verde.com/en/funana-cape-verdes-national-heritage/"
+    "https://www.wikidata.org/wiki/Q3090876",
+    "https://pt.wikipedia.org/wiki/Funaná",
+    "https://fr.wikipedia.org/wiki/Funaná"
   ],
   "state": "researching",
   "video_evidence": []

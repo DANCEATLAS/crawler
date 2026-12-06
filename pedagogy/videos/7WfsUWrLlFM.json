@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The teacher provides detailed technical explanations of body mechanics and weight distribution. He uses a methodical approach, breaking down complex movements into smaller, manageable components.",
   "language": "English",
@@ -173,5 +173,25 @@
   ],
   "distinctive_method": "The teacher emphasizes the importance of the 'control point' in weight transfer, which is a specific and nuanced approach to tango technique."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:22:02Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "Argentine Tango technique lesson",
+    "why": "The video teaches Argentine Tango technique by an instructor nicknamed 'El Gato', not the Argentine folk dance Gato.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "An Argentine tango technique lesson",
+    "why": "The video is an online tango lesson by instructor Michael 'El Gato' Nadtochi, not the Argentine folk dance Gato.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

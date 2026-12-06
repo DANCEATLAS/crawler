@@ -1,18 +1,18 @@
 # Active Profile readiness
 
-Evaluated 2026-12-05. No model calls; existing budgets unchanged.
+Evaluated 2026-12-06. No model calls; existing budgets unchanged.
 
-1,731 dossiers; 0 ready for activation; 0 running interactive experiences.
+1,744 dossiers; 0 ready for activation; 0 running interactive experiences.
 
 ## Missing work across the catalogue
 
 | Work stream | Profiles with gaps |
 |---|---:|
-| research | 1721 |
-| video | 1658 |
-| rights | 1731 |
-| review | 1731 |
-| platform | 1731 |
+| research | 1734 |
+| video | 1667 |
+| rights | 1744 |
+| review | 1744 |
+| platform | 1744 |
 
 Technology evidence needing recheck: video_learning, pose_feedback, live_interaction, social_sync, spatial_delivery, music_rights
 

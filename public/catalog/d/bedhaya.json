@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bedhaya",
  "name": "Bedhaya",
- "state": "listed",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -12,11 +12,13 @@
   "name": "Bedhaya",
   "country": "Indonesia",
   "country_code": "ID",
+  "flag_emoji": "🇮🇩",
   "region": "Central Java",
+  "family": "classical-court",
   "era": "Modern form traditionally dated to Sultan Agung of Mataram (r. 1613-1645)",
-  "tagline": "Sacred Javanese court dance of refined alus character",
-  "profile": "The bedhaya is a sacred, ritualized Javanese court dance associated with the royal palaces of Yogyakarta and Surakarta (Wikipedia). Along with the srimpi, it epitomized the elegant (alus) character of the royal court and became an important symbol of the ruler's power. It is performed by nine female dancers, relatives or wives of the Susuhunan, before a private audience. The modern form is traditionally dated to the court of Sultan Agung of Mataram, though it was not clearly documented until the late 18th century. Origin myths involve either a Hindu deity creating the nine dancers or Kanjeng Ratu Kidul, Goddess of the Southern Sea.",
-  "insight": "The bedhaya takes distinct forms in each court city - the Bedhaya Ketawang of Surakarta and the Bedhaya Semang of Yogyakarta, the latter unperformed for over two decades (Wikipedia).",
+  "tagline": "Sacred Javanese court dance performed by nine women to symbolize royal power.",
+  "profile": "Bedhaya is a sacred, ritualized Javanese court dance performed by nine women in the royal palaces of Surakarta and Yogyakarta. It embodies the refined alus character of the royal court and serves as a symbolic representation of the ruler's power. The dance is deeply connected to Javanese mythology, specifically the legend of the Goddess of the Southern Sea, Ratu Kidul.",
+  "insight": "Nine dancers move in a 3x3 grid, representing desire, chakras, and limbs, while performing in a pendhapa hall to honor the Susuhunan and the Goddess of the Southern Sea.",
   "aliases": [
    "Bedoyo",
    "Bedaya",
@@ -35,14 +37,17 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Bedhaya",
-   "https://asiasociety.org/new-york/introduction-courtly-dances-java"
+   "https://asiasociety.org/new-york/introduction-courtly-dances-java",
+   "https://www.wikidata.org/wiki/Q2289286",
+   "https://fr.wikipedia.org/wiki/Bedhaya"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bedhaya",
+  "wikidata_qid": "Q2289286",
   "unesco": false,
   "hero_video_youtube_id": "tWWyvOmjs6Q",
   "lat": -7.57,
   "lng": 110.82,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_albums": [
    {
@@ -52,186 +57,349 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.7,
+  "last_researched_at": "2026-12-06T19:22:13Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Bedhaya is a highly ritualized dance form originating from the royal courts of Central Java, Indonesia. Historically associated with the palaces of Surakarta and Yogyakarta, it serves as a physical manifestation of the ruler's authority and spiritual legitimacy. The dance is performed by nine female dancers, traditionally relatives or wives of the Susuhunan, who move with a refined, deliberate grace known as alus. This aesthetic quality is central to Javanese court culture, emphasizing control, elegance, and emotional restraint. The performance takes place within a pendhapa, a traditional open-air pavilion characterized by its pillared structure and peaked roof, where the monarch observes from a central throne.\n\nThe choreography is structured into three distinct sections. In each, the dancers emerge from a private room, approach the throne in a single file, perform their movements, and retreat in a similar fashion. The spatial path involves circumambulating the throne in a clockwise direction, a practice rooted in Buddhist and Shaivist traditions of veneration. The dancers are assigned specific roles—representing human desire, the head, the neck, the chest, the lower spine, and the four limbs—which dictate their positions within the shifting geometric patterns. By the final section, the dancers arrange themselves into a 3x3 grid, known as rakit tiga-tiga, symbolizing completion and perfection.\n\nMythological origins of the Bedhaya are diverse, often linking the dance to a divine encounter. One narrative suggests the dance was created by a Hindu deity, while another posits that the Goddess of the Southern Sea, Kanjeng Ratu Kidul, performed it for a Mataram dynasty founder. Consequently, the dance is treated with extreme reverence. In the case of the Bedhaya Ketawang in Surakarta, the performance is restricted to the anniversary of the Susuhunan’s accession. Rehearsals are limited to a 35-day cycle, coinciding with the Javanese calendar day of Thursday Kliwon. These sessions require strict ritual preparation, including fasting and the application of turmeric paste (borèh) to the dancers' skin.\n\nMusic for the Bedhaya is characterized by a choral style known as sindhenan lampah sekar, featuring both male and female voices. In Surakarta, the accompaniment is minimalist, relying on colotomic instruments like the kethuk, kenong, and gong, alongside the kemanak and drums. The literary content of the songs is often composed in the form of a wangsalan, or poetic riddle, frequently exploring themes of love and longing. Because the text is considered sacred, copyists are required to insert intentional errors to prevent the creation of an exact, literal duplicate of the original manuscript. This practice, alongside the physical requirements of the dance, underscores the Bedhaya's role as a living, protected link to Javanese history and cosmology.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3504,
+    "height": 2336,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "description": "bali ubud danseur"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/COLLECTIE_TROPENMUSEUM_Bedoyo_danseressen_aan_het_hof_van_de_Susuhunan_van_Solo_Soerakarta_TMnr_60001443.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/58/COLLECTIE_TROPENMUSEUM_Bedoyo_danseressen_aan_het_hof_van_de_Susuhunan_van_Solo_Soerakarta_TMnr_60001443.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 700,
+    "height": 514,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Bedoyo_danseressen_aan_het_hof_van_de_Susuhunan_van_Solo_Soerakarta_TMnr_60001443.jpg",
+    "description": "Foto. Bedoyo danseressen aan het hof van de Susuhunan van Solo, Soerakarta"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/COLLECTIE_TROPENMUSEUM_Bedoyo_dansvoorstelling_tijdens_het_huwelijk_van_Hoesein_Djajadiningrat_en_Partini_in_de_kraton_van_Prang_Wedono_%28Mangkoe_Negoro_VII%29_de_vader_van_de_bruid_Solo_TMnr_60020674.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c7/COLLECTIE_TROPENMUSEUM_Bedoyo_dansvoorstelling_tijdens_het_huwelijk_van_Hoesein_Djajadiningrat_en_Partini_in_de_kraton_van_Prang_Wedono_%28Mangkoe_Negoro_VII%29_de_vader_van_de_bruid_Solo_TMnr_60020674.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 700,
+    "height": 432,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Bedoyo_dansvoorstelling_tijdens_het_huwelijk_van_Hoesein_Djajadiningrat_en_Partini_in_de_kraton_van_Prang_Wedono_%28Mangkoe_Negoro_VII%29_de_vader_van_de_bruid_Solo_TMnr_60020674.jpg",
+    "description": "Bedoyo dance performance at the wedding of Hoesein Djajadiningrat and Partini in the palace of Prang Wedono (Mangkoe Negoro VII), the father of the bride, at Solo"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/COLLECTIE_TROPENMUSEUM_Bedoyo_danseressen_aan_het_hof_van_de_sultan_van_Yogyakarta_TMnr_3728-444.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7f/COLLECTIE_TROPENMUSEUM_Bedoyo_danseressen_aan_het_hof_van_de_sultan_van_Yogyakarta_TMnr_3728-444.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 800,
+    "height": 556,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "F.C. Wilsen (Tekenaar). / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Bedoyo_danseressen_aan_het_hof_van_de_sultan_van_Yogyakarta_TMnr_3728-444.jpg",
+    "description": "Litho. De litho is gemaakt naar een tekening van F.C. Wilsen. Pagina 7 van de map \"De Indische Archipel\", Den Haag, 1865-1876, met daarin 24 kleurenlitho's, van objectnr. 3728-430 t/m 3728-479.. Bedoyo danseressen aan het hof van de sultan van Yogyakarta"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Tari_Lengger.jpg/1280px-Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3704,
+    "height": 2479,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Haridi123 / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Lengger.jpg",
+    "description": "kesenian khas kabupaten wonosobo salah satunya adalah Tari lengger. kesenian ini hampir dimainkan di dalam berbagai acara budaya di setiap daerah di Wonosobo"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Seni_Tari_Piring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Seni_Tari_Piring.jpg/1280px-Seni_Tari_Piring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3648,
+    "height": 2432,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Goverment of Jakarta Special Capital Region / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASeni_Tari_Piring.jpg",
+    "description": "Seni Tari Piring"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Sendratari_gandrung_sewu_banyuwangi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sendratari_gandrung_sewu_banyuwangi.jpg/1280px-Sendratari_gandrung_sewu_banyuwangi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 6000,
+    "height": 4000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Ferry pepenk / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASendratari_gandrung_sewu_banyuwangi.jpg",
+    "description": "Tari Gandrung sendiri merupakan tarian khas Banyuwangi yang telah ditetapkan sebagai Warisan Budaya Tak Benda Indonesia. Disebut Gandrung Sewu karena dibawakan oleh seribu lebih penari Gandrung. \nEvent ini masuk dalam \"10 Best Calendar of Event Wonderful Indonesia\" Kemenpar. Artinya, Gandrung Sewu dinilai layak menjadi satu dari 10 terbaik atraksi wisata Indonesia.\nPada saat ini Gandrung Sewu suda"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Tari_Saman_di_TMII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Tari_Saman_di_TMII.jpg/1280px-Tari_Saman_di_TMII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3000,
+    "height": 2000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Herusutimbul / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Saman_di_TMII.jpg",
+    "description": "Tari Saman yg merupakan Tari dari daerah Aceh diperagakan pelajar Jakarta dalam peringatan Ulang tahun TMII"
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Performance and rehearsal are subject to strict taboos, including specific calendar dates, fasting, and ritual purification.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-10-31T16:39:52Z",
    "soft_fail": []
   },
-  "tutorials": [
-   {
-    "youtube_id": "PSHES_NP49I",
-    "title": "Tutorial Tari Bedhaya Naradipta",
-    "channel": "mataya official",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "serimpi",
    "gambyong",
    "javanese-dance"
   ]
  },
- "lessons": [
-  {
-   "youtube_id": "PSHES_NP49I",
-   "url": "https://www.youtube.com/watch?v=PSHES_NP49I",
-   "title": "Tutorial Tari Bedhaya Naradipta",
-   "channel": "mataya official",
-   "analysed_on": "2026-11-29",
-   "level": "intermediate",
-   "language": "Indonesian",
-   "parts": [
-    {
-     "t": "0:05",
-     "seconds": 5,
-     "segment": "intro",
-     "note": "Introduction to the dance tutorial"
-    },
-    {
-     "t": "0:33",
-     "seconds": 33,
-     "segment": "full_demo",
-     "note": "Demonstration of movement sequence holding sash and scarf"
-    }
-   ],
-   "steps": [
-    {
-     "name": "tumpang tali sembahan",
-     "description": "holding scarf while performing basic upper body movement"
-    },
-    {
-     "name": "lara sawit",
-     "description": "encot dua kali movement sequence"
-    },
-    {
-     "name": "sindhet",
-     "description": "transitional dance movement"
-    },
-    {
-     "name": "usap ukel karno",
-     "description": "right-left movement keeping sampur"
-    },
-    {
-     "name": "lara sukar sih",
-     "description": "continuing movement with sampur"
-    },
-    {
-     "name": "kembang pepe",
-     "description": "flower-like hand movement with scarf"
-    },
-    {
-     "name": "lembehan wutuh",
-     "description": "full waving arm movement with cloth tied on chest"
-    }
-   ],
-   "cues": [
-    "tumpang tali sembahan",
-    "lara sawit",
-    "sindhet",
-    "usap ukel karno",
-    "lara sukar sih",
-    "kembang pepe",
-    "lembehan wutuh"
-   ],
-   "teacher_style": "The instructor speaks calmly in Indonesian, enumerating step names sequentially while performing full-body demonstrations outdoors. She narrates the sequence and body orientations without breaking into counts or direct pedagogical breakdown.",
-   "distinctive_method": "listing and demonstrating each traditional Javanese dance sequence by its classical name while performing continuously without verbal count structure.",
-   "what_works": [
-    "clear naming of each movement sequence",
-    "steady continuous demonstration"
-   ],
-   "what_hinders": [
-    "no slow-motion breakdown or count-ins",
-    "only spoken sequence names without technical guidance"
-   ],
-   "evidence": [
-    {
-     "start_s": 5,
-     "end_s": 15,
-     "topic": "teaching",
-     "observation": "Instructor standing outdoors in traditional white dance attire, speaking to camera.",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "exact footwork details due to long attire",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 33,
-     "end_s": 55,
-     "topic": "movement",
-     "observation": "Demonstrating upper body movements with sampur scarf outdoors.",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "precise weight transfer on gravel ground",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "tWWyvOmjs6Q",
-   "url": "https://www.youtube.com/watch?v=tWWyvOmjs6Q",
-   "analysed_on": "2026-11-25",
-   "observation": {
-    "setting": "Traditional wooden Indonesian hall with carved pillars, decorated with scattered flower petals on the floor",
-    "dancers": "Group of 9 female dancers",
-    "formation_and_space": "Group starts kneeling in lines facing away, then rises to travel in coordinated lines and formations across the stage",
-    "posture": "Upright erect torso when standing, lower back arched; bent knees in low stances and kneeling positions",
-    "footwork": "Gliding steps, small weight shifts, and low kneeling or squatting transitions in sync with the beat; precise foot placement obscured by long skirts",
-    "arms_and_hands": "Fluid expressive arm gestures, graceful wrist rolls, and long sashes draped over arms being manipulated during turns and poses",
-    "hips_and_torso": "Subtle torso sways, graceful tilts, and controlled upper body movements",
-    "partnering": "None, group ensemble choreography",
-    "levels_jumps_turns": "Transitions between kneeling on the floor, low squats, and standing levels; graceful turns without jumps",
-    "costume_and_props": "Traditional Javanese attire including batik patterned lower garments, dark strapless tops with gold ornamentation, ornate golden headpieces with floral elements, arm cuffs, and shoulder sashes",
-    "cannot_infer": "Precise footwork details and exact weight transfer are obscured by long floor-length skirts and camera angles.",
-    "music_heard": {
-     "instruments": [
-      "gamelan percussion ensemble",
-      "strings"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 8,
-      "end_s": 24,
-      "what": "Dancers kneeling in unison facing backward with heads bowed to the floor, slowly rising their arms outward."
-     },
-     {
-      "start_s": 42,
-      "end_s": 53,
-      "what": "Dancers standing in a horizontal line, facing forward with arms held low at the sides, executing gentle swaying hand gestures."
-     },
-     {
-      "start_s": 131,
-      "end_s": 144,
-      "what": "Dancers moving in a staggered group formation while manipulating sashes on their arms with controlled upper body postures."
-     },
-     {
-      "start_s": 224,
-      "end_s": 238,
-      "what": "Dancers in low stances moving gracefully around wooden pillars with synchronized arm and hand movements."
-     }
-    ]
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance is traditionally dated to the reign of Sultan Agung of Mataram (1613–1645), though documentation only appears in the late 18th century. Some steps are theorized to date back to the 3rd century, with roots in the Majapahit Empire.",
+   "how_it_is_danced": "Performed by nine women in a pendhapa, the dance follows a three-part structure involving single-file entry, clockwise circumambulation of the throne, and complex geometric formations, culminating in a 3x3 grid.",
+   "music_and_instruments": "Accompanied by sindhenan lampah sekar (choral singing). Surakarta performances use kethuk, kenong, gong, kemanak, and drums (kendhang ketipung and gendhing).",
+   "costume_and_setting": "Dancers wear bridal dress (dodot) and apply turmeric (borèh) to their upper bodies. The setting is a pendhapa with the ruler seated on a central throne.",
+   "occasions_and_meaning": "A sacred ritual symbolizing royal power and the relationship between the ruler and the Goddess of the Southern Sea. Performed annually in Surakarta on the anniversary of the Susuhunan's accession.",
+   "notable_figures": "Sultan Agung of Mataram, Kanjeng Ratu Kidul (mythological figure), Susuhunan of Surakarta.",
+   "regional_variants": "Bedhaya Ketawang (Surakarta) and Bedhaya Semang (Yogyakarta).",
+   "lineage": "Related to the Srimpi court dance."
+  },
+  "claims": [
+   {
+    "text": "The Bedhaya is a sacred, ritualized dance associated with the royal palaces of Yogyakarta and Surakarta.",
+    "source": "https://en.wikipedia.org/wiki/Bedhaya"
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "text": "The Bedhaya Ketawang is performed annually in Surakarta to commemorate the Susuhunan's ascension.",
+    "source": "https://en.wikipedia.org/wiki/Bedhaya"
+   },
+   {
+    "text": "The modern form of the dance is traditionally dated to the court of Sultan Agung of Mataram.",
+    "source": "https://en.wikipedia.org/wiki/Bedhaya"
+   },
+   {
+    "text": "The dancers perform in a 3x3 grid formation in the final section of the dance.",
+    "source": "https://en.wikipedia.org/wiki/Bedhaya"
+   },
+   {
+    "text": "Rehearsals for the Bedhaya Ketawang are restricted to a 35-day cycle.",
+    "source": "https://en.wikipedia.org/wiki/Bedhaya"
+   },
+   {
+    "text": "Intentional errors are inserted into the copied text of the dance to avoid literal reproduction of the sacred material.",
+    "source": "https://en.wikipedia.org/wiki/Bedhaya"
    }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Bali-Danse 0710a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3504,
+    "height": 2336,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Yves Picq http://veton.picq.fr",
+    "description": "bali ubud danseur",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:COLLECTIE TROPENMUSEUM Bedoyo danseressen aan het hof van de Susuhunan van Solo Soerakarta TMnr 60001443.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/COLLECTIE_TROPENMUSEUM_Bedoyo_danseressen_aan_het_hof_van_de_Susuhunan_van_Solo_Soerakarta_TMnr_60001443.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/58/COLLECTIE_TROPENMUSEUM_Bedoyo_danseressen_aan_het_hof_van_de_Susuhunan_van_Solo_Soerakarta_TMnr_60001443.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 700,
+    "height": 514,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Unknown authorUnknown author",
+    "description": "Foto. Bedoyo danseressen aan het hof van de Susuhunan van Solo, Soerakarta",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Bedoyo_danseressen_aan_het_hof_van_de_Susuhunan_van_Solo_Soerakarta_TMnr_60001443.jpg",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:COLLECTIE TROPENMUSEUM Bedoyo dansvoorstelling tijdens het huwelijk van Hoesein Djajadiningrat en Partini in de kraton van Prang Wedono (Mangkoe Negoro VII) de vader van de bruid Solo TMnr 60020674.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/COLLECTIE_TROPENMUSEUM_Bedoyo_dansvoorstelling_tijdens_het_huwelijk_van_Hoesein_Djajadiningrat_en_Partini_in_de_kraton_van_Prang_Wedono_%28Mangkoe_Negoro_VII%29_de_vader_van_de_bruid_Solo_TMnr_60020674.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c7/COLLECTIE_TROPENMUSEUM_Bedoyo_dansvoorstelling_tijdens_het_huwelijk_van_Hoesein_Djajadiningrat_en_Partini_in_de_kraton_van_Prang_Wedono_%28Mangkoe_Negoro_VII%29_de_vader_van_de_bruid_Solo_TMnr_60020674.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 700,
+    "height": 432,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Unknown authorUnknown author",
+    "description": "Bedoyo dance performance at the wedding of Hoesein Djajadiningrat and Partini in the palace of Prang Wedono (Mangkoe Negoro VII), the father of the bride, at Solo",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Bedoyo_dansvoorstelling_tijdens_het_huwelijk_van_Hoesein_Djajadiningrat_en_Partini_in_de_kraton_van_Prang_Wedono_%28Mangkoe_Negoro_VII%29_de_vader_van_de_bruid_Solo_TMnr_60020674.jpg",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:COLLECTIE TROPENMUSEUM Bedoyo danseressen aan het hof van de sultan van Yogyakarta TMnr 3728-444.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/COLLECTIE_TROPENMUSEUM_Bedoyo_danseressen_aan_het_hof_van_de_sultan_van_Yogyakarta_TMnr_3728-444.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7f/COLLECTIE_TROPENMUSEUM_Bedoyo_danseressen_aan_het_hof_van_de_sultan_van_Yogyakarta_TMnr_3728-444.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 800,
+    "height": 556,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "F.C. Wilsen (Tekenaar).",
+    "description": "Litho. De litho is gemaakt naar een tekening van F.C. Wilsen. Pagina 7 van de map \"De Indische Archipel\", Den Haag, 1865-1876, met daarin 24 kleurenlitho's, van objectnr. 3728-430 t/m 3728-479.. Bedoyo danseressen aan het hof van de sultan van Yogyakarta",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Bedoyo_danseressen_aan_het_hof_van_de_sultan_van_Yogyakarta_TMnr_3728-444.jpg",
+    "attribution": "F.C. Wilsen (Tekenaar). / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Tari Lengger.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Tari_Lengger.jpg/1280px-Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3704,
+    "height": 2479,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Haridi123",
+    "description": "kesenian khas kabupaten wonosobo salah satunya adalah Tari lengger. kesenian ini hampir dimainkan di dalam berbagai acara budaya di setiap daerah di Wonosobo",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Lengger.jpg",
+    "attribution": "Haridi123 / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Seni Tari Piring.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Seni_Tari_Piring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Seni_Tari_Piring.jpg/1280px-Seni_Tari_Piring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3648,
+    "height": 2432,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Goverment of Jakarta Special Capital Region",
+    "description": "Seni Tari Piring",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASeni_Tari_Piring.jpg",
+    "attribution": "Goverment of Jakarta Special Capital Region / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Sendratari gandrung sewu banyuwangi.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Sendratari_gandrung_sewu_banyuwangi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sendratari_gandrung_sewu_banyuwangi.jpg/1280px-Sendratari_gandrung_sewu_banyuwangi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 6000,
+    "height": 4000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ferry pepenk",
+    "description": "Tari Gandrung sendiri merupakan tarian khas Banyuwangi yang telah ditetapkan sebagai Warisan Budaya Tak Benda Indonesia. Disebut Gandrung Sewu karena dibawakan oleh seribu lebih penari Gandrung. \nEvent ini masuk dalam \"10 Best Calendar of Event Wonderful Indonesia\" Kemenpar. Artinya, Gandrung Sewu dinilai layak menjadi satu dari 10 terbaik atraksi wisata Indonesia.\nPada saat ini Gandrung Sewu suda",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASendratari_gandrung_sewu_banyuwangi.jpg",
+    "attribution": "Ferry pepenk / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Tari Saman di TMII.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Tari_Saman_di_TMII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Tari_Saman_di_TMII.jpg/1280px-Tari_Saman_di_TMII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3000,
+    "height": 2000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Herusutimbul",
+    "description": "Tari Saman yg merupakan Tari dari daerah Aceh diperagakan pelajar Jakarta dalam peringatan Ulang tahun TMII",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Saman_di_TMII.jpg",
+    "attribution": "Herusutimbul / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Specific footwork and posture techniques are not described in the sources.",
+   "Detailed musical notation or specific tempo counts are not provided.",
+   "Pedagogical drills for non-initiates are not available due to the sacred nature of the dance."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "kethuk",
+    "kenong",
+    "gong",
+    "kemanak",
+    "kendhang ketipung",
+    "gendhing"
+   ],
+   "vocal_style": "sindhenan lampah sekar (choral)",
+   "musical_form": "gendhing with long structures",
+   "mood_keywords": [
+    "sacred",
+    "refined",
+    "solemn"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A refined, choral-led soundscape dominated by the resonance of colotomic gongs and the rhythmic precision of kemanak and drums."
+  },
+  "episode_brief": {
+   "title_hook": "The Nine Spirits of the Throne",
+   "logline": "An exploration of the sacred Bedhaya dance, where nine women embody the divine and the royal in the heart of Java.",
+   "beats": [
+    "Introduction to the pendhapa architecture",
+    "The myth of Ratu Kidul and the Mataram dynasty",
+    "Preparation rituals: fasting and turmeric application",
+    "The 35-day rehearsal cycle",
+    "Analysis of the 3x3 grid formation",
+    "The role of the choral sindhenan",
+    "The significance of the intentional errors in sacred texts"
+   ],
+   "visual_motifs": [
+    "Pendhapa pillars",
+    "Turmeric-stained skin",
+    "Dodot bridal fabric",
+    "The 3x3 grid formation"
+   ],
+   "music_cue": "Pathetan bedhaya"
+  },
+  "connections": [
+   {
+    "name": "serimpi",
+    "relation": "sibling",
+    "note": "Another sacred Javanese court dance that shares the alus aesthetic."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-06T19:22:13Z",
+  "qc_score": 9.7
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 6,
+  "of": 6,
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "lesson",
+   "rhythm": "performance",
+   "study_video": "lesson"
   }
- ],
- "fingerprint": "e23067596ef49efe",
- "updated": "2026-11-30"
+ },
+ "teaching_withheld": "Performance and rehearsal are subject to strict taboos, including specific calendar dates, fasting, and ritual purification.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 6,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/bedhaya.json"
+ },
+ "fingerprint": "d1bfa905718b1bd6",
+ "updated": "2026-12-06"
 }

@@ -52,5 +52,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:15:23Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Street performance of Candombe in Montevideo, Uruguay.",
+    "why": "Candombe is a shared Afro-Río de la Plata tradition; the Montevideo style is the primary living form of this drum-and-dance heritage.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

@@ -55,5 +55,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:13:59Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A theatrical ballet performance of a Mazurka from the ballet Coppelia.",
+    "why": "The choreography incorporates traditional Mazurka elements like accented heel taps and triple-meter movement within a stylized ballet context, which is consistent with the dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

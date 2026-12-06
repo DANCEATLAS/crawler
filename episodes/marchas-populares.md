@@ -1,6 +1,6 @@
 # Marchas Populares — episode pack
 
-*Status: draft · built 2026-12-05 · judge 9.7 · 5/5 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 9.7 · 5/5 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed reference footage; posture, arms and hands; signature moves; two or more connections; what to avoid / common mistakes
 
@@ -298,9 +298,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 202 tutorial(s) of the folk-circle family studied · videos studied: 202
+Source: 213 tutorial(s) of the folk-circle family studied · videos studied: 213
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4; putar; 5-6-7-8; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; putar; hop back; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno; kanan; kiri
 
 Sources (4): https://en.wikipedia.org/wiki/Marchas_Populares; https://www.wikidata.org/wiki/Q1893443; https://pt.wikipedia.org/wiki/Marchas_populares_de_Lisboa; https://de.wikipedia.org/wiki/Marchas_Populares

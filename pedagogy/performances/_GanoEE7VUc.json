@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "A nightclub or restaurant with a stage, tables, and audience members.",
   "dancers": "A group of men, including a lead singer and backup dancers/musicians.",
@@ -70,5 +70,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:14:32Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a musical performance by Elvis Presley from a film",
+    "why": "The video shows a staged musical performance from a film, not a traditional dance, consistent with Bossa Nova being a music genre.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Elvis singing and performing a song called Bossa Nova Baby",
+    "why": "The library states bossa nova is a music genre with no established dance, and the video shows a staged pop song performance by Elvis Presley.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

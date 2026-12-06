@@ -54,5 +54,24 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:27:48Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a stage choreography inspired by tribal dance elements",
+    "why": "The video shows a collegiate stage performance with acrobatic pyramids and props, which is a stylized theatrical adaptation rather than the traditional ritual dance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "this_dance",
+    "shows": "College students performing Karma Naach tribal folk dance on stage",
+    "why": "The video shows a group performing Karma Naach with traditional attire, drums, and dance elements matching the description.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "unsure"
+ }
 }

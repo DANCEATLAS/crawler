@@ -2,7 +2,7 @@
  "slug": "carioca-dance",
  "name": "Carioca (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-05T20:45:01Z",
+ "built_at": "2026-12-06T20:49:16Z",
  "researched_at": "2026-12-05T18:46:15Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Carioca (dance). 1930s."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (qWb90-afKHw)",
      "Title card: Carioca (dance) · United States · 1930s"
     ],
     "music": "theme (30 s)"
@@ -108,7 +108,7 @@
      "Watch for Forehead Contact Walk."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (qWb90-afKHw)",
      "Captions name each signature move as it appears",
      "Formation: Couples navigating a open floor space in linear and circular paths."
     ],
@@ -719,7 +719,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "qWb90-afKHw",
+   "checked_by_vision_model": false,
+   "title": "Fred Astaire & Ginger Rogers - The Carioca, 1933 (DVD quality)"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -754,8 +758,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "30 tutorial(s) of the ballroom-partner family studied",
-  "videos_studied": 30,
+  "source": "31 tutorial(s) of the ballroom-partner family studied",
+  "videos_studied": 31,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -767,15 +771,15 @@
    "slow slow quick quick",
    "side close side",
    "triple step",
+   "one beat per step",
+   "five six seven and",
+   "push with the palm",
+   "use your right arm",
+   "slightly activate the arm",
+   "rock replace side together side",
+   "weight on the left foot",
    "heel heel ball ball flat",
-   "side together",
-   "gentlemen left lady right",
-   "step point step point",
-   "slow quick quick slow",
-   "rock step",
-   "side step",
-   "repeat many times",
-   "let 'em hear you outside"
+   "side together"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -792,7 +796,7 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -807,6 +811,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "73f36aa9668b280ea3bdefd71c2d0c565d930daec03b5fb0cb589894dc51e299",
- "hero_checked": null
+ "input_fingerprint": "3844ca9fe965f6b58b7721c121ce1c747626fb9e2fa5b76c1033159720045944",
+ "hero_checked": "fail"
 }

@@ -29,16 +29,6 @@
   "tempo": "not described in sources",
   "counted_steps_from_lessons": [
    {
-    "name": "Basic Runyege step",
-    "counts": "drum-driven",
-    "from_lesson": "vgm6HOkS5hA"
-   },
-   {
-    "name": "Basic Step",
-    "counts": "1-2-3-4-5-6-7-8",
-    "from_lesson": "nRrYXmmt1FE"
-   },
-   {
     "name": "Basic step",
     "counts": "1-2-3-4",
     "from_lesson": "QYjsMzrCoqI"
@@ -47,21 +37,31 @@
     "name": "Moving waist with arms up",
     "counts": "1-2-3-4",
     "from_lesson": "QYjsMzrCoqI"
+   },
+   {
+    "name": "Basic Runyege step",
+    "counts": "drum-driven",
+    "from_lesson": "vgm6HOkS5hA"
+   },
+   {
+    "name": "Basic Step",
+    "counts": "1-2-3-4-5-6-7-8",
+    "from_lesson": "nRrYXmmt1FE"
    }
   ],
   "avoid": "Avoid losing synchronization with the drumbeat or tiring before the end of the sequence"
  },
  "teach": {
   "what_goes_wrong": [
-   "Waist not moving correctly",
    "Moving out of position",
-   "Not moving the waist correctly"
+   "Not moving the waist correctly",
+   "Waist not moving correctly"
   ],
   "what_teachers_say": [
-   "Follow the rhythm",
-   "Watch my feet",
-   "Keep moving",
-   "Check if your waist is moving"
+   "Stay where you are",
+   "Don't move",
+   "Watch me",
+   "Move your waist"
   ],
   "pictures_teachers_use": [],
   "care": [],
@@ -78,19 +78,19 @@
   },
   {
    "what": "breakdown",
-   "youtube_id": "vgm6HOkS5hA",
-   "start": 20,
-   "end": 60,
-   "note": "The teacher demonstrates specific footwork and arm movements for the students to follow.",
+   "youtube_id": "QYjsMzrCoqI",
+   "start": 0,
+   "end": 40,
+   "note": "The teacher demonstrates the basic step and counts for the students.",
    "from": "the lesson study",
-   "part_ends": 92
+   "part_ends": 43
   },
   {
    "what": "practice",
-   "youtube_id": "vgm6HOkS5hA",
-   "start": 92,
-   "end": 132,
-   "note": "The students practice the movements in pairs, following the teacher's lead.",
+   "youtube_id": "QYjsMzrCoqI",
+   "start": 43,
+   "end": 70,
+   "note": "The group practices the steps with music.",
    "from": "the lesson study"
   }
  ],
@@ -98,6 +98,16 @@
   "film": "H_2lVBWAH3U",
   "film_published": "2019-11-20",
   "lessons": [
+   {
+    "youtube_id": "QYjsMzrCoqI",
+    "title": "Learning the Orunyege Ntogoro Dance: Day 1 Progress & Vibrations ✨",
+    "level": "beginner",
+    "published": "2026-05-02",
+    "minutes": 9,
+    "counting": "1-2-3-4",
+    "works": "The teacher breaks down the steps for different groups",
+    "hinders": "The video is a bit shaky"
+   },
    {
     "youtube_id": "vgm6HOkS5hA",
     "title": "Learn Runyege Moves with Us!",
@@ -117,25 +127,18 @@
     "counting": "1-2-3-4-5-6-7-8",
     "works": "Repeating steps with assistants in the room",
     "hinders": "Fast tempo without slow breakdown first"
-   },
-   {
-    "youtube_id": "QYjsMzrCoqI",
-    "title": "Learning the Orunyege Ntogoro Dance: Day 1 Progress & Vibrations ✨",
-    "level": "beginner",
-    "counting": "1-2-3-4",
-    "works": "The teacher breaks down the steps for different groups",
-    "hinders": "The video is a bit shaky"
    }
   ]
  },
  "hear": [],
  "next": {
   "entry": {
-   "score": 60,
+   "score": 70,
    "because": [
     "its profile says of its difficulty: advanced",
     "no partner is needed",
     "a lesson was found",
+    "three lessons or more were found",
     "a lesson is made for beginners",
     "its steps are on record with counts",
     "its page holds everything on the starting line"
@@ -206,7 +209,7 @@
    "oldest_since": "2026-12-02"
   },
   "lesson": {
-   "held": 2,
+   "held": 3,
    "oldest_since": "2026-12-03"
   },
   "picture": {
@@ -220,5 +223,5 @@
   "clock_started": "2026-12-02"
  },
  "more": "d/orunyege-ntogoro.json",
- "updated": "2026-12-05"
+ "updated": "2026-12-06"
 }

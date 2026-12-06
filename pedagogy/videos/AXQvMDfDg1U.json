@@ -113,5 +113,60 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-06T20:01:19Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:13",
+      "name": "Dab",
+      "counts": "",
+      "feet": "feet apart",
+      "body": "extend arms out to the sides, bend one elbow in front of the face and lean head down towards the elbow as if sneezing into it, then alternate arms"
+     }
+    ],
+    "pattern": "Extend arms out, bend one elbow and lean head down, then repeat with the other arm.",
+    "cannot_tell": "the counts",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:13",
+      "name": "Arm extension",
+      "counts": "",
+      "feet": "Feet are shoulder-width apart, weight is evenly distributed.",
+      "body": "Both arms are extended straight out to the sides at shoulder height."
+     },
+     {
+      "t": "0:16",
+      "name": "Dab",
+      "counts": "",
+      "feet": "Feet remain in place.",
+      "body": "One arm is bent at the elbow and brought across the chest, while the other arm is extended straight out to the side. The head is tilted down towards the bent ar"
+     }
+    ],
+    "pattern": "The dab is performed by extending both arms and then quickly bringing one arm across the chest while tilting the head down, alternating sides.",
+    "cannot_tell": "The video does not provide specific counts or a rhythmic breakdown, and the speed of the movement is not explicitly taught.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
  }
 }

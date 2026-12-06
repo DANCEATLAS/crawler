@@ -39,6 +39,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Catalan_rumba",
   "wikidata_qid": "Q2707994",
   "unesco": false,
+  "hero_video_youtube_id": "owBb-Ff_iZ4",
+  "video_stack": [
+   {
+    "youtube_id": "owBb-Ff_iZ4",
+    "role": "hero",
+    "title": "Morenita  ~ rumba Española ~ video de baile flamenco /  Spanish  rumba with flamenco video",
+    "channel": "Beautiful Summer Sunset Melodies",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -60,6 +70,12 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-06T19:41:02Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "garrotin",
    "son-cubano"
@@ -235,28 +251,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 11,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
    },
    {
     "key": "lesson_plan",
@@ -267,29 +267,88 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "owBb-Ff_iZ4",
+   "url": "https://www.youtube.com/watch?v=owBb-Ff_iZ4",
+   "analysed_on": "2026-12-06",
+   "observation": {
+    "setting": "cobblestone street outside a Tapas bar at night, decorated with Spanish flags and festive lighting, with spectators gathered on both sides",
+    "dancers": "one female solo dancer, accompanied by seated male guitarists and a standing crowd",
+    "formation_and_space": "solo dancer in the center of the street, flanked by seated musicians on the left and a line of spectators standing along the buildings",
+    "posture": "upright torso, erect carriage with chest open, slight bend in knees during turns and footwork",
+    "footwork": "fast rhythmic stamping and foot strikes punctuating the beat, with rapid weight shifts and pivoting on heels and toes",
+    "arms_and_hands": "expressive arm movements with fluid wrist rotations and fingers open or snapping, arms extended outward or raised overhead with ruffled sleeves",
+    "hips_and_torso": "torso remains relatively upright with subtle hips and ribcage movements responding to the rhythm and turns",
+    "partnering": "none, solo performance",
+    "levels_jumps_turns": "frequent full spins and turns maintaining low to medium height level, skirt flaring out during rotations",
+    "costume_and_props": "black dress with red ruffled hem and sleeves, low-heeled character shoes, dangling earrings; no hand-held props",
+    "cannot_infer": "exact foot placement details and micro-rhythms of footwork due to camera angles and low-light motion blur",
+    "music_heard": {
+     "instruments": [
+      "acoustic guitars",
+      "hand claps"
+     ],
+     "vocals": "solo male vocals with chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 4,
+      "what": "solo dancer spinning with arms raised overhead, red-ruffled skirt flaring wide in a full rotation"
+     },
+     {
+      "start_s": 12,
+      "end_s": 17,
+      "what": "expressive wrist rolls and arm extensions while maintaining eye contact with the viewer, torso slightly arched"
+     },
+     {
+      "start_s": 33,
+      "end_s": 37,
+      "what": "rapid spinning turn with arms extended horizontally, showcasing the flaring layered ruffles of the dress"
+     },
+     {
+      "start_s": 53,
+      "end_s": 57,
+      "what": "percussive foot stamping sequence close up on the shoes against the cobblestones, body holding steady posture"
+     },
+     {
+      "start_s": 110,
+      "end_s": 115,
+      "what": "clapping hands in front of the chest while pivoting sharply on the balls of the feet"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/catalan-rumba.json"
  },
- "fingerprint": "07e4262a705e24de",
- "updated": "2026-12-05"
+ "fingerprint": "a4dc62bc82a91145",
+ "updated": "2026-12-06"
 }

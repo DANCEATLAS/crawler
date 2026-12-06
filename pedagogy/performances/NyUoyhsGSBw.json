@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "Outdoor park with paved walkway, trees, and buildings in the background",
   "dancers": "Group of women and one man, mixed group of about 8 dancers",
@@ -63,5 +63,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:23:47Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a Kizomba Fusion choreography",
+    "why": "The video features a Kizomba Fusion choreography, which is a modern partner-dance style, not the Cuban Guapacha rhythm or cha-cha-cha syncopation.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Kizomba fusion choreography with a similar name",
+    "why": "The video features a Kizomba fusion choreography, which is a different dance style despite the title containing a similar term.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

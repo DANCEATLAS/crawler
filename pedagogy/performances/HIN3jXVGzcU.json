@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:22:26Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group of male dancers performing the traditional Ghumura folk dance.",
+    "why": "The video features male dancers playing the characteristic pitcher-shaped drums hung from their necks, consistent with the traditional war dance of Odisha.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

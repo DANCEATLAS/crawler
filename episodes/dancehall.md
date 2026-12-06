@@ -1,6 +1,6 @@
 # Dancehall — episode pack
 
-*Status: draft · built 2026-12-05 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed); licensed reference footage; what to avoid / common mistakes
 
@@ -122,7 +122,7 @@ NARRATION: Step 1: Core body bounce aligned with the bass rhythm
 NARRATION: Step 2: Skank-inspired footwork stepping to the beat
 NARRATION: Footwork from the sources: Rhythmic stepping inspired by skank and specific named steps that carry narrative meanings
 NARRATION: Drill: Continuous vertical bounce on the beat
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -194,7 +194,7 @@ NEEDS: tempo
 NARRATION: Step 1: Core body bounce aligned with the bass rhythm
 NARRATION: Step 2: Skank-inspired footwork stepping to the beat
 NARRATION: Drill: Isolating torso and hip movements
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -269,7 +269,7 @@ NEEDS: tempo
 NARRATION: Step 1: Skank-inspired footwork stepping to the beat
 NARRATION: Step 2: Named signature steps (e.g., Willie Bounce, Wacky Dip)
 NARRATION: Drill: Executing dynamic arm gestures
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -339,9 +339,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: log on; online; step forward; move your legs like this; take it from the foundation; slowly again; jump into it
+Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full; repetitions per step: about 8
+Cues: chest roll; tick tock; slow wine; fast wine; add your own flavor; move your legs like this; take it from the foundation; slowly again; jump into it; log on; online; step forward
 
 Sources (6): https://en.wikipedia.org/wiki/Dancehall; https://www.wikidata.org/wiki/Q474027; https://es.wikipedia.org/wiki/Dancehall; https://fr.wikipedia.org/wiki/Dancehall; https://pt.wikipedia.org/wiki/Dancehall; https://de.wikipedia.org/wiki/Dancehall

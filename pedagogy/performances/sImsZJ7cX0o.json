@@ -60,5 +60,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:15:14Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Romanian Calusari ritual dance performed by a folk ensemble",
+    "why": "The performance features traditional white costumes, ribboned hats, wooden sticks, and characteristic acrobatic movements like shoulder-standing and vigorous stamping, consistent with the Calusari ritual.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

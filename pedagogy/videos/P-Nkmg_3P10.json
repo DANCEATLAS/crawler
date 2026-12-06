@@ -5,45 +5,87 @@
  "title": "Crazy train - The Prophet parapara dance tutorial (mirrored)",
  "channel": "Angie Carcamo",
  "viewer_ratio": 2.0,
- "analysed_at": "2026-11-05T19:26:35Z",
+ "analysed_at": "2026-12-06T19:55:12Z",
  "url": "https://www.youtube.com/watch?v=P-Nkmg_3P10",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The teacher presents the dance through a series of repetitive, mirrored video segments. Each segment focuses on a specific part of the choreography, allowing the viewer to learn by following along.",
-  "language": "English",
-  "level": "beginner",
+  "teacher_style": "The instructor performs the routine facing the camera while music plays. On-screen text labels each part of the dance along with speed percentages.",
+  "language": "en",
+  "level": "intermediate",
   "lesson_structure": [
    {
     "t": "0:00",
     "segment": "intro",
-    "note": "The video introduces the song and the dance."
+    "note": "Title screen showing Crazy Train by The Prophet parapara dance tutorial"
    },
    {
     "t": "0:12",
     "segment": "breakdown",
-    "note": "The video is divided into parts, each showing a specific section of the dance."
+    "note": "Demonstration of Part 1 at varying speeds (60%, 80%, 100%)"
    },
    {
-    "t": "0:12",
-    "segment": "follow_along",
-    "note": "The teacher performs the dance in a mirrored format, repeating each part multiple times at different speeds."
+    "t": "0:25",
+    "segment": "breakdown",
+    "note": "Demonstration of Part 2 at varying speeds"
+   },
+   {
+    "t": "1:13",
+    "segment": "breakdown",
+    "note": "Demonstration of Part 3 at varying speeds"
+   },
+   {
+    "t": "2:05",
+    "segment": "breakdown",
+    "note": "Demonstration of Part 4 at varying speeds"
+   },
+   {
+    "t": "2:56",
+    "segment": "breakdown",
+    "note": "Demonstration of Part 5 at varying speeds"
+   },
+   {
+    "t": "3:47",
+    "segment": "breakdown",
+    "note": "Demonstration of Part 6 at varying speeds"
+   },
+   {
+    "t": "4:38",
+    "segment": "breakdown",
+    "note": "Demonstration of Part 7 at varying speeds"
+   },
+   {
+    "t": "5:28",
+    "segment": "breakdown",
+    "note": "Demonstration of Part 8 at varying speeds"
+   },
+   {
+    "t": "6:19",
+    "segment": "breakdown",
+    "note": "Demonstration of Part 9 at varying speeds"
+   },
+   {
+    "t": "7:10",
+    "segment": "breakdown",
+    "note": "Demonstration of Part 10 at varying speeds"
    }
   ],
   "counting_scheme": "5-6-7-8",
   "cues": [
-   "Crazy train",
-   "Come on",
-   "Don't be late",
-   "No baby no",
-   "Let's go",
-   "Get it right now",
-   "Can you dig it",
-   "Move it"
+   "Crazy train"
   ],
   "metaphors": [],
   "demonstration": {
    "angles": [
-    "mirror"
+    "front"
    ],
    "tempo_progression": [
     "slow",
@@ -56,50 +98,39 @@
   "safety": [],
   "steps_taught": [
    {
-    "name": "Para Para basic steps",
+    "name": "Crazy Train Parapara Routine",
     "counts": "5-6-7-8",
-    "description": "A series of arm and leg movements performed in a specific sequence to the music."
+    "description": "Synchronized upper body and arm choreography performed to Eurobeat music with basic stepping"
    }
   ],
   "absorbability": {
    "what_works": [
-    "The mirrored format makes it easy to follow the movements.",
-    "The division into parts and the use of different speeds help in learning the choreography."
+    "Speed progression allows learners to follow along from slow to full speed",
+    "Mirrored view helps learners copy movements correctly"
    ],
    "what_hinders": [
-    "The lack of verbal explanation or breakdown of the steps might make it difficult for absolute beginners to understand the technique."
+    "No verbal instruction or breakdown of steps",
+    "No counts or explanations provided by a teacher"
    ]
   },
-  "quotes": [
+  "quotes": [],
+  "evidence_segments": [
    {
-    "t": "0:12",
-    "text": "Crazy train"
-   },
-   {
-    "t": "0:36",
-    "text": "Crazy train"
-   },
-   {
-    "t": "0:54",
-    "text": "Crazy train"
-   },
-   {
-    "t": "1:16",
-    "text": "Crazy train"
-   },
-   {
-    "t": "1:37",
-    "text": "Crazy train"
-   },
-   {
-    "t": "1:53",
-    "text": "Crazy train"
+    "start_s": 12,
+    "end_s": 24,
+    "topic": "movement",
+    "observation": "Three dancers perform upper-body arm choreography with a mirrored view",
+    "viewpoint": "front",
+    "cannot_infer": "exact footwork details",
+    "verification": "model_candidate"
    }
-  ]
+  ],
+  "distinctive_method": "Music video demonstration format with speed percentage overlays (60%, 80%, 100%) instead of spoken instruction."
  },
+ "attempts": 2,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-11-30T03:43:29Z",
+  "asked_at": "2026-12-06T19:59:09Z",
   "window": {
    "start_s": 0,
    "end_s": 480,
@@ -113,7 +144,7 @@
     "counting": "",
     "steps": [],
     "pattern": "",
-    "cannot_tell": "The video shows no breakdown of steps, only a mirrored performance video with speed indicators labeled 'Part 1', 'Part 2', etc.",
+    "cannot_tell": "the video is a performance with speed variations and no spoken or demonstrated step-by-step breakdown",
     "model": "gemini-3.5-flash-lite"
    },
    {
@@ -122,24 +153,11 @@
     "counting": "",
     "steps": [],
     "pattern": "The video is a performance of a Para Para dance routine, not a tutorial.",
-    "cannot_tell": "The video is a performance, not a tutorial, so no steps are broken down or taught.",
+    "cannot_tell": "The video does not contain any instructional breakdown or teaching of steps.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
   "status": "no_counts",
   "likeness": 0.0
- },
- "identity": {
-  "version": 2,
-  "asked_at": "2026-12-01T00:46:34Z",
-  "readings": [
-   {
-    "verdict": "this_dance",
-    "shows": "A tutorial for a Para Para routine to the song Crazy Train.",
-    "why": "The video teaches a specific, pre-choreographed Para Para routine, which is the defining characteristic of the dance style.",
-    "model": "gemini-3.1-flash-lite"
-   }
-  ],
-  "verdict": "this_dance"
  }
 }

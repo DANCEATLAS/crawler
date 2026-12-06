@@ -1,6 +1,6 @@
 # Country Swing — episode pack
 
-*Status: draft · built 2026-12-01 · judge 9.0 · 5/5 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 9.0 · 5/5 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; notable figures; two or more connections
 
@@ -130,9 +130,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: dropping the hand instead of keeping it connected
 NARRATION: Teachers of this dance warn against: being too rigid or loose in connection
 NARRATION: Teachers of this dance warn against: throwing partner out instead of keeping them close
-NARRATION: Teachers of this dance warn against: straightening the bottom leg during the dip
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -197,9 +197,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: dropping the hand instead of keeping it connected
 NARRATION: Teachers of this dance warn against: being too rigid or loose in connection
 NARRATION: Teachers of this dance warn against: throwing partner out instead of keeping them close
-NARRATION: Teachers of this dance warn against: straightening the bottom leg during the dip
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -262,9 +262,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: dropping the hand instead of keeping it connected
 NARRATION: Teachers of this dance warn against: being too rigid or loose in connection
 NARRATION: Teachers of this dance warn against: throwing partner out instead of keeping them close
-NARRATION: Teachers of this dance warn against: straightening the bottom leg during the dip
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -309,7 +309,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2
 Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 3
-Cues: tuck your elbows into your sides; keep them close to you; keep this hand connected; bring this hand across your face; pull her straight forward; catch her hips
-Common mistakes the studied teachers name: being too rigid or loose in connection; throwing partner out instead of keeping them close; straightening the bottom leg during the dip; dropping the hand instead of keeping it connected
+Cues: keep this hand connected; bring this hand across your face; pull her straight forward; catch her hips; tuck your elbows into your sides; keep them close to you
+Common mistakes the studied teachers name: dropping the hand instead of keeping it connected; being too rigid or loose in connection; throwing partner out instead of keeping them close; straightening the bottom leg during the dip
 
 Sources (3): https://en.wikipedia.org/wiki/Country_Swing_(dance); https://www.wikidata.org/wiki/Q139913079; https://de.wikipedia.org/wiki/Country_Swing

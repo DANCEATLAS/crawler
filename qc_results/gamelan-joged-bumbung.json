@@ -1,9 +1,9 @@
 {
  "slug": "gamelan-joged-bumbung",
- "qc_at": "2026-11-10T19:06:08Z",
+ "qc_at": "2026-12-06T19:34:16Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
+ "publish_gate": "publish",
  "qc_score": 9.15,
  "gates": [
   {
@@ -78,13 +78,13 @@
   },
   {
    "gate": "not_duplicate",
-   "ok": false,
-   "detail": "{\"slug\": \"joged-bali\", \"score\": 1.0, \"via_alias\": \"joged bumbung\"}"
+   "ok": true,
+   "detail": ""
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['sacred', 'ceremon', 'religious']"
+   "ok": true,
+   "detail": "sacred=False cues=['sacred', 'ceremon', 'religious'] read=open"
   }
  ],
  "judge": {
@@ -103,18 +103,12 @@
   "verdict": "publish",
   "notes": "The profile is well-supported by evidence, respectful, and specific. Teaching details are limited due to source gaps but the music and dance context is clear. No disrespect or factual issues found. Adaptations are safe though minimal. A strong, publishable profile."
  },
- "judge_reused": false,
- "duplicate_of": {
-  "slug": "joged-bali",
-  "score": 1.0,
-  "via_alias": "joged bumbung"
- },
- "is_sacred": true,
+ "judge_reused": true,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "not_duplicate",
-  "sacred_handled",
-  "judge_score=9.15",
-  "sacred"
+  "judge_score=9.15"
  ],
  "citation": {
   "claims": 8,

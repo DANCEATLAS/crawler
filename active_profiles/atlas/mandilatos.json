@@ -1,0 +1,162 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "running out of line position"
+        ],
+        "counts": "Count steps in groups of 4 while waving prop.",
+        "duration_minutes": "10",
+        "game_version": "Handkerchief wave tag game following a leader in procession lines."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "quick direction changes",
+          "sudden twisting of torso"
+        ],
+        "counts": "1-2 forward walking steps coordinated with arm wave.",
+        "seated_version": "Seated dancers wave handkerchiefs rhythmically to the gaida beat while tapping feet.",
+        "standing_version": "Gentle forward processional walking steps while waving handkerchiefs at reduced tempo.",
+        "tempo_and_range": "Moderate tempo with small step strides."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Handkerchief holding and rhythmic waving technique during procession steps.",
+          "source": "https://en.wikipedia.org/wiki/Music_of_Thrace"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Couples processional alignment during wedding escort routines.",
+          "source": "https://en.wikipedia.org/wiki/Music_of_Thrace"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "holding and waving mandilia (handkerchiefs)",
+      "difficulty": "beginner",
+      "footwork": "swift processional steps",
+      "formation_and_space": "couples moving in a wedding procession line or open space",
+      "hips_and_torso": "flexible torso adapting to forward processional movement",
+      "levels_and_jumps": "grounded processional steps without high jumps",
+      "partnering": "danced in pairs using handkerchiefs as dynamic visual connection",
+      "posture": "upright, open posture facing partner or procession direction",
+      "signature_moves": [
+        {
+          "description": "Rhythmic waving of the handkerchief while stepping forward in pairs.",
+          "name": "Mandili Wave"
+        }
+      ],
+      "tempo_feel": "swift and lively",
+      "what_to_avoid": "avoid rigid arm placement; maintain continuous dynamic handkerchief movement"
+    },
+    "music_profile": {
+      "instruments": [
+        "gaida",
+        "clarinet",
+        "toumbeleki"
+      ],
+      "meter": "9/8 or regional Thracian meter",
+      "mood_keywords": [
+        "festive",
+        "celebratory",
+        "swift",
+        "matrimonial"
+      ],
+      "musical_form": "processional verse and instrumental refrain",
+      "reference_recordings": [
+        {
+          "artist": "Traditional Thracian Ensemble",
+          "title": "Mandilatos(Mandra)"
+        },
+        {
+          "artist": "Traditional Thracian Ensemble",
+          "title": "Hijaz Mandilatos(Hicaz Mandra)"
+        }
+      ],
+      "rhythm_pattern": "swift Thracian procession rhythm",
+      "sound_description": "Swift melodic lines led by the high-pitched Thracian gaida bagpipe and clarinet, anchored by dynamic toumbeleki drum rhythms.",
+      "tempo_bpm": "swift tempo",
+      "vocal_style": "festive Balkan folk vocal"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Hold handkerchief (mandilato) in hand while facing partner",
+        "Step forward with light running or walking steps along the procession line",
+        "Wave the handkerchief rhythmically in opposition or harmony with partner steps"
+      ],
+      "formation": "couples in procession",
+      "level_notes": "Beginner friendly wedding procession couples dance focused on hand prop coordination.",
+      "rhythm": "swift tempo in regional Thracian meter"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "fa24b3b8c413ecf36faf2dce2b26f8a08fd7e897c6c77b67b7fa6896161107a8",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: feedback_rules, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What exact footwork patterns and step counts distinguish Western Thracian Mandilatos from Northern Thracian Rachenitsa? Evidence needed: Field recordings or instructional video of authentic Western Thracian wedding processions."
+    ]
+  },
+  "id": "atlas:mandilatos",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Mandilatos",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "5b07ea9f1fcd1b37",
+      "next_evidence": "Field recordings or instructional video of authentic Western Thracian wedding processions.",
+      "question": "What exact footwork patterns and step counts distinguish Western Thracian Mandilatos from Northern Thracian Rachenitsa?",
+      "source": "https://en.wikipedia.org/wiki/Music_of_Thrace",
+      "status": "candidate_unreviewed",
+      "why_needed": "The provided text notes structural similarity but does not detail exact footwork counts for precise interactive teaching."
+    }
+  ],
+  "research_file": "research_results/mandilatos.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "mandilatos",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Music_of_Thrace",
+    "https://www.wikidata.org/wiki/Q2132478"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

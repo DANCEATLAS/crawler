@@ -2,7 +2,7 @@
  "slug": "slide",
  "name": "Slide",
  "pack_version": "e2",
- "built_at": "2026-12-05T20:45:02Z",
+ "built_at": "2026-12-06T20:49:17Z",
  "researched_at": "2026-11-05T17:52:09Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Slide. 19th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (5ex6Zdo7Ep4)",
      "Title card: Slide · Ireland · 19th century"
     ],
     "music": "theme (30 s)"
@@ -105,7 +105,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (5ex6Zdo7Ep4)",
      "Signature moves — MISSING"
     ],
     "music": "diegetic (the video's own sound), underscore under narration",
@@ -671,7 +671,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "5ex6Zdo7Ep4",
+   "checked_by_vision_model": true,
+   "title": "Slide Step on Spectaculaire"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -705,8 +709,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "202 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 202,
+  "source": "213 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 213,
   "counting": "count the 12/8 bar out loud, then in pairs of bars",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -717,16 +721,16 @@
   "cues": [
    "1-2-3-4",
    "1-2-3",
-   "hop back",
    "1 2 3 4",
+   "1-2-3-4-5-6-7-8",
    "putar",
+   "hop back",
    "5-6-7-8",
-   "hajmo zajedno",
-   "step together step",
-   "up knee",
    "1 2 3 4 5 6",
-   "shoulders back",
-   "let's go"
+   "step together step",
+   "hajmo zajedno",
+   "kanan",
+   "kiri"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -734,7 +738,7 @@
    "context",
    "breakdown",
    "full_demo",
-   "layering",
+   "follow_along",
    "music_practice",
    "recap"
   ],
@@ -743,7 +747,6 @@
  "gaps": [
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -763,6 +766,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "3d07e0de80e5ccb8abda6654646f7de60d40c263acec3e83cd88671349fe3590",
- "hero_checked": "fail"
+ "input_fingerprint": "2e37f57d5b0c77f34fbd753586e7b379e2572296acad2ccb293cefb66ffcfe58",
+ "hero_checked": "pass"
 }

@@ -54,5 +54,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:17:09Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A stage performance of the Colombian Currulao dance.",
+    "why": "The use of handkerchiefs, skirt manipulation, and the courtship-style interaction between partners are characteristic of the traditional Currulao dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

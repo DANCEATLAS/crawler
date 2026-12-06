@@ -1,6 +1,6 @@
 {
  "slug": "padhar-dance",
- "qc_at": "2026-11-22T20:00:03Z",
+ "qc_at": "2026-12-06T19:34:16Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": false,
-   "detail": "sacred=True cues=['god', 'goddess']"
+   "detail": "sacred=True cues=['god', 'goddess'] read=None"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "publish",
   "notes": "The profile is highly accurate and respectful, relying strictly on the provided evidence. However, it lacks teaching value because the dance's physical form is undocumented in the source material. It is published as a cultural record, but users should be aware that the 'how-to' sections are currently empty due to a lack of ethnographic data."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": true,
+ "restriction": null,
  "reasons": [
   "sacred_handled",
   "judge_score=8.15",

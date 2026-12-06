@@ -1,0 +1,430 @@
+{
+ "slug": "serimpi",
+ "name": "Serimpi",
+ "pack_version": "e2",
+ "built_at": "2026-12-06T20:49:17Z",
+ "researched_at": "2026-12-06T19:25:05Z",
+ "qc_score": 8.95,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A traditional Javanese dance practitioner familiar with court pedagogy.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Serimpi",
+   "Srimpi",
+   "Tari Serimpi",
+   "Beksan Srimpi"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Serimpi",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Four Elements in the Palace Pavilion",
+     "This is Serimpi. 19th-20th century compositions."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (bv8vrrX4lYM)",
+     "Title card: Serimpi · Indonesia · 19th-20th century compositions"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Associated with the royal palaces of Yogyakarta and Surakarta in Central Java, the Serimpi has roots in the Mataram Dynasty era.",
+     "It was developed to symbolise the divine power of rulers and the refinement of Javanese culture, originally performed only by chosen individuals due to its sacred nature."
+    ],
+    "on_screen": [
+     "Map: Indonesia · Southeast Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The philosophy of the dance depicts an endless war between good and evil, representing the four universal elements of fire (Gama), air (Angin), water (Toya), and earth (Bumi), or stemming from the word impi (dream).",
+     "It is performed at court ceremonies and public festivals.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Usually performed by four female dancers where similarity in looks, heights, and body types is preferred.",
+     "Dancers execute soft, slow, and graceful movements with highly stylised hand positions, stances, and body poses.",
+     "Watch for Stylised kris-dagger battle."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (bv8vrrX4lYM)",
+     "Captions name each signature move as it appears",
+     "Formation: usually performed by four female dancers matching in appearance, height, and body type"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Accompanied by serene gamelan music featuring mixed choirs singing Javanese poetry, with compositions primarily dating from the nineteenth and twentieth centuries.",
+     "Listen for the gamelan orchestra.",
+     "Serene gamelan music accompanied by mixed choirs singing Javanese poetry, reflecting nineteenth and twentieth-century court aesthetic tastes."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Serimpi Ludira Madu — Kraton Surakarta",
+     "Waveform or rhythm-pattern graphic: kethuk/kenong arrangement"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performers wear the shoulder-baring kemben outfit to describe elegance, modesty, and grace.",
+     "Rehearsals and performances take place in palace settings such as the pendopo pavilion as well as public ceremonies."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Includes traditions associated with the two Keratons of Yogyakarta and Surakarta, with some Surakarta compositions using specific kethuk and kenong arrangements.",
+     "Classified as a classical Javanese and Indonesian dance, sharing close aesthetic ties with the bedhaya dance as its sister form."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Serimpi is sibling of bedhaya: Shares aesthetics, technique, and royal court association, though Serimpi is less sacred."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Historically held a special position in Javanese palaces due to its sacred nature, previously performed only by chosen people."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore the serene movements and royal heritage of Serimpi, a classical Javanese court dance.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "kethuk/kenong arrangement",
+  "instruments": [
+   "gamelan orchestra"
+  ],
+  "vocal_style": "mixed choirs singing Javanese poetry",
+  "musical_form": null,
+  "mood": [
+   "serene",
+   "graceful",
+   "elegant"
+  ],
+  "sound_description": "Serene gamelan music accompanied by mixed choirs singing Javanese poetry, reflecting nineteenth and twentieth-century court aesthetic tastes.",
+  "listen_before_composing": [
+   "Serimpi Ludira Madu — Kraton Surakarta"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Serimpi (Indonesia). Rhythm pattern: kethuk/kenong arrangement. Instruments: gamelan orchestra. Vocal style: mixed choirs singing Javanese poetry. Mood: serene, graceful, elegant. It should sound like this: Serene gamelan music accompanied by mixed choirs singing Javanese poetry, reflecting nineteenth and twentieth-century court aesthetic tastes. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "bv8vrrX4lYM",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Performers wear the shoulder-baring kemben outfit to describe elegance, modesty, and grace. Rehearsals and performances take place in palace settings such as the pendopo pavilion as well as public ceremonies.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Een_van_de_zonen_van_Mangkoe_Negoro_van_Solo_met_Serimpi_danseressen_TMnr_60005502.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ASrimpi_dancer_at_Tong_Tong_Fair_2011.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "description": "bali ubud danseur"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/COLLECTIE_TROPENMUSEUM_Een_van_de_zonen_van_Mangkoe_Negoro_van_Solo_met_Serimpi_danseressen_TMnr_60005502.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/14/COLLECTIE_TROPENMUSEUM_Een_van_de_zonen_van_Mangkoe_Negoro_van_Solo_met_Serimpi_danseressen_TMnr_60005502.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Woodbury &amp; Page (Fotograaf/photographer). / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Een_van_de_zonen_van_Mangkoe_Negoro_van_Solo_met_Serimpi_danseressen_TMnr_60005502.jpg",
+    "description": "Foto. Een van de zonen van Mangkoe Negoro van Solo met Serimpi danseressen"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Srimpi_dancer_at_Tong_Tong_Fair_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Srimpi_dancer_at_Tong_Tong_Fair_2011.jpg/1280px-Srimpi_dancer_at_Tong_Tong_Fair_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Ziko / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASrimpi_dancer_at_Tong_Tong_Fair_2011.jpg",
+    "description": "Tong Tong Fair on the Malieveld in the Hague. Javanese dances presented by Leiden dance group Kurung Kurung"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Tari_%22Srimpi_Dhempel%22_Puro_Pakualaman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Tari_%22Srimpi_Dhempel%22_Puro_Pakualaman.jpg/1280px-Tari_%22Srimpi_Dhempel%22_Puro_Pakualaman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "aditya  rahman / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_%22Srimpi_Dhempel%22_Puro_Pakualaman.jpg",
+    "description": "Srimpi Dhempel dance, choreography by King Paku Buwana VII of Kasunanan Surakarta."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Tari_Lengger.jpg/1280px-Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Haridi123 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Lengger.jpg",
+    "description": "kesenian khas kabupaten wonosobo salah satunya adalah Tari lengger. kesenian ini hampir dimainkan di dalam berbagai acara budaya di setiap daerah di Wonosobo"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Seni_Tari_Piring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Seni_Tari_Piring.jpg/1280px-Seni_Tari_Piring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Goverment of Jakarta Special Capital Region / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASeni_Tari_Piring.jpg",
+    "description": "Seni Tari Piring"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Sendratari_gandrung_sewu_banyuwangi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sendratari_gandrung_sewu_banyuwangi.jpg/1280px-Sendratari_gandrung_sewu_banyuwangi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Ferry pepenk / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASendratari_gandrung_sewu_banyuwangi.jpg",
+    "description": "Tari Gandrung sendiri merupakan tarian khas Banyuwangi yang telah ditetapkan sebagai Warisan Budaya Tak Benda Indonesia. Disebut Gandrung Sewu karena dibawakan oleh seribu lebih penari Gandrung. \nEvent ini masuk dalam \"10 Best Calendar of Event Wonderful Indonesia\" Kemenpar. Artinya, Gandrung Sewu dinilai layak menjadi satu dari 10 terbaik atraksi wisata Indonesia.\nPada saat ini Gandrung Sewu suda"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Tari_Saman_di_TMII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Tari_Saman_di_TMII.jpg/1280px-Tari_Saman_di_TMII.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Herusutimbul / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Saman_di_TMII.jpg",
+    "description": "Tari Saman yg merupakan Tari dari daerah Aceh diperagakan pelajar Jakarta dalam peringatan Ulang tahun TMII"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Shoulder-baring kemben outfit",
+   "Pendopo pavilion architecture",
+   "Gamelan instruments"
+  ],
+  "costume_notes": "Performers wear the shoulder-baring kemben outfit to describe elegance, modesty, and grace. Rehearsals and performances take place in palace settings such as the pendopo pavilion as well as public ceremonies.",
+  "setting_notes": "The philosophy of the dance depicts an endless war between good and evil, representing the four universal elements of fire (Gama), air (Angin), water (Toya), and earth (Bumi), or stemming from the word impi (dream). It is performed at court ceremonies and public festivals.",
+  "map": {
+   "country": "Indonesia",
+   "region": "Southeast Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "39 tutorial(s) of the classical-court family studied",
+  "videos_studied": 39,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "shoulders down",
+   "one two",
+   "1 2 3 start",
+   "grab some space",
+   "start with a nice tandu devant",
+   "rise onto the ball of the foot",
+   "straighten both legs",
+   "slide the right foot along",
+   "come down into first position",
+   "right hand in the nice forked hand position",
+   "left hand has droopy fingers situation",
+   "fold those up behind your head"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "warmup",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "slow_practice",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed reference footage",
+  "notable figures",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Srimpi",
+  "https://www.wikidata.org/wiki/Q16726231",
+  "https://pt.wikipedia.org/wiki/Serimpi"
+ ],
+ "claims_verified": 5,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "e3979147577a8596d7c5d606864341de902bbc44cb501988d25ba625976bd9a1",
+ "hero_checked": "pass"
+}

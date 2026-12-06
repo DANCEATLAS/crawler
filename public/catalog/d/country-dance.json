@@ -41,6 +41,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Country_dance",
   "wikidata_qid": "Q4763331",
   "unesco": false,
+  "hero_video_youtube_id": "91t7SEH6dEg",
+  "video_stack": [
+   {
+    "youtube_id": "91t7SEH6dEg",
+    "role": "hero",
+    "title": "The Postie’s Jig - Scottish Country Dance",
+    "channel": "Scottish Country Dancing",
+    "hd": false
+   },
+   {
+    "youtube_id": "LjL2VlfftfU",
+    "role": "rendition",
+    "title": "Sri Lankan  Fusion Dance  | kandyan Dance | low country dance | Beat Drummers @dancewithrangika822",
+    "channel": "Rivega Dance Studio",
+    "hd": true
+   },
+   {
+    "youtube_id": "fqCJ3Za4toA",
+    "role": "rendition",
+    "title": "\"Newcastle,\" an English Country Dance",
+    "channel": "mking1837",
+    "hd": true
+   },
+   {
+    "youtube_id": "dduJ7XRjEy4",
+    "role": "rendition",
+    "title": "Country Dance/Harmony - Bridgerton (Season 2)",
+    "channel": "Toti_Geriane",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "_albums": [
    {
@@ -116,10 +147,13 @@
   "publish_gate": "publish",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-04T20:43:19Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2026-12-06T19:38:52Z",
+   "soft_fail": [
+    "hd"
+   ]
   },
   "tutorials": [
    {
@@ -431,7 +465,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -439,32 +473,91 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "91t7SEH6dEg",
+   "url": "https://www.youtube.com/watch?v=91t7SEH6dEg",
+   "analysed_on": "2026-12-06",
+   "observation": {
+    "setting": "Indoors on a stage with a wooden floor, tables with seated guests on the side, and a musical band in the background; social gathering/performance.",
+    "dancers": "Eight dancers visible: four men and four women, mixed group of seniors/adults.",
+    "formation_and_space": "Couples forming two facing lines (longways set), traveling in circles and interlocking figures.",
+    "posture": "Upright torso, relaxed knees, weight shifting across the feet.",
+    "footwork": "Brisk stepping on the beat, skips and heel-toe or bouncy steps in place and while traveling; exact subtle foot placement cannot be seen.",
+    "arms_and_hands": "Arms held at waist or raised to hold hands and form arches with partners; hands clap at the end.",
+    "hips_and_torso": "Natural movement of the upper body with steps; hips remain neutral without deliberate isolations or shimmies.",
+    "partnering": "Couples hold hands, form arches, pass each other, and rotate with hand contact.",
+    "levels_jumps_turns": "Upright level, small buoyant steps, turns under raised arms.",
+    "costume_and_props": "Men wearing shirts, trousers or kilts with high socks and shoes; women wearing floral or patterned dresses and skirts with shoes; no hand props.",
+    "cannot_infer": "Precise footwork details like precise heel-toe articulation or weight distribution are obscured by low resolution and camera framing.",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "guitar",
+      "bass"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 10,
+      "end_s": 15,
+      "what": "Dancers bowing/curtsying to their partners at the beginning of the music."
+     },
+     {
+      "start_s": 20,
+      "end_s": 27,
+      "what": "Couples joining hands in a circle and traveling clockwise with skipping steps."
+     },
+     {
+      "start_s": 30,
+      "end_s": 38,
+      "what": "Dancers leading their partners under raised hand arches while turning."
+     },
+     {
+      "start_s": 54,
+      "end_s": 62,
+      "what": "Circle formation holding hands and traveling in a continuous wheel motion."
+     },
+     {
+      "start_s": 115,
+      "end_s": 120,
+      "what": "Partners turning each other with waist or hand hold in close proximity."
+     },
+     {
+      "start_s": 226,
+      "end_s": 232,
+      "what": "Dancers finishing the routine by standing in place and clapping hands."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/country-dance.json"
  },
- "fingerprint": "84245114ca2da533",
- "updated": "2026-12-05"
+ "fingerprint": "3962a08f8dcad188",
+ "updated": "2026-12-06"
 }

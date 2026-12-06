@@ -1,8 +1,8 @@
 # Carioca (dance) — episode pack
 
-*Status: draft · built 2026-12-05 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic movie musical dance historian and veteran theatrical ballroom coach.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Foreheads Touched, History Made: The Birth of Astaire and Rogers
 NARRATION: This is Carioca (dance). 1930s.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (qWb90-afKHw)
 ON SCREEN: Title card: Carioca (dance) · United States · 1930s
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 NARRATION: Danced in close partner formation, the routine incorporates a hybrid mixture of samba, maxixe, foxtrot, and rumba steps.
 NARRATION: Its signature movement requires partners to maintain continuous contact with their foreheads touching while dancing.
 NARRATION: Watch for Forehead Contact Walk.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (qWb90-afKHw)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Couples navigating a open floor space in linear and circular paths.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -319,7 +319,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Set within a grand theatrical floor-show environment in the film Flying Down to Rio, featuring formal evening and show dance attire suited to classic Hollywood musical revues.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'qWb90-afKHw', 'checked_by_vision_model': False, 'title': 'Fred Astaire & Ginger Rogers - The Carioca, 1933 (DVD quality)'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Close-up shots of partner foreheads touching, 1930s Hollywood floor-show lighting and set design, Dynamic side-angle shots of partner syncopated footwork
@@ -329,9 +329,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 30 tutorial(s) of the ballroom-partner family studied · videos studied: 30
+Source: 31 tutorial(s) of the ballroom-partner family studied · videos studied: 31
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: slow slow quick quick; side close side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; rock step; side step; repeat many times; let 'em hear you outside
+Cues: slow slow quick quick; side close side; triple step; one beat per step; five six seven and; push with the palm; use your right arm; slightly activate the arm; rock replace side together side; weight on the left foot; heel heel ball ball flat; side together
 
 Sources (6): https://en.wikipedia.org/wiki/Carioca_(1933_song); https://www.wikidata.org/wiki/Q2938825; https://es.wikipedia.org/wiki/Carioca_(canción); https://fr.wikipedia.org/wiki/Carioca_(danse); https://de.wikipedia.org/wiki/Carioca_(Lied); https://it.wikipedia.org/wiki/Carioca_(brano_musicale)

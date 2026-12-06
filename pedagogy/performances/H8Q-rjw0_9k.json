@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "dance studio with wooden floor, mirrored wall on one side, and lotus flower wall art",
   "dancers": "two female dancers, one adult and one child, dancing together",
@@ -54,5 +54,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:16:09Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a Bollywood-style fitness or pop dance routine",
+    "why": "The video features a modern studio dance routine to a pop song titled 'Cham Cham', unrelated to the sacred Bhutanese Buddhist Cham dance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Bollywood dance fitness or choreography to the song Cham Cham",
+    "why": "The video features a Bollywood dance class routine to a pop song in a studio, entirely unrelated to the sacred Bhutanese mask dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

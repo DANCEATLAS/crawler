@@ -2,7 +2,7 @@
  "slug": "country-dance",
  "name": "Country dance",
  "pack_version": "e2",
- "built_at": "2026-12-05T20:45:01Z",
+ "built_at": "2026-12-06T20:49:16Z",
  "researched_at": "2026-11-18T20:49:49Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -67,7 +67,7 @@
      "This is Country dance. 15th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (91t7SEH6dEg)",
      "Title card: Country dance · United Kingdom · 15th century to present"
     ],
     "music": "theme (30 s)"
@@ -112,7 +112,7 @@
      "Watch for Circle Left, Strip the Willow."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (91t7SEH6dEg)",
      "Captions name each signature move as it appears",
      "Formation: longways lines or squares"
     ],
@@ -696,7 +696,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "91t7SEH6dEg",
+   "checked_by_vision_model": true,
+   "title": "The Postie’s Jig - Scottish Country Dance"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -804,8 +808,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "202 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 202,
+  "source": "213 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 213,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -816,16 +820,16 @@
   "cues": [
    "1-2-3-4",
    "1-2-3",
-   "hop back",
    "1 2 3 4",
+   "1-2-3-4-5-6-7-8",
    "putar",
+   "hop back",
    "5-6-7-8",
-   "hajmo zajedno",
-   "step together step",
-   "up knee",
    "1 2 3 4 5 6",
-   "shoulders back",
-   "let's go"
+   "step together step",
+   "hajmo zajedno",
+   "kanan",
+   "kiri"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -833,7 +837,7 @@
    "context",
    "breakdown",
    "full_demo",
-   "layering",
+   "follow_along",
    "music_practice",
    "recap"
   ],
@@ -842,7 +846,6 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
   "what to avoid / common mistakes"
  ],
  "sources": [
@@ -854,6 +857,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "4ba9a709fbad7f67fcbea795c10919fa29f9bd2b85a0561e76a2f1a31ef74a8e",
- "hero_checked": "fail"
+ "input_fingerprint": "c1cdf4871f5dad6166ba297190f408ff7e9a6dfdd3541ebdbbb8dece4b9ba660",
+ "hero_checked": "pass"
 }

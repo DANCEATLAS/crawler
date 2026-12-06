@@ -2,7 +2,7 @@
  "slug": "ndombolo",
  "name": "Ndombolo",
  "pack_version": "e2",
- "built_at": "2026-12-03T14:33:23Z",
+ "built_at": "2026-12-06T20:49:17Z",
  "researched_at": "2026-12-03T12:34:22Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -768,8 +768,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "forwards, left, backwards, right",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -779,7 +779,10 @@
   "cues": [
    "forwards left backwards right",
    "bend your knees",
-   "place your hands on your hips"
+   "place your hands on your hips",
+   "bend and lean forward",
+   "same leg same arm",
+   "we never stay up"
   ],
   "common_mistakes": [
    "moving legs incorrectly during hip rotation instead of keeping the lower body stable",
@@ -787,8 +790,12 @@
   ],
   "segment_order": [
    "intro",
+   "context",
    "breakdown",
+   "slow_practice",
+   "layering",
    "music_practice",
+   "follow_along",
    "mistakes"
   ],
   "steps_as_taught": [
@@ -806,6 +813,16 @@
     "name": "Hip Thrusts",
     "counts": "",
     "description": "Adding pelvic thrusts forward and backward during rotation for extra energy."
+   },
+   {
+    "name": "Akalebor legs",
+    "counts": "and-1-and-2",
+    "description": "Stepping back with slight bounce and groove"
+   },
+   {
+    "name": "Akalebor arms",
+    "counts": "and-1-and-2",
+    "description": "Arm swinging forward matching leg movement"
    }
   ]
  },
@@ -825,6 +842,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "927539749b175085b299362c22414502520cac966bf37e05196874169d7e74f8",
+ "input_fingerprint": "eff12aa3946d59c17d741d524a23768db94abdcf688c087eb7b35f028e0f6665",
  "hero_checked": null
 }

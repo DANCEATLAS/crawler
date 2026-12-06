@@ -55,5 +55,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:20:13Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A couple performing a modern, performance-oriented style of Forró.",
+    "why": "The music, instrumentation, and close-embrace partner dance style are consistent with the Forró genre, despite the inclusion of performance-style lifts.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

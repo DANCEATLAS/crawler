@@ -177,5 +177,116 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-06T20:02:58Z",
+  "window": {
+   "start_s": 4,
+   "end_s": 484,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:49",
+      "name": "Basic hips",
+      "counts": "",
+      "feet": "flat on the ground, knees bent",
+      "body": "hands on hips, hips move forward and back"
+     },
+     {
+      "t": "1:11",
+      "name": "Side hips",
+      "counts": "",
+      "feet": "flat on the ground, knees bent",
+      "body": "hands on hips, hips move side to side"
+     },
+     {
+      "t": "1:47",
+      "name": "Rotation",
+      "counts": "",
+      "feet": "flat on the ground, knees bent",
+      "body": "hands on hips, hips rotate in a circle"
+     },
+     {
+      "t": "4:47",
+      "name": "Thrusts",
+      "counts": "",
+      "feet": "flat on the ground, knees bent",
+      "body": "hips thrust forward and back"
+     }
+    ],
+    "pattern": "The steps are building blocks for Ndombolo and are combined into a basic pattern that repeats with variations.",
+    "cannot_tell": "none",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "forwards, left, backwards, right",
+    "steps": [
+     {
+      "t": "0:49",
+      "name": "basic rotation",
+      "counts": "",
+      "feet": "feet flat on the ground, knees bent",
+      "body": "hands on hips, push hips forward and backward, back curved"
+     },
+     {
+      "t": "1:11",
+      "name": "side-to-side",
+      "counts": "",
+      "feet": "feet flat on the ground, knees bent",
+      "body": "hands on hips, move hips side-to-side"
+     },
+     {
+      "t": "1:46",
+      "name": "combined rotation",
+      "counts": "",
+      "feet": "feet flat on the ground, knees bent",
+      "body": "hands on hips, rotate hips in a circle"
+     },
+     {
+      "t": "3:22",
+      "name": "full rotation",
+      "counts": "",
+      "feet": "feet flat on the ground, knees bent",
+      "body": "arms extended to the sides, rotate hips in a circle, can go lower to the ground"
+     },
+     {
+      "t": "4:47",
+      "name": "hip thrusts",
+      "counts": "",
+      "feet": "feet flat on the ground, knees bent",
+      "body": "hands on hips, thrust hips forward and back"
+     },
+     {
+      "t": "5:07",
+      "name": "thrust variation",
+      "counts": "",
+      "feet": "feet flat on the ground, knees bent",
+      "body": "hands on hips, thrust hips down and up"
+     },
+     {
+      "t": "6:09",
+      "name": "side-to-side with middle",
+      "counts": "",
+      "feet": "feet flat on the ground, knees bent",
+      "body": "hands on hips, move hips side-to-side with a stop in the middle"
+     }
+    ],
+    "pattern": "The steps are combined into a continuous rotation, with variations in hip thrusts and side-to-side movements, all performed with bent knees and feet flat on the ground.",
+    "cannot_tell": "The exact tempo of the music is not provided, and the video is a tutorial, so the steps are performed at a slower, instructional pace.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
  }
 }

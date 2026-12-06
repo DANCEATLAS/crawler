@@ -1,9 +1,9 @@
 {
  "slug": "mambo-dance",
- "qc_at": "2026-11-29T19:35:22Z",
+ "qc_at": "2026-12-06T19:34:16Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
+ "publish_gate": "publish",
  "qc_score": 10.0,
  "gates": [
   {
@@ -78,13 +78,13 @@
   },
   {
    "gate": "not_duplicate",
-   "ok": false,
-   "detail": "{\"slug\": \"mambo\", \"score\": 1.0, \"via_alias\": \"Mambo on 2\"}"
+   "ok": true,
+   "detail": ""
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['sacred', 'god']"
+   "ok": true,
+   "detail": "sacred=False cues=['sacred', 'god'] read=open"
   }
  ],
  "judge": {
@@ -103,18 +103,12 @@
   "verdict": "publish",
   "notes": "Exemplary profile. Rich detail, highly accurate, and faithful to all evidence claims."
  },
- "judge_reused": false,
- "duplicate_of": {
-  "slug": "mambo",
-  "score": 1.0,
-  "via_alias": "Mambo on 2"
- },
- "is_sacred": true,
+ "judge_reused": true,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "not_duplicate",
-  "sacred_handled",
-  "judge_score=10.0",
-  "sacred"
+  "judge_score=10.0"
  ],
  "citation": {
   "claims": 8,

@@ -1,9 +1,9 @@
 {
  "slug": "mandilatos",
- "qc_at": "2026-11-25T20:47:18Z",
+ "qc_at": "2026-12-06T19:34:16Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
+ "publish_gate": "publish",
  "qc_score": 9.25,
  "gates": [
   {
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ritual', 'ceremon']"
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'ceremon'] read=open"
   }
  ],
  "judge": {
@@ -103,14 +103,13 @@
   "verdict": "publish",
   "notes": "Solidly researched and compliant profile of a traditional Thracian wedding dance."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "sections_filled",
-  "sacred_handled",
-  "judge_score=9.25",
-  "sacred"
+  "judge_score=9.25"
  ],
  "citation": {
   "claims": 6,

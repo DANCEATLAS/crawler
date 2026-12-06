@@ -1,13 +1,90 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "hard contact",
+          "heavy wooden sticks",
+          "aggressive striking",
+          "complex footwork rules"
+        ],
+        "counts": "Simple 1-2 counts matching the tabl drum's dum-tak rhythm.",
+        "duration_minutes": "5",
+        "game_version": "A playful mirroring game where children use lightweight foam sticks or twigs to mimic teacher-led figure-eight patterns in pairs."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "rapid twisting",
+          "overhead swinging with heavy sticks",
+          "unsupported balance challenges",
+          "knee strain"
+        ],
+        "counts": "4/4 steady percussive counts matched to slow drumbeats.",
+        "seated_version": "Seated stick-handling drill focusing on upper body figure-eight patterns with a lightweight cane.",
+        "standing_version": "Supported standing stance using a light cane for gentle range-of-motion arm sweeps without footwork displacement.",
+        "tempo_and_range": "Reduced tempo, shortened range of motion, gentle upper-body engagement."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Holding a four-foot wooden stick (asa, asaya, nabboot) with both hands, swinging and flailing in large figure-eight patterns",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Two opposing participants facing each other in open village spaces or festive performance circles",
+      "hips_and_torso": "Upper body engaged in parrying, blocking, and maintaining defensive guards",
+      "levels_and_jumps": "Standing level combat and performance",
+      "partnering": "Non-violent mock combat exchange where one partner attacks and the other defends in strict turn",
+      "posture": "Upright, combat-ready stance with intense focus and structural control",
+      "signature_moves": [
+        {
+          "description": "Flailing the four-foot stick in large figure-eight patterns across the body with high speed",
+          "name": "Figure-eight swish"
+        },
+        {
+          "description": "Guarding the fragile head area while reaching toward the opponent's target zone",
+          "name": "Head protection guard"
+        }
+      ],
+      "tempo_feel": "Fast and percussive, characterized by audible air displacement from rapid stick swings",
+      "what_to_avoid": "Striking the opponent (in traditional form, hitting is prohibited and complete control must be shown)"
+    },
+    "music_profile": {
+      "instruments": [
+        "tabl",
+        "mizmar"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "festive",
+        "energetic",
+        "percussive"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Dum (deep sound from center struck with heavy hooked stick) alternating with rapid-fire staccato taks (edge struck with light twig switch)",
+      "sound_description": "The music is anchored by the tabl bass drum, where the right hand drives a deep dum heartbeat using a heavy hooked stick while the left hand taps rapid-fire staccato taks with a twig switch, accompanied by the piercing melody of the mizmar folk oboe.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Flailing the four-foot stick (asa) in large figure-eight patterns across the body",
+        "Greeting the public with an inclination and lowering sticks while placing the left hand to the forehead",
+        "Attacking or defending in alternate turns with precise control to avoid striking the partner"
+      ],
+      "formation": "Two opposing adversaries facing each other in an open arena",
+      "level_notes": "Requires high physical control and defensive mastery; modern tahtib adds graded technical tashkilas.",
+      "rhythm": "Driven by the tabl drum's deep dum and staccato taks"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "db8546b9e707ee3a4eeb189876d04d0fea0f9b60f1fcc4b83ca211a8b3986430",
+  "fingerprint": "a09157ca0c1e6ee5432b5c17abdd430afa65d1272f0f59a3253198b1cb30baa5",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +92,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: footwork",
+      "music_structure: meter",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +110,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact spatial footwork paths used during traditional Upper Egyptian tahtib bouts? Evidence needed: Detailed ethnochoreological field recordings of traditional practitioners in Upper Egypt."
     ]
   },
   "id": "atlas:tahtib",
@@ -45,8 +122,18 @@
   ],
   "music_options": [],
   "name": "Tahtib (Tahteeb)",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "00a43b301f165424",
+      "next_evidence": "Detailed ethnochoreological field recordings of traditional practitioners in Upper Egypt.",
+      "question": "What are the exact spatial footwork paths used during traditional Upper Egyptian tahtib bouts?",
+      "source": "https://en.wikipedia.org/wiki/Tahtib",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources describe upper body figure-eight patterns and stick handling but omit step-by-step footwork coordinates."
+    }
+  ],
+  "research_file": "research_results/tahtib.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +144,13 @@
   },
   "slug": "tahtib",
   "sources": [
-    "https://ich.unesco.org/en/RL/tahteeb-stick-game-01189",
-    "https://egypt-museum.com/tahtib-dance/"
+    "https://en.wikipedia.org/wiki/Tahtib",
+    "https://www.wikidata.org/wiki/Q254093",
+    "https://es.wikipedia.org/wiki/Esgrima_con_palos_egipcia",
+    "https://fr.wikipedia.org/wiki/Tahtib",
+    "https://pt.wikipedia.org/wiki/Tahtib",
+    "https://de.wikipedia.org/wiki/Ägyptischer_Stockkampf"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

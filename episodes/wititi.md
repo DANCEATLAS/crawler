@@ -1,6 +1,6 @@
 # Wititi — episode pack
 
-*Status: draft · built 2026-12-05 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; posture, arms and hands; signature moves; the music & instruments section; notable figures; lineage; two or more connections
 

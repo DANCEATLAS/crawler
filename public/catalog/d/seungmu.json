@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "seungmu",
  "name": "Seungmu",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "KR"
@@ -309,26 +309,136 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
-   "signature_moves": "performance",
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
    "rhythm": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "ky2oJ8OR4X4",
+   "url": "https://www.youtube.com/watch?v=ky2oJ8OR4X4",
+   "title": "🐦K-댄스 강좌🐦 (근데 이제 승무를 곁들인...)",
+   "channel": "삼제비 오지랖",
+   "analysed_on": "2026-12-06",
+   "level": "beginner",
+   "language": "Korean",
+   "counting_scheme": "the teacher uses a rhythmic chant: \"ddong-ttak-go-mit-ttak-g",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Teacher introduces the dance and explains the benefit of learning the arm movements separately."
+    },
+    {
+     "t": "0:21",
+     "seconds": 21,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates the arm movements with a specific rhythmic chant."
+    },
+    {
+     "t": "0:53",
+     "seconds": 53,
+     "segment": "follow_along",
+     "note": "Teacher leads the student through the arm movements with the chant."
+    },
+    {
+     "t": "1:35",
+     "seconds": 95,
+     "segment": "breakdown",
+     "note": "Teacher adds the footwork and turning to the arm movements."
+    },
+    {
+     "t": "3:09",
+     "seconds": 189,
+     "segment": "music_practice",
+     "note": "Teacher and student perform the full sequence together with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Arm movement",
+     "counts": "4-count cycle",
+     "description": "A rhythmic arm movement involving extending and retracting the long sleeves."
+    },
+    {
+     "name": "Footwork",
+     "counts": "4-count cycle",
+     "description": "A basic step involving shifting weight and turning."
+    }
+   ],
+   "cues": [
+    "ddong-ttak-go-mit-ttak-go",
+    "ddong-ttak-go-an-jyeo-ra"
+   ],
+   "images": [
+    "The teacher compares the rhythmic cycle to the act of wiping after using the toilet to make the timing memorable."
+   ],
+   "common_mistakes": [
+    "Rolling the eyes instead of looking in the direction of the sleeve movement.",
+    "Moving the eyes too much instead of keeping a steady gaze."
+   ],
+   "teacher_style": "The teacher uses a humorous, informal, and slightly chaotic approach to break down complex traditional movements. She uses repetitive, silly verbal cues to help students memorize the rhythm and sequence of the dance.",
+   "distinctive_method": "The teacher uses a deliberately crude and humorous mnemonic device ('poop-wiping') to teach the rhythmic structure of a traditional, dignified dance, creating a stark contrast between the subject matter and the teaching method.",
+   "what_works": [
+    "The use of a repetitive, catchy chant makes the complex rhythm easy to remember.",
+    "Breaking the dance into arm movements and footwork separately simplifies the learning process."
+   ],
+   "what_hinders": [
+    "The teacher's humorous and chaotic teaching style might be distracting for some learners.",
+    "The lack of clear, formal technical instruction on body posture or sleeve handling technique."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Teacher explains the structure of the lesson, emphasizing the separation of arm and foot movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 21,
+     "end_s": 30,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the arm movements while chanting the rhythm.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 135,
+     "end_s": 145,
+     "topic": "movement",
+     "observation": "Teacher integrates the footwork and a turn into the arm movement sequence.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 313,
+     "end_s": 325,
+     "topic": "movement",
+     "observation": "Teacher and student perform the full sequence together in sync.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "lC_U2ZRQoeE",
    "url": "https://www.youtube.com/watch?v=lC_U2ZRQoeE",
@@ -503,11 +613,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/seungmu.json"
  },
- "fingerprint": "52a7d033fc5bb5a1",
- "updated": "2026-12-05"
+ "fingerprint": "b65a4bbd6e6ae2b0",
+ "updated": "2026-12-06"
 }

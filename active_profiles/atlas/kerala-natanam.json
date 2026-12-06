@@ -2,18 +2,25 @@
   "candidate_material": {
     "adaptations": {
       "children": {
-        "avoid": [],
-        "counts": "not derivable yet",
-        "duration_minutes": "not derivable yet",
-        "game_version": "not derivable yet"
+        "avoid": [
+          "Complex philosophical narratives",
+          "Highly technical mudra precision"
+        ],
+        "counts": "Simple 1-2-3-4 rhythmic counts.",
+        "duration_minutes": "15",
+        "game_version": "A 'character transformation' game where children use mudras to become different animals or workers."
       },
       "derived": true,
       "seniors": {
-        "avoid": [],
-        "counts": "not derivable yet",
-        "seated_version": "not derivable yet",
-        "standing_version": "not derivable yet",
-        "tempo_and_range": "not derivable yet"
+        "avoid": [
+          "Deep knee bends",
+          "Rapid weight shifts",
+          "Prolonged standing without support"
+        ],
+        "counts": "Use slow 4-beat counts for gesture sequences.",
+        "seated_version": "Focus on angika abhinaya (hand gestures) and satvika abhinaya (facial expressions) while seated.",
+        "standing_version": "Perform the tribhanga stance with the support of a chair; minimize weight shifts.",
+        "tempo_and_range": "Reduce the speed of hand transitions and limit the depth of the knee bends."
       }
     },
     "interaction_profile": {
@@ -23,18 +30,26 @@
       "social_formats": []
     },
     "movement_profile": {
-      "arms_and_hands": "Use of angika abhinaya hand gestures derived from Kathakali",
-      "difficulty": "beginner to advanced",
+      "arms_and_hands": "Uses mudras and gestures (angika abhinaya) derived from Kathakali.",
+      "difficulty": "intermediate",
       "footwork": "not described in sources",
-      "formation_and_space": "Performed solo, in pairs, groups, or extended dance dramas",
-      "hips_and_torso": "Fluid movements aligned with tribhanga posture",
+      "formation_and_space": "Solo, male-female pairs, and large group formations for ballets.",
+      "hips_and_torso": "Fluid movements following the tribhanga alignment.",
       "levels_and_jumps": "not described in sources",
-      "partnering": "Male-female pair dancing is a distinct style within Kerala Natanam",
-      "posture": "Tribhanga stance replacing the traditional Kathakali posture",
+      "partnering": "Distinct male-female pair dancing style.",
+      "posture": "A convenient pose that rests well with the tribhanga (triple-bend) concept.",
       "signature_moves": [
         {
-          "description": "A three-bend posture replacing Kathakali's rigid stance for fluidity",
-          "name": "Tribhanga Pose"
+          "description": "A three-bend body posture replacing the traditional square Kathakali stance.",
+          "name": "Tribhanga Stance"
+        },
+        {
+          "description": "The use of body movements and gestures to convey meaning.",
+          "name": "Angika Abhinaya"
+        },
+        {
+          "description": "The use of facial expressions to convey deep emotional states.",
+          "name": "Satvika Abhinaya"
         }
       ],
       "tempo_feel": "not described in sources",
@@ -42,36 +57,37 @@
     },
     "music_profile": {
       "instruments": [
-        "varied Carnatic instruments beyond traditional Kathakali and Mohiniyattam ensembles"
+        "Carnatic music instruments",
+        "variety of musical instruments"
       ],
       "meter": "not described in sources",
       "mood_keywords": [
         "expressive",
+        "versatile",
         "narrative",
-        "varied"
+        "classical"
       ],
-      "musical_form": "Concert compositions rendered for dance performances",
+      "musical_form": "Carnatic compositions rendered into dance forms",
       "reference_recordings": [],
       "rhythm_pattern": "not described in sources",
-      "sound_description": "Music features Carnatic compositions arranged for dance with a diverse instrumental palette, supporting a wide range of themes from mythological to social.",
+      "sound_description": "The music is based on Carnatic compositions originally intended for concerts, featuring a wider variety of instruments than traditional Kerala dance-dramas. It balances melodic vocal lines with rhythmic accompaniment to support complex storytelling.",
       "tempo_bpm": "not described in sources",
-      "vocal_style": "Carnatic compositions adapted for dance"
+      "vocal_style": "Carnatic concert style"
     },
     "teaching": {
       "basic_steps": [
-        "Adopt tribhanga stance replacing Kathakali's rigid posture",
-        "Use angika abhinaya with precise hand gestures",
-        "Express emotions through satvika abhinaya (facial expressions)",
-        "Perform role-appropriate costume and makeup",
-        "Dance in solo, duet, or group formations"
+        "Assume the modified tribhanga stance, departing from the wide Kathakali square pose.",
+        "Practice angika abhinaya using gestures to represent specific characters or objects.",
+        "Execute satvika abhinaya to convey facial expressions and internal emotions.",
+        "Coordinate hand mudras with rhythmic footwork adapted from Kathakali patterns."
       ],
-      "formation": "Solo, male-female pairs, groups, or extended dance drama ensembles",
-      "level_notes": "Beginners start with basic tribhanga posture and simple hand gestures; advanced levels include expressive facial abhinaya and complex group choreography.",
-      "rhythm": "not described in sources"
+      "formation": "Varies between solo (Ekamga), group (Samgha), and pair dancing.",
+      "level_notes": "Requires a foundation in Kathakali or Mohiniyattam technique but is designed to be more physically accessible than traditional Kathakali.",
+      "rhythm": "Based on Carnatic music talas, though specific rhythmic patterns are not described in sources."
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "902c889c948fcaecaae14b5bc231a47e5a71bae05aad93a3163e578dc10efd62",
+  "fingerprint": "a122e2640b799aca5a8fc6f098e48166b18a09ff6c64dadc0d5de7ac43ef58b3",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -81,7 +97,8 @@
     "research": [
       "movement: footwork, what_to_avoid",
       "music_structure: meter, rhythm_pattern",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Which specific Carnatic talas and ragas are most commonly used in the 'Indian ballet' compositions of Guru Gopinath? Evidence needed: https://en.wikipedia.org/wiki/Kerala_Natanam"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -95,7 +112,9 @@
     "rights": [
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
-    "video": []
+    "video": [
+      "Investigate: What are the specific rhythmic footwork patterns (chuvadu) used in Kerala Natanam compared to Kathakali? Evidence needed: https://en.wikipedia.org/wiki/Kerala_Natanam"
+    ]
   },
   "id": "atlas:kerala-natanam",
   "kind": "atlas",
@@ -105,7 +124,26 @@
   ],
   "music_options": [],
   "name": "Kerala Natanam",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "2fb1c4aa3288867a",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kerala_Natanam",
+      "question": "What are the specific rhythmic footwork patterns (chuvadu) used in Kerala Natanam compared to Kathakali?",
+      "source": "https://en.wikipedia.org/wiki/Kerala_Natanam",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate technical instruction for the 'how_it_is_danced' and 'movement_profile' sections."
+    },
+    {
+      "domain": "research",
+      "id": "54577d1e04cdcf2e",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kerala_Natanam",
+      "question": "Which specific Carnatic talas and ragas are most commonly used in the 'Indian ballet' compositions of Guru Gopinath?",
+      "source": "https://en.wikipedia.org/wiki/Kerala_Natanam",
+      "status": "candidate_unreviewed",
+      "why_needed": "To complete the music_profile with accurate meter and rhythm patterns."
+    }
+  ],
   "research_file": "research_results/kerala-natanam.json",
   "runtime_active": false,
   "scope": {
@@ -120,7 +158,7 @@
     "https://en.wikipedia.org/wiki/Kerala_Natanam",
     "https://www.wikidata.org/wiki/Q3595273"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/NtVnnBdBSgs.json",

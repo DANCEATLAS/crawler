@@ -6,7 +6,7 @@
  "teacher": "Amy Y. Fan - Fashion, Dance, and Lifestyle",
  "teacher_key": "amy-y-fan-fashion-dance-and-lifestyle",
  "teacher_score": 25.3,
- "analysed_at": "2026-11-20T20:04:27Z",
+ "analysed_at": "2026-12-06T19:45:21Z",
  "url": "https://www.youtube.com/watch?v=XTle4Qx8dt4",
  "comments_read": 60,
  "schema": 3,
@@ -17,16 +17,14 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher shares five practical tips for self-taught K-pop dancers, focusing on counting beats, starting slowly, recording practice, being consistent, and actively watching dance videos.",
-  "signature": "Explaining how to map dance moves to musical notes (quarter notes, eighth notes, sixteenth notes) and giving structured daily practice schedules.",
+  "teacher_system": "The teacher shares five practical tips—counting, starting slow, recording yourself, being consistent, and actively watching dance videos—to help self-taught beginners improve their K-pop dancing.",
+  "signature": "Structuring self-taught learning into five methodical tips backed by personal progression stories and side-by-side video comparisons.",
   "screen": {
    "views": [
     "front",
-    "back",
     "split_screen"
    ],
    "on_screen": [
-    "step_names",
     "counts",
     "captions"
    ],
@@ -37,65 +35,25 @@
   "practices": [
    {
     "tag": "counts_and_rhythm",
-    "t": "1:48",
-    "what": "Explain basic dance counting divided into eight counts with emphasis on one and five."
-   },
-   {
-    "tag": "tempo_ramp",
-    "t": "2:56",
-    "what": "Practice the chorus of Twice I Can't Stop Me at 50% speed with basic counting."
-   },
-   {
-    "tag": "tempo_ramp",
-    "t": "3:17",
-    "what": "Practice the same chorus part at full speed incorporating 8th and 16th note counting."
-   },
-   {
-    "tag": "chunking",
-    "t": "9:05",
-    "what": "Break down a difficult dance into smaller pieces, such as learning verse on Monday and chorus on Tuesday."
+    "t": "0:56",
+    "what": "Know your counts by understanding eighth notes and sixteenth notes to match your moves with the beat."
    }
   ],
-  "adaptations": [
-   {
-    "t": "5:38",
-    "difficulty": "Learning at full original speed",
-    "adjustment": "Adjust playback speed in settings or custom speed bar on YouTube",
-    "kind": "slower"
-   },
-   {
-    "t": "6:48",
-    "difficulty": "Not having a large enough mirror at home",
-    "adjustment": "Use a phone or laptop computer camera like Photo Booth to record and watch yourself practice",
-    "kind": "small_space"
-   },
-   {
-    "t": "7:55",
-    "difficulty": "Feeling scared or uncomfortable recording and sharing covers publicly",
-    "adjustment": "Share your covers with close friends and family members who will love and support you",
-    "kind": "mindset"
-   },
-   {
-    "t": "9:40",
-    "difficulty": "Only having a single day or weekend free to learn",
-    "adjustment": "Spread out your practice throughout the day instead of cramming all at once",
-    "kind": "other"
-   }
-  ],
+  "adaptations": [],
   "entry_points": [
-   "count_first",
    "rhythm_first"
   ],
   "pace": {
    "talk_vs_move": "mostly_talk",
-   "seconds_before_first_movement": 8,
-   "pieces_taught": 1
+   "seconds_before_first_movement": 10,
+   "pieces_taught": 5
   },
   "mentor": {
    "voice": [
     "warm",
     "patient",
-    "precise"
+    "precise",
+    "direct"
    ],
    "beliefs": [
     {
@@ -134,48 +92,78 @@
   "learner_voice": {
    "struggles": [
     {
-     "theme": "Looking awkward or bad when recording",
+     "theme": "Learning hard choreography quickly leads to looking awkward or terrible",
+     "tag": "other",
+     "count": 12
+    },
+    {
+     "theme": "Recording yourself is nerve-wracking and kills motivation when you look bad",
      "tag": "other",
      "count": 7
     },
     {
-     "theme": "Not having enough space or a mirror",
+     "theme": "Lack of space, no mirrors, bad cameras, or lack of privacy at home",
+     "tag": "other",
+     "count": 5
+    },
+    {
+     "theme": "Struggling with energy, facial expressions, and looking cool while dancing",
      "tag": "other",
      "count": 4
     },
     {
-     "theme": "Struggling to make dance energetic and clear",
+     "theme": "Parents do not approve of dancing or see it as a waste of time",
      "tag": "other",
      "count": 3
     }
    ],
    "clicked": [
     {
-     "theme": "Learning through slow speed and counting",
+     "theme": "Practicing slowly and breaking down steps helped catch up to fast choreography",
+     "tag": "other",
+     "count": 4
+    },
+    {
+     "theme": "Using the five tips provided in the video actually helped improve dancing skills",
      "tag": "other",
      "count": 3
+    },
+    {
+     "theme": "Playing violin or other instruments helped with rhythm and getting better at dance",
+     "tag": "other",
+     "count": 1
     }
    ],
    "requests": [
     {
-     "theme": "Full video on how to count",
+     "theme": "Ask for more tips on posture, facial expressions, and looking cool",
+     "tag": "other",
+     "count": 3
+    },
+    {
+     "theme": "Request full-length tutorials for specific K-pop choreography",
      "tag": "other",
      "count": 2
     }
    ],
    "meant": [
     {
-     "theme": "Motivated to keep going and build confidence",
+     "theme": "Excitement and pride from finally mastering full K-pop choreographies and seeing progress",
      "tag": "other",
-     "count": 4
+     "count": 6
+    },
+    {
+     "theme": "Finding motivation to keep going on the self-taught dance journey and dream of becoming an idol",
+     "tag": "other",
+     "count": 5
     }
    ]
   },
-  "limits": "The video is a lifestyle and advice talk rather than a complete step-by-step choreography tutorial, showing demonstration clips rather than live instruction of full routines."
+  "limits": "The video provides advice rather than a live follow-along dance routine, so physical student execution cannot be observed."
  },
  "kind": "teacher_talk",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-20T20:10:41Z",
   "attempts": 1,

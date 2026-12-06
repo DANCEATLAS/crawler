@@ -11,60 +11,63 @@
       "social_formats": []
     },
     "movement_profile": {
-      "arms_and_hands": "Wielding whips (tronadores)",
-      "difficulty": "not described in sources",
+      "arms_and_hands": "Wielding tronador whips made of ox-hide with wooden handles",
+      "difficulty": "advanced",
       "footwork": "not described in sources",
-      "formation_and_space": "Younger huacones dance in circles around the elders",
+      "formation_and_space": "Danced in the center of the village, featuring younger huacones moving in circumscribed circles around the senior huacones",
       "hips_and_torso": "not described in sources",
       "levels_and_jumps": "not described in sources",
-      "partnering": "not described in sources",
+      "partnering": "Generational hierarchy interaction between elders and younger performers",
       "posture": "not described in sources",
       "signature_moves": [
         {
-          "description": "A movement involving circles.",
-          "name": "Cuti cuti"
+          "description": "A choreographic sequence where dancers transform their spatial configuration through circular patterns.",
+          "name": "Cuti Cuti"
         },
         {
-          "description": "A traditional choreographic figure.",
+          "description": "A traditional choreographic figure linked to Andean ritual customs.",
           "name": "Inti Palpoy"
         },
         {
-          "description": "A traditional choreographic figure.",
+          "description": "A traditional choreographic figure associated with ancestral mountain symbolism.",
           "name": "Anca Palpoy"
         }
       ],
       "tempo_feel": "not described in sources",
-      "what_to_avoid": "Do not attempt to perform as a huacone without being a member of the community and meeting the moral requirements."
+      "what_to_avoid": "Withheld (sacred or restricted dance); outsiders must not imitate sacred roles or handle inherited ritual masks without community sanction."
     },
     "music_profile": {
       "instruments": [
-        "Tinya (small indigenous drum)"
+        "tinya",
+        "orchestra"
       ],
       "meter": "not described in sources",
       "mood_keywords": [
-        "ritual",
-        "authoritative",
+        "respect",
+        "fear",
+        "terror",
         "solemn"
       ],
       "musical_form": "not described in sources",
       "reference_recordings": [],
       "rhythm_pattern": "not described in sources",
-      "sound_description": "The music is defined by the steady, rhythmic beating of the tinya drum, which provides the tempo for the dancers' movements.",
+      "sound_description": "An ensemble orchestra driven by the steady, pulsing beat of a small indigenous hand drum, the tinya, establishing the temporal framework for the ritual dances.",
       "tempo_bpm": "not described in sources",
       "vocal_style": "not described in sources"
     },
     "teaching": {
       "basic_steps": [
-        "Circumscribed steps (younger huacones)",
-        "Improvised movements (elders)"
+        "Circumscribed movement of younger huacones forming circular paths around the elders",
+        "Improvised steps performed with freedom by the senior huacones",
+        "Cuti cuti circular transformation movements"
       ],
-      "formation": "Center of the village; younger huacones circle the elders",
-      "level_notes": "Restricted to men of good conduct; technique not described in sources",
-      "rhythm": "Set by the tinya drum"
+      "formation": "Concentric or group positioning in the center of the village, with younger dancers surrounding the elder huacones",
+      "level_notes": "Seniority and age dictate choreographic freedom; strict moral integrity and paternal lineage are prerequisites for participation.",
+      "rhythm": "Beaten out by a small indigenous drum (tinya)"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "259184a2906913c25783e3f9b0639c78af9b05e9aceed12c0502bd29d1b210d4",
+  "fingerprint": "9df57b26d2d084bdc77e51ca7bf7741e0cdccd3f66342424078d304b13246536",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -72,9 +75,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: footwork, posture",
+      "movement: footwork, posture, what_to_avoid",
       "music_structure: meter, rhythm_pattern",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the exact rhythmic meters and tempo values played by the tinya drum during the Huaconada? Evidence needed: Detailed ethnomusicological field recordings or sheet music transcriptions from Mito."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -90,7 +94,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How are the step-by-step footwork patterns of the cuti cuti and elder improvisations physically executed? Evidence needed: High-resolution instructional video breakdown of dancer footwork from community practitioners."
     ]
   },
   "id": "atlas:huaconada",
@@ -101,7 +106,26 @@
   ],
   "music_options": [],
   "name": "Huaconada",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "32f3bbcb9f48d388",
+      "next_evidence": "Detailed ethnomusicological field recordings or sheet music transcriptions from Mito.",
+      "question": "What are the exact rhythmic meters and tempo values played by the tinya drum during the Huaconada?",
+      "source": "https://en.wikipedia.org/wiki/Huaconada",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required for precise music profile and rhythmic recreation without a reference recording."
+    },
+    {
+      "domain": "video",
+      "id": "2c3bc23c5878b7e4",
+      "next_evidence": "High-resolution instructional video breakdown of dancer footwork from community practitioners.",
+      "question": "How are the step-by-step footwork patterns of the cuti cuti and elder improvisations physically executed?",
+      "source": "https://ich.unesco.org/en/RL/00390",
+      "status": "candidate_unreviewed",
+      "why_needed": "Needed for active instructional movement profiles and senior/children adaptations."
+    }
+  ],
   "research_file": "research_results/huaconada.json",
   "runtime_active": false,
   "scope": {

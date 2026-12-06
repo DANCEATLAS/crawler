@@ -2,7 +2,7 @@
  "slug": "conga-line",
  "name": "Conga line",
  "pack_version": "e2",
- "built_at": "2026-12-05T20:45:01Z",
+ "built_at": "2026-12-06T20:49:16Z",
  "researched_at": "2026-12-03T12:37:03Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -68,7 +68,7 @@
      "This is Conga line. 20th century (1930s craze)."
     ],
     "on_screen": [
-     "Hero video, first 10 seconds (UTjAqxmEUfA)",
+     "Hero video — MISSING",
      "Title card: Conga line · Cuba · 20th century (1930s craze)"
     ],
     "music": "theme (30 s)"
@@ -114,7 +114,7 @@
      "Watch for One-Two-Three-Kick, Arrollado."
     ],
     "on_screen": [
-     "Hero video full screen, 30–45 s (UTjAqxmEUfA)",
+     "Hero video — MISSING",
      "Captions name each signature move as it appears",
      "Formation: Single-file line moving in a winding zig-zag or open serpentine circle through space."
     ],
@@ -719,11 +719,7 @@
   ]
  },
  "visual_brief": {
-  "hero_video": {
-   "youtube_id": "UTjAqxmEUfA",
-   "checked_by_vision_model": true,
-   "title": null
-  },
+  "hero_video": null,
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -800,8 +796,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "202 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 202,
+  "source": "213 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 213,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -812,16 +808,16 @@
   "cues": [
    "1-2-3-4",
    "1-2-3",
-   "hop back",
    "1 2 3 4",
+   "1-2-3-4-5-6-7-8",
    "putar",
+   "hop back",
    "5-6-7-8",
-   "hajmo zajedno",
-   "step together step",
-   "up knee",
    "1 2 3 4 5 6",
-   "shoulders back",
-   "let's go"
+   "step together step",
+   "hajmo zajedno",
+   "kanan",
+   "kiri"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -829,7 +825,7 @@
    "context",
    "breakdown",
    "full_demo",
-   "layering",
+   "follow_along",
    "music_practice",
    "recap"
   ],
@@ -837,6 +833,7 @@
  },
  "gaps": [
   "a verified recording to listen to",
+  "a hero video",
   "licensed images (3 needed)"
  ],
  "sources": [
@@ -849,6 +846,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "1168a9f6408b71ec0b0546ec6f297fc2a8ca78f9c6774a813b11e30e8f01cbe6",
- "hero_checked": "pass"
+ "input_fingerprint": "a423706c4e69b04dc0e116b5f19f5d267aaf33ddde3c421b273ab78e14a4c0eb",
+ "hero_checked": "fail"
 }

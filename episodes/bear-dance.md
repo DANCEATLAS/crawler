@@ -1,8 +1,8 @@
 # Bear Dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-05 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-06 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable cultural guide or community member
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Spring Awakening of the Ute Bear Dance
 NARRATION: This is Bear Dance. 15th century.
-ON SCREEN: Hero video, first 10 seconds (LkRQvd93fdE)
+ON SCREEN: Hero video — MISSING
 ON SCREEN: Title card: Bear Dance · United States · 15th century
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The basic dance step, called mamakwanika in Ute, involves a back-and-
 NARRATION: Partners dance across from each other, without touching, for the first two days, and are allowed to touch while dancing for the last two days.
 NARRATION: A dance leader known as the Cat Man touches couples with a willow stick to indicate when physical touch is permitted.
 NARRATION: Watch for mamakwanika.
-ON SCREEN: Hero video full screen, 30–45 s (LkRQvd93fdE)
+ON SCREEN: Hero video — MISSING
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Partners dance across from each other inside a corral with an entrance facing east.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -104,7 +104,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'LkRQvd93fdE', 'checked_by_vision_model': True, 'title': None}
+Hero video: MISSING
 Images: 1 licensed — George Catlin / Wikimedia Commons / Public domain (Public domain)
 Footage: Ohlone at the Bayview Ecocenter — https://archive.org/details/ohloneatbayviewecocenter
 Motifs: Corral entrance facing east, Wooden musical rasps, Willow stick used by the Cat Man
@@ -114,9 +114,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 43 tutorial(s) of the ritual-sacred family studied · videos studied: 43
+Source: 48 tutorial(s) of the ritual-sacred family studied · videos studied: 48
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; uno dos; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
+Cues: 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; always smile; always hopping; shoulder movement
 
 Sources (3): https://en.wikipedia.org/wiki/Bear_Dance; https://www.wikidata.org/wiki/Q55605087; https://archive.org/details/pawneemusic00dens_0

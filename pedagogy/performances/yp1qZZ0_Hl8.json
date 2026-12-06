@@ -55,5 +55,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:15:39Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a theatrical performance of the Castle Walk dance",
+    "why": "The video features a couple performing a period-appropriate ballroom style consistent with the Castles' signature dance, including syncopated walks and social dance holds.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

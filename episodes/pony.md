@@ -1,8 +1,8 @@
 # Pony — episode pack
 
-*Status: draft · built 2026-12-05 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a hero video; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Upbeat, energetic documentary dance historian and instructor.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Riding the 1960s Beat: The Pony Craze
 NARRATION: This is Pony. 1960s.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (lIZlL7lrt9M)
 ON SCREEN: Title card: Pony · United States · 1960s
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ NARRATION: The dancer attempts to look as if riding a horse.
 NARRATION: The beat is 1&2, 3&4.
 NARRATION: Dancers keep their feet comfortably together while executing arm and hand motions.
 NARRATION: Watch for Horse-riding bounce.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (lIZlL7lrt9M)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Couples generally face each other without touching; open floor with no line-of-dance; turns and chase positions allowed.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -314,7 +314,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Social dance halls and party settings. Later television and stage performances featured mid-century early 1960s outfits and hairstyles.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'lIZlL7lrt9M', 'checked_by_vision_model': False, 'title': 'DWTS Live! Dance All Night Tour - Pony - The Guys'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Early 1960s outfits and hairstyles, Bouncing silhouettes mimicking horse riding, Couples facing each other on a dance floor without touching
@@ -324,9 +324,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 125 tutorial(s) of the street-urban family studied · videos studied: 125
+Source: 135 tutorial(s) of the street-urban family studied · videos studied: 135
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; step touch; drop; one two three four; bend your knees; cross; one and two; let's go; lock your arms; side step; slide to close; collect your legs
+Cues: 5-6-7-8; one two three four; anchor in place; bend your knees; one and two; step touch; drop; lock your arms; cross; jump at the same time; play with your arms; hit other people
 
 Sources (5): https://en.wikipedia.org/wiki/Pony_Time; https://www.wikidata.org/wiki/Q17000192; https://archive.org/details/childrensliterat0000curr; https://archive.org/details/rockymountainwon00mill; https://archive.org/details/folkstoriesfable0000unse

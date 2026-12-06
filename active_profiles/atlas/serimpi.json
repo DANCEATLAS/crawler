@@ -1,13 +1,68 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "highly stylised hand positions",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "usually performed by four female dancers matching in appearance, height, and body type",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "stylised stances and body poses",
+      "signature_moves": [
+        {
+          "description": "Depicts a philosophical, endless war between good and evil, right and wrong.",
+          "name": "Stylised kris-dagger battle"
+        }
+      ],
+      "tempo_feel": "soft, slow, and graceful movements",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "gamelan orchestra"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "serene",
+        "graceful",
+        "elegant"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "Kraton Surakarta",
+          "title": "Serimpi Ludira Madu"
+        }
+      ],
+      "rhythm_pattern": "kethuk/kenong arrangement",
+      "sound_description": "Serene gamelan music accompanied by mixed choirs singing Javanese poetry, reflecting nineteenth and twentieth-century court aesthetic tastes.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "mixed choirs singing Javanese poetry"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Soft, slow, and graceful movements",
+        "Highly stylised hand positions",
+        "Stylised stances and body poses"
+      ],
+      "formation": "four female dancers (or two, six, or eight depending on the type)",
+      "level_notes": "Similarity in appearance, height, and body type is preferred to achieve better aesthetics.",
+      "rhythm": "kethuk/kenong arrangement in certain Surakarta compositions"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "cdd3abafa135674a413b10a76fbd721c55db2733954c388df9e8f484dcdeb760",
+  "fingerprint": "6e9d4b57126dba50fa739727eb8373f8502903c59eb6ca7515dbdd2f226a95f8",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +70,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific floor patterns and footwork counts for different Serimpi variants? Evidence needed: Detailed ethno-choreological monographs of Javanese court dance."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +100,18 @@
   ],
   "music_options": [],
   "name": "Serimpi",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "84c3d10fb9dce2c7",
+      "next_evidence": "Detailed ethno-choreological monographs of Javanese court dance.",
+      "question": "What are the specific floor patterns and footwork counts for different Serimpi variants?",
+      "source": "https://en.wikipedia.org/wiki/Srimpi",
+      "status": "candidate_unreviewed",
+      "why_needed": "Needed for precise choreographic reconstruction."
+    }
+  ],
+  "research_file": "research_results/serimpi.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +123,9 @@
   "slug": "serimpi",
   "sources": [
     "https://en.wikipedia.org/wiki/Srimpi",
-    "https://disco.teak.fi/asia/central-javanese-court-dances/"
+    "https://www.wikidata.org/wiki/Q16726231",
+    "https://pt.wikipedia.org/wiki/Serimpi"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

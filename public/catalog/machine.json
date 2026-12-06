@@ -1,39 +1,24 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-12-05T20:46:05Z",
+ "generated_at": "2026-12-06T20:50:10Z",
  "last_night": {
-  "date": "2026-12-05",
-  "started": "2026-12-05T18:08:03Z",
-  "finished": "2026-12-05T20:46:03Z",
-  "minutes": 158,
-  "questions": 730,
-  "unanswered": 1,
+  "date": "2026-12-06",
+  "started": "2026-12-06T17:58:40Z",
+  "finished": "2026-12-06T20:50:08Z",
+  "minutes": 171,
+  "questions": 668,
+  "unanswered": 0,
   "stages": 15,
   "errors": [],
   "trouble": [
-   "research: model trouble: overloaded 6, day_quota_used_up 5, unusable_answer 3, timeout_or_network 1, model_gone 1",
-   "qc: model trouble: waited_seconds 8",
-   "teaching: model trouble: waited_seconds 408, overloaded 7, rate_limited 2, model_gone 2",
-   "pedagogy: model trouble: waited_seconds 36, unusable_answer 4, overloaded 2",
-   "pictures: model trouble: waited_seconds 15",
-   "episodes: model trouble: day_quota_used_up 1"
+   "research: model trouble: overloaded 21, day_quota_used_up 5, unusable_answer 5, timeout_or_network 3, model_gone 1",
+   "qc: model trouble: waited_seconds 137, overloaded 2, model_gone 1",
+   "teaching: model trouble: waited_seconds 74, rate_limited 1",
+   "pedagogy: model trouble: waited_seconds 200, overloaded 5, unusable_answer 4, model_gone 2",
+   "pictures: model trouble: waited_seconds 95"
   ]
  },
  "nights": [
-  {
-   "date": "2026-11-11",
-   "minutes": 101,
-   "questions": 173,
-   "unanswered": 0,
-   "errors": 0
-  },
-  {
-   "date": "2026-11-12",
-   "minutes": 83,
-   "questions": 164,
-   "unanswered": 1,
-   "errors": 0
-  },
   {
    "date": "2026-11-13",
    "minutes": 75,
@@ -197,23 +182,30 @@
   },
   {
    "date": "2026-12-05",
-   "minutes": 158,
+   "minutes": 159,
    "questions": 730,
    "unanswered": 1,
+   "errors": 0
+  },
+  {
+   "date": "2026-12-06",
+   "minutes": 171,
+   "questions": 668,
+   "unanswered": 0,
    "errors": 0
   }
  ],
  "counts": {
-  "listed": 1548,
-  "researched": 1086,
-  "published": 931,
-  "active_ready": 128,
-  "one_short": 114,
-  "two_short": 85,
-  "three_to_five_short": 199,
-  "story_ready_teaching_withheld": 113,
-  "lessons_studied": 585,
-  "performances_observed": 746
+  "listed": 1561,
+  "researched": 1117,
+  "published": 961,
+  "active_ready": 131,
+  "one_short": 118,
+  "two_short": 95,
+  "three_to_five_short": 204,
+  "story_ready_teaching_withheld": 118,
+  "lessons_studied": 607,
+  "performances_observed": 785
  },
  "line": [
   {
@@ -386,13 +378,22 @@
    "active_ready": 128,
    "lessons_studied": 585,
    "performances_observed": 746
+  },
+  {
+   "date": "2026-12-06",
+   "listed": 1561,
+   "researched": 1117,
+   "published": 961,
+   "active_ready": 131,
+   "lessons_studied": 607,
+   "performances_observed": 785
   }
  ],
  "pace": {
   "days": 14,
   "per_night": {
-   "listed": 19.7,
-   "published": 29.9,
+   "listed": 19.0,
+   "published": 30.1,
    "active_ready": 6.5
   }
  },
@@ -400,37 +401,37 @@
   {
    "key": "footwork_counts",
    "label": "the steps with their counts",
-   "profiles": 479
+   "profiles": 492
   },
   {
    "key": "mistakes",
    "label": "what to avoid: common mistakes or safety",
-   "profiles": 300
+   "profiles": 310
   },
   {
    "key": "hero_video",
    "label": "a hero video that passed the vision check",
-   "profiles": 269
+   "profiles": 280
   },
   {
    "key": "study_video",
    "label": "a lesson or performance the machine studied, with timestamps",
-   "profiles": 243
+   "profiles": 248
   },
   {
    "key": "picture",
    "label": "a licensed picture or licensed footage",
-   "profiles": 212
+   "profiles": 217
   },
   {
    "key": "signature_moves",
    "label": "two or more signature moves",
-   "profiles": 176
+   "profiles": 179
   },
   {
    "key": "lesson_plan",
    "label": "ordered basic steps or a lesson ladder",
-   "profiles": 152
+   "profiles": 156
   },
   {
    "key": "posture",
@@ -440,27 +441,27 @@
   {
    "key": "rhythm",
    "label": "tempo, meter or the teacher's count",
-   "profiles": 131
+   "profiles": 136
   },
   {
    "key": "arms",
    "label": "arms and hands",
-   "profiles": 120
+   "profiles": 122
   },
   {
    "key": "sound",
    "label": "the instruments and what the music sounds like",
-   "profiles": 103
+   "profiles": 102
   },
   {
    "key": "story",
    "label": "origins, meaning and occasions, dress and setting — written from sources",
-   "profiles": 98
+   "profiles": 100
   },
   {
    "key": "formation",
    "label": "formation and use of space",
-   "profiles": 57
+   "profiles": 58
   },
   {
    "key": "status",
@@ -660,6 +661,16 @@
    ]
   },
   {
+   "slug": "cha-cha-cha-dance",
+   "name": "Cha-cha-cha (dance)",
+   "needs": [
+    "a hero video that passed the vision check"
+   ],
+   "need_keys": [
+    "hero_video"
+   ]
+  },
+  {
    "slug": "chari-dance",
    "name": "Chari Dance",
    "needs": [
@@ -730,16 +741,6 @@
    ]
   },
   {
-   "slug": "conga-line",
-   "name": "Conga line",
-   "needs": [
-    "a lesson or performance the machine studied, with timestamps"
-   ],
-   "need_keys": [
-    "study_video"
-   ]
-  },
-  {
    "slug": "contact-improvisation",
    "name": "Contact Improvisation",
    "needs": [
@@ -767,6 +768,26 @@
    ],
    "need_keys": [
     "picture"
+   ]
+  },
+  {
+   "slug": "cumbia",
+   "name": "Cumbia",
+   "needs": [
+    "a hero video that passed the vision check"
+   ],
+   "need_keys": [
+    "hero_video"
+   ]
+  },
+  {
+   "slug": "cumbia-colombia",
+   "name": "Cumbia (Colombia)",
+   "needs": [
+    "a hero video that passed the vision check"
+   ],
+   "need_keys": [
+    "hero_video"
    ]
   },
   {
@@ -810,6 +831,16 @@
    ]
   },
   {
+   "slug": "disco",
+   "name": "Disco",
+   "needs": [
+    "a hero video that passed the vision check"
+   ],
+   "need_keys": [
+    "hero_video"
+   ]
+  },
+  {
    "slug": "dutty-wine",
    "name": "Dutty Wine",
    "needs": [
@@ -838,36 +869,6 @@
    "need_keys": [
     "footwork_counts"
    ]
-  },
-  {
-   "slug": "ekitaguriro",
-   "name": "Ekitaguriro",
-   "needs": [
-    "what to avoid: common mistakes or safety"
-   ],
-   "need_keys": [
-    "mistakes"
-   ]
-  },
-  {
-   "slug": "electric-slide",
-   "name": "Electric Slide",
-   "needs": [
-    "origins, meaning and occasions, dress and setting — written from sources"
-   ],
-   "need_keys": [
-    "story"
-   ]
-  },
-  {
-   "slug": "english-country-dance",
-   "name": "English country dance",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
-   ]
   }
  ],
  "owner": {
@@ -882,26 +883,26 @@
    "topics": 24,
    "read": 18
   },
-  "papers_read": 37,
-  "lessons_studied": 223,
-  "teachers_studied": 207,
-  "findings_checked": 338,
+  "papers_read": 38,
+  "lessons_studied": 232,
+  "teachers_studied": 215,
+  "findings_checked": 340,
   "practices": 43,
   "practices_in_dna": 36
  },
  "last_crawl": {
-  "at": "2026-12-05T17:15:15Z",
+  "at": "2026-12-06T17:07:30Z",
   "hero": {
-   "to_try": 36,
-   "tried": 36,
-   "found": 22
+   "to_try": 35,
+   "tried": 35,
+   "found": 21
   },
   "lessons": {
-   "due": 49,
-   "looked_at": 49,
-   "found": 23,
-   "second_looks": 2,
-   "one_more_lesson": 3,
+   "due": 29,
+   "looked_at": 29,
+   "found": 20,
+   "second_looks": 0,
+   "one_more_lesson": 4,
    "without_a_wider_articles_names": 0
   },
   "viral": {

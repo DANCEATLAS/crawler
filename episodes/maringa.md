@@ -1,8 +1,8 @@
 # Maringa — episode pack
 
-*Status: draft · built 2026-12-05 · judge 9.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 9.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; notable figures; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; notable figures; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A cultural historian specializing in Central African urban music evolution.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Bottle and the Bass Drum: The Roots of Congolese Rumba
 NARRATION: This is Maringa. 1920s–1940s.
-ON SCREEN: Hero video, first 10 seconds (GnkIe6s6pv0)
+ON SCREEN: Hero video — MISSING
 ON SCREEN: Title card: Maringa · Republic of the Congo / Democratic Republic of the Congo / Angola · 1920s–1940s
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video full screen, 30–45 s (GnkIe6s6pv0)
+ON SCREEN: Hero video — MISSING
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: partnered couple-dance
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -275,7 +275,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance was performed primarily in the lively bar-dancing culture and social venues of Brazzaville and Léopoldville during the colonial era of the 1920s through the 1940s.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'GnkIe6s6pv0', 'checked_by_vision_model': True, 'title': None}
+Hero video: MISSING
 Images: 8 licensed — Wikimedia Commons / CC BY 4.0 (CC BY 4.0); Annemarie Schwarzenbach / Wikimedia Commons / Public domain (Public domain); Lubumbashi1 / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Mbokamosika / Wikimedia Commons / Public domain (Public domain); Unknown author / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: glass bottles struck with spoons, bass drums, bar dance floors
@@ -288,6 +288,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 38 tutorial(s) of the african-diaspora family studied · videos studied: 38
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: rock step; bend your knees; quick quick slow; side step; have fun; 5-6-7-8-hold; lets build it up; now put them together; bend the knees; change the weight; turn on the heels; keep it small
+Cues: rock step; bend your knees; quick quick slow; one two; just like that; real quick; left and right; triple step; pop out; circle; charleston time; step back one
 
 Sources (6): https://en.wikipedia.org/wiki/Music_of_the_Democratic_Republic_of_the_Congo; https://www.wikidata.org/wiki/Q1955040; https://pt.wikipedia.org/wiki/Música_da_República_Democrática_do_Congo; https://fr.wikipedia.org/wiki/Musique_de_la_république_démocratique_du_Congo; https://es.wikipedia.org/wiki/Música_de_la_República_Democrática_del_Congo; https://de.wikipedia.org/wiki/Musik_in_der_Demokratischen_Republik_Kongo

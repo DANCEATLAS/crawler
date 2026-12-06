@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The teacher is energetic and conversational, providing detailed technical breakdowns of body placement. She combines verbal cueing with demonstrations from multiple angles.",
   "language": "English",
@@ -121,5 +121,25 @@
   ],
   "distinctive_method": "Breaking down upper body and lower body alignment separately before combining them with counts and directional changes."
  },
- "attempts": 2
+ "attempts": 2,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:15:18Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a contemporary dance leap technique",
+    "why": "The video teaches a specific balletic leap technique named 'calypso', which is distinct from the Trinidadian musical and social dance tradition described.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A dance leap technique",
+    "why": "The video teaches a leap called calypso in dance technique, not the Afro-Trinidadian calypso dance and social commentary tradition.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

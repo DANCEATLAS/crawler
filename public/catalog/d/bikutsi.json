@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bikutsi",
  "name": "Bikutsi",
- "state": "listed",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CM"
@@ -12,15 +12,21 @@
   "name": "Bikutsi",
   "country": "Cameroon",
   "country_code": "CM",
+  "flag_emoji": "🇨🇲",
   "region": "Beti/Ewondo (Yaoundé)",
+  "family": "ritual-sacred",
   "era": "Traditional roots; modern genre 1940s–1990s",
-  "tagline": "Beti 'beat-the-earth' dance of stamping rhythm and candor",
-  "profile": "Bikutsi is a musical and dance genre of the Beti (Ewondo) people around Yaoundé, Cameroon; the name means roughly \"beat the earth\" (bi- plural, -kut- to beat, -si earth), describing a dance of foot-stamping (Wikipedia; ChinAfrica). It is built on an intense 6/8 rhythm and was historically performed by women who gathered to sing candidly about their lives — relationships, sorrows and social commentary — clapping and stamping in unison, later adapted to balafon and electric guitar.",
-  "insight": "Bikutsi originated as a women's form of self-expression in a male-dominated society and was revolutionized for international audiences in 1987 by Les Têtes Brûlées, whose guitarist Zanzibar muted his strings to mimic the balafon; it now rivals makossa as Cameroon's most renowned style (Wikipedia; ChinAfrica).",
+  "tagline": "Cameroonian Beti dance of rhythmic foot-stamping and candid social commentary.",
+  "profile": "Bikutsi is a traditional dance and musical genre of the Beti people in Cameroon, centered on the rhythmic stamping of feet against the earth. Historically, it served as a vital social outlet for women to address real-life grievances, relationships, and political commentary within a patriarchal society. Today, it remains a living tradition, evolving from acoustic balafon-led gatherings to high-energy, electrified performances that command international stages.",
+  "insight": "Born as a clandestine outlet for Beti women to critique patriarchy, Bikutsi transformed from moonlit circle gatherings into a global electric sound defined by guitars mimicking the percussive thunk of the balafon.",
   "aliases": [
    "Bikutsi moderne",
    "Biakut si",
-   "Beti dance music"
+   "Beti dance music",
+   "Bikud-si",
+   "Bikudsi",
+   "Bikut-si",
+   "Tipi"
   ],
   "related": [
    "Assiko",
@@ -29,7 +35,12 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Bikutsi",
-   "https://www.equinoxpub.com/home/bikutsi/"
+   "https://www.equinoxpub.com/home/bikutsi/",
+   "https://www.wikidata.org/wiki/Q860196",
+   "https://fr.wikipedia.org/wiki/Bikutsi",
+   "https://es.wikipedia.org/wiki/Bikutsi",
+   "https://de.wikipedia.org/wiki/Bikutsi",
+   "https://it.wikipedia.org/wiki/Bikutsi"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bikutsi",
   "wikidata_qid": "Q860196",
@@ -66,281 +77,235 @@
   },
   "lat": 3.87,
   "lng": 11.52,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-06T19:26:39Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Bikutsi is a musical and dance tradition originating from the Beti and Ewondo peoples of the Centre and South provinces of Cameroon, particularly around the capital, Yaoundé. The term 'bikutsi' literally translates to 'beat the earth' (bi- plural, -kut- to beat, -si earth), a name that describes the foundational movement of the dance: the rhythmic, percussive striking of the feet against the ground. Historically, Bikutsi functioned as an essential social mechanism for women. In a traditionally patriarchal society where women were often restricted from speaking publicly, these gatherings—held at night under the moonlight or after market days—provided a space for women to express their frustrations, sorrows, and social critiques through song and dance. Participants would form a circle, entering the center to share stories, mock unfaithful partners, or comment on political life, all while being supported by the rhythmic clapping and vocal responses of the other women. The music was traditionally performed using the 'mendzang' (balafon), 'mvet' (a double-sided harp), and the 'nkul' (slit drum). In the 1970s, the genre underwent a significant transformation when artists like Messi Martin electrified the sound, famously inserting fabric between the guitar strings and bridge to replicate the percussive, 'thunking' quality of the balafon. This innovation allowed the genre to transition from intimate village gatherings to popular urban dance floors. By the 1980s, the group Les Têtes Brûlées, led by Jean Marie Ahanda, brought Bikutsi to the international stage, further refining the electric guitar technique to mimic traditional percussion. While modern Bikutsi is often performed by solo female artists like K-Tino and Lady Ponce, it remains a subject of debate due to its candid, sometimes sexually explicit lyrics and high-energy dance style, which critics have compared to other provocative African dance forms. Despite these controversies, the genre continues to serve as a powerful medium for female self-expression and political commentary, maintaining its status as one of Cameroon's most prominent cultural exports.",
+  "album_candidates": [
+   {
+    "title": "Ellig Effa",
+    "artist": "Messi Martin",
+    "source": "https://fr.wikipedia.org/wiki/Bikutsi",
+    "verified": false
+   },
+   {
+    "title": "Essingan",
+    "artist": "Les Têtes Brûlées",
+    "source": "https://fr.wikipedia.org/wiki/Bikutsi",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Transes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Transes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 799,
+    "height": 571,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Prosper Pérez / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATranses.jpg",
+    "description": "Danseurs(ses) du Bikutsi (Région du Centre-Cameroun)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Transe_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Transe_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 776,
+    "height": 600,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Prosper Pérez / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATranse_2.jpg",
+    "description": "Une danseuse  de Bikutsi en plein envol."
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Historically linked to sacred ceremonies and healing rituals; modern performances are secular but maintain the tradition's roots in community expression.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-14T17:35:57Z",
    "soft_fail": []
   },
-  "tutorials": [
-   {
-    "youtube_id": "1AVn7ESiK38",
-    "title": "APPRENDRE LE BIKUTSI - DANSE DU CAMEROUN",
-    "channel": "ROOTINE AFRODANCE",
-    "level": "general",
-    "pos": 0,
-    "neg": 0,
-    "ratio": 0.5,
-    "evidence": [],
-    "lesson_status": "candidate"
-   }
-  ],
   "related_slugs": [
    "assiko",
    "makossa",
    "mangambeu"
   ]
  },
- "lessons": [
-  {
-   "youtube_id": "1AVn7ESiK38",
-   "url": "https://www.youtube.com/watch?v=1AVn7ESiK38",
-   "title": "APPRENDRE LE BIKUTSI - DANSE DU CAMEROUN",
-   "channel": "ROOTINE AFRODANCE",
-   "analysed_on": "2026-11-29",
-   "level": "beginner",
-   "language": "French",
-   "counting_scheme": "5-6-7-8",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "intro",
-     "note": "Introduction to the Bikutsi dance tutorial."
-    },
-    {
-     "t": "0:27",
-     "seconds": 27,
-     "segment": "full_demo",
-     "note": "Demonstration of the choreography."
-    },
-    {
-     "t": "1:18",
-     "seconds": 78,
-     "segment": "breakdown",
-     "note": "Detailed breakdown of movement 1."
-    },
-    {
-     "t": "1:58",
-     "seconds": 118,
-     "segment": "breakdown",
-     "note": "Detailed breakdown of movement 2."
-    },
-    {
-     "t": "2:46",
-     "seconds": 166,
-     "segment": "slow_practice",
-     "note": "Practicing movements 1 and 2 together."
-    },
-    {
-     "t": "3:00",
-     "seconds": 180,
-     "segment": "breakdown",
-     "note": "Detailed breakdown of movement 3 with head movement."
-    },
-    {
-     "t": "4:10",
-     "seconds": 250,
-     "segment": "slow_practice",
-     "note": "Practicing movements 1 through 3 together."
-    },
-    {
-     "t": "4:24",
-     "seconds": 264,
-     "segment": "breakdown",
-     "note": "Detailed breakdown of movement 4."
-    },
-    {
-     "t": "4:36",
-     "seconds": 276,
-     "segment": "breakdown",
-     "note": "Detailed breakdown of movement 5."
-    },
-    {
-     "t": "5:27",
-     "seconds": 327,
-     "segment": "breakdown",
-     "note": "Detailed breakdown of movement 6."
-    },
-    {
-     "t": "6:05",
-     "seconds": 365,
-     "segment": "breakdown",
-     "note": "Detailed breakdown of movement 7."
-    },
-    {
-     "t": "7:00",
-     "seconds": 420,
-     "segment": "breakdown",
-     "note": "Detailed breakdown of movement 8."
-    },
-    {
-     "t": "7:19",
-     "seconds": 439,
-     "segment": "breakdown",
-     "note": "Detailed breakdown of movement 9."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Mouvement 1",
-     "counts": "1-2",
-     "description": "Right foot steps right and left foot joins, while upper body and arms move."
-    },
-    {
-     "name": "Mouvement 2",
-     "counts": "1-2-3-4",
-     "description": "Right foot steps right and taps in place with arms pushing forward and torso moving."
-    },
-    {
-     "name": "Mouvement 3",
-     "counts": "1-2-3-4",
-     "description": "Left foot steps forward with arms opening and closing while the head tilts."
-    },
-    {
-     "name": "Mouvement 4",
-     "counts": "5-6-7-8",
-     "description": "Arms open up and feet come together into a low crouch."
-    },
-    {
-     "name": "Mouvement 5",
-     "counts": "5-6-7-8",
-     "description": "Squat position with feet apart, torso twisting, head pushing, and pointing."
-    },
-    {
-     "name": "Mouvement 6",
-     "counts": "1-2-3-4",
-     "description": "Feet stay in place while torso moves left, front, right, back with circular arms."
-    },
-    {
-     "name": "Mouvement 7",
-     "counts": "5-6-7-8",
-     "description": "Stepping back and forth with arm circles and upper body rhythm."
-    },
-    {
-     "name": "Mouvement 8",
-     "counts": "1-2-3-4",
-     "description": "Hands on hips with torso moving forward and backward."
-    },
-    {
-     "name": "Mouvement 9",
-     "counts": "1-2-3-4",
-     "description": "Stepping forward and back with arm extensions mimicking giving something to someone."
-    }
-   ],
-   "cues": [
-    "Restez toujours basses",
-    "Le corps toujours en mouvement",
-    "Pousse vers l'avant",
-    "Et ton torse en mouvement toujours"
-   ],
-   "images": [
-    "Comme si tu donnais quelque chose à quelqu'un"
-   ],
-   "teacher_style": "The teacher breaks down each movement step-by-step, separating footwork, torso, and arm coordination before putting them together. She maintains an energetic, encouraging tone throughout the tutorial.",
-   "distinctive_method": "Separates the upper body (torso and arms) and lower body (feet and posture) into distinct learning phases before layering them with music and counts.",
-   "what_works": [
-    "Isolates lower body, torso, and arms progressively",
-    "Includes practice counts connecting previous movements"
-   ],
-   "what_hinders": [
-    "Pacing is fast during long sequence breakdowns"
-   ],
-   "evidence": [
-    {
-     "start_s": 1,
-     "end_s": 10,
-     "topic": "teaching",
-     "observation": "Teacher stands facing the camera in a room, speaking with hand gestures while split screen shows group footage.",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "exact weight shifts in group footage",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 122,
-     "end_s": 142,
-     "topic": "movement",
-     "observation": "Teacher demonstrates foot placement and torso movement for movement one in a low squat position.",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "subtle weight distribution on feet",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 213,
-     "end_s": 232,
-     "topic": "movement",
-     "observation": "Teacher breaks down arm positioning and pushing motion for movement two.",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "muscle tension details",
-     "verification": "model_candidate"
-    },
-    {
-     "start_s": 312,
-     "end_s": 332,
-     "topic": "movement",
-     "observation": "Teacher demonstrates arm opening and closing coordination with foot steps.",
-     "viewpoint": "front, unmirrored",
-     "cannot_infer": "precise muscular engagement",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "j8wnFonIyuY",
-   "url": "https://www.youtube.com/watch?v=j8wnFonIyuY",
-   "analysed_on": "2026-11-25",
-   "observation": {
-    "setting": "Indoor dance studio with a wooden floor, bamboo wall backdrop, and signage reading 'LA CABANE DE LA DANSE'.",
-    "dancers": "Mixed group of men, women, and children; two featured soloists in the center (an adult male in a hat and a young girl in jeans), while others form a semi-circle clapping and watching.",
-    "formation_and_space": "Featured dancers in the center foreground with a backing group in a semi-circle behind them.",
-    "posture": "Athletic and upright with slightly bent knees and weight shifting dynamically between feet.",
-    "footwork": "Bouncing, quick stepping patterns on the beat, low jumps, and rapid weight transfers; exact foot placement is obscured by low-resolution motion blur.",
-    "arms_and_hands": "Arms move actively and rhythmically with the torso, gesturing, punching the air, or swinging down; backing dancers clap overhead.",
-    "hips_and_torso": "Frequent hip bounces, isolations, and torso dips coordinated with the heavy percussion.",
-    "partnering": "None; dancers perform side-by-side without physical contact.",
-    "levels_jumps_turns": "Varied levels including deep knee bends, small jumps, and low turns.",
-    "costume_and_props": "Casual attire; matching purple t-shirts for the backing group, blue t-shirt and hat for the lead male, jeans and purple top for the young girl.",
-    "cannot_infer": "Exact foot placement and fast weight shifts are obscured by video compression and low resolution.",
-    "music_heard": {
-     "instruments": [
-      "balafon",
-      "percussion"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "fast",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 5,
-      "end_s": 12,
-      "what": "Simultaneous rapid foot bobs and arm punches facing forward"
-     },
-     {
-      "start_s": 49,
-      "end_s": 56,
-      "what": "Deep squatting bounce while maintaining rapid arm movements"
-     }
-    ]
+ "profile": {
+  "sections": {
+   "origins_and_history": "Bikutsi originated with the Beti people of Cameroon. It evolved from traditional, sacred, and healing rituals into a popular musical genre during the 1940s. The 1970s saw the electrification of the genre by Messi Martin, followed by international expansion in the 1980s via Les Têtes Brûlées.",
+   "how_it_is_danced": "The dance is characterized by rhythmic foot-stamping and clapping. Women traditionally form a circle, with individuals entering the center to perform improvised movements while the group provides vocal accompaniment and percussive support.",
+   "music_and_instruments": "The music is built on an intense 6/8 rhythm. Traditional instruments include the balafon (mendzang), mvet, and nkul. Modern versions incorporate electric guitars with muted strings, keyboards, and electronic percussion.",
+   "costume_and_setting": "Traditionally performed at gatherings such as weddings, funerals, and community meetings. Modern performances take place in clubs, concert halls, and on television, often featuring contemporary stage attire.",
+   "occasions_and_meaning": "Bikutsi serves as an exutoire (outlet) for social commentary, allowing women to address personal and political grievances, celebrate life events, and critique societal norms.",
+   "notable_figures": "Messi Martin (father of modern Bikutsi), Les Têtes Brûlées, Anne-Marie Nzié, K-Tino, Lady Ponce, and Sally Nyolo.",
+   "regional_variants": "Associated primarily with the Beti-Pahuin ethnic group in the Centre and South provinces of Cameroon.",
+   "lineage": "Rooted in traditional Beti music; influenced by Congolese rumba in its early electric phase; has influenced modern genres like Mbolé."
+  },
+  "claims": [
+   {
+    "text": "The word 'bikutsi' literally means 'beat the earth' or 'let's beat the earth'.",
+    "source": "https://en.wikipedia.org/wiki/Bikutsi"
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "text": "Bikutsi is characterized by an intense 6/8 rhythm.",
+    "source": "https://en.wikipedia.org/wiki/Bikutsi"
+   },
+   {
+    "text": "Messi Martin is considered the father of modern Bikutsi music for his guitar innovations.",
+    "source": "https://en.wikipedia.org/wiki/Bikutsi"
+   },
+   {
+    "text": "Bikutsi originated as a way for women to express themselves in a patriarchal society.",
+    "source": "https://fr.wikipedia.org/wiki/Bikutsi"
+   },
+   {
+    "text": "Les Têtes Brûlées revolutionized the genre in the 1980s.",
+    "source": "https://fr.wikipedia.org/wiki/Bikutsi"
+   },
+   {
+    "text": "The practice of Bikutsi is still living and performed at major gatherings.",
+    "source": "https://fr.wikipedia.org/wiki/Bikutsi"
    }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Transes.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Transes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Transes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 799,
+    "height": 571,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Prosper Pérez",
+    "description": "Danseurs(ses) du Bikutsi (Région du Centre-Cameroun)",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATranses.jpg",
+    "attribution": "Prosper Pérez / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Transe 2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Transe_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Transe_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 776,
+    "height": 600,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Prosper Pérez",
+    "description": "Une danseuse  de Bikutsi en plein envol.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATranse_2.jpg",
+    "attribution": "Prosper Pérez / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Specific tempo (BPM) not provided in sources.",
+   "Detailed footwork technique beyond 'stamping' not provided in sources.",
+   "Specific safety/avoidance guidelines for dance not provided in sources."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "6/8",
+   "rhythm_pattern": "Intense 6/8 with a strong 'two' feel",
+   "instruments": [
+    "Balafon (mendzang)",
+    "Mvet",
+    "Nkul (slit drum)",
+    "Electric guitar (muted)",
+    "Electronic percussion"
+   ],
+   "vocal_style": "Call and response, choral singing",
+   "musical_form": "Cyclical, built on improvised interludes",
+   "mood_keywords": [
+    "Rebellious",
+    "Energetic",
+    "Candid",
+    "Ironical"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Ellig Effa",
+     "artist": "Messi Martin"
+    },
+    {
+     "title": "Essingan",
+     "artist": "Les Têtes Brûlées"
+    }
+   ],
+   "sound_description": "A high-energy, percussive sound characterized by a 'thunking' electric guitar that mimics the wooden resonance of the balafon, layered over complex 6/8 percussion."
+  },
+  "episode_brief": {
+   "title_hook": "The Beat of the Earth",
+   "logline": "Discover how Cameroonian women turned the rhythm of the earth into a voice for change.",
+   "beats": [
+    "Introduction to the Beti people and the meaning of 'Bikutsi'.",
+    "The historical context of women's moonlit gatherings.",
+    "Demonstration of the traditional balafon and mvet instruments.",
+    "The 1970s revolution: Messi Martin and the 'muted guitar' technique.",
+    "The rise of Les Têtes Brûlées and international fame.",
+    "Modern controversies and the role of female artists today."
+   ],
+   "visual_motifs": [
+    "Moonlight over Yaoundé",
+    "Close-up of guitar strings muted with cotton",
+    "Circle of women clapping"
+   ],
+   "music_cue": "A classic Messi Martin track featuring the signature 'balafon-guitar' sound."
+  },
+  "connections": [
+   {
+    "name": "Makossa",
+    "relation": "sibling",
+    "note": "Rivals Bikutsi as Cameroon's most renowned musical style."
+   },
+   {
+    "name": "Mbolé",
+    "relation": "child",
+    "note": "Urban Cameroonian genre heavily inspired by Bikutsi."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-06T19:26:39Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 6,
+  "of": 6,
+  "via": {
+   "footwork_counts": "lesson",
+   "posture": "performance",
+   "formation": "performance",
+   "signature_moves": "lesson",
+   "study_video": "lesson"
   }
- ],
- "fingerprint": "9819ca0fae68dae3",
- "updated": "2026-11-30"
+ },
+ "teaching_withheld": "Historically linked to sacred ceremonies and healing rituals; modern performances are secular but maintain the tradition's roots in community expression.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 3,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/bikutsi.json"
+ },
+ "fingerprint": "baf1f1ddb9d859b8",
+ "updated": "2026-12-06"
 }

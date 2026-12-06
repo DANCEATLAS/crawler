@@ -1,0 +1,428 @@
+{
+ "slug": "bikutsi",
+ "name": "Bikutsi",
+ "pack_version": "e2",
+ "built_at": "2026-12-06T20:49:16Z",
+ "researched_at": "2026-12-06T19:26:39Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A cultural historian or a contemporary Cameroonian dance practitioner.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Bikutsi",
+   "Bikud-si",
+   "Bikudsi",
+   "Bikut-si",
+   "Tipi"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Bikutsi",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Beat of the Earth",
+     "This is Bikutsi. 1940s–present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (j8wnFonIyuY)",
+     "Title card: Bikutsi · Cameroon · 1940s–present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Bikutsi originated with the Beti people of Cameroon.",
+     "It evolved from traditional, sacred, and healing rituals into a popular musical genre during the 1940s.",
+     "The 1970s saw the electrification of the genre by Messi Martin, followed by international expansion in the 1980s via Les Têtes Brûlées."
+    ],
+    "on_screen": [
+     "Map: Cameroon · Africa",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Bikutsi serves as an exutoire (outlet) for social commentary, allowing women to address personal and political grievances, celebrate life events, and critique societal norms.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Cameroon folk dance.webm (https://upload.wikimedia.org/wikipedia/commons/5/5d/Cameroon_folk_dance.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is characterized by rhythmic foot-stamping and clapping.",
+     "Women traditionally form a circle, with individuals entering the center to perform improvised movements while the group provides vocal accompaniment and percussive support.",
+     "Watch for Foot-stamping."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (j8wnFonIyuY)",
+     "Captions name each signature move as it appears"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is built on an intense 6/8 rhythm.",
+     "Traditional instruments include the balafon (mendzang), mvet, and nkul.",
+     "Listen for the Balafon (mendzang), Mvet, Nkul (slit drum), Electric guitar (muted).",
+     "The pulse is 6/8.",
+     "A high-energy, percussive sound characterized by a 'thunking' electric guitar that mimics the wooden resonance of the balafon, layered over complex 6/8 percussion."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Ellig Effa — Messi Martin; Essingan — Les Têtes Brûlées",
+     "Waveform or rhythm-pattern graphic: Intense 6/8 with a strong 'two' feel"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Traditionally performed at gatherings such as weddings, funerals, and community meetings.",
+     "Modern performances take place in clubs, concert halls, and on television, often featuring contemporary stage attire."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Messi Martin (father of modern Bikutsi), Les Têtes Brûlées, Anne-Marie Nzié, K-Tino, Lady Ponce, and Sally Nyolo.",
+     "Associated primarily with the Beti-Pahuin ethnic group in the Centre and South provinces of Cameroon.",
+     "Rooted in traditional Beti music; influenced by Congolese rumba in its early electric phase; has influenced modern genres like Mbolé."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Bikutsi is sibling of Makossa: Rivals Bikutsi as Cameroon's most renowned musical style.",
+     "Bikutsi is child of Mbolé: Urban Cameroonian genre heavily inspired by Bikutsi."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Historically linked to sacred ceremonies and healing rituals; modern performances are secular but maintain the tradition's roots in community expression."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how Cameroonian women turned the rhythm of the earth into a voice for change.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "6/8",
+  "rhythm_pattern": "Intense 6/8 with a strong 'two' feel",
+  "instruments": [
+   "Balafon (mendzang)",
+   "Mvet",
+   "Nkul (slit drum)",
+   "Electric guitar (muted)",
+   "Electronic percussion"
+  ],
+  "vocal_style": "Call and response, choral singing",
+  "musical_form": "Cyclical, built on improvised interludes",
+  "mood": [
+   "Rebellious",
+   "Energetic",
+   "Candid",
+   "Ironical"
+  ],
+  "sound_description": "A high-energy, percussive sound characterized by a 'thunking' electric guitar that mimics the wooden resonance of the balafon, layered over complex 6/8 percussion.",
+  "listen_before_composing": [
+   "Ellig Effa — Messi Martin",
+   "Essingan — Les Têtes Brûlées"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Bikutsi (Cameroon). Meter 6/8. Rhythm pattern: Intense 6/8 with a strong 'two' feel. Instruments: Balafon (mendzang), Mvet, Nkul (slit drum), Electric guitar (muted), Electronic percussion. Vocal style: Call and response, choral singing. Form: Cyclical, built on improvised interludes. Mood: Rebellious, Energetic, Candid, Ironical. It should sound like this: A high-energy, percussive sound characterized by a 'thunking' electric guitar that mimics the wooden resonance of the balafon, layered over complex 6/8 percussion. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "j8wnFonIyuY",
+   "checked_by_vision_model": true,
+   "title": "Le BIKUTSI - Danse traditionnelle du Cameroun avec Arsène ETABA | Cabane de la Danse."
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Traditionally performed at gatherings such as weddings, funerals, and community meetings. Modern performances take place in clubs, concert halls, and on television, often featuring contemporary stage attire.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ATranses.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ATranse_2.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Transes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Transes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Prosper Pérez / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATranses.jpg",
+    "description": "Danseurs(ses) du Bikutsi (Région du Centre-Cameroun)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Transe_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Transe_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Prosper Pérez / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATranse_2.jpg",
+    "description": "Une danseuse  de Bikutsi en plein envol."
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Cameroon folk dance.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Cameroon_folk_dance.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Melissa Ngah / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "motifs": [
+   "Moonlight over Yaoundé",
+   "Close-up of guitar strings muted with cotton",
+   "Circle of women clapping"
+  ],
+  "costume_notes": "Traditionally performed at gatherings such as weddings, funerals, and community meetings. Modern performances take place in clubs, concert halls, and on television, often featuring contemporary stage attire.",
+  "setting_notes": "Bikutsi serves as an exutoire (outlet) for social commentary, allowing women to address personal and political grievances, celebrate life events, and critique societal norms.",
+  "map": {
+   "country": "Cameroon",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "5-6-7-8",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "restez toujours basses",
+   "le corps toujours en mouvement",
+   "pousse vers l'avant",
+   "et ton torse en mouvement toujours"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "full_demo",
+   "slow_practice",
+   "breakdown"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Mouvement 1",
+    "counts": "1-2",
+    "description": "Right foot steps right and left foot joins, while upper body and arms move."
+   },
+   {
+    "name": "Mouvement 2",
+    "counts": "1-2-3-4",
+    "description": "Right foot steps right and taps in place with arms pushing forward and torso moving."
+   },
+   {
+    "name": "Mouvement 3",
+    "counts": "1-2-3-4",
+    "description": "Left foot steps forward with arms opening and closing while the head tilts."
+   },
+   {
+    "name": "Mouvement 4",
+    "counts": "5-6-7-8",
+    "description": "Arms open up and feet come together into a low crouch."
+   },
+   {
+    "name": "Mouvement 5",
+    "counts": "5-6-7-8",
+    "description": "Squat position with feet apart, torso twisting, head pushing, and pointing."
+   },
+   {
+    "name": "Mouvement 6",
+    "counts": "1-2-3-4",
+    "description": "Feet stay in place while torso moves left, front, right, back with circular arms."
+   },
+   {
+    "name": "Mouvement 7",
+    "counts": "5-6-7-8",
+    "description": "Stepping back and forth with arm circles and upper body rhythm."
+   },
+   {
+    "name": "Mouvement 8",
+    "counts": "1-2-3-4",
+    "description": "Hands on hips with torso moving forward and backward."
+   },
+   {
+    "name": "Mouvement 9",
+    "counts": "1-2-3-4",
+    "description": "Stepping forward and back with arm extensions mimicking giving something to someone."
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bikutsi",
+  "https://www.wikidata.org/wiki/Q860196",
+  "https://fr.wikipedia.org/wiki/Bikutsi",
+  "https://es.wikipedia.org/wiki/Bikutsi",
+  "https://de.wikipedia.org/wiki/Bikutsi",
+  "https://it.wikipedia.org/wiki/Bikutsi"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "fe07bbfbf919bbbfc3df806f3522288efe2ef75fa626a8fc680896bd81091e54",
+ "hero_checked": "pass"
+}

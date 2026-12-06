@@ -1,0 +1,149 @@
+{
+ "youtube_id": "FmWQWDfhxdU",
+ "slug": "jarabe-tapatio",
+ "dance": "Jarabe Tapatio",
+ "title": "Mexican Folk Dance - Aprende a bailar el Jarabe Tapatío - Clase para principiantes 1 de 3",
+ "channel": "Vive el Folklore",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-06T19:48:43Z",
+ "url": "https://www.youtube.com/watch?v=FmWQWDfhxdU",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor explains the steps clearly while demonstrating alongside two assistants in a mirrored dance studio. She breaks down the footwork slowly and switches to split-screen footage focusing on foot placement.",
+  "language": "Spanish",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Instructor introduces herself and the lesson on basic steps of Jarabe Tapatio."
+   },
+   {
+    "t": "0:23",
+    "segment": "breakdown",
+    "note": "Demonstration of basic steps with close-up footwork view."
+   },
+   {
+    "t": "1:09",
+    "segment": "slow_practice",
+    "note": "Slow practice with split screen showing feet from different angles."
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Pasos Básicos Jarabe Tapatío",
+    "counts": "",
+    "description": "Basic footwork patterns involving tapping and shifting weight between feet."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Split-screen showing close-ups of feet from multiple angles"
+   ],
+   "what_hinders": [
+    "Lack of verbal counting or rhythmic guidance"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:16",
+    "text": "Pasos Básicos Jarabe Tapatío"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 15,
+    "topic": "teaching",
+    "observation": "Instructor talking to camera with two assistants standing behind in a studio",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "weight transfer",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 50,
+    "end_s": 70,
+    "topic": "movement",
+    "observation": "Dancer demonstrating foot taps and weight shifts in white boots",
+    "viewpoint": "front and side, mirrored",
+    "cannot_infer": "exact auditory rhythm",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Using a permanent split-screen display showing both full-body front view and close-up footwork from the side simultaneously."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-06T19:57:49Z",
+  "window": {
+   "start_s": 3,
+   "end_s": 483,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows dancers demonstrating basic steps of Jarabe Tapatio from the feet/lower body perspective, but no teacher breaks down the steps verbally with counts during this timeframe.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "01:09",
+      "name": "Escobillado",
+      "counts": "",
+      "feet": "The dancer alternates brushing the floor with the ball of the foot, moving the foot forward and back while keeping the weight on the supporting leg.",
+      "body": "The torso is upright, hands are on hips."
+     },
+     {
+      "t": "03:45",
+      "name": "Zapateado",
+      "counts": "",
+      "feet": "The dancer performs a series of rhythmic strikes with the heel and the ball of the foot, alternating feet.",
+      "body": "The torso is upright, hands are on hips."
+     }
+    ],
+    "pattern": "The dance consists of alternating between the escobillado brush step and the rhythmic zapateado heel-toe strikes.",
+    "cannot_tell": "The specific musical counts are not spoken or written, and the speed of the dance is not provided.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

@@ -1,6 +1,6 @@
 {
  "slug": "kambon-waa",
- "qc_at": "2026-11-13T18:16:06Z",
+ "qc_at": "2026-12-06T19:34:16Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ceremon', 'funeral']"
+   "detail": "sacred=True cues=['ceremon', 'funeral'] read=None"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "publish",
   "notes": "The profile is highly accurate and well-sourced based on the provided evidence. It is transparent about the lack of physical movement descriptions, which is responsible. The teaching value is low due to the absence of movement data, but this is an honest reflection of the current ethnographic record."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": true,
+ "restriction": null,
  "reasons": [
   "country",
   "sections_filled",

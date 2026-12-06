@@ -1,0 +1,162 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Heavy or long sticks",
+          "Complex inner-outer circle transitions"
+        ],
+        "counts": "Simple 2-count or 4-count strikes.",
+        "duration_minutes": "5",
+        "game_version": "A 'follow the leader' game where children mimic the rhythmic strikes and circle movements."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid circular movement",
+          "Changing pairs",
+          "Overextending shoulders"
+        ],
+        "counts": "Simple 4-count rhythmic patterns.",
+        "seated_version": "Perform the stick-striking patterns while seated in a circle, focusing on arm movements and partner strikes.",
+        "standing_version": "Maintain a stationary circular formation without the walking component to ensure balance.",
+        "tempo_and_range": "Reduce the tempo of the strikes and limit the reach required for partner strikes."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Holding one 1.5ft stick in each hand; crisscrossing sticks to strike own or partner's sticks.",
+      "difficulty": "intermediate",
+      "footwork": "Moving about in circular formations.",
+      "formation_and_space": "Two concentric circles or multiple circles; dancers change pairs and combine with adjacent circles.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Dancers are grouped in pairs; inner circle receives strikes, outer circle delivers them.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Striking the sticks together to create specific rhythms.",
+          "name": "Crisscrossing"
+        },
+        {
+          "description": "Outer circle dancers deliver strikes to the sticks held by inner circle dancers.",
+          "name": "Inner-Outer Strike"
+        }
+      ],
+      "tempo_feel": "Rhythmic and coordinated.",
+      "what_to_avoid": "Breaking the rhythmic cycle or missing the strike during pair changes."
+    },
+    "music_profile": {
+      "instruments": [
+        "Wooden sticks (lacquered)",
+        "Human voice"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "festive",
+        "rhythmic",
+        "communal",
+        "devotional"
+      ],
+      "musical_form": "Chorus-based folk songs with rhythmic percussive accompaniment.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Crisscrossing stick strikes providing the main rhythm.",
+      "sound_description": "The sound is characterized by the sharp, percussive 'clack' of lacquered wooden sticks hitting each other in synchronized patterns, layered over a chorus of folk singing.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Folk songs sung by the dancers in chorus."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand in a circular formation holding one 1.5ft wooden stick in each hand.",
+        "Strike your own sticks together to establish the base rhythm.",
+        "Step toward a partner to crisscross and strike their sticks.",
+        "In two circles, the inner circle holds sticks steady to receive strikes from the outer circle.",
+        "Move in a circular path while maintaining the striking pattern and singing."
+      ],
+      "formation": "Concentric circles (inner and outer) or multiple adjacent circles.",
+      "level_notes": "Amateur participation is common, but intricate movements require significant coordination and skill.",
+      "rhythm": "Percussive wood-on-wood strikes synchronized with folk singing."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "caf6a1388d00cb715d19cb32f0acd7726837cdccdf9159cb733700971b0752a0",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: posture",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific folk songs (lyrics or titles) used in the Andhra Pradesh Kolannalu tradition? Evidence needed: https://en.wikipedia.org/wiki/Kolattam"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns used when transitioning between the inner and outer circles? Evidence needed: https://en.wikipedia.org/wiki/Kolattam"
+    ]
+  },
+  "id": "atlas:kolattam-ap",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Kolattam AP",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "d04c2f9ef2eddf85",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kolattam",
+      "question": "What are the specific footwork patterns used when transitioning between the inner and outer circles?",
+      "source": "https://en.wikipedia.org/wiki/Kolattam",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions moving in circles and changing pairs but does not describe the steps required to do so safely and rhythmically."
+    },
+    {
+      "domain": "research",
+      "id": "2001533bc3c88485",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kolattam",
+      "question": "What are the specific folk songs (lyrics or titles) used in the Andhra Pradesh Kolannalu tradition?",
+      "source": "https://en.wikipedia.org/wiki/Kolattam",
+      "status": "candidate_unreviewed",
+      "why_needed": "The music profile requires specific vocal styles and forms which are currently generic."
+    }
+  ],
+  "research_file": "research_results/kolattam-ap.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "kolattam-ap",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kolattam",
+    "https://www.wikidata.org/wiki/Q12980541"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

@@ -1,6 +1,6 @@
 # Milonguero style — episode pack
 
-*Status: draft · built 2026-12-05 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the music & instruments section; two or more connections
 
@@ -314,9 +314,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 585 tutorials across the atlas studied · videos studied: 585
+Source: 607 tutorials across the atlas studied · videos studied: 607
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 5-6-7-8; rock step; one two; 1-2-3; bend your knees; let's go; hop back; 1 2 3; one two three four; side close side; right left right
+Cues: 1-2-3-4; 5-6-7-8; one two; rock step; 1-2-3; bend your knees; 1-2-3-4-5-6-7-8; one two three four; 1 2 3 4; triple step; let's go; hop back
 
 Sources (2): https://en.wikipedia.org/wiki/Milonguero_style; https://www.wikidata.org/wiki/Q6860422

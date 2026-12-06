@@ -43,5 +43,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:17:48Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A staged performance of the Georgian aristocratic dance Davluri.",
+    "why": "The description of the dancers' traditional attire, the central couple's posture, and the staged group formation align with the characteristics of the Georgian Davluri.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

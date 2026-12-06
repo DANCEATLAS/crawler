@@ -1,9 +1,9 @@
 {
  "slug": "horos",
- "qc_at": "2026-11-22T20:00:25Z",
+ "qc_at": "2026-12-06T19:34:16Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
+ "publish_gate": "publish",
  "qc_score": 10.0,
  "gates": [
   {
@@ -78,13 +78,13 @@
   },
   {
    "gate": "not_duplicate",
-   "ok": false,
-   "detail": "{\"slug\": \"greek-dance\", \"score\": 1.0, \"via_alias\": \"Greek dance\"}"
+   "ok": true,
+   "detail": ""
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ritual', 'deities', 'god', 'initiation', 'funeral', 'spirit', 'religious']"
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'deities', 'god', 'initiation', 'funeral', 'spirit', 'religious'] read=open"
   }
  ],
  "judge": {
@@ -103,18 +103,12 @@
   "verdict": "publish",
   "notes": "The profile is exceptionally well-researched, accurately citing ancient sources and modern ethnographic practices. It maintains a respectful tone, correctly identifying the social and ritualistic nature of the tradition without exoticising it. The teaching and adaptation sections are safe, practical, and grounded in the provided evidence."
  },
- "judge_reused": false,
- "duplicate_of": {
-  "slug": "greek-dance",
-  "score": 1.0,
-  "via_alias": "Greek dance"
- },
- "is_sacred": true,
+ "judge_reused": true,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "not_duplicate",
-  "sacred_handled",
-  "judge_score=10.0",
-  "sacred"
+  "judge_score=10.0"
  ],
  "citation": {
   "claims": 9,

@@ -59,5 +59,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:25:45Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional Hiragasy performance by a troupe in Madagascar.",
+    "why": "The video features the characteristic music, costumes, and performance style of a Hiragasy troupe, including the specific instrumentation and group dance movements.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

@@ -1,13 +1,57 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "hands waving up and down simultaneously",
+      "difficulty": "beginner",
+      "footwork": "stamping of the feet in accordance with the strains of gondang music",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "interaction between ceremony participants",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "gondang"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "joyful",
+        "worshipful",
+        "truthful"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Accompanied by gondang musical instruments with beats interspersed with specific rhythms.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stamping feet to the rhythm of the music",
+        "Waving hands up and down simultaneously"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "The movements are simple and easy to learn for beginners.",
+      "rhythm": "In accordance with the strains of gondang music"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "18672b99f1c813f4abfda5e2fe958f0fc605067ae79358a35e3d8459ee051f29",
+  "fingerprint": "6ec1109566b6287a7eaaab52ca7c9b57d927265cb72e87488833c443168e7230",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +59,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture, formation_and_space, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic counts or patterns used in the gondang accompaniment? Evidence needed: Musicological analysis of Batak gondang performance."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +89,18 @@
   ],
   "music_options": [],
   "name": "Tor-Tor",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "ce2b81da59e1edb3",
+      "next_evidence": "Musicological analysis of Batak gondang performance.",
+      "question": "What are the specific rhythmic counts or patterns used in the gondang accompaniment?",
+      "source": "https://en.wikipedia.org/wiki/Tortor",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a precise teaching guide for the dance's rhythm."
+    }
+  ],
+  "research_file": "research_results/tor-tor.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +112,8 @@
   "slug": "tor-tor",
   "sources": [
     "https://en.wikipedia.org/wiki/Tortor",
-    "https://saudijournals.com/media/articles/SIJLL_21_11-14.pdf"
+    "https://www.wikidata.org/wiki/Q19748846"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "funana",
  "name": "Funaná",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CV"
@@ -12,7 +12,9 @@
   "name": "Funaná",
   "country": "Cape Verde",
   "country_code": "CV",
+  "flag_emoji": "🇨🇻",
   "region": "West Africa",
+  "family": "african-diaspora",
   "era": "Late 19th–early 20th century (Santiago island)",
   "tagline": "Cape Verde's accordion-and-iron dance of forbidden joy",
   "profile": "Funaná is a music and dance genre from Santiago island, Cape Verde, built on the diatonic accordion (gaita) with rhythm supplied by the ferrinho, a scraped iron rod (Wikipedia). It has a 2-beat rhythm at tempos from andante to vivace; as a couple dance, partners embrace with one arm and join hands with the other, marking the beat through quick, strong alternating knee flexions. It emerged among the Badiu of Santiago's rural interior, who turned a Portuguese-introduced accordion into a distinctly Cape Verdean sound.",
@@ -20,7 +22,9 @@
   "aliases": [
    "Badju di gaita",
    "Funana",
-   "Fungagá"
+   "Fungagá",
+   "fuc-fuc",
+   "badju l' gaita"
   ],
   "related": [
    "Morna",
@@ -29,7 +33,10 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Funan%C3%A1",
-   "https://cabo-verde.com/en/funana-cape-verdes-national-heritage/"
+   "https://cabo-verde.com/en/funana-cape-verdes-national-heritage/",
+   "https://www.wikidata.org/wiki/Q3090876",
+   "https://pt.wikipedia.org/wiki/Funaná",
+   "https://fr.wikipedia.org/wiki/Funaná"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Funaná",
   "wikidata_qid": "Q3090876",
@@ -78,6 +85,66 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-06T19:27:34Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Funaná stands as one of Cape Verde's most energetic and culturally significant traditions, born in the rural interior of Santiago island. The genre is inextricably linked to two primary instruments: the diatonic accordion, locally called the gaita, and the ferrinho, a scraped iron rod struck with a metal blade. Structurally, funaná compositions consist of main strophes alternating with refrains, punctuated by virtuosic accordion solos. The melodic lines feature sweeping ascending and descending notes, frequently enriched with sforzando vocal techniques that mimic the breath and pressure of the accordion bellows. Lyrically, traditional funaná employs rich figures of speech, proverbs, and idiomatic sayings to reflect on the daily sorrows, joys, and social realities of ordinary life, demanding a deep fluency in local popular culture and language.\n\nAs a physical practice, funaná is danced primarily as a couple form. Partners embrace with one arm while joining hands with the other, driving the movement through rapid, powerful, alternating flexions of each knee that sharply mark the beat. The tradition distinguishes between two primary physical modes: a rural style where bodies lean forward with shoulder contact and feet lift entirely off the ground, and a more urban, stylized approach where dancers maintain an upright vertical posture with chest contact while their feet drag smoothly across the floor. Though traditional instrumentation was strictly limited to the gaita and ferrinho, the 1980s wave introduced electric guitars, synthesizers, and drum sets, expanding its sonic palette while retaining its core rhythmic engine.\n\nThe historical trajectory of funaná is marked by intense sociopolitical suppression. During the colonial era and under the influence of the Catholic Church, funaná was denounced as indecent, anti-biblical, and satanic. Authorities and catechists harassed practitioners, and public performances were banned in the capital city of Praia—where the more socially prestigious morna held sway. Disobedience carried severe penalties, including fines, imprisonment, and the denial of baptismal rights for children. Despite this persecution, rural communities kept the tradition alive through clandestine village gatherings.\n\nFollowing Cape Verde's independence in 1975, post-independence socialist movements created a fertile ideological environment for reclaiming marginalized folk forms. In the 1980s, the band Bulimundo, led by Carlos Alberto Martins (Catchás), spearheaded a major revival by merging traditional rural melodies with jazz harmonies and electric arrangements, exporting funaná across all the islands of the archipelago. The 1990s brought international exposure through groups like Finaçon, though commercial dilution prompted a subsequent 'return to the roots' in the late 1990s led by bands such as Ferro Gaita, who championed acoustic accordions and authentic ferrinho accompaniment. Today, funaná is celebrated nationwide and holds official status as National Intangible Cultural Heritage.\n\nWithin the broader taxonomy of the genre, several distinct stylistic variants exist. Funaná kaminhu di férru is the most widely known and performed variant, featuring a vivace tempo that recalls a swift march. Funaná maxixi adopts an allegro tempo, taking structural cues from the historical maxixe genre once popular in the islands. Funaná samba, despite its misleading name, has no relation to Brazilian samba but represents an accordion adaptation of the lundum rhythm at a slower andante tempo. Finally, slow funaná—historically known in rural settings as badju di gaita—operates as an accordion-based adaptation of the morna, sharing the measured andante tempo of the Boa Vista style and serving as a rural counterweight to urban elite string traditions.",
+  "albums": [
+   {
+    "title": "Djonsinho Cabral",
+    "artist": "Os Tubarões",
+    "year": "1979",
+    "mbid": "69bb5768-c317-4c4e-a0cb-80453eb98643",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/69bb5768-c317-4c4e-a0cb-80453eb98643",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Funan%C3%A1",
+    "verified": true
+   },
+   {
+    "title": "Batuco",
+    "artist": "Bulimundo",
+    "year": "1982",
+    "mbid": "fb09c776-7fa1-474c-a59e-9edbee6655c8",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/fb09c776-7fa1-474c-a59e-9edbee6655c8",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Funan%C3%A1",
+    "verified": true
+   },
+   {
+    "title": "Fundu Baxu",
+    "artist": "Ferro Gaita",
+    "year": "1997",
+    "mbid": "df9c3635-bba2-4ef4-8e02-22bcbcb5c419",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/df9c3635-bba2-4ef4-8e02-22bcbcb5c419",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Funan%C3%A1",
+    "verified": true
+   }
+  ],
+  "album_candidates": [
+   {
+    "title": "Funaná",
+    "artist": "Finaçon",
+    "source": "https://en.wikipedia.org/wiki/Funan%C3%A1",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Dan%C3%A7arinas_de_funan%C3%A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/20/Dan%C3%A7arinas_de_funan%C3%A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 640,
+    "height": 480,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Adriao / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADan%C3%A7arinas_de_funan%C3%A1.jpg",
+    "description": "Female funaná dancers, Sal Island, Cape Verde."
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
    "verdict": "pass",
@@ -91,6 +158,262 @@
    "batuque",
    "coladeira"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Funaná emerged in the rural interior of Santiago island, Cape Verde, born from the introduction of the diatonic accordion. Initially confined to agricultural laborers and lower social classes, the genre was banned during the colonial period by authorities and the church, who branded it satanic and subversive. Village celebrations were held clandestinely to evade police harassment and clerical denunciation. Following national independence in 1975, efforts to revive the genre culminated in the 1980s under Carlos Alberto Martins (Catchás) and his band Bulimundo, who electrified the sound and propelled it across the entire archipelago. Internationalization followed in the 1990s, and the genre was formally designated as National Intangible Cultural Heritage in 2024.",
+   "how_it_is_danced": "Funaná is danced as a couple, with partners embracing using one arm and holding hands with the other. The fundamental movement relies on rapid, strong, alternating flexions of each knee to mark the 2-beat rhythm. In the rural style, bodies incline forward with shoulder contact, and the feet lift cleanly off the ground. In the urban stylized version, the body is held vertically with chest contact, and the feet drag across the floor. Solo dancing is also practiced.",
+   "music_and_instruments": "Traditional funaná music is built exclusively around the diatonic accordion (gaita) and the ferrinho, a scraped iron rod played with a blade. The musical structure alternates main strophes and refrains, interspersed with rapid accordion solos. The tempo varies from andante to vivace in a 2-beat meter. Modernized iterations incorporate electric guitars, bass guitars, synthesizers, and drum sets, though a late-1990s acoustic revival reestablished the dominance of authentic accordions and ferrinhos.",
+   "costume_and_setting": "Funaná was historically performed in rural village squares, informal courtyards, and clandestine indoor gatherings during community festivities. Costumes reflect everyday working-class attire of rural Cape Verdeans, transitioning in modern stage performances to contemporary casual wear or festive garments during national celebrations and music festivals.",
+   "occasions_and_meaning": "Traditionally associated with rural celebrations, harvest festivities, and clandestine evening dances, funaná serves as an expression of working-class resilience, joy, and social critique. Its lyrics use proverbs and idiomatic poetry to address quotidian struggles and societal reflections.",
+   "notable_figures": "Key figures include Carlos Alberto Martins (Catchás), founder of Bulimundo, who revolutionized the genre in the 1980s; Codé di Dona, master accordionist; Zeca di Nha Reinalda and Kino Cabral of Finaçon; and the members of the revivalist acoustic band Ferro Gaita.",
+   "regional_variants": "Funaná includes several stylistic variants: Funaná kaminhu di férru (the standard, march-like fast variant), Funaná maxixi (an allegro variant influenced by the maxixe), Funaná samba (a slower andante adaptation resembling the lundum), and slow funaná or Funaná morna (an andante adaptation echoing the traditional morna).",
+   "lineage": "Funaná developed on Santiago island as an indigenous response to imported European instruments like the accordion, later branching into electrified commercial styles in the 1980s and inspiring modern Cape Verdean dance music forms."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Embrace partner with one arm and hold hands with the other hand.",
+    "Execute rapid, alternating knee flexions to mark the two-beat rhythm.",
+    "Step with feet lifting off the ground (rural style) or dragging (urban style)."
+   ],
+   "rhythm": "2-beat rhythm with variable tempo from andante to vivace",
+   "formation": "Couple dance or solo",
+   "level_notes": "Beginners start with basic knee flexions to the ferrinho beat before integrating upper body posture and foot drag."
+  },
+  "claims": [
+   {
+    "text": "As a dance, funaná is a couple dance, with the partners embracing each other with an arm while with the other arm they hold on the hands together.",
+    "source": "https://en.wikipedia.org/wiki/Funan%C3%A1"
+   },
+   {
+    "text": "The funaná is an accordion-based music. The rhythm is usually provided by the ferrinho",
+    "source": "https://en.wikipedia.org/wiki/Funan%C3%A1"
+   },
+   {
+    "text": "Initially a genre exclusively from Santiago, for a long time the funaná was relegated to a rural context and/or for the less favored social classes.",
+    "source": "https://en.wikipedia.org/wiki/Funan%C3%A1"
+   },
+   {
+    "text": "O funaná é um género musical e de dança originários de Cabo Verde",
+    "source": "https://pt.wikipedia.org/wiki/Funaná"
+   },
+   {
+    "text": "Le funaná est un genre musical et une danse traditionnelle du Cap-Vert.",
+    "source": "https://fr.wikipedia.org/wiki/Funaná"
+   },
+   {
+    "text": "Chegou mesmo a ser proibida a sua interpretação na capital, onde era a morna que gozava de prestígio e de um carácter nobre.",
+    "source": "https://pt.wikipedia.org/wiki/Funaná"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "Djonsinho Cabral",
+    "artist": "Os Tubarões",
+    "year": "1979",
+    "mbid": "69bb5768-c317-4c4e-a0cb-80453eb98643",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/69bb5768-c317-4c4e-a0cb-80453eb98643",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Funan%C3%A1",
+    "verified": true
+   },
+   {
+    "title": "Batuco",
+    "artist": "Bulimundo",
+    "year": "1982",
+    "mbid": "fb09c776-7fa1-474c-a59e-9edbee6655c8",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/fb09c776-7fa1-474c-a59e-9edbee6655c8",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Funan%C3%A1",
+    "verified": true
+   },
+   {
+    "title": "Fundu Baxu",
+    "artist": "Ferro Gaita",
+    "year": "1997",
+    "mbid": "df9c3635-bba2-4ef4-8e02-22bcbcb5c419",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/df9c3635-bba2-4ef4-8e02-22bcbcb5c419",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Funan%C3%A1",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "title": "File:Dançarinas de funaná.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Dan%C3%A7arinas_de_funan%C3%A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/20/Dan%C3%A7arinas_de_funan%C3%A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 640,
+    "height": 480,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Adriao",
+    "description": "Female funaná dancers, Sal Island, Cape Verde.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADan%C3%A7arinas_de_funan%C3%A1.jpg",
+    "attribution": "Adriao / Wikimedia Commons / Public domain"
+   }
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "variable from andante to vivace",
+   "meter": "2-beat",
+   "rhythm_pattern": "Driven by the rhythmic model played on the ferrinho (scraped iron rod)",
+   "instruments": [
+    "diatonic accordion (gaita)",
+    "ferrinho",
+    "bass guitar",
+    "electric guitar",
+    "drum set",
+    "synthesizer"
+   ],
+   "vocal_style": "Monotonic singing with occasional sforzando technique on prolonged notes",
+   "musical_form": "Strophes alternating with a refrain, punctuated by accordion solos",
+   "mood_keywords": [
+    "vivace",
+    "animated",
+    "joyful",
+    "resilient",
+    "expressive"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Djonsinho Cabral",
+     "artist": "Os Tubarões"
+    },
+    {
+     "title": "Sant’ Antoni la Belêm",
+     "artist": "Bulimundo"
+    }
+   ],
+   "sound_description": "A high-energy, driving interplay between the diatonic accordion's ascending and descending melodic lines and the rapid metallic scrape of the ferrinho, maintaining a strict two-beat pulse."
+  },
+  "movement_profile": {
+   "posture": "Rural style: bodies slightly inclined forward with shoulder contact. Urban style: bodies more vertical with chest contact.",
+   "footwork": "Rural style: feet lift off the ground. Urban style: feet drag on the ground.",
+   "arms_and_hands": "Partners embrace each other with one arm while holding hands together with the other arm.",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Couple dance, danced in close embrace, though solo dancing is also practiced.",
+   "partnering": "Close embrace with one arm and joined hands with the other.",
+   "tempo_feel": "Fast and accented, marked by strong inflexions.",
+   "signature_moves": [
+    {
+     "name": "Alternating Knee Flexions",
+     "description": "Rapid, strong alternating flexions of each knee marking the beats of the rhythm."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Accordion and the Iron: Cape Verde's Forbidden Dance",
+   "logline": "Discover how an imported accordion birthed funaná, a fiercely suppressed Cape Verdean dance of resistance and joy.",
+   "beats": [
+    "Introduction to Santiago island and the sights of Cape Verde.",
+    "Demonstration of the diatonic accordion (gaita) and the scraped ferrinho.",
+    "Historical overview of colonial and church suppression.",
+    "Breakdown of the rural versus urban dance postures and knee flexions.",
+    "The 1980s electronic revival led by Bulimundo.",
+    "Contemporary celebration as National Intangible Cultural Heritage."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Level 1",
+     "goal": "Master the 2-beat knee flexion pulse.",
+     "drills": [
+      "Stand and practice bending alternating knees on the beat.",
+      "Match knee flexions to a recorded ferrinho scraping pattern."
+     ]
+    },
+    {
+     "level": "Level 2",
+     "goal": "Integrate frame and foot placement.",
+     "drills": [
+      "Assume partner embrace frame with one arm and joined hands.",
+      "Practice the rural foot lift versus the urban foot drag."
+     ]
+    },
+    {
+     "level": "Level 3",
+     "goal": "Combine footwork, knee action, and musical phrasing.",
+     "drills": [
+      "Execute full basic funaná step sequence at an andante tempo.",
+      "Transition smoothly between strophe steps and accordion solo breaks."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The metallic gleam of the ferrinho scraped with a table knife",
+    "The bellows of a diatonic accordion expanding",
+    "Close-up of alternating knee flexions marking the ground"
+   ],
+   "instructor_persona": "A knowledgeable Cape Verdean ethnomusicologist or veteran dance instructor rooted in Santiago traditions.",
+   "music_cue": "A sharp, driving ferrinho intro followed immediately by a rapid diatonic accordion melody in vivace tempo."
+  },
+  "connections": [
+   {
+    "name": "Morna",
+    "relation": "variant",
+    "note": "Slow funaná shares tempo characteristics with the Boa Vista morna."
+   },
+   {
+    "name": "Coladeira",
+    "relation": "sibling",
+    "note": "Frequently compared and contrasted as sister genres in Cape Verdean musical history."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated edge of chair, performing alternating heel taps and gentle knee presses to the two-beat rhythm.",
+    "standing_version": "Supported standing version near a barre or sturdy chair, focusing on gentle weight shifts without deep knee flexion.",
+    "tempo_and_range": "Reduced tempo (andante) and minimized range of motion in knees and torso.",
+    "counts": "2-beat count marked by gentle foot taps.",
+    "avoid": [
+     "deep knee flexions",
+     "fast pivoting",
+     "loss of balance"
+    ]
+   },
+   "children": {
+    "game_version": "A rhythmic call-and-response game mimicking the ferrinho scrape and stepping to a slow beat.",
+    "duration_minutes": "3",
+    "counts": "Simple 1-2 count matching the basic percussion.",
+    "avoid": [
+     "fast urban foot drags on rough surfaces",
+     "aggressive close embrace holds"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-06T19:27:34Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
+  "via": {
+   "signature_moves": "performance",
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -138,6 +461,15 @@
    }
   }
  ],
- "fingerprint": "06a78abbb04f99a8",
- "updated": "2026-11-27"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 4,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/funana.json"
+ },
+ "fingerprint": "a66e327d1881e627",
+ "updated": "2026-12-06"
 }

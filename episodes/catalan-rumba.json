@@ -2,7 +2,7 @@
  "slug": "catalan-rumba",
  "name": "Catalan rumba",
  "pack_version": "e2",
- "built_at": "2026-12-05T20:45:01Z",
+ "built_at": "2026-12-06T20:49:16Z",
  "researched_at": "2026-11-07T15:51:52Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Catalan rumba. 1950s to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (owBb-Ff_iZ4)",
      "Title card: Catalan rumba · Spain · 1950s to present"
     ],
     "music": "theme (30 s)"
@@ -107,7 +107,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (owBb-Ff_iZ4)",
      "Signature moves — MISSING"
     ],
     "music": "diegetic (the video's own sound), underscore under narration",
@@ -707,7 +707,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "owBb-Ff_iZ4",
+   "checked_by_vision_model": true,
+   "title": "Morenita  ~ rumba Española ~ video de baile flamenco /  Spanish  rumba with flamenco video"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -743,8 +747,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "202 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 202,
+  "source": "213 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 213,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -755,16 +759,16 @@
   "cues": [
    "1-2-3-4",
    "1-2-3",
-   "hop back",
    "1 2 3 4",
+   "1-2-3-4-5-6-7-8",
    "putar",
+   "hop back",
    "5-6-7-8",
-   "hajmo zajedno",
-   "step together step",
-   "up knee",
    "1 2 3 4 5 6",
-   "shoulders back",
-   "let's go"
+   "step together step",
+   "hajmo zajedno",
+   "kanan",
+   "kiri"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -772,7 +776,7 @@
    "context",
    "breakdown",
    "full_demo",
-   "layering",
+   "follow_along",
    "music_practice",
    "recap"
   ],
@@ -781,7 +785,6 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -801,6 +804,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "b22fb448271ad6f42f29bfdbaf90d53a1fa6439db0b1e4c545da93ca1c8653ea",
- "hero_checked": null
+ "input_fingerprint": "dc6a9f37daa86cc8f903b9f896b563a4ef70f45c568802bb630d378b460a7484",
+ "hero_checked": "pass"
 }

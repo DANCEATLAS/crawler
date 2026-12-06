@@ -58,5 +58,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:25:54Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group performing traditional Turkish Horon folk dance on stage.",
+    "why": "The description matches the formation, rapid footwork, arm positions, and traditional instrumentation (kemençe) characteristic of the Black Sea Horon.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

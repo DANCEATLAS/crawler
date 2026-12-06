@@ -5,47 +5,51 @@
  "title": "Aerial Hammock Basic - 10 Beginner Tricks | aerial practice",
  "channel": "Aerial Practice",
  "viewer_ratio": 12.0,
- "analysed_at": "2026-11-06T18:57:49Z",
+ "analysed_at": "2026-12-06T19:48:32Z",
  "url": "https://www.youtube.com/watch?v=QPL0pohBeUo",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The teacher introduces 10 basic beginner aerial hammock tricks with clear visual demonstrations and verbal walkthroughs. She guides the viewer from warmups on the floor and hammock to sequential trick breakdowns.",
+  "teacher_style": "The instructor is clear, friendly, and methodical, guiding students through warm-up stretches, individual beginner tricks, and progressive pose combinations. She demonstrates each movement calmly while explaining body positioning and muscle engagement step-by-step.",
   "language": "English",
   "level": "beginner",
   "lesson_structure": [
    {
     "t": "0:00",
     "segment": "intro",
-    "note": "Welcomes viewers and introduces 10 basic beginner aerial hammock tricks"
+    "note": "Introduction to 10 basic beginner aerial hammock tricks"
    },
    {
     "t": "0:38",
     "segment": "warmup",
-    "note": "Demonstrates warm-up stretches and exercises on a mat and with the hammock"
+    "note": "Floor lunges, leg lifts, and stretches using the hammock"
    },
    {
     "t": "2:03",
     "segment": "breakdown",
-    "note": "Demonstrates tricks 1 through 10 with verbal explanation"
+    "note": "Demonstration and breakdown of 10 beginner aerial hammock tricks"
    }
   ],
   "counting_scheme": "",
   "cues": [
-   "knees to chest",
+   "bringing my knees to chest",
    "straightening my legs",
-   "bringing my body up",
-   "bend both legs",
-   "opening my left arm",
-   "straightening my left leg",
-   "bringing my top leg down"
+   "bring the left leg in",
+   "bending both legs",
+   "opening my left arm"
   ],
-  "metaphors": [
-   "mermaid pose"
-  ],
+  "metaphors": [],
   "demonstration": {
    "angles": [
-    "front",
-    "side"
+    "front"
    ],
    "tempo_progression": [
     "full"
@@ -58,46 +62,90 @@
    {
     "name": "Flipping into the hammock",
     "counts": "",
-    "description": "Standing below rigging, bring knees to chest and flip back to land in the hammock."
+    "description": "Tucking knees to chest and flipping back to land in the hammock"
    },
    {
-    "name": "Sitting position",
+    "name": "Superman pose",
     "counts": "",
-    "description": "Put one leg through the hammock, bend and straighten legs to sit up."
+    "description": "Straightening legs and bringing body up in the hammock"
    },
    {
-    "name": "Mermaid pose",
+    "name": "Sitting position variations",
     "counts": "",
-    "description": "Open arm and move hip to mermaid pose."
+    "description": "Threading one leg through the hammock and sitting up"
    }
   ],
   "absorbability": {
    "what_works": [
-    "Numbered tricks make it easy to follow along",
-    "Voiceover explains body positioning clearly during movement"
+    "Clear verbal explanations paired with visual demonstrations",
+    "Breaking down multi-step tricks into manageable components"
    ],
    "what_hinders": [
-    "No slow-motion replay of complex transitions"
+    "Lack of multiple camera angles for complex inversions"
    ]
   },
   "quotes": [
    {
-    "t": "0:03",
-    "text": "I'm sharing with you 10 basic beginner aerial hammock tricks."
+    "t": "0:05",
+    "text": "I'm sharing with you 10 basic beginner aerial hammock tricks"
+   },
+   {
+    "t": "0:20",
+    "text": "This video will begin with some stretches and exercises"
    },
    {
     "t": "2:03",
-    "text": "The first trick is flipping into the hammock."
+    "text": "The first trick is flipping into the hammock"
    },
    {
-    "t": "2:32",
-    "text": "I'm straightening my legs and bringing my body up."
+    "t": "7:33",
+    "text": "Continue to trick nine from the first sitting position"
    }
-  ]
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "Teacher speaks directly to camera introducing the lesson topic",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 38,
+    "end_s": 55,
+    "topic": "movement",
+    "observation": "Performer executes floor lunges on a mat next to the aerial hammock",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "weight distribution details",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 212,
+    "end_s": 220,
+    "topic": "movement",
+    "observation": "Performer flips upside down into the aerial hammock",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact grip pressure",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 231,
+    "end_s": 242,
+    "topic": "movement",
+    "observation": "Performer extends body horizontally in superman position suspended by hammock",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "muscle tension intensity",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Progressive structuring of 10 distinct beginner tricks leading directly into fluid variations and combinations."
  },
+ "attempts": 2,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-11-30T03:40:22Z",
+  "asked_at": "2026-12-06T19:57:18Z",
   "window": {
    "start_s": 103,
    "end_s": 583,
@@ -112,77 +160,77 @@
     "steps": [
      {
       "t": "2:04",
-      "name": "Trick 1: Flipping into the hammock",
+      "name": "Trick 1: Flipping into the Hammock",
       "counts": "",
-      "feet": "knees to chest then hanging upside down in the hammock",
-      "body": "hands holding the hammock, flipping back into the hammock"
+      "feet": "knees to chest and flip back to land on the hammock",
+      "body": "hands next to the chest, grab the hammock and flip"
      },
      {
-      "t": "2:26",
-      "name": "Trick 2",
+      "t": "2:27",
+      "name": "Trick 2: Straight Legs & Body",
       "counts": "",
-      "feet": "legs straight back",
-      "body": "arms holding the hammock, body up, back and glute muscles engaged"
+      "feet": "straighten legs",
+      "body": "bring the body up, training the back and glute muscles"
      },
      {
       "t": "2:49",
-      "name": "Trick 3",
+      "name": "Trick 3: Sitting Position",
       "counts": "",
-      "feet": "one leg through the hammock, bend both legs and straighten one leg",
-      "body": "pushing the chest to sit up, bending and trying with the other leg"
+      "feet": "one leg through the hammock, bend both legs, straighten one leg",
+      "body": "push the chest to sit up, bend and try with the other leg"
      },
      {
       "t": "3:30",
-      "name": "Trick 4",
+      "name": "Trick 4: Mermaid Pose",
       "counts": "",
-      "feet": "moving hips to mermaid pose",
-      "body": "opening the left arm, switching hands to do the other side"
+      "feet": "stretch legs",
+      "body": "open the left arm and move the hip to the mermaid pose"
      },
      {
       "t": "3:54",
       "name": "Trick 5",
       "counts": "",
-      "feet": "bringing top leg down, keep reaching the hand out, keeping the leg bent and circle it to the other side",
-      "body": "mermaid pose, switching hands to do the other side"
+      "feet": "bring the top leg down, keep this leg bent and circle it to the other side",
+      "body": "keep reaching the hand out"
      },
      {
-      "t": "4:42",
+      "t": "4:41",
       "name": "Trick 6",
       "counts": "",
-      "feet": "straightening left leg, pushing hip up, bring right leg to the side, bending the right leg to hook on the hammock",
-      "body": "releasing the left leg for another position"
+      "feet": "straightening the left leg, bring the right leg to the side, bending the right leg to hook on the hammock",
+      "body": "push my hip up, release the left leg for another position"
      },
      {
       "t": "6:08",
       "name": "Trick 7",
       "counts": "",
-      "feet": "first straddle, bending one leg to come up to position",
-      "body": "three positions after a straddle"
+      "feet": "bending one leg to come up to straddle",
+      "body": "bend one leg"
      },
      {
       "t": "6:33",
       "name": "Trick 8",
       "counts": "",
-      "feet": "second straddle, bending both legs to get up to the first sitting position",
-      "body": "legs together, bending left knee and pushing the hammock"
+      "feet": "bending both legs to get up to the first sitting position",
+      "body": "bending both legs"
      },
      {
-      "t": "7:34",
+      "t": "7:35",
       "name": "Trick 9",
       "counts": "",
       "feet": "circling right and left leg to a hip lock",
-      "body": "from the first sitting position"
+      "body": "circling right and left leg"
      },
      {
       "t": "7:59",
       "name": "Trick 10",
       "counts": "",
       "feet": "bending one leg after the straddle, using the left leg to circle up and down",
-      "body": ""
+      "body": "bending one leg"
      }
     ],
-    "pattern": "10 beginner tricks in aerial hammock, each trick starting from standing or sitting position",
-    "cannot_tell": "speed",
+    "pattern": "The video shows a sequence of 10 beginner aerial hammock tricks, each demonstrated separately without repetition within its segment.",
+    "cannot_tell": "Speed of music or exact beats cannot be told as the instructor does not count aloud or dance to a distinct musical meter.",
     "model": "gemini-3.5-flash-lite"
    },
    {
@@ -191,95 +239,82 @@
     "counting": "",
     "steps": [
      {
-      "t": "02:11",
+      "t": "2:05",
       "name": "Flipping into the hammock",
       "counts": "",
-      "feet": "Tuck knees to chest and flip back to land in the hammock",
-      "body": "Hands next to chest"
+      "feet": "Tuck knees to chest, flip back to land in the hammock",
+      "body": "Hands next to chest, flip back"
      },
      {
-      "t": "02:31",
+      "t": "2:31",
       "name": "Trick 2",
       "counts": "",
       "feet": "Straighten legs",
-      "body": "Bring body up, arching back and engaging glutes"
+      "body": "Bring body up, arch back, engage glutes"
      },
      {
-      "t": "02:48",
+      "t": "2:48",
       "name": "Trick 3",
       "counts": "",
       "feet": "One leg through the hammock, bring the other leg in, bend both legs, straighten one leg",
       "body": "Push chest to sit up"
      },
      {
-      "t": "03:30",
+      "t": "3:30",
       "name": "Trick 4",
       "counts": "",
-      "feet": "One leg in the hammock, other leg extended",
-      "body": "Open left arm, move hip to mermaid pose"
+      "feet": "Move hip to mermaid pose",
+      "body": "Open left arm, move hip to side"
      },
      {
-      "t": "03:54",
+      "t": "3:54",
       "name": "Trick 5",
       "counts": "",
-      "feet": "Top leg down, keep leg bent, circle to the other side",
+      "feet": "Bring top leg down, keep leg bent, circle to the other side",
       "body": "Keep reaching hand out"
      },
      {
-      "t": "04:42",
+      "t": "4:42",
       "name": "Trick 6",
       "counts": "",
-      "feet": "Step into the hammock, straighten left leg, bring right leg to the side, bend right leg to hook on the hammock",
+      "feet": "Stand on the hammock, straighten left leg, bring right leg to the side, hook right leg on the hammock",
       "body": "Push hip up"
      },
      {
-      "t": "06:09",
+      "t": "6:09",
       "name": "Trick 7",
       "counts": "",
-      "feet": "Straddle, bend one leg to come up",
-      "body": ""
+      "feet": "Bend one leg to come up to straddle",
+      "body": "Straddle position"
      },
      {
-      "t": "06:36",
+      "t": "6:36",
       "name": "Trick 8",
       "counts": "",
       "feet": "Bend both legs to get up to sitting",
-      "body": ""
+      "body": "Sitting position"
      },
      {
-      "t": "06:55",
+      "t": "6:55",
       "name": "Trick 9",
       "counts": "",
       "feet": "Bend one leg, hook the other foot to the hammock to go up to sitting",
-      "body": ""
+      "body": "Sitting position"
      },
      {
-      "t": "07:59",
+      "t": "7:59",
       "name": "Trick 10",
       "counts": "",
-      "feet": "Bend one leg after straddle, use the other leg to circle up and down",
-      "body": ""
+      "feet": "Bend one leg, use the other leg to circle up and down",
+      "body": "Circle up and down"
      }
     ],
-    "pattern": "The teacher demonstrates 10 individual aerial hammock tricks, each starting from a standing or sitting position and returning to a basic position.",
-    "cannot_tell": "The video does not include any counts or rhythm, and the speed of the movements is not specified.",
+    "pattern": "The teacher demonstrates 10 individual tricks, each starting from a basic position and ending in a specific pose or movement.",
+    "cannot_tell": "The video does not include any verbal or written counts, and the speed of the movements is not specified.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
   "status": "no_counts",
   "likeness": 0.0
- },
- "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T04:02:15Z",
-  "readings": [
-   {
-    "verdict": "this_dance",
-    "shows": "A beginner aerial hammock instruction and demonstration video.",
-    "why": "Aerial hammock is an established aerial dance apparatus and discipline using suspended fabric.",
-    "model": "gemini-3.5-flash-lite"
-   }
-  ],
-  "verdict": "this_dance"
  }
 }

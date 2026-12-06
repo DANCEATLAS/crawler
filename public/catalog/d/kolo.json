@@ -188,10 +188,35 @@
     "description": "Bosnian girls dancing."
    }
   ],
-  "is_sacred": true,
-  "needs_eyes_on": true,
   "movie_ready": true,
   "tradition_status": "living",
+  "tutorials": [
+   {
+    "youtube_id": "HdcACqkWwg4",
+    "title": "Kolo Dance Lesson",
+    "channel": "SimplySlavic",
+    "level": "general",
+    "pos": 2,
+    "neg": 0,
+    "ratio": 2.0,
+    "evidence": [
+     "This is sooo good thank you so much!! I know the steps approximately but always start stumbling at some point, it really helped to hear the weight distribution",
+     "Thank you so much for sharing! Could you please let me know the name of the song? Many thanks"
+    ],
+    "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "zHcutlTy5EA",
+    "title": "TUTORIAL: Uzicko Kolo, Western, Serbia",
+    "channel": "Folklor Wonder",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "an-dro",
    "antikristos",
@@ -452,6 +477,18 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Kolo iz Stare Srbije",
+    "url": "https://archive.org/details/youtube-rtE8-sVe77I",
+    "year": 2012,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "A beautiful folk dance performed by violinist Jovo Jare and his orchestra, featuring soloist Milan Buzin on clarinet. This was recorded before WWI.",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-05T19:11:47Z",
   "qc_score": 10.0
  },
@@ -484,6 +521,6 @@
   "polished": false,
   "file": "episodes/kolo.json"
  },
- "fingerprint": "bed64cb6f2043a41",
- "updated": "2026-12-05"
+ "fingerprint": "abb576d0befd951d",
+ "updated": "2026-12-06"
 }

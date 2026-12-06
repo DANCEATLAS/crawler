@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor guides learners through Amapiano choreography with a welcoming and energetic demeanor, breaking down each segment into step-by-step instructions. She frequently demonstrates moves from multiple angles, incorporating counts and verbal cues to ensure clarity.",
   "language": "English",
@@ -157,5 +157,25 @@
   ],
   "distinctive_method": "Breaking down each move by isolating foot placement and arm movements before putting them together at tempo."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:22:22Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "Amapiano dance choreography challenge",
+    "why": "The video teaches a modern South African Amapiano dance challenge, which is unrelated to the sacred Native American Ghost Dance ceremony.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Amapiano pop dance challenge tutorial",
+    "why": "The video teaches an Amapiano pop dance challenge and choreography named after a song, completely unrelated to the Native American Ghost Dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

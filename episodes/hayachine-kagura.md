@@ -1,83 +1,84 @@
 # Hayachine Kagura — episode pack
 
-*Status: withheld-chapters · built 2026-12-05 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-06 · judge 9.7 · 6/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; the music & instruments section; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
-**Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
+**Instructor:** A senior local tradition bearer or shrine preservation member explaining the spiritual duty and historical roots of the dance.
 **Say it:** Hayachine Kagura, 早池峰神楽
 
 ## Episode 1 · Meet Hayachine Kagura · 8 min
 
 ### 1. Cold open (35 s) · `hook`
-NARRATION: The Mountain God's Dance
+NARRATION: The Sacred Twelve: Mountain Rituals of Mount Hayachine
 NARRATION: This is Hayachine Kagura. 14th-15th century.
 ON SCREEN: Hero video, first 10 seconds (FkDXHdhkUiI)
 ON SCREEN: Title card: Hayachine Kagura · Japan · 14th-15th century
 MUSIC: theme (30 s)
 
 ### 2. Where and when (70 s) · `where`
-NARRATION: The tradition dates to the 14th or 15th century, with historical influences attributed to the yamabushi, or mountain-dwelling Buddhist ascetics.
-NARRATION: Scholars have explored potential links between the development of the Kagura and the history of Noh theater.
+NARRATION: Hayachine Kagura originated in the fourteenth or fifteenth century in Iwate Prefecture, located in northern mainland Japan.
+NARRATION: The tradition developed alongside the worship of Mount Hayachine as a sacred mountain (reizan) and the veneration of its tutelary deity, Seoritsu.
+NARRATION: Early practices were heavily influenced by yamabushi, Buddhist ascetics who withdrew into the mountains for spiritual discipline.
 ON SCREEN: Map: Japan · East Asia
 ON SCREEN: Image — MISSING
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
-NARRATION: The performance is held annually on August 1st at the Hayachine Shrine in Hanamaki to honor Seoritsu, the tutelary deity of Mount Hayachine.
+NARRATION: The primary ritual occasion is the Great Festival of Hayachine Shrine held annually on August 1.
+NARRATION: Performed in honor of Seoritsu, the tutelary deity of Mount Hayachine, the dances serve as acts of purification, divine blessing, and communal worship.
+NARRATION: The culmination of the entire cycle occurs during the twelfth dance, when a performer dons a shishi mask to personify the mountain god itself, bringing divine presence directly to the gathered community.
 NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-NARRATION: The performance consists of twelve masked dances.
-NARRATION: The first six are ritualistic, followed by five historical or deity-focused dances, and a final dance featuring a shishi performer.
-NARRATION: The full cycle lasts approximately five hours.
-NARRATION: Watch for Shishi dance.
+NARRATION: Watch for Torimai (Bird Dance), Shishi Mai (Lion Dance).
 ON SCREEN: Hero video full screen, 30–45 s (FkDXHdhkUiI)
 ON SCREEN: Captions name each signature move as it appears
+ON SCREEN: Formation: Solo masked performers moving within designated shrine performance spaces.
 MUSIC: diegetic (the video's own sound), underscore under narration
+NEEDS: how_it_is_danced
 
 ### 5. Listen (70 s) · `music`
-NARRATION: The dance is accompanied by an ensemble playing drums, cymbals, and flutes.
-NARRATION: Listen for the drums, cymbals, flutes.
-NARRATION: The music is characterized by the ensemble of drums, cymbals, and flutes accompanying the masked ritual dancers.
+NARRATION: Listen for the drum, cymbals, flute.
+NARRATION: A traditional Japanese shrine ensemble combining flute melodies with driving drum beats and metallic cymbal accents accompanying masked ritual dancers.
 ON SCREEN: Instrument names on screen as each is mentioned
 ON SCREEN: Verified recording — MISSING
 ON SCREEN: Waveform or rhythm-pattern graphic: 
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
-NEEDS: tempo, meter
+NEEDS: music_and_instruments, tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Performers wear masks.
-NARRATION: The final dance features a performer dressed as a shishi, an imaginary lion-like creature.
+NARRATION: Every dancer in the cycle wears stylized masks representing sacred figures, old men, deities, or historical warriors.
+NARRATION: Performers wear traditional ritual vestments suitable for shrine ceremonies.
+NARRATION: The primary physical venue is the Hayachine Shrine in Hanamaki City, set against the backdrop of Mount Hayachine.
 ON SCREEN: Images — MISSING
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
 
 ### 7. The people (60 s) · `people`
-NARRATION: Discipleship performances are held throughout Iwate Prefecture, though these rarely feature the full twelve-dance cycle.
-NARRATION: A form of Kagura, influenced by yamabushi practices and potentially related to Noh theater.
+NARRATION: While the complete cycle of twelve dances is rarely performed outside the Great Festival at Hayachine Shrine, branch performances and disciple shows exist throughout Iwate Prefecture.
+NARRATION: Hayachine Kagura represents a key historical lineage within Japanese folk kagura and mountain asceticism traditions.
 ON SCREEN: Names on screen as they are spoken
 ON SCREEN: Variant names as a small list
 MUSIC: underscore
 NEEDS: notable_figures
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Hayachine Kagura is influence of Noh: Scholars investigate the historical relationship between Hayachine Kagura and the development of Noh theater.
-ON SCREEN: Graph: the connections with their relation labels
+ON SCREEN: Connections — MISSING
 MUSIC: underscore
 NEEDS: connections
 
 ### 9. A respectful note (30 s) · `first_step`
-NARRATION: The Hayachine Kagura is a ritual dance performed in Shinto ceremonies in honor of the deity Seoritsu; it is a sacred tradition of the Hayachine Shrine.
+NARRATION: Hayachine Kagura is a sacred Shinto ritual cycle honoring Seoritsu, deity of Mount Hayachine. Outsiders should observe with respect and follow shrine protocol during performances.
 ON SCREEN: Calm wide shot, no demonstration
 MUSIC: underscore
 
 ### 10. Until next time (25 s) · `close`
-NARRATION: A five-hour ritual cycle at the Hayachine Shrine preserves the ancient traditions of Iwate's mountain ascetics.
+NARRATION: Explore the five-hour cycle of masked dances that brings the deity of Mount Hayachine to life in Iwate, Japan.
 NARRATION: Sources: 5 references are listed with the profile.
 ON SCREEN: Credits: sources, image and footage licences, music provenance
 MUSIC: theme (20 s)
@@ -86,7 +87,7 @@ MUSIC: theme (20 s)
 
 ## Music brief (original, copyright-free)
 
-Original instrumental composition in the musical world of Hayachine Kagura (Japan). Instruments: drums, cymbals, flutes. Mood: ritual, solemn. It should sound like this: The music is characterized by the ensemble of drums, cymbals, and flutes accompanying the masked ritual dancers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
+Original instrumental composition in the musical world of Hayachine Kagura (Japan). Instruments: drum, cymbals, flute. Form: Twelve sequential ritual dance pieces performed across a five-hour cycle. Mood: sacred, reverent, ceremonial, dramatic. It should sound like this: A traditional Japanese shrine ensemble combining flute melodies with driving drum beats and metallic cymbal accents accompanying masked ritual dancers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.
 
 Tracks: theme (cold open and closing, 30 s); underscore (narration bed, low dynamics, 180 s); lesson_slow (chapters: step practice, 240 s); lesson_full (chapters: dance it to the music, 240 s)
 
@@ -100,16 +101,16 @@ Care: every element traceable to the costume notes or a licensed image; nothing 
 Hero video: {'youtube_id': 'FkDXHdhkUiI', 'checked_by_vision_model': True, 'title': 'Japón - Hayachine Kagura "Yama no Kami Mai" Danza del Dios de la Montaña /Mountain God Dance - Japan'}
 Images: 0 licensed
 Footage: MISSING
-Motifs: Masked dancers, Shishi costume, Hayachine Shrine architecture
-Costume notes: Performers wear masks. The final dance features a performer dressed as a shishi, an imaginary lion-like creature.
+Motifs: Carved wooden ritual masks worn by dancers, Mountain mist surrounding Mount Hayachine and shrine grounds, Shishi lion mask moving in rhythmic divine invocation, Flute and drum players alongside the sacred dance stage
+Costume notes: Every dancer in the cycle wears stylized masks representing sacred figures, old men, deities, or historical warriors. Performers wear traditional ritual vestments suitable for shrine ceremonies. The primary physical venue is the Hayachine Shrine in Hanamaki City, set against the backdrop of Mount Hayachine. The physical space transforms into a consecrated stage for the annual festival.
 
 Rules: Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen. No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe. Licensed images and footage are shown with their attribution and licence text.
 
 ## Teaching formula
 
-Source: 43 tutorial(s) of the ritual-sacred family studied · videos studied: 43
+Source: 48 tutorial(s) of the ritual-sacred family studied · videos studied: 48
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; uno dos; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
+Cues: 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; always smile; always hopping; shoulder movement
 
 Sources (5): https://en.wikipedia.org/wiki/Hayachine_kagura; https://www.wikidata.org/wiki/Q11511418; https://es.wikipedia.org/wiki/Kagura_de_Hayachine; https://fr.wikipedia.org/wiki/Kagura_d'Hayachine; https://ich.unesco.org/en/RL/00272

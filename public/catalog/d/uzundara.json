@@ -99,7 +99,20 @@
    "verdict": "pass",
    "checked_at": "2026-11-16T22:06:30Z",
    "soft_fail": []
-  }
+  },
+  "tutorials": [
+   {
+    "youtube_id": "C2qgSPolxes",
+    "title": "Uzundərə Rəqsi - Xanımlar üçün | 1çi hissə | Milli Rəqs | Rəqs Dərsləri | Dərslik Video",
+    "channel": "Nail Kakhramanov",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ]
  },
  "profile": {
   "sections": {
@@ -396,6 +409,95 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "j5aA7BLlL4g",
+   "url": "https://www.youtube.com/watch?v=j5aA7BLlL4g",
+   "title": "Uzundərə Rəqsi və Maraqlı Anlar ✨ Rəqs Dərsləri | Milli rəqs",
+   "channel": "Nail Kakhramanov",
+   "analysed_on": "2026-12-06",
+   "level": "beginner",
+   "language": "Azerbaijani",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Teacher introduces the lesson on Uzundara dance with two students"
+    },
+    {
+     "t": "0:24",
+     "seconds": 24,
+     "segment": "breakdown",
+     "note": "Breaking down the footwork step by step"
+    },
+    {
+     "t": "0:48",
+     "seconds": 48,
+     "segment": "breakdown",
+     "note": "Adding arm movements to the steps"
+    },
+    {
+     "t": "1:29",
+     "seconds": 89,
+     "segment": "breakdown",
+     "note": "Introducing the second part of the dance"
+    },
+    {
+     "t": "2:01",
+     "seconds": 121,
+     "segment": "breakdown",
+     "note": "Reviewing the second part breakdown"
+    },
+    {
+     "t": "2:44",
+     "seconds": 164,
+     "segment": "music_practice",
+     "note": "Practicing the steps with music and counting"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Footwork sequence",
+     "counts": "1-2-3-4",
+     "description": "Stepping side to side and turning with lateral steps"
+    },
+    {
+     "name": "Arm movements",
+     "counts": "1-2-3-4",
+     "description": "Graceful circular arm positioning accompanying the feet"
+    }
+   ],
+   "cues": [
+    "Stop",
+    "Bir iki uc dord"
+   ],
+   "teacher_style": "The lead teacher demonstrates with two students while speaking clearly and counting in a structured sequence. He breaks down the dance into step-by-step footwork and arm movements before combining them with music.",
+   "distinctive_method": "Breaking down footwork and arm movements separately before combining them and practicing with music",
+   "what_works": [
+    "Clear counting and visual demonstration with two assistants",
+    "Sequential breakdown separating feet and arms"
+   ],
+   "what_hinders": [
+    "No spoken English translation for international learners"
+   ],
+   "evidence": [
+    {
+     "start_s": 24,
+     "end_s": 47,
+     "topic": "movement",
+     "observation": "Teacher demonstrates footwork counting out loud from one to four while stepping side to side",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact weight transfer details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -458,6 +560,6 @@
   "polished": false,
   "file": "episodes/uzundara.json"
  },
- "fingerprint": "efd7972d438d2eaf",
- "updated": "2026-12-05"
+ "fingerprint": "07ee6adabc063371",
+ "updated": "2026-12-06"
 }

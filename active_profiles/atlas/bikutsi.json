@@ -1,13 +1,77 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Clapping and rhythmic gestures",
+      "difficulty": "intermediate",
+      "footwork": "Stamping feet against the ground",
+      "formation_and_space": "Circle formation",
+      "hips_and_torso": "Fluid, expressive movement",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "Upright and grounded",
+      "signature_moves": [
+        {
+          "description": "Rhythmic striking of the feet against the earth to mark the beat.",
+          "name": "Foot-stamping"
+        }
+      ],
+      "tempo_feel": "Fast and driving",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Balafon (mendzang)",
+        "Mvet",
+        "Nkul (slit drum)",
+        "Electric guitar (muted)",
+        "Electronic percussion"
+      ],
+      "meter": "6/8",
+      "mood_keywords": [
+        "Rebellious",
+        "Energetic",
+        "Candid",
+        "Ironical"
+      ],
+      "musical_form": "Cyclical, built on improvised interludes",
+      "reference_recordings": [
+        {
+          "artist": "Messi Martin",
+          "title": "Ellig Effa"
+        },
+        {
+          "artist": "Les Têtes Brûlées",
+          "title": "Essingan"
+        }
+      ],
+      "rhythm_pattern": "Intense 6/8 with a strong 'two' feel",
+      "sound_description": "A high-energy, percussive sound characterized by a 'thunking' electric guitar that mimics the wooden resonance of the balafon, layered over complex 6/8 percussion.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Call and response, choral singing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Rhythmic foot-stamping (striking the ground on the beat)",
+        "Clapping in unison with the group",
+        "Improvised torso movement while maintaining the 6/8 pulse"
+      ],
+      "formation": "Circle formation",
+      "level_notes": "Intermediate: requires mastery of the 6/8 syncopation and stamina for continuous movement.",
+      "rhythm": "6/8 meter with a strong 'two' feel"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "a84524258f41862d286da1cd0d926588fa32b66eae5a8262358ddec7779e64c5",
+  "fingerprint": "ef7ff33692a1627cfa3147c25eb78028101e6299749de876b28c5dce7ea8f36c",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +79,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic variations between the traditional balafon-led Bikutsi and the modern electronic variants? Evidence needed: Musicological analysis of recordings by Messi Martin vs. modern artists."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -44,8 +107,18 @@
   ],
   "music_options": [],
   "name": "Bikutsi",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "7dfa3d65f6587884",
+      "next_evidence": "Musicological analysis of recordings by Messi Martin vs. modern artists.",
+      "question": "What are the specific rhythmic variations between the traditional balafon-led Bikutsi and the modern electronic variants?",
+      "source": "https://en.wikipedia.org/wiki/Bikutsi",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate musical instruction for different eras of the genre."
+    }
+  ],
+  "research_file": "research_results/bikutsi.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +130,13 @@
   "slug": "bikutsi",
   "sources": [
     "https://en.wikipedia.org/wiki/Bikutsi",
-    "https://www.equinoxpub.com/home/bikutsi/"
+    "https://www.wikidata.org/wiki/Q860196",
+    "https://fr.wikipedia.org/wiki/Bikutsi",
+    "https://es.wikipedia.org/wiki/Bikutsi",
+    "https://de.wikipedia.org/wiki/Bikutsi",
+    "https://it.wikipedia.org/wiki/Bikutsi"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/1AVn7ESiK38.json",

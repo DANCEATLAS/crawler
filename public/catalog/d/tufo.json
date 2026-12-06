@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "tufo",
  "name": "Tufo",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MZ"
@@ -11,10 +11,14 @@
   "slug": "tufo",
   "name": "Tufo",
   "country": "Mozambique",
+  "country_code": "MZ",
+  "flag_emoji": "🇲🇿",
   "region": "Southern Africa",
-  "tagline": "traditional dance in Northern Mozambique",
-  "profile": "Tufo is a traditional dance in Northern Mozambique. The dance is performed by groups of women and is found in Maputo, the provinces of Cabo Delgado and Nampula and the Island of Mozambique. Of Arab origin, the dance is performed to celebrate Islamic festivals and holidays. The dance is traditionally performed by dancers moving just the top halves of their bodies and accompanied by songs and tambourine-like drums.",
-  "insight": "== Performance ==\nHistorically tufo was performed by both male and female dancers but now men usually only dance on rare occasions.",
+  "family": "ritual-sacred",
+  "era": "20th century",
+  "tagline": "A traditional Mozambican women's dance of Arab origin accompanied by tambourines.",
+  "profile": "Tufo is a traditional dance found in Northern Mozambique, Maputo, and the Island of Mozambique, celebrating Islamic festivals and social themes. Brought by a Kilwa tradesman in the 1930s, it blends Arab origins with matrilineal Makhuwa culture. Groups of women wear matching scarves and new capulanas while singing and moving to flat tambourine-like drums.",
+  "insight": "In Northern Mozambique, groups of fifteen to twenty women don brand-new capulanas to dance while kneeling on the earth.",
   "related": [
    "Dance",
    "gulewamkulu",
@@ -24,14 +28,40 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Tufo_(dance)",
-   "Source: Tufo (dance) on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Tufo_(dance)"
+   "Source: Tufo (dance) on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Tufo_(dance)",
+   "https://www.wikidata.org/wiki/Q7851509",
+   "https://pt.wikipedia.org/wiki/Tufo_(dança)"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tufo_(dance)",
   "wikidata_qid": "Q7851509",
   "unesco": false,
   "hero_video_youtube_id": "VF5wbGJ83MU",
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-06T19:24:31Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Tufo stands as a prominent traditional dance tradition rooted in Northern Mozambique, with vibrant communities found across Maputo, the provinces of Cabo Delgado and Nampula, and the historic Island of Mozambique. The origins of tufo are deeply intertwined with oral history and legend. On the Island of Mozambique, local tradition recounts that the dance began during the time when the Islamic prophet Muhammad migrated to Medina and was welcomed by followers singing and dancing with tambourines to praise God. Because Muhammad approved of these performances, they persisted during religious festivals. Historical records indicate that tufo likely arrived in Mozambique around 1932 to 1933, brought southward by a tradesman from Kilwa named Yussuf or Iúçufe. Etymologically, the name is believed to derive from the Arabic term for tambourines, ad-duff, which evolved into adufe or adufo in Portuguese before finally settling as tufo. Beyond its Islamic roots, the dance has experienced significant cultural synthesis, becoming heavily influenced by the matrilineal Makhuwa culture of northern Mozambique. Although it remains a staple at religious feasts and Islamic holidays, tufo has expanded far beyond strictly religious contexts, with modern songs frequently addressing contemporary social and political themes.\n\nTraditionally, tufo performances are communal events heavily organized around female participation. Historically, the dance involved both male and female performers, but contemporary practice typically restricts men to rare occasions. A standard tufo dance group comprises fifteen to twenty women who provide vocals while being accompanied by four performers playing flat, tambourine-like drums. These drummers may be either men or women. All dancers join in the singing, often led by designated lead vocalists. The musical repertoire is transmitted entirely through oral tradition, with lyrics composed either by individual dancers or by the group's dedicated poet. While songs are most commonly performed in the Emakhuwa language, they may also incorporate Arabic or Portuguese depending on the community and occasion. Choreographically, the dance has undergone notable evolution. Traditionally, tufo dancers performed entirely while kneeling down, focusing their artistic expression on the rhythmic movement of the top halves of their bodies. In more recent decades, however, the choreography has expanded to allow dancers to stand fully upright and move their entire bodies through space.\n\nCostume and visual presentation play an essential ritual role in tufo performances. Participants are required to wear matching scarves and capulanas, which are vibrant sarongs fashioned from brightly colored printed cloth. A strict convention of the tradition dictates that each separate performance requires a brand-new capulana to be worn by the dancers. This emphasis on fresh textiles aligns with the festive nature of the gatherings, whether celebrating religious holidays or community milestones. As tufo continues to thrive in modern Mozambique, it bridges historical migration routes, Islamic heritage, and the enduring artistic vitality of northern coastal communities.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Tofo_Danse_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Tofo_Danse_-_2.jpg/1280px-Tofo_Danse_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4896,
+    "height": 2752,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "JCPBFerreira / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATofo_Danse_-_2.jpg",
+    "description": "This is an image with the theme \"Play\" from: Mozambique"
+   }
+  ],
+  "publish_gate": "publish",
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "not described in sources",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -45,6 +75,207 @@
    "bobaraba"
   ]
  },
- "fingerprint": "4d598606dc5d9719",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "The origins of tufo are unclear, although on the Island of Mozambique, legend has it that the dance began at the time when the Islamic prophet Muhammad migrated to Medina. He was welcomed by his followers with songs and dances praising God, accompanied by tambourines. Since Muhammad approved of these dances, they continued to be performed at religious festivals. Tufo probably arrived in Mozambique in the 1930s, brought by a tradesman from Kilwa called Yussuf. The name probably derives from an Arabic name for the tambourines used in the dance, ad-duff. This word became adufe or adufo in Portuguese, and then tufo. The dance has also been heavily influenced by the matrilineal Makhuwa culture. Despite its Muslim origins, tufo has spread beyond the communities and context of Islam. Although still performed at religious feasts, tufo songs may also contain social or political themes.",
+   "how_it_is_danced": "Historically tufo was performed by both male and female dancers but now men usually only dance on rare occasions. Tufo dance groups comprise 15–20 women and are accompanied by four men or women on flat tambourine-like drums. All of the dancers sing although there are usually lead singers. Traditionally, tufo dancers danced while kneeling down, rhythmically moving the top halves of their bodies. More recently tufo choreography has evolved such dancers may stand and move their whole bodies about.",
+   "music_and_instruments": "Tufo songs are transmitted orally and may be composed by one of the dancer's or by the group's poet. They are usually in the Emakhuwa language but may also be in Arabic or Portuguese. The dance is accompanied by four men or women on flat tambourine-like drums.",
+   "costume_and_setting": "The dancers must wear matching scarves and capulanas, which are a kind of sarong made from brightly coloured printed cloth. Each dance requires a new capulana to be worn.",
+   "occasions_and_meaning": "The dance is performed to celebrate Islamic festivals and holidays. Despite its Muslim origins, tufo has spread beyond the communities and context of Islam, and songs may also contain social or political themes.",
+   "notable_figures": "Yussuf, a tradesman from Kilwa who brought the dance to Mozambique.",
+   "regional_variants": "Found in Maputo, the provinces of Cabo Delgado and Nampula, and the Island of Mozambique.",
+   "lineage": "Influenced by Arab culture and the matrilineal Makhuwa culture."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Kneeling on the ground while rhythmically moving the upper body",
+    "Standing up and moving the whole body with choreography"
+   ],
+   "rhythm": "not described in sources",
+   "formation": "Groups of 15 to 20 women accompanied by four drummers",
+   "level_notes": "Traditional execution requires kneeling posture with upper-body isolation; modern evolution permits full standing movement."
+  },
+  "claims": [
+   {
+    "text": "Tufo is a traditional dance found in Northern Mozambique, Maputo, Cabo Delgado, Nampula, and the Island of Mozambique.",
+    "source": "https://en.wikipedia.org/wiki/Tufo_(dance)"
+   },
+   {
+    "text": "Tufo probably arrived in Mozambique in the 1930s via a Kilwa tradesman named Yussuf.",
+    "source": "https://en.wikipedia.org/wiki/Tufo_(dance)"
+   },
+   {
+    "text": "Tufo dance groups comprise 15 to 20 women accompanied by four drummers.",
+    "source": "https://en.wikipedia.org/wiki/Tufo_(dance)"
+   },
+   {
+    "text": "Traditionally, tufo dancers danced while kneeling down, rhythmically moving the top halves of their bodies.",
+    "source": "https://en.wikipedia.org/wiki/Tufo_(dance)"
+   },
+   {
+    "text": "Dancers wear matching scarves and capulanas, with each dance requiring a new capulana.",
+    "source": "https://en.wikipedia.org/wiki/Tufo_(dance)"
+   },
+   {
+    "text": "Historically performed by both sexes, now men usually only dance on rare occasions.",
+    "source": "https://en.wikipedia.org/wiki/Tufo_(dance)"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Tofo Danse - 2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Tofo_Danse_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Tofo_Danse_-_2.jpg/1280px-Tofo_Danse_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4896,
+    "height": 2752,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "JCPBFerreira",
+    "description": "This is an image with the theme \"Play\" from: Mozambique",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATofo_Danse_-_2.jpg",
+    "attribution": "JCPBFerreira / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Precise footwork details and counts are not described in sources.",
+   "Specific musical tempo and meter are not documented in sources."
+  ],
+  "confidence": 0.9,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "flat tambourine-like drums"
+   ],
+   "vocal_style": "All dancers sing with lead singers, transmitting songs orally in Emakhuwa, Arabic, or Portuguese",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "celebratory",
+    "devotional"
+   ],
+   "reference_recordings": [],
+   "sound_description": "Accompanied by songs and flat tambourine-like drums, the music carries oral compositions in Emakhuwa, Arabic, or Portuguese."
+  },
+  "movement_profile": {
+   "posture": "Traditionally kneeling down, moving the top halves of their bodies; more recently standing and moving whole bodies",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "rhythmically moving the top halves of their bodies",
+   "formation_and_space": "Groups comprise 15-20 women",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [],
+   "levels_and_jumps": "Traditionally kneeling, more recently standing",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Tambourines of Kilwa",
+   "logline": "Discover Tufo, a vibrant Mozambican women's dance of Arab origin accompanied by flat tambourines.",
+   "beats": [
+    "Introduction to the dance's presence in Northern Mozambique and the Island of Mozambique",
+    "The legend of the migration to Medina and Yussuf bringing the dance in the 1930s",
+    "The musical structure featuring flat tambourines and oral lyrics in Emakhuwa",
+    "The traditional kneeling posture and the modern evolution to standing choreography",
+    "The vibrant requirement of matching scarves and brand-new capulana sarongs"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "beginner",
+     "goal": "Master traditional upper-body rhythmic movement from a kneeling position",
+     "drills": [
+      "Establish stable kneeling posture",
+      "Upper-body isolation and swaying drills",
+      "Syncing upper-body movement with vocal rhythm"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Brightly coloured printed capulanas",
+    "Flat tambourine-like drums",
+    "Matching scarves"
+   ],
+   "instructor_persona": "A knowledgeable community dance leader from Northern Mozambique",
+   "music_cue": "Steady beat of flat tambourines with call-and-response group vocals"
+  },
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform upper body rhythmic movements while seated comfortably in a chair",
+    "standing_version": "Stand with stable support, omitting deep kneeling positions",
+    "tempo_and_range": "Reduced range of upper body movement at a comfortable tempo",
+    "counts": "not described in sources",
+    "avoid": [
+     "deep kneeling",
+     "sudden torso twists"
+    ]
+   },
+   "children": {
+    "game_version": "A simplified group movement activity copying the leader's upper-body rhythms",
+    "duration_minutes": "5",
+    "counts": "not described in sources",
+    "avoid": [
+     "prolonged kneeling on hard surfaces"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-06T19:24:31Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 8,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ],
+  "ritual_context": true
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 9,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/tufo.json"
+ },
+ "fingerprint": "8ea208d54a2110a0",
+ "updated": "2026-12-06"
 }

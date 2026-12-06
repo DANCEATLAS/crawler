@@ -1,6 +1,6 @@
 # Kalela — episode pack
 
-*Status: draft · built 2026-12-05 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the costume & setting section; lineage; two or more connections; what to avoid / common mistakes
 
@@ -307,9 +307,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 43 tutorial(s) of the ritual-sacred family studied · videos studied: 43
+Source: 48 tutorial(s) of the ritual-sacred family studied · videos studied: 48
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; uno dos; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
+Cues: 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; always smile; always hopping; shoulder movement
 
 Sources (4): https://en.wikipedia.org/wiki/J._Clyde_Mitchell; https://www.wikidata.org/wiki/Q1676299; https://de.wikipedia.org/wiki/J._Clyde_Mitchell; https://ich.unesco.org/en/RL/01698

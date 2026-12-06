@@ -54,5 +54,24 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:27:53Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A stage performance of Georgian folk dance involving physical contact.",
+    "why": "Kartuli is strictly defined by the absence of physical contact between partners; the video shows hand-holding and leading, which contradicts this core rule.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional performance of the Georgian wedding couple dance Kartuli.",
+    "why": "The video features a male and female dancer in traditional Georgian attire performing the respectful, untouching romantic wedding dance Kartuli.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "unsure"
+ }
 }

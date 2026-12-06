@@ -2,7 +2,7 @@
  "slug": "seungmu",
  "name": "Seungmu",
  "pack_version": "e2",
- "built_at": "2026-12-05T20:45:02Z",
+ "built_at": "2026-12-06T20:49:17Z",
  "researched_at": "2026-11-02T20:33:19Z",
  "qc_score": 9.5,
  "status": "draft",
@@ -322,9 +322,12 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: rolling the eyes instead of looking in the direction of the sleeve movement",
+      "Teachers of this dance warn against: moving the eyes too much instead of keeping a steady gaze"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available",
+      "Side-by-side: source-supported correction",
       "Options card: Seated or supported option: Focus on upper body and sleeve movements while seated. · For children: Sleeve-tracing game mimicking nature."
      ],
      "music": "silence",
@@ -332,10 +335,7 @@
       "Seated or supported option: Focus on upper body and sleeve movements while seated.",
       "For children: Sleeve-tracing game mimicking nature."
      ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -472,9 +472,12 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: rolling the eyes instead of looking in the direction of the sleeve movement",
+      "Teachers of this dance warn against: moving the eyes too much instead of keeping a steady gaze"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available",
+      "Side-by-side: source-supported correction",
       "Options card: Seated or supported option: Focus on upper body and sleeve movements while seated. · For children: Sleeve-tracing game mimicking nature."
      ],
      "music": "silence",
@@ -482,10 +485,7 @@
       "Seated or supported option: Focus on upper body and sleeve movements while seated.",
       "For children: Sleeve-tracing game mimicking nature."
      ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -620,9 +620,12 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: rolling the eyes instead of looking in the direction of the sleeve movement",
+      "Teachers of this dance warn against: moving the eyes too much instead of keeping a steady gaze"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available",
+      "Side-by-side: source-supported correction",
       "Options card: Seated or supported option: Focus on upper body and sleeve movements while seated. · For children: Sleeve-tracing game mimicking nature."
      ],
      "music": "silence",
@@ -630,10 +633,7 @@
       "Seated or supported option: Focus on upper body and sleeve movements while seated.",
       "For children: Sleeve-tracing game mimicking nature."
      ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -779,23 +779,31 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "the teacher uses rhythmic vocalizations like 'dong-gi-dong' ",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: side",
-   "tempo progression: full"
+   "views used by most teachers: side, front, mirror",
+   "tempo progression: slow → full"
   ],
   "cues": [
    "dong-gi-dong",
    "dong-dong-dong",
-   "dong-ta-dong"
+   "dong-ta-dong",
+   "ddong-ttak-go-mit-ttak-go",
+   "ddong-ttak-go-an-jyeo-ra"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "rolling the eyes instead of looking in the direction of the sleeve movement",
+   "moving the eyes too much instead of keeping a steady gaze"
+  ],
   "segment_order": [
    "full_demo",
+   "intro",
    "breakdown",
+   "follow_along",
+   "music_practice",
    "recap"
   ],
   "steps_as_taught": [
@@ -803,6 +811,16 @@
     "name": "Drum rhythm sequence",
     "counts": "various",
     "description": "A series of rhythmic strikes on the drum using two sticks."
+   },
+   {
+    "name": "Arm movement",
+    "counts": "4-count cycle",
+    "description": "A rhythmic arm movement involving extending and retracting the long sleeves."
+   },
+   {
+    "name": "Footwork",
+    "counts": "4-count cycle",
+    "description": "A basic step involving shifting weight and turning."
    }
   ]
  },
@@ -812,8 +830,7 @@
   "a verified recording to listen to",
   "licensed images (3 needed)",
   "licensed reference footage",
-  "two or more connections",
-  "what to avoid / common mistakes"
+  "two or more connections"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Seungmu",
@@ -823,6 +840,6 @@
  "claims_verified": 5,
  "claims": 5,
  "polished": false,
- "input_fingerprint": "02806ebbf18ca0c6679ac67f6fc93e6c7640dc59ab1a35beb6bca1ee268602a7",
+ "input_fingerprint": "081991e5fb9bd6fcee0211d77bd8520f43add718cff8a0a7ea512801fafcdd7a",
  "hero_checked": "pass"
 }

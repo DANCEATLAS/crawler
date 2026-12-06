@@ -43,5 +43,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:17:39Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "The traditional Danza de los Voladores ritual performance.",
+    "why": "The description matches the specific ritual, including the pole, the five performers, the musical instruments, and the head-first descent.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

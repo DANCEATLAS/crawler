@@ -2,7 +2,7 @@
  "slug": "turfing",
  "name": "Turfing",
  "pack_version": "e2",
- "built_at": "2026-12-02T05:13:41Z",
+ "built_at": "2026-12-06T20:49:17Z",
  "researched_at": "2026-11-24T21:30:34Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -788,15 +788,15 @@
    "repetitions per step: about 4"
   ],
   "cues": [
+   "keep everything still",
+   "keep your left leg still",
+   "right knee out",
    "one two three four",
    "shoulder elbow wrist hand out",
    "five six seven eight",
    "left leg out right arm out",
    "drop",
-   "keep your hands up",
-   "keep everything still",
-   "keep your left leg still",
-   "right knee out"
+   "keep your hands up"
   ],
   "common_mistakes": [
    "don't have it too loose because it'll lose the effect"
@@ -809,6 +809,11 @@
    "music_practice"
   ],
   "steps_as_taught": [
+   {
+    "name": "Miming routine",
+    "counts": "1-8",
+    "description": "A sequence involving hand movements and head isolations while keeping the body still."
+   },
    {
     "name": "Arm trace",
     "counts": "1-2-3-4",
@@ -825,11 +830,6 @@
     "name": "Puppeting Routine",
     "counts": "1-8",
     "description": "A loose arm and body routine with stepping and drops."
-   },
-   {
-    "name": "Miming routine",
-    "counts": "1-8",
-    "description": "A sequence involving hand movements and head isolations while keeping the body still."
    }
   ]
  },
@@ -847,6 +847,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "0b0f0dd39d3a33bd74f25841eabd3f60e0106fd7646d523f494d7f44dd31357c",
+ "input_fingerprint": "91cdda113ad3e16bb97eb28bf353b8f4715c270824a1806cb31e9bc788f52b7e",
  "hero_checked": "pass"
 }

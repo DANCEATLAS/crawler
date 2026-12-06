@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "sirtaki",
  "name": "Sirtaki",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GR"
@@ -158,6 +158,17 @@
      "I agree!  The best teacher of Greek dance that we’ve found.  Would LOVE to see you teaching other Greek dances with the same technique.  Ευχαριστώ!"
     ],
     "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "ZR8_A9i5gck",
+    "title": "ΣΥΡΤΆΚΙ / Learn how to perform Sirtaki (Greek Dance)",
+    "channel": "GREEK S DANCE",
+    "level": "general",
+    "pos": 0,
+    "neg": 1,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -391,20 +402,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
-   "signature_moves": "performance",
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
@@ -473,6 +476,140 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "yH8zd542eXY",
+   "url": "https://www.youtube.com/watch?v=yH8zd542eXY",
+   "title": "How to Dance Sirtaki Zorbas | Step 1 | Tutorial for Beginners 🇬🇷",
+   "channel": "How to Dance Greek | Zeibekiko & Hasapiko Lessons",
+   "analysed_on": "2026-12-06",
+   "level": "beginner",
+   "language": "Greek",
+   "counting_scheme": "1-2-3-4-5-6",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to Sirtaki and Zorba dance tutorial"
+    },
+    {
+     "t": "0:15",
+     "seconds": 15,
+     "segment": "breakdown",
+     "note": "Explanation of the intro step and 1st step counted in sets of 6"
+    },
+    {
+     "t": "0:33",
+     "seconds": 33,
+     "segment": "slow_practice",
+     "note": "Demonstration of the first 6 counts from the back"
+    },
+    {
+     "t": "1:09",
+     "seconds": 69,
+     "segment": "breakdown",
+     "note": "Breakdown and demonstration of the second six numbers"
+    },
+    {
+     "t": "2:37",
+     "seconds": 157,
+     "segment": "breakdown",
+     "note": "Breakdown and demonstration of the third six numbers"
+    },
+    {
+     "t": "4:00",
+     "seconds": 240,
+     "segment": "recap",
+     "note": "Full recap of all three six-count sections together"
+    }
+   ],
+   "steps": [
+    {
+     "name": "First six numbers",
+     "counts": "1-6",
+     "description": "1. Right foot side 2. Left foot close 3. Right foot side 4. Right foot close 5. Right foot side 6. Left foot close; Hands stretched to the sides",
+     "t": "0:34",
+     "seconds": 34
+    },
+    {
+     "name": "Second six numbers",
+     "counts": "1-6",
+     "description": "1. Left foot forward 2. Right foot hit the floor 3. Right foot is lifted up 4. Right foot back 5. Left foot is lifted up 6. Left foot back; Hands stretched to the sides",
+     "t": "1:13",
+     "seconds": 73
+    },
+    {
+     "name": "Third six numbers",
+     "counts": "1-6",
+     "description": "1. Right foot crossed forward 2. Right foot forward 3. Left foot forward (with small sit) 4. Left foot is lifted up 5. Left foot crossed forward 6. Left foot is open to the side; Hands at the sides",
+     "t": "2:45",
+     "seconds": 165
+    }
+   ],
+   "cues": [
+    "Keep your upright position and hands stretched.",
+    "1, 2, 3, 4, 5, 6"
+   ],
+   "common_mistakes": [
+    "Hunching over or slouching",
+    "Not keeping arms stretched and high"
+   ],
+   "teacher_style": "The instructor guides students methodically by breaking down steps into counts of six, demonstrating from both front and back views. He encourages posture and precision while rehearsing slowly before moving on to the next section.",
+   "distinctive_method": "Breaking down a slow-tempo dance entirely into repeated six-count numerical sequences for absolute beginners.",
+   "what_works": [
+    "Clear counting and repetition of steps",
+    "Back view demonstration allows easy mirroring"
+   ],
+   "what_hinders": [
+    "Language barrier if non-Greek speaker"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 12,
+     "topic": "teaching",
+     "observation": "Instructor stands facing camera talking and pointing with hands",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact footwork",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 33,
+     "end_s": 40,
+     "topic": "movement",
+     "observation": "Instructor demonstrates side steps facing away with arms extended",
+     "viewpoint": "back, unknown",
+     "cannot_infer": "subtle weight shifts",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 113,
+     "end_s": 120,
+     "topic": "movement",
+     "observation": "Instructor demonstrates forward and backward leg lifts facing away",
+     "viewpoint": "back, unknown",
+     "cannot_infer": "balance control",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 0,
+    "to_s": 480,
+    "asked_on": "2026-12-06",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -527,11 +664,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/sirtaki.json"
  },
- "fingerprint": "8aae0ecd1b11a0e9",
- "updated": "2026-12-05"
+ "fingerprint": "940366b719b9890a",
+ "updated": "2026-12-06"
 }

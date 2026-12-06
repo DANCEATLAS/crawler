@@ -1,9 +1,9 @@
 {
  "slug": "hora-dance",
- "qc_at": "2026-12-02T04:19:13Z",
+ "qc_at": "2026-12-06T19:34:16Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
+ "publish_gate": "publish",
  "qc_score": 10.0,
  "gates": [
   {
@@ -78,13 +78,13 @@
   },
   {
    "gate": "not_duplicate",
-   "ok": false,
-   "detail": "{\"slug\": \"bulgarian-folk-dance\", \"score\": 1.0, \"via_alias\": \"horo\"}"
+   "ok": true,
+   "detail": ""
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ritual', 'ceremon'] read=None"
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'ceremon'] read=open"
   }
  ],
  "judge": {
@@ -103,19 +103,12 @@
   "verdict": "publish",
   "notes": "Exceptionally detailed, accurate, and respectful profile of the Hora across its many regional and cultural manifestations."
  },
- "judge_reused": false,
- "duplicate_of": {
-  "slug": "bulgarian-folk-dance",
-  "score": 1.0,
-  "via_alias": "horo"
- },
- "is_sacred": true,
- "restriction": null,
+ "judge_reused": true,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "not_duplicate",
-  "sacred_handled",
-  "judge_score=10.0",
-  "sacred"
+  "judge_score=10.0"
  ],
  "citation": {
   "claims": 8,

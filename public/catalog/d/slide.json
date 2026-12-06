@@ -36,6 +36,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Slide_(tune_type)",
   "wikidata_qid": "Q2232258",
   "unesco": false,
+  "hero_video_youtube_id": "5ex6Zdo7Ep4",
+  "video_stack": [
+   {
+    "youtube_id": "5ex6Zdo7Ep4",
+    "role": "hero",
+    "title": "Slide Step on Spectaculaire",
+    "channel": "Arrow Entertainment",
+    "hd": true
+   },
+   {
+    "youtube_id": "6xsOFz_6rXw",
+    "role": "rendition",
+    "title": "Slide Step, Pulse & Fusion Fighters (Collab) 💚🤍🧡",
+    "channel": "FusionFighters",
+    "hd": true
+   },
+   {
+    "youtube_id": "pSEJp-ivvfw",
+    "role": "rendition",
+    "title": "CUAS - Slides with West Kerry Set Dancers",
+    "channel": "Cuas Music",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -49,9 +73,10 @@
   "profile_long": "The slide, or sleamhnán, represents a specific musical and dance tradition deeply embedded in the cultural landscape of the Sliabh Luachra region in Munster, southwest Ireland. Historically, the form traces its origins back to the quadrille, a social dance that influenced the development of various regional Irish styles. Unlike many other Irish dance forms that are performed solo, the slide is traditionally danced in groups by set dancers. This communal aspect of the dance often sees it performed in sets alongside polkas, reflecting the social nature of the gatherings in which it emerged.\n\nTechnically, the slide is defined by its unique rhythmic structure. It is a tune type composed in 12/8 time, a feature that frequently leads to confusion with the single jig. However, the two forms are distinct in their phrasing and notation. While a single jig is typically notated with eight bars per part, the slide is notated with four bars per part. This difference is rooted in the phrasing of the melodies: slides are phrased in four beats rather than the two beats commonly found in single jigs. This structural difference dictates the flow of the music and the corresponding movement of the dancers.\n\nThe tempo of the slide is another defining characteristic. It is played at a quicker pace than the single jig, often reaching speeds around 150 beats per minute. This rapid tempo contributes to the energetic and fluid nature of the dance. Because the dance is performed in groups, the coordination of the dancers is essential to the execution of the form. The music serves as the primary driver for these movements, with the 12/8 meter providing a distinct pulse that distinguishes it from the more common 6/8 jigs or 2/4 polkas found elsewhere in the Irish tradition.\n\nDespite its specific regional identity, the slide remains a living tradition within the context of Irish folk music and dance. Its evolution from the quadrille highlights the way in which imported dance forms were adapted and localized within the Sliabh Luachra area. The slide continues to be recognized as a distinct category within the broader spectrum of Irish traditional music, maintaining its status as a vital component of the regional repertoire. For those studying the dance, the primary focus remains on the interplay between the rapid, 12/8 musical structure and the group-based choreography that defines the set dancing tradition of the region.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-04T20:45:51Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-06T19:39:13Z",
    "soft_fail": []
   },
   "tutorials": [
@@ -233,7 +258,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 3,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -245,26 +270,6 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
    },
@@ -273,28 +278,85 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "5ex6Zdo7Ep4",
+   "url": "https://www.youtube.com/watch?v=5ex6Zdo7Ep4",
+   "analysed_on": "2026-12-06",
+   "observation": {
+    "setting": "television studio stage with dramatic lighting, smoke effects, and a seated audience watching",
+    "dancers": "8 dancers, mixed group of men and women",
+    "formation_and_space": "group starting on raised pedestals, moving down to the main stage floor in lines, changing formations and moving in unison",
+    "posture": "upright and athletic torso, knees slightly bent for rapid footwork",
+    "footwork": "rapid percussive steps, taps, heel clicks, and rhythmic stepping in sync with the heavy beat",
+    "arms_and_hands": "arms held by the sides, extended outward, or crossed over the chest depending on choreography",
+    "hips_and_torso": "torso stable with dynamic posture shifts, leaning forward or upright during rapid footwork",
+    "partnering": "none, solo footwork in unison group choreography",
+    "levels_jumps_turns": "varying levels between raised pedestals and main stage floor, squatting movements, and turns",
+    "costume_and_props": "matching black performance outfits with white stripe detailing and hard-soled tap shoes; no hand props",
+    "cannot_infer": "exact 12/8 meter structure cannot be confirmed from audio alone; exact weight transfer details obscured by rapid cutting and low resolution on footwork close-ups",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "electronic beats",
+      "synthesizer"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "compound"
+    },
+    "signature_moments": [
+     {
+      "start_s": 15,
+      "end_s": 22,
+      "what": "dancers tap rapidly on pedestals while transitioning down to the main stage floor"
+     },
+     {
+      "start_s": 38,
+      "end_s": 46,
+      "what": "synchronised high knee extensions with precise tap landings amid stage smoke"
+     },
+     {
+      "start_s": 138,
+      "end_s": 145,
+      "what": "group synchronized low squatting step with rapid heel taps on the floor"
+     },
+     {
+      "start_s": 198,
+      "end_s": 206,
+      "what": "fast side-by-side stepping sequence focusing on rhythmic heel-toe action"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 13,
+  "gaps": 12,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/slide.json"
  },
- "fingerprint": "69d4e28c3549f5a1",
- "updated": "2026-12-05"
+ "fingerprint": "91d6a59717b74133",
+ "updated": "2026-12-06"
 }

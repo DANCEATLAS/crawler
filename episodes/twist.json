@@ -2,7 +2,7 @@
  "slug": "twist",
  "name": "Twist",
  "pack_version": "e2",
- "built_at": "2026-12-05T20:45:02Z",
+ "built_at": "2026-12-06T20:49:17Z",
  "researched_at": "2026-11-13T17:52:36Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -782,8 +782,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "32 count 4 wall",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -791,17 +791,27 @@
    "tempo progression: full"
   ],
   "cues": [
-   "say the count before the move",
-   "name the body part, then the direction",
-   "one correction at a time"
+   "get up on your tip-toes",
+   "move your feet back and forth",
+   "get those hips going back and forth",
+   "add those arms in"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
+   "context",
+   "breakdown",
    "full_demo",
+   "layering",
+   "music_practice",
    "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "The Twist",
+    "counts": "",
+    "description": "Standing on tiptoes, rotating feet and hips back and forth while moving arms independently."
+   },
    {
     "name": "Single Leg Twist",
     "counts": "",
@@ -852,6 +862,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "c29aeb2a56e1f82c71f448fc157096ad6e85d8f54bc738ee07e4c7e406a1a97c",
+ "input_fingerprint": "ac7784575f98a3eb85c700b1ae81a74d78fc24df1e014118cb5514a5060b4816",
  "hero_checked": "pass"
 }

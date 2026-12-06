@@ -1,0 +1,892 @@
+{
+ "slug": "horos",
+ "name": "Horos",
+ "pack_version": "e2",
+ "built_at": "2026-12-06T20:49:17Z",
+ "researched_at": "2026-11-22T18:22:18Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An experienced regional dance master who respects both the strict village etiquette of line ordering and the vibrant improvisational spirit of the line leader.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Horos",
+   "Greek dance",
+   "choros",
+   "χορός"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Horos",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Ten Thousand Steps of Greece",
+     "This is Horos. Ancient antiquity to present."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Horos · Greece · Ancient antiquity to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Greek dance is an ancient tradition referenced extensively by ancient authors including Plato, Aristotle, Plutarch, and Lucian.",
+     "In ancient Greece, dance functioned as ritual, military conditioning, and pastime, woven into hunting, rites of passage, funerals, and religious festivals.",
+     "Ancient documented forms ranged from the whirling Strobilos to Dipodia (a two-step dance) and Orchesis (which encompassed acrobatics and Aristonicus of Carystus's ball-dance)."
+    ],
+    "on_screen": [
+     "Map: Greece · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Traditional Greek dance fulfills an essential social function by gathering communities together at decisive moments of the agricultural and religious calendar—such as Easter, grape harvests, and patronal feasts—as well as individual family rites like weddings.",
+     "In antiquity, dance was seen as vital for physical and emotional development, educating children in moral and social codes, and serving as a spiritual mediator between humanity and the gods.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Eleni Gage (https://archive.org/details/Eleni_Gage)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Greek dances are predominantly executed in communal open lines or chain formations, though Aegean island traditions feature prominent couples dances.",
+     "Line progression is strictly regulated by custom, frequently ordered by age, and in certain regions like Thrace, tradition dictates that only men dance at the front of the line.",
+     "Watch for Line Leader Improvisation, Dipodia, Strobilos."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Open line or curving chain following a designated leader; couples dancing in Aegean island styles; spatial arrangements strictly dictated by age or gender."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music styles and instrumentation align closely with specific cultural regions.",
+     "Pontic Greek dances from the Black Sea are accompanied by the Pontian lyra (also referred to as kemenche).",
+     "Listen for the Pontian lyra (kemenche).",
+     "Traditional Greek dance music spans from the resonant, sharp bowing of the Pontian lyra along the Black Sea to the expressive vocal lines of Thracian singers like Chronis Aidonidis and Kariofilis Doitsidis, transitioning from slow, heavy rhythms in Epirus to upbeat, skipping cadences in Thrace and light tempos in the Aegean."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Traditional Greek dancing is set primarily in village squares, church courtyards, and communal celebration grounds during life-cycle events like weddings or annual calendar markers including Easter, patronal festivals, and the grape harvest.",
+     "In diaspora communities, dancing occurs at church-hosted festivals and structured conventions such as the Greek Orthodox Folk Dance and Choral Festival (FDF), active since 1976."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Classical writers Plato, Aristotle, Plutarch, and Lucian documented the philosophical and social roles of ancient Greek dance.",
+     "Aristonicus of Carystus was famed in antiquity for performing the acrobatic ball-dance branch of Orchesis.",
+     "Regional variants encompass the slow, heavy balance-driven steps of Epirus and Thessaly; the simple steps and improvised line leads of the Peloponnese; the diverse heavy-to-fast progressions of Macedonia; the light, skippy dances of Thrace and Northern Thrace (notably Kavakli and Neo Monastiri); the jumpy, fast cardiovascular dances of Crete; the smooth, couple-oriented dances of the Aegean islands; the sharp, pre-battle military dances of Pontus; and distinct repertoires among the Arvanites, Aromanians, Sarakatsani, and Constantinople Greeks.",
+     "Greek dance traces an unbroken lineage from ancient Greek ritual, choral, and military traditions through Byzantine forms like Hasapiko and regional ethnic communities (including Arvanites, Aromanians, and Sarakatsani) into modern village practices and international diaspora competitions."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Horos is variant of Syrtos: A pan-Hellenic circle dance widely performed throughout mainland Greece and the islands.",
+     "Horos is variant of Kalamatianos: A major pan-Hellenic dance tradition shared across Greek and Aromanian communities.",
+     "Horos is variant of Hasapiko: A pan-Hellenic urban and Byzantine dance tradition with historical roots in Constantinople.",
+     "Horos is parent of Pyrrhichios: An ancient martial dance tradition linked directly to Pontic Greek military heritage."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Join the open communal line by arranging in the designated social order, commonly organized by age.",
+     "Follow the steady traveling pulse established by the group, maintaining connection as the line winds through the space.",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "From ancient warrior rituals to vibrant village squares, explore how the communal Greek choros unites generations across islands, mountains, and diasporas.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master steady traveling steps in an open line formation with proper weight distribution.",
+   "level": "Level 1: Grounded Line Foundations",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master steady traveling steps in an open line formation with proper weight distribution..",
+      "Level: Level 1: Grounded Line Foundations. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced regional dance master who respects both the strict village etiquette of line ordering and the vibrant improvisational spirit of the line leader."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Solid, grounded posture in mainland dances requiring deliberate balance, contrasted with upright, buoyant carriage in island styles."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Join the open communal line by arranging in the designated social order, commonly organized by age.",
+      "Step 2: Follow the steady traveling pulse established by the group, maintaining connection as the line winds through the space.",
+      "Footwork from the sources: Varies from slow, heavy, deliberate steps in Epirus and Thessaly to light, jumping steps in Crete and the Aegean, two-step combinations (Dipodia), and sharp footwork in Pontic forms.",
+      "Drill: Practice rhythmic walking in a curving line maintaining equal spacing with adjacent dancers."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step with deliberate weight into the ground, adapting step height to regional style (grounded and heavy for mainland; light and jumpy for island forms).",
+      "Step 4: Allow the line leader at the head of the chain to initiate improvised turns, variations, or tempo shifts while supporting dancers maintain the base cadence.",
+      "Drill: Execute the ancient Dipodia two-step pacing across slow four-count phrases."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Shift from flat footfalls to slow, balanced weight transfers characteristic of mainland styles."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Disrupting the traditional line order determined by age or local custom, such as stepping ahead of senior dancers or violating gender-specific line leads."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the rhythmic traveling step patterns and foot taps while seated in a chair, mimicking the heavy foot placements of mainland dances to maintain communal coordination. · For children: Follow-the-leader chain game where children organize strictly by age or height, taking turns as the front leader to improvise small hops or steps while the line follows."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the rhythmic traveling step patterns and foot taps while seated in a chair, mimicking the heavy foot placements of mainland dances to maintain communal coordination.",
+      "For children: Follow-the-leader chain game where children organize strictly by age or height, taking turns as the front leader to improvise small hops or steps while the line follows."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master steady traveling steps in an open line formation with proper weight distribution..",
+      "Traditional Greek dance fulfills an essential social function by gathering communities together at decisive moments of the agricultural and religious calendar—such as Easter, grape harvests, and patronal feasts—as well as individual family rites like weddings.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Differentiate between heavy mainland balance and light island buoyancy.",
+   "level": "Level 2: Regional Stylistic Transitions",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Differentiate between heavy mainland balance and light island buoyancy..",
+      "Level: Level 2: Regional Stylistic Transitions. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced regional dance master who respects both the strict village etiquette of line ordering and the vibrant improvisational spirit of the line leader."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Solid, grounded posture in mainland dances requiring deliberate balance, contrasted with upright, buoyant carriage in island styles."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Join the open communal line by arranging in the designated social order, commonly organized by age.",
+      "Step 2: Follow the steady traveling pulse established by the group, maintaining connection as the line winds through the space.",
+      "Drill: Perform sustained slow steps requiring one-leg balance as seen in Epirus and Thessaly."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step with deliberate weight into the ground, adapting step height to regional style (grounded and heavy for mainland; light and jumpy for island forms).",
+      "Step 4: Allow the line leader at the head of the chain to initiate improvised turns, variations, or tempo shifts while supporting dancers maintain the base cadence.",
+      "Line Leader Improvisation: The head dancer at the front of the Peloponnesian, Epirote, or Thessalian line performs solo improvised figures while the line maintains the foundational steps.",
+      "Dipodia: An ancient two-step or two-footer rhythmic traveling movement.",
+      "Drill: Transition into the light, jumpy footwork and cardiovascular pacing of Crete and the Aegean."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Practice accelerating tempos, starting slow and building speed in the Macedonian pattern."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Disrupting the traditional line order determined by age or local custom, such as stepping ahead of senior dancers or violating gender-specific line leads."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the rhythmic traveling step patterns and foot taps while seated in a chair, mimicking the heavy foot placements of mainland dances to maintain communal coordination. · For children: Follow-the-leader chain game where children organize strictly by age or height, taking turns as the front leader to improvise small hops or steps while the line follows."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the rhythmic traveling step patterns and foot taps while seated in a chair, mimicking the heavy foot placements of mainland dances to maintain communal coordination.",
+      "For children: Follow-the-leader chain game where children organize strictly by age or height, taking turns as the front leader to improvise small hops or steps while the line follows."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Open line or curving chain following a designated leader; couples dancing in Aegean island styles; spatial arrangements strictly dictated by age or gender."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Differentiate between heavy mainland balance and light island buoyancy..",
+      "Classical writers Plato, Aristotle, Plutarch, and Lucian documented the philosophical and social roles of ancient Greek dance.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute sharp Pontic rhythms and line-leader improvisations.",
+   "level": "Level 3: Lead and Martial Execution",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute sharp Pontic rhythms and line-leader improvisations..",
+      "Level: Level 3: Lead and Martial Execution. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced regional dance master who respects both the strict village etiquette of line ordering and the vibrant improvisational spirit of the line leader."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Solid, grounded posture in mainland dances requiring deliberate balance, contrasted with upright, buoyant carriage in island styles."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step with deliberate weight into the ground, adapting step height to regional style (grounded and heavy for mainland; light and jumpy for island forms).",
+      "Step 2: Allow the line leader at the head of the chain to initiate improvised turns, variations, or tempo shifts while supporting dancers maintain the base cadence.",
+      "Drill: Execute crisp, sharp footwork drills following the cadence of the Pontian lyra."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Strobilos: An ancient Greek whirling dance movement.",
+      "Drill: Lead the line through spatial curves while maintaining the underlying group rhythm."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Improvise front-of-line figures while keeping timing with the musical accompaniment."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Disrupting the traditional line order determined by age or local custom, such as stepping ahead of senior dancers or violating gender-specific line leads."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the rhythmic traveling step patterns and foot taps while seated in a chair, mimicking the heavy foot placements of mainland dances to maintain communal coordination. · For children: Follow-the-leader chain game where children organize strictly by age or height, taking turns as the front leader to improvise small hops or steps while the line follows."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the rhythmic traveling step patterns and foot taps while seated in a chair, mimicking the heavy foot placements of mainland dances to maintain communal coordination.",
+      "For children: Follow-the-leader chain game where children organize strictly by age or height, taking turns as the front leader to improvise small hops or steps while the line follows."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Open line or curving chain following a designated leader; couples dancing in Aegean island styles; spatial arrangements strictly dictated by age or gender."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute sharp Pontic rhythms and line-leader improvisations..",
+      "Greek dance traces an unbroken lineage from ancient Greek ritual, choral, and military traditions through Byzantine forms like Hasapiko and regional ethnic communities (including Arvanites, Aromanians, and Sarakatsani) into modern village practices and international diaspora competitions.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "Pontian lyra (kemenche)"
+  ],
+  "vocal_style": "Traditional vocal singing accompanying dance, exemplified by Thracian folk song traditions.",
+  "musical_form": null,
+  "mood": [
+   "communal",
+   "festive",
+   "heavy",
+   "sharp",
+   "buoyant"
+  ],
+  "sound_description": "Traditional Greek dance music spans from the resonant, sharp bowing of the Pontian lyra along the Black Sea to the expressive vocal lines of Thracian singers like Chronis Aidonidis and Kariofilis Doitsidis, transitioning from slow, heavy rhythms in Epirus to upbeat, skipping cadences in Thrace and light tempos in the Aegean.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Horos (Greece). Instruments: Pontian lyra (kemenche). Vocal style: Traditional vocal singing accompanying dance, exemplified by Thracian folk song traditions.. Mood: communal, festive, heavy, sharp, buoyant. It should sound like this: Traditional Greek dance music spans from the resonant, sharp bowing of the Pontian lyra along the Black Sea to the expressive vocal lines of Thracian singers like Chronis Aidonidis and Kariofilis Doitsidis, transitioning from slow, heavy rhythms in Epirus to upbeat, skipping cadences in Thrace and light tempos in the Aegean. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Traditional Greek dancing is set primarily in village squares, church courtyards, and communal celebration grounds during life-cycle events like weddings or annual calendar markers including Easter, patronal festivals, and the grape harvest. In diaspora communities, dancing occurs at church-hosted festivals and structured conventions such as the Greek Orthodox Folk Dance and Choral Festival (FDF), active since 1976. Costumes correspond strictly to the authentic village or island of origin, with regional suites evaluated competitively on the historical accuracy and regional detail of the attire.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AGreek_line_dancers_Belmont_California.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ADancing_Nymphs.JPG",
+    "https://commons.wikimedia.org/wiki/File%3AAstypalaia_goodbye_Asty65.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Greek_line_dancers_Belmont_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Greek_line_dancers_Belmont_California.jpg/1280px-Greek_line_dancers_Belmont_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Dvortygirl / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGreek_line_dancers_Belmont_California.jpg",
+    "description": "People performing a Greek line dance at the Greek festival in Belmont, California."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Dancing_Nymphs.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Dancing_Nymphs.JPG/1280px-Dancing_Nymphs.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Muriel Pécastaing-Boissière pour Cédric Boissière / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADancing_Nymphs.JPG",
+    "description": "Seven naked women dancing (nymphs ?), bronze, 8th century BCE"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Astypalaia_goodbye_Asty65.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Astypalaia_goodbye_Asty65.jpg/1280px-Astypalaia_goodbye_Asty65.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Zde / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAstypalaia_goodbye_Asty65.jpg",
+    "description": "Evening in the harbor at Astypalaia. Astypalaia goodbye to summer guests."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Dancerspatmos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Dancerspatmos.jpg/1280px-Dancerspatmos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "psyberartist / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADancerspatmos.jpg",
+    "description": "Folk dancers, Patmos island"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Aspiotis_113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Aspiotis_113.jpg/1280px-Aspiotis_113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "The postcard was published by Aspiotis in 1906 c. / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAspiotis_113.jpg",
+    "description": "Corfiot peasant dance. Postcard published by Aspiotis. Reproduction of a painting by Angelos Giallinas."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Attic_black-figure_vase_with_man_playing_aulos_and_several_dancing_men_photo_by_bensutherland_flickr_cca2.0_3383425843_4854e66a87_o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Attic_black-figure_vase_with_man_playing_aulos_and_several_dancing_men_photo_by_bensutherland_flickr_cca2.0_3383425843_4854e66a87_o.jpg/1280px-Attic_black-figure_vase_with_man_playing_aulos_and_several_dancing_men_photo_by_bensutherland_flickr_cca2.0_3383425843_4854e66a87_o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAttic_black-figure_vase_with_man_playing_aulos_and_several_dancing_men_photo_by_bensutherland_flickr_cca2.0_3383425843_4854e66a87_o.jpg",
+    "description": "Photo taken of a closeup view from an Attic Black-Figure Amphora by Ben Sutherland bensutherland Flickr with the description:\nDancing girls on an ancient Greek amphora at the Metropolitan Museum of Art in New York\n\n(they are dancing men, however, as may be noted by the beards, and are dancing to the music of a man playing an aulos or double flute)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/British_Museum_Room_20a_Phiale_Painter_Girls_dancing_19022019_6748.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/British_Museum_Room_20a_Phiale_Painter_Girls_dancing_19022019_6748.jpg/1280px-British_Museum_Room_20a_Phiale_Painter_Girls_dancing_19022019_6748.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Vassil / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABritish_Museum_Room_20a_Phiale_Painter_Girls_dancing_19022019_6748.jpg",
+    "description": "Girls dancing, with an instructress and a youth. By Phiale Painter, about 430 BC. Found at Capua. British Museum, room 20a, showcase 26. GR 1873.8-20.354 ( E 185 )."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Exotic_dancer%2C_calyx_krater%2C_by_the_Nikias_Painter%2C_Attic_Greek%2C_c._400_BC%2C_red-figure_terracotta_-_Sackler_Museum_-_Harvard_University_-_DSC01780.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Exotic_dancer%2C_calyx_krater%2C_by_the_Nikias_Painter%2C_Attic_Greek%2C_c._400_BC%2C_red-figure_terracotta_-_Sackler_Museum_-_Harvard_University_-_DSC01780.jpg/1280px-Exotic_dancer%2C_calyx_krater%2C_by_the_Nikias_Painter%2C_Attic_Greek%2C_c._400_BC%2C_red-figure_terracotta_-_Sackler_Museum_-_Harvard_University_-_DSC01780.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Daderot / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AExotic_dancer%2C_calyx_krater%2C_by_the_Nikias_Painter%2C_Attic_Greek%2C_c._400_BC%2C_red-figure_terracotta_-_Sackler_Museum_-_Harvard_University_-_DSC01780.jpg",
+    "description": "Exhibit in the Arthur M. Sackler Museum, Harvard University, Cambridge, Massachusetts, USA."
+   }
+  ],
+  "footage": [
+   {
+    "title": "Eleni Gage",
+    "url": "https://archive.org/details/Eleni_Gage",
+    "year": 2006,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Festival of the Arts 2014 - Holy Trinity Greek Dance Group",
+    "url": "https://archive.org/details/FOTA2014HolyTrinityGreekDanceGroup",
+    "year": 2014,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Curving open dance chains stretching across stone village squares.",
+   "Ancient Greek pottery depicting choral dancers and acrobatic ball-players.",
+   "The bowed Pontian lyra held upright against the knee.",
+   "Vibrant embroidered regional costumes on youth competitors at FDF."
+  ],
+  "costume_notes": "Traditional Greek dancing is set primarily in village squares, church courtyards, and communal celebration grounds during life-cycle events like weddings or annual calendar markers including Easter, patronal festivals, and the grape harvest. In diaspora communities, dancing occurs at church-hosted festivals and structured conventions such as the Greek Orthodox Folk Dance and Choral Festival (FDF), active since 1976. Costumes correspond strictly to the authentic village or island of origin, with regional suites evaluated competitively on the historical accuracy and regional detail of the attire.",
+  "setting_notes": "Traditional Greek dance fulfills an essential social function by gathering communities together at decisive moments of the agricultural and religious calendar—such as Easter, grape harvests, and patronal feasts—as well as individual family rites like weddings. In antiquity, dance was seen as vital for physical and emotional development, educating children in moral and social codes, and serving as a spiritual mediator between humanity and the gods. In modern diaspora settings, youth programs such as GOYA and FDF utilize dance to reinforce cultural bonds, regional heritage, and community identity.",
+  "map": {
+   "country": "Greece",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "213 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 213,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "1 2 3 4",
+   "1-2-3-4-5-6-7-8",
+   "putar",
+   "hop back",
+   "5-6-7-8",
+   "1 2 3 4 5 6",
+   "step together step",
+   "hajmo zajedno",
+   "kanan",
+   "kiri"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "a hero video"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Greek_dances",
+  "https://www.wikidata.org/wiki/Q17068067"
+ ],
+ "claims_verified": 9,
+ "claims": 9,
+ "polished": false,
+ "input_fingerprint": "9c7b5c4909f5a4ae3a1c8590d8a8707880e1fd481947998e2fc7697329aebf9f",
+ "hero_checked": null
+}

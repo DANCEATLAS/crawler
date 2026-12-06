@@ -1,6 +1,6 @@
 # Bachata (dance) — episode pack
 
-*Status: draft · built 2026-12-04 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a hero video; licensed images (3 needed)
 
@@ -350,7 +350,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-mark-5-6-7-mark
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full
-Cues: marcar; izquierda derecha izquierda y marca; derecha izquierda derecha y marca; el peso al suelo; 1 2 3 tap; 5 6 7 tap; figure 8 for the hips; abre cierra abre tap; ancho de tus hombros; lado a lado siempre
+Cues: marcar; izquierda derecha izquierda y marca; derecha izquierda derecha y marca; el peso al suelo; abre cierra abre tap; ancho de tus hombros; lado a lado siempre; 1 2 3 tap; 5 6 7 tap; figure 8 for the hips
 Common mistakes the studied teachers name: having weight up instead of on the floor which restricts hip movement; levantar demasiado las piernas en el tap; mover el torso en vez de solo la cadera
 
 Sources (5): https://en.wikipedia.org/wiki/Bachata_(dance); https://www.wikidata.org/wiki/Q12414569; https://es.wikipedia.org/wiki/Bachata_(baile); https://fr.wikipedia.org/wiki/Bachata_(danse); https://de.wikipedia.org/wiki/Bachata

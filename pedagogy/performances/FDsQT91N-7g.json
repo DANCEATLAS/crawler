@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "stage performance inside a minimalist wire-frame cube structure under theatrical lighting against a black background",
   "dancers": "four dancers, mixed group of men and women",
@@ -53,5 +53,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:17:30Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a contemporary modern dance performance",
+    "why": "The video shows a contemporary stage performance by the company 'Danza Contemporánea de Cuba', which is a modern dance troupe, not the 19th-century ballroom dance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "contemporary dance performance by Danza Contemporánea de Cuba",
+    "why": "The video shows a contemporary stage performance by Danza Contemporánea de Cuba, not the 19th-century Cuban ballroom danza.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

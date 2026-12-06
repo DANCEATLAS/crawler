@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "sisingaan",
  "name": "Sisingaan",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -426,28 +426,138 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "performance",
+   "signature_moves": "lesson",
    "rhythm": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "EZYTYabsG24",
+   "url": "https://www.youtube.com/watch?v=EZYTYabsG24",
+   "title": "Belajar Tari Gotong Sisingaan  Sukawarna Menari @antikkapiraray",
+   "channel": "Antik Kapiraray Channel",
+   "analysed_on": "2026-12-06",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Young host introduces the dance tutorial."
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates arm and leg movements with a small group of boys."
+    },
+    {
+     "t": "1:32",
+     "seconds": 92,
+     "segment": "breakdown",
+     "note": "Teacher explains foot placement and posture in detail."
+    },
+    {
+     "t": "3:03",
+     "seconds": 183,
+     "segment": "follow_along",
+     "note": "Full sequence practice with music and kids."
+    },
+    {
+     "t": "5:47",
+     "seconds": 347,
+     "segment": "other",
+     "note": "Group of girls practicing the choreography separately."
+    },
+    {
+     "t": "7:31",
+     "seconds": 451,
+     "segment": "recap",
+     "note": "Group sitting together with concluding remarks."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Squat step",
+     "counts": "1 to 8",
+     "description": "Feet apart in place, bending knees up and down on each count; Hands in fists up at shoulder height, bobbing up and down with knees",
+     "t": "0:47",
+     "seconds": 47
+    },
+    {
+     "name": "Gotong Sisingaan Basic Step",
+     "counts": "7-8",
+     "description": "Stepping forward and backward with arms raised and coordinated leg lifts."
+    }
+   ],
+   "cues": [
+    "7-8",
+    "Depan belakang",
+    "Ke atas ke bawah",
+    "Jangan diangkat segini"
+   ],
+   "common_mistakes": [
+    "Lifting the leg too high during kicks",
+    "Not moving together as a group"
+   ],
+   "teacher_style": "The teacher demonstrates choreography outdoors on a court while guiding a group of children. She provides verbal corrections and counts to keep the dancers synchronized.",
+   "distinctive_method": "Teaching separate groups of boys and girls in an outdoor public court setting before bringing them together.",
+   "what_works": [
+    "Clear visual demonstration by the teacher facing the students",
+    "Repetitive practice of steps"
+   ],
+   "what_hinders": [
+    "Outdoor environment with distractions and background noise"
+   ],
+   "evidence": [
+    {
+     "start_s": 30,
+     "end_s": 38,
+     "topic": "teaching",
+     "observation": "Teacher faces a line of four boys on an outdoor court, demonstrating arm movements and counting 7-8.",
+     "viewpoint": "front",
+     "cannot_infer": "exact footwork details due to wide angle",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 132,
+     "end_s": 145,
+     "topic": "movement",
+     "observation": "Teacher demonstrates leg lifting while stepping forward and backward alongside children.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 10,
+    "to_s": 490,
+    "asked_on": "2026-12-06",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "pcjgVsrxn-I",
    "url": "https://www.youtube.com/watch?v=pcjgVsrxn-I",
@@ -616,11 +726,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/sisingaan.json"
  },
- "fingerprint": "4bc8eeda6f83d15d",
- "updated": "2026-12-05"
+ "fingerprint": "3ee05acff8ab6efe",
+ "updated": "2026-12-06"
 }

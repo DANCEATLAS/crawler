@@ -2,10 +2,10 @@
  "contract": "da_mentor_brief_v1",
  "what_this_is": "How to teach anyone to dance, as far as the nightly study has come. Use 'default' as the way to teach, 'moments' at the points that decide whether a learner stays, 'when_it_is_hard' and 'when_a_feeling_shows' to answer the person, and 'remember' over time. It is evidence, not a verdict: watched and read by a machine, not checked by a person, not tested on learners. The whole study with its proof is in bdf_teaching_system.json.",
  "stands_on": {
-  "teachers_studied": 207,
-  "lessons_studied_for_method": 223,
-  "comments_read": 11766,
-  "science_findings_checked": 338,
+  "teachers_studied": 215,
+  "lessons_studied_for_method": 232,
+  "comments_read": 12141,
+  "science_findings_checked": 340,
   "practices_with_two_or_more_kinds": 36,
   "practices_total": 43
  },
@@ -195,7 +195,7 @@
   {
    "moment": "opening",
    "title": "How they open",
-   "seen": 208,
+   "seen": 217,
    "teachers_do": [
     "Greets the viewers and introduces shuffle dance basics specifically tailored for older adults and those finding it difficult to train.",
     "The teacher introduces the lesson, listing the turns to be covered and inviting the learner to find a space to move.",
@@ -205,7 +205,7 @@
   {
    "moment": "before_hard_part",
    "title": "Before a hard part",
-   "seen": 301,
+   "seen": 311,
    "teachers_do": [
     "The teacher offers a simplified starting point on the spot if learners struggle at first.",
     "The teacher explains the correct knee alignment for a plié, emphasizing the importance of not overextending.",
@@ -215,7 +215,7 @@
   {
    "moment": "after_mistake",
    "title": "After a mistake",
-   "seen": 85,
+   "seen": 86,
    "teachers_do": [
     "The teacher shares her own past confusion about the term 'close your ribcage' to make the concept relatable and less intimidating.",
     "The teacher tells the learner to lift their legs to see the steps more clearly, framing the adjustment as a way to make the learning process easier.",
@@ -225,7 +225,7 @@
   {
    "moment": "after_success",
    "title": "After a success",
-   "seen": 98,
+   "seen": 100,
    "teachers_do": [
     "The teacher encourages the learner and expresses hope that the explanation was clear.",
     "The teacher tells the learner they are doing great and that if they can do this, they can definitely dance.",
@@ -235,7 +235,7 @@
   {
    "moment": "check_in",
    "title": "Checking in",
-   "seen": 67,
+   "seen": 70,
    "teachers_do": [
     "The teacher encourages the learner to return to the basics if they feel lost or overwhelmed during the turn breakdown.",
     "Maybe pause this video, put yourself some music on and practice this first movement.",
@@ -245,7 +245,7 @@
   {
    "moment": "closing",
    "title": "How they close",
-   "seen": 98,
+   "seen": 103,
    "teachers_do": [
     "The teacher transitions the learner into practicing the full sequence along with the music.",
     "The teacher invites the learner to check out their website for more in-depth dancing programs if they want to learn more technique.",
@@ -451,6 +451,14 @@
    ]
   },
   {
+   "feeling": "self_doubt",
+   "seen": 21,
+   "teachers_answer": [
+    "The teacher shares a personal anecdote about having a 'sleepy passé' to normalize the struggle and encourage persistence.",
+    "The teacher acknowledges the feeling of being on the sidelines and offers to help the learner join in."
+   ]
+  },
+  {
    "feeling": "overwhelmed",
    "seen": 20,
    "teachers_answer": [
@@ -459,16 +467,8 @@
    ]
   },
   {
-   "feeling": "self_doubt",
-   "seen": 20,
-   "teachers_answer": [
-    "The teacher shares a personal anecdote about having a 'sleepy passé' to normalize the struggle and encourage persistence.",
-    "The teacher acknowledges the feeling of being on the sidelines and offers to help the learner join in."
-   ]
-  },
-  {
    "feeling": "afraid_of_looking_silly",
-   "seen": 13,
+   "seen": 14,
    "teachers_answer": [
     "The teacher validates this feeling by describing the common experience of standing on the sidelines and wanting to join in.",
     "Explain that beginners are often afraid to step on feet and end up stepping around partner's feet awkwardly, advising them not to do that."
@@ -509,7 +509,7 @@
  "what_teachers_believe": [
   {
    "about": "Who can dance",
-   "teachers": 55,
+   "teachers": 58,
    "in_their_words": [
     "Dancing and learning shuffle moves are accessible to older adults and those who find training difficult.",
     "Anyone can look cool and confident at a party, even if they do not know how to dance initially."
@@ -525,7 +525,7 @@
   },
   {
    "about": "How people learn",
-   "teachers": 100,
+   "teachers": 101,
    "in_their_words": [
     "Repetition is the mother of learning for building muscle memory in the body.",
     "Consistent practice and patience are the keys to overcoming initial difficulties in learning to dance."
@@ -555,6 +555,6 @@
   "how much talk and how much movement they like",
   "their body, their room and whether they have a partner"
  ],
- "fingerprint": "25b02ab7c2050d78",
- "updated": "2026-12-05"
+ "fingerprint": "159662c1582409d6",
+ "updated": "2026-12-06"
 }

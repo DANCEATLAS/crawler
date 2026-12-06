@@ -1,8 +1,8 @@
 # Catalan rumba — episode pack
 
-*Status: draft · built 2026-12-05 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced Barcelona musician and cultural historian explaining the fusion of Afro-Cuban percussion and flamenco traditions.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Guitar that Became a Drum: Barcelona's Rumba Revolution
 NARRATION: This is Catalan rumba. 1950s to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (owBb-Ff_iZ4)
 ON SCREEN: Title card: Catalan rumba · Spain · 1950s to present
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (owBb-Ff_iZ4)
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced, signature_moves
@@ -293,7 +293,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'owBb-Ff_iZ4', 'checked_by_vision_model': True, 'title': 'Morenita  ~ rumba Española ~ video de baile flamenco /  Spanish  rumba with flamenco video'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Hands slapping the wooden face of a Spanish guitar in slow motion, Rhythmic palmas handclapping in a street circle, Vintage cassette tapes stacked at Spanish petrol stations, Celebrations in the plazas of Gràcia and El Raval
@@ -303,9 +303,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 202 tutorial(s) of the folk-circle family studied · videos studied: 202
+Source: 213 tutorial(s) of the folk-circle family studied · videos studied: 213
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4; putar; 5-6-7-8; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; putar; hop back; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno; kanan; kiri
 
 Sources (5): https://en.wikipedia.org/wiki/Catalan_rumba; https://www.wikidata.org/wiki/Q2707994; https://es.wikipedia.org/wiki/Rumba_catalana; https://fr.wikipedia.org/wiki/Rumba_catalane; https://pt.wikipedia.org/wiki/Rumba_catalana

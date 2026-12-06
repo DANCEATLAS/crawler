@@ -182,5 +182,102 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-06T20:02:31Z",
+  "window": {
+   "start_s": 8,
+   "end_s": 488,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": true,
+    "counting": "1-2-3-4 / beat-step",
+    "steps": [
+     {
+      "t": "0:38",
+      "name": "Moving back",
+      "counts": "1-2 / 1-2-3-4",
+      "feet": "Keep feet very flat, small steps back",
+      "body": "Arms relaxed at sides, torso upright"
+     },
+     {
+      "t": "2:27",
+      "name": "Basic beat and hip movement",
+      "counts": "",
+      "feet": "Left foot stamps on the beat while hips move",
+      "body": "Hands clasped or on hips, body upright"
+     },
+     {
+      "t": "2:45",
+      "name": "Beat step",
+      "counts": "",
+      "feet": "Alternating beat and step keeping feet flat",
+      "body": "Arms relaxed at sides, torso upright"
+     },
+     {
+      "t": "3:08",
+      "name": "Moving forward",
+      "counts": "",
+      "feet": "Squishing feet forward using toes",
+      "body": "Arms relaxed, moving forward"
+     }
+    ],
+    "pattern": "Start with flat feet hip movements side to side, progress to moving back with flat feet, then stamping on the beat with hip movement, and finally moving forward using toes.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4 / beat-step",
+    "steps": [
+     {
+      "t": "0:38",
+      "name": "moving back",
+      "counts": "1-2-3-4",
+      "feet": "feet flat, stepping back",
+      "body": "arms at sides, moving back"
+     },
+     {
+      "t": "2:27",
+      "name": "basic beat",
+      "counts": "",
+      "feet": "stamping left foot",
+      "body": "hips moving"
+     },
+     {
+      "t": "2:44",
+      "name": "basic step",
+      "counts": "",
+      "feet": "stamping left foot, then stepping",
+      "body": "hips moving"
+     },
+     {
+      "t": "4:07",
+      "name": "forward movement",
+      "counts": "",
+      "feet": "using toes to move forward",
+      "body": "palms flat, arms moving"
+     },
+     {
+      "t": "4:30",
+      "name": "backward movement",
+      "counts": "",
+      "feet": "stamping left foot, then stepping",
+      "body": "arms down, looking back"
+     }
+    ],
+    "pattern": "The basic step is a flat-footed movement with hip motion, which can be performed moving forward or backward.",
+    "cannot_tell": "The exact rhythm of the music is not clear, and the teacher's counting is descriptive rather than strictly musical.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
  }
 }

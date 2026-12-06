@@ -1,13 +1,83 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "ballo di coppia",
+      "hips_and_torso": "a roll of the hips, a movement inherited from rhumba",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "close dance",
+      "posture": "close dance embrace",
+      "signature_moves": [],
+      "tempo_feel": "spirited yet slow",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "4/4",
+      "mood_keywords": [
+        "spirited yet slow",
+        "romantic",
+        "lively"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "Cole Porter / Artie Shaw",
+          "title": "Begin the Beguine"
+        },
+        {
+          "artist": "Al Bano and Romina Power",
+          "title": "Al ritmo di beguine (Ti amo)"
+        },
+        {
+          "artist": "Richard Rodgers",
+          "title": "Beneath The Southern Cross"
+        }
+      ],
+      "rhythm_pattern": "slow rumba rhythm / bélé matrix",
+      "sound_description": "A slow, swaying rhythm resembling a relaxed rumba in 4/4 time, blending Caribbean folk percussion structures with French ballroom phrasing.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "ballo di coppia (couple dance)",
+      "level_notes": "not described in sources",
+      "rhythm": "lively 4/4-takt or slow rumba rhythm"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "8dbf5b1607e01de4119abf14015f28984269bb4f7aa62958dece94781403832e",
+  "fingerprint": "ec9c94b96b4926c998d25d605b263b4170f737db50f1757b5e36ec0f437631a3",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +85,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific step counts for the three traditional forms (salon, bal, and rue)? Evidence needed: Field recordings and dance manuals from Martinique and Guadeloupe."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +114,18 @@
   ],
   "music_options": [],
   "name": "Beguine",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "fe526f24c3be7b65",
+      "next_evidence": "Field recordings and dance manuals from Martinique and Guadeloupe.",
+      "question": "What are the specific step counts for the three traditional forms (salon, bal, and rue)?",
+      "source": "https://de.wikipedia.org/wiki/Beguine",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profile currently lacks fine-grained footwork details."
+    }
+  ],
+  "research_file": "research_results/beguine.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +137,11 @@
   "slug": "beguine",
   "sources": [
     "https://en.wikipedia.org/wiki/Beguine_(dance)",
-    "Source: Beguine (dance) on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Beguine_(dance)"
+    "https://www.wikidata.org/wiki/Q17080629",
+    "https://it.wikipedia.org/wiki/Beguine",
+    "https://es.wikipedia.org/wiki/Beguine",
+    "https://de.wikipedia.org/wiki/Beguine",
+    "https://archive.org/details/GAT_1987031701"
   ],
   "state": "researching",
   "video_evidence": []

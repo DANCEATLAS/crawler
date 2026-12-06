@@ -48,5 +48,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:24:55Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Damat Halayı, a traditional Turkish line dance.",
+    "why": "The video features the characteristic line formation, hand-holding, and zurna/davul music associated with the Halay dance tradition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

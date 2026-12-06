@@ -1,0 +1,126 @@
+{
+ "slug": "dance-in-mythology-and-religion",
+ "qc_at": "2026-12-06T19:37:17Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "reject",
+ "qc_score": 5.85,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Dance in mythology and religion"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "66"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "148"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "In ancient Sparta, the law compelled parents to exercise their children in danci"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "550"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "3183"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "6/7 rate=0.857"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "gate": "country",
+   "ok": false,
+   "detail": "Global"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Global"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": false,
+   "detail": "foundational,codified"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "5 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=True cues=['ritual', 'sacred', 'temple', 'trance', 'god', 'worship', 'liturg', 'spirit', 'religious', 'devotional', 'priest'] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 7,
+  "respect": 9,
+  "specificity": 4,
+  "teaching_value": 1,
+  "is_a_dance": false,
+  "factual_doubt": [
+   "Apollo, the god of medicine, music and poetry... was called The Dancer."
+  ],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 4,
+  "verdict": "reject",
+  "notes": "The subject is a broad religious concept, not a single dance tradition. This fails the 'is_a_dance' criterion. Additionally, teaching values and basic steps are non-existent because it describes a universal category rather than a learnable dance style."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": true,
+ "restriction": null,
+ "reasons": [
+  "country",
+  "banned_phrasing",
+  "judge_score=5.85",
+  "doubts=1",
+  "not_a_dance",
+  "sacred"
+ ],
+ "citation": {
+  "claims": 7,
+  "supported": 6,
+  "rate": 0.857
+ },
+ "researched_at": "2026-12-06T19:02:13Z"
+}

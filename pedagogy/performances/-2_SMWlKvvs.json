@@ -68,5 +68,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:17:33Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Danza de la Pluma performed by a group in traditional feathered headdresses",
+    "why": "The video depicts the specific Zapotec dance from Oaxaca, featuring the characteristic feathered headdresses, brass band music, and traditional choreography described in the library entry.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

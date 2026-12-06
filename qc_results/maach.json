@@ -1,9 +1,9 @@
 {
  "slug": "maach",
- "qc_at": "2026-11-10T19:06:55Z",
+ "qc_at": "2026-12-06T19:34:16Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
+ "publish_gate": "publish",
  "qc_score": 9.45,
  "gates": [
   {
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['sacred', 'religious']"
+   "ok": true,
+   "detail": "sacred=False cues=['sacred', 'religious'] read=open"
   }
  ],
  "judge": {
@@ -103,14 +103,13 @@
   "verdict": "publish",
   "notes": "The profile is well-supported by evidence, respectful, and specific. Teaching sections provide a clear beginner pathway. Some technical dance details are missing but this reflects source limits. Adaptations are safe and appropriate."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "insight_concrete",
-  "sacred_handled",
-  "judge_score=9.45",
-  "sacred"
+  "judge_score=9.45"
  ],
  "citation": {
   "claims": 17,

@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "outdoor public square or arcade with tiled flooring and stone pillars",
   "dancers": "group of about ten women performing together",
@@ -49,5 +49,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:23:51Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a modern fitness or aerobic dance routine",
+    "why": "The video shows a synchronized fitness routine in athletic wear, lacking the specific musical and cultural characteristics of the traditional Cuban guaracha genre.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "fitness dance routine or workout choreography to a guaracha song",
+    "why": "The video shows a group performing casual fitness dance choreography in athletic wear, not the traditional Cuban partner or social dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

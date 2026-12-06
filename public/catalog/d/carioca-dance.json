@@ -40,6 +40,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Carioca_(1933_song)",
   "wikidata_qid": "Q2938825",
   "unesco": false,
+  "hero_video_youtube_id": "qWb90-afKHw",
+  "video_stack": [
+   {
+    "youtube_id": "qWb90-afKHw",
+    "role": "hero",
+    "title": "Fred Astaire & Ginger Rogers - The Carioca, 1933 (DVD quality)",
+    "channel": "AstaireLover",
+    "hd": false
+   },
+   {
+    "youtube_id": "rjBx1M2po8Q",
+    "role": "rendition",
+    "title": "George Raft & Margo Dance the Rumba to The Carioca",
+    "channel": "Lovin Raft Queenofnite",
+    "hd": false
+   },
+   {
+    "youtube_id": "ptwCwdveQvA",
+    "role": "rendition",
+    "title": "The Carioca Dance",
+    "channel": "Carioca Wine",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -73,6 +97,14 @@
   ],
   "movie_ready": true,
   "tradition_status": "historical",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_qc": {
+   "verdict": "fail",
+   "checked_at": "2026-12-06T19:40:45Z",
+   "soft_fail": [
+    "hd"
+   ]
+  },
   "related_slugs": [
    "samba",
    "foxtrot",
@@ -301,6 +333,6 @@
   "polished": false,
   "file": "episodes/carioca-dance.json"
  },
- "fingerprint": "01356c6a060fcfbd",
- "updated": "2026-12-05"
+ "fingerprint": "41d0362443495a7f",
+ "updated": "2026-12-06"
 }

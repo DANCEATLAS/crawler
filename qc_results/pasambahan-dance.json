@@ -1,6 +1,6 @@
 {
  "slug": "pasambahan-dance",
- "qc_at": "2026-11-15T17:53:41Z",
+ "qc_at": "2026-12-06T19:34:16Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ritual', 'ceremon']"
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'ceremon'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,12 @@
   "review": "review",
   "notes": "Profile is strictly factual based on evidence claims, but lacks actionable teaching and movement details due to source limitations. Verdict is review because teaching value is extremely low."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "sacred_handled",
-  "judge_score=7.15",
-  "sacred"
+  "judge_score=7.15"
  ],
  "citation": {
   "claims": 6,

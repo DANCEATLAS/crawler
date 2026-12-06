@@ -29,6 +29,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cat_Daddy",
   "wikidata_qid": "Q5051017",
   "unesco": false,
+  "hero_video_youtube_id": "lplv8B-RupA",
+  "video_stack": [
+   {
+    "youtube_id": "lplv8B-RupA",
+    "role": "hero",
+    "title": "Ian Eastwood-Rej3ctz-\"Cat Daddy\"",
+    "channel": "Ian Eastwood",
+    "hd": true
+   },
+   {
+    "youtube_id": "fvjtem0NR-E",
+    "role": "rendition",
+    "title": "CAT DADDY Int. Hip Hop by Chad and Charles",
+    "channel": "Poreotics",
+    "hd": true
+   },
+   {
+    "youtube_id": "aQVtE9qSE_o",
+    "role": "rendition",
+    "title": "Kate Upton Pissed Off About Cat Daddy Video",
+    "channel": "The Young Turks",
+    "hd": true
+   },
+   {
+    "youtube_id": "XfMjNCKUJ0U",
+    "role": "rendition",
+    "title": "The Rej3ctz At Bartlett High School",
+    "channel": "DemBlackKids",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -48,8 +79,40 @@
     "verified": false
    }
   ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/PUSO_Dance_Crew_dougie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/PUSO_Dance_Crew_dougie.jpg/1280px-PUSO_Dance_Crew_dougie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2733,
+    "height": 4100,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Geff Herrera / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APUSO_Dance_Crew_dougie.jpg",
+    "description": "PUSO Dance Crew (PDC) at the 1st Annual D3 SO YOU THINK YOU CAN SAYAW!, Stony Brook University. Stony Brook, NY.\n\nDescribed as \"...cat daddy while you dougie\"."
+   }
+  ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-06T19:40:58Z",
+   "soft_fail": []
+  },
+  "tutorials": [
+   {
+    "youtube_id": "zIA2HOkNySc",
+    "title": "How To Jerk/Shuffle/Dougie/Cat Daddy Tutorial Update for 2011",
+    "channel": "The Black Ranger",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "dougie"
   ]
@@ -105,6 +168,23 @@
    "supported": 6,
    "rate": 1.0
   },
+  "images": [
+   {
+    "title": "File:PUSO Dance Crew dougie.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/PUSO_Dance_Crew_dougie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/PUSO_Dance_Crew_dougie.jpg/1280px-PUSO_Dance_Crew_dougie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2733,
+    "height": 4100,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Geff Herrera",
+    "description": "PUSO Dance Crew (PDC) at the 1st Annual D3 SO YOU THINK YOU CAN SAYAW!, Stony Brook University. Stony Brook, NY.\n\nDescribed as \"...cat daddy while you dougie\".",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APUSO_Dance_Crew_dougie.jpg",
+    "attribution": "Geff Herrera / Wikimedia Commons / CC BY-SA 2.0",
+    "found_in": "a search of Wikimedia Commons for its name",
+    "looked_at": "A young dancer performing hip-hop choreography on stage."
+   }
+  ],
   "gaps": [
    "Lower-body footwork details are not explicitly detailed in the sources beyond upper-body descriptions."
   ],
@@ -217,12 +297,24 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "The Rej3ctz - Cat Daddy (Starring Chris Brown)",
+    "url": "https://archive.org/details/youtube-JWZwLCKyR1Q",
+    "year": 2010,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Check out http:// for all of our exclusive videos, pictures and behind the scenes. Music Video by The Rej3ctz performing Cat Daddy. - BLKDMNDS - Follow BLKDMNDS on Twitter: http://www.twitter.com/THEBLKDMNDS Like BLKDMNDS on Facebook: http://www.facebook.com/BLKDMNDS Follow BLKDMNDS on Tumblr: http:",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-05T18:46:52Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -232,26 +324,72 @@
    {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "lplv8B-RupA",
+   "url": "https://www.youtube.com/watch?v=lplv8B-RupA",
+   "analysed_on": "2026-12-06",
+   "observation": {
+    "setting": "dance studio with dark wooden floor, brick walls, and ballet barres along the back",
+    "dancers": "one male solo dancer initially, joined by two other male dancers later in the video",
+    "formation_and_space": "soloist dancing centrally, later forming a small group of three facing forward in casual formation",
+    "posture": "relaxed upper body with a slight forward lean, knees bent in an athletic stance with weight shifting between feet",
+    "footwork": "quick steps, heel drops, side lunges, and turns executed on the beat; detailed footwork is obscured in wide shots",
+    "arms_and_hands": "arms move dynamically across the body, alternating between pushing motions and hand rolls resembling wheelchair steering, and pulling across the chest",
+    "hips_and_torso": "bouncing torso with slight hip sways and dips synchronized with the upper body movements",
+    "partnering": "none",
+    "levels_jumps_turns": "incorporates floor drops, crouching, quick jumps, and pivoting turns",
+    "costume_and_props": "casual streetwear including dark pants, t-shirts or sleeveless tops, baseball caps, and sneakers; no props",
+    "cannot_infer": "exact footwork placement and lower-body weight distribution are difficult to discern due to wide camera angles and fast editing",
+    "music_heard": {
+     "instruments": [
+      "synthesizer",
+      "electronic drums"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 22,
+      "end_s": 26,
+      "what": "dropping low to the floor with one leg extended sideways while pushing arms forward"
+     },
+     {
+      "start_s": 33,
+      "end_s": 37,
+      "what": "upper body rolls with alternating arm circles simulating wheelchair propulsion"
+     },
+     {
+      "start_s": 59,
+      "end_s": 63,
+      "what": "pivoting step-touch combined with alternating arm pulls across the torso"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/cat-daddy.json"
  },
- "fingerprint": "ca8910e47f04f949",
- "updated": "2026-12-05"
+ "fingerprint": "953ea0ab094de2b9",
+ "updated": "2026-12-06"
 }

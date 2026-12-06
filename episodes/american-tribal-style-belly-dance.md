@@ -1,8 +1,8 @@
 # American Tribal Style Belly Dance — episode pack
 
-*Status: draft · built 2026-12-05 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-06 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; signature moves; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); signature moves; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -56,9 +56,10 @@ NEEDS: tempo, meter
 NARRATION: Costumes feature tiered skirts (10-25 meters), cholis, coin bras, and heavy oxidized silver jewelry.
 NARRATION: Hair is often worn up with flowers or hair gardens.
 NARRATION: Makeup is eye-focused with heavy kohl or kajal.
-ON SCREEN: Image gallery: 3 licensed images with attribution
+ON SCREEN: Image gallery: 1 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
+NEEDS: images
 
 ### 7. The people (60 s) · `people`
 NARRATION: Jamila Salimpour, Masha Archer, Carolena Nericcio-Bohlman, Paulette Rees-Denis, Kajira Djoumahna.
@@ -286,7 +287,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': '7xSOy83sJxc', 'checked_by_vision_model': True, 'title': 'NAGASHAM-KA'}
-Images: 3 licensed — HelenaL at German Wikipedia / Wikimedia Commons / Public domain (Public domain); Pandatribaldancer / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Pandatribaldancer / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
+Images: 1 licensed — Pandatribaldancer / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: Fat Chance Belly Dance Live — https://archive.org/details/fat-chance-belly-dance-live-199-dance-vhs_1
 Motifs: Layered skirts, Oxidized silver jewelry, Kohl-lined eyes
 Costume notes: Costumes feature tiered skirts (10-25 meters), cholis, coin bras, and heavy oxidized silver jewelry. Hair is often worn up with flowers or hair gardens. Makeup is eye-focused with heavy kohl or kajal.
@@ -295,9 +296,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 202 tutorial(s) of the folk-circle family studied · videos studied: 202
+Source: 213 tutorial(s) of the folk-circle family studied · videos studied: 213
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4; putar; 5-6-7-8; hajmo zajedno; step together step; up knee; 1 2 3 4 5 6; shoulders back; let's go
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; putar; hop back; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno; kanan; kiri
 
 Sources (4): https://en.wikipedia.org/wiki/American_Tribal_Style_Belly_Dance; https://www.wikidata.org/wiki/Q448706; https://fr.wikipedia.org/wiki/Danse_tribale_américaine; https://de.wikipedia.org/wiki/American_Tribal_Style_Belly_Dance

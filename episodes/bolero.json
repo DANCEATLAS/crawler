@@ -1,0 +1,843 @@
+{
+ "slug": "bolero",
+ "name": "Bolero",
+ "pack_version": "e2",
+ "built_at": "2026-12-06T20:49:16Z",
+ "researched_at": "2026-12-06T19:20:45Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A warm, knowledgeable Caribbean dance ethnographer focusing on emotional nuance and musical storytelling.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Bolero",
+   "bolero cubano",
+   "bolero-son",
+   "trova bolero"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Bolero",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Soul of Latin Romance: Unlocking the Bolero",
+     "This is Bolero. Late 19th century (1883)."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Bolero · Cuba · Late 19th century (1883)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The bolero originated in the eastern Cuban province of Oriente, specifically Santiago de Cuba, during the last quarter of the 19th century as an offshoot of the trova tradition.",
+     "Unlike the 3/4 Spanish bolero, the Cuban variant developed a 2/4 and 4/4 rhythm.",
+     "Pepe Sánchez is recognized as its creator, composing 'Tristezas' in 1883."
+    ],
+    "on_screen": [
+     "Map: Cuba · Caribbean",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The bolero serves as Latin America's quintessential vehicle for expressing love, longing, heartbreak, and emotional intimacy ('amor y desamor').",
+     "Historically performed during serenades and family gatherings, it also functioned as an emotional escape during 20th-century political dictatorships.",
+     "Today, it stands as a profound symbol of cultural identity in Cuba, Mexico, and across the Spanish-speaking world, celebrated in dedicated events like the Festival Boleros de Oro.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Shall We Dance: Bolero (https://archive.org/details/shallwedance6)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Slow boleros are danced in a closed embrace ('con abrazo cerrado'), allowing partners to move sensually in place ('bailar en un solo ladrillo').",
+     "Faster arrangements utilize an open embrace ('con abrazo abierto') with Caribbean hip movement and fusion steps from rumba, cha-cha-cha, and mambo.",
+     "Watch for Solo ladrillo step."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Partner dance executed either in place ('bailar en un solo ladrillo') or moving through open spatial figures"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Composed primarily in 2/4 or 4/4 time, the bolero features a gentle syncopated rhythm rooted in cinquillo and tresillo patterns.",
+     "Traditional instrumentation centers on acoustic guitars and the smaller requinto, accompanied by subtle percussion including bongos, maracas, claves, and the güiro.",
+     "Listen for the Guitar, Requinto, Piano, Bongos.",
+     "The pulse is 2/4 or 4/4 at about 120 beats a minute.",
+     "A slow, passionate song style driven by plucked acoustic guitars and gentle percussion like bongos and maracas, anchored by smooth, expressive vocal harmonies dealing with love and heartbreak."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Tristezas — Pepe Sánchez; Bésame Mucho — Consuelo Velázquez; Romance — Luis Miguel (1991)",
+     "Waveform or rhythm-pattern graphic: Cinquillo and slow son-related syncopation"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Boleros are performed across diverse environments, ranging from intimate household serenades and street-side trova gatherings to upscale cabarets, radio broadcast studios, and international concert halls.",
+     "Costumes vary according to setting, from casual everyday attire in traditional settings to elegant evening wear, vintage 1950s cabaret dresses, and formal suits for stage and competitive ballroom performances."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key foundational figures include Pepe Sánchez, Sindo Garay, and Alberto Villalón.",
+     "Mid-century icons who popularized the genre globally include Trío Matamoros, Trío Los Panchos, Agustín Lara, Consuelo Velázquez, Olga Guillot, Lucho Gatica, and Puerto Rican composer Rafael Hernández.",
+     "The adaptability of the bolero has generated numerous subgenres and regional styles, including the Cuban bolero-son, bolero-mambo, and bolero-cha; the Mexican bolero ranchero accompanied by mariachi; the Spanish bolero-moruno infused with flamenco elements; the Dominican bachata; and the distinctive Vietnamese bolero developed during the mid-20th century.",
+     "The bolero descends directly from the Cuban trova tradition, absorbing rhythmic influences from the habanera and danzón."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Bolero is parent of Son cubano: Provided foundational rhythms and ensembles that merged with bolero to create bolero-son.",
+     "Bolero is sibling of Danzon: Shared rhythmic cells like the cinquillo and early Cuban salon history.",
+     "Bolero is child of Cha-cha-cha: Gave rise to the bolero-cha fusion in the 1950s."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Step on the left foot on the second beat of the measure",
+     "Transfer weight to the standing foot while executing a gentle lateral Cuban hip movement",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a 19th-century Cuban troubadour's quiet melody became Latin America's ultimate language of love.",
+     "Sources: 9 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master basic weight transfer and closed embrace posture",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master basic weight transfer and closed embrace posture.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A warm, knowledgeable Caribbean dance ethnographer focusing on emotional nuance and musical storytelling."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and relaxed torso, incorporating subtle Cuban hip motion (cuban motion)",
+      "Closed embrace (abrazo cerrado) for slow tempos or open embrace (abrazo abierto) for faster fusion styles",
+      "Gentle lateral hip movement executed over the standing foot with no foot-flicks"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.",
+      "Rhythm pattern: Cinquillo and slow son-related syncopation.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step on the left foot on the second beat of the measure",
+      "Step 2: Transfer weight to the standing foot while executing a gentle lateral Cuban hip movement",
+      "Footwork from the sources: Three steps across four beats, stepping on beat two for traditional bolero-son or beat one for American rhythm",
+      "Drill: Weight shift on standing foot"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Take remaining steps in accordance with the 4/4 or 2/4 meter without foot-flicks",
+      "Drill: Basic side-to-side step"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Closed embrace posture hold"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid harsh, rigid posture, abrupt weight shifts, or exaggerated foot-flicks"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated upper-body sway with gentle arm extensions matching the slow 4/4 meter · For children: Partner matching game stepping to guitar counts with maracas"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper-body sway with gentle arm extensions matching the slow 4/4 meter",
+      "For children: Partner matching game stepping to guitar counts with maracas"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master basic weight transfer and closed embrace posture.",
+      "The bolero serves as Latin America's quintessential vehicle for expressing love, longing, heartbreak, and emotional intimacy ('amor y desamor').",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Integrate Cuban hip motion and rhythmic timing",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Integrate Cuban hip motion and rhythmic timing.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A warm, knowledgeable Caribbean dance ethnographer focusing on emotional nuance and musical storytelling."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and relaxed torso, incorporating subtle Cuban hip motion (cuban motion)",
+      "Closed embrace (abrazo cerrado) for slow tempos or open embrace (abrazo abierto) for faster fusion styles",
+      "Gentle lateral hip movement executed over the standing foot with no foot-flicks"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.",
+      "Rhythm pattern: Cinquillo and slow son-related syncopation.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step on the left foot on the second beat of the measure",
+      "Step 2: Transfer weight to the standing foot while executing a gentle lateral Cuban hip movement",
+      "Drill: Cuban hip isolation drill"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Take remaining steps in accordance with the 4/4 or 2/4 meter without foot-flicks",
+      "Solo ladrillo step: Sensual stepping in place on a single imaginary floor tile during slow, intimate boleros",
+      "Drill: Step-on-beat-two timing practice"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Single-tile stationary turn"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid harsh, rigid posture, abrupt weight shifts, or exaggerated foot-flicks"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated upper-body sway with gentle arm extensions matching the slow 4/4 meter · For children: Partner matching game stepping to guitar counts with maracas"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper-body sway with gentle arm extensions matching the slow 4/4 meter",
+      "For children: Partner matching game stepping to guitar counts with maracas"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Partner dance executed either in place ('bailar en un solo ladrillo') or moving through open spatial figures"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Integrate Cuban hip motion and rhythmic timing.",
+      "Key foundational figures include Pepe Sánchez, Sindo Garay, and Alberto Villalón.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Combine open-embrace figures with syncopated rhythms",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Combine open-embrace figures with syncopated rhythms.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A warm, knowledgeable Caribbean dance ethnographer focusing on emotional nuance and musical storytelling."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and relaxed torso, incorporating subtle Cuban hip motion (cuban motion)",
+      "Closed embrace (abrazo cerrado) for slow tempos or open embrace (abrazo abierto) for faster fusion styles",
+      "Gentle lateral hip movement executed over the standing foot with no foot-flicks"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.",
+      "Rhythm pattern: Cinquillo and slow son-related syncopation.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Transfer weight to the standing foot while executing a gentle lateral Cuban hip movement",
+      "Step 2: Take remaining steps in accordance with the 4/4 or 2/4 meter without foot-flicks",
+      "Drill: Open embrace basic turn"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Solo ladrillo step: Sensual stepping in place on a single imaginary floor tile during slow, intimate boleros",
+      "Drill: Rumba-bolero transition drill"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Expressive lyrical phrasing"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid harsh, rigid posture, abrupt weight shifts, or exaggerated foot-flicks"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated upper-body sway with gentle arm extensions matching the slow 4/4 meter · For children: Partner matching game stepping to guitar counts with maracas"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated upper-body sway with gentle arm extensions matching the slow 4/4 meter",
+      "For children: Partner matching game stepping to guitar counts with maracas"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Partner dance executed either in place ('bailar en un solo ladrillo') or moving through open spatial figures"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Combine open-embrace figures with syncopated rhythms.",
+      "The bolero descends directly from the Cuban trova tradition, absorbing rhythmic influences from the habanera and danzón.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 120,
+  "meter": "2/4 or 4/4",
+  "rhythm_pattern": "Cinquillo and slow son-related syncopation",
+  "instruments": [
+   "Guitar",
+   "Requinto",
+   "Piano",
+   "Bongos",
+   "Maracas",
+   "Claves",
+   "Güiro",
+   "Trumpet"
+  ],
+  "vocal_style": "Intimate, bright, and soft timbres with emotionally expressive phrasing",
+  "musical_form": "Strophic song form, frequently structured in four-line poetic stanzas",
+  "mood": [
+   "romantic",
+   "sensual",
+   "nostalgic",
+   "melancholic"
+  ],
+  "sound_description": "A slow, passionate song style driven by plucked acoustic guitars and gentle percussion like bongos and maracas, anchored by smooth, expressive vocal harmonies dealing with love and heartbreak.",
+  "listen_before_composing": [
+   "Tristezas — Pepe Sánchez",
+   "Bésame Mucho — Consuelo Velázquez",
+   "Romance — Luis Miguel (1991)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Bolero (Cuba). Meter 2/4 or 4/4. Tempo about 120 bpm. Rhythm pattern: Cinquillo and slow son-related syncopation. Instruments: Guitar, Requinto, Piano, Bongos, Maracas, Claves, Güiro, Trumpet. Vocal style: Intimate, bright, and soft timbres with emotionally expressive phrasing. Form: Strophic song form, frequently structured in four-line poetic stanzas. Mood: romantic, sensual, nostalgic, melancholic. It should sound like this: A slow, passionate song style driven by plucked acoustic guitars and gentle percussion like bongos and maracas, anchored by smooth, expressive vocal harmonies dealing with love and heartbreak. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 84
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 120
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Boleros are performed across diverse environments, ranging from intimate household serenades and street-side trova gatherings to upscale cabarets, radio broadcast studios, and international concert halls. Costumes vary according to setting, from casual everyday attire in traditional settings to elegant evening wear, vintage 1950s cabaret dresses, and formal suits for stage and competitive ballroom performances.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AJulio_jaramillo_laurido2.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABolero_Bass_line.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Julio_jaramillo_laurido2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/58/Julio_jaramillo_laurido2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Maty1206 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJulio_jaramillo_laurido2.jpg",
+    "description": "This is a picture of the singer Julio Jaramillo Laurido, taken more than 38 years ago, it is an original picture from my camera."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Bolero_Bass_line.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Bolero_Bass_line.jpg/1280px-Bolero_Bass_line.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Serolillo / Wikimedia Commons / CC BY 2.5",
+    "license": "CC BY 2.5",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABolero_Bass_line.jpg",
+    "description": "Bolero bass line: I-vi-IV-ii-V"
+   }
+  ],
+  "footage": [
+   {
+    "title": "Shall We Dance: Bolero",
+    "url": "https://archive.org/details/shallwedance6",
+    "year": 2000,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "A weathered acoustic guitar resting on a wooden chair",
+   "Warm cabaret lighting reflecting off polished dance floor tiles",
+   "Close-up of hands holding maracas and güiro",
+   "Couples dancing in close embrace under soft tropical lamplight"
+  ],
+  "costume_notes": "Boleros are performed across diverse environments, ranging from intimate household serenades and street-side trova gatherings to upscale cabarets, radio broadcast studios, and international concert halls. Costumes vary according to setting, from casual everyday attire in traditional settings to elegant evening wear, vintage 1950s cabaret dresses, and formal suits for stage and competitive ballroom performances.",
+  "setting_notes": "The bolero serves as Latin America's quintessential vehicle for expressing love, longing, heartbreak, and emotional intimacy ('amor y desamor'). Historically performed during serenades and family gatherings, it also functioned as an emotional escape during 20th-century political dictatorships. Today, it stands as a profound symbol of cultural identity in Cuba, Mexico, and across the Spanish-speaking world, celebrated in dedicated events like the Festival Boleros de Oro.",
+  "map": {
+   "country": "Cuba",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "17 tutorial(s) of the latin-caribbean family studied",
+  "videos_studied": 17,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "left right left",
+   "right left right",
+   "shift your weight",
+   "hands above the waist",
+   "marcar",
+   "izquierda derecha izquierda y marca",
+   "derecha izquierda derecha y marca",
+   "el peso al suelo",
+   "abre cierra abre tap",
+   "ancho de tus hombros",
+   "lado a lado siempre",
+   "paso a paso"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "follow_along",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a hero video",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bolero",
+  "https://www.wikidata.org/wiki/Q15830404",
+  "https://es.wikipedia.org/wiki/Bolero",
+  "https://fr.wikipedia.org/wiki/Boléro_cubain",
+  "https://pt.wikipedia.org/wiki/Bolero",
+  "https://de.wikipedia.org/wiki/Bolero_(Musikstil)",
+  "https://ich.unesco.org/en/RL/01990",
+  "https://archive.org/details/dancesongsofnati00marz",
+  "https://archive.org/details/b47857523"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "322ff177a3f3fd7ef88316040d2937c6fc020160b37e7341786ba27ac792dcae",
+ "hero_checked": "fail"
+}

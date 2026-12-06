@@ -1,6 +1,6 @@
 {
  "slug": "kikijan",
- "qc_at": "2026-11-29T19:34:57Z",
+ "qc_at": "2026-12-06T19:34:16Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ritual', 'spirit']"
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -105,16 +105,15 @@
   "verdict": "publish",
   "notes": "Profile is well-structured and culturally respectful. Minor penalty on accuracy due to limited mechanical evidence strings, but content aligns with known Azerbaijani Yalli variants."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "citations",
   "sources",
-  "sacred_handled",
   "judge_score=8.15",
-  "doubts=1",
-  "sacred"
+  "doubts=1"
  ],
  "citation": {
   "claims": 3,

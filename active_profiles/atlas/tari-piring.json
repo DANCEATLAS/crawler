@@ -1,13 +1,70 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hold the bottom of plates in the palm of the hands, swinging them wildly using inertia and vigorously rotating or half-rotating them while wearing a ring to tap the plate surface.",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Various formations performed by odd groups of three to seven people, women, men, or couples.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Swinging and vigorously rotating plates in open palms without dropping them.",
+          "name": "Inertial Plate Rotation"
+        },
+        {
+          "description": "Throwing plates to the floor at the end of the dance and dancing barefoot on the broken shards.",
+          "name": "Shard Finale"
+        }
+      ],
+      "tempo_feel": "Fast movements with dynamic transitions from regular pacing to rapid acceleration.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "talempong",
+        "saluang"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "dynamic",
+        "festive",
+        "ceremonial"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A combination of talempong and saluang instruments where the tempo begins regular and steady before gradually accelerating, punctuated by the clinking sound of rings striking ceramic plates.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Hold a plate in each hand resting on the palm",
+        "Swing and vigorously rotate plates using inertia",
+        "Tap plates with a finger ring for sonic accompaniment",
+        "Execute rapid half-rotations in group formations",
+        "Conclude by stepping onto broken plate shards on the floor"
+      ],
+      "formation": "Odd numbers consisting of three to seven people, women, men, or couples",
+      "level_notes": "Intermediate level requiring ceramic balance, inertial control, and shard navigation.",
+      "rhythm": "Tempo starts regular and gradually changes to become faster"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "5e8de811a64238209ed5333a162071f2ec2de2160971b7069b806bc77ffe88d9",
+  "fingerprint": "9d990162f983aadbae81e7e5afcca418e8875d24313ff8b449fa3eb26774721c",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +72,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the exact musical meter and rhythmic structure of the talempong and saluang accompaniment? Evidence needed: Ethnomusicological field recordings from West Sumatra."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +91,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What exact hand grips and wrist mechanics do dancers use to maintain plate inertia without adhesives? Evidence needed: Detailed instructional video analysis from Solok practitioners."
     ]
   },
   "id": "atlas:tari-piring",
@@ -45,8 +103,27 @@
   ],
   "music_options": [],
   "name": "Tari Piring (Plate dance)",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "c0f1f05b3b511fdd",
+      "next_evidence": "Detailed instructional video analysis from Solok practitioners.",
+      "question": "What exact hand grips and wrist mechanics do dancers use to maintain plate inertia without adhesives?",
+      "source": "https://en.wikipedia.org/wiki/Piring_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Essential for teaching safe execution without dropping ceramics."
+    },
+    {
+      "domain": "research",
+      "id": "3168b2231e5d8d20",
+      "next_evidence": "Ethnomusicological field recordings from West Sumatra.",
+      "question": "What are the exact musical meter and rhythmic structure of the talempong and saluang accompaniment?",
+      "source": "https://en.wikipedia.org/wiki/Piring_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required for accurate music reconstruction and tempo transitions."
+    }
+  ],
+  "research_file": "research_results/tari-piring.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +135,8 @@
   "slug": "tari-piring",
   "sources": [
     "https://en.wikipedia.org/wiki/Piring_dance",
-    "https://www.indonesia.travel/gb/en/travel-ideas/culture/tari-piring/"
+    "https://www.wikidata.org/wiki/Q3869424"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

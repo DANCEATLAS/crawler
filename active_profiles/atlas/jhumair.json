@@ -1,13 +1,84 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "overexertion during jumps"
+        ],
+        "counts": "Simple unison counts for claps and jumps",
+        "duration_minutes": "5",
+        "game_version": "Hold hands in a row, sing simple couplets, and practice gentle jumps"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "timed jumps",
+          "rapid movements"
+        ],
+        "counts": "Not explicitly counted in sources; match partner/group rhythm",
+        "seated_version": "Sit in a circle or row, sway torso, and clap hands without jumps",
+        "standing_version": "Stand supported, avoid jumps, focus on gentle swaying and clapping",
+        "tempo_and_range": "Reduced range, no jumps, slow swaying"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "holding hands, clapping hands",
+      "difficulty": "beginner",
+      "footwork": "occasional timed jumps, swaying bodies",
+      "formation_and_space": "standing in a row",
+      "hips_and_torso": "swaying their bodies",
+      "levels_and_jumps": "timed jumps",
+      "partnering": "holding hands in a row",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Occasionally performing timed jumps while holding hands in a row.",
+          "name": "Timed jumps"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Mandar",
+        "Dhol",
+        "Nagara",
+        "Bansuri"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "harvest",
+        "festive"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Accompanied by the mandar, dhol, nagara, and bansuri while performers sing couplets.",
+      "tempo_bpm": "",
+      "vocal_style": "singing couplets"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Standing in a row",
+        "Holding hands",
+        "Swaying bodies",
+        "Clapping hands",
+        "Performing timed jumps"
+      ],
+      "formation": "standing in a row",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "aa74a26a898dbda32c6d3dcf341563940c97584616eec927d673bc05152014de",
+  "fingerprint": "a17bcd0f5f636d5356362811f7b6262ca8370b085908a7976a5e82f09596018f",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +86,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the precise rhythmic meters and tempo ranges for each regional variant like Nagpuri and Mardani Jhumar? Evidence needed: Field recordings and ethnomusicological surveys from Jharkhand and surrounding states."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +105,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How are spatial formations transitioned during live performances of Janani and Mardani Jhumar? Evidence needed: Video documentation of rural and stage performances by artists like Mukund Nayak."
     ]
   },
   "id": "atlas:jhumair",
@@ -45,8 +117,27 @@
   ],
   "music_options": [],
   "name": "Jhumair",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "9ba91ed49838d14f",
+      "next_evidence": "Field recordings and ethnomusicological surveys from Jharkhand and surrounding states.",
+      "question": "What are the precise rhythmic meters and tempo ranges for each regional variant like Nagpuri and Mardani Jhumar?",
+      "source": "https://en.wikipedia.org/wiki/Jhumair",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources list variants and instruments but do not provide exact musical notation or tempos."
+    },
+    {
+      "domain": "video",
+      "id": "83bf9b393b1270c6",
+      "next_evidence": "Video documentation of rural and stage performances by artists like Mukund Nayak.",
+      "question": "How are spatial formations transitioned during live performances of Janani and Mardani Jhumar?",
+      "source": "https://en.wikipedia.org/wiki/Jhumair",
+      "status": "candidate_unreviewed",
+      "why_needed": "The text notes row formations and jumps but lacks choreography blocking details."
+    }
+  ],
+  "research_file": "research_results/jhumair.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +149,7 @@
   "slug": "jhumair",
   "sources": [
     "https://en.wikipedia.org/wiki/Jhumair",
-    "https://historified.in/2025/01/28/jhumar-dance-a-folk-treasure-of-eastern-india/"
+    "https://www.wikidata.org/wiki/Q15839077"
   ],
   "state": "researching",
   "video_evidence": []

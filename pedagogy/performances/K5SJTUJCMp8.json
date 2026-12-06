@@ -48,5 +48,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:14:49Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A small group performing the Bulgarian folk dance Bucimis.",
+    "why": "The description matches the traditional line formation, belt-hold, and rhythmic footwork characteristic of the Bulgarian Bucimis dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

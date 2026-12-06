@@ -155,8 +155,6 @@
     "description": "La Compañía de Danza Folklórica Soy México en uno de los eventos que fue en el el estado de São Paulo Brasil, en la ciudad de Vinhedo, donde el grupo danzo los sons jalisienses."
    }
   ],
-  "is_sacred": true,
-  "needs_eyes_on": true,
   "movie_ready": true,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -461,6 +459,28 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Jarabe tapatío",
+    "url": "https://archive.org/details/JarabeTapatio",
+    "year": 1896,
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "attribution": "Internet Archive",
+    "description": "Rodada en 1896 esta es considerada de las primeras película filmada en México, con el sistema 'Cinématographe Lumière', sin sonido, y de las manos de Gabriel Antoine Veyre(1871-1936) y Claude Ferdinand Bon Bernard(?). Ambos se encontraban en México como enviados de los hnos. Lumiére, en invitación d",
+    "source": "archive"
+   },
+   {
+    "title": "Mexican folk dance: El Jarabe Tapatío",
+    "url": "https://archive.org/details/Popcornarchive-mexicanFolkDanceElJarabeTapato",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Interpretation of a folk dance that originates from Jalisco, Mexico. Done by Estampas de Mexico, based in Campus Guadalajara, Zapopan, Jalisco, México. Recorded in Vigo, Galicia, on 22/07/2013.",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-05T19:16:01Z",
   "qc_score": 10.0
  },
@@ -475,10 +495,80 @@
    }
   ],
   "via": {
-   "study_video": "performance"
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "FmWQWDfhxdU",
+   "url": "https://www.youtube.com/watch?v=FmWQWDfhxdU",
+   "title": "Mexican Folk Dance - Aprende a bailar el Jarabe Tapatío - Clase para principiantes 1 de 3",
+   "channel": "Vive el Folklore",
+   "analysed_on": "2026-12-06",
+   "level": "beginner",
+   "language": "Spanish",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Instructor introduces herself and the lesson on basic steps of Jarabe Tapatio."
+    },
+    {
+     "t": "0:23",
+     "seconds": 23,
+     "segment": "breakdown",
+     "note": "Demonstration of basic steps with close-up footwork view."
+    },
+    {
+     "t": "1:09",
+     "seconds": 69,
+     "segment": "slow_practice",
+     "note": "Slow practice with split screen showing feet from different angles."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Pasos Básicos Jarabe Tapatío",
+     "description": "Basic footwork patterns involving tapping and shifting weight between feet."
+    }
+   ],
+   "teacher_style": "The instructor explains the steps clearly while demonstrating alongside two assistants in a mirrored dance studio. She breaks down the footwork slowly and switches to split-screen footage focusing on foot placement.",
+   "distinctive_method": "Using a permanent split-screen display showing both full-body front view and close-up footwork from the side simultaneously.",
+   "what_works": [
+    "Split-screen showing close-ups of feet from multiple angles"
+   ],
+   "what_hinders": [
+    "Lack of verbal counting or rhythmic guidance"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Instructor talking to camera with two assistants standing behind in a studio",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 50,
+     "end_s": 70,
+     "topic": "movement",
+     "observation": "Dancer demonstrating foot taps and weight shifts in white boots",
+     "viewpoint": "front and side, mirrored",
+     "cannot_infer": "exact auditory rhythm",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "-x0vKSO29N4",
@@ -540,6 +630,6 @@
   "polished": false,
   "file": "episodes/jarabe-tapatio.json"
  },
- "fingerprint": "71d2fb4bbaa15edc",
- "updated": "2026-12-05"
+ "fingerprint": "3e14d78fd61bbbf6",
+ "updated": "2026-12-06"
 }

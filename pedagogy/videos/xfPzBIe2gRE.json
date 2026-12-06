@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor demonstrates the line dance with clean counts and full-body execution before breaking down steps clearly in French. He speaks at a steady pace and guides through each part with alternate counts.",
   "language": "French",
@@ -132,5 +132,25 @@
   ],
   "distinctive_method": "Teaches the counts using alternative phrasing to simplify execution compared to the original cue sheet."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-06T20:14:29Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a choreographed line dance routine",
+    "why": "Bossa Nova is a music genre without established dance steps; the video teaches a modern line dance choreography, which is a different entity.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A line dance choreographed to bossa nova music",
+    "why": "Bossa nova is a music genre with no traditional dance steps, whereas this video teaches a modern line dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }
