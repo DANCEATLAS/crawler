@@ -8,11 +8,22 @@ This file is that register. **Rule 11 of `LEDGER.md`: it is read at the start of
 
 ## How the holes are hunted (the tools)
 
-1. **The drill** (built 7 December; `pipeline/experience.py` → `public/catalog/experience.json`; every night, by rule, no cost). The scene he described is written as 30 lines, from "names a real recording" to "remembers the person". For every dance on the starting line the stage asks whether the data each line needs is there, and counts. A line nobody makes data for is counted at nothing and names what it waits for. First count, 131 ready dances: 14 of the 30 lines have no data at all; 3 lines are held by every dance; 7 more are held by fewer than half.
+1. **The drill** (built 7 December; `pipeline/experience.py` → `public/catalog/experience.json`; every night, by rule, no cost). The scene he described is written as 36 lines (30 on the first day), from "names a real recording" to "remembers the person". For every dance on the starting line the stage asks whether the data each line needs is there, and counts. A line nobody makes data for is counted at nothing and names what it waits for. First count, 131 ready dances: 14 of the 30 lines have no data at all; 3 lines are held by every dance; 7 more are held by fewer than half.
 2. **The simulated learner** (not built; next). Every night a free model plays a learner and asks a ready dance's mentor the questions a person asks; a second model answers from the bundle only; a third marks every answer that was not in the data. The count of questions the library cannot answer is the list of what to research. The same set of questions is the test any future platform must pass, which is what makes moving from one platform to another quick.
 3. **The watch on outside rules and tools** (done by hand 7 December; a tripwire is not built). The platforms change their rules without notice: Spotify changed what a small developer may do three times in two years. A nightly stage should keep a fingerprint of each rules page the plan leans on and say when one changed; once a month the technology watch answers a fixed list of questions with dates and sources (below).
 4. **The outside critic** (not built). What another assistant did for him by hand on 2 December: once a month a model of another family reads this register, the contracts and his own words, and proposes holes; they are added here as candidates and checked against the data before they count.
 5. **Reading by eye** (a standing rule): the first real run of every stage is read, a sample of what it kept and of what it threw away. On 2 December that is how a bare "can't" counted as a stuck learner was found, and a court hearing kept as music.
+
+## 131 and 1,561 (the owner asked, 7 December)
+
+The library lists 1,561 dances and works on all of them every night. 961 are published, 723 are researched and may be taught, and 131 hold every item of the starting line. The first drill counted the 131, the best the library has: a hole there is a hole everywhere. He answered that all the styles are to be developed all the time, and since pull request 62 the drill counts every line twice: over the dances on the starting line, and over all 723 that may be taught (`in_the_library`). Over the 723: a real song can be named for 174, steps have counts for 306, a moment of a lesson can be shown for 289, 57 are on the map, 213 have three pictures.
+
+## The owner's second message of 7 December: what it added
+
+- **Music is to be solved at once**; later, music of our own made in the style's way; and with it discovery: playlists, listening, the culture a music belongs to. Built the same day: A1 and A4 below.
+- **A universal map for teaching movement**, drawn from the best teachers and lessons in the world and from the movement director whose actors matched another person's way of moving. B0 below.
+- **An open microphone.** BDF does not wait to be asked and does not always ask: it shows, presents and talks, like a feed a person scrolls without effort, turned toward learning, moving and meeting people. It must take into account that the person may not be listening, or may be listening and not answering, and must not repeat itself. F5 below.
+- **Development never ends**: to know what will always remain to develop, and to build research parts that keep finding where the library falls. That is this file and its tools.
 
 ## The register
 
@@ -21,14 +32,21 @@ Each item: what the day needs, what the library has (7 December), the hole, whet
 ### A. Music: the first thing a person meets
 
 - **A1. The mentor can rarely name a song.** Has: a real recording found in the open catalogue for 45 of 131 ready dances; three for 3 dances; five, enough for a first playlist, for none. Hole: recordings are named by the writer, three at most, and never gathered by style. Tool: the music of a style as the open catalogues file it (Wikidata: works and performers by genre; MusicBrainz genres), by rule, twenty and more per style, each named by two sources before it counts. Clock: none; but it is the first line of the scene.
+  **Built 7 December** (`pipeline/canon.py`, stage `canon` before `music`; `music_canon.json`): songs and albums that Wikidata files under the style, the most written about first, and the performers MusicBrainz users tagged with it; a song whose performer both file under the style is marked as held by two sources; the music stage then looks the songs up. Tried on the live catalogues for bachata before it was written: "Obsesión", "Bachata Rosa", "Propuesta Indecente"; Aventura, Antony Santos, Frank Reyes, Juan Luis Guerra. It finds nothing for a dance whose music has another name (the lindy hop and swing): that mapping is not made.
 - **A2. No recording has an address of its own.** Has: a search address on five services. Hole: no identifier (ISRC, the service's own id), so nothing can be opened, queued or put in a playlist. Tool: MusicBrainz holds ISRCs and links for the recordings the music stage already found. Clock: addresses die; the survival record should hold them.
 - **A3. The services' rules forbid the scene as he told it.** Read 7 December. Spotify's developer policy forbids synchronising sound recordings with any visual media, allows streaming only for Premium subscribers, bars commercial streaming integrations, and lists voice-enabled experiences among the uses it restricts; a new app serves 5 users, and more only for a registered business with a launched service and 250,000 monthly users. So BDF can neither play a song through Spotify, nor dance to it there, nor make a playlist in a person's Spotify account. Apple's MusicKit lets subscribers play the catalogue and create playlists inside another app or site (a paid developer membership; its licence must be read for the dancing figure before anything leans on it). YouTube's player must stay visible, with no background play and no separated sound (read 1 December). Amazon Music carries the same ban on synchronising with visual media. **What stays open:** a link, and a public playlist of our own that a person saves; the person plays the song on their own app and BDF listens and follows (live beat tracking exists and nothing is licensed); recordings BDF may play by itself (A6); music made for us or a catalogue licensed for apps, both later and the second paid. Clock: the rules move; see tool 3.
 - **A4. Nobody knows the beat of a song.** Has: a tempo range per dance, in words. Hole: no tempo, no beats, no sections per recording, so nothing can count or dance on the beat of a real song. Spotify closed its audio analysis to new apps on 27 November 2024. AcousticBrainz stopped in 2022; its data (CC0, by MusicBrainz id, with tempo) is frozen, still downloadable, and its site and API stay up "for now". **Tool, and a clock: take that data now for every recording the music stage finds.**
+  **Built 7 December** (`pipeline/tempo.py`, stage `tempo` after `music`; `music_tempo.json`, `music_beats/`). Tried live first: for "Bachata rosa" it gave 116.6 beats a minute, 499 beats with their times, the key and the length. Each tempo is read against the tempo the dance's research gives (as measured, at half, at double, outside).
 - **A5. Nothing says which songs are not for a child.** The services mark explicit recordings; the library holds no mark. Follows A2.
 - **A6. Free recordings are unread.** 329 candidates for 90 of 310 dances asked; none read; the rule lets in spoken recordings. Next: `LEDGER.md` item 28.
 - **A7. The music stage's two faults** (the date kept; "feat.") are still open (`LEDGER.md` item 27).
 
+- **A8. A free source closed while this was written.** ListenBrainz, the open record of what people listen to, would have said which recordings of a performer matter most. Asked live on 7 December, it answered that the question now needs a token, because of scrapers. A free account gives one: his step, if wanted.
+- **A9. Music of our own** (his future door): not made. What it will need is the style's own description as data (instruments, the rhythm cell, tempo, form), which the research holds in part, and the tempo and beats of real recordings (A4) to be measured against.
+
 ### B. Movement: what the person sees and does
+
+- **B0. There is no universal map of movement.** Has: 607 lessons studied, 1,761 steps named in them, under 1,423 different names; 43 names recur in three dances or more, and most of those are "1", "2", "side". Nothing says that the grapevine of one dance is the same movement in another, so nothing learned in one dance is known in the next, and nearness between dances is measured by country and tempo, not by movement. Tool: one shared vocabulary of movement (the alphabet B1 is written in), drawn from the lessons themselves and from what the movement directors' research says moves a body; every step tagged by two readers. Then: nearness by movement, and "you already know this from".
 
 - **B1. There is no score of a step.** Has: a name and a count ("1-2-3-tap") for 131 dances, and sentences. Hole: nothing says, count by count, which foot, where, and where the weight is. A figure that dances, a voice that cues and a camera that checks all need that one thing. Tool: a score a person can read, filled from the studied lessons by two readers, and from two teachers where there are two. **Clock: a lesson that is gone cannot be read again** (6 films the service no longer knows; 60 of 741 lessons left the door in five nights, most by the machine's own re-checks).
 - **B2. No figure can dance these dances, and none will from nothing.** Read 7 December: real-time full-body motion is still called difficult in the research; dance generators are trained on a narrow range of genres and struggle with the style of a specific dance. Whatever engine comes will need the score (B1) and footage it may use as a reference; the library points to films it does not own. Tool: mark, per dance, the footage under a free licence (the footage stage already asks Wikimedia Commons) as usable for reference, and count it.
@@ -69,6 +87,8 @@ Each item: what the day needs, what the library has (7 December), the hole, whet
 - **F3. No voice, no look.** Not now; when made, in open forms (glTF, VRM) so that they move between platforms.
 - **F4. The cost of a live minute is not known.** Minimalism means most of what is said is made beforehand; the bundle is that.
 
+- **F5. The open microphone is not designed.** BDF is to offer without being asked, like a feed, and to read silence. Needs: for each dance a stock of small things to offer (counted by the drill: 119 of 131 ready dances hold ten; 447 of 723); an order of offering; rules for speaking, waiting and not repeating; and a test with a simulated learner who does not answer (tool 2). His aim for it is inspiration, learning, moving and meeting people; the measure should be whether the person moved and learned, not how long they stayed.
+
 ### G. Independence
 
 - **G1. The data is already neutral**: plain files with contracts and a manifest.
@@ -84,10 +104,10 @@ Each item: what the day needs, what the library has (7 December), the hole, whet
 
 ## The order (clocks first)
 
-1. A4: take the tempo data from AcousticBrainz now.
-2. A1 and A2: the music of a style from the open catalogues, with identifiers.
-3. C1 with B1: the cross-reference machine, the step's score first.
-4. F1 with C3: the simulated learner, on a second free engine.
+1. A4: the tempo data. **Built 7 December**; read its nights.
+2. A1: the music of a style. **Built 7 December**; then A2, each recording's own address, and the mapping of a dance to a music with another name.
+3. C1 with B0 and B1: the cross-reference machine, with the shared vocabulary of movement and the step's score as its first statements.
+4. F1 with C3 and F5: the simulated learner on a second free engine, with a learner who asks and a learner who stays silent.
 5. D1 and D3: the map point and the world's links, by rule.
 6. C2: ask for snapshots of the sources.
 7. E1: places to dance, monthly.
