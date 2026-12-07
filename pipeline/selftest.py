@@ -128,6 +128,7 @@ def run():
     from . import test_identity                                       # 30 November 2026: a video found by a name is read against what the dance is
     from . import test_restriction                                    # 30 November 2026: a keyword mark is read by two models before it holds a dance back
     from . import test_tradition                                      # 30 November 2026: living, revived or historical, read for the profiles written before the writer was asked
+    from . import test_crossref                                       # 7 December 2026, rule 12: witnesses compared by rule
     from . import test_moves                                          # 7 December 2026: the words of movement teachers of different dances share
     from . import test_canon                                          # 7 December 2026: the music of a style and the beat of a recording
     from . import test_experience                                     # 7 December 2026: the drill counts every line of the scene, made or not
@@ -135,6 +136,6 @@ def run():
     from . import test_bundle                                         # 2 December 2026: near, survival and the bundle, made by rule
     from . import test_music                                          # 2 December 2026: a named recording is looked up, never invented
     suite = unittest.TestSuite(unittest.defaultTestLoader.loadTestsFromModule(module) for module in (test_foundation, test_progress_digest, test_activation, test_readiness_research, test_spending, test_engine, test_teaching, test_door,
-                                                                                                      test_footage, test_pictures, test_crawler_lessons, test_steps, test_identity, test_restriction, test_tradition, test_music, test_bundle, test_free_music, test_experience, test_canon, test_moves))
+                                                                                                      test_footage, test_pictures, test_crawler_lessons, test_steps, test_identity, test_restriction, test_tradition, test_music, test_bundle, test_free_music, test_experience, test_canon, test_moves, test_crossref))
     result = unittest.TextTestRunner(verbosity=1).run(suite)
     return {"counters": {"failures": len(fails) + len(result.failures) + len(result.errors)}}
