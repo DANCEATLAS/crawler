@@ -333,9 +333,23 @@ SCIENCE = [
     # in motor learning this is the constraints-led approach: design the conditions and let the movement come, instead of prescribing its shape
     ("conditions_shape_movement", "Affordance", 'ABSTRACT:"constraints-led" AND (ABSTRACT:skill OR ABSTRACT:movement OR ABSTRACT:coaching)',
      ["reason_for_the_movement", "from_what_you_already_do", "same_thing_new_situation"]),
+    # The owner's direction of 7 December 2026 (PRODUCT_VISION.md; MUSIC_STRATEGY.md): music as a teaching instrument. Music made
+    # for a lesson: slower first, the count heard, room for the mentor to speak and sing the steps over it. What research says under
+    # it. Each search was asked of the paper database that day and its first answers read (hits: 147, 104, 77, 40, 7, 4, 42, 27).
+    # Left out: speech over music (its papers were on hearing loss), learning in the mother tongue (no paper), words called on the beat (no answer in a minute).
+    ("auditory_cueing_of_movement", "", 'ABSTRACT:"auditory cueing" AND (ABSTRACT:movement OR ABSTRACT:gait OR ABSTRACT:"motor learning")', ["counts_and_rhythm", "music_early"]),
+    ("finding_the_beat", "Beat (music)", 'ABSTRACT:"beat perception" AND (ABSTRACT:synchronization OR ABSTRACT:movement OR ABSTRACT:training)', ["counts_and_rhythm", "feel_and_groove"]),
+    ("movement_sonification", "Sonification", 'ABSTRACT:sonification AND (ABSTRACT:"motor learning" OR ABSTRACT:movement)', ["counts_and_rhythm", "self_check"]),
+    ("singing_while_moving", "Singing game", 'ABSTRACT:singing AND ABSTRACT:movement AND (ABSTRACT:learning OR ABSTRACT:children OR ABSTRACT:memory)', ["counts_and_rhythm", "play_and_variation"]),
+    ("slowed_music_for_learning", "", 'ABSTRACT:tempo AND (ABSTRACT:"motor learning" OR ABSTRACT:"skill acquisition") AND (ABSTRACT:music OR ABSTRACT:metronome)', ["tempo_ramp", "counts_and_rhythm"]),
+    ("music_made_for_exercise", "", 'ABSTRACT:music AND ABSTRACT:tempo AND ABSTRACT:exercise AND (ABSTRACT:synchronous OR ABSTRACT:synchronization)', ["music_early", "fun_and_energy"]),
+    ("familiar_music_and_movement", "", 'ABSTRACT:familiar AND ABSTRACT:music AND (ABSTRACT:"motor learning" OR ABSTRACT:movement OR ABSTRACT:exercise)', ["music_early", "feel_and_groove"]),
+    ("dance_and_its_music_together", "", 'ABSTRACT:dance AND ABSTRACT:music AND (ABSTRACT:teaching OR ABSTRACT:pedagogy OR ABSTRACT:instruction)', ["music_early", "counts_and_rhythm"]),
 ]
 MOVEMENT_TOPICS = ("movement_direction", "laban_movement_analysis", "embodying_a_character", "imitation_of_a_person", "recognising_a_mover", "kinesthetic_empathy",
                    "emotion_in_the_body", "somatic_practice", "non_dancers_learning_to_move", "conditions_shape_movement")
+MUSIC_TOPICS = ("auditory_cueing_of_movement", "finding_the_beat", "movement_sonification", "singing_while_moving", "slowed_music_for_learning", "music_made_for_exercise",
+                "familiar_music_and_movement", "dance_and_its_music_together")
 # The open search: one of these a night, in turn; the most cited papers not yet read get a note each. It never ends.
 PAPER_QUERIES = [
     'ABSTRACT:dance AND ABSTRACT:teaching AND ABSTRACT:learning', 'ABSTRACT:dance AND ABSTRACT:"motor learning"', 'ABSTRACT:dance AND ABSTRACT:motivation AND ABSTRACT:enjoyment',
@@ -372,14 +386,16 @@ FIRST_QUERIES += [
 PAPER_QUERIES += FIRST_QUERIES
 FIRST_TOPICS = ("psychological_safety", "learning_by_teaching", "awe_and_transcendence", "learning_climate", "peer_teaching", "spirituality_and_dance",
                 "mindful_movement", "peer_mentoring", "meaning_and_staying", "embodied_learning", "life_skills_that_transfer", "ritual_and_belonging",
-                "peer_tutoring_of_movement", "how_teachers_learn_to_teach") + MOVEMENT_TOPICS
+                "peer_tutoring_of_movement", "how_teachers_learn_to_teach") + MOVEMENT_TOPICS + MUSIC_TOPICS
 FIRST_FOUNDATIONS = ("arriving", "teaching-others")
 # The same topics by the three strands of his words (PRODUCT_VISION.md, point 8), for the reading list shown to him.
 STRANDS = [("ease", "Ease and openness", ("psychological_safety", "learning_climate", "mindful_movement")),
            ("inspires", "An experience that inspires", ("awe_and_transcendence", "spirituality_and_dance", "ritual_and_belonging", "meaning_and_staying", "embodied_learning")),
            ("teach", "People who learn to teach", ("learning_by_teaching", "peer_teaching", "peer_tutoring_of_movement", "peer_mentoring", "life_skills_that_transfer", "how_teachers_learn_to_teach")),
            # his words of 30 November 2026: to take the spirit of a dance into oneself, as movement directors bring actors into a mover
-           ("embody", "Becoming the dance, not copying it", MOVEMENT_TOPICS)]
+           ("embody", "Becoming the dance, not copying it", MOVEMENT_TOPICS),
+           # his words of 7 December 2026: "we need an absolute teaching instrument of music"
+           ("music", "Music as a teaching instrument", MUSIC_TOPICS)]
 # A second, wider search for a topic whose own search finds fewer than two papers. The searches of the owner's topics were
 # asked of the paper database on 21 November: two found nothing at all and four found fewer than five papers; those were
 # rewritten (hits now: 3 to 1,856), and the narrower ones keep this net. A topic left without sources waits for its next turn.

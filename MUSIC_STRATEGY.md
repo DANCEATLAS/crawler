@@ -1,5 +1,48 @@
 # Music choices for Active Profiles
 
+## 7 December 2026: the teaching instrument (the owner's direction; the research arm)
+
+**His words (16:47 Japan time; in full in `PRODUCT_VISION.md`).** The rights to real recordings will not be solved soon by a small company that lives on grants and answers to no investor. Money will be spent one day; until then everything is built to the point where spending is the most economical and strategic thing to do. So: build now the research that a future tool for making music can be connected to, so that it makes music that is "the most authentic, closest to source, yet genuine, original, and acceptable by the harshest critics", **made for teaching**: a version that is slower to follow, then more advanced ones; music that is felt in the background while the mentor "is kind of singing it, using his teaching to become a singing", in the learner's own language. The student is still offered a playlist of the most important real songs. "We need an absolute teaching instrument of music."
+
+**What teaching music is.** Six properties. The first three are held by the library's own research into how teachers teach (`pedagogy/bdf_system.json`); the last three are his requirements.
+1. *Slow first, then faster, then full speed.* 35 teachers of 35 studied lessons do it, and it is the practice learners most often say made a step fall into place (18 comments).
+2. *The count is heard.* 75 teachers count aloud or speak the rhythm (68 lessons, 7 talks); learners' most frequent trouble with it is a count they cannot follow.
+3. *Music from the start, not only at the end.* 63 teachers.
+4. *Room for a voice.* The mentor speaks and sings the steps on the beat. So a teaching version has no lead singer, leaves the middle of the sound open, and has a place for a call at the end of a phrase.
+5. *The learner's own language.* The calls are words, and words are translated when they are used; what is kept now is the call as teachers say it, and the count it sits on.
+6. *True to its source, and original.* True by what the style's own recordings measure and its own people say. Original: it leans on no one song and no one voice.
+
+**What a maker must be told: the music card** (`pipeline/teaching_music.py`, stage `teaching_music`; one card a dance in `public/catalog/m/<slug>.json`, an index in `public/catalog/music_cards.json`). 29 points in seven parts, each with its witnesses and one of three states (`LEDGER.md`, rule 12): held by two witnesses that do not depend on each other; one witness; missing. The card is made by rule from what the library already holds. Nothing is invented to fill it.
+
+| Part | Points | On 718 dances that may be taught (held / one witness) |
+|---|---|---|
+| The music | which music it is danced to; living or not; whose; how it sounds | danced to: 19 / 28; the rest in words by one witness (605 to 718) |
+| Time | tempo; meter; how teachers count aloud; the rhythm cell; the rhythm as a grid; the counts the steps land on; real beat grids | tempo 15 / 152; counted 65 / 165; steps 85 / 161; beat grids 9 / 49; rhythm cell 0 / 426; **grid: none** |
+| Sound | instruments; voice; key and mode measured; harmony; feel | instruments 0 / 530; key and mode 9 / 48; **harmony: none; feel: none** |
+| Form | how a piece unfolds; how long real pieces are | form 0 / 471; length 9 / 49 |
+| Canon | songs; performers; albums; recordings with identifiers; a recording the mentor may play itself | songs 18; performers 12; albums 10; recordings 83 / 94; **free recordings: none read** |
+| Teaching | the short words teachers call on the beat; the dance's own called or sung instruction; what goes wrong with the timing | calls 3 / 228; timing 1 / 20; **own calls: none** |
+| Judgement | by measure; by those who know; by listeners | by measure 11 / 68; **those who know: none; listeners: none** |
+
+A first piece of teaching music could be asked for when three points are held: which music, how fast, how it is counted. **Today: two dances (salsa and bachata).**
+
+**The seven points nobody holds for any dance, and what fills each.** This is the arm's work, clocks first:
+1. *Harmony.* The chords of real recordings were measured by AcousticBrainz, which is frozen and may leave. The night already fetches that document for the tempo and throws the rest away. **Keep it**: chords, key strength, how often chords change, loudness, how dense the hits are.
+2. *The instruments, by a second witness.* MusicBrainz credits instruments on recordings. Read the credits of every two-witness recording; an instrument the research names and the credits show is held. The same question brings each recording's own identifier, which the playlist needs.
+3. *The rhythm as a grid.* Which voice on which count. Written sources give it for the known cells (clave, tresillo, the bachata bongo); two readers on each of two sources. Later, measured on sound we may analyse.
+4. *Feel.* Straight or swung. Only sound says it; the only sound we may analyse is the free recordings, once they are read (`free_music.py`), with an open analysis library in the workflow.
+5. *The dance's own called or sung instruction.* A caller, a cantante de rueda, a song that tells the steps. A question to add to each dance's research.
+6. *By those who know.* What the style's own musicians and dancers say must be in the music and must not. A question to add to each dance's research, quotes checked as every claim is.
+7. *By listeners.* Nobody listens now. Learners will. Before them: a made piece is measured against its card (tempo, key and mode, length, count).
+
+And two that are held for few: which music a dance is danced to when it has another name (`VULNERABILITIES.md` A1b), and the tempo measured on the style's own recordings (A10).
+
+**What the mentor's research did not hold.** Its 90 topics had four on rhythm and music and none on music made for a lesson. Eight were added to the nightly reading that day, ahead of everything waiting, each tried on the paper database first: sound that leads a movement (147 papers), finding the beat (104), movement turned into sound (77), familiar music and movement (42), singing while moving (40), dance and its music taught together (27), slowed music for learning (7), music made for exercise classes (4). Three searches were left out: speech over music brought papers on hearing loss, learning in the mother tongue brought none, and words called on the beat did not answer. Those three are his fourth and fifth properties, and they need another kind of source.
+
+**Money.** The card costs nothing. Making music costs a graphics processor by the hour or a paid service (`VULNERABILITIES.md` A9 and the watch table). The first spend that would make sense is small and late: a handful of styles whose cards are full, a few levels each, measured against their cards before anybody listens. Not now.
+
+**Never** (unchanged since 1 December, and written in the index of the cards): a remake of a named song; the voice of a real singer; the music of a sacred or restricted dance; a made piece passed off as a people's own recording.
+
 ## 1 December 2026: where this stands, and the way
 
 **The owner's direction (1 December 2026; his words are in `PRODUCT_VISION.md`).** Dance and music go together. He has not been given confidence that music is solved: whether the mentor can play music, what the rights require, and that the research knows the most important albums and songs of every style. Users should be able to listen to the legendary music and enjoy it. And under all of it: the machine commands the music of a style so well that it can make its own tracks, authentic to the ear and fitted to the dance exactly. No shortcuts.
