@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "reviewed_at": "2026-12-02",
+  "reviewed_at": "2026-12-07",
   "review_due_days": 30,
   "evidence": "IMPLEMENTATION_LEDGER.md",
   "board": {
@@ -80,12 +80,12 @@
       }
     },
     "counted_on": "2026-12-02",
-    "elements": 93,
+    "elements": 94,
     "by_level": {
       "0": 7,
       "1": 23,
-      "2": 28,
-      "3": 35,
+      "2": 23,
+      "3": 41,
       "4": 0,
       "5": 0
     },
@@ -137,6 +137,18 @@
           "5": 0
         },
         "note": "night: music rights rose to level 2 (free recordings are looked for every night; candidates until read)"
+      },
+      {
+        "date": "2026-12-07",
+        "by_level": {
+          "0": 7,
+          "1": 23,
+          "2": 23,
+          "3": 41,
+          "4": 0,
+          "5": 0
+        },
+        "note": "six elements of 2 December rose to level 3 after four scheduled nights were read; the hunt for holes added (register and nightly drill); the technology watch done"
       }
     ]
   },
@@ -187,8 +199,8 @@
           "id": "near",
           "he": "איזה ריקוד קרוב לאיזה, ולמה",
           "en": "Which dance stands near which, and why",
-          "level": 2,
-          "fact": "ran 2 December by hand: 4,110 links for 740 dances, each with its reasons; first scheduled night to be read"
+          "level": 3,
+          "fact": "5,177 links, each with its reasons; every night since 2 December"
         }
       ],
       "levels": {
@@ -256,8 +268,8 @@
           "id": "learners_words",
           "he": "מה הלומדים אומרים: איפה נתקעים ומתי זה מסתדר",
           "en": "What learners say: where they are stuck and when it fell into place",
-          "level": 2,
-          "fact": "ran 2 December by hand: comments read for 529 lessons, counted by fixed phrases in four languages; the phrases were made stricter the same day and every lesson is read again"
+          "level": 3,
+          "fact": "counted by fixed phrases for the lessons of 122 ready dances; every film read again within 20 days"
         }
       ],
       "levels": {
@@ -303,8 +315,8 @@
           "id": "moments",
           "he": "רגעים בשיעור, בשניות: מה להראות",
           "en": "Moments of a lesson, in seconds: what to show",
-          "level": 2,
-          "fact": "ran 2 December by hand: 94 of 97 ready dances have a moment to show, 20 from a teacher's chapters, 24 carry a lesson's own table of contents; first scheduled night to be read"
+          "level": 3,
+          "fact": "126 of 131 ready dances have a moment to show; 31 carry a lesson's own table of contents; every night"
         }
       ],
       "levels": {
@@ -338,8 +350,8 @@
           "id": "bundle",
           "he": "קובץ קטן למנטור, לכל ריקוד מוכן",
           "en": "The small file a mentor reads first, for every ready dance",
-          "level": 2,
-          "fact": "ran 2 December by hand: 97 files of about five kilobytes; first scheduled night to be read"
+          "level": 3,
+          "fact": "131 files, made every night since 2 December and read on 7 December"
         },
         {
           "id": "persona",
@@ -478,21 +490,21 @@
           "he": "ריקודים ברשימה",
           "en": "Dances listed",
           "level": 3,
-          "fact": "1,493"
+          "fact": "1,561"
         },
         {
           "id": "researched",
           "he": "נחקרו, עם ציטוט שנבדק",
           "en": "Researched, with checked quotations",
           "level": 3,
-          "fact": "989"
+          "fact": "1,117"
         },
         {
           "id": "published",
           "he": "פרופיל מלא שפורסם",
           "en": "Full profiles published",
           "level": 3,
-          "fact": "838"
+          "fact": "961"
         },
         {
           "id": "queue",
@@ -504,12 +516,12 @@
           "id": "missing",
           "he": "מה חסר: ריקודים שמוזכרים ולא נחקרו, שלא ברשימה, וכפולים",
           "en": "What is missing: dances named and never researched, not on the list, and doubles",
-          "level": 2,
-          "fact": "168 named and never researched (research takes them first), 46 not on the list, 31 pairs of pages for one dance"
+          "level": 3,
+          "fact": "every night: 157 named and never researched, 51 not on the list, 48 pairs of pages for one dance (audit and discover do not read the lists yet)"
         }
       ],
       "levels": {
-        "lowest": 2,
+        "lowest": 3,
         "highest": 3
       }
     },
@@ -534,21 +546,21 @@
           "he": "מוכנים להפעלה",
           "en": "Active-ready",
           "level": 3,
-          "fact": "97 (96 different dances: one is there twice)"
+          "fact": "131 (129 different dances at most: two are there twice)"
         },
         {
           "id": "one_short",
           "he": "חסר להם פריט אחד",
           "en": "One item short",
           "level": 3,
-          "fact": "110"
+          "fact": "118"
         },
         {
           "id": "lessons",
           "he": "שיעורים שנלמדו",
           "en": "Lessons studied",
           "level": 3,
-          "fact": "546"
+          "fact": "607"
         },
         {
           "id": "reviewed",
@@ -1122,14 +1134,21 @@
           "he": "מעקב טכנולוגיה: מוכנים לפריצה",
           "en": "The technology watch: ready for the breakthrough",
           "level": 2,
-          "fact": "recheck overdue since 25 November"
+          "fact": "done 7 December with fixed questions and sources (VULNERABILITIES.md); next January 2027"
         },
         {
           "id": "survival",
           "he": "כמה זמן כל סרטון, שיעור ותמונה מחזיקים",
           "en": "How long each film, lesson, picture and recording has held",
+          "level": 3,
+          "fact": "5,551 things on record; in five nights 112 films and 60 lessons left the door, most by the machine's own re-checks"
+        },
+        {
+          "id": "hunt",
+          "he": "ציד החורים: מה יישבר ביום שהמידע יפגוש את BDF",
+          "en": "The hunt for holes: what will break on the day the data meets BDF",
           "level": 2,
-          "fact": "the clock started on 2 December: 4,769 things on record; the age of every film is known (2,310 of 2,659 are three years old or more); 7 films are gone and still in the door"
+          "fact": "a register of some forty holes; the drill counts 30 lines of the scene every night from 7 December (14 with no data); the simulated learner, the tripwire and the critic are not built"
         }
       ],
       "levels": {

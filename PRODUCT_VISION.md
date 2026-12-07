@@ -2,6 +2,16 @@
 
 **Current direction — 16 November 2026: read `LEDGER.md` first.** The 14 November pause was lifted on the owner's direction the day it went live: the writing engine runs on Google Gemini's free tier only (`pipeline_state/spending_policy.json`), OpenAI stays off, and budgets are sized to the free limits (`.github/workflows/atlas_daily.yml`). The mission is the starting line: many thousands of active-ready profiles (`ACTIVE_READY.md`, `pipeline/readiness.py`). Where older text below disagrees about spending, budgets or models, `LEDGER.md` and the workflow file govern. All of V01–V18 remain in force. Mark a verified owner-only request **ACTION NEEDED** and necessary awareness **PLEASE NOTE**. No purchases, paid models or launch; Lovable builds only as the prepared batches of `LOVABLE_BATCHES.md` (owner, 21 November).
 
+## Owner update — 7 December 2026: hunt the vulnerabilities; define the unknown
+
+A new week. He asked for "a very meticulous understanding of the vulnerabilities": to look at the process as the other assistant had looked at it on 2 December, and further, for the specific research and development needs that are being missed now and that, a year or two on, will take long to catch up, because free research and a data set of research take time. He asked for the tools that can discover such holes, and that hunting for them become part of the process.
+
+**The experience, in his words of that day.** Before people dance they play music. BDF suggests: "Do you want me to play the song?" The person hears the music and sees BDF dancing; over the song there can be a little instruction: "Do you want me to show you some moves? Do you want me to explain while this song goes?" Yes or no. "Do you want just to listen? Do you want me to create a playlist of this style, to have on your streaming platform?" It should go as deep as possible: a whole cultural world a person explores through music and movement (geography, history, culture, people, sociology, anthropology), an enriching place to be, also a social hub and a support system. All the parts have to work together.
+
+**What he asked of this assistant.** Not to take him at his word only. He is certain his vision is not implemented properly, and certain it is not complete enough to give every tool: he cannot see where the technology goes, and relies on this assistant to see it, to stay independent of any one platform (to combine platforms, or leave one easily with the data, the graphic language, the interactions and the history of conversations), and to look into "the gray part of not understanding". "It's a massive research job because you're actually needing to define the unknown."
+
+**The answer** is `VULNERABILITIES.md` and rule 11 of the ledger: the scene written as 30 lines and counted every night; some forty holes with their figures and their clocks; and the technology watch with fixed questions.
+
 ## Owner update — 2 December 2026: "make my vision happen, fully"; every important picture; every day, what is missing
 
 Two messages, three minutes apart. The first, in English: "dont understand what you say. pls make my vision happen, fully". He had been given, the day before, a board of 21 pillars and 87 elements with levels.

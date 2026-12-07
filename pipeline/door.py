@@ -54,6 +54,7 @@ FILES = (("manifest.json", "da_manifest_v1", "where to start: every file, its co
          ("research.json", "da_research_v1", "the mentor's reading list: every research topic and where it stands, what was found with its checked quotes, the papers of the open search"),
          ("mentor_brief.json", "da_mentor_brief_v1", "the mentor in a few thousand words, sized for an agent's context: the default behaviour, the six moments, what to do when it is hard"),
          ("bundles.json", "da_bundles_v1", "the dances that have a small file for a mentor to read first, at b/<slug>.json: how to open, the basic step, what goes wrong, moments to show, what to hear, where to go next"),
+         ("experience.json", "da_experience_v1", "the scene the library exists for, line by line, and how many ready dances hold the data each line needs; the holes, counted"),
          ("near.json", "da_near_v1", "for every researched dance: the dances near it with the reasons, a first measure of how easy it is to begin, and what the library still lacks"),
          ("retired.json", "", "entries that were removed or merged, and where they went"),
          ("episodes.json", "dw_episodes_v1", "draft scripts per dance (a presentation asset, not proof of readiness)"),
