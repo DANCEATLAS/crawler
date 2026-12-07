@@ -118,6 +118,8 @@
    "title": "Soul Makossa",
    "artist": "Manu Dibango",
    "named_in_sources": true,
+   "named_by": "the dance's research",
+   "two_sources": null,
    "links": {
     "spotify": "https://open.spotify.com/search/Manu%20Dibango%20Soul%20Makossa",
     "apple_music": "https://music.apple.com/search?term=Manu%20Dibango%20Soul%20Makossa",
@@ -125,8 +127,48 @@
     "youtube": "https://www.youtube.com/results?search_query=Manu%20Dibango%20Soul%20Makossa",
     "deezer": "https://www.deezer.com/search/Manu%20Dibango%20Soul%20Makossa"
    }
+  },
+  {
+   "title": "Zangalewa",
+   "artist": "Golden Sounds",
+   "named_in_sources": false,
+   "named_by": "the open catalogues, under the style",
+   "two_sources": true,
+   "links": {
+    "spotify": "https://open.spotify.com/search/Golden%20Sounds%20Zangalewa",
+    "apple_music": "https://music.apple.com/search?term=Golden%20Sounds%20Zangalewa",
+    "youtube_music": "https://music.youtube.com/search?q=Golden%20Sounds%20Zangalewa",
+    "youtube": "https://www.youtube.com/results?search_query=Golden%20Sounds%20Zangalewa",
+    "deezer": "https://www.deezer.com/search/Golden%20Sounds%20Zangalewa"
+   }
   }
  ],
+ "discover": {
+  "performers": [
+   "Manu Dibango",
+   "Ebanda Manfred",
+   "Eboa Lotin",
+   "Ekambi Brillant",
+   "Golden Sounds",
+   "Grace Decca"
+  ],
+  "songs": [
+   {
+    "title": "Zangalewa",
+    "by": "Golden Sounds",
+    "year": "1986",
+    "two_sources": true
+   },
+   {
+    "title": "Soul Makossa",
+    "by": "Manu Dibango",
+    "year": "1972",
+    "two_sources": true
+   }
+  ],
+  "albums": [],
+  "from": "what the open catalogues file under the style: two_sources when two catalogues do, otherwise one catalogue that files it under this style alone; nobody listened"
+ },
  "next": {
   "entry": {
    "score": 50,
@@ -178,11 +220,11 @@
    "oldest_since": "2026-12-02"
   },
   "recording": {
-   "held": 1,
+   "held": 2,
    "oldest_since": "2026-12-02"
   },
   "clock_started": "2026-12-02"
  },
  "more": "d/makossa.json",
- "updated": "2026-12-02"
+ "updated": "2026-12-07"
 }
