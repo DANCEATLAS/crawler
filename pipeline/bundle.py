@@ -13,6 +13,7 @@ import json
 import os
 
 from . import survival
+from .music import offered
 from .near import load_docs, save_if_changed
 
 CONTRACT = "da_bundle_v1"
@@ -116,7 +117,7 @@ def make(doc, near=None, music=None, held=None, started=None, films=None, studie
     hear = []
     if (music or {}).get("offer"):
         for r in (music.get("recordings") or []):
-            if isinstance(r, dict) and r.get("status") == "found" and len(hear) < 5:
+            if isinstance(r, dict) and offered(r) and len(hear) < 5:
                 by = (r.get("named") or {}).get("named_by") == "catalogues"
                 hear.append({"title": (r.get("catalogue") or {}).get("title"), "artist": (r.get("catalogue") or {}).get("artist"), "named_in_sources": bool(r.get("named_in_sources")),
                              "named_by": "the open catalogues, under the style" if by else "the dance's research", "two_sources": bool((r.get("named") or {}).get("two_sources")) if by else None,
@@ -134,10 +135,10 @@ def make(doc, near=None, music=None, held=None, started=None, films=None, studie
             "show": moments(lessons, films), **({"lesson_map": lesson_map(lessons, films)} if lesson_map(lessons, films) else {}),
             "watch": {k: v for k, v in (("film", hero), ("film_published", (films.get(hero) or {}).get("published")), ("lessons", watch)) if v is not None},
             "hear": hear,
-            "discover": {"performers": [w.get("name") for w in (canon.get("performers") or [])[:6]],
-                         "songs": [{"title": x.get("title"), "by": (x.get("performers") or [None])[0], "year": x.get("year"), "two_sources": bool(x.get("two_sources"))} for x in (canon.get("songs") or []) if (x.get("strength") or 0) >= 1][:8],
-                         "albums": [{"title": x.get("title"), "by": (x.get("performers") or [None])[0], "year": x.get("year"), "two_sources": bool(x.get("two_sources"))} for x in (canon.get("albums") or []) if (x.get("strength") or 0) >= 1][:3],
-                         "from": "what the open catalogues file under the style: two_sources when two catalogues do, otherwise one catalogue that files it under this style alone; nobody listened"},
+            "discover": {"performers": [w.get("name") for w in (canon.get("performers") or []) if w.get("strength")][:6],
+                         "songs": [{"title": x.get("title"), "by": (x.get("performers") or [None])[0], "year": x.get("year"), "two_sources": bool(x.get("two_sources"))} for x in (canon.get("songs") or []) if x.get("strength") == 2][:8],
+                         "albums": [{"title": x.get("title"), "by": (x.get("performers") or [None])[0], "year": x.get("year"), "two_sources": bool(x.get("two_sources"))} for x in (canon.get("albums") or []) if x.get("strength") == 2][:3],
+                         "from": "what the open catalogues file under the style, each held by two witnesses (the performer is filed under the style by a second catalogue, or the work's own title names the style); nobody listened"},
             "next": {"entry": n.get("entry"), "near": [{"slug": r["slug"], "name": r["name"], "ready": bool(r.get("ready")), "why": r["why"][:3]} for r in (n.get("near") or [])[:5]]},
             "care": {"taught": True, "where_it_belongs": str((p.get("sections") or {}).get("occasions_and_meaning") or "")[:260],
                      "seated_version": str(seniors.get("seated_version") or "")[:220] or None if isinstance(seniors, dict) else None},
