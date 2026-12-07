@@ -76,6 +76,12 @@ def recordings_of(rec):
             continue
         seen.add(k)
         out.append({"title": t, "artist": a})
+    for r in rec.get("_canon") or []:                              # the songs the open catalogues file under the style (canon.py), after the ones its research names
+        t, a = str(r.get("title") or "").strip(), str(r.get("artist") or "").strip()
+        k = (_n(t), _n(a))
+        if len(k[0]) >= 2 and k[1] and k not in seen:
+            seen.add(k)
+            out.append({"title": t, "artist": a})
     return out
 
 
@@ -216,6 +222,9 @@ def run(budget=120, only=None):
     if only:
         names = [n for n in names if n in set(only)]
     records = {n: (jload(os.path.join(RESULTS_DIR, n + ".json"), {}) or {}) for n in names}
+    canon = jload(os.path.join(os.path.dirname(os.path.abspath(RESULTS_DIR)), "music_canon.json"), {}) or {}
+    for n, rec in records.items():                                 # 7 December 2026: a style's own songs are looked up too, the most written about first
+        rec["_canon"] = [{"title": x.get("title"), "artist": (x.get("performers") or [""])[0]} for x in ((canon.get(n) or {}).get("songs") or []) if isinstance(x, dict) and x.get("performers")][:12]
 
     def ask(pathname, params):
         time.sleep(1.1)                                            # the catalogue asks for at most one request a second
