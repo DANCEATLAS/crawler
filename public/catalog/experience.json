@@ -13,11 +13,11 @@
    "id": "names_a_song",
    "part": "music",
    "the_mentor": "names a real recording of this dance's music",
-   "have": 52,
+   "have": 50,
    "of": 131,
    "state": "counted",
    "in_the_library": {
-    "have": 181,
+    "have": 179,
     "of": 723
    }
   },
@@ -25,11 +25,11 @@
    "id": "three_songs",
    "part": "music",
    "the_mentor": "has three recordings to choose from",
-   "have": 16,
+   "have": 11,
    "of": 131,
    "state": "counted",
    "in_the_library": {
-    "have": 26,
+    "have": 20,
     "of": 723
    }
   },
@@ -37,11 +37,11 @@
    "id": "five_songs_for_a_playlist",
    "part": "music",
    "the_mentor": "has five recordings, enough for a first playlist",
-   "have": 11,
+   "have": 7,
    "of": 131,
    "state": "counted",
    "in_the_library": {
-    "have": 11,
+    "have": 8,
     "of": 723
    }
   },
@@ -49,11 +49,11 @@
    "id": "ten_songs_to_discover",
    "part": "music",
    "the_mentor": "has ten songs of the style to explore",
-   "have": 10,
+   "have": 7,
    "of": 131,
    "state": "counted",
    "in_the_library": {
-    "have": 10,
+    "have": 8,
     "of": 723
    }
   },
@@ -61,11 +61,11 @@
    "id": "the_performers_of_the_style",
    "part": "music",
    "the_mentor": "names the performers who made the style",
-   "have": 23,
+   "have": 10,
    "of": 131,
    "state": "counted",
    "in_the_library": {
-    "have": 23,
+    "have": 11,
     "of": 723
    }
   },
@@ -98,11 +98,11 @@
    "id": "knows_the_beat_of_the_song",
    "part": "music",
    "the_mentor": "dances and counts on the beat of that recording",
-   "have": 22,
+   "have": 23,
    "of": 131,
    "state": "counted",
    "in_the_library": {
-    "have": 50,
+    "have": 58,
     "of": 723
    }
   },
@@ -426,7 +426,7 @@
    "of": 131,
    "state": "counted",
    "in_the_library": {
-    "have": 449,
+    "have": 448,
     "of": 723
    }
   },
@@ -486,6 +486,7 @@
    "three_songs",
    "five_songs_for_a_playlist",
    "ten_songs_to_discover",
+   "the_performers_of_the_style",
    "may_play_it_itself",
    "knows_the_beat_of_the_song",
    "a_lesson_map",
@@ -532,6 +533,7 @@
    "a_next_dance"
   ],
   "bhangra-india": [
+   "ten_songs_to_discover",
    "may_play_it_itself",
    "a_lesson_map",
    "shares_words_of_movement",
@@ -762,14 +764,15 @@
    "ten_songs_to_discover",
    "the_performers_of_the_style",
    "may_play_it_itself",
-   "knows_the_beat_of_the_song",
    "what_goes_wrong",
    "on_the_map"
   ],
   "dabke": [
+   "names_a_song",
    "three_songs",
    "five_songs_for_a_playlist",
    "ten_songs_to_discover",
+   "the_performers_of_the_style",
    "may_play_it_itself",
    "knows_the_beat_of_the_song",
    "a_lesson_map",
@@ -778,6 +781,7 @@
    "a_next_dance"
   ],
   "dancehall-jamaica": [
+   "ten_songs_to_discover",
    "may_play_it_itself",
    "a_lesson_map",
    "on_the_map",
@@ -803,6 +807,7 @@
    "three_songs",
    "five_songs_for_a_playlist",
    "ten_songs_to_discover",
+   "the_performers_of_the_style",
    "may_play_it_itself",
    "knows_the_beat_of_the_song",
    "a_lesson_map",
@@ -842,8 +847,12 @@
    "ten_things_to_offer"
   ],
   "foxtrot-usa": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "ten_songs_to_discover",
    "the_performers_of_the_style",
    "may_play_it_itself",
+   "knows_the_beat_of_the_song",
    "on_the_map",
    "three_pictures"
   ],
@@ -988,6 +997,7 @@
   "hustle": [
    "five_songs_for_a_playlist",
    "ten_songs_to_discover",
+   "the_performers_of_the_style",
    "may_play_it_itself",
    "a_lesson_map",
    "on_the_map",
@@ -1058,7 +1068,9 @@
    "a_seated_version"
   ],
   "jumpstyle": [
+   "five_songs_for_a_playlist",
    "ten_songs_to_discover",
+   "the_performers_of_the_style",
    "may_play_it_itself",
    "a_lesson_map",
    "what_goes_wrong",
@@ -1177,6 +1189,7 @@
    "three_songs",
    "five_songs_for_a_playlist",
    "ten_songs_to_discover",
+   "the_performers_of_the_style",
    "may_play_it_itself",
    "shares_words_of_movement",
    "on_the_map"
@@ -1210,8 +1223,8 @@
    "three_songs",
    "five_songs_for_a_playlist",
    "ten_songs_to_discover",
+   "the_performers_of_the_style",
    "may_play_it_itself",
-   "knows_the_beat_of_the_song",
    "shares_words_of_movement",
    "on_the_map"
   ],
@@ -1227,9 +1240,11 @@
    "a_next_dance"
   ],
   "mambo": [
+   "three_songs",
    "five_songs_for_a_playlist",
    "ten_songs_to_discover",
    "may_play_it_itself",
+   "knows_the_beat_of_the_song",
    "shares_words_of_movement",
    "what_goes_wrong",
    "three_pictures"
@@ -1287,8 +1302,10 @@
    "three_pictures"
   ],
   "milonga": [
+   "three_songs",
    "five_songs_for_a_playlist",
    "ten_songs_to_discover",
+   "the_performers_of_the_style",
    "may_play_it_itself",
    "a_lesson_map",
    "what_goes_wrong",
@@ -1371,6 +1388,7 @@
    "three_songs",
    "five_songs_for_a_playlist",
    "ten_songs_to_discover",
+   "the_performers_of_the_style",
    "may_play_it_itself",
    "knows_the_beat_of_the_song",
    "on_the_map",
@@ -1430,6 +1448,8 @@
    "ten_things_to_offer"
   ],
   "peruvian-waltz": [
+   "three_songs",
+   "five_songs_for_a_playlist",
    "ten_songs_to_discover",
    "the_performers_of_the_style",
    "may_play_it_itself",
@@ -1565,8 +1585,8 @@
    "three_songs",
    "five_songs_for_a_playlist",
    "ten_songs_to_discover",
+   "the_performers_of_the_style",
    "may_play_it_itself",
-   "knows_the_beat_of_the_song",
    "on_the_map",
    "three_pictures"
   ],
@@ -1574,6 +1594,7 @@
    "three_songs",
    "five_songs_for_a_playlist",
    "ten_songs_to_discover",
+   "the_performers_of_the_style",
    "may_play_it_itself",
    "knows_the_beat_of_the_song",
    "a_lesson_map",
@@ -1627,6 +1648,7 @@
    "three_songs",
    "five_songs_for_a_playlist",
    "ten_songs_to_discover",
+   "the_performers_of_the_style",
    "may_play_it_itself",
    "knows_the_beat_of_the_song",
    "a_lesson_map",
@@ -1769,7 +1791,6 @@
   ],
   "swing": [
    "may_play_it_itself",
-   "knows_the_beat_of_the_song",
    "a_lesson_map",
    "shares_words_of_movement",
    "on_the_map"
@@ -1903,7 +1924,12 @@
    "three_pictures"
   ],
   "waltz": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "the_performers_of_the_style",
    "may_play_it_itself",
+   "knows_the_beat_of_the_song",
    "shares_words_of_movement",
    "on_the_map",
    "three_pictures"
