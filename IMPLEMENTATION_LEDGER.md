@@ -714,3 +714,13 @@ Pull request 47 was merged at 07:27 UTC through the owner's browser (23 files, 2
 
 **Free recordings, every night (2 December, 23:23 Japan time and after).** The owner answered the long-lead list: no people, automation only, verification by cross-reference; nobody is approached; music rights worked on daily. The list was rewritten to his word (`LEDGER.md`, "What takes months", items 3, 4 and 7). Built: `pipeline/free_music.py` and three tests (268 in all), stage `free_music` after `music` (pull request 60): candidates from Wikimedia Commons by licence, none offered until read.
 
+## 7 December 2026 — five nights read; the hunt for vulnerabilities; the drill
+
+**Read after five days away.** Every night and every crawl from 3 to 6 December ran by itself, with no error. The library: 1,561 dances listed, 1,117 researched, 961 published, 131 active-ready (97 on 2 December), 118 one item short; about 65 dances researched a night; 6.5 a night reach the line. The stages of 2 December ran every night: `near` 5,177 links; `survival` 5,551 things on record, and in five nights 112 films, 60 lessons, 21 pictures and 3 recordings left the door (43 of the 60 lessons were taken back for review by the machine's own check of identity); `films` 6 gone and still in the door; `bundle` 131; `free_music` 329 candidates for 90 dances; `music` 393 recordings found. The list of named and never researched dances stands near 160 while research takes about 65 a night: new pages name new dances. Pairs of pages for one dance rose from 31 to 48.
+
+**The owner's request** (`PRODUCT_VISION.md`, 7 December) and the register that answers it (`VULNERABILITIES.md`; `LEDGER.md`, rule 11 and open item 29).
+
+**Built:** `pipeline/experience.py` and two tests (270 in all, two time zones), in the night after `bundle`; the door's manifest names `experience.json`. Rehearsed on a copy: 30 lines, 14 with no data, 3 held by every ready dance.
+
+**The technology watch**, twelve days overdue, was done with sources: the music services' rules for developers, the free sources of a song's tempo, the state of figures that move, the display glasses of 2026, the protocol that connects data to agents, a second free engine, open data of dance venues, and the archiving of sources.
+

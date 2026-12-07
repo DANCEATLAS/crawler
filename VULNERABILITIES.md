@@ -1,0 +1,110 @@
+# What will break: the register of vulnerabilities
+
+_Opened 7 December 2026 at the owner's request. English, for the work; he is told the essence in the chat, in Hebrew._
+
+On 7 December he asked for "a very meticulous understanding of the vulnerabilities": the holes in the process that will show as "major hiccups" on the day the data is connected to BDF, and above all the research and the data sets that are being missed now and that will be expensive or impossible to catch up on later, because they take time. He asked that hunting for them become part of the process, and that the unknown be defined instead of waiting for him to name it.
+
+This file is that register. **Rule 11 of `LEDGER.md`: it is read at the start of every session, after "What takes months", and a hole is closed here only with the figure that shows it closed.**
+
+## How the holes are hunted (the tools)
+
+1. **The drill** (built 7 December; `pipeline/experience.py` → `public/catalog/experience.json`; every night, by rule, no cost). The scene he described is written as 30 lines, from "names a real recording" to "remembers the person". For every dance on the starting line the stage asks whether the data each line needs is there, and counts. A line nobody makes data for is counted at nothing and names what it waits for. First count, 131 ready dances: 14 of the 30 lines have no data at all; 3 lines are held by every dance; 7 more are held by fewer than half.
+2. **The simulated learner** (not built; next). Every night a free model plays a learner and asks a ready dance's mentor the questions a person asks; a second model answers from the bundle only; a third marks every answer that was not in the data. The count of questions the library cannot answer is the list of what to research. The same set of questions is the test any future platform must pass, which is what makes moving from one platform to another quick.
+3. **The watch on outside rules and tools** (done by hand 7 December; a tripwire is not built). The platforms change their rules without notice: Spotify changed what a small developer may do three times in two years. A nightly stage should keep a fingerprint of each rules page the plan leans on and say when one changed; once a month the technology watch answers a fixed list of questions with dates and sources (below).
+4. **The outside critic** (not built). What another assistant did for him by hand on 2 December: once a month a model of another family reads this register, the contracts and his own words, and proposes holes; they are added here as candidates and checked against the data before they count.
+5. **Reading by eye** (a standing rule): the first real run of every stage is read, a sample of what it kept and of what it threw away. On 2 December that is how a bare "can't" counted as a stuck learner was found, and a court hearing kept as music.
+
+## The register
+
+Each item: what the day needs, what the library has (7 December), the hole, whether a clock runs (data that cannot be made later, or a free source that may close), the free tool, and what is next.
+
+### A. Music: the first thing a person meets
+
+- **A1. The mentor can rarely name a song.** Has: a real recording found in the open catalogue for 45 of 131 ready dances; three for 3 dances; five, enough for a first playlist, for none. Hole: recordings are named by the writer, three at most, and never gathered by style. Tool: the music of a style as the open catalogues file it (Wikidata: works and performers by genre; MusicBrainz genres), by rule, twenty and more per style, each named by two sources before it counts. Clock: none; but it is the first line of the scene.
+- **A2. No recording has an address of its own.** Has: a search address on five services. Hole: no identifier (ISRC, the service's own id), so nothing can be opened, queued or put in a playlist. Tool: MusicBrainz holds ISRCs and links for the recordings the music stage already found. Clock: addresses die; the survival record should hold them.
+- **A3. The services' rules forbid the scene as he told it.** Read 7 December. Spotify's developer policy forbids synchronising sound recordings with any visual media, allows streaming only for Premium subscribers, bars commercial streaming integrations, and lists voice-enabled experiences among the uses it restricts; a new app serves 5 users, and more only for a registered business with a launched service and 250,000 monthly users. So BDF can neither play a song through Spotify, nor dance to it there, nor make a playlist in a person's Spotify account. Apple's MusicKit lets subscribers play the catalogue and create playlists inside another app or site (a paid developer membership; its licence must be read for the dancing figure before anything leans on it). YouTube's player must stay visible, with no background play and no separated sound (read 1 December). Amazon Music carries the same ban on synchronising with visual media. **What stays open:** a link, and a public playlist of our own that a person saves; the person plays the song on their own app and BDF listens and follows (live beat tracking exists and nothing is licensed); recordings BDF may play by itself (A6); music made for us or a catalogue licensed for apps, both later and the second paid. Clock: the rules move; see tool 3.
+- **A4. Nobody knows the beat of a song.** Has: a tempo range per dance, in words. Hole: no tempo, no beats, no sections per recording, so nothing can count or dance on the beat of a real song. Spotify closed its audio analysis to new apps on 27 November 2024. AcousticBrainz stopped in 2022; its data (CC0, by MusicBrainz id, with tempo) is frozen, still downloadable, and its site and API stay up "for now". **Tool, and a clock: take that data now for every recording the music stage finds.**
+- **A5. Nothing says which songs are not for a child.** The services mark explicit recordings; the library holds no mark. Follows A2.
+- **A6. Free recordings are unread.** 329 candidates for 90 of 310 dances asked; none read; the rule lets in spoken recordings. Next: `LEDGER.md` item 28.
+- **A7. The music stage's two faults** (the date kept; "feat.") are still open (`LEDGER.md` item 27).
+
+### B. Movement: what the person sees and does
+
+- **B1. There is no score of a step.** Has: a name and a count ("1-2-3-tap") for 131 dances, and sentences. Hole: nothing says, count by count, which foot, where, and where the weight is. A figure that dances, a voice that cues and a camera that checks all need that one thing. Tool: a score a person can read, filled from the studied lessons by two readers, and from two teachers where there are two. **Clock: a lesson that is gone cannot be read again** (6 films the service no longer knows; 60 of 741 lessons left the door in five nights, most by the machine's own re-checks).
+- **B2. No figure can dance these dances, and none will from nothing.** Read 7 December: real-time full-body motion is still called difficult in the research; dance generators are trained on a narrow range of genres and struggle with the style of a specific dance. Whatever engine comes will need the score (B1) and footage it may use as a reference; the library points to films it does not own. Tool: mark, per dance, the footage under a free licence (the footage stage already asks Wikimedia Commons) as usable for reference, and count it.
+- **B3. Nothing tells a camera what to look for.** What goes wrong is a sentence (95 dances). Follows B1: each mistake tied to a count and to something a camera can see.
+- **B4. The first "reality" is a voice.** Read 7 December: the display glasses of 2026 show a small single image suited to overlays, and both Meta's and Google's are only opening to outside apps. So the first BDF on a person's face is a voice in the ear and a line of text, not a figure. Every step must be teachable by voice alone, a word on each count. Has: what teachers say (127 dances), not tied to counts. Follows B1.
+- **B5. What is shown today may be gone tomorrow.** In five nights 112 of 2,372 films and 60 of 741 lessons left the door (about one in a hundred a night). The survival record sees it; the monthly snapshot keeps a copy of the catalogue; a bundle carries no version.
+- **B6. The ceiling** stands (`LEDGER.md`, "What takes months", item 2): a lesson is found for a minority of the listed dances, and the others need written descriptions.
+
+### C. Truth
+
+- **C1. The cross-reference machine is not built** ("What takes months", item 3): every sentence the mentor would say has one source at most, and no grade. The main build; B1 should be its first kind of statement.
+- **C2. A source can vanish and take the proof with it.** Claims keep a quote and an address; no archived copy is asked for. Tool: the Wayback Machine answers for free whether a page has a snapshot, and takes a request to save one (an account of his own gives the higher limit). Clock: yes.
+- **C3. One free engine does all the reading and writing.** If its free tier shrinks, the nights slow or stop. Read 7 December: GitHub Models is free for every account and can be called from a workflow with the workflow's own token; the free limits are small (about 150 requests a day for a small model, 8,000 tokens in). Enough for second readers of another family and for the critic. No step of his.
+- **C4. 48 pairs of pages are one dance**, 2 of them both on the starting line, so 131 ready dances are 129 at most. `audit` does not read the list.
+- **C5. 157 listed dances are named by their neighbours and not researched; 51 named dances are not on the list.** Research takes the first; the list refills as new pages name new dances. `discover` does not read the second.
+
+### D. The world
+
+- **D1. 11 of 131 ready dances have a place on the map.** The geography he asks for starts with a point. Tool: the dance's Wikidata item (known for all 131), by rule.
+- **D2. 55 of 131 have three pictures that may be shown.**
+- **D3. People, places, instruments and festivals are words in a paragraph.** The item that ties a dance to them is known and its links are not read. Tool: the same item, by rule: country, people, instruments, what it is part of.
+- **D4. No dance has its own words with their sound.** The spoken-word files on Wikimedia Commons that the free-music stage throws away are that. Tool: by rule.
+- **D5. Dress and setting are a paragraph**, not data a figure could wear.
+- **D6. No notes of care as data.** "Sacred" and "restricted" are marks; what must not be done, said or worn is not written per dance. He warned that peoples can be hurt. Tool: from the sources the research already reads.
+- **D7. No calendar.** When a dance is danced (a festival, a season) is not data; it is what would let the world be alive on a given day.
+
+### E. People
+
+- **E1. Nothing says where a dance is danced near a person.** OpenStreetMap has approved tags for dance venues, with the styles danced and whether teaching is offered. Tool: one question a month to the open map, kept with its date. **Clock: a history of where each style is danced cannot be rebuilt later.**
+- **E2. The mentor remembers nobody.** No learner's record, no talks kept, no place to keep them; the site may not ask for a sign-in (his rule of 21 November). The experience needs it. To prepare: what the record holds, in an open form that is ours and moves with us. His decision when.
+- **E3. A hub needs people**, and no data makes them. E1 and a list of where each style's people already gather are what can be prepared.
+- **E4. Children and the camera**: rules to be written before anyone is seen or heard.
+
+### F. The mentor itself
+
+- **F1. BDF has never been run, even in text.** Nobody knows which questions the bundles cannot answer. Tool 2. **Clock: a test set and its history are built over time.**
+- **F2. What BDF offers was not written down** until the drill's 30 lines ("do you want me to play it, show a move, explain, only listen, a playlist?").
+- **F3. No voice, no look.** Not now; when made, in open forms (glTF, VRM) so that they move between platforms.
+- **F4. The cost of a live minute is not known.** Minimalism means most of what is said is made beforehand; the bundle is that.
+
+### G. Independence
+
+- **G1. The data is already neutral**: plain files with contracts and a manifest.
+- **G2. The library has no face an agent can plug into.** Read 7 December: the Model Context Protocol is now under the Linux Foundation and is built into Claude, Copilot, Gemini and ChatGPT. A small server over the same files would let any of them use the library. A free tier exists; an account is his step. Not urgent.
+- **G3. The talks and the learner's record must be ours** (E2).
+- **G4. No tripwire on the rules** (tool 3).
+
+### H. The process
+
+- **H1. Views over time may not be kept**: the video service allows a copy for thirty days. "How long has it held" is therefore our own observation (the survival record), not the service's numbers.
+- **H2. The viral list** stands still since 16 November (`LEDGER.md` item 19).
+- **H3. The technology watch** was twelve days overdue; it now has fixed questions (below) and a month.
+
+## The order (clocks first)
+
+1. A4: take the tempo data from AcousticBrainz now.
+2. A1 and A2: the music of a style from the open catalogues, with identifiers.
+3. C1 with B1: the cross-reference machine, the step's score first.
+4. F1 with C3: the simulated learner, on a second free engine.
+5. D1 and D3: the map point and the world's links, by rule.
+6. C2: ask for snapshots of the sources.
+7. E1: places to dance, monthly.
+8. G4: the tripwire.
+
+## The technology watch: fixed questions, asked 7 December 2026
+
+| Question | Answer that day | Source |
+|---|---|---|
+| May a mentor play a streamed song and dance to it? | Spotify: no (no synchronising with visual media; Premium only; no commercial streaming integrations). Apple: playing and playlists for subscribers in another app; the licence to be read. | developer.spotify.com/policy; developer.spotify.com/policy/complying; developer.apple.com/musickit |
+| May a small company make playlists in a person's Spotify? | No: 5 users; more only for a registered business with 250,000 monthly users. | developer.spotify.com/documentation/web-api/concepts/quota-modes; Spotify community, "Updating the Criteria for Web API Extended Access" |
+| Who gives the beat of a song for free? | Spotify closed it to new apps (27 November 2024). AcousticBrainz: frozen, CC0, still there. | developer.spotify.com/blog/2024-11-27-changes-to-the-web-api; acousticbrainz.org |
+| Can a figure dance any dance, live? | No. Talking figures are products; full-body motion in real time is research; dance generators know few genres. | arxiv.org/abs/2512.13674; arxiv.org/abs/2405.03178; arxiv.org/abs/2502.18309 |
+| Where will BDF first stand in the world? | Display glasses with a small single image; Meta opened its display to outside apps in May 2026; Google's glasses come in 2026. | 9to5google.com (15 May 2026; 8 December 2025); engadget.com |
+| What connects data to any agent? | The Model Context Protocol, under the Linux Foundation since December 2025. | campustechnology.com (15 December 2025) |
+| Is there a second free engine? | GitHub Models, from the workflow's own token; small limits. | github.blog; docs.github.com/en/billing/concepts/product-billing/github-models |
+| Is there open data of where people dance? | OpenStreetMap: `leisure=dance`, `dance:style`, `dance:teaching`. | wiki.openstreetmap.org/wiki/Tag:leisure=dance |
+| Can a source be kept from vanishing? | The Wayback Machine's Save Page Now. | archive.org; the public notes of its API |
+
+Next watch: January 2027. Add a question whenever a plan starts to lean on somebody else's rules.
