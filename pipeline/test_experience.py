@@ -21,7 +21,7 @@ class Drill(unittest.TestCase):
         self.assertEqual((row["a_score_of_the_step"]["state"], row["a_score_of_the_step"]["have"], row["a_score_of_the_step"]["of"]), ("not made yet", 0, 2))
         self.assertIn("count by count", row["a_score_of_the_step"]["waits_for"])
         self.assertNotIn("waits_for", row["names_a_song"])
-        self.assertEqual(lacks["kolo"], ["five_songs_for_a_playlist", "ten_songs_to_discover", "the_performers_of_the_style", "may_play_it_itself", "knows_the_beat_of_the_song", "shares_words_of_movement", "ten_things_to_offer"])        # a candidate nobody has read is not music the mentor may play
+        self.assertEqual(lacks["kolo"], ["five_songs_for_a_playlist", "ten_songs_to_discover", "the_performers_of_the_style", "may_play_it_itself", "tempo_with_a_second_witness", "knows_the_beat_of_the_song", "counts_as_two_teachers_count", "shares_words_of_movement", "ten_things_to_offer"])        # a candidate nobody has read is not music the mentor may play
         self.assertIn("counted_steps", lacks["oro"])                                               # steps with no count are not counted steps
         self.assertNotIn("a_score_of_the_step", lacks["oro"])                                      # a line nobody makes is the library's hole, not this dance's
 
