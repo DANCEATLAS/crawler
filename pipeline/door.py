@@ -57,6 +57,7 @@ FILES = (("manifest.json", "da_manifest_v1", "where to start: every file, its co
          ("experience.json", "da_experience_v1", "the scene the library exists for, line by line, and how many ready dances hold the data each line needs; the holes, counted"),
          ("moves.json", "da_moves_v1", "the words of movement that teachers of at least five dances share, and for each: steps across dances with their counts, what teachers say, what goes wrong, the pictures they use; a way in by word, made by rule from the studied lessons"),
          ("crossref.json", "da_crossref_v1", "statements compared across witnesses that do not depend on each other, by rule: how teachers of different channels count a dance aloud, and how fast its music is by its research and by measured recordings; each with who holds it and who says otherwise"),
+         ("music_cards.json", "da_music_cards_v1", "the index of the music cards (m/<slug>.json, da_music_card_v1): what a maker of teaching music must know about each style, point by point with its witnesses, and for each point how many dances hold it by two witnesses, by one, or not at all"),
          ("near.json", "da_near_v1", "for every researched dance: the dances near it with the reasons, a first measure of how easy it is to begin, and what the library still lacks"),
          ("retired.json", "", "entries that were removed or merged, and where they went"),
          ("episodes.json", "dw_episodes_v1", "draft scripts per dance (a presentation asset, not proof of readiness)"),

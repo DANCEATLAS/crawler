@@ -610,7 +610,11 @@ class TeachingResearchTests(Project):
         # 30 November 2026: the owner's new topics (movement directors) come before everything that was still waiting, in the order given
         before = {k: {"status": "ok", "written_at": "2026-11-21T20:00:00Z"} for k in teaching.FIRST_TOPICS if k not in teaching.MOVEMENT_TOPICS}
         self.assertEqual([i[0] for i in teaching.pick_science(before, 3, dt.date(2026, 11, 30))], list(teaching.MOVEMENT_TOPICS[:3]))
-        self.assertEqual(([k for _, _, ks in teaching.STRANDS for k in ks if k in teaching.MOVEMENT_TOPICS], teaching.STRANDS[-1][0]), (list(teaching.MOVEMENT_TOPICS), "embody"))
+        self.assertEqual(([k for _, _, ks in teaching.STRANDS for k in ks if k in teaching.MOVEMENT_TOPICS], teaching.STRANDS[-2][0]), (list(teaching.MOVEMENT_TOPICS), "embody"))
+        # 7 December 2026: music as a teaching instrument comes before everything that was still waiting, after the topics of 30 November
+        before7 = {k: {"status": "ok", "written_at": "2026-11-30T20:00:00Z"} for k in teaching.FIRST_TOPICS if k not in teaching.MUSIC_TOPICS}
+        self.assertEqual([i[0] for i in teaching.pick_science(before7, 3, dt.date(2026, 12, 7))], list(teaching.MUSIC_TOPICS[:3]))
+        self.assertEqual((teaching.STRANDS[-1][0], list(teaching.STRANDS[-1][2])), ("music", list(teaching.MUSIC_TOPICS)))
         # his searches of that day follow those of 21 November: the count of first searches done is kept, so none is asked twice
         asked30, state30 = [], {"paper_first": 10, "paper_search": 4}
         with patch.object(teaching, "europe_pmc", side_effect=lambda q, n=20: asked30.append(q) or []):
