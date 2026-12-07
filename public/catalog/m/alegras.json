@@ -1,0 +1,286 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "alegras",
+ "name": "Alegrías",
+ "on_the_starting_line": false,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 2,
+  "one_witness": 16,
+  "missing": 11
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "one witness",
+   "value": "Alegrías",
+   "witnesses": [
+    "one catalogue"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Spain, Europe",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A lively, major-key flamenco form characterized by rapid rhythmic cycles and expressive, elaborate vocal lines.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at 120-170",
+   "witnesses": [
+    "the dance's research"
+   ],
+   "beats_a_minute": [
+    120,
+    170
+   ],
+   "measured": [
+    184.6
+   ],
+   "say_otherwise": 1
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "12-beat cycle",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to twelve",
+   "witnesses": [
+    "the teacher ASAMI, in a filmed lesson",
+    "the teacher Estudio Flamenco Sevilla, in a filmed lesson"
+   ],
+   "count": 12,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "1 2 [3] 4 5 [6] 7 [8] 9 [10] 11 [12]",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Marcaje básico",
+     "counts": "7-8-9-10-1-2",
+     "teacher": "Estudio Flamenco Sevilla",
+     "lesson": "Cl7ooXEwsho"
+    },
+    {
+     "step": "Marcaje (marking steps)",
+     "counts": "12 counts",
+     "teacher": "ASAMI",
+     "lesson": "ooI9KQU-eTo"
+    },
+    {
+     "step": "Remate de zapateado",
+     "counts": "12-beat cycle",
+     "teacher": "Estudio Flamenco Sevilla",
+     "lesson": "vJV8QJSLAj4"
+    }
+   ],
+   "witnesses": [
+    "the teacher ASAMI, in a filmed lesson",
+    "the teacher Estudio Flamenco Sevilla, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "e4291210-9602-4c09-ba75-dbb2ccaa71c0"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Flamenco guitar",
+    "Voice"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Festive, often including 'tiriti, tran, tran' refrains",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "one witness",
+   "value": {
+    "major": 1,
+    "minor": 0,
+    "keys": {
+     "G major": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Cantiñas",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "one witness",
+   "value": {
+    "shortest": 207,
+    "middle": 207,
+    "longest": 207
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "one witness",
+   "value": [
+    {
+     "title": "Coquinas",
+     "performer": "Estrella Morente",
+     "musicbrainz": "e4291210-9602-4c09-ba75-dbb2ccaa71c0",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Mar amargo",
+     "performer": "Camarón de la Isla",
+     "musicbrainz": "69b7672e-90dd-45f3-b68e-f10ea598a7d8",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 5
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "accent it goes",
+     "teachers": 1
+    },
+    {
+     "call": "change direction",
+     "teachers": 1
+    },
+    {
+     "call": "Golpe, tacón, planta",
+     "teachers": 1
+    },
+    {
+     "call": "Paso delante",
+     "teachers": 1
+    },
+    {
+     "call": "Paso detrás",
+     "teachers": 1
+    },
+    {
+     "call": "Y giro",
+     "teachers": 1
+    },
+    {
+     "call": "Y un dos",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Spain, Europe",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

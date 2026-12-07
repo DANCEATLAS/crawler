@@ -1,0 +1,198 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "grand-pas",
+ "name": "Grand pas",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 0,
+  "one_witness": 9,
+  "missing": 20
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": true
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "France, Europe",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Orchestral music designed to support the distinct phases of the dance, from the slow, lyrical Adage to the rapid, technical Coda.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "missing"
+  },
+  "meter": {
+   "state": "missing"
+  },
+  "counted": {
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Ballet For All, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "missing"
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "one witness",
+   "value": [
+    {
+     "step": "demi-plie",
+     "counts": "5-6-7-8",
+     "teacher": "Ballet For All",
+     "lesson": "XVJCB0wOZ1s"
+    },
+    {
+     "step": "pas de bourree",
+     "counts": "1-2-3",
+     "teacher": "Ballet For All",
+     "lesson": "XVJCB0wOZ1s"
+    },
+    {
+     "step": "releve",
+     "counts": "various",
+     "teacher": "Ballet For All",
+     "lesson": "XVJCB0wOZ1s"
+    }
+   ],
+   "witnesses": [
+    "the teacher Ballet For All, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Orchestra"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "not applicable",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Suite",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "missing"
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "demi-plie",
+     "teachers": 1
+    },
+    {
+     "call": "fifth position",
+     "teachers": 1
+    },
+    {
+     "call": "pas de bourree",
+     "teachers": 1
+    },
+    {
+     "call": "releve",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "missing"
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "France, Europe",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

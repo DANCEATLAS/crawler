@@ -1,0 +1,239 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "foxtrot-usa",
+ "name": "Foxtrot",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 1,
+  "one_witness": 11,
+  "missing": 17
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "one witness",
+   "value": "Foxtrot",
+   "witnesses": [
+    "one catalogue"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "United States, North America",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A steady, flowing big band sound with a clear 4/4 pulse that supports long, gliding steps.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "missing"
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "missing"
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Slow (2 counts), Quick (1 count), Quick (1 count)",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Foxtrot Basic",
+     "counts": "slow-slow-quick-quick",
+     "teacher": "Social Dance Online",
+     "lesson": "RYWZYILLxfI"
+    },
+    {
+     "step": "Promenade Basic",
+     "counts": "slow-slow-quick-quick",
+     "teacher": "Social Dance Online",
+     "lesson": "RYWZYILLxfI"
+    },
+    {
+     "step": "Promenade with an Underarm Turn",
+     "counts": "slow-slow-quick-quick",
+     "teacher": "Social Dance Online",
+     "lesson": "RYWZYILLxfI"
+    },
+    {
+     "step": "Quarter Turn to Right and Quarter Turn to Left",
+     "counts": "ssqq",
+     "teacher": "Egils Smagris",
+     "lesson": "j2s9t0Ek960"
+    },
+    {
+     "step": "Natural Pivot Turn",
+     "counts": "ssqq",
+     "teacher": "Egils Smagris",
+     "lesson": "j2s9t0Ek960"
+    },
+    {
+     "step": "Promenade",
+     "counts": "ssqq",
+     "teacher": "Egils Smagris",
+     "lesson": "j2s9t0Ek960"
+    }
+   ],
+   "witnesses": [
+    "the teacher Egils Smagris, in a filmed lesson",
+    "the teacher Passion4dancing, in a filmed lesson",
+    "the teacher Social Dance Online, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Big band orchestra"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Usually vocal",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Big band jazz",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "one witness",
+   "value": [
+    {
+     "title": "Rock Around the Clock",
+     "performer": "Bill Haley and His Comets",
+     "musicbrainz": "06f4fba5-bf78-44ef-be00-34a2e3237658",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 6
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Apply pressure",
+     "teachers": 1
+    },
+    {
+     "call": "Quick quick",
+     "teachers": 1
+    },
+    {
+     "call": "side together",
+     "teachers": 1
+    },
+    {
+     "call": "Slow",
+     "teachers": 1
+    },
+    {
+     "call": "Walk forward",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "missing"
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "United States, North America",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

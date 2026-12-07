@@ -1,0 +1,295 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "milonga",
+ "name": "Milonga",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 3,
+  "one_witness": 15,
+  "missing": 11
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "held",
+   "value": "Milonga",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "a work's own title"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Argentina, South America",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "An upbeat, double-time rhythmic pulse with a waltz-like accentuation on the earlier beats, driven by crisp guitar strumming or rhythmic bandoneon staccato.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at about 74 beats a minute (or half, or double)",
+   "witnesses": [
+    "a measure of Milonga sentimental, Francisco Canaro"
+   ],
+   "beats_a_minute": [
+    68,
+    80
+   ],
+   "measured": [
+    147.4
+   ],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "2/4 or 4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Danceflow, in a filmed lesson"
+   ],
+   "count": 4,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "3 + 3 + 2 across eight rhythmic figures",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "one witness",
+   "value": [
+    {
+     "step": "forward and backward step",
+     "counts": "1-2-3-4",
+     "teacher": "Danceflow",
+     "lesson": "E5HjwTNI3cI"
+    },
+    {
+     "step": "square",
+     "counts": "1-2-3-4",
+     "teacher": "Danceflow",
+     "lesson": "E5HjwTNI3cI"
+    },
+    {
+     "step": "square with turning",
+     "counts": "1-2-3-4",
+     "teacher": "Danceflow",
+     "lesson": "E5HjwTNI3cI"
+    }
+   ],
+   "witnesses": [
+    "the teacher Danceflow, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "db1014b4-484c-4f98-9dac-7734bd31524c"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "guitar",
+    "bandoneón",
+    "piano",
+    "percussion"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "expressive narrative singing, often conversational or payada-derived",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "one witness",
+   "value": {
+    "major": 0,
+    "minor": 1,
+    "keys": {
+     "F# minor": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "strophic song form or instrumental tango orchestra arrangement",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "one witness",
+   "value": {
+    "shortest": 192,
+    "middle": 192,
+    "longest": 192
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Milonga sentimental",
+     "by": null,
+     "year": "1931",
+     "wikidata": "Q2835631",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Milonga de Martín Fierro",
+     "by": null,
+     "year": null,
+     "wikidata": "Q124143974",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Milonga triste",
+     "by": null,
+     "year": "1929",
+     "wikidata": "Q65953584",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Milonga sentimental",
+     "performer": "Francisco Canaro",
+     "musicbrainz": "db1014b4-484c-4f98-9dac-7734bd31524c",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    },
+    {
+     "title": "Silueta porteña",
+     "performer": "Juan d’Arienzo",
+     "musicbrainz": "141bb064-75af-4a08-83d8-7e752695949d",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 6
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "change the angle",
+     "teachers": 1
+    },
+    {
+     "call": "change your weight",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "missing"
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Argentina, South America",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

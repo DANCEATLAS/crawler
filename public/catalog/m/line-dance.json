@@ -1,0 +1,225 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "line-dance",
+ "name": "Line dance",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 2,
+  "one_witness": 7,
+  "missing": 20
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": true
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "United States, Global",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Music is chosen for its suitability to a repeating, rhythmic step sequence, spanning genres from country to pop and disco.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "missing"
+  },
+  "meter": {
+   "state": "missing"
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Ben Murphy, in a filmed lesson",
+    "the teacher Bizzy Boom, in a filmed lesson",
+    "the teacher Line Dance with Coral, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Repeating sequences, often 32, 48, or 64 counts.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Fan motion / Heels and Toes",
+     "counts": "1-2-3-4",
+     "teacher": "Line Dance with Coral",
+     "lesson": "EAP1E-B5qk8"
+    },
+    {
+     "step": "Alternating Heels and Toes",
+     "counts": "5-6-7-8",
+     "teacher": "Line Dance with Coral",
+     "lesson": "EAP1E-B5qk8"
+    },
+    {
+     "step": "Step Kick Step Touch",
+     "counts": "1-2-3-4",
+     "teacher": "Line Dance with Coral",
+     "lesson": "EAP1E-B5qk8"
+    },
+    {
+     "step": "Grapevine",
+     "counts": "1-2-3-4",
+     "teacher": "Line Dance with Coral",
+     "lesson": "EAP1E-B5qk8"
+    },
+    {
+     "step": "Section 1 steps",
+     "counts": "1-2-3-4 5-6-7-8",
+     "teacher": "Bizzy Boom",
+     "lesson": "XhW9TnfiOoQ"
+    },
+    {
+     "step": "Section 2 weave",
+     "counts": "5 and 6 and 7 and 8 and",
+     "teacher": "Bizzy Boom",
+     "lesson": "XhW9TnfiOoQ"
+    }
+   ],
+   "witnesses": [
+    "the teacher Bizzy Boom, in a filmed lesson",
+    "the teacher Line Dance with Coral, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "missing"
+  },
+  "voice": {
+   "state": "missing"
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "missing"
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "one witness",
+   "value": [
+    {
+     "title": "Electric Boogie",
+     "performer": "Marcia Griffiths",
+     "musicbrainz": "afbad235-6438-4d43-8162-5f19e17bb322",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Achy Breaky Heart",
+     "performer": "Billy Ray Cyrus",
+     "musicbrainz": "126ddcb5-fb44-41d8-a3e8-2fcc8d0f96c4",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Right, left, right",
+     "teachers": 1
+    },
+    {
+     "call": "Step by step",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "United States, Global",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

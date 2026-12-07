@@ -1,0 +1,210 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "courante",
+ "name": "Courante",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 2,
+  "one_witness": 10,
+  "missing": 17
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": true
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "historical",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "France and Italy, Europe",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A triple-meter texture beginning on an upbeat, characterized by shifting metrical accents, graceful counterpoint, and an interplay between solemn dignity and buoyant forward momentum.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "missing"
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "Triple metre (typically 3/2 or 6/4 for French; 3/4 or 3/8 for Italian)",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Lesley Strachan, in a filmed lesson",
+    "the teacher Winchester Baroque Dancers, in a filmed lesson"
+   ],
+   "count": 4,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Upbeat entry (levée) followed by metric ambiguities and hemiolas across bar lines",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Pas Coupe",
+     "counts": "1-2",
+     "teacher": "Winchester Baroque Dancers",
+     "lesson": "qCcSG37KDDQ"
+    },
+    {
+     "step": "Tonde Courante",
+     "counts": "1",
+     "teacher": "Winchester Baroque Dancers",
+     "lesson": "qCcSG37KDDQ"
+    },
+    {
+     "step": "Demi Jete",
+     "counts": "1",
+     "teacher": "Winchester Baroque Dancers",
+     "lesson": "qCcSG37KDDQ"
+    },
+    {
+     "step": "Temps de Courante",
+     "counts": "1-2-3-4 and 1-2-3-4",
+     "teacher": "Lesley Strachan",
+     "lesson": "yzMREFY9XNQ"
+    }
+   ],
+   "witnesses": [
+    "the teacher Lesley Strachan, in a filmed lesson",
+    "the teacher Winchester Baroque Dancers, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "violins",
+    "harpsichord",
+    "lute"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Instrumental",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Binary form with two repeated sections",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "missing"
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 6
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Straighten both legs",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "France and Italy, Europe",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

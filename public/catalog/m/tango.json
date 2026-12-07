@@ -1,0 +1,644 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "tango",
+ "name": "Tango",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 9,
+  "one_witness": 10,
+  "missing": 10
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "held",
+   "value": "Tango",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Argentina, South America",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Played by an orquesta típica featuring a prominent section of bandoneons, a string section, and a rhythm section with piano and double bass, characterized by syncopated habanera rhythms.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at about 101 beats a minute (or half, or double)",
+   "witnesses": [],
+   "beats_a_minute": [
+    93,
+    109
+   ],
+   "measured": [
+    84.3,
+    117.3
+   ],
+   "say_otherwise": 2
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "2/4 or 4/4 time",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Helen Wang Tango, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "habanera or syncopated rhythmic pattern",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "one witness",
+   "value": [
+    {
+     "step": "side step",
+     "counts": "1-2",
+     "teacher": "Helen Wang Tango",
+     "lesson": "qrdE4jqXq_k"
+    },
+    {
+     "step": "forward step",
+     "counts": "1-2",
+     "teacher": "Helen Wang Tango",
+     "lesson": "qrdE4jqXq_k"
+    },
+    {
+     "step": "back step",
+     "counts": "1-2",
+     "teacher": "Helen Wang Tango",
+     "lesson": "qrdE4jqXq_k"
+    },
+    {
+     "step": "box step (baldosas)",
+     "counts": "1-8",
+     "teacher": "Helen Wang Tango",
+     "lesson": "qrdE4jqXq_k"
+    }
+   ],
+   "witnesses": [
+    "the teacher Helen Wang Tango, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "held",
+   "value": 2,
+   "witnesses": [
+    "a measure of the sound of 2 recordings by 2 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "d29e660b-dcd3-4127-8fe1-73cb9f5433e9",
+    "f54eda02-e150-47a7-82e0-945f01c63332"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "bandoneón",
+    "violin",
+    "guitar",
+    "flute",
+    "piano",
+    "double bass"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "missing"
+  },
+  "key_and_mode": {
+   "state": "held",
+   "value": {
+    "major": 0,
+    "minor": 2,
+    "keys": {
+     "D minor": 2
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 2 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "missing"
+  },
+  "length": {
+   "state": "held",
+   "value": {
+    "shortest": 212,
+    "middle": 217,
+    "longest": 222
+   },
+   "witnesses": [
+    "the length of 2 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Por una cabeza",
+     "by": "Carlos Gardel",
+     "year": "1935",
+     "wikidata": "Q289833",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "La cumparsita",
+     "by": "Carlos Gardel",
+     "year": "1916",
+     "wikidata": "Q765883",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "A media luz",
+     "by": "Carlos Gardel",
+     "year": "1925",
+     "wikidata": "Q11684073",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Jalousie 'Tango Tzigane'",
+     "by": "Billy Fury",
+     "year": null,
+     "wikidata": "Q1996811",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "El día que me quieras",
+     "by": "Carlos Gardel",
+     "year": "1935",
+     "wikidata": "Q3942947",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Caminito",
+     "by": "Carlos Gardel",
+     "year": "1926",
+     "wikidata": "Q5026770",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Mi Buenos Aires querido",
+     "by": "Carlos Gardel",
+     "year": "1934",
+     "wikidata": "Q1571067",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Volver",
+     "by": "Carlos Gardel",
+     "year": "1934",
+     "wikidata": "Q11901890",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Cambalache",
+     "by": "Sofía Bozán",
+     "year": "1934",
+     "wikidata": "Q46205",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Cell Block Tango",
+     "by": "Gwen Verdon",
+     "year": null,
+     "wikidata": "Q17083080",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "La última curda",
+     "by": "Edmundo Rivero",
+     "year": "1956",
+     "wikidata": "Q11515601",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Mano a mano",
+     "by": "Adriana Varela",
+     "year": null,
+     "wikidata": "Q5991608",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Vuelvo al Sur",
+     "by": "Roberto Goyeneche",
+     "year": "1988",
+     "wikidata": "Q4016601",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "In-tango",
+     "by": "In-Grid",
+     "year": "2003",
+     "wikidata": "Q16847961",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Tango-Études",
+     "by": null,
+     "year": null,
+     "wikidata": "Q110494895",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
+  },
+  "performers": {
+   "state": "held",
+   "value": [
+    {
+     "name": "Astor Piazzolla",
+     "musicbrainz": "e280268a-a5ab-4bb0-be4d-ec470ca59131",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Carlos Gardel",
+     "musicbrainz": "bb54817c-6829-4ccc-bc58-030abb85c583",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Adriana Varela",
+     "musicbrainz": "61ba9eed-0fe9-499b-8dbe-88a7d7c1ff27",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Astor Piazzolla y su Quinteto Tango Nuevo",
+     "musicbrainz": "d2f6d6d9-f45d-47bb-a48e-1943ee93f456",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Edmundo Rivero",
+     "musicbrainz": "1da92d89-9dc3-4dd4-be61-a485f4b4fbdd",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Roberto Firpo",
+     "musicbrainz": "af9b9909-23ec-42cc-a386-338d157ca5a4",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Roberto Goyeneche",
+     "musicbrainz": "03da2ea1-bf64-4052-a15e-d18c6f9f637a",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Tanghetto",
+     "musicbrainz": "dcb94bff-31f9-4334-aac9-797a235f589e",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Osvaldo Pugliese",
+     "musicbrainz": "813a79f0-1878-466a-831b-cec332ba510c",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Richard Galliano",
+     "musicbrainz": "8581affe-38e6-4659-b81b-6058ff40cf45",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Aníbal Troilo",
+     "musicbrainz": "9a7f8969-387f-4161-b643-4b0e733f8d64",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Carlos Di Sarli",
+     "musicbrainz": "c48308eb-1419-4021-bb84-527ead30722d",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Edgardo Donato",
+     "musicbrainz": "e87d5ed5-5b1c-4689-a956-15a7a1635948",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Enrique Rodríguez",
+     "musicbrainz": "c5b06e43-35c6-4301-8573-cf647569e71d",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Florindo Sassone",
+     "musicbrainz": "ed655a6a-d466-4349-823b-c724e478e987",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
+  },
+  "albums": {
+   "state": "held",
+   "value": [
+    {
+     "title": "The Rough Dancer and the Cyclical Night (Tango Apasionado)",
+     "by": "Astor Piazzolla",
+     "year": "1988",
+     "wikidata": "Q113945880",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "El Miedo a la Libertad",
+     "by": "Tanghetto",
+     "year": "2008",
+     "wikidata": "Q5351592",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Emigrante",
+     "by": "Tanghetto",
+     "year": "2003",
+     "wikidata": "Q5371110",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Hybrid Tango",
+     "by": "Tanghetto",
+     "year": "2004",
+     "wikidata": "Q5953146",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Incidental Tango",
+     "by": "Tanghetto",
+     "year": "2012",
+     "wikidata": "Q20926321",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "El Tango",
+     "by": "Astor Piazzolla",
+     "year": "1965",
+     "wikidata": "Q110910886",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Le Grand Tango",
+     "by": "Quinteto Astor Piazzolla",
+     "year": "2026",
+     "wikidata": "Q142274254",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Old World Tangos Vol. 3 – Polskie tango 1929-1939",
+     "by": "various artists",
+     "year": "2005",
+     "wikidata": "Q11822908",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Tango",
+     "by": "Julio Iglesias",
+     "year": "1996",
+     "wikidata": "Q3980846",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Entre tangos y mariachi",
+     "by": "Rocío Dúrcal",
+     "year": "2001",
+     "wikidata": "Q5834421",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
+  },
+  "recordings": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Por una cabeza",
+     "performer": "Carlos Gardel",
+     "musicbrainz": "0aed39cc-4c7e-4eee-a3a2-625fca0d0668",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "La cumparsita",
+     "performer": "Carlos Gardel",
+     "musicbrainz": "69432151-cc5d-4942-b481-b2682f754fba",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "A media luz",
+     "performer": "Carlos Gardel",
+     "musicbrainz": "edc40414-a904-4d0e-b219-c1278526d8df",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "El día que me quieras",
+     "performer": "Carlos Gardel",
+     "musicbrainz": "0059e626-942b-42d3-83f7-dafd3135452a",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Caminito",
+     "performer": "Carlos Gardel",
+     "musicbrainz": "693cfe65-438d-4d69-9ae7-16cd165fa108",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Mi Buenos Aires querido",
+     "performer": "Carlos Gardel",
+     "musicbrainz": "0686ea90-f3e5-4966-abec-b1d2a253e43b",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Volver",
+     "performer": "Carlos Gardel",
+     "musicbrainz": "bcbf7d2e-6542-4e1f-a4c6-a19794715054",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "La última curda",
+     "performer": "Edmundo Rivero",
+     "musicbrainz": "d29e660b-dcd3-4127-8fe1-73cb9f5433e9",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Mano a mano",
+     "performer": "Adriana Varela",
+     "musicbrainz": "f54eda02-e150-47a7-82e0-945f01c63332",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 6
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "collect your legs",
+     "teachers": 1
+    },
+    {
+     "call": "side step",
+     "teachers": 1
+    },
+    {
+     "call": "slide to close",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "held",
+   "value": [
+    "major or minor as the style's recordings are",
+    "its length is that of real pieces"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Argentina, South America",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

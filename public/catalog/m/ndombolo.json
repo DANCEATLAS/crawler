@@ -1,0 +1,208 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "ndombolo",
+ "name": "Ndombolo",
+ "on_the_starting_line": false,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 2,
+  "one_witness": 8,
+  "missing": 19
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": false
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "DR Congo, Central Africa",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Driven by electric guitars, a driving drum kit, and the rhythmic vocal animations of the atalaku, creating an exuberant dance-oriented sebene segment.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "missing"
+  },
+  "meter": {
+   "state": "missing"
+  },
+  "counted": {
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher BrothaEnock, in a filmed lesson"
+   ],
+   "count": 4,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "missing"
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Akalebor legs",
+     "counts": "and-1-and-2",
+     "teacher": "BrothaEnock",
+     "lesson": "hqporZvRQ1M"
+    },
+    {
+     "step": "Akalebor arms",
+     "counts": "and-1-and-2",
+     "teacher": "BrothaEnock",
+     "lesson": "hqporZvRQ1M"
+    },
+    {
+     "step": "Hip Rotation",
+     "counts": "forwards, left, backwards, right",
+     "teacher": "Afro Dance",
+     "lesson": "rz7x3j7UKCg"
+    }
+   ],
+   "witnesses": [
+    "the teacher Afro Dance, in a filmed lesson",
+    "the teacher BrothaEnock, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "electric guitars",
+    "drum kit"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "lead and backing vocals, atalaku's animations",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "générique songs",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Ndombolo",
+     "performer": "J.B. Mpiana",
+     "musicbrainz": "c2807d86-52ff-43cb-8eeb-317bd3693e58",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    },
+    {
+     "title": "Loi",
+     "performer": "Koffi Olomidé",
+     "musicbrainz": "8ff374d2-e13b-429b-adbf-917b754d6ea2",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Bend your knees",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "missing"
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "DR Congo, Central Africa",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

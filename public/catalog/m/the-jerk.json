@@ -1,0 +1,209 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "the-jerk",
+ "name": "The Jerk",
+ "on_the_starting_line": false,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 5,
+  "one_witness": 5,
+  "missing": 19
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": false
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "United States, North America",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Upbeat rhythm and blues characterized by a driving, danceable pulse suitable for sudden, jerky movements.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at about 112 beats a minute (or half, or double)",
+   "witnesses": [],
+   "beats_a_minute": [
+    103,
+    121
+   ],
+   "measured": [
+    93.6,
+    129.9
+   ],
+   "say_otherwise": 2
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "missing"
+  },
+  "rhythm_cell": {
+   "state": "missing"
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "missing"
+  },
+  "beat_grids": {
+   "state": "held",
+   "value": 2,
+   "witnesses": [
+    "a measure of the sound of 2 recordings by 2 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "2b187229-9003-468f-9696-9a108386fcf8",
+    "4caae608-3a6b-403f-b37e-271c5efe802a"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "missing"
+  },
+  "voice": {
+   "state": "missing"
+  },
+  "key_and_mode": {
+   "state": "held",
+   "value": {
+    "major": 2,
+    "minor": 0,
+    "keys": {
+     "A# major": 1,
+     "F major": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 2 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "missing"
+  },
+  "length": {
+   "state": "held",
+   "value": {
+    "shortest": 153,
+    "middle": 159,
+    "longest": 165
+   },
+   "witnesses": [
+    "the length of 2 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "held",
+   "value": [
+    {
+     "title": "The Jerk",
+     "performer": "The Larks",
+     "musicbrainz": "2b187229-9003-468f-9696-9a108386fcf8",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    },
+    {
+     "title": "Come On Do the Jerk",
+     "performer": "The Miracles",
+     "musicbrainz": "4caae608-3a6b-403f-b37e-271c5efe802a",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Cool Jerk",
+     "performer": "The Capitols",
+     "musicbrainz": "00f50cc6-45cc-4d80-b859-2e7506e6583c",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "missing"
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "held",
+   "value": [
+    "major or minor as the style's recordings are",
+    "its length is that of real pieces"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "United States, North America",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

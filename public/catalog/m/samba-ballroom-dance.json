@@ -1,0 +1,271 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "samba-ballroom-dance",
+ "name": "Samba (ballroom dance)",
+ "on_the_starting_line": false,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 2,
+  "one_witness": 15,
+  "missing": 12
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": false
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Brazil, Global",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Lively 2/4 or 4/4 Latin ballroom music characterized by sharp syncopated percussion pulses supporting structured partner dance figures.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "held",
+   "value": "its music runs at 48-52 bars per minute (96-104 BPM in 2/4 time)",
+   "witnesses": [
+    "the dance's research",
+    "a measure of Love Is in the Air, John Paul Young"
+   ],
+   "beats_a_minute": [
+    48,
+    104
+   ],
+   "measured": [
+    123.0
+   ],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "2/4 or 4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher Dance Tudo - Rodrigo Scherer, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 1
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Quarter-beat syncopation ('1 a 2') with quick weight changes",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Samba basic step",
+     "counts": "1-2",
+     "teacher": "Sambaliscious",
+     "lesson": "RGN5UJTP-0U"
+    },
+    {
+     "step": "Samba arms",
+     "counts": "1-2",
+     "teacher": "Sambaliscious",
+     "lesson": "RGN5UJTP-0U"
+    },
+    {
+     "step": "Samba no pé basic weight transfer",
+     "counts": "1",
+     "teacher": "Dance Tudo - Rodrigo Scherer",
+     "lesson": "ZkC_EjZl9z0"
+    },
+    {
+     "step": "Trás-frente-trás",
+     "counts": "1-2-3",
+     "teacher": "Dance Tudo - Rodrigo Scherer",
+     "lesson": "ZkC_EjZl9z0"
+    }
+   ],
+   "witnesses": [
+    "the teacher Dance Tudo - Rodrigo Scherer, in a filmed lesson",
+    "the teacher Sambaliscious, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "edbb26dd-f5a9-45e1-a74d-fd6dacdf56c0"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Percussion",
+    "Brass",
+    "Guitar"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Vibrant, rhythmic accompaniment or instrumental Latin orchestra",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "one witness",
+   "value": {
+    "major": 1,
+    "minor": 0,
+    "keys": {
+     "C major": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Strophic or verse-chorus structure with steady 2/4 pulse",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "one witness",
+   "value": {
+    "shortest": 177,
+    "middle": 177,
+    "longest": 177
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "one witness",
+   "value": [
+    {
+     "title": "Love Is in the Air",
+     "performer": "John Paul Young",
+     "musicbrainz": "edbb26dd-f5a9-45e1-a74d-fd6dacdf56c0",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "meio pé",
+     "teachers": 1
+    },
+    {
+     "call": "Shoulders back",
+     "teachers": 1
+    },
+    {
+     "call": "Switch the feet",
+     "teachers": 1
+    },
+    {
+     "call": "trás, frente, trás",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "its tempo lies in the span the style holds"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Brazil, Global",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

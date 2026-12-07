@@ -1,0 +1,276 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "peabody",
+ "name": "Peabody",
+ "on_the_starting_line": false,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 4,
+  "one_witness": 14,
+  "missing": 11
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": false
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "revived",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "United States, North America",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A high-tempo ragtime or New Orleans jazz ensemble featuring fast, syncopated brass and piano drive that propels continuous rapid gliding movement.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "held",
+   "value": "its music runs at 100-120+ BPM (exceeding 50 measures per minute in 2/4 or 4/4)",
+   "witnesses": [
+    "the dance's research",
+    "a measure of Maniac's Ball, Glen Gray"
+   ],
+   "beats_a_minute": [
+    50,
+    120
+   ],
+   "measured": [
+    136.0
+   ],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "2/4 or 4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Forrest Outman Phoenix (DanceHistorian.com), in a filmed lesson",
+    "the teacher LoveofDanceTV, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Brisk ragtime or fast one-step beat with steady accents and optional syncopation.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Peabody basic movement",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "Forrest Outman Phoenix (DanceHistorian.com)",
+     "lesson": "JbWNb3bDQdw"
+    },
+    {
+     "step": "Peabody walk",
+     "counts": "1-8",
+     "teacher": "LoveofDanceTV",
+     "lesson": "WZYjaxILj9Q"
+    },
+    {
+     "step": "The pony",
+     "counts": "1-8",
+     "teacher": "LoveofDanceTV",
+     "lesson": "WZYjaxILj9Q"
+    }
+   ],
+   "witnesses": [
+    "the teacher Forrest Outman Phoenix (DanceHistorian.com), in a filmed lesson",
+    "the teacher LoveofDanceTV, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "f9324d65-ea0a-4cbf-a33f-efe8b0323c10"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Piano",
+    "Brass",
+    "Reeds",
+    "Drums"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Instrumental or classic ragtime/jazz vocals.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "one witness",
+   "value": {
+    "major": 1,
+    "minor": 0,
+    "keys": {
+     "A# major": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Sectional ragtime, classic jazz, or big band arrangements.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "one witness",
+   "value": {
+    "shortest": 186,
+    "middle": 186,
+    "longest": 186
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "one witness",
+   "value": [
+    {
+     "title": "Maniac's Ball",
+     "performer": "Glen Gray",
+     "musicbrainz": "f9324d65-ea0a-4cbf-a33f-efe8b0323c10",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Mr. Sandman",
+     "performer": "Pat Ballard",
+     "musicbrainz": "45a19c81-6dab-4a59-aaa2-bd7364d453ce",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "1-2-3-4-5-6-7-8",
+     "teachers": 1
+    },
+    {
+     "call": "one-two one-two",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "one witness",
+   "value": [
+    {
+     "says": "Getting confused by 2/4 versus 4/4 time signature timing",
+     "teacher": "Forrest Outman Phoenix (DanceHistorian.com)"
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "held",
+   "value": [
+    "its tempo lies in the span the style holds",
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "United States, North America",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

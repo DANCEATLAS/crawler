@@ -1,0 +1,640 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "dancehall-jamaica",
+ "name": "Dancehall",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 11,
+  "one_witness": 11,
+  "missing": 7
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "held",
+   "value": "Dancehall",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Jamaica, Caribbean",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Characterized by heavy, low-frequency bass and digital, synthesized rhythms that are faster and more aggressive than traditional roots reggae.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at about 112 beats a minute (or half, or double)",
+   "witnesses": [
+    "a measure of Push Back, Ne‐Yo & Bebe Rexha & Stefflon Don",
+    "a measure of Ding, Seeed"
+   ],
+   "beats_a_minute": [
+    103,
+    121
+   ],
+   "measured": [
+    106.8,
+    118.0,
+    129.9,
+    164.7
+   ],
+   "say_otherwise": 2
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Minikz Dance, in a filmed lesson",
+    "the teacher Tara's body, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Heavy bass-driven riddims, often syncopated.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Look",
+     "counts": "5-6-7-8",
+     "teacher": "Tara's body",
+     "lesson": "JxyzExqQ2sM"
+    },
+    {
+     "step": "Slow motion arm",
+     "counts": "1-2",
+     "teacher": "Tara's body",
+     "lesson": "JxyzExqQ2sM"
+    },
+    {
+     "step": "Touch",
+     "counts": "7-8",
+     "teacher": "Tara's body",
+     "lesson": "JxyzExqQ2sM"
+    },
+    {
+     "step": "Willie Bounce",
+     "counts": "1-2",
+     "teacher": "Minikz Dance",
+     "lesson": "xnddDd-2sm8"
+    },
+    {
+     "step": "Knock It",
+     "counts": "1-2",
+     "teacher": "Minikz Dance",
+     "lesson": "xnddDd-2sm8"
+    },
+    {
+     "step": "Bogle Move",
+     "counts": "1-2",
+     "teacher": "Minikz Dance",
+     "lesson": "xnddDd-2sm8"
+    }
+   ],
+   "witnesses": [
+    "the teacher Minikz Dance, in a filmed lesson",
+    "the teacher Tara's body, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "held",
+   "value": 4,
+   "witnesses": [
+    "a measure of the sound of 4 recordings by 4 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "d5cc1086-e4c7-4ea0-bf59-4361f9e3dbd7",
+    "2f07bde6-0444-46f5-8496-955075ddc200",
+    "f8e77ef1-9e7f-4693-b9f3-6cd3adb5f466",
+    "13c35b19-9588-4764-a94e-b095e4b51df9"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Synthesizers",
+    "Drum machines",
+    "Bass guitar"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Toasting, chanting, and singing in Jamaican Patois.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "held",
+   "value": {
+    "major": 1,
+    "minor": 3,
+    "keys": {
+     "G major": 1,
+     "A# minor": 1,
+     "D minor": 1,
+     "A minor": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 4 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Riddim-based, often featuring a deejay or singer.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "held",
+   "value": {
+    "shortest": 207,
+    "middle": 233,
+    "longest": 309
+   },
+   "witnesses": [
+    "the length of 4 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Instruction",
+     "by": "Stefflon Don",
+     "year": "2017",
+     "wikidata": "Q30525315",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Run Up",
+     "by": "Major Lazer",
+     "year": "2017",
+     "wikidata": "Q28530982",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Aerosol Can",
+     "by": "Major Lazer",
+     "year": "2014",
+     "wikidata": "Q18636029",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Dirty Situation",
+     "by": "Mohombi",
+     "year": "2010",
+     "wikidata": "Q3709205",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "PUSH BACK",
+     "by": "Stefflon Don",
+     "year": "2018",
+     "wikidata": "Q51844954",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Ding",
+     "by": "Seeed",
+     "year": "2006",
+     "wikidata": "Q15806026",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "I'm in Control",
+     "by": "Popcaan",
+     "year": "2016",
+     "wikidata": "Q23838419",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Light It Up",
+     "by": "Major Lazer",
+     "year": "2015",
+     "wikidata": "Q22043124",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Habibi (I Need Your Love)",
+     "by": "Shaggy",
+     "year": "2014",
+     "wikidata": "Q18699094",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
+  },
+  "performers": {
+   "state": "held",
+   "value": [
+    {
+     "name": "Shaggy",
+     "musicbrainz": "fc63d806-ca89-4ea3-a404-ee6de695743f",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Major Lazer",
+     "musicbrainz": "75be165a-ad83-4d12-bd28-f589a15c479f",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Seeed",
+     "musicbrainz": "49c43c49-328d-4b14-8a1d-be99cafaec14",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Beenie Man",
+     "musicbrainz": "0d85b9f2-802d-48bb-aa85-6a9668869053",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Buju Banton",
+     "musicbrainz": "9f525d0b-3911-4c83-b0d1-e90aa1fd2d14",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Barrington Levy",
+     "musicbrainz": "8ddf3da1-dfa9-490a-93cc-7d4072319995",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Capleton",
+     "musicbrainz": "93dda03d-c1d3-42c2-80b0-fa71bc20262b",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Burna Boy",
+     "musicbrainz": "78a19169-ac75-4868-b504-7e2e073118e0",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Lady Saw",
+     "musicbrainz": "be23dca9-50e8-455d-9029-1372b299aff0",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Popcaan",
+     "musicbrainz": "d7641934-7dfb-49ea-b948-da0b12816b12",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Sean Paul",
+     "musicbrainz": "c3da3346-2643-48a7-93cd-011f6834b3d7",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Vybz Kartel",
+     "musicbrainz": "7cc385f3-333c-48de-b341-3d728de74973",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Alborosie",
+     "musicbrainz": "dad904da-8bd7-46b2-b202-f9a9ecd6bbab",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Johnny Osbourne",
+     "musicbrainz": "74dca2c7-d7dc-4b13-bd17-502a35db042a",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Keen’V",
+     "musicbrainz": "1df4efd9-16aa-46f0-a7cc-55cf6459d2af",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
+  },
+  "albums": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Englishman",
+     "by": "Barrington Levy",
+     "year": "1979",
+     "wikidata": "Q989735",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Inna Heights",
+     "by": "Buju Banton",
+     "year": "1997",
+     "wikidata": "Q10535686",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Too Bad",
+     "by": "Buju Banton",
+     "year": "2006",
+     "wikidata": "Q1322710",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Tropical Storm",
+     "by": "Beenie Man",
+     "year": "2002",
+     "wikidata": "Q16958232",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Strip Tease",
+     "by": "Lady Saw",
+     "year": "2004",
+     "wikidata": "Q7624079",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Boombastic",
+     "by": "Shaggy",
+     "year": "1995",
+     "wikidata": "Q1402494",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Hot Shot",
+     "by": "Shaggy",
+     "year": "2000",
+     "wikidata": "Q1402479",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Next!",
+     "by": "Seeed",
+     "year": "2005",
+     "wikidata": "Q15836686",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "'Til Shiloh",
+     "by": "Buju Banton",
+     "year": "1995",
+     "wikidata": "Q4540548",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "African Giant",
+     "by": "Burna Boy",
+     "year": "2019",
+     "wikidata": "Q66005112",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
+  },
+  "recordings": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Under Me Sleng Teng",
+     "performer": "Wayne Smith",
+     "musicbrainz": "d5cc1086-e4c7-4ea0-bf59-4361f9e3dbd7",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    },
+    {
+     "title": "Ting A Ling",
+     "performer": "Shabba Ranks",
+     "musicbrainz": "a158cee5-e34c-4c2f-a6b9-782593b4bec4",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Instruction",
+     "performer": "Jax Jones & Demi Lovato & Stefflon Don",
+     "musicbrainz": "d27f9ec5-cdde-47ad-8518-d0e42bc5cd58",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Run Up",
+     "performer": "Major Lazer & PARTYNEXTDOOR",
+     "musicbrainz": "ba27cdf4-c6a5-48e0-a6a7-57570742dec3",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Aerosol Can (Iambenji remix)",
+     "performer": "Major Lazer",
+     "musicbrainz": "2f07bde6-0444-46f5-8496-955075ddc200",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Dirty Situation (French version)",
+     "performer": "Mohombi",
+     "musicbrainz": "b2d38153-3956-492a-b732-9d6d848097af",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Push Back",
+     "performer": "Ne‐Yo & Bebe Rexha & Stefflon Don",
+     "musicbrainz": "f8e77ef1-9e7f-4693-b9f3-6cd3adb5f466",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Ding",
+     "performer": "Seeed",
+     "musicbrainz": "13c35b19-9588-4764-a94e-b095e4b51df9",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "I’m in Control",
+     "performer": "AlunaGeorge & Popcaan",
+     "musicbrainz": "7528d9f8-c99b-455e-8032-8db84bffeecc",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Light It Up (remix)",
+     "performer": "Major Lazer",
+     "musicbrainz": "7ecf2d95-2b60-49e8-a903-8d172ae8b380",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 4
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Just like that",
+     "teachers": 1
+    },
+    {
+     "call": "Left and right",
+     "teachers": 1
+    },
+    {
+     "call": "One, two",
+     "teachers": 1
+    },
+    {
+     "call": "Real quick",
+     "teachers": 1
+    },
+    {
+     "call": "touch, touch, pause",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "one witness",
+   "value": [
+    {
+     "says": "doing the arm movement too fast instead of slow motion",
+     "teacher": "Tara's body"
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "held",
+   "value": [
+    "it is counted as teachers count the dance",
+    "major or minor as the style's recordings are",
+    "its length is that of real pieces"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Jamaica, Caribbean",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

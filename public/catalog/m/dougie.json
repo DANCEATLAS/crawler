@@ -1,0 +1,220 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "dougie",
+ "name": "Dougie",
+ "on_the_starting_line": false,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 1,
+  "one_witness": 10,
+  "missing": 18
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": false
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "United States, North America",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Commercial late-2000s hip hop tracks featuring prominent beats and vocal delivery tailored for viral dance movements.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at about 85 beats a minute (or half, or double)",
+   "witnesses": [
+    "a measure of Teach Me How to Dougie, Cali Swag District"
+   ],
+   "beats_a_minute": [
+    78,
+    92
+   ],
+   "measured": [
+    85.0
+   ],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "missing"
+  },
+  "counted": {
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher MahaloDance, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "missing"
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "one witness",
+   "value": [
+    {
+     "step": "The Dougie",
+     "counts": "1-2-3-4",
+     "teacher": "MahaloDance",
+     "lesson": "g-OwDRTPNOQ"
+    }
+   ],
+   "witnesses": [
+    "the teacher MahaloDance, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "60f27866-8cd9-435f-a9c9-2aa220a23536"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "missing"
+  },
+  "voice": {
+   "state": "missing"
+  },
+  "key_and_mode": {
+   "state": "one witness",
+   "value": {
+    "major": 0,
+    "minor": 1,
+    "keys": {
+     "D minor": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "missing"
+  },
+  "length": {
+   "state": "one witness",
+   "value": {
+    "shortest": 335,
+    "middle": 335,
+    "longest": 335
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "held",
+   "value": [
+    {
+     "title": "My Dougie",
+     "performer": "Lil’ Wil",
+     "musicbrainz": "08f8d01c-ee76-4eda-9640-69e9365d28b2",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    },
+    {
+     "title": "Teach Me How to Dougie",
+     "performer": "Cali Swag District",
+     "musicbrainz": "60f27866-8cd9-435f-a9c9-2aa220a23536",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 1
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "dip",
+     "teachers": 1
+    },
+    {
+     "call": "out, step",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "missing"
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "United States, North America",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

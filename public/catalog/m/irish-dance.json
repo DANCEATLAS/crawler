@@ -1,0 +1,199 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "irish-dance",
+ "name": "Irish dance",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 0,
+  "one_witness": 10,
+  "missing": 19
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": true
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Ireland, Europe",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Traditional Irish music driven by the rhythmic scrape of the fiddle and the pulse of the bodhran, moving between the rolling 9/8 time of slip jigs and the crisp, driving 4/4 of reels.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "missing"
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "4/4, 9/8, 6/8, 2/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher Tyler Schwartz Dance, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "reels, slip jigs, single jigs, hornpipes",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Point",
+     "counts": "1",
+     "teacher": "Tyler Schwartz Dance",
+     "lesson": "jPepekmtZss"
+    },
+    {
+     "step": "Switch Point",
+     "counts": "2",
+     "teacher": "Tyler Schwartz Dance",
+     "lesson": "jPepekmtZss"
+    },
+    {
+     "step": "Cut",
+     "counts": "3 and",
+     "teacher": "Tyler Schwartz Dance",
+     "lesson": "jPepekmtZss"
+    }
+   ],
+   "witnesses": [
+    "the teacher Tyler Schwartz Dance, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "fiddle",
+    "bodhran",
+    "concertina",
+    "flute",
+    "whistle",
+    "bagpipes"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "missing"
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "traditional dance tunes structured in repeated 8 or 16-bar parts",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "missing"
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 2
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Right foot point",
+     "teachers": 1
+    },
+    {
+     "call": "Switch point",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "missing"
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Ireland, Europe",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

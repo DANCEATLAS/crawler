@@ -1,0 +1,309 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "shim-sham",
+ "name": "Shim Sham",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 3,
+  "one_witness": 14,
+  "missing": 12
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": true
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "United States, North America",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Swing music with a steady pulse, often featuring breaks that align with the dance's choreographed pauses.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at about 75 beats a minute (or half, or double)",
+   "witnesses": [
+    "a measure of Tuxedo Junction, Erskine Hawkins"
+   ],
+   "beats_a_minute": [
+    69,
+    81
+   ],
+   "measured": [
+    150.5
+   ],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Hillary-Marie, in a filmed lesson",
+    "the teacher Laura Glaess, in a filmed lesson",
+    "the teacher Peter & Lauren — Swing Dance Instructors, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Swing rhythm",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Single Single Double",
+     "counts": "8-1-2-3-4-5-6-7",
+     "teacher": "Peter & Lauren — Swing Dance Instructors",
+     "lesson": "268jUcVRdoY"
+    },
+    {
+     "step": "The Break",
+     "counts": "8-1-2-3-4-5-6-7",
+     "teacher": "Peter & Lauren — Swing Dance Instructors",
+     "lesson": "268jUcVRdoY"
+    },
+    {
+     "step": "Half Break",
+     "counts": "8-1-2-3-4-5-6-7",
+     "teacher": "Peter & Lauren — Swing Dance Instructors",
+     "lesson": "268jUcVRdoY"
+    },
+    {
+     "step": "Tack Annies",
+     "counts": "8-1-2",
+     "teacher": "Peter & Lauren — Swing Dance Instructors",
+     "lesson": "268jUcVRdoY"
+    },
+    {
+     "step": "Shim Sham",
+     "counts": "5-6-7-8",
+     "teacher": "Laura Glaess",
+     "lesson": "BklRTYVvrUk"
+    },
+    {
+     "step": "Cross Over",
+     "counts": "5-6-7-8",
+     "teacher": "Laura Glaess",
+     "lesson": "BklRTYVvrUk"
+    }
+   ],
+   "witnesses": [
+    "the teacher Hillary-Marie, in a filmed lesson",
+    "the teacher Laura Glaess, in a filmed lesson",
+    "the teacher Peter & Lauren — Swing Dance Instructors, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "69ebe196-04cf-443a-9432-65e566a651f5"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Brass",
+    "Rhythm section"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "missing"
+  },
+  "key_and_mode": {
+   "state": "one witness",
+   "value": {
+    "major": 1,
+    "minor": 0,
+    "keys": {
+     "A# major": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "32-bar chorus",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "one witness",
+   "value": {
+    "shortest": 198,
+    "middle": 198,
+    "longest": 198
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "one witness",
+   "value": [
+    {
+     "title": "Tuxedo Junction",
+     "performer": "Erskine Hawkins",
+     "musicbrainz": "69ebe196-04cf-443a-9432-65e566a651f5",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "5-6-7-8-hold",
+     "teachers": 1
+    },
+    {
+     "call": "left foot",
+     "teachers": 1
+    },
+    {
+     "call": "push",
+     "teachers": 1
+    },
+    {
+     "call": "right foot",
+     "teachers": 1
+    },
+    {
+     "call": "step",
+     "teachers": 1
+    },
+    {
+     "call": "stomp off",
+     "teachers": 1
+    },
+    {
+     "call": "Stomp spank step",
+     "teachers": 1
+    },
+    {
+     "call": "touch",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "held",
+   "value": [
+    {
+     "says": "making steps too big instead of using rhythm",
+     "teacher": "Laura Glaess"
+    },
+    {
+     "says": "Falling into the wrong rhythm on the break",
+     "teacher": "Hillary-Marie"
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "United States, North America",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

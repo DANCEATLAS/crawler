@@ -1,0 +1,217 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "peruvian-waltz",
+ "name": "Peruvian waltz",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 0,
+  "one_witness": 13,
+  "missing": 16
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "one witness",
+   "value": "Peruvian waltz",
+   "witnesses": [
+    "one catalogue"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Peru, South America",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A blend of melodic, complex guitar work and the rhythmic pulse of the cajón, characterized by a triple-meter lilt and emotive, storytelling vocals.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "missing"
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "3/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher Las Orihuela, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Triple meter, sometimes compound duple",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Paso 1",
+     "counts": "1-2-3",
+     "teacher": "Las Orihuela",
+     "lesson": "JBBbQuKb1Cg"
+    },
+    {
+     "step": "Paso 2",
+     "counts": "1-2-3",
+     "teacher": "Las Orihuela",
+     "lesson": "JBBbQuKb1Cg"
+    },
+    {
+     "step": "Paso 3",
+     "counts": "1-2-3",
+     "teacher": "Las Orihuela",
+     "lesson": "JBBbQuKb1Cg"
+    }
+   ],
+   "witnesses": [
+    "the teacher Las Orihuela, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Guitar",
+    "Cajón"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Strophic form with intercalated choruses",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Strophic",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "one witness",
+   "value": [
+    {
+     "title": "La flor de la canela",
+     "performer": "Chabuca Granda",
+     "musicbrainz": "3b82720f-acec-44c3-b305-c55851218ef8",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "El plebeyo",
+     "performer": "Felipe Pinglo Alva",
+     "musicbrainz": "204ac7c0-494d-406f-b424-7b31d958519b",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 1
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Un, dos, tres",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "missing"
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Peru, South America",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

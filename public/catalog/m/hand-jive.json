@@ -1,0 +1,300 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "hand-jive",
+ "name": "Hand Jive",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 3,
+  "one_witness": 15,
+  "missing": 11
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": true
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "United Kingdom, Europe",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A driving, syncopated rhythm characterized by the Bo Diddley beat, which provides a clear, percussive pulse for hand movements.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at about 128 beats a minute (or half, or double)",
+   "witnesses": [
+    "a measure of Born to Hand Jive, Sha Na Na"
+   ],
+   "beats_a_minute": [
+    118,
+    138
+   ],
+   "measured": [
+    127.9
+   ],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Andrea Wilson, in a filmed lesson",
+    "the teacher Stage Entertainment NL - Musicals, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Bo Diddley beat",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Heel touches",
+     "counts": "rechts-links-rechts-stop",
+     "teacher": "Stage Entertainment NL - Musicals",
+     "lesson": "AsINOD9YjI0"
+    },
+    {
+     "step": "Toe scuffs",
+     "counts": "rechts-links-rechts-stop",
+     "teacher": "Stage Entertainment NL - Musicals",
+     "lesson": "AsINOD9YjI0"
+    },
+    {
+     "step": "Dancing hands",
+     "counts": "1-2-3-4",
+     "teacher": "Stage Entertainment NL - Musicals",
+     "lesson": "AsINOD9YjI0"
+    },
+    {
+     "step": "Hip slicing",
+     "counts": "1-2-3-4",
+     "teacher": "Stage Entertainment NL - Musicals",
+     "lesson": "AsINOD9YjI0"
+    },
+    {
+     "step": "Fists and scoops",
+     "counts": "1-2-3-4",
+     "teacher": "Stage Entertainment NL - Musicals",
+     "lesson": "AsINOD9YjI0"
+    },
+    {
+     "step": "Shocking fingers",
+     "counts": "1-2-3-4",
+     "teacher": "Stage Entertainment NL - Musicals",
+     "lesson": "AsINOD9YjI0"
+    }
+   ],
+   "witnesses": [
+    "the teacher Andrea Wilson, in a filmed lesson",
+    "the teacher Stage Entertainment NL - Musicals, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "da882c4f-794a-48ef-9f69-7a03b0360224"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Drums",
+    "Guitar",
+    "Bass"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Rhythm and blues vocal delivery",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "one witness",
+   "value": {
+    "major": 0,
+    "minor": 1,
+    "keys": {
+     "A minor": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "12-bar blues or standard pop song structure",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "one witness",
+   "value": {
+    "shortest": 277,
+    "middle": 277,
+    "longest": 277
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Willie & The Hand Jive",
+     "performer": "Johnny Otis",
+     "musicbrainz": "f933ed01-ae62-4b33-b9cb-5fdda543ff2a",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    },
+    {
+     "title": "Born to Hand Jive",
+     "performer": "Sha Na Na",
+     "musicbrainz": "da882c4f-794a-48ef-9f69-7a03b0360224",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "5-6-7-8",
+     "teachers": 1
+    },
+    {
+     "call": "count this",
+     "teachers": 1
+    },
+    {
+     "call": "handen",
+     "teachers": 1
+    },
+    {
+     "call": "step together step",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "one witness",
+   "value": [
+    {
+     "says": "going too fast or too slow on the count of eight",
+     "teacher": "Andrea Wilson"
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "United Kingdom, Europe",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

@@ -1,0 +1,268 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "robot",
+ "name": "robot",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 3,
+  "one_witness": 10,
+  "missing": 16
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "one witness",
+   "value": "robot",
+   "witnesses": [
+    "one catalogue"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "United States, North America",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Electronic funk with steady, repetitive beats, synthesizer melodies, and rhythmic bass lines that emphasize clear downbeats to match the robot's mechanical stops.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "missing"
+  },
+  "meter": {
+   "state": "missing"
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Howcast, in a filmed lesson",
+    "the teacher Learn How To Dance, in a filmed lesson",
+    "the teacher Poppin John SBK, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Steady, distinct beats to synchronize mechanical stops and starts.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Wrist Twist",
+     "counts": "1-2",
+     "teacher": "Poppin John SBK",
+     "lesson": "A5W6d-ocn1I"
+    },
+    {
+     "step": "Arm Raise",
+     "counts": "3-4",
+     "teacher": "Poppin John SBK",
+     "lesson": "A5W6d-ocn1I"
+    },
+    {
+     "step": "Foot Pivot",
+     "counts": "7-8",
+     "teacher": "Poppin John SBK",
+     "lesson": "A5W6d-ocn1I"
+    },
+    {
+     "step": "Torso Turn",
+     "counts": "1-2",
+     "teacher": "Poppin John SBK",
+     "lesson": "A5W6d-ocn1I"
+    },
+    {
+     "step": "Shuffle",
+     "counts": "1-and-2-and-3-and-4",
+     "teacher": "Poppin John SBK",
+     "lesson": "A5W6d-ocn1I"
+    },
+    {
+     "step": "Billy Jean Ticking Robot",
+     "counts": "free count",
+     "teacher": "Howcast",
+     "lesson": "Yk0qXQPN-So"
+    }
+   ],
+   "witnesses": [
+    "the teacher Howcast, in a filmed lesson",
+    "the teacher Learn How To Dance, in a filmed lesson",
+    "the teacher Poppin John SBK, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "synthesizer",
+    "drum machine",
+    "bass guitar"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Instrumental or with robotic-themed vocals; sometimes a cappella with beatboxing.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Typically repetitive grooves with clear downbeats.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Dancing Machine",
+     "performer": "The Jackson 5",
+     "musicbrainz": "f6ee0dec-0829-4b3f-ab0c-f459d8ca450d",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 6
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "arm up",
+     "teachers": 1
+    },
+    {
+     "call": "elbow up",
+     "teachers": 1
+    },
+    {
+     "call": "lean forward",
+     "teachers": 1
+    },
+    {
+     "call": "lock your arms",
+     "teachers": 1
+    },
+    {
+     "call": "Pivot your feet",
+     "teachers": 1
+    },
+    {
+     "call": "swing stop",
+     "teachers": 1
+    },
+    {
+     "call": "tick each part",
+     "teachers": 1
+    },
+    {
+     "call": "Turn your torso",
+     "teachers": 1
+    },
+    {
+     "call": "Twist your wrist",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "United States, North America",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

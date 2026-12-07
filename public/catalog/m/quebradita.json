@@ -1,0 +1,270 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "quebradita",
+ "name": "Quebradita",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 0,
+  "one_witness": 15,
+  "missing": 14
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": true
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Mexico, North America",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A driving, fast-paced fusion of traditional Sinaloan brass and modern electronic synthesizers, characterized by a rhythmic, double-time cumbia beat.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at about 121 beats a minute (or half, or double)",
+   "witnesses": [
+    "a measure of La noche que murió Chicago, Banda Toro"
+   ],
+   "beats_a_minute": [
+    111,
+    130
+   ],
+   "measured": [
+    120.6
+   ],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "2/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Baila Facilito, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Cumbia-based, double-time, rhythmic.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Paso básico solo (mujer)",
+     "counts": "7-and-1-2-3-4-5-6-7-8",
+     "teacher": "Baila Facilito",
+     "lesson": "BGsD92DDFR4"
+    },
+    {
+     "step": "Paso básico solo (hombre)",
+     "counts": "7-and-1-2-3-4-5-6-7-8",
+     "teacher": "Baila Facilito",
+     "lesson": "BGsD92DDFR4"
+    },
+    {
+     "step": "Paso básico en pareja",
+     "counts": "7-and-1-2-3-4-5-6-7-8",
+     "teacher": "Baila Facilito",
+     "lesson": "BGsD92DDFR4"
+    },
+    {
+     "step": "pasos sueltos",
+     "counts": "1-8",
+     "teacher": "Baila Facilito",
+     "lesson": "Jb080mk5ohs"
+    }
+   ],
+   "witnesses": [
+    "the teacher Baila Facilito, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "7ff718ad-9bf5-4844-8ffe-f22d88ce9a08"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Electric guitars",
+    "Synthesizers",
+    "Brass instruments"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "missing"
+  },
+  "key_and_mode": {
+   "state": "one witness",
+   "value": {
+    "major": 1,
+    "minor": 0,
+    "keys": {
+     "E major": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Technobanda, cumbia banda, charanga.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "one witness",
+   "value": {
+    "shortest": 161,
+    "middle": 161,
+    "longest": 161
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "one witness",
+   "value": [
+    {
+     "title": "No bailes de caballito",
+     "performer": "Mi Banda El Mexicano",
+     "musicbrainz": "972a6c60-795b-4262-a0b3-748e1b545fea",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "La noche que murió Chicago",
+     "performer": "Banda Toro",
+     "musicbrainz": "7ff718ad-9bf5-4844-8ffe-f22d88ce9a08",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Marcamos",
+     "teachers": 1
+    },
+    {
+     "call": "Marcamos fluido",
+     "teachers": 1
+    },
+    {
+     "call": "Repetimos",
+     "teachers": 1
+    },
+    {
+     "call": "Vamos a comenzar",
+     "teachers": 1
+    },
+    {
+     "call": "Y marco",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "missing"
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Mexico, North America",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

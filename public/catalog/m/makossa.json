@@ -1,0 +1,354 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "makossa",
+ "name": "makossa",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 6,
+  "one_witness": 11,
+  "missing": 12
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "held",
+   "value": "makossa",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Cameroon, Africa",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A high-energy urban sound characterized by a driving, syncopated electric bass line, bright brass fanfares, and intricate guitar picking, often featuring a call-and-response vocal structure.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at 130-170",
+   "witnesses": [
+    "the dance's research"
+   ],
+   "beats_a_minute": [
+    130,
+    170
+   ],
+   "measured": [],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Taiwo Adeleye, in a filmed lesson",
+    "the teacher Uche Baby, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "syncopated electric bass, prominent brass, guitar-picking",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Makossa Waist Swing",
+     "counts": "1-2-3-4",
+     "teacher": "Taiwo Adeleye",
+     "lesson": "Ja_TLZrI-GU"
+    },
+    {
+     "step": "Arm Behind Head Step",
+     "counts": "1-2-3-4",
+     "teacher": "Taiwo Adeleye",
+     "lesson": "Ja_TLZrI-GU"
+    },
+    {
+     "step": "Leg Cross Step",
+     "counts": "5-6-7-8",
+     "teacher": "Taiwo Adeleye",
+     "lesson": "Ja_TLZrI-GU"
+    },
+    {
+     "step": "Part 1 steps",
+     "counts": "1-2-3-4",
+     "teacher": "Uche Baby",
+     "lesson": "bWLOg3cZohc"
+    },
+    {
+     "step": "Part 2 waist isolation",
+     "counts": "1-2-3-4",
+     "teacher": "Uche Baby",
+     "lesson": "bWLOg3cZohc"
+    },
+    {
+     "step": "Part 3 leg split",
+     "counts": "1-2-3-4",
+     "teacher": "Uche Baby",
+     "lesson": "bWLOg3cZohc"
+    }
+   ],
+   "witnesses": [
+    "the teacher Taiwo Adeleye, in a filmed lesson",
+    "the teacher Uche Baby, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "electric bass",
+    "brass section",
+    "guitar",
+    "drum set",
+    "synthesizers",
+    "bottle (idiophone)"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "call and response",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "verse-chorus with sebene sections",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Zangalewa",
+     "by": "Golden Sounds",
+     "year": "1986",
+     "wikidata": "Q2712578",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Soul Makossa",
+     "by": "Manu Dibango",
+     "year": "1972",
+     "wikidata": "Q7564252",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
+  },
+  "performers": {
+   "state": "held",
+   "value": [
+    {
+     "name": "Manu Dibango",
+     "musicbrainz": "826b488f-5164-45ca-abc4-ab11b3c321eb",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Golden Sounds",
+     "musicbrainz": "efe34367-9fde-4523-b0a6-5edb46144615",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Ebanda Manfred",
+     "musicbrainz": "ef208b0f-9ed8-4c0b-b3d8-4ac7d9462f54",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Eboa Lotin",
+     "musicbrainz": "19437b07-34ee-4f0d-8891-3a7d63fcfa16",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Ekambi Brillant",
+     "musicbrainz": "472ed8f9-dc0f-4768-8670-872164f6903a",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Grace Decca",
+     "musicbrainz": "73530fb8-1d18-4bdd-9334-e682b1aec0ca",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Joey Etondey",
+     "musicbrainz": "50aa0a4c-255a-4ec3-a44a-e3886873caac",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Koko Ateba",
+     "musicbrainz": "9a9c0495-04b9-4fa2-89c4-dd816721ca0c",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Moni Bilé",
+     "musicbrainz": "f775c27b-fe56-4d5b-9fd0-9229fc8db2e7",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Nkodo Si-Tony",
+     "musicbrainz": "42ecbc24-420b-4c38-aea2-5650ee37921c",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Prince Eyango",
+     "musicbrainz": "f5a269b2-80a5-49f6-9067-ffca4a7eb91e",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Émile Kangué",
+     "musicbrainz": "e5d4c042-4553-4380-a4be-88eeac650b46",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Soul Makossa",
+     "performer": "Manu Dibango",
+     "musicbrainz": "99f7bf88-6efe-4a08-b460-88a08e84a02a",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    },
+    {
+     "title": "Zangalewa",
+     "performer": "Golden Sounds",
+     "musicbrainz": "62b34a84-4500-4556-825c-c61f27d44ed8",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "down and up",
+     "teachers": 1
+    },
+    {
+     "call": "one more time",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Cameroon, Africa",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

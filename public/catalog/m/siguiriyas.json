@@ -1,0 +1,255 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "siguiriyas",
+ "name": "siguiriyas",
+ "on_the_starting_line": false,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 2,
+  "one_witness": 15,
+  "missing": 12
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": false
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Spain, Europe",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A deep, agonizing vocal performance delivered with rubato flexibility, anchored by sharp guitar bass attacks, steady palmas, and intricate counter-rhythms.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at about 74 beats a minute (or half, or double)",
+   "witnesses": [
+    "a measure of Si acaso muero, Camarón de la Isla"
+   ],
+   "beats_a_minute": [
+    68,
+    80
+   ],
+   "measured": [
+    148.3
+   ],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "12-count compás",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to twelve",
+   "witnesses": [
+    "the teacher BG FLAMENCO, in a filmed lesson",
+    "the teacher Judith Garcia, in a filmed lesson"
+   ],
+   "count": 12,
+   "say_otherwise": 1
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "3/4 and 6/8 amalgama accented on 1, 3, 5, 8, 11",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "plantas",
+     "counts": "1-2-1-2-1-2-3-1-2-3-1",
+     "teacher": "Anjelica Scannura",
+     "lesson": "AkvA5pdFJxM"
+    },
+    {
+     "step": "Marcaje y remate",
+     "counts": "12-beat compas",
+     "teacher": "BG FLAMENCO",
+     "lesson": "kQMbs2Q8d2s"
+    }
+   ],
+   "witnesses": [
+    "the teacher Anjelica Scannura, in a filmed lesson",
+    "the teacher BG FLAMENCO, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "9c4a8657-2200-41d1-8dc8-224fcb2528cd"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "guitar",
+    "palmas",
+    "footwork"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Cante jondo, highly melismatic, featuring an introductory 'Ay' across multiple syllables",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "one witness",
+   "value": {
+    "major": 0,
+    "minor": 1,
+    "keys": {
+     "F# minor": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Verses of two short 6-syllable lines, an 11-syllable line, and a 6-syllable line (6-6-11-6)",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "one witness",
+   "value": {
+    "shortest": 251,
+    "middle": 251,
+    "longest": 251
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "one witness",
+   "value": [
+    {
+     "title": "Si acaso muero",
+     "performer": "Camarón de la Isla",
+     "musicbrainz": "9c4a8657-2200-41d1-8dc8-224fcb2528cd",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Ese bracito",
+     "teachers": 1
+    },
+    {
+     "call": "Left leg starts",
+     "teachers": 1
+    },
+    {
+     "call": "These are plantas",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Spain, Europe",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

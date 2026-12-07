@@ -1,0 +1,731 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "samba",
+ "name": "Samba",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 7,
+  "one_witness": 14,
+  "missing": 8
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "held",
+   "value": "Samba",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Brazil, South America",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A driving, highly syncopated percussion ensemble dominated by deep surdo drums and rattling shakers, punctuated by sparkling plucked strings from the cavaquinho and lively call-and-response vocals.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at about 91 beats a minute (or half, or double)",
+   "witnesses": [
+    "a measure of 1800 colinas, Beth Carvalho"
+   ],
+   "beats_a_minute": [
+    84,
+    98
+   ],
+   "measured": [
+    91.0
+   ],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "2/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher Georgette B, in a filmed lesson",
+    "the teacher Howcast, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 1
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Syncopated batucada rhythm with prominent surdo bass accents on the beat and off-beat variations",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Samba Whisk",
+     "counts": "1-a-2",
+     "teacher": "375 Dance Studio",
+     "lesson": "cPexT93vhK4"
+    },
+    {
+     "step": "Footwork",
+     "counts": "1-a-2",
+     "teacher": "375 Dance Studio",
+     "lesson": "cPexT93vhK4"
+    },
+    {
+     "step": "Samba in place",
+     "counts": "1-2-3",
+     "teacher": "Georgette B",
+     "lesson": "jOMWFq0YRKc"
+    },
+    {
+     "step": "Samba footwork with separation",
+     "counts": "1-2",
+     "teacher": "Georgette B",
+     "lesson": "jOMWFq0YRKc"
+    },
+    {
+     "step": "Basic Samba Step",
+     "counts": "1-and-2-3",
+     "teacher": "Howcast",
+     "lesson": "rMsRzvei_AI"
+    }
+   ],
+   "witnesses": [
+    "the teacher 375 Dance Studio, in a filmed lesson",
+    "the teacher Georgette B, in a filmed lesson",
+    "the teacher Howcast, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "275b7dbd-dc32-47da-8529-19609cff2077"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "pandeiro",
+    "cuíca",
+    "tamborim",
+    "ganzá",
+    "surdo",
+    "agogô",
+    "repinique",
+    "chocalho",
+    "violão",
+    "cavaquinho"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Responsorial call-and-response between a lead singer and a chorus, featuring declaratory verses",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "one witness",
+   "value": {
+    "major": 0,
+    "minor": 1,
+    "keys": {
+     "F# minor": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Strophic song format with organized first and second parts in melody and lyrics",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "one witness",
+   "value": {
+    "shortest": 187,
+    "middle": 187,
+    "longest": 187
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "held",
+   "value": [
+    {
+     "title": "O Que É Que A Baiana Tem?",
+     "by": "Carmen Miranda",
+     "year": "1939",
+     "wikidata": "Q10339968",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Charlie Brown",
+     "by": "Benito di Paula",
+     "year": "1974",
+     "wikidata": "Q1066831",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "As Rosas não Falam",
+     "by": "Cartola",
+     "year": "1974",
+     "wikidata": "Q9632600",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "No Tabuleiro da Baiana",
+     "by": "Carmen Miranda",
+     "year": "1936",
+     "wikidata": "Q10337168",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "1800 Colinas",
+     "by": "Beth Carvalho",
+     "year": "1974",
+     "wikidata": "Q16143157",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "A Flor e o Espinho",
+     "by": "Nelson Cavaquinho",
+     "year": null,
+     "wikidata": "Q9557254",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Atire a Primeira Pedra",
+     "by": "Orlando Silva",
+     "year": "1943",
+     "wikidata": "Q16495080",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Bambú, Bambú",
+     "by": "Carmen Miranda",
+     "year": "1939",
+     "wikidata": "Q18663614",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Juízo Final",
+     "by": "Nelson Cavaquinho",
+     "year": null,
+     "wikidata": "Q10313273",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Maria das Mercedes",
+     "by": "Djavan",
+     "year": "1976",
+     "wikidata": "Q10326142",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Maçã do Rosto",
+     "by": "Djavan",
+     "year": "1976",
+     "wikidata": "Q10327894",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Na Boca do Beco",
+     "by": "Djavan",
+     "year": "1976",
+     "wikidata": "Q10335191",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "O Mundo é um Moinho",
+     "by": "Cartola",
+     "year": null,
+     "wikidata": "Q10339477",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "O Sol Nascerá",
+     "by": "Élton Medeiros",
+     "year": null,
+     "wikidata": "Q10339816",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "O Surdo",
+     "by": "Alcione",
+     "year": "1975",
+     "wikidata": "Q18479050",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Pranto de poeta",
+     "by": "Nelson Cavaquinho",
+     "year": null,
+     "wikidata": "Q10353196",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Pressentimento",
+     "by": "Élton Medeiros",
+     "year": "1968",
+     "wikidata": "Q18465152",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Tive Sim",
+     "by": "Cartola",
+     "year": null,
+     "wikidata": "Q10382764",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "When I Love I Love",
+     "by": "Carmen Miranda",
+     "year": "1941",
+     "wikidata": "Q18663813",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Samba do Arnesto",
+     "by": null,
+     "year": "1952",
+     "wikidata": "Q107596157",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Samba! Kobushi Janeiro / Batchikoi Seishun! / Ora wa Ninkimono",
+     "by": "Magnolia Factory",
+     "year": "2016",
+     "wikidata": "Q26199134",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Sesso e samba",
+     "by": "Tony Effe",
+     "year": "2024",
+     "wikidata": "Q126154097",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
+  },
+  "performers": {
+   "state": "held",
+   "value": [
+    {
+     "name": "Benito di Paula",
+     "musicbrainz": "2b51dd3c-6ad0-4f44-bfca-fbd890ff362c",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Beth Carvalho",
+     "musicbrainz": "02809fda-8319-4628-b165-a51213bf30ac",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Cartola",
+     "musicbrainz": "7c743881-aed4-47d4-93d5-9fdd6e2904bb",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Alcione",
+     "musicbrainz": "51bde19b-feed-4e6c-99e7-84327defabe2",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Arlindo Cruz",
+     "musicbrainz": "a0e7903d-cde4-4433-8487-8b7b130d715f",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Baden Powell",
+     "musicbrainz": "ba617653-44e4-404f-91cd-f74adce5687d",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Carmen Miranda",
+     "musicbrainz": "8aee107e-f22b-40cf-95cb-67fce8fa5fbd",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Djavan",
+     "musicbrainz": "751e517d-9663-4692-8c20-942e16d484c5",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Maria Bethânia",
+     "musicbrainz": "b3998c06-04e6-4b1d-bd2a-d5b83572ae7b",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Nelson Cavaquinho",
+     "musicbrainz": "208f9d6d-430b-4c44-9a97-cfc624fec1c3",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Orlando Silva",
+     "musicbrainz": "fda12459-910c-4698-9f34-c9c004c7eda6",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Élton Medeiros",
+     "musicbrainz": "bd125317-922d-430c-9585-b1b3b9a4bf1f",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Elza Soares",
+     "musicbrainz": "a619471e-ee2f-430f-b57b-262f94457559",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Maria Rita",
+     "musicbrainz": "3c12ecf2-91da-4d4a-8462-e4d5d9e273e7",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Agepê",
+     "musicbrainz": "bd7ca765-8f8c-4978-966f-ccd884a08302",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
+  },
+  "albums": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Carmen Canta Sambas",
+     "by": "Carmen Miranda",
+     "year": "2007",
+     "wikidata": "Q28226095",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Os Afro-sambas",
+     "by": "Baden Powell",
+     "year": "1990",
+     "wikidata": "Q10341859",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Sacundin Ben Samba",
+     "by": "Jorge Ben",
+     "year": "1964",
+     "wikidata": "Q7397409",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Sambista Perfeito",
+     "by": "Arlindo Cruz",
+     "year": "2007",
+     "wikidata": "Q139266125",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Talismã",
+     "by": "Maria Bethânia",
+     "year": "1980",
+     "wikidata": "Q10377961",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
+  },
+  "recordings": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Pelo telefone",
+     "performer": "Baiano",
+     "musicbrainz": "4e3d9e61-d293-468f-8857-b5671beb29f7",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Aquarela Do Brasil",
+     "performer": "Ary Barroso",
+     "musicbrainz": "15e7471b-927b-488f-81ea-fa4c6c3ceb74",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "O que e que a baiana tem",
+     "performer": "Carmen Miranda",
+     "musicbrainz": "eb1d44a4-db43-44ff-bf7b-088e405f7bca",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Charlie Brown",
+     "performer": "Benito di Paula",
+     "musicbrainz": "c76edb00-b83c-44fb-962c-efe9f777caff",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "As Rosas Não Falam",
+     "performer": "Cartola",
+     "musicbrainz": "392f3e9d-77f0-4c2e-aa9f-5c215dea80c3",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "No tabuleiro da baiana",
+     "performer": "Carmen Miranda & Luiz Barbosa",
+     "musicbrainz": "1bac43dd-d67e-44d0-ac49-c2d289a549be",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "1800 colinas",
+     "performer": "Beth Carvalho",
+     "musicbrainz": "275b7dbd-dc32-47da-8529-19609cff2077",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "A flor e o espinho",
+     "performer": "Nelson Cavaquinho",
+     "musicbrainz": "17c3ac6e-79d4-4d08-a4e8-dbff920ec1ed",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Atire a primeira pedra",
+     "performer": "Orlando Silva",
+     "musicbrainz": "5d251bc9-57a5-402d-af4f-5b4fb6ac4f70",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Bambu-bambu",
+     "performer": "Carmen Miranda",
+     "musicbrainz": "a23bb553-e86d-43fe-b289-634958d5e49a",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Juízo Final",
+     "performer": "Nelson Cavaquinho",
+     "musicbrainz": "4dd9ddb3-19cd-4981-9d7e-ef50b949bf32",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Maria das Mercedes",
+     "performer": "Djavan",
+     "musicbrainz": "145cc24d-a598-4daf-b08f-ddb0eb49b64b",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Macá do rosto",
+     "performer": "Djavan",
+     "musicbrainz": "09451e62-d8ac-4a59-8996-bd7179f65923",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Na boca do beco",
+     "performer": "Djavan",
+     "musicbrainz": "ef5aa07b-8b9f-4fc3-989e-3c0c652e053a",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 6
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "1 2 3",
+     "teachers": 1
+    },
+    {
+     "call": "Back front together",
+     "teachers": 1
+    },
+    {
+     "call": "ball flat",
+     "teachers": 1
+    },
+    {
+     "call": "bring together",
+     "teachers": 1
+    },
+    {
+     "call": "side behind replace",
+     "teachers": 1
+    },
+    {
+     "call": "step back one",
+     "teachers": 1
+    },
+    {
+     "call": "up and over",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Brazil, South America",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

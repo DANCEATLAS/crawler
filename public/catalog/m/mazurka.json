@@ -1,0 +1,441 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "mazurka",
+ "name": "Mazurka",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 2,
+  "one_witness": 12,
+  "missing": 15
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "held",
+   "value": "Mazurka",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "a work's own title"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Poland, Europe",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A driving triple-meter sound where the pulse feels 'displaced' due to heavy accents on the second or third beat. It often features a drone-like bass (bordun) and repetitive, swirling melodic motifs.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at 110",
+   "witnesses": [
+    "the dance's research"
+   ],
+   "beats_a_minute": [
+    110,
+    110
+   ],
+   "measured": [],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "3/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher Common Ground Dance, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Dotted eighth note followed by a sixteenth, or a triplet on the first beat.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Mazurka rhythm",
+     "counts": "1-2-3",
+     "teacher": "Common Ground Dance",
+     "lesson": "o81MWQgZ4rk"
+    },
+    {
+     "step": "Walking step",
+     "counts": "1-2-3",
+     "teacher": "Common Ground Dance",
+     "lesson": "o81MWQgZ4rk"
+    }
+   ],
+   "witnesses": [
+    "the teacher Common Ground Dance, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Violin",
+    "Piano",
+    "Guitar",
+    "Accordion",
+    "Violin de talalate"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Often instrumental, but rural versions (mazurek) were originally sung.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Sectional with frequent repetition of 4 or 8-measure phrases.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Mazurkas, Op. 17",
+     "by": null,
+     "year": null,
+     "wikidata": "Q3070647",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Mazurkas, Op. 56",
+     "by": null,
+     "year": "1844",
+     "wikidata": "Q6799057",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Mazurkas, Op. 63",
+     "by": null,
+     "year": "1847",
+     "wikidata": "Q6799058",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Mazurkas, Op. 24",
+     "by": null,
+     "year": "1836",
+     "wikidata": "Q11340333",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Mazurkas, Op. 59",
+     "by": null,
+     "year": null,
+     "wikidata": "Q6799059",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Mazurkas, Op. 7",
+     "by": null,
+     "year": null,
+     "wikidata": "Q6799062",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Mazurkas, Op. 33",
+     "by": null,
+     "year": "1838",
+     "wikidata": "Q6149400",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Mazurkas, Op. 41",
+     "by": null,
+     "year": "1840",
+     "wikidata": "Q6799056",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Mazurkas, Op. 50",
+     "by": null,
+     "year": null,
+     "wikidata": "Q6799055",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Mazurkas, Op. 67",
+     "by": null,
+     "year": null,
+     "wikidata": "Q6799060",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Mazurkas, Op. 68",
+     "by": null,
+     "year": "1855",
+     "wikidata": "Q16739812",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Mazurkas, Op. posth.",
+     "by": null,
+     "year": null,
+     "wikidata": "Q20875234",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Mazurka in F minor, Op. 68, No. 4",
+     "by": null,
+     "year": null,
+     "wikidata": "Q11340339",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "10 Mazurkas",
+     "by": null,
+     "year": null,
+     "wikidata": "Q3032542",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Nine Mazurkas",
+     "by": null,
+     "year": null,
+     "wikidata": "Q3338599",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "2 Mazurkas, B. 16",
+     "by": null,
+     "year": null,
+     "wikidata": "Q130076745",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Mazurka demi-gracieuse",
+     "by": null,
+     "year": null,
+     "wikidata": "Q124292496",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Mazurka in A minor, B. 8",
+     "by": null,
+     "year": null,
+     "wikidata": "Q133571832",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Mazurka in A minor, B.134",
+     "by": null,
+     "year": null,
+     "wikidata": "Q131155865",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Mazurka in A minor, B.140",
+     "by": null,
+     "year": null,
+     "wikidata": "Q131181026",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Mazurka in A minor, op. 7 no. 2a",
+     "by": null,
+     "year": "1902",
+     "wikidata": "Q133279673",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Mazurka in A-flat major, B. 7",
+     "by": null,
+     "year": null,
+     "wikidata": "Q133448949",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Mazurka in A-flat major, op. 50 no. 2",
+     "by": null,
+     "year": null,
+     "wikidata": "Q126188927",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Mazurka in B-flat major",
+     "by": null,
+     "year": null,
+     "wikidata": "Q130229573",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Mazurka in B-flat major, B.73",
+     "by": null,
+     "year": "1909",
+     "wikidata": "Q130418845",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "missing"
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 6
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "1 2 3",
+     "teachers": 1
+    },
+    {
+     "call": "mazurka mazurka mazurka",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "missing"
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Poland, Europe",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

@@ -1,0 +1,725 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "swing",
+ "name": "Swing",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 9,
+  "one_witness": 12,
+  "missing": 8
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "held",
+   "value": "Swing",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "United States, North America",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Recognizable by a driving, syncopated rhythm section and a 'swing' feel where the eighth notes are unequal, creating a forward-moving, bouncy energy.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at 170-200 (varies by style)",
+   "witnesses": [
+    "the dance's research",
+    "a measure of Cocktails for Two, Coleman Hawkins"
+   ],
+   "beats_a_minute": [
+    170,
+    200
+   ],
+   "measured": [
+    90.3,
+    125.9,
+    136.5
+   ],
+   "say_otherwise": 2
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Oleg Astakhov, in a filmed lesson"
+   ],
+   "count": 4,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Swing rhythm (ternary feel)",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Side step",
+     "counts": "1-2",
+     "teacher": "Oleg Astakhov",
+     "lesson": "RUCbV8C9CVE"
+    },
+    {
+     "step": "Rock step",
+     "counts": "3-4",
+     "teacher": "Oleg Astakhov",
+     "lesson": "RUCbV8C9CVE"
+    }
+   ],
+   "witnesses": [
+    "the teacher Oleg Astakhov, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "held",
+   "value": 3,
+   "witnesses": [
+    "a measure of the sound of 3 recordings by 3 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "e25b7e2f-76a7-4475-b20f-2e95d8595f66",
+    "8869615c-d015-4df3-b60e-0e2972cdadca",
+    "e8b69b2c-0d79-4a08-863a-09eb0d7054ad"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Brass section",
+    "Drums",
+    "Double bass",
+    "Piano",
+    "Guitar"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Jazz-inflected",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "held",
+   "value": {
+    "major": 3,
+    "minor": 0,
+    "keys": {
+     "F major": 2,
+     "D major": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 3 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Big band jazz",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "held",
+   "value": {
+    "shortest": 173,
+    "middle": 174,
+    "longest": 186
+   },
+   "witnesses": [
+    "the length of 3 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "held",
+   "value": [
+    {
+     "title": "In the Mood",
+     "by": "Glenn Miller",
+     "year": "1939",
+     "wikidata": "Q1413725",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "It Don't Mean a Thing",
+     "by": "Duke Ellington",
+     "year": "1932",
+     "wikidata": "Q730605",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Fools Rush In Where Angels Fear to Tread",
+     "by": "Frank Sinatra",
+     "year": "1940",
+     "wikidata": "Q1435978",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Witchcraft",
+     "by": "Frank Sinatra",
+     "year": "1957",
+     "wikidata": "Q4020538",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "That Old Black Magic",
+     "by": "Glenn Miller & His Orchestra",
+     "year": "1942",
+     "wikidata": "Q1405967",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Jumpin’ at the Woodside",
+     "by": "Count Basie",
+     "year": "1938",
+     "wikidata": "Q1713218",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Let's Dance",
+     "by": "Benny Goodman",
+     "year": null,
+     "wikidata": "Q104867802",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Swing it, magistern!",
+     "by": "Alice Babs",
+     "year": null,
+     "wikidata": "Q10686665",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Hey! Ba-Ba-Re-Bop",
+     "by": "Lionel Hampton",
+     "year": "1946",
+     "wikidata": "Q5749118",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "I've Heard That Song Before",
+     "by": "Harry James and His Orchestra",
+     "year": "1942",
+     "wikidata": "Q5967335",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Cocktails for Two",
+     "by": "Coleman Hawkins",
+     "year": "1934",
+     "wikidata": "Q5139709",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Doin' the Jive",
+     "by": "Glenn Miller",
+     "year": "1938",
+     "wikidata": "Q5288645",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "F.D.R. Jones",
+     "by": "Chick Webb",
+     "year": "1938",
+     "wikidata": "Q30638136",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Here We Go Again",
+     "by": "Glenn Miller",
+     "year": null,
+     "wikidata": "Q5737540",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Here's to the Band",
+     "by": "Frank Sinatra",
+     "year": "1983",
+     "wikidata": "Q5736843",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "I Love American Music",
+     "by": "Cherry Poppin' Daddies",
+     "year": "2013",
+     "wikidata": "Q24037277",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Swing Ling-Lej",
+     "by": null,
+     "year": "1941",
+     "wikidata": "Q19977903",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Going My Way / Swinging on a Star",
+     "by": "John Scott Trotter and His Orchestra",
+     "year": "1944",
+     "wikidata": "Q99979990",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Swing Party",
+     "by": null,
+     "year": null,
+     "wikidata": "Q141776222",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Ain't Misbehavin'",
+     "by": "Fats Waller",
+     "year": "1929",
+     "wikidata": "Q406268",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Swing 39",
+     "by": null,
+     "year": "1939",
+     "wikidata": "Q135421231",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "To Love a Child",
+     "by": "Frank Sinatra",
+     "year": "1982",
+     "wikidata": "Q7811025",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Swing 2006",
+     "by": null,
+     "year": "2007",
+     "wikidata": "Q109614654",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
+  },
+  "performers": {
+   "state": "held",
+   "value": [
+    {
+     "name": "Frank Sinatra",
+     "musicbrainz": "197450cd-0124-4164-b723-3c22dd16494d",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Benny Goodman",
+     "musicbrainz": "b09ae88f-4156-4caa-b129-1cacb5e1632e",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Count Basie",
+     "musicbrainz": "0dbd6300-efdc-420b-857e-895e18fad317",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "The Count Basie Orchestra",
+     "musicbrainz": "885f0f99-e945-4181-9990-bff2762ef9b8",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Duke Ellington",
+     "musicbrainz": "3af06bc4-68ad-4cae-bb7a-7eeeb45e411f",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Benny Goodman and His Orchestra",
+     "musicbrainz": "a2019e51-9ce1-4c14-98d0-25428761e9f0",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Coleman Hawkins",
+     "musicbrainz": "5c8cb181-38fe-4300-8153-650b2ed0258f",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Fats Waller",
+     "musicbrainz": "569fc5bf-bcb6-4bc5-9a00-bd0d258e34f1",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Glenn Miller",
+     "musicbrainz": "7b353d3c-2bd9-40e3-a21d-b7da3f941339",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Lionel Hampton",
+     "musicbrainz": "17cf2413-99c1-441d-ba92-700e811daf56",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Roy Eldridge",
+     "musicbrainz": "58234c8b-954e-4617-9c7e-4a8712f41a23",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Tommy Dorsey and His Orchestra",
+     "musicbrainz": "1e8f0ed0-a67f-4203-97a6-add12b4b1ab3",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Ambrose and His Orchestra",
+     "musicbrainz": "8f9a162b-0679-449a-a917-b2a6782d3735",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Bob Crosby and His Orchestra",
+     "musicbrainz": "e21e377f-6510-4294-9e9e-2eb3902ec33a",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Cab Calloway and His Orchestra",
+     "musicbrainz": "803945e7-ebe5-4240-b82d-1754a338b7f8",
+     "made_a_work_filed_under_the_style": true
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
+  },
+  "albums": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Swing When You're Winning",
+     "by": "Robbie Williams",
+     "year": "2001",
+     "wikidata": "Q695394",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Swings Both Ways",
+     "by": "Robbie Williams",
+     "year": "2013",
+     "wikidata": "Q14907712",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Rock Swings",
+     "by": "Paul Anka",
+     "year": "2005",
+     "wikidata": "Q3437786",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "The Atomic Mr. Basie",
+     "by": "Count Basie",
+     "year": "1958",
+     "wikidata": "Q225173",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Black, Brown and Beige",
+     "by": "Duke Ellington",
+     "year": "1958",
+     "wikidata": "Q3640656",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "When the Angels Swing",
+     "by": "No Angels",
+     "year": "2002",
+     "wikidata": "Q1386028",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Christmas",
+     "by": "Michael Bublé",
+     "year": "2011",
+     "wikidata": "Q808786",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "The Blanton–Webster Band",
+     "by": "Duke Ellington",
+     "year": "1986",
+     "wikidata": "Q7718549",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Basie Straight Ahead",
+     "by": "Count Basie",
+     "year": "1968",
+     "wikidata": "Q4867081",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
+  },
+  "recordings": {
+   "state": "held",
+   "value": [
+    {
+     "title": "In the Mood",
+     "performer": "Glenn Miller",
+     "musicbrainz": "7771f654-edee-44d3-b3f3-b3636aec48b5",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "It Don't Mean a Thing",
+     "performer": "Duke Ellington",
+     "musicbrainz": "bf5c37b7-235e-4b7b-aa47-220f554b9527",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Fools rush in (Where angels fear to tread)",
+     "performer": "Frank Sinatra",
+     "musicbrainz": "a3dde93f-a35c-4f5e-917d-b86e3b47ab27",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Witchcraft",
+     "performer": "Frank Sinatra",
+     "musicbrainz": "6b38a3ce-f1f1-4403-9a34-fe2c1998dc42",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "That Old Black Magic",
+     "performer": "Glenn Miller and His Orchestra",
+     "musicbrainz": "3255e9da-a0c1-4792-b51d-50acbb77a38a",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Jumpin’ At the Woodside",
+     "performer": "Count Basie",
+     "musicbrainz": "7c3510b6-7a42-4f49-b172-60a82198000a",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Let's Dance",
+     "performer": "Benny Goodman",
+     "musicbrainz": "02817636-26d9-4def-9fa9-3aa3917ac4ed",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Swing it, magistern!",
+     "performer": "Alice Babs",
+     "musicbrainz": "9678a120-a083-427d-8611-a624640c1b0f",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Hey! Ba‐Ba‐Re‐Bop",
+     "performer": "Lionel Hampton",
+     "musicbrainz": "e25b7e2f-76a7-4475-b20f-2e95d8595f66",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "I've Heard That Song Before",
+     "performer": "Harry James and His Orchestra",
+     "musicbrainz": "8869615c-d015-4df3-b60e-0e2972cdadca",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Cocktails for Two",
+     "performer": "Coleman Hawkins",
+     "musicbrainz": "e8b69b2c-0d79-4a08-863a-09eb0d7054ad",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Doin' The Jive",
+     "performer": "Glenn Miller",
+     "musicbrainz": "7adaafcb-34ff-4d87-a02a-c29ff7d8d77e",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 6
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "have fun",
+     "teachers": 1
+    },
+    {
+     "call": "rock step",
+     "teachers": 1
+    },
+    {
+     "call": "side step",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "held",
+   "value": [
+    "major or minor as the style's recordings are",
+    "its length is that of real pieces"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "United States, North America",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

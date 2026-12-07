@@ -1,0 +1,212 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "minuet-france",
+ "name": "Minuet",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 0,
+  "one_witness": 13,
+  "missing": 16
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "one witness",
+   "value": "Minuet",
+   "witnesses": [
+    "one catalogue"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "revived",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "France, Europe",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Elegant, balanced phrasing with a clear emphasis on the first beat of the triple meter, often featuring a lighter, contrasting trio section.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at 60",
+   "witnesses": [
+    "the dance's research"
+   ],
+   "beats_a_minute": [
+    60,
+    60
+   ],
+   "measured": [],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "3/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher Les Danses Antiques, in a filmed lesson"
+   ],
+   "count": 6,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Moderate triple meter, often beginning on an upbeat.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Pas de Minuet Forward",
+     "counts": "1-2-3-4-5-6",
+     "teacher": "Les Danses Antiques",
+     "lesson": "rR5s339qbC4"
+    },
+    {
+     "step": "Pas de Minuet Backwards",
+     "counts": "1-2-3-4-5-6",
+     "teacher": "Les Danses Antiques",
+     "lesson": "rR5s339qbC4"
+    },
+    {
+     "step": "Pas de Minuet Sideways: Left",
+     "counts": "1-2-3-4-5-6",
+     "teacher": "Les Danses Antiques",
+     "lesson": "rR5s339qbC4"
+    }
+   ],
+   "witnesses": [
+    "the teacher Les Danses Antiques, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Strings",
+    "Oboe",
+    "Bassoon"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Instrumental",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Rounded binary or ternary (minuet and trio).",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "one witness",
+   "value": [
+    {
+     "title": "Minuet In G",
+     "performer": "Ignacy Jan Paderewski",
+     "musicbrainz": "529f7847-1a7f-4cba-a8d4-b5c9d60307b2",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 6
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "missing"
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "missing"
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "France, Europe",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

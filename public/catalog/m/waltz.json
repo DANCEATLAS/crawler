@@ -1,0 +1,341 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "waltz",
+ "name": "Waltz",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 2,
+  "one_witness": 12,
+  "missing": 15
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "held",
+   "value": "Waltz",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "a work's own title"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Germany, Europe",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A buoyant oom-pah-pah texture where a resounding downbeat anchors the measure, immediately answered by two light, airy upper-register pulses that create a continuous rolling momentum.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at 84 to 180 bpm depending on style",
+   "witnesses": [
+    "the dance's research"
+   ],
+   "beats_a_minute": [
+    84,
+    180
+   ],
+   "measured": [],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "3/4 time",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher Social Dance Online, in a filmed lesson"
+   ],
+   "count": 6,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Heavy bass note on beat one, chord accompaniment on beats two and three",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "one witness",
+   "value": [
+    {
+     "step": "The Box",
+     "counts": "1-2-3-4-5-6",
+     "teacher": "Social Dance Online",
+     "lesson": "-ewZ4bWRkVo"
+    },
+    {
+     "step": "The Progressive",
+     "counts": "1-2-3-4-5-6",
+     "teacher": "Social Dance Online",
+     "lesson": "-ewZ4bWRkVo"
+    },
+    {
+     "step": "The Hesitation",
+     "counts": "1-2-3-4",
+     "teacher": "Social Dance Online",
+     "lesson": "-ewZ4bWRkVo"
+    }
+   ],
+   "witnesses": [
+    "the teacher Social Dance Online, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "orchestra",
+    "accordion",
+    "concertina"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "romantic lyrics or instrumental performance",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "binary, ternary, rondo, or da capo",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Waltz No. 6 in D-flat major, Op. 64, No. 1",
+     "by": "Sergei Rachmaninoff",
+     "year": "1847",
+     "wikidata": "Q1527943",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Waltz No. 7 in C-sharp minor, Op. 64, No. 2",
+     "by": null,
+     "year": "1847",
+     "wikidata": "Q5255031",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Waltz No. 14 in E minor, Op. posth.",
+     "by": null,
+     "year": "1868",
+     "wikidata": "Q4008431",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Waltzes, Op. 34",
+     "by": null,
+     "year": "1838",
+     "wikidata": "Q7966844",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Waltz No. 8 in A flat major, Op. 64, No. 3",
+     "by": null,
+     "year": "1847",
+     "wikidata": "Q16142717",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Waltzes, Op. Posth. 70",
+     "by": null,
+     "year": null,
+     "wikidata": "Q7966847",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Waltz No. 15 in E major, Op. posth.",
+     "by": null,
+     "year": "1871",
+     "wikidata": "Q7966840",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Waltzes, Op. 64",
+     "by": null,
+     "year": null,
+     "wikidata": "Q16742080",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "The Suffragette Waltz",
+     "by": null,
+     "year": "1914",
+     "wikidata": "Q123149511",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Waltz No. 11 in G-flat major, Op. 70, No. 1",
+     "by": null,
+     "year": "1855",
+     "wikidata": "Q16746850",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Waltz No. 12 in F minor, Op. 70, No. 2",
+     "by": null,
+     "year": "1855",
+     "wikidata": "Q16142757",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Waltz No. 13 in D-flat major, Op. 70, No. 3",
+     "by": null,
+     "year": "1855",
+     "wikidata": "Q16746852",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Waltz No. 18 in E-flat major, Op. posth., \"Sostenuto\"",
+     "by": null,
+     "year": "1955",
+     "wikidata": "Q11315130",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "missing"
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 6
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "1-2-3-4-5-6",
+     "teachers": 1
+    },
+    {
+     "call": "back-side-together",
+     "teachers": 1
+    },
+    {
+     "call": "forward-side-together",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "missing"
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Germany, Europe",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

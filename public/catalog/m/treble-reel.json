@@ -1,0 +1,249 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "treble-reel",
+ "name": "Treble reel",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 0,
+  "one_witness": 13,
+  "missing": 16
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": true
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Ireland, Europe",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Rapid instrumental melody composed of continuous even eighth notes played at fast tempo in 2/2 time, accented firmly on the first and third beats.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at 85-120",
+   "witnesses": [
+    "the dance's research"
+   ],
+   "beats_a_minute": [
+    85,
+    120
+   ],
+   "measured": [],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "2/2 or 4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher Tyler Schwartz Dance, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Continuous even eighth notes with primary accents on beats 1 and 3.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Beginner Treble Reel First Step",
+     "counts": "2-3 and",
+     "teacher": "Tyler Schwartz Dance",
+     "lesson": "2qrvnEkSFTA"
+    },
+    {
+     "step": "Treble hop back",
+     "counts": "7-2-3 and 8-2-3",
+     "teacher": "Tyler Schwartz Dance",
+     "lesson": "pae0tBZg1v8"
+    },
+    {
+     "step": "Treble step in",
+     "counts": "7-2-3 and 8-2-3",
+     "teacher": "Tyler Schwartz Dance",
+     "lesson": "pae0tBZg1v8"
+    },
+    {
+     "step": "Combined treble reel routine",
+     "counts": "7-2-3-and-8-2-3",
+     "teacher": "Tyler Schwartz Dance",
+     "lesson": "z7paUfZNaXA"
+    }
+   ],
+   "witnesses": [
+    "the teacher Tyler Schwartz Dance, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "fiddle",
+    "accordion",
+    "concertina",
+    "flute",
+    "tin whistle",
+    "bouzouki",
+    "bodhrán"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Instrumental dance tune; vocal performance rare.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Binary form (AABB), typically 32 bars overall divided into 8-bar phrases.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "missing"
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "7-2-3 and 8-2-3",
+     "teachers": 1
+    },
+    {
+     "call": "bang",
+     "teachers": 1
+    },
+    {
+     "call": "hop back",
+     "teachers": 1
+    },
+    {
+     "call": "step",
+     "teachers": 1
+    },
+    {
+     "call": "treble",
+     "teachers": 1
+    },
+    {
+     "call": "Treble hop back",
+     "teachers": 1
+    },
+    {
+     "call": "Treble step in",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "one witness",
+   "value": [
+    {
+     "says": "dropping heels and creating extra sounds that muddy the rhythm",
+     "teacher": "Tyler Schwartz Dance"
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "missing"
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Ireland, Europe",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

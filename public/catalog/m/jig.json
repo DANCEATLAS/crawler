@@ -1,0 +1,262 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "jig",
+ "name": "Jig",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 2,
+  "one_witness": 12,
+  "missing": 15
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "one witness",
+   "value": "Jig",
+   "witnesses": [
+    "one catalogue"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Ireland, British Isles",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Rapid bouncing compound meter tunes driven by fiddles and accordions, pulsing with alternating strong and weak beats.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at 116",
+   "witnesses": [
+    "the dance's research"
+   ],
+   "beats_a_minute": [
+    116,
+    116
+   ],
+   "measured": [],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "6/8",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Irish Dancing Magazine, in a filmed lesson",
+    "the teacher Tyler Schwartz Dance, in a filmed lesson"
+   ],
+   "count": 7,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "compound duple with triplet feel",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "beginner jig",
+     "counts": "2-3-4",
+     "teacher": "Tyler Schwartz Dance",
+     "lesson": "3N2RsCuzFPg"
+    },
+    {
+     "step": "Sidestep",
+     "counts": "1-7",
+     "teacher": "Irish Dancing Magazine",
+     "lesson": "595AKDailds"
+    },
+    {
+     "step": "Sink and Grind",
+     "counts": "3 hops",
+     "teacher": "Irish Dancing Magazine",
+     "lesson": "595AKDailds"
+    },
+    {
+     "step": "Rise and Grind",
+     "counts": "3 hops",
+     "teacher": "Irish Dancing Magazine",
+     "lesson": "595AKDailds"
+    },
+    {
+     "step": "Beginner Jig Step 1",
+     "counts": "1-2-3-4",
+     "teacher": "Tyler Schwartz Dance",
+     "lesson": "TdLxU3SuXtg"
+    }
+   ],
+   "witnesses": [
+    "the teacher Irish Dancing Magazine, in a filmed lesson",
+    "the teacher Tyler Schwartz Dance, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "fiddle",
+    "pipe and tabor",
+    "five-string banjo",
+    "melodeon"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "instrumental or traditional folk singing",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "AABB two eight-bar parts",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "missing"
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 6
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Arms In",
+     "teachers": 1
+    },
+    {
+     "call": "hop back",
+     "teachers": 1
+    },
+    {
+     "call": "inside ankles forward",
+     "teachers": 1
+    },
+    {
+     "call": "Jump",
+     "teachers": 1
+    },
+    {
+     "call": "Shoulders Back",
+     "teachers": 1
+    },
+    {
+     "call": "straight jump",
+     "teachers": 1
+    },
+    {
+     "call": "Toes Out",
+     "teachers": 1
+    },
+    {
+     "call": "Two feet",
+     "teachers": 1
+    },
+    {
+     "call": "up knee",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Ireland, British Isles",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

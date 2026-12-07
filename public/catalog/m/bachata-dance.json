@@ -1,0 +1,773 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "bachata-dance",
+ "name": "Bachata (dance)",
+ "on_the_starting_line": false,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 12,
+  "one_witness": 9,
+  "missing": 8
+ },
+ "a_first_piece_could_be_asked_for": true,
+ "the_music": {
+  "danced_to": {
+   "state": "held",
+   "value": "Bachata",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Dominican Republic, Caribbean",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Recognizable by high-pitched, arpeggiated lead guitar melodies (requinto), paired with steady metal güira scraping and rhythmic bongo striking over a smooth 4/4 syncopated bassline.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "held",
+   "value": "its music runs at 100-160 bpm",
+   "witnesses": [
+    "the dance's research",
+    "a measure of Cuando me enamoro, Enrique Iglesias & Juan Luis Guerra",
+    "a measure of Incondicional, Prince Royce",
+    "a measure of Burbujas de amor, Juan Luis Guerra 4.40"
+   ],
+   "beats_a_minute": [
+    100,
+    160
+   ],
+   "measured": [
+    125.0,
+    126.0,
+    129.0
+   ],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Alfonso Y Monica Oficial, in a filmed lesson",
+    "the teacher Howcast, in a filmed lesson",
+    "the teacher Lau Dance, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Bassline featuring dotted quarter - eighth - quarter - quarter, accentuated by bongo and metal güira rhythms",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Paso básico desplazado",
+     "counts": "1-2-3-mark-5-6-7-mark",
+     "teacher": "Alfonso Y Monica Oficial",
+     "lesson": "DcgSb1aYUO0"
+    },
+    {
+     "step": "Paso básico en el sitio",
+     "counts": "1-2-3-mark-5-6-7-mark",
+     "teacher": "Alfonso Y Monica Oficial",
+     "lesson": "DcgSb1aYUO0"
+    },
+    {
+     "step": "Bachata Basic Side to Side",
+     "counts": "1-2-3-tap, 5-6-7-tap",
+     "teacher": "Howcast",
+     "lesson": "dhHGdBBF7Xk"
+    },
+    {
+     "step": "Básico de bachata",
+     "counts": "1-2-3-4, 5-6-7-8",
+     "teacher": "Lau Dance",
+     "lesson": "wVWLsoBN0YA"
+    },
+    {
+     "step": "Movimiento de cadera",
+     "counts": "1-2-3-4, 5-6-7-8",
+     "teacher": "Lau Dance",
+     "lesson": "wVWLsoBN0YA"
+    }
+   ],
+   "witnesses": [
+    "the teacher Alfonso Y Monica Oficial, in a filmed lesson",
+    "the teacher Howcast, in a filmed lesson",
+    "the teacher Lau Dance, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "held",
+   "value": 3,
+   "witnesses": [
+    "a measure of the sound of 3 recordings by 3 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "8c5b314b-4bec-454a-bea3-eab604b8e317",
+    "67006a1a-0b85-4d7f-97eb-8486848109d1",
+    "1f55c7ae-83f9-4a06-a44e-d9cdb1e5a1a4"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Acoustic guitar",
+    "Electric guitar",
+    "Bongos",
+    "Bass guitar",
+    "Güira"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Expressive, melodic tenor or romantic lead vocals, traditionally male-led, centered on romance, heartbreak, and emotional passion",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "held",
+   "value": {
+    "major": 3,
+    "minor": 0,
+    "keys": {
+     "C major": 2,
+     "C# major": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 3 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Strophic verse-chorus structure with prominent arpeggiated guitar introductions and instrumental bridges",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "held",
+   "value": {
+    "shortest": 200,
+    "middle": 207,
+    "longest": 251
+   },
+   "witnesses": [
+    "the length of 3 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Obsesión",
+     "by": "Aventura",
+     "year": "2001",
+     "wikidata": "Q1168546",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Cuando Me Enamoro",
+     "by": "Juan Luis Guerra",
+     "year": "2010",
+     "wikidata": "Q2637595",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Deja Vu",
+     "by": "Prince Royce",
+     "year": "2017",
+     "wikidata": "Q29129395",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Propuesta Indecente",
+     "by": "Romeo Santos",
+     "year": "2013",
+     "wikidata": "Q15613967",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "La bachata",
+     "by": "Manuel Turizo",
+     "year": "2022",
+     "wikidata": "Q113482929",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Bachata en Fukuoka",
+     "by": "Juan Luis Guerra",
+     "year": "2010",
+     "wikidata": "Q4838722",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Corazón Sin Cara",
+     "by": "Prince Royce",
+     "year": "2010",
+     "wikidata": "Q5169687",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Cuando volverás",
+     "by": "Aventura",
+     "year": "2000",
+     "wikidata": "Q8352174",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Darte un Beso",
+     "by": "Prince Royce",
+     "year": "2014",
+     "wikidata": "Q15409975",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Incondicional",
+     "by": "Prince Royce",
+     "year": "2012",
+     "wikidata": "Q16578481",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Bachata Rosa",
+     "by": "Juan Luis Guerra",
+     "year": null,
+     "wikidata": "Q112958089",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Burbujas de Amor",
+     "by": "Juan Luis Guerra",
+     "year": null,
+     "wikidata": "Q112039693",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Day 1",
+     "by": "Leslie Grace",
+     "year": "2012",
+     "wikidata": "Q111660211",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Dile al Amor",
+     "by": "Aventura",
+     "year": "2009",
+     "wikidata": "Q5276733",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "El malo",
+     "by": "Aventura",
+     "year": "2010",
+     "wikidata": "Q5352464",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Hermanita",
+     "by": "Aventura",
+     "year": "2004",
+     "wikidata": "Q5895646",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Imitadora",
+     "by": "Romeo Santos",
+     "year": "2017",
+     "wikidata": "Q39082028",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Inmortal",
+     "by": "Aventura",
+     "year": "2019",
+     "wikidata": "Q65043911",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "La Carretera",
+     "by": "Prince Royce",
+     "year": "2016",
+     "wikidata": "Q30603034",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Las Cosas Pequeñas",
+     "by": "Prince Royce",
+     "year": "2012",
+     "wikidata": "Q5971006",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Los infieles",
+     "by": "Aventura",
+     "year": "2006",
+     "wikidata": "Q5674336",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Mi Corazoncito",
+     "by": "Aventura",
+     "year": "2007",
+     "wikidata": "Q9032179",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Nada",
+     "by": "Prince Royce",
+     "year": "2014",
+     "wikidata": "Q30607407",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Palomita Blanca",
+     "by": "Juan Luis Guerra",
+     "year": "1999",
+     "wikidata": "Q17061828",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Por un Segundo",
+     "by": "Aventura",
+     "year": "2009",
+     "wikidata": "Q7229916",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
+  },
+  "performers": {
+   "state": "held",
+   "value": [
+    {
+     "name": "Juan Luis Guerra 4.40",
+     "musicbrainz": "1659a41f-27d3-4823-8a15-bf7cd295cf59",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Prince Royce",
+     "musicbrainz": "d1689304-23ac-4eae-a147-bd2e4100581a",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Romeo Santos",
+     "musicbrainz": "35f343df-3b87-4475-b0e4-d2ba5cc26eea",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Aventura",
+     "musicbrainz": "5f2cb99a-7e59-429f-a44d-3a880edccfb1",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Toby Love",
+     "musicbrainz": "93b34a61-0487-45f5-887d-0f6fe81e6c71",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Leslie Grace",
+     "musicbrainz": "e79cbc79-426e-4efe-85e5-26379f241178",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Xtreme",
+     "musicbrainz": "e783857a-203c-45cd-8ff3-dba745238be6",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Yoskar Sarante",
+     "musicbrainz": "3ed93fc7-3413-4a54-a46a-43ab40a0b898",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Andy Andy",
+     "musicbrainz": "572d6bb7-58cc-4a96-8e5c-58eae4739190",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Charlie Zaa",
+     "musicbrainz": "7328abbc-9f15-4004-8bda-64b2597cbd34",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Elvis Martínez",
+     "musicbrainz": "1b83cab7-4e1d-4e16-91c2-cc27ce001e02",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Grupo Extra",
+     "musicbrainz": "980422f0-0974-4516-908e-73ab42108a9c",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Kiko Rodríguez",
+     "musicbrainz": "b35f1206-debc-4801-b846-d35646f94bca",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Luis Segura",
+     "musicbrainz": "91fed670-759a-4112-b418-d9880a1cc40f",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Mayinbito",
+     "musicbrainz": "0c71b6f4-4a45-47d0-ba06-270c395fb674",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
+  },
+  "albums": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Golden",
+     "by": "Romeo Santos",
+     "year": "2017",
+     "wikidata": "Q39069927",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Utopía",
+     "by": "Romeo Santos",
+     "year": "2019",
+     "wikidata": "Q85812547",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "We Broke the Rules",
+     "by": "Aventura",
+     "year": "2002",
+     "wikidata": "Q4018653",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Better Late Than Never",
+     "by": "Romeo Santos",
+     "year": "2025",
+     "wikidata": "Q137527237",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Fórmula, vol. 3",
+     "by": "Romeo Santos",
+     "year": "2022",
+     "wikidata": "Q114056724",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Generation Next",
+     "by": "Aventura",
+     "year": "1999",
+     "wikidata": "Q3759585",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "God's Project",
+     "by": "Aventura",
+     "year": "2005",
+     "wikidata": "Q3772716",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "K.O.B. Live",
+     "by": "Aventura",
+     "year": "2006",
+     "wikidata": "Q3815487",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Love & Hate",
+     "by": "Aventura",
+     "year": "2003",
+     "wikidata": "Q3837714",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Kings of Bachata: Sold Out at Madison Square Garden",
+     "by": "Aventura",
+     "year": "2007",
+     "wikidata": "Q11687210",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
+  },
+  "recordings": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Bachata Rosa",
+     "performer": "Juan Luis Guerra",
+     "musicbrainz": "8eca5fb3-52dd-4609-be31-e5b9b82ae726",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Obsesion",
+     "performer": "Aventura",
+     "musicbrainz": "c2ef0221-b9fd-415f-81d3-b029e9924f59",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Propuesta indecente",
+     "performer": "Romeo Santos",
+     "musicbrainz": "9fca0b8c-3fbc-4074-9655-efa305d3bbc7",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Cuando me enamoro",
+     "performer": "Enrique Iglesias & Juan Luis Guerra",
+     "musicbrainz": "8c5b314b-4bec-454a-bea3-eab604b8e317",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Deja vu",
+     "performer": "Prince Royce & Shakira",
+     "musicbrainz": "484ce44a-8236-4014-86e2-ffd899d3a971",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "La bachata",
+     "performer": "Manuel Turizo",
+     "musicbrainz": "1c698f74-2500-422d-8e98-5ecc3c34c238",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Bachata en Fukuoka",
+     "performer": "Juan Luis Guerra 4.40",
+     "musicbrainz": "fcfed959-82fd-4dd5-a1fc-6c13c1b7f36b",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Corazón Sin Cara",
+     "performer": "Prince Royce",
+     "musicbrainz": "56460ca8-a4cb-466e-9282-c45d3e1d429b",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Cuando Volveras",
+     "performer": "Aventura",
+     "musicbrainz": "34b93304-e605-4e5c-b6ca-04062c923133",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Darte un Beso",
+     "performer": "Prince Royce",
+     "musicbrainz": "9ac094bf-cef3-424f-a16f-4b42c99f0571",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Incondicional",
+     "performer": "Prince Royce",
+     "musicbrainz": "67006a1a-0b85-4d7f-97eb-8486848109d1",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Burbujas de amor",
+     "performer": "Juan Luis Guerra 4.40",
+     "musicbrainz": "1f55c7ae-83f9-4a06-a44e-d9cdb1e5a1a4",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "marcar",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "held",
+   "value": [
+    "its tempo lies in the span the style holds",
+    "it is counted as teachers count the dance",
+    "major or minor as the style's recordings are",
+    "its length is that of real pieces"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Dominican Republic, Caribbean",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

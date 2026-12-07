@@ -1,0 +1,251 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "balboa",
+ "name": "Balboa",
+ "on_the_starting_line": false,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 2,
+  "one_witness": 12,
+  "missing": 15
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "one witness",
+   "value": "Balboa",
+   "witnesses": [
+    "one catalogue"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "United States, North America",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Characterized by a steady, driving swing beat that supports high-tempo movement, emphasizing the rhythm section's pulse.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at 180-250",
+   "witnesses": [
+    "the dance's research"
+   ],
+   "beats_a_minute": [
+    180,
+    250
+   ],
+   "measured": [],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Brisbane Balboa Swing Dance, in a filmed lesson",
+    "the teacher Mary & Christoffer, in a filmed lesson",
+    "the teacher leadpan, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Swing rhythm with a driving pulse",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "basic step",
+     "counts": "8",
+     "teacher": "Mary & Christoffer",
+     "lesson": "LLWwVkfPODo"
+    },
+    {
+     "step": "Basic Rhythm",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "leadpan",
+     "lesson": "dt3x4uHfQps"
+    },
+    {
+     "step": "Walks",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "leadpan",
+     "lesson": "dt3x4uHfQps"
+    },
+    {
+     "step": "Uphold Basic",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "Brisbane Balboa Swing Dance",
+     "lesson": "hu5yJrfUn_8"
+    },
+    {
+     "step": "Ad-libs",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "Brisbane Balboa Swing Dance",
+     "lesson": "hu5yJrfUn_8"
+    },
+    {
+     "step": "Twos",
+     "counts": "1-2",
+     "teacher": "Brisbane Balboa Swing Dance",
+     "lesson": "hu5yJrfUn_8"
+    }
+   ],
+   "witnesses": [
+    "the teacher Brisbane Balboa Swing Dance, in a filmed lesson",
+    "the teacher Mary & Christoffer, in a filmed lesson",
+    "the teacher leadpan, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Brass",
+    "Woodwinds",
+    "Piano",
+    "Double Bass",
+    "Drums"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Not specific",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Swing jazz",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "missing"
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 6
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "5-6-7-8",
+     "teachers": 1
+    },
+    {
+     "call": "gather and replace",
+     "teachers": 1
+    },
+    {
+     "call": "Hold step",
+     "teachers": 1
+    },
+    {
+     "call": "quick-quick-slow",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "United States, North America",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

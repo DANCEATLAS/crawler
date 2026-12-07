@@ -1,0 +1,258 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "pachanga",
+ "name": "pachanga",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 2,
+  "one_witness": 12,
+  "missing": 15
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "one witness",
+   "value": "pachanga",
+   "witnesses": [
+    "one catalogue"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Cuba, Caribbean",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A lively, syncopated sound driven by the interplay between high-pitched violins and flutes, supported by a rhythmic foundation of drums and piano.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "missing"
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Dance Doctor, in a filmed lesson",
+    "the teacher Krambo Dance, in a filmed lesson",
+    "the teacher Lisa & Samuel, in a filmed lesson"
+   ],
+   "count": 7,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Strong down-beat emphasis",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Bounce",
+     "counts": "1-and-3-and-5-and-7",
+     "teacher": "Lisa & Samuel",
+     "lesson": "8R6DU7HUsbE"
+    },
+    {
+     "step": "Basic Step",
+     "counts": "1-and-3-and-5-and-7",
+     "teacher": "Lisa & Samuel",
+     "lesson": "8R6DU7HUsbE"
+    },
+    {
+     "step": "Toe Lift Step",
+     "counts": "1-and-3-and-5-and-7",
+     "teacher": "Lisa & Samuel",
+     "lesson": "8R6DU7HUsbE"
+    },
+    {
+     "step": "basic step",
+     "counts": "and-1-and-3-and-5-and-7",
+     "teacher": "Krambo Dance",
+     "lesson": "qM9C2B-87Mo"
+    },
+    {
+     "step": "weight shift",
+     "counts": "and-1-and-3-and-5-and-7",
+     "teacher": "Krambo Dance",
+     "lesson": "qM9C2B-87Mo"
+    },
+    {
+     "step": "footwork",
+     "counts": "and-1-and-3-and-5-and-7",
+     "teacher": "Krambo Dance",
+     "lesson": "qM9C2B-87Mo"
+    }
+   ],
+   "witnesses": [
+    "the teacher Dance Doctor, in a filmed lesson",
+    "the teacher Krambo Dance, in a filmed lesson",
+    "the teacher Lisa & Samuel, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "violin",
+    "flute",
+    "drums",
+    "piano",
+    "bass"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Jocular, mischievous",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Charanga ensemble",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "missing"
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "1-2-3-5-6-7-8",
+     "teachers": 1
+    },
+    {
+     "call": "back and forward",
+     "teachers": 1
+    },
+    {
+     "call": "bend the knees",
+     "teachers": 1
+    },
+    {
+     "call": "change the weight",
+     "teachers": 1
+    },
+    {
+     "call": "keep it small",
+     "teachers": 1
+    },
+    {
+     "call": "relax your knees",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "one witness",
+   "value": [
+    {
+     "says": "putting the leg too far behind",
+     "teacher": "Lisa & Samuel"
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Cuba, Caribbean",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

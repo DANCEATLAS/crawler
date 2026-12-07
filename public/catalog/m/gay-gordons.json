@@ -1,0 +1,222 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "gay-gordons",
+ "name": "Gay Gordons",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 3,
+  "one_witness": 9,
+  "missing": 17
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": true
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Scotland, Europe",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A brisk Scottish march tune set in 2/4 or 4/4 meter. The music features driving accordion or fiddle melodies structured around repeating phrasing ideal for circle walking and turning.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "missing"
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "2/4 or 4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Savoy Dance Tutorials – Sequence & Old Time, in a filmed lesson",
+    "the teacher USCN, in a filmed lesson"
+   ],
+   "count": 4,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "March tempo",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Forward and backward steps",
+     "counts": "1-2-3-4",
+     "teacher": "USCN",
+     "lesson": "7YIqMg8jnpE"
+    },
+    {
+     "step": "Walking steps",
+     "counts": "1-2-3-4",
+     "teacher": "Savoy Dance Tutorials – Sequence & Old Time",
+     "lesson": "k7qRWdtDVYk"
+    },
+    {
+     "step": "Step turn",
+     "counts": "1-2",
+     "teacher": "Savoy Dance Tutorials – Sequence & Old Time",
+     "lesson": "k7qRWdtDVYk"
+    },
+    {
+     "step": "Waltz",
+     "counts": "1-2-3",
+     "teacher": "Savoy Dance Tutorials – Sequence & Old Time",
+     "lesson": "k7qRWdtDVYk"
+    }
+   ],
+   "witnesses": [
+    "the teacher Savoy Dance Tutorials – Sequence & Old Time, in a filmed lesson",
+    "the teacher USCN, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Accordion",
+    "Fiddle"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "missing"
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "16-bar repeating march tune",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "held",
+   "value": [
+    {
+     "title": "The Gay Gordons (the Dundee Military Tatoo)",
+     "performer": "Jimmy Shand",
+     "musicbrainz": "30414263-4a4b-4494-b181-bdb546e89254",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "step turn",
+     "teachers": 1
+    },
+    {
+     "call": "tap",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Scotland, Europe",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

@@ -1,0 +1,226 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "nutbush",
+ "name": "Nutbush",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 1,
+  "one_witness": 12,
+  "missing": 16
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": true
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Australia, Oceania",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A high-energy 1970s funk-rock track characterized by an extended electric guitar and horn intro, driving drums on a constant 4/4 pulse, and gritty soulful vocals.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at 115-120 BPM",
+   "witnesses": [
+    "the dance's research"
+   ],
+   "beats_a_minute": [
+    115,
+    120
+   ],
+   "measured": [],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Cherylyn Barnes, in a filmed lesson"
+   ],
+   "count": 2,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Driving 4/4 rock-funk drum beat",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "one witness",
+   "value": [
+    {
+     "step": "side touches",
+     "counts": "1-2-3-4",
+     "teacher": "Cherylyn Barnes",
+     "lesson": "-ZE59UXHeTU"
+    },
+    {
+     "step": "back touches",
+     "counts": "1-2-3-4",
+     "teacher": "Cherylyn Barnes",
+     "lesson": "-ZE59UXHeTU"
+    },
+    {
+     "step": "knee raises",
+     "counts": "1-2-3-4",
+     "teacher": "Cherylyn Barnes",
+     "lesson": "-ZE59UXHeTU"
+    },
+    {
+     "step": "leg kicks",
+     "counts": "1-2",
+     "teacher": "Cherylyn Barnes",
+     "lesson": "-ZE59UXHeTU"
+    }
+   ],
+   "witnesses": [
+    "the teacher Cherylyn Barnes, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Electric guitar",
+    "Drums",
+    "Bass guitar",
+    "Brass section"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "High-energy soul/rock vocals",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Intro followed by verse-chorus structure",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Nutbush City Limits",
+     "performer": "Ike & Tina Turner",
+     "musicbrainz": "e929bcd6-117e-4c26-a09b-9db0e7bbecce",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "bop bop",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "missing"
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Australia, Oceania",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

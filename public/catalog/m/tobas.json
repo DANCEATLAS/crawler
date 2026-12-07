@@ -1,0 +1,231 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "tobas",
+ "name": "Tobas",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 2,
+  "one_witness": 5,
+  "missing": 22
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": true
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Bolivia, South America",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Originally flute-based (pinquillos and quenas), the modern sound is defined by agile brass instrumentation.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "missing"
+  },
+  "meter": {
+   "state": "missing"
+  },
+  "counted": {
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher Kherwuyn Vega Chuco, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 1
+  },
+  "rhythm_cell": {
+   "state": "missing"
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Paso de entrada",
+     "counts": "1-2",
+     "teacher": "Kherwuyn Vega Chuco",
+     "lesson": "7T4EJHETnHw"
+    },
+    {
+     "step": "Salticado doble",
+     "counts": "1-2",
+     "teacher": "Kherwuyn Vega Chuco",
+     "lesson": "7T4EJHETnHw"
+    },
+    {
+     "step": "Marcación básica",
+     "counts": "1-2-3",
+     "teacher": "Kherwuyn Vega Chuco",
+     "lesson": "7T4EJHETnHw"
+    },
+    {
+     "step": "Paso uno",
+     "counts": "1-2-3-4",
+     "teacher": "Kherwuyn Vega Chuco",
+     "lesson": "7T4EJHETnHw"
+    },
+    {
+     "step": "Paso 1",
+     "counts": "8-8-1",
+     "teacher": "alex chuquivilca",
+     "lesson": "nSzyR6XQQ-c"
+    },
+    {
+     "step": "Paso 2",
+     "counts": "8",
+     "teacher": "alex chuquivilca",
+     "lesson": "nSzyR6XQQ-c"
+    }
+   ],
+   "witnesses": [
+    "the teacher Kherwuyn Vega Chuco, in a filmed lesson",
+    "the teacher alex chuquivilca, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "pinquillos",
+    "quenas",
+    "brass instruments"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "missing"
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "missing"
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "missing"
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "held",
+   "value": [
+    {
+     "call": "Uno, dos",
+     "teachers": 2
+    },
+    {
+     "call": "Paso dos",
+     "teachers": 1
+    },
+    {
+     "call": "Paso tres",
+     "teachers": 1
+    },
+    {
+     "call": "Paso uno",
+     "teachers": 1
+    },
+    {
+     "call": "Repito",
+     "teachers": 1
+    },
+    {
+     "call": "Saltos",
+     "teachers": 1
+    },
+    {
+     "call": "Sigamos",
+     "teachers": 1
+    },
+    {
+     "call": "Tres, dos, uno",
+     "teachers": 1
+    },
+    {
+     "call": "Vamos chicos",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "missing"
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Bolivia, South America",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

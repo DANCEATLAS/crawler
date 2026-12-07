@@ -1,0 +1,292 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "carolina-shag",
+ "name": "Carolina shag",
+ "on_the_starting_line": false,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 4,
+  "one_witness": 12,
+  "missing": 13
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": false
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "United States, North America",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Mid-tempo vintage R&B and beach music playing in 4/4 time between 100 and 130+ BPM.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "held",
+   "value": "its music runs at 100–130+",
+   "witnesses": [
+    "the dance's research",
+    "a measure of Dancin', Shaggin' On The Boulevard, Alabama"
+   ],
+   "beats_a_minute": [
+    100,
+    130
+   ],
+   "measured": [
+    102.9
+   ],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher Dickson's DanceTime, in a filmed lesson",
+    "the teacher Z Mamas, in a filmed lesson"
+   ],
+   "count": 6,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Triple step, triple step, rock step (one-and-two, three-and-four, five-six)",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "The Basic",
+     "counts": "1 & 2, 3 & 4, 5 6",
+     "teacher": "Dickson's DanceTime",
+     "lesson": "54ZtUYB0dHs"
+    },
+    {
+     "step": "Female Under Arm Turn",
+     "counts": "1 & 2, 3 & 4, 5 6",
+     "teacher": "Dickson's DanceTime",
+     "lesson": "54ZtUYB0dHs"
+    },
+    {
+     "step": "basic",
+     "counts": "1-and-2-3-and-4-5-6",
+     "teacher": "Z Mamas",
+     "lesson": "JL2qbJnM_BI"
+    },
+    {
+     "step": "male turn",
+     "counts": "1-and-2-3-and-4-5-6",
+     "teacher": "Z Mamas",
+     "lesson": "JL2qbJnM_BI"
+    },
+    {
+     "step": "female turn",
+     "counts": "1-and-2-3-and-4-5-6",
+     "teacher": "Z Mamas",
+     "lesson": "JL2qbJnM_BI"
+    },
+    {
+     "step": "start step",
+     "counts": "1-and-2-3-and-4-5-6",
+     "teacher": "Z Mamas",
+     "lesson": "JL2qbJnM_BI"
+    }
+   ],
+   "witnesses": [
+    "the teacher Dickson's DanceTime, in a filmed lesson",
+    "the teacher Z Mamas, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "adb71b41-d816-4dec-a08a-dbbe813d7640"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "missing"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Vintage R&B style",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "one witness",
+   "value": {
+    "major": 1,
+    "minor": 0,
+    "keys": {
+     "A major": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Beach music / R&B standard form",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "one witness",
+   "value": {
+    "shortest": 284,
+    "middle": 284,
+    "longest": 284
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "one witness",
+   "value": [
+    {
+     "title": "Dancin', Shaggin' On The Boulevard",
+     "performer": "Alabama",
+     "musicbrainz": "adb71b41-d816-4dec-a08a-dbbe813d7640",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "back-stay-stay",
+     "teachers": 1
+    },
+    {
+     "call": "forward-forward-back",
+     "teachers": 1
+    },
+    {
+     "call": "left-right-left",
+     "teachers": 1
+    },
+    {
+     "call": "one and two",
+     "teachers": 1
+    },
+    {
+     "call": "right-left-right",
+     "teachers": 1
+    },
+    {
+     "call": "rock-step",
+     "teachers": 1
+    },
+    {
+     "call": "step touch",
+     "teachers": 1
+    },
+    {
+     "call": "three and four",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "held",
+   "value": [
+    "its tempo lies in the span the style holds",
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "United States, North America",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

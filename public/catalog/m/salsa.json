@@ -1,0 +1,780 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "salsa",
+ "name": "Salsa",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 12,
+  "one_witness": 10,
+  "missing": 7
+ },
+ "a_first_piece_could_be_asked_for": true,
+ "the_music": {
+  "danced_to": {
+   "state": "held",
+   "value": "Salsa",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "United States, North America",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Vibrant Afro-Caribbean dance music driven by a syncopated clave percussive metric, layered conga/bongo/timbale polyrhythms, piano montunos, driving bass tumbao, and sharp brass horn sections topped with call-and-response vocals.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "held",
+   "value": "its music runs at 160-220 bpm",
+   "witnesses": [
+    "the dance's research",
+    "a measure of Cambio de piel, Marc Anthony",
+    "a measure of Ella lo que quiere es salsa, Víctor Manuelle & Voltio & Jowell & Randy"
+   ],
+   "beats_a_minute": [
+    160,
+    220
+   ],
+   "measured": [
+    97.4,
+    109.6,
+    126.9
+   ],
+   "say_otherwise": 1
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Addicted2Salsa, in a filmed lesson",
+    "the teacher Bachata Dance Academy, in a filmed lesson"
+   ],
+   "count": 7,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Three weight-shifting steps per 4-beat measure structured over an 8-beat phrase, synchronized to the clave rhythm and bass tumbao",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Basic Step on 1 Timing",
+     "counts": "1-2-3, 5-6-7",
+     "teacher": "Addicted2Salsa",
+     "lesson": "aVtWSZOttC0"
+    },
+    {
+     "step": "Right Turn",
+     "counts": "1-2-3, 5-6-7",
+     "teacher": "Addicted2Salsa",
+     "lesson": "aVtWSZOttC0"
+    },
+    {
+     "step": "Cross Body Lead",
+     "counts": "1-2-3, 5-6-7",
+     "teacher": "Addicted2Salsa",
+     "lesson": "aVtWSZOttC0"
+    },
+    {
+     "step": "Basic in place",
+     "counts": "1-2-3, 5-6-7",
+     "teacher": "Bachata Dance Academy",
+     "lesson": "jpIJMKjxkQ0"
+    },
+    {
+     "step": "Forward and back basic",
+     "counts": "1-2-3, 5-6-7",
+     "teacher": "Bachata Dance Academy",
+     "lesson": "jpIJMKjxkQ0"
+    },
+    {
+     "step": "Side to side basic",
+     "counts": "1-2-3, 5-6-7",
+     "teacher": "Bachata Dance Academy",
+     "lesson": "jpIJMKjxkQ0"
+    }
+   ],
+   "witnesses": [
+    "the teacher Addicted2Salsa, in a filmed lesson",
+    "the teacher Bachata Dance Academy, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "held",
+   "value": 3,
+   "witnesses": [
+    "a measure of the sound of 3 recordings by 3 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "eeffebf5-8db7-4644-ab94-082fa1a07ade",
+    "f63bce99-d4dc-4f52-ad70-d69f0425844d",
+    "d74b03dd-bc1a-4612-80c6-9654e0bc625c"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "congas",
+    "bongos",
+    "timbales",
+    "clave",
+    "piano",
+    "bass",
+    "brass"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Call-and-response lead vocals (sonero) and chorus (coro)",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "held",
+   "value": {
+    "major": 2,
+    "minor": 1,
+    "keys": {
+     "D major": 1,
+     "C major": 1,
+     "C minor": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 3 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Two-measure 4/4 phrasing organized around the 2-3 or 3-2 clave metric",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "held",
+   "value": {
+    "shortest": 269,
+    "middle": 279,
+    "longest": 306
+   },
+   "witnesses": [
+    "the length of 3 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "held",
+   "value": [
+    {
+     "title": "El gran varón",
+     "by": "Willie Colón",
+     "year": "1989",
+     "wikidata": "Q3049885",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "La Vida Es Un Carnaval",
+     "by": "Celia Cruz",
+     "year": "1998",
+     "wikidata": "Q3213557",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Ni es lo mismo ni es igual",
+     "by": "Juan Luis Guerra 4.40",
+     "year": "1998",
+     "wikidata": "Q4045332",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Pedro Navaja",
+     "by": "Willie Colón & Rubén Blades",
+     "year": "1978",
+     "wikidata": "Q3374101",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Quimbara",
+     "by": "Celia Cruz",
+     "year": "1974",
+     "wikidata": "Q3927854",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "La Noche",
+     "by": "Joe Arroyo",
+     "year": "1988",
+     "wikidata": "Q108660849",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Ven, Devórame Otra Vez",
+     "by": "Lalo Rodríguez",
+     "year": "1988",
+     "wikidata": "Q16960033",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Cali Pachanguero",
+     "by": "Grupo Niche",
+     "year": null,
+     "wikidata": "Q22662693",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Cambio de Piel",
+     "by": "Marc Anthony",
+     "year": "2013",
+     "wikidata": "Q16955033",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "El Cantante",
+     "by": "Héctor Lavoe",
+     "year": "1978",
+     "wikidata": "Q5821189",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "El Preso",
+     "by": "Fruko y sus Teso",
+     "year": "1975",
+     "wikidata": "Q108660867",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Ella Lo Que Quiere Es Salsa",
+     "by": "Víctor Manuelle",
+     "year": "2012",
+     "wikidata": "Q5364528",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Ella Tiene Fuego",
+     "by": "Celia Cruz",
+     "year": "2003",
+     "wikidata": "Q24727808",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "En Barranquilla me quedo",
+     "by": "Joe Arroyo",
+     "year": "1988",
+     "wikidata": "Q109654299",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Flor pálida",
+     "by": "Marc Anthony",
+     "year": "2014",
+     "wikidata": "Q62574312",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "La Negra Tiene Tumbao",
+     "by": "Celia Cruz",
+     "year": "2001",
+     "wikidata": "Q28225453",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Mi Gente",
+     "by": "Marc Anthony",
+     "year": "1974",
+     "wikidata": "Q6826982",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Mirándote",
+     "by": "Frankie Ruiz",
+     "year": null,
+     "wikidata": "Q106764001",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Tres Gotas De Agua Bendita",
+     "by": "Celia Cruz",
+     "year": "2000",
+     "wikidata": "Q7838714",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Y Hubo Alguien",
+     "by": "Marc Anthony",
+     "year": "1997",
+     "wikidata": "Q8046144",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Caminando",
+     "by": "Rubén Blades",
+     "year": "1991",
+     "wikidata": "Q22043559",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Casi Te Envidio",
+     "by": "Andy Montañez",
+     "year": "1988",
+     "wikidata": "Q24521238",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Da la Vuelta",
+     "by": "Marc Anthony",
+     "year": "1999",
+     "wikidata": "Q5207340",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "El Padre Antonio y el Monaguillo Andrés",
+     "by": "Rubén Blades",
+     "year": null,
+     "wikidata": "Q5822688",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Ella Se Hizo Deseo",
+     "by": "Tito Rojas",
+     "year": "1990",
+     "wikidata": "Q24807280",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
+  },
+  "performers": {
+   "state": "held",
+   "value": [
+    {
+     "name": "Willie Colón",
+     "musicbrainz": "f1edfbed-9315-4550-859c-599cc3fdee57",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Rubén Blades",
+     "musicbrainz": "f050673a-dfb3-4200-b057-bf78213de36c",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Gilberto Santa Rosa",
+     "musicbrainz": "de13522c-692e-4755-955e-dc931fea4e2b",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Marc Anthony",
+     "musicbrainz": "25607613-aceb-445a-8519-83a2ee0f8402",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Frankie Ruiz",
+     "musicbrainz": "98017692-63e0-485d-93c4-0306e53b3527",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Fruko y sus Tesos",
+     "musicbrainz": "ee0552e7-de2b-4fc2-8739-9c33a905c3e7",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Héctor Lavoe",
+     "musicbrainz": "2cf18512-c129-482b-aff1-7430a1a7850b",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Joe Arroyo",
+     "musicbrainz": "64c69f29-f3f7-4dae-bd1b-84b429be43fe",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Juan Luis Guerra 4.40",
+     "musicbrainz": "1659a41f-27d3-4823-8a15-bf7cd295cf59",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Lalo Rodríguez",
+     "musicbrainz": "33925dbb-80a2-4362-b7cb-d9ff9e08099c",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Víctor Manuelle",
+     "musicbrainz": "cdee2787-9d93-4ae6-b60d-322e0db15ddb",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Andy Montañez",
+     "musicbrainz": "6bc17c45-0c18-4665-aa5a-87b201ff0a17",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Celia Cruz",
+     "musicbrainz": "7b8e1188-9ca4-4aa5-8393-172de6fa04de",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Fruko",
+     "musicbrainz": "be00d346-8bb2-461e-9d5d-b1f1d63624b3",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Grupo Niche",
+     "musicbrainz": "5436ce22-af50-4714-addc-afd5d2efc77f",
+     "made_a_work_filed_under_the_style": true
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
+  },
+  "albums": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Siembra",
+     "by": "Willie Colón & Rubén Blades",
+     "year": "1978",
+     "wikidata": "Q755155",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Desde un Principio: From the Beginning",
+     "by": "Marc Anthony",
+     "year": "1999",
+     "wikidata": "Q5263834",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "3.0",
+     "by": "Marc Anthony",
+     "year": "2013",
+     "wikidata": "Q15077940",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Pa'lla Voy",
+     "by": "Marc Anthony",
+     "year": "2022",
+     "wikidata": "Q111153716",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "The Hustler",
+     "by": "Willie Colón",
+     "year": "1968",
+     "wikidata": "Q7741157",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Valió la pena",
+     "by": "Marc Anthony",
+     "year": "2004",
+     "wikidata": "Q7911743",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "A Dos Tiempos de un Tiempo",
+     "by": "Gilberto Santa Rosa",
+     "year": "1992",
+     "wikidata": "Q4656558",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Ciclos",
+     "by": "Luis Enrique",
+     "year": "2009",
+     "wikidata": "Q5768897",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Feliz Navidad",
+     "by": "Héctor Lavoe",
+     "year": "1979",
+     "wikidata": "Q30597393",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Intenso",
+     "by": "Gilberto Santa Rosa",
+     "year": "2001",
+     "wikidata": "Q6044398",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
+  },
+  "recordings": {
+   "state": "held",
+   "value": [
+    {
+     "title": "El Gran Varon",
+     "performer": "Willie Colón",
+     "musicbrainz": "03b0a67a-833d-460e-869b-681ccdff7289",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "La vida es un carnaval",
+     "performer": "Celia Cruz",
+     "musicbrainz": "34ac062a-81b0-48db-9393-2f00436f2679",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Pedro Navaja",
+     "performer": "Willie Colón & Rubén Blades",
+     "musicbrainz": "f7de14dd-7413-469b-b849-32b4284b1205",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Quimbara",
+     "performer": "Celia Cruz",
+     "musicbrainz": "eeffebf5-8db7-4644-ab94-082fa1a07ade",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "La noche",
+     "performer": "Joe Arroyo",
+     "musicbrainz": "44caa67f-ae3e-486c-8580-c9157196c6bc",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Ven Devórame Otra Vez",
+     "performer": "Lalo Rodríguez",
+     "musicbrainz": "33e044de-1df7-4392-b0f3-ac53affe2dab",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Cali pachanguero",
+     "performer": "Grupo Niche",
+     "musicbrainz": "d9a77495-ac51-4f60-8f53-86524817a804",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Cambio de piel",
+     "performer": "Marc Anthony",
+     "musicbrainz": "f63bce99-d4dc-4f52-ad70-d69f0425844d",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "El Cantante",
+     "performer": "Héctor Lavoe",
+     "musicbrainz": "122b8017-6f5f-4874-9508-eb77bbb1b60f",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Ella lo que quiere es salsa",
+     "performer": "Víctor Manuelle & Voltio & Jowell & Randy",
+     "musicbrainz": "d74b03dd-bc1a-4612-80c6-9654e0bc625c",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 3
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "left right left",
+     "teachers": 1
+    },
+    {
+     "call": "right left right",
+     "teachers": 1
+    },
+    {
+     "call": "shift your weight",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "one witness",
+   "value": [
+    {
+     "says": "Lifting up feet on counts instead of transferring weight on the ball of the foot",
+     "teacher": "Addicted2Salsa"
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "held",
+   "value": [
+    "its tempo lies in the span the style holds",
+    "it is counted as teachers count the dance",
+    "major or minor as the style's recordings are",
+    "its length is that of real pieces"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "United States, North America",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

@@ -1,0 +1,279 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "pantsula",
+ "name": "Pantsula",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 3,
+  "one_witness": 13,
+  "missing": 13
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": true
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "South Africa, Southern Africa",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A streetwise, sharp, and strong sound that blends multilingual vocals with electronic beats, reflecting the myriad cultures of South Africa.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at about 97 beats a minute (or half, or double)",
+   "witnesses": [
+    "a measure of All the Stars, Kendrick Lamar & SZA"
+   ],
+   "beats_a_minute": [
+    89,
+    105
+   ],
+   "measured": [
+    96.8
+   ],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "missing"
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Life In Progress, in a filmed lesson",
+    "the teacher Tebza Diphehlo, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 1
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Strong, sharp, and syncopated.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Spharaphara",
+     "counts": "5-6-7-8",
+     "teacher": "Tebza Diphehlo",
+     "lesson": "i2YubxNUXNQ"
+    },
+    {
+     "step": "Shuffle",
+     "counts": "1-2-3-4",
+     "teacher": "Tebza Diphehlo",
+     "lesson": "i2YubxNUXNQ"
+    },
+    {
+     "step": "Pantsula Proof",
+     "counts": "5-6-7-8",
+     "teacher": "Tebza Diphehlo",
+     "lesson": "i2YubxNUXNQ"
+    },
+    {
+     "step": "Running Step",
+     "counts": "2 counts of 8",
+     "teacher": "Life In Progress",
+     "lesson": "r408kWSr1qU"
+    },
+    {
+     "step": "Walking Step",
+     "counts": "1 8-count",
+     "teacher": "Life In Progress",
+     "lesson": "r408kWSr1qU"
+    },
+    {
+     "step": "Taxi Step",
+     "counts": "1 8-count",
+     "teacher": "Life In Progress",
+     "lesson": "r408kWSr1qU"
+    }
+   ],
+   "witnesses": [
+    "the teacher Lee Lenela, in a filmed lesson",
+    "the teacher Life In Progress, in a filmed lesson",
+    "the teacher Tebza Diphehlo, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "575171c0-cc4e-49a0-86b2-d1cc116eac82"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Vocals",
+    "Electronic production (in kwaito)"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Multilingual (seSotho, isiZulu, English, Afrikaans).",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "one witness",
+   "value": {
+    "major": 0,
+    "minor": 1,
+    "keys": {
+     "F minor": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Kwaito, jazz, pop.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "one witness",
+   "value": {
+    "shortest": 232,
+    "middle": 232,
+    "longest": 232
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "one witness",
+   "value": [
+    {
+     "title": "All the Stars",
+     "performer": "Kendrick Lamar & SZA",
+     "musicbrainz": "575171c0-cc4e-49a0-86b2-d1cc116eac82",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "held",
+   "value": [
+    {
+     "call": "5-6-7-8",
+     "teachers": 2
+    },
+    {
+     "call": "Check it out",
+     "teachers": 1
+    },
+    {
+     "call": "Here we go",
+     "teachers": 1
+    },
+    {
+     "call": "Kick bend release",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "South Africa, Southern Africa",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

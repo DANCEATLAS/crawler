@@ -1,0 +1,262 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "hully-gully",
+ "name": "Hully Gully",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 3,
+  "one_witness": 10,
+  "missing": 16
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": true
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "historical",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "United States, Global",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Upbeat 1960s pop music with a steady, fast-paced rhythm suitable for line dancing.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at about 125 beats a minute (or half, or double)",
+   "witnesses": [
+    "a measure of Hully Gully Baby, The Dovells"
+   ],
+   "beats_a_minute": [
+    115,
+    135
+   ],
+   "measured": [
+    124.9
+   ],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "missing"
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Paulette Brockington, in a filmed lesson",
+    "the teacher seccubana, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "missing"
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Hully Gully Basic",
+     "counts": "1-8",
+     "teacher": "Paulette Brockington",
+     "lesson": "BDBCZ8hdUfY"
+    },
+    {
+     "step": "Step Hop and Walk",
+     "counts": "1-8",
+     "teacher": "Paulette Brockington",
+     "lesson": "BDBCZ8hdUfY"
+    },
+    {
+     "step": "California Shuffle Variation",
+     "counts": "1-12",
+     "teacher": "Paulette Brockington",
+     "lesson": "BDBCZ8hdUfY"
+    },
+    {
+     "step": "Hully Gully",
+     "counts": "1-2-3-4",
+     "teacher": "seccubana",
+     "lesson": "wYedFJzyGO8"
+    }
+   ],
+   "witnesses": [
+    "the teacher Paulette Brockington, in a filmed lesson",
+    "the teacher seccubana, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "21b62b76-5c47-4925-a981-a41c26c0d997"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "missing"
+  },
+  "voice": {
+   "state": "missing"
+  },
+  "key_and_mode": {
+   "state": "one witness",
+   "value": {
+    "major": 1,
+    "minor": 0,
+    "keys": {
+     "G major": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Pop song",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "one witness",
+   "value": {
+    "shortest": 151,
+    "middle": 151,
+    "longest": 151
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Hully Gully",
+     "performer": "The Olympics",
+     "musicbrainz": "5c749cc6-94c4-4548-92d6-1d5a1e662a59",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    },
+    {
+     "title": "Hully Gully Baby",
+     "performer": "The Dovells",
+     "musicbrainz": "21b62b76-5c47-4925-a981-a41c26c0d997",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "apri sinistra",
+     "teachers": 1
+    },
+    {
+     "call": "facendo snap",
+     "teachers": 1
+    },
+    {
+     "call": "incrocio avanti destra",
+     "teachers": 1
+    },
+    {
+     "call": "Step and hop",
+     "teachers": 1
+    },
+    {
+     "call": "Walk, walk, walk",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "United States, Global",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

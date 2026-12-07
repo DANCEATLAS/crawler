@@ -1,0 +1,322 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "jumpstyle",
+ "name": "Jumpstyle",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 6,
+  "one_witness": 13,
+  "missing": 10
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "held",
+   "value": "Jumpstyle",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "a work's own title"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Belgium, Netherlands, Europe",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A high-tempo electronic sound defined by a heavy, repetitive 909 kick drum and melodic, distorted synthesizer leads.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "held",
+   "value": "its music runs at 140-160",
+   "witnesses": [
+    "the dance's research",
+    "a measure of Jumping All Over the World, Scooter"
+   ],
+   "beats_a_minute": [
+    140,
+    160
+   ],
+   "measured": [
+    150.0
+   ],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "one witness",
+   "value": "teachers count it aloud to five",
+   "witnesses": [
+    "the teacher POST NEO, in a filmed lesson"
+   ],
+   "count": 5,
+   "say_otherwise": 1
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Four-on-the-floor 909 kick drum.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Oldschool Basic",
+     "counts": "1-2-3-4-5",
+     "teacher": "POST NEO",
+     "lesson": "K-v4WukyU0o"
+    },
+    {
+     "step": "The Basis",
+     "counts": "1-2-3-4-5-6-7",
+     "teacher": "mabeyguys",
+     "lesson": "d6o6RpQ8Md4"
+    },
+    {
+     "step": "The Half Twist",
+     "counts": "1-2-3-4",
+     "teacher": "mabeyguys",
+     "lesson": "d6o6RpQ8Md4"
+    },
+    {
+     "step": "The Full Twist",
+     "counts": "1-2-3-4-5-6-7",
+     "teacher": "mabeyguys",
+     "lesson": "d6o6RpQ8Md4"
+    },
+    {
+     "step": "The Knee Spin",
+     "counts": "1-2-3-4-5-6-7",
+     "teacher": "mabeyguys",
+     "lesson": "d6o6RpQ8Md4"
+    }
+   ],
+   "witnesses": [
+    "the teacher POST NEO, in a filmed lesson",
+    "the teacher mabeyguys, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "72f2e1f5-ad4a-4204-b3e9-e5d147501956"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "synthesizers with square waveforms",
+    "drum machine (909)",
+    "distorted basslines"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "missing"
+  },
+  "key_and_mode": {
+   "state": "one witness",
+   "value": {
+    "major": 1,
+    "minor": 0,
+    "keys": {
+     "D major": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Electronic dance music with hard house and hardstyle influences.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "one witness",
+   "value": {
+    "shortest": 224,
+    "middle": 224,
+    "longest": 224
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Jump with Me",
+     "by": "Sheffield Jumpers",
+     "year": "2008",
+     "wikidata": "Q16851765",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
+  },
+  "performers": {
+   "state": "held",
+   "value": [
+    {
+     "name": "Sheffield Jumpers",
+     "musicbrainz": "b1fc5868-4eda-41bd-9690-b702b2c9cadc",
+     "made_a_work_filed_under_the_style": true
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Frozen Flame",
+     "performer": "Jeckyll & Hyde",
+     "musicbrainz": "e7e4cd92-dcb0-4ca1-8646-761440e0ea37",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Jumping All Over the World",
+     "performer": "Scooter",
+     "musicbrainz": "72f2e1f5-ad4a-4204-b3e9-e5d147501956",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    },
+    {
+     "title": "Jump with Me",
+     "performer": "Sheffield Jumpers",
+     "musicbrainz": "e1a9858a-fdc2-4542-833b-ef6b5f9a9c0e",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 1
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Feet Parallel",
+     "teachers": 1
+    },
+    {
+     "call": "kick it twice",
+     "teachers": 1
+    },
+    {
+     "call": "left foot out",
+     "teachers": 1
+    },
+    {
+     "call": "Relax & breath",
+     "teachers": 1
+    },
+    {
+     "call": "right foot out",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "its tempo lies in the span the style holds"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Belgium, Netherlands, Europe",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

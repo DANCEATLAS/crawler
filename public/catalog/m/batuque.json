@@ -1,0 +1,251 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "batuque",
+ "name": "Batuque",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 0,
+  "one_witness": 15,
+  "missing": 14
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": true
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Cape Verde, Africa",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A dense, driving acoustic texture characterized by bare hands slapping folded cloths held between thighs in an insistent three-over-two polyrhythm. A solo female voice delivers poetic, improvised lines that are answered by a full-throated unison female chorus, building gradually from an andante dialogue into a rapid, thumping percussive climax.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at about 88 beats a minute (or half, or double)",
+   "witnesses": [
+    "a measure of Dispidida, Mayra Andrade"
+   ],
+   "beats_a_minute": [
+    81,
+    95
+   ],
+   "measured": [
+    87.6
+   ],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "6/8 or 3/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "missing"
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Polyrhythmic 3 against 2 pulse",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Cutorno hip movement two sides",
+     "counts": "2 left, 2 right",
+     "teacher": "Nilde Varela",
+     "lesson": "Kn1-anzDK3Q"
+    },
+    {
+     "step": "Cutorno hip movement single side",
+     "counts": "1 left, 1 right",
+     "teacher": "Nilde Varela",
+     "lesson": "Kn1-anzDK3Q"
+    }
+   ],
+   "witnesses": [
+    "the teacher Nilde Varela, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "c35d6f4d-9207-4f3e-b2d9-e7ba31e0e6ab"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Cloths slapped between thighs (pano)",
+    "Hand clapping",
+    "Cimboa (extinct / historical)"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Responsorial call-and-response; solo improvised finason answered by unison choral refrain",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "one witness",
+   "value": {
+    "major": 0,
+    "minor": 1,
+    "keys": {
+     "G minor": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Two-part crescendo: galion (introductory call-and-response) building to txabéta (climactic unison acceleration)",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "one witness",
+   "value": {
+    "shortest": 323,
+    "middle": 323,
+    "longest": 323
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "one witness",
+   "value": [
+    {
+     "title": "Batuco",
+     "performer": "Bulimundo De Cabo Verde",
+     "musicbrainz": "36d2b7ad-de76-40b9-b909-60aeabe613c8",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Dispidida",
+     "performer": "Mayra Andrade",
+     "musicbrainz": "c35d6f4d-9207-4f3e-b2d9-e7ba31e0e6ab",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Nha Kumadri",
+     "performer": "Nancy Vieira",
+     "musicbrainz": "bbf62c6f-54f3-45e9-85ac-328c7c476734",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "controla respiração",
+     "teachers": 1
+    },
+    {
+     "call": "solta o corpo",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "missing"
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Cape Verde, Africa",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

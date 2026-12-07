@@ -1,0 +1,248 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "cumbia",
+ "name": "Cumbia",
+ "on_the_starting_line": false,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 0,
+  "one_witness": 16,
+  "missing": 13
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": false
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Colombia, South America",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A deep, earthy percussion base from the tambora and alegre is pierced by the high-pitched, haunting wail of the gaita flutes. The constant metallic rattle of the guache provides a shimmering texture over a steady, hypnotic 4/4 beat.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at 80",
+   "witnesses": [
+    "the dance's research"
+   ],
+   "beats_a_minute": [
+    80,
+    80
+   ],
+   "measured": [
+    97.7
+   ],
+   "say_otherwise": 1
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher How 2 Dance, in a filmed lesson"
+   ],
+   "count": 7,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Binary subdivision with a distinctive 'galloping' feel created by the llamador on the upbeat.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Cumbia Basic Step",
+     "counts": "1-2-3, 5-6-7",
+     "teacher": "How 2 Dance",
+     "lesson": "l5SjNK-Gi_4"
+    },
+    {
+     "step": "Side to Side Basic Step",
+     "counts": "1-2-3, 5-6-7",
+     "teacher": "How 2 Dance",
+     "lesson": "l5SjNK-Gi_4"
+    }
+   ],
+   "witnesses": [
+    "the teacher How 2 Dance, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "457e5e59-64ba-4df9-b2f1-b0cc2a3b9cd5"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Tambor alegre",
+    "Tambor llamador",
+    "Tambora",
+    "Gaita hembra",
+    "Gaita macho",
+    "Flauta de millo",
+    "Guache",
+    "Maracas"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Responsorial (call and response) in modern versions; traditionally instrumental.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "one witness",
+   "value": {
+    "major": 1,
+    "minor": 0,
+    "keys": {
+     "G# major": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Strophic with instrumental interludes; often two verses and a refrain.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "one witness",
+   "value": {
+    "shortest": 173,
+    "middle": 173,
+    "longest": 173
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "one witness",
+   "value": [
+    {
+     "title": "Cumbia sobre el mar",
+     "performer": "Trio Serenata",
+     "musicbrainz": "457e5e59-64ba-4df9-b2f1-b0cc2a3b9cd5",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 6
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "accent",
+     "teachers": 1
+    },
+    {
+     "call": "quick quick slow",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "missing"
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Colombia, South America",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

@@ -1,0 +1,279 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "lindy-hop",
+ "name": "Lindy Hop",
+ "on_the_starting_line": false,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 1,
+  "one_witness": 13,
+  "missing": 15
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": false
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "United States, North America",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Big-band swing jazz with a swinging, rounded tempo, characterized by driving rhythms and wailing horns that inspire dancers to bounce and improvise.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "held",
+   "value": "its music runs at 20 to 70 measures per minute",
+   "witnesses": [
+    "the dance's research",
+    "a measure of Lindbergh Hop, Te Roy Williams and His Orchestra"
+   ],
+   "beats_a_minute": [
+    80,
+    280
+   ],
+   "measured": [
+    106.0
+   ],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "missing"
+  },
+  "counted": {
+   "state": "missing"
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "chassé step and triple step / rock step",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Forward and back",
+     "counts": "8-count",
+     "teacher": "swinginstyle",
+     "lesson": "EjaqRlmVMiQ"
+    },
+    {
+     "step": "Pop out",
+     "counts": "8-count",
+     "teacher": "swinginstyle",
+     "lesson": "EjaqRlmVMiQ"
+    },
+    {
+     "step": "Outside turn",
+     "counts": "8-count",
+     "teacher": "swinginstyle",
+     "lesson": "EjaqRlmVMiQ"
+    },
+    {
+     "step": "Circle",
+     "counts": "8-count",
+     "teacher": "swinginstyle",
+     "lesson": "EjaqRlmVMiQ"
+    },
+    {
+     "step": "Charleston",
+     "counts": "8-count",
+     "teacher": "swinginstyle",
+     "lesson": "EjaqRlmVMiQ"
+    },
+    {
+     "step": "Dip",
+     "counts": "4-count",
+     "teacher": "swinginstyle",
+     "lesson": "EjaqRlmVMiQ"
+    }
+   ],
+   "witnesses": [
+    "the teacher swinginstyle, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "27eb6257-c533-4982-87c5-79340959129c"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "big band instruments",
+    "brass",
+    "percussion"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "missing"
+  },
+  "key_and_mode": {
+   "state": "one witness",
+   "value": {
+    "major": 1,
+    "minor": 0,
+    "keys": {
+     "F major": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "swing jazz",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "one witness",
+   "value": {
+    "shortest": 176,
+    "middle": 176,
+    "longest": 176
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "one witness",
+   "value": [
+    {
+     "title": "Lindbergh Hop",
+     "performer": "Te Roy Williams and His Orchestra",
+     "musicbrainz": "27eb6257-c533-4982-87c5-79340959129c",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Lindberg Hop (Overseas Stomp) -tk2",
+     "performer": "Memphis Jug Band",
+     "musicbrainz": "775dfb9d-5a88-43b9-9b65-62d3805112d5",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Charleston time",
+     "teachers": 1
+    },
+    {
+     "call": "Circle",
+     "teachers": 1
+    },
+    {
+     "call": "Pop out",
+     "teachers": 1
+    },
+    {
+     "call": "Rock step",
+     "teachers": 1
+    },
+    {
+     "call": "Triple step",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "its tempo lies in the span the style holds"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "United States, North America",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

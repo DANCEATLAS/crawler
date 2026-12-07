@@ -1,0 +1,304 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "quadrille",
+ "name": "Quadrille",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 2,
+  "one_witness": 11,
+  "missing": 16
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "held",
+   "value": "Quadrille",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "a work's own title"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "France, Western Europe",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A structured, rhythmic sound characterized by clear, repetitive 8-measure phrases, often incorporating melodies from contemporary operas or popular songs.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "missing"
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "2/4 or 6/8",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher austrianclublondon, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Standard 8-measure themes",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "one witness",
+   "value": [
+    {
+     "step": "changing of places",
+     "counts": "1-8",
+     "teacher": "austrianclublondon",
+     "lesson": "8zp8QuNkGH8"
+    },
+    {
+     "step": "side steps",
+     "counts": "1-4",
+     "teacher": "austrianclublondon",
+     "lesson": "8zp8QuNkGH8"
+    },
+    {
+     "step": "curtsy/nod",
+     "counts": "5-8",
+     "teacher": "austrianclublondon",
+     "lesson": "8zp8QuNkGH8"
+    },
+    {
+     "step": "touch and circle",
+     "counts": "1-8",
+     "teacher": "austrianclublondon",
+     "lesson": "8zp8QuNkGH8"
+    },
+    {
+     "step": "ladies' solo",
+     "counts": "1-8",
+     "teacher": "austrianclublondon",
+     "lesson": "8zp8QuNkGH8"
+    }
+   ],
+   "witnesses": [
+    "the teacher austrianclublondon, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Violin",
+    "Piano",
+    "Accordion",
+    "Organetto"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Instrumental, though some folk variants use a 'caller' (marcante)",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Suite of 5-6 figures",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Debut-Quadrille",
+     "by": null,
+     "year": null,
+     "wikidata": "Q5248654",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Fledermaus-Quadrille, Op.363",
+     "by": null,
+     "year": null,
+     "wikidata": "Q3746557",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Künstler-Quadrille",
+     "by": null,
+     "year": null,
+     "wikidata": "Q64666693",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Lieder-Quadrille",
+     "by": null,
+     "year": null,
+     "wikidata": "Q64732259",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Orpheus-Quadrille",
+     "by": null,
+     "year": null,
+     "wikidata": "Q64710959",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Schützen-Quadrille",
+     "by": null,
+     "year": null,
+     "wikidata": "Q64768313",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Zigeunerin-Quadrille",
+     "by": null,
+     "year": null,
+     "wikidata": "Q64605234",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "L'Africaine Quadrille",
+     "by": null,
+     "year": "1865",
+     "wikidata": "Q64706599",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Neue Melodien-Quadrille",
+     "by": null,
+     "year": null,
+     "wikidata": "Q64732228",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "missing"
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 6
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "face each other",
+     "teachers": 1
+    },
+    {
+     "call": "ladies' solo",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "missing"
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "France, Western Europe",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

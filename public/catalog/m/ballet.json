@@ -1,0 +1,241 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "ballet",
+ "name": "Ballet",
+ "on_the_starting_line": false,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 4,
+  "one_witness": 8,
+  "missing": 17
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "held",
+   "value": "Ballet",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "a work's own title"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Italy, Europe",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Traditional classical ballets are performed with classical music accompaniment, ranging from orchestral suites to neoclassical scores by Stravinsky or rock scores in modern variants.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "missing"
+  },
+  "meter": {
+   "state": "missing"
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Ballet Misfit, in a filmed lesson",
+    "the teacher BodyKinect by Kendall, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "missing"
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "half-toe, full-toe",
+     "counts": "1-2-3-4",
+     "teacher": "Ballet Misfit",
+     "lesson": "FD6bB3Mz7q0"
+    },
+    {
+     "step": "pedals",
+     "counts": "1-8",
+     "teacher": "Ballet Misfit",
+     "lesson": "FD6bB3Mz7q0"
+    },
+    {
+     "step": "elevés",
+     "counts": "1-8",
+     "teacher": "Ballet Misfit",
+     "lesson": "FD6bB3Mz7q0"
+    },
+    {
+     "step": "Plié",
+     "counts": "1-2-3-4",
+     "teacher": "BodyKinect by Kendall",
+     "lesson": "Uy67yin1ylI"
+    },
+    {
+     "step": "Tendu",
+     "counts": "1-2-3-4",
+     "teacher": "BodyKinect by Kendall",
+     "lesson": "Uy67yin1ylI"
+    },
+    {
+     "step": "Dégagé",
+     "counts": "1-2-3-4",
+     "teacher": "BodyKinect by Kendall",
+     "lesson": "Uy67yin1ylI"
+    }
+   ],
+   "witnesses": [
+    "the teacher Ballet Misfit, in a filmed lesson",
+    "the teacher BodyKinect by Kendall, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "orchestral instruments",
+    "claveins",
+    "theorbes"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "occasional vocal accompaniment",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "succession of numbers or continuous symphonic score",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Ballet City",
+     "by": null,
+     "year": null,
+     "wikidata": "Q106585792",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "missing"
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 6
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "don't roll in",
+     "teachers": 1
+    },
+    {
+     "call": "grab some space",
+     "teachers": 1
+    },
+    {
+     "call": "shoulders down",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Italy, Europe",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

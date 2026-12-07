@@ -1,0 +1,250 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "jazz-dance",
+ "name": "Jazz dance",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 2,
+  "one_witness": 11,
+  "missing": 16
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": true
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "United States, United States",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Jazz dance music features syncopated rhythms with swung eighth notes, driven by piano, brass, and drums, creating an energetic and improvisational sound that supports expressive, rhythmic movement.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at varies widely, commonly 100-160 bpm",
+   "witnesses": [
+    "the dance's research"
+   ],
+   "beats_a_minute": [
+    100,
+    160
+   ],
+   "measured": [],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "4/4 with syncopation",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher BodyKinect by Kendall, in a filmed lesson",
+    "the teacher Kayleen Babel, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "syncopated rhythms with swung eighth notes and offbeat accents",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Jumping jacks",
+     "counts": "5-6-7-8",
+     "teacher": "BodyKinect by Kendall",
+     "lesson": "KmVMInvINt4"
+    },
+    {
+     "step": "High knees",
+     "counts": "5-6-7-8",
+     "teacher": "BodyKinect by Kendall",
+     "lesson": "KmVMInvINt4"
+    },
+    {
+     "step": "Plie",
+     "counts": "1-2-3-4",
+     "teacher": "BodyKinect by Kendall",
+     "lesson": "KmVMInvINt4"
+    },
+    {
+     "step": "Jumping Jacks",
+     "counts": "4-3-2-1",
+     "teacher": "Kayleen Babel",
+     "lesson": "NnWVlVfrBeY"
+    },
+    {
+     "step": "Plié",
+     "counts": "4-3-2-1",
+     "teacher": "Kayleen Babel",
+     "lesson": "NnWVlVfrBeY"
+    },
+    {
+     "step": "Sumo Squat",
+     "counts": "4-3-2-1",
+     "teacher": "Kayleen Babel",
+     "lesson": "NnWVlVfrBeY"
+    }
+   ],
+   "witnesses": [
+    "the teacher BodyKinect by Kendall, in a filmed lesson",
+    "the teacher Kayleen Babel, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "piano",
+    "brass (trumpet, trombone)",
+    "drums",
+    "double bass",
+    "vocals"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "blues, gospel, scat singing, instrumental improvisation",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "often 12-bar blues or AABA jazz standards",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "missing"
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 6
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Brush the foot",
+     "teachers": 1
+    },
+    {
+     "call": "Drop your shoulders",
+     "teachers": 1
+    },
+    {
+     "call": "Step together step",
+     "teachers": 1
+    },
+    {
+     "call": "straight back up",
+     "teachers": 1
+    },
+    {
+     "call": "straight down",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "United States, United States",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

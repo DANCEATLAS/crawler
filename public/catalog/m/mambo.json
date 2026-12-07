@@ -1,0 +1,420 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "mambo",
+ "name": "Mambo",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 7,
+  "one_witness": 10,
+  "missing": 12
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "held",
+   "value": "Mambo",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Cuba, Caribbean",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A driving, brass-heavy fusion of Cuban rhythm and American big band jazz, propelled by competing counters between trumpets and saxophones, punctuated by cowbells, congas, and sharp vocal grunts.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "missing"
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher 375 Dance Studio, in a filmed lesson",
+    "the teacher Canal Once, in a filmed lesson"
+   ],
+   "count": 6,
+   "say_otherwise": 1
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Syncopated rhythm with emphasis on beats two and four, featuring breaks at the end of musical phrases.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Merengue March",
+     "counts": "1-6",
+     "teacher": "375 Dance Studio",
+     "lesson": "C3t1BbE6B6g"
+    },
+    {
+     "step": "Mambo Basic",
+     "counts": "1-4",
+     "teacher": "375 Dance Studio",
+     "lesson": "C3t1BbE6B6g"
+    },
+    {
+     "step": "Cha Cha Time Step",
+     "counts": "1-3",
+     "teacher": "375 Dance Studio",
+     "lesson": "C3t1BbE6B6g"
+    },
+    {
+     "step": "Mambo No. 8 Basic Sequence",
+     "counts": "1-8",
+     "teacher": "Memo Segovia",
+     "lesson": "IrCA8ogYDlo"
+    },
+    {
+     "step": "Paso Básico",
+     "counts": "1-2-3",
+     "teacher": "Canal Once",
+     "lesson": "uXqGPCw00SY"
+    },
+    {
+     "step": "Paso Alternado",
+     "counts": "1-2-3",
+     "teacher": "Canal Once",
+     "lesson": "uXqGPCw00SY"
+    }
+   ],
+   "witnesses": [
+    "the teacher 375 Dance Studio, in a filmed lesson",
+    "the teacher Canal Once, in a filmed lesson",
+    "the teacher Memo Segovia, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "trumpets",
+    "saxophones",
+    "contrabass",
+    "drums",
+    "maracas",
+    "cencerro",
+    "bongós",
+    "tumbadoras"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Exclamatory vocal outbursts and chorus vocals, including Pérez Prado's signature guttural expressions.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Derived from danzón and montuno structures with an improvised or high-energy mambo closing section.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Mambo No. 5",
+     "by": "Perez Prado",
+     "year": "1949",
+     "wikidata": "Q705575",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Mambo Spinoza",
+     "by": null,
+     "year": null,
+     "wikidata": "Q112116540",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
+  },
+  "performers": {
+   "state": "held",
+   "value": [
+    {
+     "name": "Pérez Prado and His Orchestra",
+     "musicbrainz": "09c90630-b2b3-488f-97a2-06d41a85e8ac",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Tito Puente",
+     "musicbrainz": "f19ad155-d809-4770-ab8d-7579467d9f55",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Pérez Prado",
+     "musicbrainz": "9b97150f-f131-4339-921e-8e5d8425f737",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Rubén González",
+     "musicbrainz": "861dbed8-5662-4778-9eca-3abb2245710e",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Orquesta Akokán",
+     "musicbrainz": "9f7942e2-ecdd-4ecb-8511-6ed275084b2a",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Lou Bega",
+     "musicbrainz": "64f9c914-74a0-4f6b-8589-6261851b0ab9",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Abelardo Barroso",
+     "musicbrainz": "36d7768d-6005-4df4-9203-7f65f25cea88",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Beny Moré",
+     "musicbrainz": "7dfd4a6f-5a28-4926-a8e3-4f532f813a7b",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Buman",
+     "musicbrainz": "2bb4884d-d9a7-4ffd-b965-a8d275562967",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "El New El Endogenal",
+     "musicbrainz": "a1e5f94c-7959-4aa3-8f1b-9a34f085d348",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Enrique Jorrín",
+     "musicbrainz": "bc1c8a30-b7ad-463c-b452-be1edb99be55",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Familia de Lobos",
+     "musicbrainz": "98f76980-a726-4a62-b6fb-3f52e938df69",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Grupo Ramirez",
+     "musicbrainz": "23068ca2-5fe8-4223-b987-747d6966c10c",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "La Sonora Matancera",
+     "musicbrainz": "4cdf47ff-256c-40c7-b722-03809b5a23ba",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Los Invasores",
+     "musicbrainz": "5ab48416-2240-46f3-9274-f7b4eb8075b3",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
+  },
+  "albums": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Dance Mania",
+     "by": "Tito Puente",
+     "year": "1958",
+     "wikidata": "Q532031",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Tjader Plays Mambo",
+     "by": "Cal Tjader",
+     "year": "1954",
+     "wikidata": "Q3530032",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Rubén González",
+     "by": "Rubén González",
+     "year": "1975",
+     "wikidata": "Q30599091",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
+  },
+  "recordings": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Mambo no. 5",
+     "performer": "Pérez Prado",
+     "musicbrainz": "6736df39-3990-424d-b3fa-05af37391023",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 3
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "1-2-3",
+     "teachers": 1
+    },
+    {
+     "call": "Cambio",
+     "teachers": 1
+    },
+    {
+     "call": "do it again",
+     "teachers": 1
+    },
+    {
+     "call": "Eso es",
+     "teachers": 1
+    },
+    {
+     "call": "paso a paso",
+     "teachers": 1
+    },
+    {
+     "call": "Patada",
+     "teachers": 1
+    },
+    {
+     "call": "to the side",
+     "teachers": 1
+    },
+    {
+     "call": "turn",
+     "teachers": 1
+    },
+    {
+     "call": "un, dos, tres",
+     "teachers": 1
+    },
+    {
+     "call": "Velocidad",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Cuba, Caribbean",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

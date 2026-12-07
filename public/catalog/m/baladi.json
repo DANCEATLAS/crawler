@@ -1,0 +1,237 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "baladi",
+ "name": "Baladi",
+ "on_the_starting_line": false,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 2,
+  "one_witness": 10,
+  "missing": 17
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": true
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Egypt, Middle East",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A soulful blend of traditional Egyptian folk instruments and urban additions like the accordion. It typically begins with a slow, melodic instrumental improvisation (taqsim) and builds through call-and-response sections into a fast, percussive finale.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "missing"
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Sabina Swan, in a filmed lesson",
+    "the teacher Zoe Danza, in a filmed lesson"
+   ],
+   "count": 4,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "D-D---T-D---T--- (Masmoudi Sogheir)",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Hip Twist and Heel Tap",
+     "counts": "1-2-3-4",
+     "teacher": "Sabina Swan",
+     "lesson": "47XbmJLkNos"
+    },
+    {
+     "step": "Hip Drop Kick",
+     "counts": "1-2-3-4",
+     "teacher": "Sabina Swan",
+     "lesson": "47XbmJLkNos"
+    },
+    {
+     "step": "Hip Circle",
+     "counts": "1-2-3-4",
+     "teacher": "Sabina Swan",
+     "lesson": "47XbmJLkNos"
+    },
+    {
+     "step": "Single hip drop",
+     "counts": "doom-doom",
+     "teacher": "Zoe Danza",
+     "lesson": "RjtdYTHWDlo"
+    },
+    {
+     "step": "Hip circle",
+     "counts": "doom-doom tech doom tech",
+     "teacher": "Zoe Danza",
+     "lesson": "RjtdYTHWDlo"
+    },
+    {
+     "step": "Hip bumps to the side",
+     "counts": "doom-doom",
+     "teacher": "Zoe Danza",
+     "lesson": "RjtdYTHWDlo"
+    }
+   ],
+   "witnesses": [
+    "the teacher Sabina Swan, in a filmed lesson",
+    "the teacher Zoe Danza, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Accordion",
+    "Tabla (Darbuka)",
+    "Saxophone",
+    "Ney",
+    "Mizmar",
+    "Rubaba"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Traditional songs with verse-chorus structure; can be male or female vocals",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Baladi Taqsim (Improvisation progression)",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "missing"
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "doom-doom",
+     "teachers": 1
+    },
+    {
+     "call": "go down",
+     "teachers": 1
+    },
+    {
+     "call": "Hip drop kick",
+     "teachers": 1
+    },
+    {
+     "call": "one and three",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Egypt, Middle East",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

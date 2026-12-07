@@ -1,0 +1,325 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "hustle",
+ "name": "Hustle",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 9,
+  "one_witness": 10,
+  "missing": 10
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "held",
+   "value": "Hustle",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "a work's own title"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "United States, North America",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Evenly accented four-on-the-floor disco beat without swing oscillation, anchored by driving bass guitar, rhythmic brass, swelling orchestral strings, and up-tempo Latin percussion.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at about 118 beats a minute (or half, or double)",
+   "witnesses": [],
+   "beats_a_minute": [
+    108,
+    127
+   ],
+   "measured": [
+    104.9,
+    130.7
+   ],
+   "say_otherwise": 2
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Ballroom Feed, in a filmed lesson",
+    "the teacher Social Dance Online, in a filmed lesson"
+   ],
+   "count": 4,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Even, un-oscillated four-on-the-floor disco pulse with syncopated phrasing over 3 or 6 counts",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Rock Step",
+     "counts": "1-2",
+     "teacher": "Social Dance Online",
+     "lesson": "JsqmmlhZpj8"
+    },
+    {
+     "step": "Basic Hustle",
+     "counts": "1-2-3-4",
+     "teacher": "Social Dance Online",
+     "lesson": "JsqmmlhZpj8"
+    },
+    {
+     "step": "Stationary Basic",
+     "counts": "1-2-3-4",
+     "teacher": "Ballroom Feed",
+     "lesson": "ugC2X84aRw8"
+    },
+    {
+     "step": "Rotating Basic",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "Ballroom Feed",
+     "lesson": "ugC2X84aRw8"
+    },
+    {
+     "step": "Inside (Left) Turn",
+     "counts": "1-2-3-4",
+     "teacher": "Ballroom Feed",
+     "lesson": "ugC2X84aRw8"
+    },
+    {
+     "step": "Outside (Right) Turn",
+     "counts": "1-2-3-4",
+     "teacher": "Ballroom Feed",
+     "lesson": "ugC2X84aRw8"
+    }
+   ],
+   "witnesses": [
+    "the teacher Ballroom Feed, in a filmed lesson",
+    "the teacher Social Dance Online, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "held",
+   "value": 2,
+   "witnesses": [
+    "a measure of the sound of 2 recordings by 2 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "93b7417c-3827-4843-91c1-56e4b3232c38",
+    "4681f6b7-84a5-49d6-92b7-a92964e1979b"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "funk bass",
+    "drums",
+    "horns",
+    "strings",
+    "percussion"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Soul, disco, and funk vocals or purely instrumental dance orchestrations",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "held",
+   "value": {
+    "major": 1,
+    "minor": 1,
+    "keys": {
+     "A minor": 1,
+     "F major": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 2 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Cyclic disco and funk groove with verse-chorus or instrumental vamps",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "held",
+   "value": {
+    "shortest": 245,
+    "middle": 266,
+    "longest": 288
+   },
+   "witnesses": [
+    "the length of 2 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "held",
+   "value": [
+    {
+     "title": "San Francisco Hustle",
+     "by": "Silver Convention",
+     "year": "1976",
+     "wikidata": "Q119379555",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Latin Strut",
+     "performer": "Joe Bataan",
+     "musicbrainz": "93b7417c-3827-4843-91c1-56e4b3232c38",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    },
+    {
+     "title": "The Hustle",
+     "performer": "Van McCoy & The Soul City Symphony",
+     "musicbrainz": "76430261-a3c9-4c5c-aebf-bb707b1a18b8",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    },
+    {
+     "title": "Spanish Hustle",
+     "performer": "The Fatback Band",
+     "musicbrainz": "8d5f2b42-8644-4e4b-bbd5-6e3629385e19",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "San Francisco Hustle",
+     "performer": "Silver Convention",
+     "musicbrainz": "4681f6b7-84a5-49d6-92b7-a92964e1979b",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 6
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Inside (Left) Turn",
+     "teachers": 1
+    },
+    {
+     "call": "Open the newspaper",
+     "teachers": 1
+    },
+    {
+     "call": "Outside (Right) Turn",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "held",
+   "value": [
+    "it is counted as teachers count the dance",
+    "major or minor as the style's recordings are",
+    "its length is that of real pieces"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "United States, North America",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

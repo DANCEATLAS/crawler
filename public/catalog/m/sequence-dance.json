@@ -1,0 +1,217 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "sequence-dance",
+ "name": "Sequence dance",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 2,
+  "one_witness": 7,
+  "missing": 20
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": true
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "United Kingdom, Australia, Global",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Strict tempo music designed to fit 16-bar sequences, often featuring a 4-bar introduction.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "missing"
+  },
+  "meter": {
+   "state": "missing"
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Savoy Dance Tutorials – Sequence & Old Time, in a filmed lesson",
+    "the teacher vivaladance, in a filmed lesson"
+   ],
+   "count": 4,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "16 bar sequences",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "forward and back point and lock steps",
+     "counts": "4",
+     "teacher": "Savoy Dance Tutorials – Sequence & Old Time",
+     "lesson": "6GW8P8DJZjw"
+    },
+    {
+     "step": "open solo turn",
+     "counts": "4",
+     "teacher": "Savoy Dance Tutorials – Sequence & Old Time",
+     "lesson": "6GW8P8DJZjw"
+    },
+    {
+     "step": "box step",
+     "counts": "4",
+     "teacher": "Savoy Dance Tutorials – Sequence & Old Time",
+     "lesson": "6GW8P8DJZjw"
+    },
+    {
+     "step": "checks",
+     "counts": "4",
+     "teacher": "Savoy Dance Tutorials – Sequence & Old Time",
+     "lesson": "6GW8P8DJZjw"
+    },
+    {
+     "step": "Walks and Point",
+     "counts": "1-2-3-4",
+     "teacher": "vivaladance",
+     "lesson": "rowQaQop-6g"
+    },
+    {
+     "step": "Side Close Side",
+     "counts": "1-2-3-4",
+     "teacher": "vivaladance",
+     "lesson": "rowQaQop-6g"
+    }
+   ],
+   "witnesses": [
+    "the teacher Savoy Dance Tutorials – Sequence & Old Time, in a filmed lesson",
+    "the teacher vivaladance, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "missing"
+  },
+  "voice": {
+   "state": "missing"
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "4 bar introduction followed by 5 or 6 sixteen bar sequences",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "missing"
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "replace",
+     "teachers": 1
+    },
+    {
+     "call": "side close side",
+     "teachers": 1
+    },
+    {
+     "call": "step and point",
+     "teachers": 1
+    },
+    {
+     "call": "turn turn turn",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "United Kingdom, Australia, Global",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

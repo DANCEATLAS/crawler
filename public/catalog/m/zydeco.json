@@ -1,0 +1,367 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "zydeco",
+ "name": "Zydeco",
+ "on_the_starting_line": true,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 3,
+  "one_witness": 8,
+  "missing": 18
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "held",
+   "value": "Zydeco",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "United States, North America",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Zydeco music is defined by rapid, lively syncopation that drives continuous footwork. The rhythm delivers a pronounced accent on the second and sixth beats of an eight-beat phrase, pulling dancers down into the beat rather than lifting them upward.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "missing"
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher gbenusa, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Syncopated 8-beat cycle with strong musical accents on counts 2 and 6",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Zydeco Weight Shifts",
+     "counts": "slow quick quick slow",
+     "teacher": "gbenusa",
+     "lesson": "CDgbEOnaksE"
+    },
+    {
+     "step": "Zydeco Rock Step",
+     "counts": "slow quick quick slow",
+     "teacher": "gbenusa",
+     "lesson": "CDgbEOnaksE"
+    }
+   ],
+   "witnesses": [
+    "the teacher gbenusa, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "missing"
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "missing"
+  },
+  "voice": {
+   "state": "missing"
+  },
+  "key_and_mode": {
+   "state": "missing"
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "missing"
+  },
+  "length": {
+   "state": "missing"
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "held",
+   "value": [
+    {
+     "name": "Clifton Chenier",
+     "musicbrainz": "db1a3066-1586-495d-a09c-1312cabab5be",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Beau Jocque and the Zydeco Hi-Rollers",
+     "musicbrainz": "56ae315b-787f-472c-ba15-56e9a8a8028c",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Boozoo Chavis",
+     "musicbrainz": "f10aa2b0-47c8-44a0-83a5-a93d61ef5c63",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Buckwheat Zydeco",
+     "musicbrainz": "ca2b920b-702a-4c4a-9e22-a07e052b4fd8",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "C.J. Chenier",
+     "musicbrainz": "f5133038-c9d7-4fa2-8ec4-a44199571e25",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "C.J. Chenier and the Red Hot Louisiana Band",
+     "musicbrainz": "60a00bd8-ba3b-41ae-a404-5299a7069046",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Chubby Carrier",
+     "musicbrainz": "fc8a5465-e3bd-4e2c-88e8-3f31b16d7f93",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Clifton Chenier and his Red Hot Louisiana Band",
+     "musicbrainz": "0fa64acf-5007-4cbd-9cf7-d039fcb503be",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Keith Frank",
+     "musicbrainz": "3bcac2b1-18f8-4b63-b6fc-07094af101d9",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "BeauSoleil",
+     "musicbrainz": "143d190c-11e8-4ecd-adf7-a68a3ccdaab1",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Rockin’ Sidney",
+     "musicbrainz": "c62db96d-8c28-4a9e-bc89-96fb57472e4a",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Amanda Shaw",
+     "musicbrainz": "a7047c87-033e-482c-8d29-dd42c52e172b",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Arve Hålands Cajun Gumbo",
+     "musicbrainz": "dc134291-bde3-4113-aa76-6e0adfcb9cc8",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Blou",
+     "musicbrainz": "14d631fa-0471-4271-be8d-5fa0825c4620",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Captain Gumbo",
+     "musicbrainz": "9b87c970-198e-4aa5-b1d9-244d008dbbe2",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
+  },
+  "albums": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Bogalusa Boogie",
+     "by": "Clifton Chenier",
+     "year": "1975",
+     "wikidata": "Q85987312",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Boogie Woogie Zydeco",
+     "by": "Chubby Carrier and the Bayou Swamp Band",
+     "year": "1991",
+     "wikidata": "Q111548192",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Boozoo Chavis",
+     "by": "Boozoo Chavis",
+     "year": "1991",
+     "wikidata": "Q113685858",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Gonna Take You Downtown",
+     "by": "Beau Jocque & The Zydeco Hi-Rollers",
+     "year": "1996",
+     "wikidata": "Q113450368",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Hot Rod",
+     "by": "C.J. Chenier and the Red Hot Louisiana Band",
+     "year": "1990",
+     "wikidata": "Q112262149",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Live at Knuckleheads, Kansas City",
+     "by": "Chubby Carrier and the Bayou Swamp Band",
+     "year": "2007",
+     "wikidata": "Q6656157",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Pick Up on This!",
+     "by": "Beau Jocque & The Zydeco Hi-Rollers",
+     "year": "1994",
+     "wikidata": "Q124314166",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Ready or Not",
+     "by": "Keith Frank",
+     "year": "2000",
+     "wikidata": "Q7300695",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Taking It Home",
+     "by": "Buckwheat Zydeco",
+     "year": "1988",
+     "wikidata": "Q107610614",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Too Much Fun",
+     "by": "C.J. Chenier and the Red Hot Louisiana Band",
+     "year": "1995",
+     "wikidata": "Q125635160",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
+  },
+  "recordings": {
+   "state": "missing"
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 1
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "quick quick slow",
+     "teachers": 1
+    },
+    {
+     "call": "rock step",
+     "teachers": 1
+    },
+    {
+     "call": "shift",
+     "teachers": 1
+    },
+    {
+     "call": "slow",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "missing"
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "United States, North America",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}

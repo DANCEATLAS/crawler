@@ -1,0 +1,244 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "bankhead-bounce",
+ "name": "Bankhead Bounce",
+ "on_the_starting_line": false,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 3,
+  "one_witness": 10,
+  "missing": 16
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": true
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "United States, North America",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "1990s Atlanta hip-hop characterized by rap vocals and rhythmic beats suitable for dance.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at about 92 beats a minute (or half, or double)",
+   "witnesses": [
+    "a measure of Benz or Beamer, OutKast"
+   ],
+   "beats_a_minute": [
+    85,
+    99
+   ],
+   "measured": [
+    92.0
+   ],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "missing"
+  },
+  "counted": {
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher The Dazz, in a filmed lesson",
+    "the teacher Versa-Style Street Dance Company, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
+  },
+  "rhythm_cell": {
+   "state": "missing"
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "held",
+   "value": [
+    {
+     "step": "Shoulder bounce",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "Versa-Style Street Dance Company",
+     "lesson": "NUbV_X2FI5Y"
+    },
+    {
+     "step": "Arms cross and open",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "Versa-Style Street Dance Company",
+     "lesson": "NUbV_X2FI5Y"
+    },
+    {
+     "step": "Bankhead Bounce",
+     "counts": "1-2-3",
+     "teacher": "The Dazz",
+     "lesson": "yWofJpB3jWU"
+    }
+   ],
+   "witnesses": [
+    "the teacher The Dazz, in a filmed lesson",
+    "the teacher Versa-Style Street Dance Company, in a filmed lesson"
+   ]
+  },
+  "beat_grids": {
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "c5f40128-8d68-4f5e-9f83-78599ea622f0"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "missing"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Rap",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "one witness",
+   "value": {
+    "major": 0,
+    "minor": 1,
+    "keys": {
+     "A# minor": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "missing"
+  },
+  "length": {
+   "state": "one witness",
+   "value": {
+    "shortest": 256,
+    "middle": 256,
+    "longest": 256
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Wassup, Wassup!",
+     "performer": "A-Town Players",
+     "musicbrainz": "c13773be-2728-4314-8b6a-bd916e943a91",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    },
+    {
+     "title": "Benz or Beamer",
+     "performer": "OutKast",
+     "musicbrainz": "c5f40128-8d68-4f5e-9f83-78599ea622f0",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Let's get started",
+     "teachers": 1
+    },
+    {
+     "call": "Let's go",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "United States, North America",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-07"
+}
