@@ -90,8 +90,8 @@ def _few(lessons, studies, key, n, width=120):
     return out
 
 
-def make(doc, near=None, music=None, held=None, started=None, films=None, studies=None):
-    films, studies = films or {}, studies or {}
+def make(doc, near=None, music=None, held=None, started=None, films=None, studies=None, canon=None):
+    films, studies, canon = films or {}, studies or {}, canon or {}
     c, p = doc.get("card") or {}, doc.get("profile") or {}
     t, mv, mp, eb = p.get("teaching") or {}, p.get("movement_profile") or {}, p.get("music_profile") or {}, p.get("episode_brief") or {}
     lessons = lessons_of(doc)
@@ -131,6 +131,10 @@ def make(doc, near=None, music=None, held=None, started=None, films=None, studie
             "show": moments(lessons, films), **({"lesson_map": lesson_map(lessons, films)} if lesson_map(lessons, films) else {}),
             "watch": {k: v for k, v in (("film", hero), ("film_published", (films.get(hero) or {}).get("published")), ("lessons", watch)) if v is not None},
             "hear": hear,
+            "discover": {"performers": [w.get("name") for w in (canon.get("performers") or [])[:6]],
+                         "songs": [{"title": x.get("title"), "by": (x.get("performers") or [None])[0], "year": x.get("year"), "two_sources": bool(x.get("two_sources"))} for x in (canon.get("songs") or [])[:8]],
+                         "albums": [{"title": x.get("title"), "by": (x.get("performers") or [None])[0], "year": x.get("year")} for x in (canon.get("albums") or [])[:3]],
+                         "from": "what two open catalogues file under the style; nobody listened"},
             "next": {"entry": n.get("entry"), "near": [{"slug": r["slug"], "name": r["name"], "ready": bool(r.get("ready")), "why": r["why"][:3]} for r in (n.get("near") or [])[:5]]},
             "care": {"taught": True, "where_it_belongs": str((p.get("sections") or {}).get("occasions_and_meaning") or "")[:260],
                      "seated_version": str(seniors.get("seated_version") or "")[:220] or None if isinstance(seniors, dict) else None},
@@ -138,7 +142,19 @@ def make(doc, near=None, music=None, held=None, started=None, films=None, studie
             "more": "d/" + str(doc.get("slug")) + ".json"}
 
 
-def build(docs, near=None, music=None, state=None, films=None, studies=None):
+def studies_for(docs, root="."):
+    """What the mentor's study read in each lesson of these dances: lesson id -> the reading."""
+    from .common import jload
+    out = {}
+    for d in docs.values():
+        for l in lessons_of(d):
+            v = jload(os.path.join(root, "pedagogy", "videos", str(l["youtube_id"]) + ".json"), None)
+            if isinstance(v, dict) and v.get("status") == "ok" and isinstance(v.get("extraction"), dict):
+                out[l["youtube_id"]] = v["extraction"]
+    return out
+
+
+def build(docs, near=None, music=None, state=None, films=None, studies=None, canon=None):
     """slug -> bundle, for the dances on the starting line."""
     items, out = (state or {}).get("items") or {}, {}
     for slug, doc in docs.items():
@@ -148,7 +164,7 @@ def build(docs, near=None, music=None, state=None, films=None, studies=None):
         for slot, ids in survival.held_now(doc, (music or {}).get(slug)).items():
             first = [items[k]["first"] for k in (slot + ":" + slug + ":" + i for i in ids) if k in items]
             held[slot] = {"held": len(ids), "oldest_since": min(first) if first else None}
-        out[slug] = make(doc, (near or {}).get(slug), (music or {}).get(slug), held, (state or {}).get("started"), films, studies)
+        out[slug] = make(doc, (near or {}).get(slug), (music or {}).get(slug), held, (state or {}).get("started"), films, studies, (canon or {}).get(slug))
     return out
 
 
@@ -157,14 +173,9 @@ def run(root="."):
     rep = Report("bundle")
     cat = os.path.join(root, "public", "catalog")
     docs = {s: d for s, d in load_docs(root).items() if d.get("state") == "active_ready"}
-    studies = {}
-    for d in docs.values():
-        for l in lessons_of(d):
-            v = jload(os.path.join(root, "pedagogy", "videos", str(l["youtube_id"]) + ".json"), None)
-            if isinstance(v, dict) and v.get("status") == "ok" and isinstance(v.get("extraction"), dict):
-                studies[l["youtube_id"]] = v["extraction"]
+    studies = studies_for(docs, root)
     bundles = build(docs, (jload(os.path.join(cat, "near.json"), {}) or {}).get("dances") or {}, jload(os.path.join(root, "music_results.json"), {}) or {}, load_state("survival.json", {}) or {},
-                    (load_state("films.json", {}) or {}).get("films") or {}, studies)
+                    (load_state("films.json", {}) or {}).get("films") or {}, studies, jload(os.path.join(root, "music_canon.json"), {}) or {})
     day, sizes = today(), []
     for slug, b in bundles.items():
         rep.inc("written", 1 if save_if_changed(os.path.join(cat, "b", slug + ".json"), b, day) else 0)
@@ -182,6 +193,8 @@ def run(root="."):
     rep.inc("with_counted_steps", sum(1 for b in bundles.values() if b["core"]["counted_steps_from_lessons"] or b["core"]["basic_steps"]))
     rep.inc("with_what_goes_wrong", sum(1 for b in bundles.values() if b["teach"]["what_goes_wrong"]))
     rep.inc("with_what_teachers_say", sum(1 for b in bundles.values() if b["teach"]["what_teachers_say"]))
+    rep.inc("with_songs_of_the_style_to_discover", sum(1 for b in bundles.values() if b["discover"]["songs"]))
+    rep.inc("with_performers_of_the_style", sum(1 for b in bundles.values() if b["discover"]["performers"]))
     rep.inc("with_a_recording_to_hear", sum(1 for b in bundles.values() if b["hear"]))
     rep.inc("with_a_next_dance", sum(1 for b in bundles.values() if b["next"]["near"]))
     rep.inc("with_a_next_dance_that_is_ready", sum(1 for b in bundles.values() if any(r["ready"] for r in b["next"]["near"])))

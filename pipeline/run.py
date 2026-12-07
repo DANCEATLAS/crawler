@@ -29,7 +29,7 @@ def _env_int(k, d):
     except Exception:
         return d
 
-DAILY = ["bootstrap", "health", "audit", "discover", "research", "qc", "hero_qc", "build", "teaching", "pedagogy", "footage", "pictures", "music", "free_music", "episodes", "translate", "activation", "readiness", "door", "near", "survival", "films", "bundle", "experience", "sync", "report"]
+DAILY = ["bootstrap", "health", "audit", "discover", "research", "qc", "hero_qc", "build", "teaching", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tempo", "episodes", "translate", "activation", "readiness", "door", "near", "survival", "films", "bundle", "experience", "sync", "report"]
 
 
 def stages_of(stage):
@@ -105,6 +105,10 @@ def main(argv=None):
                 from . import door; results[st] = door.run()
             elif st == "teaching":
                 from . import teaching; results[st] = teaching.run(budget=budget("TEACHING_BUDGET", _env_int("TEACHING_BUDGET", 8)) if daily else min(a.budget, 12), only=only)
+            elif st == "canon":      # 7 December 2026: the songs, albums and performers of a style, from two open catalogues that do not depend on each other
+                from . import canon; results[st] = canon.run(budget=_env_int("CANON_BUDGET", 60) if daily else _env_int("CANON_BACKLOG", 160))
+            elif st == "tempo":      # the tempo and every beat of each recording found, taken once from a public-domain source that is frozen
+                from . import tempo; results[st] = tempo.run(budget=_env_int("TEMPO_BUDGET", 200) if daily else _env_int("TEMPO_BACKLOG", 600))
             elif st == "free_music": # 2 December 2026, night: recordings a mentor may play by itself (free licences on Wikimedia Commons), looked for every night; candidates until read
                 from . import free_music; results[st] = free_music.run(budget=_env_int("FREE_MUSIC_BUDGET", 40) if daily else _env_int("FREE_MUSIC_BACKLOG", 150))
             elif st == "near":       # 2 December 2026: which dances stand near which, by rule, from the door's files; no model, no service
