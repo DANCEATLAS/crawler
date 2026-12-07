@@ -81,8 +81,15 @@ def recordings_of(rec):
         k = (_n(t), _n(a))
         if len(k[0]) >= 2 and k[1] and k not in seen:
             seen.add(k)
-            out.append({"title": t, "artist": a})
+            out.append({"title": t, "artist": a, "named_by": "catalogues", "two_sources": bool(r.get("two_sources"))})
     return out
+
+
+def canon_songs(entry, most=12):
+    """The style's songs that are looked up: those with a witness (canon.py, strength 1 or 2), the strongest first. A
+    song the style is only one genre of is not looked up: it would be offered as the style's music."""
+    return [{"title": x.get("title"), "artist": (x.get("performers") or [""])[0], "two_sources": bool(x.get("two_sources"))}
+            for x in ((entry or {}).get("songs") or []) if isinstance(x, dict) and x.get("performers") and (x.get("strength") or 0) >= 1][:most]
 
 
 def in_sources(title, rec):
@@ -207,7 +214,7 @@ def check(records, out, line, ask, budget, day, rep):
     rep.inc("found_so_far", found)
     rep.inc("dances_with_a_recording_to_hear_so_far", hear)
     rep.inc("withheld_dances_not_offered", held)
-    out["_about"] = {"updated": day, "what": "Recordings named in the profiles, looked up in MusicBrainz. 'found' has places to hear it; 'not_found' means the catalogue did not hold it when asked, not that it does not exist; 'named_in_sources' false means the writer alone named it."}
+    out["_about"] = {"updated": day, "what": "Recordings named in the profiles, looked up in MusicBrainz. 'found' has places to hear it; 'not_found' means the catalogue did not hold it when asked, not that it does not exist; 'named_in_sources' false means the writer alone named it. A recording whose 'named' says named_by catalogues was not named by a writer: the open catalogues file it under the style (music_canon.json), and two_sources there means two catalogues do."}
     return out
 
 
@@ -224,7 +231,7 @@ def run(budget=120, only=None):
     records = {n: (jload(os.path.join(RESULTS_DIR, n + ".json"), {}) or {}) for n in names}
     canon = jload(os.path.join(os.path.dirname(os.path.abspath(RESULTS_DIR)), "music_canon.json"), {}) or {}
     for n, rec in records.items():                                 # 7 December 2026: a style's own songs are looked up too, the most written about first
-        rec["_canon"] = [{"title": x.get("title"), "artist": (x.get("performers") or [""])[0]} for x in ((canon.get(n) or {}).get("songs") or []) if isinstance(x, dict) and x.get("performers")][:12]
+        rec["_canon"] = canon_songs(canon.get(n))
 
     def ask(pathname, params):
         time.sleep(1.1)                                            # the catalogue asks for at most one request a second
