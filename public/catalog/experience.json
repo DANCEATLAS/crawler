@@ -1,0 +1,1389 @@
+{
+ "contract": "da_experience_v1",
+ "what_this_is": "The scene the library exists for, line by line, and for each line how many of the ready dances hold the data it needs. A line marked 'not made yet' waits for data nobody makes today. Made by rule every night.",
+ "ready_dances": 131,
+ "lines": [
+  {
+   "id": "names_a_song",
+   "part": "music",
+   "the_mentor": "names a real recording of this dance's music",
+   "have": 45,
+   "of": 131,
+   "state": "counted"
+  },
+  {
+   "id": "three_songs",
+   "part": "music",
+   "the_mentor": "has three recordings to choose from",
+   "have": 3,
+   "of": 131,
+   "state": "counted"
+  },
+  {
+   "id": "five_songs_for_a_playlist",
+   "part": "music",
+   "the_mentor": "has five recordings, enough for a first playlist",
+   "have": 0,
+   "of": 131,
+   "state": "counted"
+  },
+  {
+   "id": "opens_that_very_recording",
+   "part": "music",
+   "the_mentor": "opens that very recording on the person's own service",
+   "have": 0,
+   "of": 131,
+   "state": "not made yet",
+   "waits_for": "the recording's own address on each service; today the library holds a search address"
+  },
+  {
+   "id": "may_play_it_itself",
+   "part": "music",
+   "the_mentor": "plays a recording by itself, with no service in between",
+   "have": 0,
+   "of": 131,
+   "state": "counted"
+  },
+  {
+   "id": "knows_the_beat_of_the_song",
+   "part": "music",
+   "the_mentor": "dances and counts on the beat of that recording",
+   "have": 0,
+   "of": 131,
+   "state": "not made yet",
+   "waits_for": "the tempo and the beats of each recording"
+  },
+  {
+   "id": "knows_if_a_song_suits_a_child",
+   "part": "music",
+   "the_mentor": "knows which songs not to play to a child",
+   "have": 0,
+   "of": 131,
+   "state": "not made yet",
+   "waits_for": "the explicit mark of each recording"
+  },
+  {
+   "id": "a_playlist_exists",
+   "part": "music",
+   "the_mentor": "sends a playlist of the style",
+   "have": 0,
+   "of": 131,
+   "state": "not made yet",
+   "waits_for": "a playlist of the style on each service, made from recordings that were found"
+  },
+  {
+   "id": "counted_steps",
+   "part": "movement",
+   "the_mentor": "teaches the basic step with its counts",
+   "have": 131,
+   "of": 131,
+   "state": "counted"
+  },
+  {
+   "id": "a_moment_to_show",
+   "part": "movement",
+   "the_mentor": "shows a moment of a real lesson, to the second",
+   "have": 126,
+   "of": 131,
+   "state": "counted"
+  },
+  {
+   "id": "a_lesson_map",
+   "part": "movement",
+   "the_mentor": "finds a named step inside a lesson",
+   "have": 31,
+   "of": 131,
+   "state": "counted"
+  },
+  {
+   "id": "a_score_of_the_step",
+   "part": "movement",
+   "the_mentor": "knows the step count by count: which foot, where, the weight",
+   "have": 0,
+   "of": 131,
+   "state": "not made yet",
+   "waits_for": "the step written as a score, count by count"
+  },
+  {
+   "id": "motion_a_figure_can_dance",
+   "part": "movement",
+   "the_mentor": "dances the step with a body of its own",
+   "have": 0,
+   "of": 131,
+   "state": "not made yet",
+   "waits_for": "movement as data, or footage that may be used as a reference"
+  },
+  {
+   "id": "what_to_look_for_in_the_learner",
+   "part": "movement",
+   "the_mentor": "sees what the learner does and says what to change",
+   "have": 0,
+   "of": 131,
+   "state": "not made yet",
+   "waits_for": "checkpoints a camera can see, tied to the counts"
+  },
+  {
+   "id": "what_teachers_say",
+   "part": "teaching",
+   "the_mentor": "says what teachers say",
+   "have": 127,
+   "of": 131,
+   "state": "counted"
+  },
+  {
+   "id": "what_goes_wrong",
+   "part": "teaching",
+   "the_mentor": "knows what goes wrong",
+   "have": 95,
+   "of": 131,
+   "state": "counted"
+  },
+  {
+   "id": "what_learners_say",
+   "part": "teaching",
+   "the_mentor": "knows where learners of a lesson say they are stuck",
+   "have": 122,
+   "of": 131,
+   "state": "counted"
+  },
+  {
+   "id": "words_on_the_count",
+   "part": "teaching",
+   "the_mentor": "speaks over the music, a word on each count",
+   "have": 0,
+   "of": 131,
+   "state": "not made yet",
+   "waits_for": "what to say on each count of the step"
+  },
+  {
+   "id": "cross_checked",
+   "part": "teaching",
+   "the_mentor": "says only what sources that do not depend on each other agree on",
+   "have": 0,
+   "of": 131,
+   "state": "not made yet",
+   "waits_for": "the cross-reference machine (the package)"
+  },
+  {
+   "id": "where_it_belongs",
+   "part": "world",
+   "the_mentor": "tells where and when the dance is danced",
+   "have": 131,
+   "of": 131,
+   "state": "counted"
+  },
+  {
+   "id": "on_the_map",
+   "part": "world",
+   "the_mentor": "puts the dance on the map",
+   "have": 11,
+   "of": 131,
+   "state": "counted"
+  },
+  {
+   "id": "three_pictures",
+   "part": "world",
+   "the_mentor": "shows three pictures it may show",
+   "have": 55,
+   "of": 131,
+   "state": "counted"
+  },
+  {
+   "id": "linked_to_the_world",
+   "part": "world",
+   "the_mentor": "is tied to its people, place and instruments as things of their own",
+   "have": 131,
+   "of": 131,
+   "state": "counted"
+  },
+  {
+   "id": "its_own_words",
+   "part": "world",
+   "the_mentor": "teaches a few of the dance's own words and how they sound",
+   "have": 0,
+   "of": 131,
+   "state": "not made yet",
+   "waits_for": "a short glossary per dance, with the sound of each word"
+  },
+  {
+   "id": "dress_and_place_as_data",
+   "part": "world",
+   "the_mentor": "changes dress and place to the dance's own",
+   "have": 0,
+   "of": 131,
+   "state": "not made yet",
+   "waits_for": "dress and setting as data, not as a paragraph"
+  },
+  {
+   "id": "care_notes",
+   "part": "world",
+   "the_mentor": "knows what must not be done or said about this dance",
+   "have": 0,
+   "of": 131,
+   "state": "not made yet",
+   "waits_for": "notes of care from sources, per dance"
+  },
+  {
+   "id": "a_seated_version",
+   "part": "people",
+   "the_mentor": "offers a way to dance it seated",
+   "have": 126,
+   "of": 131,
+   "state": "counted"
+  },
+  {
+   "id": "a_next_dance",
+   "part": "people",
+   "the_mentor": "leads to a next dance that is ready",
+   "have": 99,
+   "of": 131,
+   "state": "counted"
+  },
+  {
+   "id": "where_to_dance_nearby",
+   "part": "people",
+   "the_mentor": "says where this dance is danced near the person",
+   "have": 0,
+   "of": 131,
+   "state": "not made yet",
+   "waits_for": "places to dance, by style, from open map data"
+  },
+  {
+   "id": "remembers_the_learner",
+   "part": "people",
+   "the_mentor": "remembers the person from one talk to the next",
+   "have": 0,
+   "of": 131,
+   "state": "not made yet",
+   "waits_for": "a learner's record, and a place to keep it"
+  }
+ ],
+ "dances": {
+  "acro-dance": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map"
+  ],
+  "afro-fusion": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map"
+  ],
+  "azerbaijani-folk-dance": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map"
+  ],
+  "bachata": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "three_pictures"
+  ],
+  "ballroom-dance": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map"
+  ],
+  "batuque": [
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures",
+   "a_next_dance"
+  ],
+  "bhangra-india": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map"
+  ],
+  "big-apple": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "bihu-dance-india": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "on_the_map",
+   "three_pictures",
+   "a_next_dance"
+  ],
+  "biyelgee": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures",
+   "a_next_dance"
+  ],
+  "blues-dancing": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "breaking-usa": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map"
+  ],
+  "casino-cuban": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "three_pictures"
+  ],
+  "cendrawasih": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "on_the_map"
+  ],
+  "charleston-stroll": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_moment_to_show",
+   "a_lesson_map",
+   "what_teachers_say",
+   "what_goes_wrong",
+   "on_the_map"
+  ],
+  "chiapanecas": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "ciranda": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "on_the_map"
+  ],
+  "circassian-dance": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map"
+  ],
+  "classical-ballet": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "on_the_map"
+  ],
+  "clog-dance": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "what_goes_wrong",
+   "on_the_map"
+  ],
+  "clogging": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map"
+  ],
+  "condong": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "on_the_map",
+   "a_next_dance"
+  ],
+  "cotton-eyed-joe": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "what_goes_wrong",
+   "on_the_map"
+  ],
+  "courante": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures",
+   "a_seated_version"
+  ],
+  "cuban-rumba": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map"
+  ],
+  "cupid-shuffle": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "what_goes_wrong",
+   "on_the_map"
+  ],
+  "dabke": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "a_next_dance"
+  ],
+  "dancehall-jamaica": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures",
+   "a_next_dance"
+  ],
+  "dappankuthu": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "on_the_map",
+   "three_pictures",
+   "a_next_dance"
+  ],
+  "dikir-barat": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures",
+   "a_next_dance"
+  ],
+  "dunhuang-dance": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "on_the_map",
+   "a_next_dance"
+  ],
+  "fa-ataupati": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "on_the_map",
+   "a_next_dance"
+  ],
+  "foxtrot-usa": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "galop": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "what_goes_wrong",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "gay-gordons": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "geommu": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "on_the_map",
+   "a_next_dance"
+  ],
+  "giddha": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "gloving": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "on_the_map",
+   "three_pictures",
+   "a_next_dance"
+  ],
+  "grand-pas": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "on_the_map"
+  ],
+  "gumboot-dance": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "hand-dancing": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "hand-jive": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "hip-hop-dance": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "a_next_dance"
+  ],
+  "hornpipe-britain": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "on_the_map"
+  ],
+  "hully-gully": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "hustle": [
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "irish-dance": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map"
+  ],
+  "jazz-dance": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "jig": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "jig-ireland": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_moment_to_show",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "jota-aragonesa": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_learners_say",
+   "on_the_map",
+   "three_pictures",
+   "a_seated_version"
+  ],
+  "jumpstyle": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "on_the_map",
+   "three_pictures",
+   "a_next_dance"
+  ],
+  "kachashi": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "kathak-india": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "on_the_map"
+  ],
+  "kolo-dance": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "what_goes_wrong",
+   "on_the_map",
+   "a_next_dance"
+  ],
+  "kuchipudi-india": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map"
+  ],
+  "la-bamba": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "lavani": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map"
+  ],
+  "lezginka": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "lezim": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "lilin-dance": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "on_the_map"
+  ],
+  "lindy-hop-usa": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "on_the_map"
+  ],
+  "line-dance": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map"
+  ],
+  "luddi": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures",
+   "a_seated_version"
+  ],
+  "madison": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "on_the_map"
+  ],
+  "makossa": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures",
+   "a_next_dance"
+  ],
+  "mambo": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "what_goes_wrong",
+   "three_pictures"
+  ],
+  "marfa": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "marinera-nortena": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "matki-dance": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "on_the_map"
+  ],
+  "mazurka": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "milonga": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "three_pictures"
+  ],
+  "minuet-france": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "moshing": [
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "a_next_dance"
+  ],
+  "nutbush": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "orunyege-ntogoro": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_learners_say",
+   "on_the_map",
+   "a_next_dance"
+  ],
+  "otea-french-polynesia": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "oyilattam": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map"
+  ],
+  "pachanga": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "pajoge": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_learners_say",
+   "on_the_map"
+  ],
+  "pandanallur-style": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "what_learners_say",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "pantsula": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "passacaglia": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures",
+   "a_next_dance"
+  ],
+  "peruvian-waltz": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "qaytarma": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "a_next_dance"
+  ],
+  "quadrille": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "on_the_map",
+   "three_pictures",
+   "a_next_dance"
+  ],
+  "quebradita": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "on_the_map",
+   "three_pictures",
+   "a_next_dance"
+  ],
+  "queer-tango": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_learners_say",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "quickstep-england": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "raqs-sharqi-egypt": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_moment_to_show",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures",
+   "a_next_dance"
+  ],
+  "rebolation": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "redowa": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "regency-dance": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_learners_say",
+   "on_the_map"
+  ],
+  "rhumba": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "robot": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures",
+   "a_next_dance"
+  ],
+  "romantic-ballet": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "rueda-de-casino": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "on_the_map"
+  ],
+  "salsa": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "on_the_map"
+  ],
+  "samba": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_next_dance"
+  ],
+  "sean-nos-dance": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "on_the_map"
+  ],
+  "sega": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures",
+   "a_next_dance"
+  ],
+  "sequence-dance": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "seungmu": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures",
+   "a_next_dance"
+  ],
+  "shim-sham": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "sirtaki": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "three_pictures",
+   "a_next_dance"
+  ],
+  "sisingaan": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "a_next_dance"
+  ],
+  "soke": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_moment_to_show",
+   "a_lesson_map",
+   "what_teachers_say",
+   "what_goes_wrong",
+   "what_learners_say",
+   "on_the_map"
+  ],
+  "solea": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures",
+   "a_seated_version"
+  ],
+  "son-de-los-diablos": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures",
+   "a_next_dance"
+  ],
+  "stepping": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "swange": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures",
+   "a_next_dance"
+  ],
+  "swing": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map"
+  ],
+  "tango": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "what_goes_wrong"
+  ],
+  "tap-dance": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "on_the_map"
+  ],
+  "tap-dance-usa": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "on_the_map"
+  ],
+  "tobas": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "on_the_map",
+   "three_pictures",
+   "a_next_dance"
+  ],
+  "tourdion": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_moment_to_show",
+   "a_lesson_map",
+   "what_teachers_say",
+   "what_goes_wrong",
+   "what_learners_say",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "treble-reel": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "tribal-fusion-belly-dance": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map"
+  ],
+  "turfing": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "ula": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_learners_say",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "viennese-waltz": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "virginia-reel": [
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "waltz": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "wititi": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map"
+  ],
+  "wotagei": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_goes_wrong",
+   "on_the_map",
+   "three_pictures"
+  ],
+  "xibelani": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures",
+   "a_seated_version"
+  ],
+  "yakshagana": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map"
+  ],
+  "yapong-dance": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map"
+  ],
+  "zapin": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "what_teachers_say",
+   "what_goes_wrong",
+   "on_the_map"
+  ],
+  "zydeco": [
+   "names_a_song",
+   "three_songs",
+   "five_songs_for_a_playlist",
+   "may_play_it_itself",
+   "a_lesson_map",
+   "on_the_map",
+   "three_pictures"
+  ]
+ },
+ "updated": "2026-12-07"
+}
