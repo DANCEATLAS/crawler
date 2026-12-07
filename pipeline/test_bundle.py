@@ -206,7 +206,8 @@ class Bundle(unittest.TestCase):
         survival.update(st, DOCS, {}, "2026-12-02")
         music = {"bachata": {"offer": True, "recordings": [{"status": "found", "named_in_sources": True, "catalogue": {"id": "rec-1", "title": "Bachata rosa", "artist": "Juan Luis Guerra"}, "listen": {"search": {"spotify": "https://open.spotify.com/search/x"}}}]},
                  "merengue": {"offer": False, "recordings": [{"status": "found", "catalogue": {"id": "r", "title": "t", "artist": "a"}}]}}
-        canon = {"bachata": {"songs": [{"title": "Obsesión", "performers": ["Aventura"], "year": "2001", "two_sources": True}], "albums": [], "performers": [{"name": "Aventura", "mbid": "a1", "tagged": 2}]}}
+        canon = {"bachata": {"songs": [{"title": "Obsesión", "performers": ["Aventura"], "year": "2001", "two_sources": True, "strength": 2}, {"title": "A pop hit", "performers": ["Somebody"], "year": "2020", "strength": 0}],
+                             "albums": [{"title": "An album of several genres", "performers": ["Somebody"], "strength": 0}], "performers": [{"name": "Aventura", "mbid": "a1", "tagged": 2}]}}
         b = bundle.build(DOCS, near.compute(DOCS)[0], music, st, self.FILMS, self.STUDIES, canon)
         self.assertEqual(sorted(b), ["bachata", "kathak-india", "merengue"])
         x = b["bachata"]
@@ -226,6 +227,7 @@ class Bundle(unittest.TestCase):
         self.assertEqual(b["merengue"]["hear"], [])
         self.assertEqual((x["discover"]["performers"], x["discover"]["songs"]), (["Aventura"], [{"title": "Obsesión", "by": "Aventura", "year": "2001", "two_sources": True}]))
         self.assertEqual(b["merengue"]["discover"]["songs"], [])
+        self.assertEqual((x["discover"]["albums"], x["hear"][0]["named_by"], x["hear"][0]["two_sources"]), ([], "the dance's research", None))      # a song the style is one genre of is offered to nobody
         self.assertEqual(x["held"]["film"], {"held": 2, "oldest_since": "2026-12-02"})
         self.assertEqual(x["held"]["clock_started"], "2026-12-02")
         self.assertEqual((x["next"]["near"][0]["slug"], x["next"]["near"][0]["ready"]), ("merengue", True))

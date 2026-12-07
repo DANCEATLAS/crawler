@@ -106,7 +106,7 @@ def main(argv=None):
             elif st == "teaching":
                 from . import teaching; results[st] = teaching.run(budget=budget("TEACHING_BUDGET", _env_int("TEACHING_BUDGET", 8)) if daily else min(a.budget, 12), only=only)
             elif st == "canon":      # 7 December 2026: the songs, albums and performers of a style, from two open catalogues that do not depend on each other
-                from . import canon; results[st] = canon.run(budget=_env_int("CANON_BUDGET", 60) if daily else _env_int("CANON_BACKLOG", 160))
+                from . import canon; results[st] = canon.run(budget=_env_int("CANON_BUDGET", 60) if daily else _env_int("CANON_BACKLOG", 160), minutes=20 if daily else 45)
             elif st == "tempo":      # the tempo and every beat of each recording found, taken once from a public-domain source that is frozen
                 from . import tempo; results[st] = tempo.run(budget=_env_int("TEMPO_BUDGET", 200) if daily else _env_int("TEMPO_BACKLOG", 600))
             elif st == "free_music": # 2 December 2026, night: recordings a mentor may play by itself (free licences on Wikimedia Commons), looked for every night; candidates until read
