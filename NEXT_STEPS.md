@@ -1,24 +1,24 @@
-# Next work — 2026-11-30
+# Next work — 2026-12-07
 
 Read LEDGER.md first: it is short and current. Open the long documents only for the section a task needs. Continue independently within existing limits.
 
 ## Current priorities
 
 - Find and study more lessons: steps with counts are what most profiles still lack.
-- Use the verified database schema to repair ranking windows, missing observations and refresh within current limits.
-- Build tradition-specific musical tests and permissions before production.
+- Find out why the viral search brings nothing, and repair it.
+- Read the first run on the real catalogue. Then take the recordings that matter from each dance's sources.
 
 ## Specific research gaps
 
-- a verified recording to listen to: 669 pages — a recording title the composer can verify in MusicBrainz (an album or single named in a source).
-- tempo (bpm): 651 pages — a source that states the tempo — a teacher's page or a music reference, added via pipeline_state/sources_extra.json.
-- licensed reference footage: 550 pages — a Commons video or an Internet Archive film naming the dance in its title.
-- licensed images (3 needed): 520 pages — a Wikimedia Commons category or file link in an editor note.
-- meter: 488 pages — a source that states the time signature.
+- a verified recording to listen to: 821 pages — a recording title the composer can verify in MusicBrainz (an album or single named in a source).
+- tempo (bpm): 798 pages — a source that states the tempo — a teacher's page or a music reference, added via pipeline_state/sources_extra.json.
+- licensed reference footage: 646 pages — a Commons video or an Internet Archive film naming the dance in its title.
+- licensed images (3 needed): 640 pages — a Wikimedia Commons category or file link in an editor note.
+- meter: 584 pages — a source that states the time signature.
 
 ## Owner-only action
 
-NO ACTION NEEDED. There is no verified owner-only request. Routine checking remains with the research process.
+NO ACTION NEEDED. No owner-only action is currently recorded.
 
 Do not ask the owner to select production vendors, buy credits or copy files when independent preparation can continue. Present only one necessary action, in large plain language.
 
