@@ -207,7 +207,7 @@ class Bundle(unittest.TestCase):
         music = {"bachata": {"offer": True, "recordings": [{"status": "found", "named_in_sources": True, "catalogue": {"id": "rec-1", "title": "Bachata rosa", "artist": "Juan Luis Guerra"}, "listen": {"search": {"spotify": "https://open.spotify.com/search/x"}}}]},
                  "merengue": {"offer": False, "recordings": [{"status": "found", "catalogue": {"id": "r", "title": "t", "artist": "a"}}]}}
         canon = {"bachata": {"songs": [{"title": "Obsesión", "performers": ["Aventura"], "year": "2001", "two_sources": True, "strength": 2}, {"title": "A pop hit", "performers": ["Somebody"], "year": "2020", "strength": 0}],
-                             "albums": [{"title": "An album of several genres", "performers": ["Somebody"], "strength": 0}], "performers": [{"name": "Aventura", "mbid": "a1", "tagged": 2}]}}
+                             "albums": [{"title": "An album of several genres", "performers": ["Somebody"], "strength": 0}], "performers": [{"name": "Aventura", "mbid": "a1", "tagged": 2, "strength": 2}, {"name": "Somebody with the tag", "mbid": "a9", "tagged": 1, "strength": 0}]}}
         b = bundle.build(DOCS, near.compute(DOCS)[0], music, st, self.FILMS, self.STUDIES, canon)
         self.assertEqual(sorted(b), ["bachata", "kathak-india", "merengue"])
         x = b["bachata"]

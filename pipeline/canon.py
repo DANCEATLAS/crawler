@@ -22,6 +22,15 @@ when that tag is at least a quarter as strong as the performer's strongest tag. 
 only resemble the one asked about ("Kay the Prodigy" for The Prodigy): a performer is the same only when the whole
 name, or a whole name inside a joint credit, is the same.
 
+What the first real run showed (7 December, 160 dances; rules 3). The two-witness songs were the right ones: for salsa
+"El gran varón", "Quimbara", "Pedro Navaja", "El Cantante". Three things were not right. A song with several
+performers was looked up under whichever came first, so "La cumparsita" was found in a pop singer's version: the
+performer tagged with the style now stands first. Songs one catalogue alone files under a style are true to the form
+and odd to dance to ("Gaston", from a film, under waltz): they are kept, and no longer looked up or offered. And the
+performers of a tag were offered with no witness: under "hustle" stood rappers, because the word means something else
+there. A tag is taken to mean this music only when two works are held through it; a work's own title that names the
+style ("Waltz No. 6", "San Francisco Hustle") is a second witness of its own.
+
 Only a dance whose music carries the dance's own name is found this way (bachata, the tango, the polka). A dance
 danced to a music with another name (the lindy hop to swing, hip-hop dance to hip hop) finds nothing here and is
 counted as such: that link is a statement about the dance, and it waits for the cross-reference machine.
@@ -33,7 +42,7 @@ import urllib.parse
 from .music import MB, _n
 
 WD = "https://query.wikidata.org/sparql"
-RULES = 2
+RULES = 3
 AGAIN_DAYS = 45
 SONGS = ("Q7366", "Q134556", "Q105543609")      # song, single, musical work
 ALBUMS = ("Q482994",)
@@ -121,13 +130,38 @@ def confirm(name, credits, ask_mb, most=60):
     return yes
 
 
-def weigh(items, tagged_names):
-    """Each song or album with the strength of its witnesses, the strongest first, and among equals the most written about."""
+def names_the_style(title, name):
+    """The work's own title carries the style's name as whole words: "Waltz No. 6", "Mazurkas, Op. 17", "Tango Tzigane"."""
+    want, words = _n(plain(name)).split(), _n(title).split()
+    if not want:
+        return False
+    forms = [want, want[:-1] + [want[-1] + "s"], want[:-1] + [want[-1] + "es"]]
+    return any(words[i:i + len(f)] == f for f in forms for i in range(len(words) - len(f) + 1))
+
+
+def weigh(items, tagged_names, name=""):
+    """Each song or album with its witnesses, the strongest first: among works with two witnesses, the ones filed
+    under this style alone, then the most written about. The performers tagged with the style stand first in a work."""
     for s in items:
-        two = any(same_performer(c, t) for c in s["performers"] for t in tagged_names)
-        s["strength"] = 2 if two else 1 if s.get("genres") == 1 else 0
-        s["two_sources"] = two
-    return sorted(items, key=lambda s: (-s["strength"], -s["articles"], s["title"]))
+        is_tagged = lambda c: any(same_performer(c, t) for t in tagged_names)
+        s["performers"] = sorted(s["performers"], key=lambda c: not is_tagged(c))            # a stable sort: tagged first, the rest as they came
+        s["witnesses"] = (["its performer is tagged with the style in MusicBrainz"] if any(is_tagged(c) for c in s["performers"]) else []) + \
+                         (["its own title names the style"] if names_the_style(s["title"], name) else [])
+        s["strength"] = 2 if s["witnesses"] else 1 if s.get("genres") == 1 else 0
+        s["two_sources"] = s["strength"] == 2
+    return sorted(items, key=lambda s: (-s["strength"], s.get("genres") != 1, -s["articles"], s["title"]))
+
+
+def weigh_performers(who, works):
+    """A tag is taken to mean this music only when two works are held through a performer who carries it. Then every
+    performer with the tag is of the style (1), and the ones who made such a work are held twice (2). Otherwise 0:
+    kept in the record and offered to nobody."""
+    through = [s for s in works if "its performer is tagged with the style in MusicBrainz" in (s.get("witnesses") or [])]
+    holds = len(through) >= 2
+    for w in who:
+        made = any(same_performer(c, w["name"]) for s in through for c in s["performers"])
+        w["strength"] = 2 if made else 1 if holds else 0
+    return sorted(who, key=lambda w: (-w["strength"], -w["tagged"], w["name"])), holds
 
 
 def ask_about(name, ask_wd, ask_mb):
@@ -142,7 +176,9 @@ def ask_about(name, ask_wd, ask_mb):
             names = [w["name"] for w in who] + (confirm(name, credits, ask_mb) if credits else [])
         except Exception:
             who, names, second = [], [], False
-    return {"songs": weigh(songs, names)[:25], "albums": weigh(albums, names)[:10], "performers": who[:15], "second_catalogue": second}
+    songs, albums = weigh(songs, names, name), weigh(albums, names, name)
+    who, holds = weigh_performers(who, songs + albums)
+    return {"songs": songs[:25], "albums": albums[:10], "performers": who[:15], "the_tag_means_this_music": holds, "second_catalogue": second}
 
 
 def _days(a, b):
@@ -185,19 +221,20 @@ def gather(store, dances, ask_wd, ask_mb, day, rep, budget=60, out_of_time=None)
         store[slug] = dict(memo[key], asked_on=day, rules=RULES, asked_as=plain(name))
         rep.inc("asked")
     known = [store[s] for s, _, _ in dances if s in store and store[s].get("rules") == RULES]
-    strong = lambda v: [s for s in v["songs"] if (s.get("strength") or 0) >= 1]
+    strong = lambda v: [s for s in v["songs"] if s.get("strength") == 2]
     rep.inc("dances_that_may_be_taught", len(dances))
     rep.inc("asked_so_far", len(known))
     rep.inc("waiting_for_another_night", len(dances) - len(known))
     rep.inc("dances_with_a_song", sum(1 for v in known if strong(v)))
     rep.inc("dances_with_five_songs", sum(1 for v in known if len(strong(v)) >= 5))
     rep.inc("dances_with_ten_songs", sum(1 for v in known if len(strong(v)) >= 10))
-    rep.inc("dances_with_three_performers", sum(1 for v in known if len(v["performers"]) >= 3))
+    rep.inc("dances_with_three_performers", sum(1 for v in known if sum(1 for w in v["performers"] if w.get("strength")) >= 3))
+    rep.inc("dances_whose_tag_is_not_shown_to_mean_their_music", sum(1 for v in known if v["performers"] and not v.get("the_tag_means_this_music")))
     rep.inc("dances_whose_music_has_another_name_or_none", sum(1 for v in known if not v["songs"] and not v["performers"]))
     rep.inc("songs_held_by_two_sources", sum(1 for v in known for s in v["songs"] if s.get("strength") == 2))
     rep.inc("songs_one_catalogue_files_under_the_style_alone", sum(1 for v in known for s in v["songs"] if s.get("strength") == 1))
     rep.inc("songs_kept_and_not_offered", sum(1 for v in known for s in v["songs"] if not s.get("strength")))
-    rep.inc("albums_so_far", sum(1 for v in known for s in v["albums"] if (s.get("strength") or 0) >= 1))
+    rep.inc("albums_held_by_two_witnesses", sum(1 for v in known for s in v["albums"] if s.get("strength") == 2))
     return store
 
 
@@ -221,5 +258,5 @@ def run(budget=60, root=".", minutes=20):
 
     began = time.time()
     gather(store, dances, ask_wd, ask_mb, today(), rep, budget, lambda: time.time() - began > minutes * 60)
-    jsave(path, dict(store, _about="For each dance whose music carries its name: songs and albums that Wikidata files under the style, and performers that MusicBrainz users tagged with it. strength 2 (two_sources): the song's performer is tagged with the style in MusicBrainz too, and not by a stray tag. strength 1: one catalogue, and the style is the song's only genre. strength 0: the style is one genre of several; kept, offered to nobody. Made by rule; nobody listened."))
+    jsave(path, dict(store, _about="For each dance whose music carries its name: songs and albums that Wikidata files under the style, and performers that MusicBrainz users tagged with it. strength 2 (two_sources): two witnesses, named under witnesses: the work's performer is tagged with the style in MusicBrainz too (not by a stray tag), or the work's own title names the style. Only these are looked up and offered. strength 1: one catalogue, and the style is the work's only genre. strength 0: one genre of several. A performer: 2 made a work held through the tag; 1 carries a tag that two works show to mean this music; 0 the tag is not shown to mean this music, offered to nobody. Made by rule; nobody listened."))
     return rep.finish()

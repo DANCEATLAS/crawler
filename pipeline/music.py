@@ -86,10 +86,17 @@ def recordings_of(rec):
 
 
 def canon_songs(entry, most=12):
-    """The style's songs that are looked up: those with a witness (canon.py, strength 1 or 2), the strongest first. A
-    song the style is only one genre of is not looked up: it would be offered as the style's music."""
-    return [{"title": x.get("title"), "artist": (x.get("performers") or [""])[0], "two_sources": bool(x.get("two_sources"))}
-            for x in ((entry or {}).get("songs") or []) if isinstance(x, dict) and x.get("performers") and (x.get("strength") or 0) >= 1][:most]
+    """The style's songs that are looked up: those with two witnesses (canon.py, strength 2), under the performer the
+    second catalogue files under the style. A song one catalogue alone files under the style is true to the form and
+    may be odd to dance to; it is not looked up."""
+    return [{"title": x.get("title"), "artist": (x.get("performers") or [""])[0], "two_sources": True}
+            for x in ((entry or {}).get("songs") or []) if isinstance(x, dict) and x.get("performers") and x.get("strength") == 2][:most]
+
+
+def offered(row):
+    """A found recording that may be put before a person: named by the dance's research, or held by two witnesses."""
+    named = row.get("named") or {}
+    return isinstance(row, dict) and row.get("status") == "found" and (named.get("named_by") != "catalogues" or bool(named.get("two_sources")))
 
 
 def in_sources(title, rec):
@@ -160,6 +167,7 @@ def check(records, out, line, ask, budget, day, rep):
         for nm in named:
             row = old.get((_n(nm["title"]), _n(nm["artist"])))
             if row and (row.get("status") in ("found", "performer_only") or not older(row.get("asked_on"), day, AGAIN_DAYS)):
+                row["named"] = nm                                  # who names it, and with how many witnesses, is today's answer
                 rows.append(row)                                   # known already; a "not found" waits a month
                 continue
             if spent[0] >= budget or silent >= 3:
@@ -206,7 +214,7 @@ def check(records, out, line, ask, budget, day, rep):
     for slug, e in out.items():
         if slug.startswith("_") or not isinstance(e, dict):
             continue
-        n = sum(1 for r in e.get("recordings") or [] if r.get("status") == "found")
+        n = sum(1 for r in e.get("recordings") or [] if offered(r))
         found += n
         hear += 1 if n and e.get("offer") else 0
         held += 1 if n and not e.get("offer") else 0

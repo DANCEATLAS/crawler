@@ -14,6 +14,7 @@ import json
 import os
 import re
 
+from .music import offered
 from .near import save_if_changed
 
 CONTRACT = "da_experience_v1"
@@ -32,14 +33,13 @@ def offers(b, c):
 
 def strong(k):
     """The style's songs that have a witness (canon.py)."""
-    return [x for x in (k.get("songs") or []) if (x.get("strength") or 0) >= 1]
+    return [x for x in (k.get("songs") or []) if x.get("strength") == 2]
 
 
-def on_the_beat(b, found, t):
-    """A found recording whose tempo was measured, and the measure does not contradict the tempo the dance's research gives."""
-    from .tempo import dance_tempo, fits
-    span = dance_tempo((b.get("core") or {}).get("tempo"))
-    return any((t.get((r.get("catalogue") or {}).get("id")) or {}).get("measured") and fits(t[r["catalogue"]["id"]].get("bpm"), span) != "outside" for r in found)
+def on_the_beat(found, t):
+    """A found recording whose tempo and beats were measured. Whether the measure agrees with the tempo the dance's
+    research gives is counted by the tempo stage: that text mixes beats and measures, and is the weaker of the two."""
+    return any((t.get((r.get("catalogue") or {}).get("id")) or {}).get("measured") for r in found)
 
 
 # (id, part, what the mentor does with it, test(bundle, card, found recordings, free candidates, the style's music, measured tempos, the dance's words of movement) or None, what it waits for)
@@ -48,10 +48,10 @@ LINES = (
     ("three_songs", "music", "has three recordings to choose from", lambda b, c, f, fr, k, t, m: len(f) >= 3, None),
     ("five_songs_for_a_playlist", "music", "has five recordings, enough for a first playlist", lambda b, c, f, fr, k, t, m: len(f) >= 5, None),
     ("ten_songs_to_discover", "music", "has ten songs of the style to explore", lambda b, c, f, fr, k, t, m: len(strong(k)) >= 10, None),
-    ("the_performers_of_the_style", "music", "names the performers who made the style", lambda b, c, f, fr, k, t, m: len(k.get("performers") or []) >= 3, None),
+    ("the_performers_of_the_style", "music", "names the performers who made the style", lambda b, c, f, fr, k, t, m: sum(1 for w in (k.get("performers") or []) if w.get("strength")) >= 3, None),
     ("opens_that_very_recording", "music", "opens that very recording on the person's own service", None, "the recording's own address on each service; today the library holds a search address"),
     ("may_play_it_itself", "music", "plays a recording by itself, with no service in between", lambda b, c, f, fr, k, t, m: any(x.get("read") for x in fr), None),
-    ("knows_the_beat_of_the_song", "music", "dances and counts on the beat of that recording", lambda b, c, f, fr, k, t, m: on_the_beat(b, f, t), None),
+    ("knows_the_beat_of_the_song", "music", "dances and counts on the beat of that recording", lambda b, c, f, fr, k, t, m: on_the_beat(f, t), None),
     ("knows_if_a_song_suits_a_child", "music", "knows which songs not to play to a child", None, "the explicit mark of each recording"),
     ("a_playlist_exists", "music", "sends a playlist of the style", None, "a playlist of the style on each service, made from recordings that were found"),
     ("a_song_of_our_own", "music", "plays music made for the lesson, in the style's own way", None, "music of our own, when a tool can make it faithfully from the style's own description"),
@@ -91,7 +91,7 @@ def drill(bundles, cards, music, free, canon=None, tempo=None, moves=None):
         have = 0
         if test:
             for s, b in bundles.items():
-                found = [r for r in ((music.get(s) or {}).get("recordings") or []) if isinstance(r, dict) and r.get("status") == "found"]
+                found = [r for r in ((music.get(s) or {}).get("recordings") or []) if isinstance(r, dict) and offered(r)]
                 ok = bool(test(b, cards.get(s) or {}, found, (free.get(s) or {}).get("candidates") or [], (canon or {}).get(s) or {}, tempo or {}, (moves or {}).get(s) or {}))
                 have += ok
                 if not ok:

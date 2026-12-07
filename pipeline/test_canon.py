@@ -53,19 +53,36 @@ class Canon(unittest.TestCase):
         canon.gather(store, [("salsa", "Salsa (dance)", True)], *self.catalogues(asked), "2026-12-07", rep)
         got = store["salsa"]
         self.assertEqual([(s["title"], s["strength"], s["two_sources"]) for s in got["songs"]],
-                         [("No Me Ames", 2, True), ("Pedro Navaja", 2, True), ("Quimbara", 2, True),          # a performer the second catalogue files under the style too
+                         [("Pedro Navaja", 2, True), ("Quimbara", 2, True),                                   # two witnesses, and salsa is the only genre the song is filed under
+                          ("No Me Ames", 2, True),                                                             # two witnesses; one genre of two
                           ("Let's Get Loud", 1, False), ("La Rebelión", 1, False),                              # one catalogue, and salsa is the only genre it gives the song
                           ("Hips Don't Lie", 0, False), ("I Wanna", 0, False)])                                # the most written about, and salsa is one genre of several
-        self.assertEqual((got["songs"][0]["performers"], got["songs"][0]["year"], got["songs"][0]["articles"], got["songs"][0]["genres"]), (["Jennifer Lopez", "Marc Anthony"], "1999", 19, 2))
-        self.assertEqual([(a["name"], a["tagged"]) for a in got["performers"]], [("Willie Colón", 7), ("Héctor Lavoe", 2)])       # "salsa romantica" is another tag
-        self.assertEqual(got["second_catalogue"], True)
+        no_me_ames = got["songs"][2]
+        self.assertEqual((no_me_ames["performers"], no_me_ames["year"], no_me_ames["articles"], no_me_ames["genres"]), (["Marc Anthony", "Jennifer Lopez"], "1999", 19, 2))      # the performer tagged with the style stands first
+        self.assertEqual(no_me_ames["witnesses"], ["its performer is tagged with the style in MusicBrainz"])
+        self.assertEqual([(a["name"], a["tagged"], a["strength"]) for a in got["performers"]], [("Willie Colón", 7, 2), ("Héctor Lavoe", 2, 1)])       # "salsa romantica" is another tag
+        self.assertEqual((got["second_catalogue"], got["the_tag_means_this_music"]), (True, True))
         self.assertEqual([(a["title"], a["strength"]) for a in got["albums"]], [("Siembra", 2), ("A pop album", 0)])
         self.assertEqual((got["rules"], got["asked_as"], got["asked_on"]), (canon.RULES, "Salsa", "2026-12-07"))
         self.assertIn('"salsa"@en "Salsa"@en "salsa music"@en', asked[0])                                      # what the page adds in brackets is not the style's name
         self.assertEqual(asked[2], 'tag:"salsa"')
         self.assertTrue(asked[3].startswith('tag:"salsa" AND (artist:"Marija Naumova" OR artist:"Jennifer Lopez" OR artist:"Marc Anthony" OR artist:"Celia Cruz" OR artist:"Willie Colón & Rubén Blades" OR artist:"Willie Colón" OR artist:"Rubén Blades"'))
         c = rep.counters
-        self.assertEqual((c["dances_with_a_song"], c["dances_with_five_songs"], c["songs_held_by_two_sources"], c["songs_one_catalogue_files_under_the_style_alone"], c["songs_kept_and_not_offered"]), (1, 1, 3, 2, 2))
+        self.assertEqual((c["dances_with_a_song"], c["dances_with_five_songs"], c["songs_held_by_two_sources"], c["songs_one_catalogue_files_under_the_style_alone"], c["songs_kept_and_not_offered"]), (1, 0, 3, 2, 2))
+
+    def test_a_works_own_title_is_a_witness_and_a_tag_with_no_work_behind_it_is_not(self):
+        hustle = [row("Q1", "San Francisco Hustle", "Silver Convention", "1976", 0, 2), row("Q2", "Disco Inferno", "The Trammps", "1976", 30, 3), row("Q3", "Waltzes, Op. 34", "", "1838", 6, 1)]
+        ask_wd = lambda q: {"results": {"bindings": [] if "wd:Q482994" in q else hustle}}
+        ask_mb = lambda path, params: {"artists": [] if " AND (" in params["query"] else [artist("A rapper", "r1", hustle=2, rap=5), artist("Another", "r2", hustle=1)]}
+        store, rep = {}, Rep()
+        canon.gather(store, [("hustle", "Hustle", True)], ask_wd, ask_mb, "2026-12-07", rep)
+        got = store["hustle"]
+        self.assertEqual([(s["title"], s["strength"], s["witnesses"]) for s in got["songs"]],
+                         [("San Francisco Hustle", 2, ["its own title names the style"]), ("Waltzes, Op. 34", 1, []), ("Disco Inferno", 0, [])])
+        self.assertEqual(([w["strength"] for w in got["performers"]], got["the_tag_means_this_music"]), ([0, 0], False))       # under this tag stand people for whom the word means something else
+        self.assertEqual((rep.counters["dances_with_three_performers"], rep.counters["dances_whose_tag_is_not_shown_to_mean_their_music"]), (0, 1))
+        self.assertTrue(canon.names_the_style("Waltzes, Op. 34", "Waltz") and canon.names_the_style("Jalousie 'Tango Tzigane'", "Tango (dance)") and canon.names_the_style("Mazurkas, Op. 17", "Mazurka"))
+        self.assertFalse(canon.names_the_style("Tangled Up in Blue", "Tango") or canon.names_the_style("Salsation", "Salsa") or canon.names_the_style("Anything", ""))      # whole words only
 
     def test_the_names_a_catalogue_may_use_and_the_performers_inside_a_joint_credit(self):
         self.assertEqual(canon.labels("Cha-cha-cha (dance)"), ["cha-cha-cha", "Cha-cha-cha", "Cha-Cha-Cha", "cha-cha-cha music", "cha cha cha", "Cha cha cha", "Cha Cha Cha", "cha cha cha music"])
@@ -95,7 +112,7 @@ class Canon(unittest.TestCase):
         self.assertEqual((got["second_catalogue"], got["performers"], max(s["strength"] for s in got["songs"]), rep.counters["the_second_catalogue_did_not_answer"]), (False, [], 1, 1))
         self.assertEqual(got["songs"][0]["title"], "Let's Get Loud")
         canon.gather(store, [("salsa", "Salsa", True)], ask_wd, ask_mb, "2026-12-08", Rep())                    # the next night it answers
-        self.assertEqual((store["salsa"]["second_catalogue"], store["salsa"]["songs"][0]["title"], store["salsa"]["songs"][0]["strength"]), (True, "No Me Ames", 2))
+        self.assertEqual((store["salsa"]["second_catalogue"], store["salsa"]["songs"][0]["title"], store["salsa"]["songs"][0]["strength"]), (True, "Pedro Navaja", 2))
 
     def test_the_stage_stops_at_its_time(self):
         store, rep = {}, Rep()
@@ -124,12 +141,16 @@ class Canon(unittest.TestCase):
         canon.gather(store, [(s, s, True) for s in "abcd"], silent, silent, "2026-12-07", rep)
         self.assertEqual((store, rep.counters["a_catalogue_did_not_answer"]), ({}, 3))
 
-    def test_the_music_stage_looks_up_only_songs_with_a_witness_after_the_ones_the_research_names(self):
-        entry = {"songs": [{"title": "Obsesión", "performers": ["Aventura"], "strength": 2, "two_sources": True}, {"title": "bachata rosa", "performers": ["Juan Luis Guerra"], "strength": 1},
-                           {"title": "A pop hit", "performers": ["Somebody"], "strength": 0}, {"title": "No performer", "performers": [], "strength": 1}]}
+    def test_the_music_stage_looks_up_only_songs_with_two_witnesses_after_the_ones_the_research_names(self):
+        entry = {"songs": [{"title": "Obsesión", "performers": ["Aventura"], "strength": 2, "two_sources": True}, {"title": "bachata rosa", "performers": ["Juan Luis Guerra"], "strength": 2},
+                           {"title": "Filed under bachata alone", "performers": ["Somebody"], "strength": 1}, {"title": "A pop hit", "performers": ["Somebody"], "strength": 0}, {"title": "No performer", "performers": [], "strength": 2}]}
         rec = {"profile": {"music_profile": {"reference_recordings": [{"title": "Bachata Rosa", "artist": "Juan Luis Guerra"}]}}, "_canon": music.canon_songs(entry)}
         self.assertEqual(music.recordings_of(rec), [{"title": "Bachata Rosa", "artist": "Juan Luis Guerra"}, {"title": "Obsesión", "artist": "Aventura", "named_by": "catalogues", "two_sources": True}])
         self.assertEqual(music.canon_songs(None), [])
+
+    def test_a_found_recording_is_offered_when_the_research_named_it_or_two_witnesses_hold_it(self):
+        found = lambda **named: {"status": "found", "named": dict({"title": "t", "artist": "a"}, **named)}
+        self.assertEqual([music.offered(r) for r in (found(), found(named_by="catalogues", two_sources=True), found(named_by="catalogues", two_sources=False), {"status": "not_found", "named": {}})], [True, True, False, False])
 
 
 class Tempo(unittest.TestCase):
@@ -159,6 +180,9 @@ class Tempo(unittest.TestCase):
         self.assertIsNone(tempo.fits(116.6, None))
         self.assertEqual(tempo.dance_tempo("100-160 bpm"), [100, 160])
         self.assertIsNone(tempo.dance_tempo("not described in sources"))
+        self.assertEqual(tempo.dance_tempo("28-52 mpm (measures per minute)", "4/4"), [112, 208])              # measures are turned into beats by the dance's meter
+        self.assertEqual(tempo.dance_tempo("28-30 bars per minute", "3/4"), [84, 90])
+        self.assertEqual(tempo.dance_tempo("48-52 bars per minute (96-104 BPM in 2/4 time)"), [48, 104])        # a text that gives both is left as written
 
     def test_a_silent_service_marks_nothing(self):
         def ask(mbid):

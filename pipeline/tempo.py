@@ -16,8 +16,17 @@ import re
 AB = "https://acousticbrainz.org/api/v1/"
 
 
-def dance_tempo(text):
-    nums = [int(x) for x in re.findall(r"\d{2,3}", str(text or "")) if 30 <= int(x) <= 300]
+def dance_tempo(text, meter=None):
+    """The tempo the dance's research gives, in beats a minute. The text is free: when it counts measures ("28-52
+    measures per minute", "mpm", "bars per minute") the numbers are turned into beats by the dance's meter."""
+    t = str(text or "").lower()
+    nums = [int(x) for x in re.findall(r"\d{2,3}", t) if 20 <= int(x) <= 300]
+    if not nums:
+        return None
+    if re.search(r"measures? per minute|bars? per minute|\bmpm\b", t) and "bpm" not in t:
+        beats = 3 if re.search(r"\b[36]/[48]\b", str(meter or "") + " " + t) else 2 if "2/4" in str(meter or "") + " " + t else 4
+        nums = [n * beats for n in nums]
+    nums = [n for n in nums if 30 <= n <= 320]
     return [min(nums), max(nums)] if nums else None
 
 
@@ -78,6 +87,7 @@ def take(store, wanted, ask, save_beats, day, rep, budget=200):
             how[(mbid, tuple(span or ()))] = k
     for k in ("as measured", "at half", "at double", "outside"):
         rep.inc("fits_the_dance_" + k.replace(" ", "_"), sum(1 for v in how.values() if v == k))
+    rep.inc("measured_for_a_dance_with_no_tempo_in_its_research", sum(1 for v in how.values() if v is None))
     ids = {m for m, _, _ in wanted}
     rep.inc("recordings_found_by_the_music_stage", len(ids))
     rep.inc("asked_so_far", sum(1 for m in ids if m in store))
@@ -89,6 +99,7 @@ def take(store, wanted, ask, save_beats, day, rep, budget=200):
 def run(budget=200, root="."):
     import time
     from .common import Report, get_json, jload, jsave, today
+    from .music import offered
     from .research import RESULTS_DIR
     rep = Report("tempo")
     music = jload(os.path.join(root, "music_results.json"), {}) or {}
@@ -97,9 +108,10 @@ def run(budget=200, root="."):
     for slug, v in music.items():
         if slug.startswith("_") or not isinstance(v, dict) or not v.get("offer", True):
             continue
-        span = dance_tempo((((jload(os.path.join(RESULTS_DIR, slug + ".json"), {}) or {}).get("profile") or {}).get("music_profile") or {}).get("tempo_bpm"))
+        mp = (((jload(os.path.join(RESULTS_DIR, slug + ".json"), {}) or {}).get("profile") or {}).get("music_profile") or {})
+        span = dance_tempo(mp.get("tempo_bpm"), mp.get("meter"))
         for r in v.get("recordings") or []:
-            if isinstance(r, dict) and r.get("status") == "found" and (r.get("catalogue") or {}).get("id"):
+            if isinstance(r, dict) and offered(r) and (r.get("catalogue") or {}).get("id"):
                 wanted.append((r["catalogue"]["id"], span, slug in ready))
     path = os.path.join(root, "music_tempo.json")
     store = {k: v for k, v in (jload(path, {}) or {}).items() if not k.startswith("_")}
